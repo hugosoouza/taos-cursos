@@ -38,9 +38,6 @@
   [['#ca-logo', -7, 1.1], ['#ca-sym', 9, 1.22], ['#ca-umdia', -6, 1.34], ['#ca-aprov', -6, 1.46], ['#ca-modo', -7, 1.6], ['#ca-cafe', 8, 1.72]].forEach(function (p) {
     tl.fromTo(p[0], { scale: .15, rotation: p[1] - 28, opacity: 0 }, { scale: 1, rotation: p[1], opacity: 1, duration: .6, ease: 'back.out(1.7)' }, p[2]);
   });
-  ['#ca-s1', '#ca-s2', '#ca-s3'].forEach(function (id, i) {
-    tl.fromTo(id, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: .45, ease: 'back.out(2)' }, 1.85 + i * .09);
-  });
   tl.fromTo('.ca-cta > *', { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: .7, stagger: .12, ease: 'power3.out' }, 1.6);
 
   // depois da entrada: tudo continua se mexendo devagar

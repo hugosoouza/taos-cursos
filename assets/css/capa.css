@@ -80,3 +80,17 @@
 }
 @media (prefers-reduced-motion: reduce) { .ca-scroll::after { animation: none; } }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* contorno preto fechado, sem vãos entre as letras */
+#ca-l1 .ca-w .ca-sb { filter: url(#ca-fecha1); }
+#ca-l2 .ca-w .ca-sb { filter: url(#ca-fecha2); }
+
+/* dúvidas: a coluna da esquerda acompanha a rolagem e ganha um cartão de atendimento */
+#duvidas .faq > div:first-child { position: sticky; top: 110px; }
+.faq-card { margin-top: 36px; padding: 28px; border-radius: 24px; background: var(--navy, #0b2a5b); color: #fff; position: relative; overflow: hidden; box-shadow: 0 30px 60px -36px rgba(11,42,91,.7); }
+.faq-card b { display: block; font-size: 20px; font-weight: 700; margin-bottom: 8px; }
+.faq-card p { margin: 0 0 18px; color: rgba(255,255,255,.78); font-size: 15px; line-height: 1.5; max-width: 34ch; }
+.faq-card ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.faq-card li { font-size: 13px; font-weight: 500; padding: 6px 12px; border-radius: 99px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.14); }
+.faq-mark { position: absolute; right: -18px; bottom: -22px; width: 130px; height: 130px; opacity: .08; }
+@media (max-width: 900px) { #duvidas .faq > div:first-child { position: static; } }
