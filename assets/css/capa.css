@@ -1,0 +1,82 @@
+/* Capa animada (teste) · arte "Um novo jeito de estudar" */
+.capa-arte { position: relative; margin-top: -76px; height: 41.65vw; min-height: 520px; overflow: hidden; background: #0a2fd0; color: #fff; }
+.capa-arte + .hero { margin-top: 0; padding-top: 0; }
+.ca-stage { position: absolute; left: 50%; top: 50%; width: 2000px; height: 833px; transform-origin: 50% 50%; font-family: "League Gothic", sans-serif; }
+.ca-l { position: absolute; will-change: transform; }
+.ca-l img { display: block; width: 100%; height: auto; }
+
+#ca-bg { inset: -60px -80px; background: url(../img/capa/bg.jpg) center 35% / auto 1700px repeat-x; filter: blur(1.5px) saturate(1.1); }
+#ca-shade { inset: 0; background:
+  radial-gradient(70% 90% at 30% 55%, rgba(0,0,0,0) 40%, rgba(4,10,60,.55) 100%),
+  linear-gradient(90deg, rgba(4,12,70,0) 45%, rgba(4,12,70,.45) 100%),
+  linear-gradient(180deg, rgba(4,12,70,.45) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 75%, rgba(4,10,50,.5) 100%); }
+
+#ca-gblur { left: 40px; top: 120px; width: 560px; }
+#ca-yellow { left: 700px; top: -150px; width: 300px; filter: blur(14px); }
+#ca-blue { left: 1840px; top: 560px; width: 320px; filter: blur(10px); }
+#ca-aprov { left: 1480px; top: -40px; width: 560px; }
+#ca-cafe { left: 880px; top: 385px; width: 170px; }
+#ca-umdia { left: 520px; top: 70px; width: 120px; }
+#ca-logo { left: 930px; top: 205px; width: 190px; }
+
+#ca-people { left: -40px; top: 80px; width: 1200px; }
+.ca-shirt { position: absolute; }
+.ca-shirt img { width: 100%; }
+#ca-s1 { left: 4.47%; top: 72.5%; width: 4.4%; }
+#ca-s2 { left: 34.67%; top: 88.07%; width: 3.87%; }
+#ca-s3 { left: 62.4%; top: 85.69%; width: 2.73%; }
+
+#ca-headwrap { left: 1110px; top: 215px; width: 860px; }
+#ca-head { text-align: center; transform: rotate(-4deg); filter: drop-shadow(0 18px 24px rgba(2,8,50,.55)); }
+.ca-line { display: block; white-space: nowrap; line-height: .86; }
+#ca-l1 { font-size: 112px; letter-spacing: 1px; }
+#ca-l2 { font-size: 262px; letter-spacing: 2px; margin-top: -4px; }
+.ca-w { position: relative; display: inline-block; margin: 0 .06em; }
+.ca-w .b, .ca-w .f { display: block; }
+.ca-w .b { position: absolute; left: 0; top: 0; color: #05060a; -webkit-text-stroke: 24px #05060a; }
+#ca-l2 .ca-w .b { -webkit-text-stroke: 40px #05060a; }
+.ca-w .f { position: relative; }
+#ca-l1 .f { background: linear-gradient(90deg, #b6ffc9 0%, #86e3d9 45%, #8fb0ff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+#ca-l2 .f { color: #f7f2e6; }
+
+#ca-green { left: 1040px; top: 235px; width: 165px; }
+#ca-sym { left: 1880px; top: 395px; width: 100px; }
+#ca-modo { left: 1760px; top: 715px; width: 220px; }
+
+/* chamada e botões por cima da arte */
+.ca-cta { position: absolute; z-index: 3; left: 55.5%; width: 43%; top: 72%; display: flex; justify-content: center; }
+.ca-cta p { display: none; }
+.ca-cta .btns { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+.ca-scroll { display: none; position: absolute; z-index: 3; left: 50%; bottom: 18px; width: 26px; height: 40px; margin-left: -13px; border: 2px solid rgba(255,255,255,.7); border-radius: 14px; }
+.ca-scroll::after { content: ""; position: absolute; left: 50%; top: 8px; width: 4px; height: 8px; margin-left: -2px; border-radius: 2px; background: #fff; animation: ca-sc 1.6s ease-in-out infinite; }
+@keyframes ca-sc { 0% { transform: translateY(0); opacity: 1; } 70% { transform: translateY(12px); opacity: 0; } 100% { opacity: 0; } }
+
+/* celular: composição vertical, como no story */
+@media (max-width: 760px) {
+  .capa-arte { height: auto; min-height: 0; padding-top: 151.85vw; }
+  .ca-stage { width: 1080px; height: 1640px; }
+  #ca-bg { background-size: auto 2000px; background-position: center top; }
+  #ca-gblur { left: -290px; top: 700px; width: 760px; }
+  #ca-yellow { left: 330px; top: -120px; width: 440px; }
+  #ca-blue { left: 790px; top: 1350px; width: 460px; }
+  #ca-aprov { left: 560px; top: 230px; width: 600px; }
+  #ca-cafe { left: 770px; top: 800px; width: 250px; }
+  #ca-umdia { left: 60px; top: 250px; width: 210px; }
+  #ca-logo { left: 300px; top: 330px; width: 330px; }
+  #ca-people { left: -210px; top: 700px; width: 1500px; }
+  #ca-headwrap { left: 40px; top: 430px; width: 1000px; }
+  #ca-l1 { font-size: 142px; }
+  #ca-l2 { font-size: 292px; margin-top: -6px; }
+  #ca-l1 .ca-w .b { -webkit-text-stroke: 30px #05060a; }
+  #ca-l2 .ca-w .b { -webkit-text-stroke: 46px #05060a; }
+  #ca-green { left: 30px; top: 430px; width: 180px; }
+  #ca-sym { left: 905px; top: 620px; width: 135px; }
+  #ca-modo { left: 640px; top: 1420px; width: 400px; }
+  .ca-cta { position: relative; left: auto; top: auto; width: auto; display: block; padding: 22px 20px 26px; background: #0a2fd0; }
+  .ca-cta p { display: block; margin: 0 0 16px; font-size: 16px; line-height: 1.45; color: rgba(255,255,255,.9); }
+  .ca-cta .btns { justify-content: stretch; }
+  .ca-cta .btn { flex: 1 1 100%; justify-content: center; }
+  .ca-scroll { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .ca-scroll::after { animation: none; } }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
