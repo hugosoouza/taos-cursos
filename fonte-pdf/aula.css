@@ -57,3 +57,17 @@ td { border-bottom: .25mm solid var(--line); padding: 1.8mm 2mm; vertical-align:
 .alts li { margin-bottom: .6mm; }
 .gab { break-before: page; margin-top: 0; }
 .gab-t td:first-child { white-space: nowrap; width: 14mm; font: 700 9.6pt Outfit; color: var(--acc-d); }
+
+/* questões e pegadinhas no meio do texto */
+.cp-meio { border: .3mm solid #e2d3bd; border-radius: 2mm; margin: 4mm 0 5mm; background: #fff; }
+.cp-h { font: 700 8.6pt Outfit; letter-spacing: .08em; text-transform: uppercase; color: var(--acc); padding: 2.4mm 4.5mm 0; }
+.cp-h span { font-weight: 500; color: var(--mut); text-transform: none; letter-spacing: 0; margin-left: 1.5mm; }
+.cp-meio .cp-b { padding: 1.5mm 4.5mm 3mm; }
+.cp-meio .cp-b p:last-child, .cp-meio .alts { margin-bottom: 0; }
+.cp-meio .alts { padding-left: 2mm; }
+.box-pegadinha { background: #fbeee8; border-left-color: #a8452f; }
+.box-pegadinha .cx-h { color: #8f3a26; }
+.box-exemplo, .box-sala { background: #f3f0ea; border-left-color: #9c8d7e; }
+.box-juris { background: #fff; border: .3mm solid var(--line); border-left: .8mm solid #c9b598; }
+.box-macete { background: #fff; border: .3mm dashed var(--acc); border-left: .8mm solid var(--acc); }
+.box-macete .cx-h { color: var(--acc-d); }

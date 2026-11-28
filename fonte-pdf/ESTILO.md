@@ -26,8 +26,9 @@ O texto tem que soar como um professor de concurso de Brasília explicando a mat
 ## Estrutura
 
 - Formato de apostila sóbria com a identidade TAOS: faixa creme com logo e título no topo da primeira página, números de seção e detalhes em terracota, texto corrido em fonte de livro. Sem capa de página inteira, ícones, linha do tempo, flashcards ou mapa mental.
-- Extensão de 6 a 10 páginas por etapa. Explicar o que cai na prova, sem esgotar o assunto.
+- Extensão de 14 a 20 páginas por etapa: aula completa, com tudo o que cai na prova.
 - Títulos de seção descritivos e simples ("Prazo do estágio", "Avaliação de desempenho").
 - Parágrafos de tamanhos variados; um assunto por parágrafo. Tabela só quando ajudar de verdade (no máximo uma ou duas por aula).
-- Quadros só para texto de lei (:::doc) e, raramente, um aviso (:::atencao).
-- No fim: "Para revisar" (lista curta), "Exercícios" (12 a 15 itens) e gabarito na última página.
+- Quadros: texto de lei (:::doc), pegadinha da banca, jurisprudência, exemplo ou caso da escola, "para memorizar" e atenção. Cada quadro ensina algo que o texto ainda não disse.
+- Questões no meio do texto (:::cp), duas a quatro ao fim de cada seção, no estilo Quadrix.
+- No fim: "Para revisar" (lista curta), "Exercícios" (12 a 15 itens e uma discursiva com padrão de resposta) e gabarito na última página.

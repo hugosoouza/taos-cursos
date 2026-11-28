@@ -15,7 +15,8 @@ FORMATO DO .aula
   # Título da seção | subtítulo        -> nova seção numerada
   ## Subtítulo                          -> subtítulo dentro da seção
   Parágrafos, **negrito**, *itálico*, listas com '- ' ou '1. ', tabelas com '|'.
-  Blocos:  :::doc Título (texto de lei)  /  :::atencao  /  :::exemplo  /  :::sala   ...  :::
+  Blocos:  :::doc Título (texto de lei) / :::atencao / :::pegadinha / :::exemplo / :::sala / :::juris / :::macete  ...  :::
+  Questões no meio do texto ficam em quadro; na seção 'Exercícios' ficam numeradas em lista.
   Exercício:   :::cp ce   (certo ou errado)   ou   :::cp me   (múltipla escolha)
                enunciado; alternativas 'a) ...'; última linha '= C | explicação'  ... :::
 """
@@ -79,7 +80,7 @@ def corpo(linhas):
         out.append('<p>' + inline(' '.join(par)) + '</p>')
     return '\n'.join(out)
 
-CAIXAS = {'doc': '', 'atencao': 'Atenção', 'exemplo': 'Exemplo', 'sala': 'Na escola'}
+CAIXAS = {'doc': '', 'atencao': 'Atenção', 'exemplo': 'Exemplo', 'sala': 'Na escola', 'pegadinha': 'Pegadinha da banca', 'juris': 'Jurisprudência', 'macete': 'Para memorizar'}
 
 def ler(caminho):
     txt = open(caminho, encoding='utf-8').read()
@@ -120,13 +121,18 @@ def montar(meta, texto):
                 n = len(cps) + 1
                 cps.append((n, letra.strip(), porque.strip()))
                 enun_html = corpo(enun)
-                enun_html = enun_html.replace('<p>', '<p><span class="cp-n">%d.</span>' % n, 1)
-                h = '<div class="cp"><div class="cp-b">' + enun_html
+                final = re.search(r'xerc|treino|simulado', atual['t'], re.I)
+                if final:
+                    enun_html = enun_html.replace('<p>', '<p><span class="cp-n">%d.</span>' % n, 1)
+                    h = '<div class="cp"><div class="cp-b">' + enun_html
+                else:
+                    h = '<div class="cp cp-meio"><div class="cp-h">Questão %d <span>%s</span></div><div class="cp-b">' % (
+                        n, 'Certo ou errado' if fmt == 'ce' else 'Múltipla escolha') + enun_html
                 if fmt != 'ce':
                     h += '<ol class="alts">' + ''.join('<li>%s) %s</li>' % (a[0], inline(a[3:])) for a in alts) + '</ol>'
                 atual['html'].append(h + '</div></div>')
             else:
-                cab = tit or CAIXAS[tipo]
+                cab = CAIXAS[tipo] + (' · ' + tit if tit and CAIXAS[tipo] else tit)
                 atual['html'].append('<div class="box-%s caixa">%s%s</div>' % (
                     tipo, '<div class="cx-h">%s</div>' % inline(cab) if cab else '', corpo(dentro)))
             continue
