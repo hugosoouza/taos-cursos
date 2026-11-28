@@ -1,52 +1,59 @@
-/* TAOS Educação · visual das aulas em PDF (A4), estilo apostila simples */
+/* TAOS Educação · visual das aulas em PDF (A4): apostila sóbria com a identidade TAOS */
+:root { --ink: #2b2118; --mut: #7d6e60; --line: #e7dccb; --acc: #b8692e; --acc-d: #9a5520; --sand: #f7f1e8; }
 @page {
-  size: A4; margin: 20mm 22mm 20mm 22mm;
-  @top-left { content: "TAOS Educação"; font: 600 8pt "Source Sans 3", sans-serif; color: #888; vertical-align: bottom; padding-bottom: 2mm; }
-  @top-right { content: "__CABECA__"; font: 400 8pt "Source Sans 3", sans-serif; color: #888; vertical-align: bottom; padding-bottom: 2mm; }
-  @bottom-left { content: "__RODAPE__"; font: 400 7.5pt "Source Sans 3", sans-serif; color: #999; }
-  @bottom-right { content: counter(page); font: 400 9pt "Source Sans 3", sans-serif; color: #555; }
+  size: A4; margin: 21mm 21mm 19mm 21mm;
+  @top-left { content: "TAOS EDUCAÇÃO"; font: 700 8pt Outfit, sans-serif; letter-spacing: .1em; color: var(--acc); vertical-align: bottom; padding-bottom: 2.5mm; border-bottom: .3mm solid #e7dccb; }
+  @top-right { content: "__CABECA__"; font: 400 8pt Outfit, sans-serif; color: #8c7c6c; vertical-align: bottom; padding-bottom: 2.5mm; border-bottom: .3mm solid #e7dccb; }
+  @bottom-left { content: "__RODAPE__"; font: 400 7.5pt Outfit, sans-serif; color: #9c8d7e; }
+  @bottom-right { content: counter(page); font: 600 9pt Outfit, sans-serif; color: var(--acc); }
 }
-@page :first { @top-left { content: none; } @top-right { content: none; } }
-* { box-sizing: border-box; }
+@page :first { @top-left { content: none; border: 0; } @top-right { content: none; border: 0; } }
+* { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 html, body { margin: 0; }
-body { font: 400 11pt/1.55 "Source Serif 4", Georgia, serif; color: #222; text-align: justify; hyphens: auto; }
+body { font: 400 10.9pt/1.58 "Source Serif 4", Georgia, serif; color: var(--ink); text-align: justify; hyphens: auto; }
 p { margin: 0 0 3mm; orphans: 3; widows: 3; }
 b { font-weight: 600; }
 mark { background: none; font-weight: 600; }
-h1, h2, h3 { font-family: "Source Sans 3", sans-serif; text-align: left; hyphens: none; color: #111; }
+h1, h2, h3 { font-family: Outfit, sans-serif; text-align: left; hyphens: none; color: var(--ink); }
 
 /* topo da primeira página */
-.topo { border-bottom: .3mm solid #222; padding-bottom: 4mm; margin-bottom: 7mm; }
-.topo-l { display: flex; justify-content: space-between; font: 600 8.5pt "Source Sans 3", sans-serif; color: #666; }
-.topo h1 { font-size: 21pt; font-weight: 700; line-height: 1.15; margin: 6mm 0 1.5mm; }
-.topo .sub { font: 400 11pt "Source Sans 3", sans-serif; color: #555; }
+.topo { background: var(--sand); border-left: 2mm solid var(--acc); padding: 7mm 8mm 6.5mm; margin-bottom: 8mm; }
+.topo-l { display: flex; justify-content: space-between; align-items: center; font: 500 8.5pt Outfit, sans-serif; color: var(--mut); }
+.logo { display: flex; align-items: center; gap: 2.4mm; color: var(--ink); font: 700 11pt Outfit; letter-spacing: .04em; }
+.logo svg { width: 6.5mm; height: 6.5mm; }
+.logo i { font: 600 6.5pt Outfit; font-style: normal; letter-spacing: .28em; color: var(--acc); }
+.kicker { font: 600 8.5pt Outfit; letter-spacing: .16em; text-transform: uppercase; color: var(--acc); margin-top: 7mm; }
+.topo h1 { font-size: 24pt; font-weight: 800; letter-spacing: -.01em; line-height: 1.12; margin: 1.5mm 0 1.5mm; }
+.topo .sub { font: 400 10.5pt Outfit, sans-serif; color: var(--mut); }
 
 /* seções */
-.sec { margin-top: 8mm; }
-.sec h2 { font-size: 14pt; font-weight: 700; margin: 0 0 3mm; break-after: avoid; }
-.sec h2 .n { color: #999; font-weight: 600; margin-right: 2mm; }
-h3 { font-size: 11.5pt; font-weight: 700; margin: 5mm 0 2mm; break-after: avoid; }
+.sec { margin-top: 9mm; }
+.sec h2 { font-size: 15pt; font-weight: 700; margin: 0 0 3.5mm; padding-bottom: 2mm; border-bottom: .3mm solid var(--line); break-after: avoid; }
+.sec h2 .n { color: var(--acc); font-weight: 800; margin-right: 2.5mm; }
+h3 { font-size: 11.8pt; font-weight: 600; margin: 5mm 0 2mm; color: var(--acc-d); break-after: avoid; }
 ul, ol { margin: 0 0 3mm; padding-left: 6mm; }
 li { margin-bottom: 1mm; }
+li::marker { color: var(--acc); }
 
 /* tabelas */
-table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font: 400 9.8pt/1.4 "Source Sans 3", sans-serif; text-align: left; break-inside: avoid; }
-th { font-weight: 700; border-bottom: .3mm solid #333; padding: 1.5mm 2mm; vertical-align: bottom; }
-td { border-bottom: .2mm solid #ccc; padding: 1.5mm 2mm; vertical-align: top; }
+table { width: 100%; border-collapse: collapse; margin: 2mm 0 4.5mm; font: 400 9.6pt/1.4 Inter, sans-serif; text-align: left; break-inside: avoid; }
+th { font: 600 9pt Outfit; color: var(--acc-d); border-bottom: .5mm solid var(--acc); padding: 1.8mm 2mm; vertical-align: bottom; }
+td { border-bottom: .25mm solid var(--line); padding: 1.8mm 2mm; vertical-align: top; }
 
 /* texto de lei e observações */
-.caixa { margin: 3mm 0 4mm; padding: 1mm 0 1mm 5mm; border-left: .6mm solid #bbb; break-inside: avoid; }
+.caixa { margin: 3mm 0 4.5mm; padding: 3.4mm 5mm; border-left: .8mm solid #c9b598; background: var(--sand); break-inside: avoid; }
 .caixa p:last-child, .caixa ul:last-child, .caixa ol:last-child, .caixa table:last-child { margin-bottom: 0; }
-.cx-h { font: 700 9pt "Source Sans 3", sans-serif; color: #555; margin-bottom: 1mm; }
-.box-doc { font-size: 10.2pt; color: #333; }
+.cx-h { font: 600 8.6pt Outfit; letter-spacing: .06em; color: var(--mut); margin-bottom: 1.2mm; }
+.box-doc { font-size: 10.2pt; }
 .box-doc p { margin-bottom: 1.5mm; }
-.box-atencao { border-left-color: #b8692e; }
+.box-atencao { background: #fbf0e6; border-left-color: var(--acc); }
+.box-atencao .cx-h { color: var(--acc-d); }
 
 /* exercícios */
 .cp { margin: 0 0 4mm; break-inside: avoid; }
 .cp-b p { margin-bottom: 1.5mm; }
-.cp-n { font-weight: 700; margin-right: 1.5mm; }
-.alts { list-style: none; padding-left: 5mm; margin: 0; }
+.cp-n { font: 700 10.5pt Outfit; color: var(--acc); margin-right: 1.8mm; }
+.alts { list-style: none; padding-left: 6mm; margin: 0; }
 .alts li { margin-bottom: .6mm; }
-.gab { break-before: page; }
-.gab-t td:first-child { white-space: nowrap; width: 14mm; font-weight: 600; }
+.gab { break-before: page; margin-top: 0; }
+.gab-t td:first-child { white-space: nowrap; width: 14mm; font: 700 9.6pt Outfit; color: var(--acc-d); }

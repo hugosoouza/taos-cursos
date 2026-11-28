@@ -140,8 +140,8 @@ def html_aula(meta, secoes, cps):
     e = html.escape
     materia_curta = meta.get('materia_curta', meta['materia'])
     cabeca = '%s · %s · Etapa %s' % (materia_curta, meta['assunto'], meta['etapa'])
-    topo = f'''<div class="topo"><div class="topo-l"><span>TAOS Educação · {e(meta['cargo'])}</span><span>Etapa {e(meta['etapa'])} de {e(meta['total'])}</span></div>
-<h1>{e(meta['titulo'])}</h1><div class="sub">{e(meta['materia'])} · {e(meta['assunto'])}</div></div>'''
+    topo = f'''<div class="topo"><div class="topo-l"><span class="logo">{LOGO}<span>TAOS <i>EDUCAÇÃO</i></span></span><span>{e(meta['cargo'])} · {e(meta['curso'])}</span></div>
+<div class="kicker">{e(meta['assunto'])} · Etapa {e(meta['etapa'])} de {e(meta['total'])}</div><h1>{e(meta['titulo'])}</h1><div class="sub">{e(meta['materia'])}</div></div>'''
     corpo_html = ''.join(
         f'<section class="sec"><h2><span class="n">{k+1}.</span>{e(s["t"])}</h2>{"".join(s["html"])}</section>'
         for k, s in enumerate(secoes))
@@ -150,9 +150,11 @@ def html_aula(meta, secoes, cps):
     rodape = 'Material de uso individual do aluno · %s' % meta.get('rodape', 'Professor SEEDF · Pedagogia')
     css = CSS.replace('__CABECA__', cabeca.replace('"', '\\"')).replace('__RODAPE__', rodape)
     return f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{e(meta['titulo'])} · TAOS Educação</title>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;600;700&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;600;700&display=block" rel="stylesheet">
 <style>{css}</style></head><body>{topo}{corpo_html}{gab}</body></html>'''
 
+
+LOGO = '<svg viewBox="0 0 90 90" fill="currentColor" aria-hidden="true"><rect width="90" height="14"/><rect x="24" y="22" width="10" height="68"/><rect x="40" y="22" width="10" height="68"/><rect x="56" y="22" width="10" height="68"/></svg>'
 
 def paginas(pdf):
     return len(re.findall(rb'/Type\s*/Page[^s]', open(pdf, 'rb').read()))
