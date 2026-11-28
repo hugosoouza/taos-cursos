@@ -90,3 +90,7 @@
 .faq-card li { font-size: 13px; font-weight: 500; padding: 6px 12px; border-radius: 99px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.14); }
 .faq-mark { position: absolute; right: -18px; bottom: -22px; width: 130px; height: 130px; opacity: .08; }
 @media (max-width: 900px) { #duvidas .faq > div:first-child { position: static; } }
+
+/* fecha só os vãos pequenos entre as letras do contorno preto */
+#ca-l1 .ca-w .ca-sb { filter: url(#ca-fecha1); }
+#ca-l2 .ca-w .ca-sb { filter: url(#ca-fecha2); }
