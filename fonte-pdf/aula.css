@@ -18,11 +18,14 @@ h1, h2, h3 { font-family: Outfit, sans-serif; text-align: left; hyphens: none; c
 
 /* topo da primeira página */
 .topo { background: var(--sand); border-left: 2mm solid var(--acc); padding: 7mm 8mm 6.5mm; margin-bottom: 8mm; }
-.topo-l { display: flex; justify-content: space-between; align-items: center; font: 500 8.5pt Outfit, sans-serif; color: var(--mut); }
-.logo { display: flex; align-items: center; gap: 2.4mm; color: var(--ink); font: 700 11pt Outfit; letter-spacing: .04em; }
-.logo svg { width: 6.5mm; height: 6.5mm; }
-.logo i { font: 600 6.5pt Outfit; font-style: normal; letter-spacing: .28em; color: var(--acc); }
-.kicker { font: 600 8.5pt Outfit; letter-spacing: .16em; text-transform: uppercase; color: var(--acc); margin-top: 7mm; }
+.marca { display: flex; justify-content: space-between; align-items: center; padding-bottom: 5mm; margin-bottom: 6mm; border-bottom: .4mm solid var(--line); }
+.logo { display: flex; align-items: center; gap: 3.5mm; color: var(--ink); }
+.logo svg { width: 12mm; height: 12mm; }
+.logo-t b { display: block; font: 800 19pt/1 Outfit; letter-spacing: .03em; }
+.logo-t i { display: block; font: 600 7pt Outfit; font-style: normal; letter-spacing: .34em; color: var(--acc); margin-top: 1.4mm; }
+.marca-d { text-align: right; font: 500 8.5pt/1.5 Outfit; color: var(--mut); }
+.marca-d b { display: block; font-weight: 700; color: var(--acc); letter-spacing: .04em; }
+.kicker { font: 600 8.5pt Outfit; letter-spacing: .16em; text-transform: uppercase; color: var(--acc); }
 .topo h1 { font-size: 24pt; font-weight: 800; letter-spacing: -.01em; line-height: 1.12; margin: 1.5mm 0 1.5mm; }
 .topo .sub { font: 400 10.5pt Outfit, sans-serif; color: var(--mut); }
 

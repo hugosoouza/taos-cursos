@@ -146,8 +146,8 @@ def html_aula(meta, secoes, cps):
     e = html.escape
     materia_curta = meta.get('materia_curta', meta['materia'])
     cabeca = '%s · %s · Etapa %s' % (materia_curta, meta['assunto'], meta['etapa'])
-    topo = f'''<div class="topo"><div class="topo-l"><span class="logo">{LOGO}<span>TAOS <i>EDUCAÇÃO</i></span></span><span>{e(meta['cargo'])} · {e(meta['curso'])}</span></div>
-<div class="kicker">{e(meta['assunto'])} · Etapa {e(meta['etapa'])} de {e(meta['total'])}</div><h1>{e(meta['titulo'])}</h1><div class="sub">{e(meta['materia'])}</div></div>'''
+    topo = f'''<div class="marca"><span class="logo">{LOGO}<span class="logo-t"><b>TAOS</b><i>EDUCAÇÃO</i></span></span><span class="marca-d">{e(meta['cargo'])}<b>{e(meta['curso'])}</b></span></div>
+<div class="topo"><div class="kicker">{e(meta['assunto'])} · Etapa {e(meta['etapa'])} de {e(meta['total'])}</div><h1>{e(meta['titulo'])}</h1><div class="sub">{e(meta['materia'])}</div></div>'''
     corpo_html = ''.join(
         f'<section class="sec"><h2><span class="n">{k+1}.</span>{e(s["t"])}</h2>{"".join(s["html"])}</section>'
         for k, s in enumerate(secoes))
