@@ -25,6 +25,9 @@ O texto tem que soar como um professor de concurso de Brasília explicando a mat
 
 ## Estrutura
 
+- Formato de apostila simples: título no topo da primeira página, texto corrido, sem capa decorada, ícones, linha do tempo, flashcards ou mapa mental.
+- Extensão de 6 a 10 páginas por etapa. Explicar o que cai na prova, sem esgotar o assunto.
 - Títulos de seção descritivos e simples ("Prazo do estágio", "Avaliação de desempenho").
-- Parágrafos de tamanhos variados; um assunto por parágrafo.
-- Os quadros (Documento, Na sala de aula, Pegadinha, Macete, Checkpoint) continuam, mas sem exagero: cada um precisa ensinar algo que o texto ainda não disse.
+- Parágrafos de tamanhos variados; um assunto por parágrafo. Tabela só quando ajudar de verdade (no máximo uma ou duas por aula).
+- Quadros só para texto de lei (:::doc) e, raramente, um aviso (:::atencao).
+- No fim: "Para revisar" (lista curta), "Exercícios" (12 a 15 itens) e gabarito na última página.

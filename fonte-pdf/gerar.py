@@ -15,9 +15,8 @@ FORMATO DO .aula
   # Título da seção | subtítulo        -> nova seção numerada
   ## Subtítulo                          -> subtítulo dentro da seção
   Parágrafos, **negrito**, *itálico*, listas com '- ' ou '1. ', tabelas com '|'.
-  Blocos:  :::doc Título  /  :::sala Título  /  :::pegadinha Título  /  :::macete Título
-           :::atencao Título  /  :::resumo Título  /  :::exemplo Título   ...  :::
-  Checkpoint:  :::cp ce   (certo ou errado)   ou   :::cp me   (múltipla escolha)
+  Blocos:  :::doc Título (texto de lei)  /  :::atencao  /  :::exemplo  /  :::sala   ...  :::
+  Exercício:   :::cp ce   (certo ou errado)   ou   :::cp me   (múltipla escolha)
                enunciado; alternativas 'a) ...'; última linha '= C | explicação'  ... :::
 """
 import html, os, re, subprocess, sys, tempfile
@@ -80,41 +79,7 @@ def corpo(linhas):
         out.append('<p>' + inline(' '.join(par)) + '</p>')
     return '\n'.join(out)
 
-CAIXAS = {
-    'doc': ('§', 'Documento'), 'sala': ('✎', 'Na sala de aula'), 'pegadinha': ('!', 'Pegadinha da banca'),
-    'macete': ('★', 'Macete'), 'atencao': ('i', 'Atenção'), 'resumo': ('≡', 'Resumo'), 'exemplo': ('→', 'Exemplo'),
-    'pense': ('?', 'Pare e pense'), 'juris': ('⚖', 'Jurisprudência'), 'compara': ('⇄', 'Compare'), 'erro': ('✕', 'Erro comum'),
-}
-
-def bloco_especial(tipo, tit, dentro):
-    """Blocos visuais: linha do tempo, flashcards e mapa mental."""
-    if tipo == 'linha':
-        pts = [[c.strip() for c in l.split('|')] for l in dentro if l.strip()]
-        h = '<div class="tl">' + ('<div class="tl-t">' + inline(tit) + '</div>' if tit else '') + '<div class="tl-bar">'
-        for k, pt in enumerate(pts):
-            pos, rot = pt[0], pt[1]
-            det = pt[2] if len(pt) > 2 else ''
-            lado = 'cima' if k % 2 == 0 else 'baixo'
-            h += f'<div class="tl-p"><i></i><span><b>{inline(rot)}</b>{inline(det)}</span></div>'
-        return h + '</div></div>'
-    if tipo == 'cards':
-        pares = [l.split('||') for l in dentro if '||' in l]
-        h = '<div class="fc-t">' + inline(tit or 'Flashcards') + '<small>Cubra a coluna da direita e tente responder. Depois confira.</small></div><div class="fc">'
-        for k, (q, r) in enumerate(pares):
-            h += f'<div class="fc-q"><span>{k+1:02d}</span>{inline(q.strip())}</div><div class="fc-r">{inline(r.strip())}</div>'
-        return h + '</div>'
-    if tipo == 'mapa':
-        ramos, atual_r = [], None
-        for l in dentro:
-            if l.startswith('## '):
-                atual_r = [l[3:].strip(), []]; ramos.append(atual_r)
-            elif l.strip().startswith('- ') and atual_r:
-                atual_r[1].append(l.strip()[2:])
-        h = '<div class="mapa"><div class="mapa-c">' + inline(tit) + '</div><div class="mapa-g">'
-        for nome, itens in ramos:
-            h += '<div class="mapa-r"><b>' + inline(nome) + '</b><ul>' + ''.join('<li>' + inline(x) + '</li>' for x in itens) + '</ul></div>'
-        return h + '</div></div>'
-    return None
+CAIXAS = {'doc': '', 'atencao': 'Atenção', 'exemplo': 'Exemplo', 'sala': 'Na escola'}
 
 def ler(caminho):
     txt = open(caminho, encoding='utf-8').read()
@@ -154,20 +119,16 @@ def montar(meta, texto):
                 alts = [x for x in dentro if re.match(r'[a-e]\) ', x)]
                 n = len(cps) + 1
                 cps.append((n, letra.strip(), porque.strip()))
-                h = '<div class="cp"><div class="cp-h"><span>✓ Checkpoint %d</span><em>%s</em></div><div class="cp-b">%s' % (
-                    n, 'Certo ou errado' if fmt == 'ce' else 'Múltipla escolha', corpo(enun))
-                if fmt == 'ce':
-                    h += '<div class="opts"><span class="box"></span> Certo <span class="box"></span> Errado</div>'
-                else:
-                    h += '<ol class="alts">' + ''.join('<li><b>%s)</b> %s</li>' % (a[0].upper(), inline(a[3:])) for a in alts) + '</ol>'
+                enun_html = corpo(enun)
+                enun_html = enun_html.replace('<p>', '<p><span class="cp-n">%d.</span>' % n, 1)
+                h = '<div class="cp"><div class="cp-b">' + enun_html
+                if fmt != 'ce':
+                    h += '<ol class="alts">' + ''.join('<li>%s) %s</li>' % (a[0], inline(a[3:])) for a in alts) + '</ol>'
                 atual['html'].append(h + '</div></div>')
-            elif bloco_especial(tipo, tit, dentro) is not None:
-                atual['html'].append(bloco_especial(tipo, tit, dentro))
             else:
-                ic, nome = CAIXAS[tipo]
-                cab = nome + (' · ' + tit if tit else '')
-                atual['html'].append('<div class="box-%s caixa"><div class="cx-h"><span class="ic">%s</span>%s</div>%s</div>' % (
-                    tipo, ic, inline(cab), corpo(dentro)))
+                cab = tit or CAIXAS[tipo]
+                atual['html'].append('<div class="box-%s caixa">%s%s</div>' % (
+                    tipo, '<div class="cx-h">%s</div>' % inline(cab) if cab else '', corpo(dentro)))
             continue
         buf.append(l); i += 1
     fecha_buf()
@@ -178,49 +139,20 @@ CSS = open(os.path.join(AQUI, 'aula.css'), encoding='utf-8').read()
 def html_aula(meta, secoes, cps):
     e = html.escape
     materia_curta = meta.get('materia_curta', meta['materia'])
-    cabeca = '%s · %s · ETAPA %s' % (materia_curta.upper(), meta['assunto'].upper(), meta['etapa'])
-    objetivos = [o.strip() for o in meta.get('objetivos', '').split(';') if o.strip()]
-    capa = f'''
-<section class="capa">
-  <div class="faixa"></div>
-  <div class="capa-top"><div class="logo">{LOGO}<span class="sep"></span><span><b>TAOS</b><i>EDUCAÇÃO</i></span></div>
-    <div class="capa-cargo">{e(meta['cargo']).upper()}<b>{e(meta['curso']).upper()}</b></div></div>
-  <div class="pilares"><i></i><i></i><i></i><b></b></div>
-  <div class="capa-meio">
-    <div class="capa-kicker">{e(meta['materia']).upper()} · ETAPA {e(meta['etapa'])} DE {e(meta['total'])}</div>
-    <h1>{e(meta['titulo'])}</h1>
-    <p class="capa-sub">{e(meta['assunto'])}</p>
-    <div class="capa-cards">
-      <div class="cc"><div class="cc-t">● Nesta etapa</div><ul>{''.join('<li>' + inline(o) + '</li>' for o in objetivos)}</ul></div>
-      <div class="cc ficha"><div class="cc-t">● Ficha técnica</div>
-        <div class="fl"><span>Assunto</span><b>{e(meta['assunto'])}</b></div>
-        <div class="fl"><span>Etapa</span><b>{e(meta['etapa'])} de {e(meta['total'])}</b></div>
-        <div class="fl"><span>Tempo de estudo</span><b>≈ {e(meta['tempo'])} min</b></div>
-        <div class="fl"><span>Checkpoints</span><b>{len(cps)} {'item' if len(cps) == 1 else 'itens'}</b></div></div>
-    </div>
-  </div>
-  <div class="legenda"><span><i class="d doc"></i>Documento</span><span><i class="d sala"></i>Na sala de aula</span><span><i class="d peg"></i>Pegadinha da banca</span><span><i class="d mac"></i>Macete</span><span><i class="d cpk"></i>Checkpoint</span></div>
-  <div class="capa-pe"><b>ESTUDE · EVOLUA · CONQUISTE</b><span>Material de estudo TAOS Educação · uso individual do aluno</span></div>
-</section>'''
-    sumario = '<section class="pag"><h2 class="tit-pag">Plano de estudo</h2><div class="kick">Sumário da etapa</div><div class="sum">' + ''.join(
-        f'<div class="sum-l"><span class="n">{k+1:02d}</span><span><b>{e(s["t"])}</b><small>{e(s["s"])}</small></span></div>' for k, s in enumerate(secoes)
-    ) + f'''<div class="sum-l"><span class="n">✓</span><span><b>Gabarito comentado</b><small>Os {len(cps)} checkpoints desta etapa</small></span></div></div>
-<div class="caixa box-atencao"><div class="cx-h"><span class="ic">i</span>Como estudar esta etapa</div>
-<p>Este material corresponde à etapa {e(meta['etapa'])} do assunto {e(meta['assunto'])} no seu plano de estudos. Leia com lápis na mão e faça as próprias anotações nas margens. Os quadros em cor de areia trazem o texto da lei; os verdes mostram a regra aplicada no dia a dia da escola; os vermelhos apontam onde a banca costuma confundir o candidato.</p><p>Quando chegar a um checkpoint, responda antes de continuar a leitura. O gabarito comentado está no fim. Depois de terminar, marque a etapa como concluída na plataforma TAOS para que as revisões de 1, 7, 15 e 30 dias entrem no seu plano.</p></div></section>'''
+    cabeca = '%s · %s · Etapa %s' % (materia_curta, meta['assunto'], meta['etapa'])
+    topo = f'''<div class="topo"><div class="topo-l"><span>TAOS Educação · {e(meta['cargo'])}</span><span>Etapa {e(meta['etapa'])} de {e(meta['total'])}</span></div>
+<h1>{e(meta['titulo'])}</h1><div class="sub">{e(meta['materia'])} · {e(meta['assunto'])}</div></div>'''
     corpo_html = ''.join(
-        f'<section class="sec"><div class="sec-h"><span class="sec-n">{k+1:02d}</span><div><h2>{e(s["t"])}</h2><div class="kick">{e(s["s"])}</div></div></div>{"".join(s["html"])}</section>'
+        f'<section class="sec"><h2><span class="n">{k+1}.</span>{e(s["t"])}</h2>{"".join(s["html"])}</section>'
         for k, s in enumerate(secoes))
-    gab = ('<section class="sec gab"><div class="sec-h"><span class="sec-n">✓</span><div><h2>Gabarito comentado</h2><div class="kick">Checkpoints desta etapa</div></div></div>'
-           '<div class="gab-grade">' + ''.join(f'<div><small>CP {n}</small><b>{e(l)}</b></div>' for n, l, _ in cps) + '</div>'
-           '<table class="gab-t"><thead><tr><th>CP</th><th>Por quê</th></tr></thead><tbody>' +
-           ''.join(f'<tr><td><b>{n}</b> · {e(l)}</td><td>{inline(p)}</td></tr>' for n, l, p in cps) + '</tbody></table></section>')
-    rodape = 'Material TAOS Educação · %s · uso individual do aluno' % meta.get('rodape', 'Professor SEEDF · Pedagogia')
+    gab = ('<section class="sec gab"><h2>Gabarito</h2><table class="gab-t"><tbody>' +
+           ''.join(f'<tr><td>{n}. {e(l)}</td><td>{inline(p)}</td></tr>' for n, l, p in cps) + '</tbody></table></section>') if cps else ''
+    rodape = 'Material de uso individual do aluno · %s' % meta.get('rodape', 'Professor SEEDF · Pedagogia')
     css = CSS.replace('__CABECA__', cabeca.replace('"', '\\"')).replace('__RODAPE__', rodape)
     return f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{e(meta['titulo'])} · TAOS Educação</title>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=block" rel="stylesheet">
-<style>{css}</style></head><body>{capa}{sumario}{corpo_html}{gab}</body></html>'''
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;600;700&display=block" rel="stylesheet">
+<style>{css}</style></head><body>{topo}{corpo_html}{gab}</body></html>'''
 
-LOGO = '<svg viewBox="0 0 90 90" fill="currentColor" aria-hidden="true"><rect width="90" height="14"/><rect x="24" y="22" width="10" height="68"/><rect x="40" y="22" width="10" height="68"/><rect x="56" y="22" width="10" height="68"/></svg>'
 
 def paginas(pdf):
     return len(re.findall(rb'/Type\s*/Page[^s]', open(pdf, 'rb').read()))
