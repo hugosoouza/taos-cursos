@@ -12,6 +12,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/css/style.css?v=22">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&display=block">
+<link rel="stylesheet" href="assets/css/capa.css?v=3">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230b2a5b'/%3E%3Cg fill='%23fff'%3E%3Crect x='20' y='22' width='60' height='9'/%3E%3Crect x='36' y='36' width='7' height='44'/%3E%3Crect x='46.5' y='36' width='7' height='44'/%3E%3Crect x='57' y='36' width='7' height='44'/%3E%3C/g%3E%3C/svg%3E">
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -53,6 +55,43 @@
 
 <main id="topo">
   <!-- HERO -->
+<section class="capa-arte" aria-label="Um novo jeito de estudar">
+    <div class="ca-stage" aria-hidden="true">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="ca-fecha1" x="-10%" y="-20%" width="120%" height="140%"><feMorphology operator="dilate" radius="22"/><feMorphology operator="erode" radius="22"/></filter>
+  <filter id="ca-fecha2" x="-10%" y="-20%" width="120%" height="140%"><feMorphology operator="dilate" radius="44"/><feMorphology operator="erode" radius="44"/></filter>
+</svg>
+    
+      <div id="ca-bg" class="ca-l"></div>
+      <div id="ca-shade" class="ca-l"></div>
+      <div id="ca-gblur" class="ca-l"><img src="assets/img/capa/ast_green_blur.png" alt=""></div>
+      <div id="ca-yellow" class="ca-l"><img src="assets/img/capa/ast_yellow.png" alt=""></div>
+      <div id="ca-blue" class="ca-l"><img src="assets/img/capa/ast_blue.png" alt=""></div>
+      <div id="ca-aprov" class="ca-l"><img src="assets/img/capa/aprovado_blur.png" alt=""></div>
+      <div id="ca-cafe" class="ca-l"><img src="assets/img/capa/cafe_blur.png" alt=""></div>
+      <div id="ca-people" class="ca-l"><img src="assets/img/capa/people.png" alt="">
+      </div>
+      <div id="ca-umdia" class="ca-l"><img src="assets/img/capa/16_um_dia_de_cada_vez.png" alt=""></div>
+      <div id="ca-logo" class="ca-l"><img src="assets/img/capa/03_logo_azul_contorno_branco.png" alt=""></div>
+      <div id="ca-headwrap" class="ca-l"><div id="ca-head">
+        <span id="ca-l1" class="ca-line"><span class="ca-w" id="ca-w1"><span class="ca-sb" aria-hidden="true">UM</span><span class="ca-sf">UM</span></span><span class="ca-w" id="ca-w2"><span class="ca-sb" aria-hidden="true">NOVO</span><span class="ca-sf">NOVO</span></span><span class="ca-w" id="ca-w3"><span class="ca-sb" aria-hidden="true">JEITO</span><span class="ca-sf">JEITO</span></span><span class="ca-w" id="ca-w4"><span class="ca-sb" aria-hidden="true">DE</span><span class="ca-sf">DE</span></span></span>
+        <span id="ca-l2" class="ca-line"><span class="ca-w" id="ca-w5"><span class="ca-sb" aria-hidden="true">ESTUDAR</span><span class="ca-sf">ESTUDAR</span></span></span>
+      </div></div>
+      <div id="ca-green" class="ca-l"><img src="assets/img/capa/ast_green.png" alt=""></div>
+      <div id="ca-sym" class="ca-l"><img src="assets/img/capa/05_simbolo_azul_claro.png" alt=""></div>
+      <div id="ca-modo" class="ca-l"><img src="assets/img/capa/12_modo_estudo_on.png" alt=""></div>
+    </div>
+    <h1 class="sr-only">Um novo jeito de estudar</h1>
+    <div class="ca-cta">
+      <p>Plano de estudos diário, questões no estilo da sua banca e acompanhamento até o dia da prova.</p>
+      <div class="btns">
+        <a class="btn btn-white" href="#areas">Ver cursos <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-outline" data-wa="geral" target="_blank" rel="noopener" href="#"><svg class="ico"><use href="#i-wa"/></svg>Falar no WhatsApp</a>
+      </div>
+    </div>
+    <span class="ca-scroll" aria-hidden="true"></span>
+  </section>
+
   <section class="hero">
     <div class="hero-bg" aria-hidden="true">
       <div class="glow g1"></div><div class="glow g2"></div>
@@ -61,10 +100,10 @@
     </div>
     <div class="wrap hero-in">
       <div class="hero-copy">
-        <h1 class="h-hero">
+        <h2 class="h-hero">
           <span class="h-a" data-split>Pare de estudar o edital inteiro <span class="escuro">no escuro.</span></span>
           <span class="h-b" data-split>Siga o <span class="plano">plano exato</span> para gabaritar o que a banca realmente cobra.</span>
-        </h1>
+        </h2>
         <p class="lead">Cronograma diário mastigado, metas de questões no estilo da sua banca e acompanhamento real até o dia da sua prova. Sem videoaulas intermináveis e sem perda de tempo.</p>
         <div class="hero-ctas">
           <a class="btn btn-white" href="#areas">Ver cursos <svg class="ico"><use href="#i-arrow"/></svg></a>
@@ -242,6 +281,12 @@
         <h2 class="h2">Perguntas <span class="hl">frequentes</span></h2>
         <p class="muted">Não achou sua resposta? A equipe responde no WhatsApp.</p>
         <a class="btn btn-wa" data-wa="geral" target="_blank" rel="noopener" href="#"><svg class="ico"><use href="#i-wa"/></svg>Tirar dúvida</a>
+        <div class="faq-card">
+          <svg class="faq-mark" fill="currentColor" aria-hidden="true"><use href="#taos-mark"/></svg>
+          <b>Fale com a equipe TAOS</b>
+          <p>Quem responde é a nossa equipe, não um robô. A conversa abre no WhatsApp com a mensagem pronta, é só enviar.</p>
+          <ul><li>Matrícula</li><li>Pagamento</li><li>Planos de estudos</li><li>Área do aluno</li></ul>
+        </div>
       </div>
       <div class="qa" data-reveal>
         <details open><summary>Como faço para me inscrever?</summary><div><p>Toque no botão do curso ou preencha a inscrição no topo. O WhatsApp abre com a mensagem pronta e a equipe combina a matrícula e o pagamento com você.</p></div></details>
@@ -294,5 +339,7 @@
 
 <script src="assets/js/config.js?v=10"></script>
 <script src="assets/js/main.js?v=16"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="assets/js/capa.js?v=3"></script>
 </body>
 </html>
