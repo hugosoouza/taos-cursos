@@ -15,9 +15,9 @@ Matérias comuns usam no cabeçalho `curso: Concurso SEEDF` e `cargo: Conhecimen
 
 ### Conhecimentos básicos
 - [x] LC 840 · Provimento e vacância: e1, e2, e3, ex, apostila
-- [ ] LC 840 · Direitos e vantagens: e1, e2, ex, apostila
-- [ ] LC 840 · Deveres e responsabilidades: e1, e2, ex, apostila
-- [ ] LC 840 · Regime disciplinar: e1, e2, ex, apostila
+- [x] LC 840 · Direitos e vantagens: e1, e2, ex, apostila
+- [x] LC 840 · Deveres e responsabilidades: e1, e2, ex, apostila
+- [x] LC 840 · Regime disciplinar: e1, e2, ex, apostila
 - [ ] LODF · Fundamentos e organização: e1, e2, e3, ex, apostila
 - [ ] LODF · Administração pública: e1, e2, ex, apostila
 - [ ] LODF · Educação: e1, e2, ex, apostila
