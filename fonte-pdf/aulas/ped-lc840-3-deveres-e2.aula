@@ -1,0 +1,269 @@
+---
+id: ped-lc840-3-deveres-e2
+curso: Concurso SEEDF
+cargo: Conhecimentos básicos
+rodape: Concurso SEEDF · Conhecimentos básicos
+materia: Regime Jurídico dos Servidores do DF (LC nº 840/2011)
+materia_curta: LC nº 840/2011
+assunto: Deveres e responsabilidades
+apostila: Deveres, condutas proibidas e responsabilidades do servidor
+etapa: 2
+total: 3
+titulo: Responsabilidades civil, penal e administrativa
+tempo: 80
+---
+# As três esferas de responsabilidade
+
+Quando um servidor age de forma irregular, a mesma conduta pode ter consequências em três campos diferentes. O art. 181 da LC nº 840 diz que ele responde penal, civil e administrativamente pelo exercício irregular das suas atribuições. Esta etapa mostra o que caracteriza cada esfera e, principalmente, como elas se comunicam, que é o ponto preferido das bancas.
+
+Pense num exemplo. Um servidor do almoxarifado de uma regional de ensino desvia notebooks destinados às escolas. Na esfera penal, ele pode ser processado por peculato. Na esfera civil, terá de ressarcir o prejuízo. Na esfera administrativa, responderá a processo disciplinar e pode ser demitido. São três processos, em lugares diferentes, sobre o mesmo fato.
+
+## Independência e cumulação
+
+As sanções civis, penais e administrativas podem cumular-se e são independentes entre si (art. 181, § 1º). Isso significa que a administração não precisa esperar o fim do processo penal para punir o servidor, e que a punição em uma esfera não impede a punição em outra. Não há bis in idem, porque cada esfera protege um bem diferente.
+
+A responsabilidade perante a administração também não exclui a competência do Tribunal de Contas do DF, prevista na Lei Orgânica (art. 181, § 3º). A responsabilidade perante o TCDF decorre de atos sujeitos ao controle externo (art. 184).
+
+:::cp ce
+As sanções civis, penais e administrativas aplicáveis ao servidor podem cumular-se, sendo independentes entre si.
+= C | Art. 181, § 1º.
+:::
+
+:::cp ce
+A administração somente pode aplicar sanção disciplinar ao servidor depois do trânsito em julgado da ação penal sobre o mesmo fato.
+= E | As instâncias são independentes (art. 181, § 1º). A administração pode punir antes ou independentemente do resultado penal, ressalvada a exceção do § 2º.
+:::
+
+# Quando a absolvição penal interfere
+
+A independência tem uma exceção importante. A responsabilidade administrativa é afastada no caso de absolvição penal que negue a existência do fato ou a sua autoria, com decisão transitada em julgado (art. 181, § 2º).
+
+A lógica é simples. Se o juiz criminal afirmou, com certeza, que o fato não existiu ou que não foi o servidor quem o praticou, não faz sentido a administração puni-lo pelo mesmo fato. Mas, se a absolvição foi por falta de provas, ou porque o fato não constitui crime, a administração continua livre para punir, porque a conduta pode ser infração disciplinar mesmo sem ser crime.
+
+| Resultado na esfera penal | Efeito na esfera administrativa |
+|---|---|
+| Absolvição por inexistência do fato | Afasta a responsabilidade administrativa |
+| Absolvição por negativa de autoria | Afasta a responsabilidade administrativa |
+| Absolvição por falta de provas | Não afasta |
+| Absolvição porque o fato não é crime | Não afasta |
+| Extinção da punibilidade (por exemplo, prescrição penal) | Não afasta |
+| Condenação | Não impede a punição administrativa |
+
+:::juris Súmula 18 do STF
+"Pela falta residual, não compreendida na absolvição pelo juízo criminal, é admissível a punição administrativa do servidor público." Falta residual é a parte da conduta que, mesmo sem configurar crime, continua sendo infração disciplinar.
+:::
+
+:::exemplo Absolvição por falta de provas
+Uma servidora foi acusada de desviar merenda escolar. No processo penal, foi absolvida por insuficiência de provas. No processo disciplinar, com outras provas, ficou demonstrado que ela retirou alimentos da escola sem autorização. A absolvição penal não impede a punição administrativa, porque não negou o fato nem a autoria.
+:::
+
+:::cp ce
+A absolvição penal por insuficiência de provas, transitada em julgado, afasta a responsabilidade administrativa do servidor pelo mesmo fato.
+= E | Só a absolvição que nega a existência do fato ou a autoria afasta a responsabilidade administrativa (art. 181, § 2º).
+:::
+
+:::cp ce
+A responsabilidade administrativa do servidor é afastada no caso de absolvição penal que negue a existência do fato ou sua autoria, com decisão transitada em julgado.
+= C | Art. 181, § 2º.
+:::
+
+# Responsabilidade penal
+
+A responsabilidade penal abrange crimes e contravenções imputados ao servidor nessa qualidade (art. 182). Para o direito penal, funcionário público é quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública (Código Penal, art. 327). O conceito é amplo: alcança o servidor efetivo, o comissionado, o contratado temporário e até o mesário de eleição.
+
+Os crimes funcionais mais cobrados em prova são estes:
+
+| Crime | Conduta central | Código Penal |
+|---|---|---|
+| Peculato | Apropriar-se de dinheiro ou bem público de que tem a posse em razão do cargo, ou desviá-lo | Art. 312 |
+| Concussão | Exigir vantagem indevida em razão da função | Art. 316 |
+| Corrupção passiva | Solicitar ou receber vantagem indevida, ou aceitar promessa dela, em razão da função | Art. 317 |
+| Prevaricação | Retardar ou deixar de praticar ato de ofício, ou praticá-lo contra a lei, para satisfazer interesse ou sentimento pessoal | Art. 319 |
+| Condescendência criminosa | Deixar, por indulgência, de responsabilizar subordinado que cometeu infração, ou de levar o fato a quem tenha competência | Art. 320 |
+| Advocacia administrativa | Patrocinar interesse privado perante a administração, valendo-se da condição de funcionário | Art. 321 |
+
+Na LC nº 840, praticar dolosamente ato definido em lei como crime contra a administração pública é infração grave do grupo II (art. 194, I, a).
+
+:::macete Exigir ou pedir
+Concussão: o servidor exige. Corrupção passiva: o servidor solicita, recebe ou aceita promessa. O verbo decide o crime.
+:::
+
+## Improbidade administrativa
+
+A improbidade não é crime, mas também não é só infração disciplinar. É uma responsabilidade de natureza civil, apurada em ação judicial própria e regulada pela Lei nº 8.429/1992, com as mudanças da Lei nº 14.230/2021. A lei atual exige dolo para configurar improbidade e divide os atos em três grupos: os que importam enriquecimento ilícito, os que causam prejuízo ao erário e os que atentam contra os princípios da administração.
+
+As consequências estão na Constituição (art. 37, § 4º): suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, sem prejuízo da ação penal cabível. Na LC nº 840, praticar dolosamente ato definido como improbidade é infração grave do grupo II.
+
+:::cp ce
+Para efeitos penais, considera-se funcionário público quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública.
+= C | Código Penal, art. 327.
+:::
+
+:::cp ce
+O servidor que exige vantagem indevida em razão da função pratica corrupção passiva, e o que a solicita pratica concussão.
+= E | É o contrário: exigir caracteriza concussão (CP, art. 316); solicitar, receber ou aceitar promessa caracteriza corrupção passiva (CP, art. 317).
+:::
+
+# Responsabilidade civil
+
+A responsabilidade civil decorre de ato omissivo ou comissivo, doloso ou culposo, que cause prejuízo ao erário ou a terceiro (art. 183). Ela tem natureza patrimonial: o objetivo é reparar o dano.
+
+## Dano ao erário
+
+Quando o servidor causa dano ao próprio Distrito Federal, o ressarcimento pode ser feito por desconto em folha, na forma do art. 119, que você estudou em Direitos e vantagens. Mas, se o dano foi causado dolosamente, o desconto em folha só pode ser usado na falta de outros bens que garantam a execução pela via judicial (art. 183, § 1º).
+
+## Dano a terceiro
+
+Quando o dano atinge um particular, quem responde perante a vítima é o Estado. A Constituição adota a responsabilidade objetiva: as pessoas jurídicas de direito público respondem pelos danos que os seus agentes causarem a terceiros, independentemente de culpa, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa (CF, art. 37, § 6º). A LC nº 840 repete essa lógica: o servidor responde perante a Fazenda Pública em ação regressiva (art. 183, § 2º).
+
+:::juris Tema 940 do STF
+O STF decidiu que a vítima deve propor a ação contra o Estado, e não diretamente contra o servidor que causou o dano. O servidor é parte ilegítima nessa ação, mas responde depois, em regresso, se tiver agido com dolo ou culpa. É a chamada teoria da dupla garantia: protege a vítima, que tem um devedor solvente, e protege o servidor, que só responde perante o próprio Estado.
+:::
+
+## Sucessores
+
+A obrigação de reparar o dano se estende aos sucessores do servidor e contra eles pode ser executada, na forma da lei civil (art. 183, § 3º). Pela lei civil, os herdeiros respondem até o limite da herança recebida.
+
+:::sala Acidente com o carro oficial
+Um servidor da regional dirige o carro oficial em alta velocidade e bate no carro de uma mãe de aluno. A mãe processa o Distrito Federal, que responde objetivamente e paga a indenização. Depois, o DF move ação regressiva contra o servidor, que terá de ressarcir o valor se ficar provada a sua culpa, no caso a imprudência.
+:::
+
+:::cp ce
+Tratando-se de dano causado a terceiros, o servidor responde perante a Fazenda Pública em ação regressiva.
+= C | Art. 183, § 2º, em harmonia com o art. 37, § 6º, da CF.
+:::
+
+:::cp ce
+A obrigação de reparar o dano causado pelo servidor extingue-se com a sua morte, não alcançando os sucessores.
+= E | A obrigação estende-se aos sucessores e contra eles tem de ser executada, na forma da lei civil (art. 183, § 3º).
+:::
+
+# Responsabilidade administrativa
+
+A responsabilidade administrativa resulta de infração disciplinar cometida pelo servidor no exercício das atribuições, em razão delas ou com elas incompatível (art. 186). Ela é apurada em sindicância ou processo disciplinar, com contraditório e ampla defesa.
+
+## Ela continua depois que o servidor sai
+
+Observado o prazo de prescrição, a responsabilidade administrativa pelos atos praticados no cargo permanece (art. 186, § 1º):
+
+- depois da exoneração;
+- depois da aposentadoria;
+- depois da vacância por posse em outro cargo inacumulável;
+- durante licenças, afastamentos e ausências.
+
+É por isso que a lei manda converter em demissão a exoneração já ocorrida (art. 202, § 2º) e prevê a cassação de aposentadoria para infração cometida na atividade (art. 203).
+
+## Sanção e ressarcimento caminham juntos
+
+A aplicação da sanção disciplinar não impede a ação civil ou penal, o ressarcimento dos prejuízos causados e a devolução do bem ou valor desviado, nas condições em que se encontrava, com indenização proporcional à depreciação (art. 186, § 2º).
+
+## Quando o Judiciário já decidiu
+
+Se a perda do cargo ou a cassação de aposentadoria foi determinada por decisão judicial transitada em julgado, não é preciso instaurar processo disciplinar. Basta que a autoridade competente para nomear declare a perda do cargo (art. 185).
+
+## Dolo, culpa e exclusões
+
+A infração disciplinar exige dolo ou culpa (art. 187). Não há responsabilidade administrativa objetiva.
+
+Não é punido o servidor que, ao tempo da infração, era inteiramente incapaz de entender o caráter ilícito do fato por insanidade mental comprovada por junta médica, ou por embriaguez completa decorrente de caso fortuito ou força maior (art. 209). A embriaguez voluntária ou culposa não exclui a punição.
+
+A lei ainda isenta de sanção o erro de procedimento que reúna, ao mesmo tempo, cinco características (art. 210): ausência de dolo, eventualidade do erro, ofensa ínfima aos bens jurídicos, prejuízo moral irrelevante e reparação de eventual prejuízo material antes da instauração de sindicância ou processo disciplinar.
+
+:::pegadinha Requisitos cumulativos
+A isenção do erro de procedimento exige os cinco requisitos juntos. Se o servidor reparar o prejuízo só depois de instaurado o processo, a isenção não se aplica.
+:::
+
+:::cp ce
+A responsabilidade administrativa do servidor permanece, observado o prazo prescricional, em relação aos atos praticados no exercício do cargo, ainda que ele tenha sido exonerado ou se aposentado.
+= C | Art. 186, § 1º, I e II.
+:::
+
+:::cp ce
+A perda do cargo público determinada em decisão judicial transitada em julgado depende da instauração de processo disciplinar para produzir efeitos.
+= E | A decisão judicial transitada em julgado dispensa o processo disciplinar, e a perda do cargo é declarada pela autoridade competente para a nomeação (art. 185).
+:::
+
+:::cp ce
+A embriaguez voluntária, por álcool ou entorpecente, exclui a punibilidade do servidor que pratica infração disciplinar.
+= E | A punibilidade não se exclui pela embriaguez voluntária ou culposa (art. 209, parágrafo único). Só a embriaguez completa por caso fortuito ou força maior exclui a punição.
+:::
+
+# Para revisar
+
+- O servidor responde penal, civil e administrativamente; as sanções se cumulam e as esferas são independentes.
+- A absolvição penal que nega o fato ou a autoria, transitada em julgado, afasta a responsabilidade administrativa. Falta de provas não afasta.
+- Súmula 18 do STF: a falta residual pode ser punida administrativamente.
+- Penal: crimes e contravenções. Peculato, concussão (exigir), corrupção passiva (solicitar, receber, aceitar promessa), prevaricação.
+- Improbidade: Lei nº 8.429/1992, exige dolo; sanções do art. 37, § 4º, da CF.
+- Civil: dano ao erário ou a terceiro, por dolo ou culpa. Perante terceiros, o Estado responde objetivamente e o servidor responde em regresso (Tema 940 do STF). A obrigação passa aos sucessores.
+- Administrativa: continua depois de exoneração, aposentadoria e vacância. Decisão judicial que determina a perda do cargo dispensa processo disciplinar.
+- Infração exige dolo ou culpa. Embriaguez voluntária não exclui a punição. Erro de procedimento isento: cinco requisitos cumulativos.
+
+# Exercícios
+
+Julgue os itens e resolva as questões sem consultar o texto. O gabarito comentado está no fim.
+
+:::cp ce
+A responsabilidade administrativa perante a administração pública exclui a competência do Tribunal de Contas do Distrito Federal sobre o mesmo fato.
+= E | O art. 181, § 3º, afirma que a responsabilidade administrativa não exclui a competência do Tribunal de Contas.
+:::
+
+:::cp ce
+A responsabilidade penal do servidor abrange crimes e contravenções que lhe sejam imputados nessa qualidade.
+= C | Art. 182.
+:::
+
+:::cp ce
+A responsabilidade civil do servidor decorre apenas de atos dolosos que causem prejuízo ao erário.
+= E | Decorre de ato omissivo ou comissivo, doloso ou culposo, que resulte em prejuízo ao erário ou a terceiro (art. 183).
+:::
+
+:::cp ce
+A indenização de prejuízo dolosamente causado ao erário somente pode ser liquidada por desconto em folha na falta de outros bens que assegurem a execução do débito pela via judicial.
+= C | Art. 183, § 1º.
+:::
+
+:::cp ce
+A responsabilidade administrativa do servidor fica suspensa durante as licenças e os afastamentos previstos em lei.
+= E | Ela permanece durante as licenças, afastamentos e demais ausências (art. 186, § 1º, IV).
+:::
+
+:::cp ce
+A aplicação de sanção disciplinar não prejudica o ressarcimento ao erário dos valores correspondentes aos danos causados à administração.
+= C | Art. 186, § 2º, II.
+:::
+
+:::cp ce
+Fica isento de sanção o servidor cuja conduta, classificada como erro de procedimento, seja caracterizada, entre outros requisitos, pela ausência de dolo e pela eventualidade do erro, desde que repare o prejuízo material antes da instauração de sindicância ou processo disciplinar.
+= C | Art. 210.
+:::
+
+:::cp me
+Mário, servidor do DF, foi processado criminalmente e disciplinarmente pelo mesmo fato. No processo penal, foi absolvido, com trânsito em julgado, porque ficou provado que ele não foi o autor do fato. Nesse caso,
+a) a absolvição não produz efeito algum na esfera administrativa, pela independência das instâncias.
+b) a responsabilidade administrativa de Mário fica afastada.
+c) a administração pode puni-lo, desde que com advertência.
+d) a absolvição só produziria efeito se fosse por falta de provas.
+e) Mário só poderia ser punido se houvesse falta residual relacionada a outro fato.
+= B | A absolvição penal que nega a autoria, com trânsito em julgado, afasta a responsabilidade administrativa (art. 181, § 2º).
+:::
+
+:::cp me
+Um servidor da SEEDF, ao dirigir veículo oficial, causou dano a um particular. Segundo a Constituição e a LC nº 840/2011, assinale a alternativa correta.
+a) O particular deve processar diretamente o servidor, que responde objetivamente.
+b) O Distrito Federal responde objetivamente perante o particular e pode cobrar o valor do servidor em ação regressiva, se houver dolo ou culpa.
+c) O servidor responde perante o particular apenas se houver dolo.
+d) O Distrito Federal não responde por atos praticados por servidores.
+e) A obrigação do servidor se extingue se ele for exonerado.
+= B | CF, art. 37, § 6º, e LC nº 840, art. 183, § 2º. Pelo Tema 940 do STF, a ação é proposta contra o Estado, e não diretamente contra o servidor.
+:::
+
+:::cp me
+Sobre os crimes praticados por funcionário público contra a administração, assinale a alternativa correta.
+a) Peculato é exigir vantagem indevida em razão da função.
+b) Concussão é apropriar-se de bem público de que tem a posse em razão do cargo.
+c) Corrupção passiva inclui solicitar ou receber vantagem indevida, ou aceitar promessa dela, em razão da função.
+d) Prevaricação é patrocinar interesse privado perante a administração.
+e) Advocacia administrativa é deixar de responsabilizar subordinado por indulgência.
+= C | Código Penal, art. 317. As alternativas A e B trocam peculato e concussão; a D descreve advocacia administrativa; a E, condescendência criminosa.
+:::
