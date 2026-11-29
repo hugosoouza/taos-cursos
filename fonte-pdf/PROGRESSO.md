@@ -27,7 +27,7 @@ Matérias comuns usam no cabeçalho `curso: Concurso SEEDF` e `cargo: Conhecimen
 - [x] Português · Sintaxe: e1, e2, e3, ex, apostila
 - [x] Português · Concordância, regência e crase: e1, e2, e3, ex, apostila
 - [x] Português · Coesão e reescrita: e1, e2, e3, ex, apostila
-- [ ] Realidade do DF · História: e1, e2, e3, ex, apostila
+- [x] Realidade do DF · História: e1, e2, e3, ex, apostila
 - [ ] Realidade do DF · Geografia: e1, e2, e3, ex, apostila
 - [ ] Realidade do DF · Sociedade, economia e cultura: e1, e2, e3, ex, apostila
 - [x] Realidade do DF · Política e RIDE: e1, e2, ex, apostila
