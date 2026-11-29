@@ -74,3 +74,13 @@ td { border-bottom: .25mm solid var(--line); padding: 1.8mm 2mm; vertical-align:
 .box-juris { background: #fff; border: .3mm solid var(--line); border-left: .8mm solid #c9b598; }
 .box-macete { background: #fff; border: .3mm dashed var(--acc); border-left: .8mm solid var(--acc); }
 .box-macete .cx-h { color: var(--acc-d); }
+
+/* apostila completa: sumário, abertura de cada etapa e gabarito por etapa */
+.sumario { border: .3mm solid var(--line); border-radius: 2mm; padding: 5mm 6mm; margin: 0 0 6mm; font-family: Outfit, sans-serif; }
+.sumario > b { display: block; font-size: 10pt; font-weight: 700; color: var(--acc-d); }
+.sumario ol { margin: 2mm 0 2.5mm; padding-left: 5mm; font-size: 10.5pt; font-weight: 500; }
+.sumario p { margin: 0; font-size: 9.5pt; color: var(--mut); }
+.cap { break-before: page; background: var(--sand); border-left: 2mm solid var(--acc); padding: 6mm 8mm; margin: 0 0 7mm; }
+.cap h1 { font-size: 20pt; font-weight: 800; line-height: 1.15; margin: 1.5mm 0 0; }
+.cap + .sec { margin-top: 0; }
+.gab-g td { font: 700 9.6pt Outfit, sans-serif; color: var(--ink); background: var(--sand); padding: 2.2mm 2mm; }

@@ -91,8 +91,9 @@ def ler(caminho):
             k, v = l.split(':', 1); meta[k.strip()] = v.strip()
     return meta, m.group(2)
 
-def montar(meta, texto):
-    secoes, atual, cps = [], None, []
+def montar(meta, texto, cps=None, grupo=None):
+    secoes, atual = [], None
+    cps = [] if cps is None else cps
     linhas, i = texto.splitlines(), 0
     buf = []
     def fecha_buf():
@@ -119,7 +120,7 @@ def montar(meta, texto):
                 enun = [x for x in dentro if not x.startswith('= ') and not re.match(r'[a-e]\) ', x)]
                 alts = [x for x in dentro if re.match(r'[a-e]\) ', x)]
                 n = len(cps) + 1
-                cps.append((n, letra.strip(), porque.strip()))
+                cps.append((n, letra.strip(), porque.strip(), grupo))
                 enun_html = corpo(enun)
                 final = re.search(r'xerc|treino|simulado', atual['t'], re.I)
                 if final:
@@ -142,25 +143,90 @@ def montar(meta, texto):
 
 CSS = open(os.path.join(AQUI, 'aula.css'), encoding='utf-8').read()
 
+def html_gabarito(cps):
+    if not cps:
+        return ''
+    linhas, grupo = [], object()
+    for n, l, p, g in cps:
+        if g is not None and g != grupo:
+            linhas.append(f'<tr class="gab-g"><td colspan="2">{html.escape(g)}</td></tr>')
+        grupo = g
+        linhas.append(f'<tr><td>{n}. {html.escape(l)}</td><td>{inline(p)}</td></tr>')
+    return '<section class="sec gab"><h2>Gabarito comentado</h2><table class="gab-t"><tbody>' + ''.join(linhas) + '</tbody></table></section>'
+
+def html_secoes(secoes):
+    e = html.escape
+    out, k = [], 0
+    for s in secoes:
+        if s.get('cap'):
+            k = 0
+            out.append(f'<section class="cap"><div class="kicker">{e(s["kicker"])}</div><h1>{e(s["t"])}</h1></section>')
+            continue
+        k += 1
+        out.append(f'<section class="sec"><h2><span class="n">{k}.</span>{e(s["t"])}</h2>{"".join(s["html"])}</section>')
+    return ''.join(out)
+
+def pagina(meta, titulo_doc, cabeca, topo, corpo_html, gab):
+    e = html.escape
+    rodape = 'Material de uso individual do aluno · %s' % meta.get('rodape', 'Professor SEEDF · Pedagogia')
+    css = CSS.replace('__CABECA__', cabeca.replace('"', '\\"')).replace('__RODAPE__', rodape)
+    return f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{e(titulo_doc)} · TAOS Educação</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;600;700&display=block" rel="stylesheet">
+<style>{css}</style></head><body>{topo}{corpo_html}{gab}</body></html>'''
+
+def marca(meta):
+    e = html.escape
+    return f'''<div class="marca"><span class="logo">{LOGO}<span class="logo-t"><b>TAOS</b><i>EDUCAÇÃO</i></span></span><span class="marca-d">{e(meta['cargo'])}<b>{e(meta['curso'])}</b></span></div>'''
+
 def html_aula(meta, secoes, cps):
     e = html.escape
     materia_curta = meta.get('materia_curta', meta['materia'])
     cabeca = '%s · %s · Etapa %s' % (materia_curta, meta['assunto'], meta['etapa'])
-    topo = f'''<div class="marca"><span class="logo">{LOGO}<span class="logo-t"><b>TAOS</b><i>EDUCAÇÃO</i></span></span><span class="marca-d">{e(meta['cargo'])}<b>{e(meta['curso'])}</b></span></div>
+    topo = marca(meta) + f'''
 <div class="topo"><div class="kicker">{e(meta['assunto'])} · Etapa {e(meta['etapa'])} de {e(meta['total'])}</div><h1>{e(meta['titulo'])}</h1><div class="sub">{e(meta['materia'])}</div></div>'''
-    corpo_html = ''.join(
-        f'<section class="sec"><h2><span class="n">{k+1}.</span>{e(s["t"])}</h2>{"".join(s["html"])}</section>'
-        for k, s in enumerate(secoes))
-    gab = ('<section class="sec gab"><h2>Gabarito</h2><table class="gab-t"><tbody>' +
-           ''.join(f'<tr><td>{n}. {e(l)}</td><td>{inline(p)}</td></tr>' for n, l, p in cps) + '</tbody></table></section>') if cps else ''
-    rodape = 'Material de uso individual do aluno · %s' % meta.get('rodape', 'Professor SEEDF · Pedagogia')
-    css = CSS.replace('__CABECA__', cabeca.replace('"', '\\"')).replace('__RODAPE__', rodape)
-    return f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{e(meta['titulo'])} · TAOS Educação</title>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;600;700&display=block" rel="stylesheet">
-<style>{css}</style></head><body>{topo}{corpo_html}{gab}</body></html>'''
+    gab = html_gabarito(cps)
+    return pagina(meta, meta['titulo'], cabeca, topo, html_secoes(secoes), gab)
 
 
 LOGO = '<svg viewBox="0 0 90 90" fill="currentColor" aria-hidden="true"><rect width="90" height="14"/><rect x="24" y="22" width="10" height="68"/><rect x="40" y="22" width="10" height="68"/><rect x="56" y="22" width="10" height="68"/></svg>'
+
+def etapa_de(nome):
+    m = re.search(r'-e(\d+)$', nome)
+    return int(m.group(1)) if m else 999
+
+def html_apostila(prefixo):
+    pasta = os.path.join(AQUI, 'aulas')
+    nomes = sorted([f[:-5] for f in os.listdir(pasta) if f.endswith('.aula') and re.fullmatch(re.escape(prefixo) + r'-(e\d+|ex)', f[:-5])], key=etapa_de)
+    if not nomes:
+        raise SystemExit('nenhuma aula para ' + prefixo)
+    e = html.escape
+    cps, secoes, lista, meta0 = [], [], [], None
+    for nome in nomes:
+        meta, texto = ler(os.path.join(pasta, nome + '.aula'))
+        meta0 = meta0 or meta
+        rotulo = 'Etapa %s · %s' % (meta['etapa'], meta['titulo'])
+        lista.append(rotulo)
+        secoes.append({'cap': True, 'kicker': 'Etapa %s de %s' % (meta['etapa'], meta['total']), 't': meta['titulo']})
+        s2, _ = montar(meta, texto, cps, rotulo)
+        secoes.extend(s2)
+    meta = dict(meta0)
+    titulo = meta.get('apostila', meta['assunto'])
+    cabeca = '%s · %s · Apostila completa' % (meta.get('materia_curta', meta['materia']), meta['assunto'])
+    topo = marca(meta) + f'''
+<div class="topo"><div class="kicker">Apostila completa · {len(nomes)} etapas</div><h1>{e(titulo)}</h1><div class="sub">{e(meta['materia'])}</div></div>
+<div class="sumario"><b>O que tem nesta apostila</b><ol>{''.join('<li>' + e(x) + '</li>' for x in lista)}</ol><p>São {len(cps)} questões ao longo do material. O gabarito comentado de todas está no fim.</p></div>'''
+    return meta, pagina(meta, titulo, cabeca, topo, html_secoes(secoes), html_gabarito(cps)), len(cps)
+
+def gerar_apostila(prefixo):
+    meta, doc, ncps = html_apostila(prefixo)
+    pasta = os.path.join(RAIZ, 'qg', 'cursos', PASTA_CURSO[prefixo.split('-')[0]])
+    destino = os.path.join(pasta, prefixo + '.pdf')
+    with tempfile.TemporaryDirectory() as tmp:
+        h = os.path.join(tmp, prefixo + '.html')
+        open(h, 'w', encoding='utf-8').write(doc)
+        subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--no-pdf-header-footer', '--virtual-time-budget=20000',
+                        '--print-to-pdf=' + destino, 'file://' + h], check=True, capture_output=True)
+    print('%-45s %2d páginas  %2d questões (apostila)' % (prefixo, paginas(destino), ncps))
 
 def paginas(pdf):
     return len(re.findall(rb'/Type\s*/Page[^s]', open(pdf, 'rb').read()))
@@ -181,6 +247,11 @@ def gerar(caminho):
 
 if __name__ == '__main__':
     pasta = os.path.join(AQUI, 'aulas')
-    alvos = sys.argv[1:] or [f[:-5] for f in sorted(os.listdir(pasta)) if f.endswith('.aula')]
+    args = sys.argv[1:]
+    if args and args[0] == '--apostila':
+        for p in args[1:]:
+            gerar_apostila(p)
+        raise SystemExit
+    alvos = args or [f[:-5] for f in sorted(os.listdir(pasta)) if f.endswith('.aula')]
     for a in alvos:
         gerar(os.path.join(pasta, a + '.aula'))
