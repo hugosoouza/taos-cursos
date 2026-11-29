@@ -30,9 +30,9 @@
     .fromTo('#ca-yellow', { scale: .4, rotation: 40, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 1.1 }, .15)
     .fromTo('#ca-blue', { scale: .4, rotation: -40, opacity: 0 }, { scale: 1, rotation: 0, opacity: 1, duration: 1.1 }, .4);
   ['#ca-w1', '#ca-w2', '#ca-w3', '#ca-w4'].forEach(function (id, i) {
-    tl.fromTo(id, { opacity: 0, filter: 'blur(10px)', y: 14 }, { opacity: 1, filter: 'blur(0px)', y: 0, duration: .35, ease: 'power4.out', clearProps: 'filter' }, .25 + i * .09);
+    tl.fromTo(id, { opacity: 0, filter: 'blur(10px)', y: 14 }, { opacity: 1, filter: 'blur(0px)', y: 0, duration: .35, ease: 'power4.out', clearProps: 'filter,transform,opacity' }, .25 + i * .09);
   });
-  tl.fromTo('#ca-w5', { opacity: 0, scale: 1.6, filter: 'blur(14px)', transformOrigin: '50% 55%' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: .5, clearProps: 'filter' }, .7)
+  tl.fromTo('#ca-w5', { opacity: 0, scale: 1.6, filter: 'blur(14px)', transformOrigin: '50% 55%' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: .5, clearProps: 'filter,transform,opacity' }, .7)
     .fromTo('#ca-bg', { scale: 1.03 }, { scale: 1.06, duration: .08, ease: 'power2.out', yoyo: true, repeat: 1 }, .72)
     .fromTo('#ca-green', { scale: 0, rotation: -120 }, { scale: 1, rotation: 0, duration: .8, ease: 'back.out(1.8)' }, .95);
   [['#ca-logo', -7, 1.1], ['#ca-sym', 9, 1.22], ['#ca-umdia', -6, 1.34], ['#ca-aprov', -6, 1.46], ['#ca-modo', -7, 1.6], ['#ca-cafe', 8, 1.72]].forEach(function (p) {

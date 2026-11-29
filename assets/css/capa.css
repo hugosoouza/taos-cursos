@@ -33,8 +33,8 @@
 #ca-l2 { font-size: 262px; letter-spacing: 2px; margin-top: -4px; }
 .ca-w { position: relative; display: inline-block; margin: 0 .06em; }
 .ca-w .ca-sb, .ca-w .ca-sf { display: block; }
-.ca-w .ca-sb { position: absolute; left: 0; top: 0; color: #05060a; -webkit-text-stroke: 24px #05060a; }
-#ca-l2 .ca-w .ca-sb { -webkit-text-stroke: 40px #05060a; }
+.ca-w .ca-sb { position: absolute; left: 0; top: 0; color: #05060a; -webkit-text-stroke: 38px #05060a; }
+#ca-l2 .ca-w .ca-sb { -webkit-text-stroke: 64px #05060a; }
 .ca-w .ca-sf { position: relative; }
 #ca-l1 .ca-sf { background: linear-gradient(90deg, #b6ffc9 0%, #86e3d9 45%, #8fb0ff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 #ca-l2 .ca-sf { color: #f7f2e6; }
@@ -67,8 +67,8 @@
   #ca-headwrap { left: 40px; top: 430px; width: 1000px; }
   #ca-l1 { font-size: 142px; }
   #ca-l2 { font-size: 292px; margin-top: -6px; }
-  #ca-l1 .ca-w .ca-sb { -webkit-text-stroke: 30px #05060a; }
-  #ca-l2 .ca-w .ca-sb { -webkit-text-stroke: 46px #05060a; }
+  #ca-l1 .ca-w .ca-sb { -webkit-text-stroke: 46px #05060a; }
+  #ca-l2 .ca-w .ca-sb { -webkit-text-stroke: 74px #05060a; }
   #ca-green { left: 30px; top: 430px; width: 180px; }
   #ca-sym { left: 905px; top: 620px; width: 135px; }
   #ca-modo { left: 640px; top: 1420px; width: 400px; }
@@ -94,3 +94,7 @@
 /* fecha só os vãos pequenos entre as letras do contorno preto */
 #ca-l1 .ca-w .ca-sb { filter: url(#ca-fecha1); }
 #ca-l2 .ca-w .ca-sb { filter: url(#ca-fecha2); }
+
+/* o preto de todas as palavras fica atrás de todas as letras */
+#ca-head .ca-sb { z-index: 1; }
+#ca-head .ca-sf { z-index: 2; }
