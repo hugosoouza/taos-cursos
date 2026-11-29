@@ -42,6 +42,7 @@ li::marker { color: var(--acc); }
 table { width: 100%; border-collapse: collapse; margin: 2mm 0 4.5mm; font: 400 9.6pt/1.4 Inter, sans-serif; text-align: left; break-inside: avoid; }
 th { font: 600 9pt Outfit; color: var(--acc-d); border-bottom: .5mm solid var(--acc); padding: 1.8mm 2mm; vertical-align: bottom; }
 td { border-bottom: .25mm solid var(--line); padding: 1.8mm 2mm; vertical-align: top; }
+td:first-child, th:first-child { hyphens: manual; }
 
 /* texto de lei e observações */
 .caixa { margin: 3mm 0 4.5mm; padding: 3.4mm 5mm; border-left: .8mm solid #c9b598; background: var(--sand); break-inside: avoid; }
