@@ -4,8 +4,16 @@
   if (!capa) return;
   var stage = capa.querySelector('.ca-stage');
   var celular = window.matchMedia('(max-width: 760px)');
+  // as camadas animadas só são baixadas no computador; o celular usa a imagem pronta
+  function carrega() {
+    if (celular.matches) return;
+    capa.querySelectorAll('.ca-stage img[data-src]').forEach(function (i) { i.src = i.getAttribute('data-src'); i.removeAttribute('data-src'); });
+  }
+  carrega();
+  celular.addEventListener && celular.addEventListener('change', carrega);
 
   function encaixa() {
+    if (celular.matches) { capa.style.height = ''; capa.style.paddingTop = ''; return; } // no celular é só a imagem
     var w = stage.offsetWidth, h = stage.offsetHeight, cw = capa.clientWidth;
     // a arte ocupa a largura toda; a altura acompanha a proporção (com um mínimo no computador)
     var s = celular.matches ? cw / w : Math.max(cw / w, 520 / h);
@@ -22,6 +30,8 @@
   window.addEventListener('resize', function () { if (window.innerWidth !== larg) { larg = window.innerWidth; encaixa(); } });
   celular.addEventListener && celular.addEventListener('change', encaixa);
 
+  // no celular não roda nenhuma animação em JavaScript: só uma entrada simples em CSS
+  if (celular.matches) { capa.classList.add('ca-in'); return; }
   if (!window.gsap || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var g = window.gsap, q = function (s) { return capa.querySelector(s); };
   var leve = celular.matches; // no celular: sem desfoque animado e com menos movimento contínuo

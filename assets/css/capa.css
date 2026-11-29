@@ -4,6 +4,7 @@
 .ca-stage { position: absolute; left: 50%; top: 50%; width: 2000px; height: 833px; transform-origin: 50% 50%; font-family: "League Gothic", sans-serif; }
 .ca-l { position: absolute; }
 .ca-l img { display: block; width: 100%; height: auto; }
+.ca-fixa { display: none; }
 
 #ca-bg { inset: -60px -80px; background: url(../img/capa/bg.jpg) center 35% / auto 1700px repeat-x; filter: blur(1.5px) saturate(1.1); }
 #ca-shade { inset: 0; background:
@@ -70,7 +71,7 @@
   #ca-l2 .ca-w .ca-sb { -webkit-text-stroke: 74px #05060a; }
   #ca-green { left: 6px; top: 215px; width: 150px; }
   #ca-sym { left: 935px; top: 470px; width: 118px; }
-  #ca-modo { left: 640px; top: 1000px; width: 380px; z-index: 4; }
+  #ca-modo { left: 660px; top: 1150px; width: 360px; z-index: 6; }
   .ca-cta { position: relative; left: auto; top: auto; width: auto; display: block; margin-top: -2px; padding: 6px 20px 30px; background: #050f22; }
   .ca-cta p { display: block; margin: 0 0 18px; font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.82); text-align: center; }
   .ca-cta .btns { display: grid; gap: 10px; }
@@ -97,3 +98,16 @@
 /* o preto de todas as palavras fica atrás de todas as letras */
 #ca-head .ca-sb { z-index: 1; }
 #ca-head .ca-sf { z-index: 2; }
+
+/* celular: a capa é uma imagem só, já pronta (leve, sem animação pesada) */
+@media (max-width: 760px) {
+  .ca-stage { display: none; }
+  .ca-fixa { display: block; position: absolute; left: 0; top: 0; width: 100%; }
+  .ca-fixa img { display: block; width: 100%; height: auto; }
+  .capa-arte.ca-in .ca-fixa img { animation: ca-entra .9s cubic-bezier(.2,.7,.2,1) both; }
+  .capa-arte.ca-in .ca-cta > * { animation: ca-sobe .7s .35s cubic-bezier(.2,.7,.2,1) both; }
+  .capa-arte.ca-in .ca-cta > *:last-child { animation-delay: .5s; }
+}
+@keyframes ca-entra { from { opacity: 0; transform: scale(1.05); } }
+@keyframes ca-sobe { from { opacity: 0; transform: translateY(16px); } }
+@media (prefers-reduced-motion: reduce) { .capa-arte.ca-in .ca-fixa img, .capa-arte.ca-in .ca-cta > * { animation: none; } }

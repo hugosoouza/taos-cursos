@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/css/style.css?v=22">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&display=block">
-<link rel="stylesheet" href="assets/css/capa.css?v=11">
+<link rel="stylesheet" href="assets/css/capa.css?v=13">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230b2a5b'/%3E%3Cg fill='%23fff'%3E%3Crect x='20' y='22' width='60' height='9'/%3E%3Crect x='36' y='36' width='7' height='44'/%3E%3Crect x='46.5' y='36' width='7' height='44'/%3E%3Crect x='57' y='36' width='7' height='44'/%3E%3C/g%3E%3C/svg%3E">
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -56,6 +56,7 @@
 <main id="topo">
   <!-- HERO -->
 <section class="capa-arte" aria-label="Um novo jeito de estudar">
+    <picture class="ca-fixa"><source media="(min-width: 761px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="assets/img/capa/capa-celular.jpg" width="1080" height="1380" alt="" fetchpriority="high"></picture>
     <div class="ca-stage" aria-hidden="true">
       <svg width="0" height="0" style="position:absolute" aria-hidden="true">
         <filter id="ca-fecha1" x="-20%" y="-40%" width="140%" height="180%"><feMorphology operator="dilate" radius="9"/><feMorphology operator="erode" radius="9"/></filter>
@@ -63,22 +64,22 @@
       </svg>
       <div id="ca-bg" class="ca-l"></div>
       <div id="ca-shade" class="ca-l"></div>
-      <div id="ca-gblur" class="ca-l"><img src="assets/img/capa/ast_green_blur.png" alt=""></div>
-      <div id="ca-yellow" class="ca-l"><img src="assets/img/capa/ast_yellow.png" alt="" loading="lazy"></div>
-      <div id="ca-blue" class="ca-l"><img src="assets/img/capa/ast_blue.png" alt=""></div>
-      <div id="ca-aprov" class="ca-l"><img src="assets/img/capa/aprovado_blur.png" alt="" loading="lazy"></div>
-      <div id="ca-cafe" class="ca-l"><img src="assets/img/capa/cafe_blur.png" alt="" loading="lazy"></div>
-      <div id="ca-people" class="ca-l"><picture><source media="(max-width: 760px)" srcset="assets/img/capa/people-m.png"><img src="assets/img/capa/people.png" alt="" decoding="async"></picture>
+      <div id="ca-gblur" class="ca-l"><img data-src="assets/img/capa/ast_green_blur.png" alt=""></div>
+      <div id="ca-yellow" class="ca-l"><img data-src="assets/img/capa/ast_yellow.png" alt=""></div>
+      <div id="ca-blue" class="ca-l"><img data-src="assets/img/capa/ast_blue.png" alt=""></div>
+      <div id="ca-aprov" class="ca-l"><img data-src="assets/img/capa/aprovado_blur.png" alt=""></div>
+      <div id="ca-cafe" class="ca-l"><img data-src="assets/img/capa/cafe_blur.png" alt=""></div>
+      <div id="ca-people" class="ca-l"><img data-src="assets/img/capa/people.png" alt="" decoding="async">
       </div>
-      <div id="ca-umdia" class="ca-l"><img src="assets/img/capa/16_um_dia_de_cada_vez.png" alt="" loading="lazy"></div>
-      <div id="ca-logo" class="ca-l"><img src="assets/img/capa/03_logo_azul_contorno_branco.png" alt="" loading="lazy"></div>
+      <div id="ca-umdia" class="ca-l"><img data-src="assets/img/capa/16_um_dia_de_cada_vez.png" alt=""></div>
+      <div id="ca-logo" class="ca-l"><img data-src="assets/img/capa/03_logo_azul_contorno_branco.png" alt=""></div>
       <div id="ca-headwrap" class="ca-l"><div id="ca-head">
         <span id="ca-l1" class="ca-line"><span class="ca-w" id="ca-w1"><span class="ca-sb" aria-hidden="true">UM</span><span class="ca-sf">UM</span></span><span class="ca-w" id="ca-w2"><span class="ca-sb" aria-hidden="true">NOVO</span><span class="ca-sf">NOVO</span></span><span class="ca-w" id="ca-w3"><span class="ca-sb" aria-hidden="true">JEITO</span><span class="ca-sf">JEITO</span></span><span class="ca-w" id="ca-w4"><span class="ca-sb" aria-hidden="true">DE</span><span class="ca-sf">DE</span></span></span>
         <span id="ca-l2" class="ca-line"><span class="ca-w" id="ca-w5"><span class="ca-sb" aria-hidden="true">ESTUDAR</span><span class="ca-sf">ESTUDAR</span></span></span>
       </div></div>
-      <div id="ca-green" class="ca-l"><img src="assets/img/capa/ast_green.png" alt=""></div>
-      <div id="ca-sym" class="ca-l"><img src="assets/img/capa/05_simbolo_azul_claro.png" alt=""></div>
-      <div id="ca-modo" class="ca-l"><img src="assets/img/capa/12_modo_estudo_on.png" alt=""></div>
+      <div id="ca-green" class="ca-l"><img data-src="assets/img/capa/ast_green.png" alt=""></div>
+      <div id="ca-sym" class="ca-l"><img data-src="assets/img/capa/05_simbolo_azul_claro.png" alt=""></div>
+      <div id="ca-modo" class="ca-l"><img data-src="assets/img/capa/12_modo_estudo_on.png" alt=""></div>
     </div>
     <h1 class="sr-only">Um novo jeito de estudar</h1>
     <div class="ca-cta">
@@ -339,6 +340,6 @@
 <script src="assets/js/config.js?v=10"></script>
 <script src="assets/js/main.js?v=16"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="assets/js/capa.js?v=5"></script>
+<script src="assets/js/capa.js?v=7"></script>
 </body>
 </html>
