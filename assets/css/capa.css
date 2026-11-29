@@ -53,29 +53,27 @@
 
 /* celular: composição vertical, como no story */
 @media (max-width: 760px) {
-  .capa-arte { height: auto; min-height: 0; padding-top: 151.85vw; }
-  .ca-stage { width: 1080px; height: 1640px; }
-  #ca-bg { background-size: auto 2000px; background-position: center top; }
-  #ca-gblur { left: -290px; top: 700px; width: 760px; }
-  #ca-yellow { left: 330px; top: -120px; width: 440px; }
-  #ca-blue { left: 790px; top: 1350px; width: 460px; }
-  #ca-aprov { left: 560px; top: 230px; width: 600px; }
-  #ca-cafe { left: 770px; top: 800px; width: 250px; }
-  #ca-umdia { left: 60px; top: 250px; width: 210px; }
-  #ca-logo { left: 300px; top: 330px; width: 330px; }
-  #ca-people { left: -210px; top: 700px; width: 1500px; }
-  #ca-headwrap { left: 40px; top: 430px; width: 1000px; }
+  /* celular: composição vertical limpa (título em cima, pessoas embaixo, poucos adesivos) */
+  .capa-arte { height: auto; min-height: 0; padding-top: 138.9vw; background: #050f22; }
+  .ca-stage { width: 1080px; height: 1500px; }
+  .ca-stage::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 280px; background: linear-gradient(180deg, rgba(5,15,34,0) 0%, #050f22 92%); }
+  #ca-bg { background-size: auto 1900px; background-position: center top; }
+  #ca-umdia, #ca-logo, #ca-cafe, #ca-yellow, #ca-aprov { display: none; }
+  #ca-gblur { left: -260px; top: 640px; width: 720px; }
+  #ca-blue { left: 820px; top: 1080px; width: 420px; }
+  #ca-people { left: -170px; top: 700px; width: 1420px; }
+  #ca-headwrap { left: 40px; top: 250px; width: 1000px; }
   #ca-l1 { font-size: 142px; }
   #ca-l2 { font-size: 292px; margin-top: -6px; }
   #ca-l1 .ca-w .ca-sb { -webkit-text-stroke: 46px #05060a; }
   #ca-l2 .ca-w .ca-sb { -webkit-text-stroke: 74px #05060a; }
-  #ca-green { left: 30px; top: 430px; width: 180px; }
-  #ca-sym { left: 905px; top: 620px; width: 135px; }
-  #ca-modo { left: 640px; top: 1420px; width: 400px; }
-  .ca-cta { position: relative; left: auto; top: auto; width: auto; display: block; padding: 22px 20px 26px; background: #0a2fd0; }
-  .ca-cta p { display: block; margin: 0 0 16px; font-size: 16px; line-height: 1.45; color: rgba(255,255,255,.9); }
-  .ca-cta .btns { justify-content: stretch; }
-  .ca-cta .btn { flex: 1 1 100%; justify-content: center; }
+  #ca-green { left: 6px; top: 215px; width: 150px; }
+  #ca-sym { left: 935px; top: 470px; width: 118px; }
+  #ca-modo { left: 640px; top: 1230px; width: 380px; }
+  .ca-cta { position: relative; left: auto; top: auto; width: auto; display: block; margin-top: -2px; padding: 6px 20px 30px; background: #050f22; }
+  .ca-cta p { display: block; margin: 0 0 18px; font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.82); text-align: center; }
+  .ca-cta .btns { display: grid; gap: 10px; }
+  .ca-cta .btn { width: 100%; justify-content: center; }
   .ca-scroll { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .ca-scroll::after { animation: none; } }
