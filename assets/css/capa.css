@@ -59,9 +59,9 @@
   .ca-stage::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 280px; background: linear-gradient(180deg, rgba(5,15,34,0) 0%, #050f22 92%); }
   #ca-bg { background-size: auto 1900px; background-position: center top; }
   #ca-umdia, #ca-logo, #ca-cafe, #ca-yellow, #ca-aprov { display: none; }
-  #ca-gblur { left: -260px; top: 640px; width: 720px; }
+  #ca-gblur { left: -200px; top: 640px; width: 680px; }
   #ca-blue { left: 820px; top: 1080px; width: 420px; }
-  #ca-people { left: -170px; top: 700px; width: 1420px; }
+  #ca-people { left: -14px; top: 700px; width: 1320px; }
   #ca-headwrap { left: 40px; top: 250px; width: 1000px; }
   #ca-l1 { font-size: 142px; }
   #ca-l2 { font-size: 292px; margin-top: -6px; }
