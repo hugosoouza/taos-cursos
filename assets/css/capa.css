@@ -2,7 +2,7 @@
 .capa-arte { position: relative; margin-top: -76px; height: 41.65vw; min-height: 520px; overflow: hidden; background: #0a2fd0; color: #fff; }
 .capa-arte + .hero { margin-top: 0; padding-top: 0; }
 .ca-stage { position: absolute; left: 50%; top: 50%; width: 2000px; height: 833px; transform-origin: 50% 50%; font-family: "League Gothic", sans-serif; }
-.ca-l { position: absolute; will-change: transform; }
+.ca-l { position: absolute; }
 .ca-l img { display: block; width: 100%; height: auto; }
 
 #ca-bg { inset: -60px -80px; background: url(../img/capa/bg.jpg) center 35% / auto 1700px repeat-x; filter: blur(1.5px) saturate(1.1); }
@@ -54,14 +54,15 @@
 /* celular: composição vertical, como no story */
 @media (max-width: 760px) {
   /* celular: composição vertical limpa (título em cima, pessoas embaixo, poucos adesivos) */
-  .capa-arte { height: auto; min-height: 0; padding-top: 138.9vw; background: #050f22; }
-  .ca-stage { width: 1080px; height: 1500px; }
-  .ca-stage::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 280px; background: linear-gradient(180deg, rgba(5,15,34,0) 0%, #050f22 92%); }
-  #ca-bg { background-size: auto 1900px; background-position: center top; }
+  .capa-arte { height: auto; min-height: 0; padding-top: 127.8vw; background: #050f22; }
+  .ca-stage { width: 1080px; height: 1380px; }
+  .ca-stage::after { content: ""; position: absolute; z-index: 5; left: 0; right: 0; bottom: 0; height: 230px; background: linear-gradient(180deg, rgba(5,15,34,0) 0%, #050f22 92%); }
+  #ca-bg { background-size: auto 1800px; background-position: center top; filter: none; }
   #ca-umdia, #ca-logo, #ca-cafe, #ca-yellow, #ca-aprov { display: none; }
-  #ca-gblur { left: -200px; top: 640px; width: 680px; }
-  #ca-blue { left: 820px; top: 1080px; width: 420px; }
-  #ca-people { left: -14px; top: 700px; width: 1320px; }
+  #ca-gblur { left: -200px; top: 500px; width: 680px; }
+  #ca-blue { left: 820px; top: 940px; width: 420px; filter: none; opacity: .8; }
+  /* os alunos sobem e as cabeças passam por cima do título */
+  #ca-people { left: -14px; top: 545px; width: 1320px; z-index: 3; }
   #ca-headwrap { left: 40px; top: 250px; width: 1000px; }
   #ca-l1 { font-size: 142px; }
   #ca-l2 { font-size: 292px; margin-top: -6px; }
@@ -69,7 +70,7 @@
   #ca-l2 .ca-w .ca-sb { -webkit-text-stroke: 74px #05060a; }
   #ca-green { left: 6px; top: 215px; width: 150px; }
   #ca-sym { left: 935px; top: 470px; width: 118px; }
-  #ca-modo { left: 640px; top: 1230px; width: 380px; }
+  #ca-modo { left: 640px; top: 1000px; width: 380px; z-index: 4; }
   .ca-cta { position: relative; left: auto; top: auto; width: auto; display: block; margin-top: -2px; padding: 6px 20px 30px; background: #050f22; }
   .ca-cta p { display: block; margin: 0 0 18px; font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.82); text-align: center; }
   .ca-cta .btns { display: grid; gap: 10px; }
