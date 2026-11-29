@@ -1,0 +1,240 @@
+---
+id: ped-por-1-interpretacao-e2
+curso: Concurso SEEDF
+cargo: Conhecimentos básicos
+rodape: Concurso SEEDF · Conhecimentos básicos
+materia: Língua Portuguesa
+materia_curta: Língua Portuguesa
+assunto: Compreensão e interpretação de textos
+apostila: Compreensão e interpretação de textos: tese, inferências e gêneros
+etapa: 2
+total: 4
+titulo: Inferências, pressupostos e subentendidos
+tempo: 80
+---
+# O explícito e o implícito
+
+Todo texto diz mais do que as palavras escritas. Quando alguém afirma "Pedro voltou a fumar", não diz, com todas as letras, que Pedro já fumou e tinha parado, mas o leitor entende isso. Essa informação que não está escrita, e mesmo assim faz parte do sentido, é o implícito.
+
+A banca cobra três tipos de informação implícita: a inferência, o pressuposto e o subentendido. Os três exigem atenção ao que o texto autoriza, e não ao que você imagina.
+
+| Conceito | De onde vem | Pode ser negado pelo autor? |
+|---|---|---|
+| Inferência | do raciocínio sobre o que o texto diz | não, se for logicamente autorizada |
+| Pressuposto | de uma palavra ou construção da frase | não, ele continua valendo mesmo que a frase seja negada |
+| Subentendido | do contexto e da intenção de quem fala | sim, quem fala pode dizer que não quis dizer aquilo |
+
+# Inferência
+
+Inferir é concluir algo a partir de informações do texto. A inferência correta é uma consequência necessária ou altamente provável do que foi dito, e não uma hipótese possível entre várias.
+
+:::exemplo Inferência autorizada e extrapolação
+"A escola abriu cinquenta vagas para o curso noturno, e todas foram preenchidas no primeiro dia." Pode-se inferir que havia procura pelo curso. Não se pode inferir que a escola vai abrir mais vagas, nem que os alunos do noturno trabalham durante o dia. Essas conclusões podem até ser verdadeiras, mas o texto não as autoriza.
+:::
+
+:::cp ce
+Do período "A escola abriu cinquenta vagas para o curso noturno, e todas foram preenchidas no primeiro dia" infere-se que a procura pelo curso foi suficiente para ocupar todas as vagas oferecidas.
+= C | A conclusão decorre diretamente do que foi dito.
+:::
+
+# Pressuposto
+
+O pressuposto é uma informação que a própria frase carrega, por causa de uma palavra ou construção. Por isso ele é indiscutível dentro do texto. A forma de reconhecê-lo é o teste da negação: se a frase for negada ou transformada em pergunta, o pressuposto continua valendo.
+
+:::exemplo O teste da negação
+"Pedro voltou a fumar." Pressuposto: Pedro já fumou e tinha parado.
+
+"Pedro não voltou a fumar." O pressuposto continua: Pedro já fumou e tinha parado.
+
+"Pedro voltou a fumar?" O pressuposto continua.
+:::
+
+## Marcadores de pressuposição
+
+| Marcador | Exemplo | Pressuposto |
+|---|---|---|
+| Verbos que indicam mudança ou permanência | "A escola deixou de oferecer o curso." | a escola oferecia o curso |
+| | "Os alunos continuam sem biblioteca." | os alunos já estavam sem biblioteca |
+| Advérbios e palavras denotativas | "Ainda faltam professores." | faltavam professores antes |
+| | "Até o diretor participou do mutirão." | não se esperava a participação do diretor |
+| | "Também a merenda melhorou." | outra coisa já tinha melhorado |
+| Adjetivos e expressões qualificativas | "A nova coordenadora chegou." | houve outra coordenadora antes |
+| Orações adjetivas | "Os alunos que faltaram perderam a prova." | houve alunos que faltaram |
+| Verbos que indicam conhecimento de um fato | "Ela percebeu que estava atrasada." | ela estava atrasada |
+
+:::pegadinha Pressuposto não é opinião
+O pressuposto está na estrutura da frase. Em "O governo finalmente reformou a escola", o advérbio "finalmente" pressupõe que a reforma era esperada havia algum tempo. Um item que diga que o texto pressupõe que a reforma demorou ou era aguardada estará certo; um item que diga que o autor critica o governo pela demora já é interpretação, e precisa de outros elementos do texto para ser aceito.
+:::
+
+:::cp ce
+No período "A escola deixou de oferecer aulas de reforço aos sábados", está pressuposto que a escola oferecia aulas de reforço aos sábados.
+= C | O verbo "deixar de" pressupõe a situação anterior.
+:::
+
+:::cp ce
+No período "Até os pais mais ocupados compareceram à reunião", a palavra "até" indica que o comparecimento desses pais era esperado.
+= E | "Até" introduz o elemento menos provável da série: o comparecimento era inesperado.
+:::
+
+# Subentendido
+
+O subentendido depende do contexto e da intenção de quem fala. Não há uma palavra que o marque. Quem diz "Está frio aqui, não?" a alguém sentado ao lado da janela aberta pode estar pedindo que a janela seja fechada, mas pode negar essa intenção ("Só comentei o tempo"). Essa possibilidade de recuo é o que distingue o subentendido do pressuposto.
+
+:::exemplo O subentendido na escola
+A professora diz à turma, às 7h20: "A aula começa às 7h." A frase informa o horário, mas, naquele contexto, subentende-se uma crítica aos atrasados. A professora poderia, se questionada, dizer que apenas lembrou o horário.
+:::
+
+:::cp ce
+Diferentemente do pressuposto, o subentendido depende do contexto da comunicação e pode ser negado por quem fala.
+= C | O subentendido é de responsabilidade de quem ouve e não está marcado na estrutura da frase.
+:::
+
+# Sentido das palavras no contexto
+
+Muitos itens de interpretação tratam do sentido que uma palavra ou expressão assume no texto. A pergunta da banca é sempre contextual: o que essa palavra significa aqui?
+
+## Denotação e conotação
+
+Sentido denotativo é o sentido literal, de dicionário. Sentido conotativo é o sentido figurado, construído pelo contexto. Em "A professora abriu a janela", "abrir" é denotativo. Em "A leitura abriu janelas para os alunos", "abrir janelas" é conotativo e significa ampliar horizontes.
+
+## Polissemia e ambiguidade
+
+Polissemia é a propriedade de uma palavra ter vários sentidos ("ponto" de ônibus, de costura, de vista). O contexto escolhe o sentido. Ambiguidade é a possibilidade de uma frase ser lida de duas maneiras no mesmo contexto, o que em geral é um defeito de redação.
+
+:::exemplo Ambiguidade a evitar
+"O diretor conversou com o professor sobre a sua avaliação." Avaliação de quem, do diretor ou do professor? Uma reescrita possível: "O diretor conversou com o professor sobre a avaliação que este recebeu."
+:::
+
+## Figuras de linguagem mais cobradas
+
+| Figura | Definição | Exemplo |
+|---|---|---|
+| Metáfora | comparação implícita, sem conectivo | "Aquela turma é um vulcão." |
+| Comparação | aproximação com conectivo | "A turma ferve como um vulcão." |
+| Metonímia | troca de um termo por outro com o qual mantém relação real (autor pela obra, parte pelo todo, marca pelo produto) | "Leu Machado de Assis nas férias." |
+| Hipérbole | exagero intencional | "Já expliquei isso um milhão de vezes." |
+| Eufemismo | suavização de uma ideia desagradável | "Ele nos deixou" por "ele morreu" |
+| Ironia | dizer o contrário do que se pensa, com intenção crítica | "Que pontualidade!", a quem chega uma hora atrasado |
+| Antítese | aproximação de ideias opostas | "Entre o riso e o choro, a turma se despediu." |
+| Paradoxo | ideias opostas atribuídas ao mesmo ser, criando aparente contradição | "Era um silêncio ensurdecedor." |
+| Prosopopeia | atribuição de características humanas a seres inanimados ou animais | "A escola acordou cedo naquele dia." |
+
+:::pegadinha Antítese e paradoxo
+Na antítese, os opostos convivem lado a lado ("o riso e o choro"). No paradoxo, eles se fundem em uma ideia que parece absurda ("silêncio ensurdecedor"). A banca costuma trocar uma pela outra.
+:::
+
+:::cp ce
+Em "A biblioteca da escola respirava aliviada depois da reforma", há prosopopeia, pois se atribui à biblioteca uma ação própria de seres vivos.
+= C | Personificação de ser inanimado.
+:::
+
+# Leia o texto a seguir
+
+:::doc Texto III · Primeiro dia
+Dona Marta chegou à escola meia hora antes do sinal, como fazia havia vinte anos. Desta vez, porém, ninguém a esperava no portão: a turma da noite tinha sido fechada, e as salas do corredor B continuavam com as cadeiras empilhadas.
+
+Ela atravessou o pátio devagar, cumprimentou o vigia, que ainda a chamava de professora, e entrou na secretaria. Tinha ido buscar os documentos da aposentadoria. A secretária, nova na escola, pediu que ela soletrasse o nome.
+
+Na saída, parou diante do mural. Entre avisos de reunião e cartazes de festa junina, alguém tinha deixado uma folha de caderno com a letra caprichada de quem aprendeu a escrever depois dos quarenta: "Obrigado por não desistir da gente". Dona Marta leu duas vezes, dobrou o papel e o guardou na bolsa, junto com os documentos.
+:::
+
+O Texto III é narrativo. Muito do que importa nele está implícito. Sabemos, sem que o texto diga, que Dona Marta trabalhou na escola por longo tempo ("como fazia havia vinte anos"), que deu aulas no noturno, para jovens e adultos (a turma da noite fechada, o bilhete de alguém que aprendeu a escrever depois dos quarenta), e que está se aposentando. O pressuposto de "ainda a chamava de professora" é que ela já não exerce a função na escola, ou está deixando de exercê-la. A secretária, "nova na escola", não a conhece, o que reforça a passagem do tempo.
+
+:::cp ce
+Infere-se do Texto III que Dona Marta lecionou para estudantes adultos.
+= C | O bilhete foi escrito por alguém que aprendeu a escrever depois dos quarenta, e a turma era da noite.
+:::
+
+:::cp ce
+A forma verbal "continuavam", no primeiro parágrafo, pressupõe que as cadeiras já estavam empilhadas antes da chegada de Dona Marta.
+= C | "Continuar" pressupõe a situação anterior.
+:::
+
+:::cp ce
+O texto informa explicitamente que Dona Marta foi demitida em razão do fechamento da turma da noite.
+= E | O texto diz que ela foi buscar os documentos da aposentadoria. Não há menção a demissão.
+:::
+
+# Para revisar
+
+- Implícito é o sentido que não está escrito, mas faz parte do texto.
+- Inferência: conclusão logicamente autorizada; não confunda com hipótese possível.
+- Pressuposto: marcado na frase (verbos como "deixar de", "continuar", "voltar a"; palavras como "ainda", "até", "também"; adjetivos; orações adjetivas); resiste à negação e à pergunta.
+- Subentendido: depende do contexto e da intenção; pode ser negado por quem fala.
+- Denotação é o sentido literal; conotação, o figurado.
+- Polissemia é a variedade de sentidos de uma palavra; ambiguidade é a dupla leitura de uma frase.
+- Figuras: metáfora, comparação, metonímia, hipérbole, eufemismo, ironia, antítese, paradoxo, prosopopeia.
+
+# Exercícios
+
+Julgue os itens e resolva as questões. O gabarito comentado está no fim.
+
+:::cp ce
+No período "Os alunos ainda não receberam os livros didáticos", a palavra "ainda" indica que se esperava a entrega dos livros.
+= C | "Ainda não" pressupõe uma expectativa de que o fato ocorra.
+:::
+
+:::cp ce
+Em "O novo diretor manteve o projeto de leitura", está pressuposto que o projeto de leitura já existia antes da chegada do diretor.
+= C | O verbo "manter" pressupõe a existência anterior do projeto. O adjetivo "novo" pressupõe, ainda, outro diretor antes dele.
+:::
+
+:::cp ce
+Na frase "Que organização!", dita por alguém ao entrar em uma sala com papéis espalhados pelo chão, há eufemismo.
+= E | Há ironia: diz-se o contrário do que se pensa, com intenção crítica.
+:::
+
+:::cp ce
+Em "Ela leu todo o Monteiro Lobato da biblioteca", ocorre metonímia, pois o nome do autor está no lugar de suas obras.
+= C | Autor pela obra.
+:::
+
+:::cp ce
+Em "Esse menino é uma fera em matemática", a palavra "fera" está empregada em sentido denotativo.
+= E | Está em sentido conotativo: significa alguém muito habilidoso.
+:::
+
+:::cp ce
+No Texto III, o fato de a secretária ser "nova na escola" ajuda a explicar por que ela pediu que Dona Marta soletrasse o nome.
+= C | A secretária não conhecia Dona Marta, o que reforça a passagem do tempo.
+:::
+
+:::cp ce
+Conclui-se do Texto III que Dona Marta ficou indiferente ao bilhete deixado no mural.
+= E | Ela leu o bilhete duas vezes e o guardou junto com os documentos, gestos que indicam o valor que deu a ele.
+:::
+
+:::cp ce
+Em "Era uma alegria triste a da despedida", há paradoxo.
+= C | Ideias opostas atribuídas ao mesmo ser, formando uma aparente contradição.
+:::
+
+:::cp me
+Assinale a alternativa em que a frase contém pressuposto marcado por verbo.
+a) A reunião será na sexta-feira.
+b) Os professores continuam aguardando o resultado.
+c) A biblioteca fica no segundo andar.
+d) O livro tem duzentas páginas.
+e) A turma visitou o museu.
+= B | "Continuar" pressupõe que os professores já aguardavam o resultado.
+:::
+
+:::cp me
+"Você vai sair com esse casaco?", pergunta a mãe ao filho, que veste um casaco rasgado. Considerando o contexto, a pergunta
+a) apenas pede uma informação sobre o casaco.
+b) contém um subentendido: a mãe sugere que o filho troque de casaco.
+c) contém um pressuposto de que o casaco é novo.
+d) expressa uma inferência necessária de que o filho não tem outro casaco.
+e) é ambígua, pois não se sabe quem vai sair.
+= B | O sentido depende do contexto e da intenção, e a mãe poderia negar que fez uma crítica. É um subentendido.
+:::
+
+:::cp me
+Assinale a opção em que há antítese.
+a) "O silêncio gritava na sala vazia."
+b) "Riam e choravam ao mesmo tempo na formatura."
+c) "Ele é um poço de paciência."
+d) "Faltou com a verdade", por "mentiu".
+e) "A cidade dormia."
+= B | Ideias opostas lado a lado. Em A há paradoxo e prosopopeia, em C metáfora, em D eufemismo e em E prosopopeia.
+:::

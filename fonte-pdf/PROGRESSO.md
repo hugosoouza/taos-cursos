@@ -21,7 +21,7 @@ Matérias comuns usam no cabeçalho `curso: Concurso SEEDF` e `cargo: Conhecimen
 - [x] LODF · Fundamentos e organização: e1, e2, e3, ex, apostila
 - [x] LODF · Administração pública: e1, e2, ex, apostila
 - [x] LODF · Educação: e1, e2, ex, apostila
-- [ ] Português · Interpretação: e1, e2, e3, ex, apostila
+- [ ] Português · Interpretação: e1, e2, e3, ex, apostila (e1 e e2 prontos; faltam e3, ex e apostila)
 - [ ] Português · Ortografia: e1, e2, e3, ex, apostila
 - [ ] Português · Morfologia: e1, e2, e3, ex, apostila
 - [ ] Português · Sintaxe: e1, e2, e3, ex, apostila
