@@ -29,7 +29,7 @@ Matérias comuns usam no cabeçalho `curso: Concurso SEEDF` e `cargo: Conhecimen
 - [x] Português · Coesão e reescrita: e1, e2, e3, ex, apostila
 - [x] Realidade do DF · História: e1, e2, e3, ex, apostila
 - [x] Realidade do DF · Geografia: e1, e2, e3, ex, apostila
-- [ ] Realidade do DF · Sociedade, economia e cultura: e1, e2, e3, ex, apostila
+- [x] Realidade do DF · Sociedade, economia e cultura: e1, e2, e3, ex, apostila
 - [x] Realidade do DF · Política e RIDE: e1, e2, ex, apostila
 - [x] Mulheres · Lei Maria da Penha: e1, e2, e3, e4, ex, apostila
 - [x] Mulheres · Plano Distrital: e1, e2, ex, apostila
