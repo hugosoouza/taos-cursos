@@ -60,12 +60,28 @@
   if (cfg.supabaseUrl && cfg.supabaseKey && window.supabase) {
     var sb = window.supabase.createClient(cfg.supabaseUrl, cfg.supabaseKey);
     window.__SB = sb;
-    var s = await sb.auth.getSession();
-    var session = s.data && s.data.session;
-    if (!session) { location.replace('./?c=' + id); return; }
-    var m = await sb.from('matriculas').select('curso_id').eq('user_id', session.user.id).eq('curso_id', id).eq('ativo', true).maybeSingle();
-    var liberado = !!(m.data);
-    if (!liberado) { var a = await sb.rpc('is_admin'); liberado = !!a.data; }
+    // Servidor inacessível (Supabase fora do ar ou pausado, ou sem internet): avisa em vez de travar
+    var falhaRede = function (e) { return !!e && (/RetryableFetch|TypeError/.test(String(e.name || '')) || /fetch|network|load failed|tempo esgotado/i.test(String(e.message || e))); };
+    var comPrazo = function (p) { return Promise.race([p, new Promise(function (_, rej) { setTimeout(function () { rej(new Error('tempo esgotado')); }, 15000); })]); };
+    var semConexao = function () {
+      gate('Sem conexão com o servidor', 'Não conseguimos falar com o servidor da área do aluno agora. Costuma ser passageiro: confira sua internet e tente de novo em alguns minutos.',
+        '<a class="btn" href="">Tentar de novo</a><a class="linkbtn" target="_blank" rel="noopener" href="' + wa + encodeURIComponent('Olá! Não estou conseguindo abrir meu curso na área do aluno da TAOS.') + '">Preciso de ajuda</a>');
+    };
+    var s, m, liberado;
+    try {
+      s = await comPrazo(sb.auth.getSession());
+      if (s.error && falhaRede(s.error)) return semConexao();
+      var session = s.data && s.data.session;
+      if (!session) { location.replace('./?c=' + id); return; }
+      m = await comPrazo(sb.from('matriculas').select('curso_id').eq('user_id', session.user.id).eq('curso_id', id).eq('ativo', true).maybeSingle());
+      if (m.error && falhaRede(m.error)) return semConexao();
+      liberado = !!(m.data);
+      if (!liberado) {
+        var a = await comPrazo(sb.rpc('is_admin'));
+        if (a.error && falhaRede(a.error)) return semConexao();
+        liberado = !!a.data;
+      }
+    } catch (err) { console.error(err); return semConexao(); }
     if (!liberado) {
       gate('Acesso não liberado', 'Sua conta não tem o plano de estudos ' + (C.titulo || C.sigla) + '. Se você comprou, fale com a equipe para liberar.',
         '<a class="btn" target="_blank" rel="noopener" href="' + wa + encodeURIComponent('Olá! Quero liberar meu acesso ao plano de estudos ' + (C.titulo || C.sigla) + '.') + '">Falar no WhatsApp</a><a class="linkbtn" href="./">Voltar aos meus cursos</a>');

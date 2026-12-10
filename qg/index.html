@@ -26,7 +26,7 @@
 <script src="config.js?v=3"></script>
 <script src="cursos.js?v=8"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/dist/umd/supabase.js"></script>
-<script src="common.js?v=5"></script>
+<script src="common.js?v=6"></script>
 <script src="olho.js?v=1"></script>
 <script>
 (function () {
@@ -60,7 +60,10 @@
       var em = T.$('#email').value.trim(), se = T.$('#senha').value;
       if (!em || !se) return telaLogin('Preencha e-mail e senha.');
       var b = e.target.querySelector('button[type=submit]'); b.disabled = true; b.textContent = 'Entrando…';
-      var r = await T.sb.auth.signInWithPassword({ email: em, password: se });
+      var r;
+      try { r = await T.comPrazo(T.sb.auth.signInWithPassword({ email: em, password: se }), 20000); }
+      catch (err) { console.error(err); return telaErro(); }
+      if (r.error && T.falhaRede(r.error)) return telaErro();
       if (r.error) telaLogin(/invalid/i.test(r.error.message) ? 'E-mail ou senha incorretos.' : r.error.message);
       else meusCursos();
     };
@@ -71,6 +74,19 @@
       var d = T.divs[id];
       return '<span class="divpill" style="' + T.divVars(d) + ';--d:' + (0.3 + i * 0.08) + 's">' + T.icone(d.icone) + d.nome + '</span>';
     }).join('') + '</div>';
+  }
+
+  // Servidor inacessível: explica e oferece tentar de novo, em vez de deixar a página vazia
+  function telaErro() {
+    view.className = 'center';
+    view.innerHTML = '<div class="login-wrap"><div class="card" role="alert">' +
+      '<span class="badge-top">Área do aluno</span>' +
+      '<h1 class="stencil">Sem conexão com o servidor</h1>' +
+      '<p class="sub">Não conseguimos falar com o servidor da área do aluno agora. Costuma ser passageiro: confira sua internet e tente de novo em alguns minutos.</p>' +
+      '<button class="btn block" type="button" id="tentar">Tentar de novo</button>' +
+      '<div style="text-align:center;margin-top:12px"><a class="linkbtn" target="_blank" rel="noopener" href="' + wa('Olá! Não estou conseguindo entrar na área do aluno da TAOS.') + '">Preciso de ajuda</a></div>' +
+    '</div>' + pilulas() + '</div>';
+    T.$('#tentar').onclick = function () { location.reload(); };
   }
 
   function telaEsqueci(msg, ok) {
@@ -87,7 +103,10 @@
     T.$('#fEsq').onsubmit = async function (e) {
       e.preventDefault();
       var em = T.$('#em2').value.trim(); if (!em) return telaEsqueci('Digite seu e-mail.');
-      var r = await T.sb.auth.resetPasswordForEmail(em, { redirectTo: location.origin + location.pathname });
+      var r;
+      try { r = await T.comPrazo(T.sb.auth.resetPasswordForEmail(em, { redirectTo: location.origin + location.pathname }), 20000); }
+      catch (err) { console.error(err); return telaErro(); }
+      if (r.error && T.falhaRede(r.error)) return telaErro();
       telaEsqueci(r.error ? r.error.message : 'Se esse e-mail tiver acesso, o link chega em alguns minutos. Confira também o spam.', !r.error);
     };
     T.$('#voltar').onclick = function () { telaLogin(); };
@@ -114,7 +133,10 @@
       var a = T.$('#s1').value, b = T.$('#s2').value;
       if (a.length < 8) return telaSenha('A senha precisa ter pelo menos 8 caracteres.');
       if (a !== b) return telaSenha('As senhas não conferem.');
-      var r = await T.sb.auth.updateUser({ password: a });
+      var r;
+      try { r = await T.comPrazo(T.sb.auth.updateUser({ password: a }), 20000); }
+      catch (err) { console.error(err); return telaErro(); }
+      if (r.error && T.falhaRede(r.error)) return telaErro();
       if (r.error) return telaSenha(r.error.message);
       history.replaceState(null, '', location.pathname);
       meusCursos();
@@ -143,17 +165,21 @@
     if (T.demo) {
       ids = T.ordem.slice(); admin = true; nome = 'Visitante';
     } else {
-      var s = await T.sb.auth.getSession();
-      var u = s.data.session && s.data.session.user;
-      if (!u) return telaLogin();
-      email = u.email;
-      var p = await T.sb.from('perfis').select('nome').eq('id', u.id).maybeSingle();
-      nome = (p.data && p.data.nome) || (u.user_metadata && u.user_metadata.nome) || email.split('@')[0];
-      var m = await T.sb.from('matriculas').select('curso_id').eq('user_id', u.id).eq('ativo', true);
-      if (m.error) { console.error(m.error); return telaLogin('Não foi possível carregar seus cursos. Tente de novo.'); }
-      ids = (m.data || []).map(function (x) { return x.curso_id; });
-      admin = await T.isAdmin();
-      if (admin && !ids.length) ids = T.ordem.slice();
+      try {
+        var s = await T.comPrazo(T.sb.auth.getSession(), 15000);
+        if (s.error && T.falhaRede(s.error)) return telaErro();
+        var u = s.data.session && s.data.session.user;
+        if (!u) return telaLogin();
+        email = u.email;
+        var p = await T.comPrazo(T.sb.from('perfis').select('nome').eq('id', u.id).maybeSingle(), 15000);
+        if (p.error && T.falhaRede(p.error)) return telaErro();
+        nome = (p.data && p.data.nome) || (u.user_metadata && u.user_metadata.nome) || email.split('@')[0];
+        var m = await T.comPrazo(T.sb.from('matriculas').select('curso_id').eq('user_id', u.id).eq('ativo', true), 15000);
+        if (m.error) { console.error(m.error); return T.falhaRede(m.error) ? telaErro() : telaLogin('Não foi possível carregar seus cursos. Tente de novo.'); }
+        ids = (m.data || []).map(function (x) { return x.curso_id; });
+        admin = await T.comPrazo(T.isAdmin(), 15000);
+        if (admin && !ids.length) ids = T.ordem.slice();
+      } catch (err) { console.error(err); return telaErro(); }
     }
     ids = T.ordem.filter(function (id) { return ids.indexOf(id) >= 0; });
     if (pedido && ids.indexOf(pedido) >= 0) { location.replace('curso.html?c=' + pedido); return; }
@@ -207,7 +233,12 @@
     if (T.demo) { T.$('#demo').hidden = false; return meusCursos(); }
     var recuperar = /type=(recovery|invite)/.test(location.hash);
     T.sb.auth.onAuthStateChange(function (ev) { if (ev === 'PASSWORD_RECOVERY') { modoRecuperar = true; setTimeout(telaSenha, 0); } });
-    var s = await T.sb.auth.getSession();
+    view.className = 'center';
+    view.innerHTML = '<p class="sub" style="text-align:center">Carregando…</p>';
+    var s;
+    try { s = await T.comPrazo(T.sb.auth.getSession(), 15000); }
+    catch (err) { console.error(err); return telaErro(); }
+    if (s.error && T.falhaRede(s.error)) return telaErro();
     if (recuperar && s.data.session) return telaSenha();
     if (/error_description/.test(location.hash)) { history.replaceState(null, '', location.pathname); return telaLogin('O link expirou ou já foi usado. Peça um novo.'); }
     if (s.data.session) meusCursos(); else telaLogin();

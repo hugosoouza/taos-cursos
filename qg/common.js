@@ -71,4 +71,17 @@
     var r = await T.sb.rpc('is_admin');
     return !!r.data;
   };
+
+  // Falha de conexão com o servidor (Supabase fora do ar ou pausado, ou aluno sem internet)
+  T.falhaRede = function (err) {
+    if (!err) return false;
+    var nome = String(err.name || ''), msg = String(err.message || err);
+    return /RetryableFetch|TypeError/.test(nome) || /fetch|network|load failed|tempo esgotado/i.test(msg);
+  };
+  // Espera a resposta do servidor por no máximo `ms` milissegundos
+  T.comPrazo = function (promessa, ms) {
+    return Promise.race([promessa, new Promise(function (_, rejeita) {
+      setTimeout(function () { rejeita(new Error('tempo esgotado')); }, ms || 15000);
+    })]);
+  };
 })();
