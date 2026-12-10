@@ -1,0 +1,45 @@
+# Mantém o projeto Supabase da área do aluno ativo.
+# No plano gratuito, o Supabase pausa o projeto depois de cerca de uma semana sem uso,
+# e a área do aluno para de funcionar. Esta rotina acessa o servidor uma vez por dia.
+# Se o servidor não responder, a execução falha e o GitHub avisa por e-mail.
+# Quando o plano pago do Supabase for assinado, esta rotina pode ser apagada.
+name: Manter o Supabase ativo
+
+on:
+  schedule:
+    - cron: '17 10 * * *'   # todos os dias, às 7h17 de Brasília
+  workflow_dispatch:         # permite rodar à mão, na aba Actions
+
+permissions:
+  contents: read
+
+jobs:
+  acessar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Acessar o servidor da área do aluno
+        run: |
+          # Lê o endereço e a chave pública direto do qg/config.js publicado, para não duplicar a configuração
+          CFG=$(curl -s --max-time 30 "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/qg/config.js" || true)
+          URL=$(printf '%s' "$CFG" | grep -oE "https://[a-z0-9]+\.supabase\.co" | head -1 || true)
+          KEY=$(printf '%s' "$CFG" | grep -oE "sb_publishable_[A-Za-z0-9_-]+" | head -1 || true)
+          if [ -z "$URL" ] || [ -z "$KEY" ]; then
+            echo "::error::Não encontrei o endereço do Supabase em qg/config.js."
+            exit 1
+          fi
+
+          # 1. Saúde do serviço de login
+          SAUDE=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$URL/auth/v1/health" -H "apikey: $KEY" || true)
+          # 2. Uma consulta leve ao banco (função is_admin, que responde "false" para quem não está logado)
+          BANCO=$(curl -s -o banco.txt -w '%{http_code}' --max-time 30 -X POST "$URL/rest/v1/rpc/is_admin" \
+            -H "apikey: $KEY" -H "Content-Type: application/json" -d '{}' || true)
+
+          echo "Serviço de login: HTTP $SAUDE"
+          echo "Banco de dados: HTTP $BANCO $(head -c 200 banco.txt 2>/dev/null || true)"
+
+          if [ "$SAUDE" != "200" ]; then
+            echo "::error::O servidor da área do aluno não respondeu (HTTP $SAUDE). O projeto pode ter sido pausado: reative em https://supabase.com/dashboard (Restore project)."
+            exit 1
+          fi
+          echo "Servidor ativo."
