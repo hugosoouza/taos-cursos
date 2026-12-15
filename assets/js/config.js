@@ -47,6 +47,15 @@ window.TAOS_CONFIG = {
       resumo: "Plano de estudos para a PMGO, organizado por prioridade de conteúdo.",
     },
     {
+      sigla: "PMERJ",
+      nome: "Polícia Militar do Rio de Janeiro · Oficiais",
+      uf: "RJ",
+      carreira: "Militar",
+      area: "militar",
+      grupo: "Polícia Militar",
+      resumo: "Plano de estudos para o CFO da PMERJ (edital 2026, Cesgranrio), com as seis matérias de Direito e treino para a prova discursiva.",
+    },
+    {
       sigla: "PCTO",
       nome: "Polícia Civil do Tocantins",
       uf: "TO",
