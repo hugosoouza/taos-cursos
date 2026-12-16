@@ -645,6 +645,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · População em situação de rua",
+   "f": "pmo-dh-2-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "dpm-1": [
