@@ -1,0 +1,267 @@
+---
+id: pmo-pen-3-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Iter criminis
+etapa: 1
+total: 3
+titulo: Consumação e tentativa
+tempo: 90
+objetivos: Conhecer as fases do iter criminis e a punibilidade de cada uma ; Identificar o momento consumativo dos principais crimes, incluindo furto, roubo e latrocínio ; Dominar a tentativa: conceito, teoria adotada, critério de redução da pena e espécies ; Saber quais infrações não admitem tentativa
+---
+# Introdução
+
+Uma das perguntas que o oficial mais precisa responder na ocorrência é: **o crime se consumou ou ficou na tentativa?** A resposta muda o auto de prisão em flagrante, a pena, e às vezes até a própria possibilidade de punir.
+
+Pense no furto em um supermercado. O homem esconde a mercadoria, passa pelo caixa, sai da loja e é alcançado pelo segurança na calçada, depois de uma curta perseguição. Furto consumado ou tentado? O STJ tem resposta firme para isso, e você vai conhecê-la nesta aula.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Iter criminis: **cogitação**, **preparação**, **execução**, **consumação** (e o **exaurimento**, depois).
+- Cogitação nunca é punida; preparação, em regra, também não, salvo quando é crime autônomo.
+- Tentativa: iniciada a **execução**, o crime não se consuma por **circunstâncias alheias** à vontade do agente; pena reduzida de **1/3 a 2/3**.
+- Furto e roubo consumam-se com a **inversão da posse**, ainda que breve, dispensada a posse mansa e pacífica (Súmula 582 e Tema 934 do STJ).
+- **Latrocínio** consumado quando o **homicídio** se consuma, ainda que a subtração não se realize (Súmula 610 do STF).
+:::
+
+# Iter criminis
+
+O **iter criminis** é o caminho percorrido pelo crime doloso, da ideia até a consumação.
+
+| Fase | Conteúdo | Punível? |
+|---|---|---|
+| **Cogitação** | o agente pensa no crime | **nunca** (ninguém é punido pelo pensamento) |
+| **Preparação** | atos que antecedem a execução: comprar a arma, estudar a rotina da vítima | **em regra, não**; salvo se a lei tipificar o ato como crime autônomo |
+| **Execução** | o agente começa a realizar o tipo | **sim**; a partir daqui já pode haver tentativa |
+| **Consumação** | todos os elementos do tipo se realizam | **sim** |
+| **Exaurimento** | consequências posteriores à consumação (receber o resgate na extorsão mediante sequestro) | pode influenciar a pena; nem sempre é fase do crime |
+
+:::atencao
+Alguns atos preparatórios são punidos porque a lei os transformou em **crimes autônomos**: a **associação criminosa** (art. 288 do CP), a posse de **petrechos para falsificação de moeda** (art. 291) e os **atos preparatórios de terrorismo** (art. 5º da Lei nº 13.260/2016), por exemplo.
+:::
+
+## Quando começa a execução?
+
+| Teoria | Critério |
+|---|---|
+| **Objetivo-formal** | a execução começa com a prática do **verbo** do tipo (matar, subtrair) |
+| **Objetivo-material** | inclui atos **imediatamente anteriores** ao verbo que já expõem o bem jurídico a perigo |
+| **Objetivo-individual** | considera o **plano do autor**: atos que, segundo esse plano, estão imediatamente ligados à realização do tipo |
+
+A doutrina tradicional adota a teoria **objetivo-formal**, mas a jurisprudência tem usado critérios que consideram o **plano do autor** e a proximidade do perigo ao bem jurídico.
+
+:::exemplo Na prática
+Uma guarnição surpreende dois homens de madrugada, com pé de cabra, forçando a porta de uma loja fechada. A porta ainda não cedeu. Já houve início de execução do **furto qualificado**? Pela teoria objetivo-formal estrita, ainda não haveria "subtração"; mas o rompimento do obstáculo é uma **qualificadora** do furto e integra o modo de execução, e há decisões do STJ reconhecendo a **tentativa** nesse momento. Se os homens estivessem apenas parados na esquina com as ferramentas, seriam atos preparatórios.
+:::
+
+# Consumação
+
+:::doc Código Penal, art. 14, I
+Art. 14 - Diz-se o crime:
+I - consumado, quando nele se reúnem todos os elementos de sua definição legal;
+:::
+
+| Tipo de crime | Momento da consumação |
+|---|---|
+| **Material** | com a produção do **resultado naturalístico** |
+| **Formal** | com a **conduta**, independentemente do resultado (extorsão, Súmula 96 do STJ) |
+| **De mera conduta** | com a **conduta** |
+| **Permanente** | a consumação **se prolonga** enquanto durar a permanência |
+| **Omissivo próprio** | com a **omissão** |
+| **Habitual** | com a **reiteração** de atos |
+| **Culposo** | com o **resultado** |
+
+## Furto, roubo e latrocínio
+
+:::juris Teoria da amotio (inversão da posse)
+- **Roubo**: consuma-se com a **inversão da posse** do bem mediante emprego de violência ou grave ameaça, **ainda que por breve tempo** e em seguida a **perseguição imediata** ao agente e **recuperação** da coisa roubada, sendo **prescindível a posse mansa e pacífica** ou desvigiada (STJ, **Súmula 582**).
+- **Furto**: a mesma lógica foi fixada pelo STJ em recurso repetitivo (**Tema 934**).
+- **Latrocínio**: há crime de latrocínio **quando o homicídio se consuma**, ainda que não realize o agente a subtração de bens da vítima (STF, **Súmula 610**).
+:::
+
+| Subtração | Morte | Latrocínio |
+|---|---|---|
+| consumada | consumada | **consumado** |
+| tentada | consumada | **consumado** (Súmula 610) |
+| consumada | tentada | **tentado** (posição majoritária) |
+| tentada | tentada | **tentado** |
+
+:::cp me
+O agente subtrai um celular mediante grave ameaça e foge, mas é perseguido imediatamente por policiais e preso poucos minutos depois, com o bem recuperado. Segundo o STJ, o roubo
+a) consumou-se com a inversão da posse, ainda que por breve tempo.
+b) não chegou à fase de execução.
+c) é crime impossível.
+d) só se consumaria se o bem não fosse recuperado.
+e) ficou na forma tentada, pois o agente não teve a posse mansa e pacífica.
+= A | Súmula 582 do STJ.
+:::
+
+# Tentativa
+
+:::doc Código Penal, art. 14, II e parágrafo único
+II - tentado, quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente.
+Parágrafo único - Salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de um a dois terços.
+:::
+
+São **elementos** da tentativa: o **início da execução**, a **não consumação** e a interferência de **circunstâncias alheias** à vontade do agente. Se o agente para por vontade própria, não há tentativa: há **desistência voluntária** ou **arrependimento eficaz** (tema da próxima etapa).
+
+| Ponto | Regra |
+|---|---|
+| Teoria adotada | **objetiva** (realística): a tentativa é punida com pena **menor** que a do crime consumado, porque expôs o bem a perigo, mas não o lesou |
+| Critério de redução | quanto **mais próximo da consumação**, **menor** a redução (mais perto de 1/3); quanto mais distante, maior a redução (mais perto de 2/3) |
+| Exceção | **crimes de atentado** (ou de empreendimento), em que a tentativa tem a **mesma pena** do crime consumado, como a **evasão mediante violência** ("evadir-se ou **tentar** evadir-se", art. 352) |
+| Natureza | a tentativa é **norma de extensão temporal**: amplia o alcance do tipo para abranger a execução incompleta (adequação típica **mediata**) |
+
+## Espécies de tentativa
+
+| Espécie | Conceito | Exemplo |
+|---|---|---|
+| **Perfeita** (acabada, crime falho) | o agente pratica **todos os atos** de execução, mas o resultado não ocorre | descarrega a arma na vítima, que sobrevive por socorro médico |
+| **Imperfeita** (inacabada) | o agente é **interrompido** durante a execução | é desarmado antes de terminar os disparos |
+| **Branca** (incruenta) | a vítima **não é atingida** | todos os tiros erram o alvo |
+| **Cruenta** | a vítima **é atingida** | a vítima é ferida, mas sobrevive |
+
+:::cp me
+O agente efetua todos os disparos que pretendia contra a vítima, que é socorrida e sobrevive. Trata-se de tentativa
+a) abandonada.
+b) imperfeita.
+c) perfeita, também chamada de crime falho.
+d) branca, necessariamente.
+e) inidônea.
+= C | Todos os atos de execução foram praticados.
+:::
+
+## Infrações que não admitem tentativa
+
+| Infração | Por quê |
+|---|---|
+| **Crimes culposos** | o resultado não é querido (exceção: **culpa imprópria**) |
+| **Crimes preterdolosos** | o resultado agravador não é querido |
+| **Contravenções penais** | a tentativa **não é punível** por lei (art. 4º da LCP), embora possa existir no plano dos fatos |
+| **Omissivos próprios** | ou o agente se omite (consumado) ou age (não há crime) |
+| **Unissubsistentes** | a conduta se realiza num **ato único** (injúria verbal) |
+| **Habituais** | ou há reiteração (consumado) ou não há crime |
+| **Crimes de atentado** | a tentativa já é punida como consumação |
+
+:::pegadinha Latrocínio admite tentativa
+O latrocínio é crime **qualificado pelo resultado**, mas **não é preterdoloso**: a morte pode ser **dolosa**. Por isso admite tentativa. Já a **lesão corporal seguida de morte**, essa sim preterdolosa, não admite.
+:::
+
+# Resumo em pontos-chave
+
+- Iter criminis: cogitação (impune), preparação (impune, salvo crime autônomo), execução, consumação; exaurimento.
+- Início da execução: teoria objetivo-formal (verbo do tipo), com temperamentos pela jurisprudência (plano do autor e perigo ao bem).
+- Consumação: todos os elementos do tipo (art. 14, I). Material: resultado; formal e mera conduta: conduta; permanente: prolonga.
+- Furto e roubo: inversão da posse, ainda que breve, sem posse mansa e pacífica (Súmula 582 e Tema 934). Latrocínio consumado com a morte, mesmo sem subtração (Súmula 610).
+- Tentativa: início da execução, não consumação, circunstâncias alheias. Pena reduzida de 1/3 a 2/3, conforme a proximidade da consumação. Teoria objetiva.
+- Crimes de atentado: tentativa com pena do consumado (art. 352).
+- Espécies: perfeita (crime falho) e imperfeita; branca e cruenta.
+- Não admitem tentativa: culposos (salvo culpa imprópria), preterdolosos, contravenções (impunível), omissivos próprios, unissubsistentes, habituais e de atentado. Latrocínio admite.
+
+# Bateria de questões
+
+:::cp me
+A fase do iter criminis que nunca é punida é
+a) a preparação.
+b) a cogitação.
+c) a execução.
+d) a consumação.
+e) o exaurimento.
+= B | Ninguém é punido pelo pensamento.
+:::
+
+:::cp me
+Os atos preparatórios, em regra,
+a) são sempre punidos nos crimes hediondos.
+b) caracterizam crime consumado.
+c) são punidos como tentativa.
+d) não são punidos, salvo quando a lei os tipifica como crime autônomo.
+e) são punidos com metade da pena.
+= D | Exemplo: associação criminosa (art. 288).
+:::
+
+:::cp me
+Diz-se o crime consumado quando
+a) o agente inicia a execução.
+b) a vítima registra a ocorrência.
+c) o agente é preso.
+d) o agente obtém o proveito pretendido.
+e) nele se reúnem todos os elementos de sua definição legal.
+= E | Art. 14, I, do CP.
+:::
+
+:::cp me
+Segundo o STJ, o crime de furto consuma-se
+a) apenas se o bem não for recuperado.
+b) apenas com a posse mansa e pacífica da coisa.
+c) com a inversão da posse do bem, ainda que por breve tempo, sendo prescindível a posse mansa e pacífica.
+d) somente quando o agente sai do campo de visão da vítima.
+e) com a venda da coisa a terceiro.
+= C | Tema 934 do STJ.
+:::
+
+:::cp me
+O agente mata a vítima para subtrair seus bens, mas foge sem levar nada, assustado com a chegada da polícia. Segundo o STF, há
+a) roubo consumado.
+b) homicídio simples.
+c) tentativa de latrocínio.
+d) latrocínio consumado.
+e) homicídio qualificado e tentativa de roubo, em concurso.
+= D | Súmula 610 do STF.
+:::
+
+:::cp me
+A tentativa é punida com a pena correspondente ao crime consumado diminuída de
+a) metade.
+b) um terço a metade.
+c) dois terços, sempre.
+d) um sexto a um terço.
+e) um a dois terços.
+= E | Art. 14, parágrafo único, do CP.
+:::
+
+:::cp me
+Na tentativa, o critério para fixar o percentual de redução da pena é
+a) a primariedade do agente.
+b) a maior ou menor proximidade da consumação, conforme o caminho percorrido.
+c) a gravidade abstrata do crime.
+d) o arrependimento do agente.
+e) a condição econômica da vítima.
+= B | Quanto mais perto da consumação, menor a redução.
+:::
+
+:::cp me
+Nos crimes de atentado, como a evasão mediante violência contra a pessoa (art. 352 do CP),
+a) a tentativa recebe a mesma pena do crime consumado.
+b) a tentativa tem a pena reduzida de dois terços.
+c) não há consumação.
+d) a tentativa é contravenção.
+e) a tentativa não é punível.
+= A | O tipo já descreve a conduta de "tentar evadir-se".
+:::
+
+:::cp me
+Tentativa em que a vítima não é atingida é chamada de
+a) cruenta.
+b) branca ou incruenta.
+c) perfeita.
+d) imperfeita.
+e) qualificada.
+= B | Na cruenta, a vítima é ferida.
+:::
+
+:::cp me
+Admite tentativa, segundo a doutrina,
+a) o latrocínio.
+b) a lesão corporal seguida de morte.
+c) a omissão de socorro.
+d) o homicídio culposo.
+e) a contravenção penal, com punição reduzida.
+= A | O latrocínio não é preterdoloso: a morte pode ser dolosa.
+:::

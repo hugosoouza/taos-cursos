@@ -681,5 +681,14 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "pen-3": [
+  {
+   "n": "Aula em PDF · Consumação e tentativa",
+   "f": "pmo-pen-3-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
