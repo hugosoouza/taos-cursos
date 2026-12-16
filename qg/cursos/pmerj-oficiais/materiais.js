@@ -1056,6 +1056,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Questões prejudiciais, exceções e incidentes de falsidade e de sanidade mental",
+   "f": "pmo-ppen-4-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
