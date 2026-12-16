@@ -45,6 +45,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Acesso à informação (Lei nº 12.527/2011) e LGPD (Lei nº 13.709/2018)",
+   "f": "pmo-adm-10-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ],
  "adm-2": [
