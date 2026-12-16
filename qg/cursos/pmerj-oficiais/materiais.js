@@ -52,6 +52,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Terceiro setor e parcerias",
+   "f": "pmo-adm-2-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
