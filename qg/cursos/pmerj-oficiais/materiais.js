@@ -583,6 +583,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Ordem social",
+   "f": "pmo-const-9-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
