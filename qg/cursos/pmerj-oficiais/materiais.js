@@ -614,5 +614,14 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "pen-1": [
+  {
+   "n": "Aula em PDF · Conceito, fontes e princípios do Direito Penal",
+   "f": "pmo-pen-1-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
