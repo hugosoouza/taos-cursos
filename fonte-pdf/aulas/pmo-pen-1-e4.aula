@@ -1,0 +1,235 @@
+---
+id: pmo-pen-1-e4
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Fundamentos e aplicação da lei penal
+etapa: 4
+total: 5
+titulo: Conflito aparente de normas
+tempo: 90
+objetivos: Identificar os requisitos do conflito aparente de normas penais ; Aplicar os princípios da especialidade, subsidiariedade, consunção e alternatividade ; Distinguir crime progressivo, progressão criminosa e fatos anterior e posterior impuníveis ; Resolver casos práticos com base na jurisprudência, como a Súmula 17 do STJ
+---
+# Introdução
+
+Na hora de registrar uma ocorrência, nem sempre é óbvio qual crime foi praticado. Um mesmo fato pode parecer se encaixar em dois ou mais tipos penais ao mesmo tempo. Quem invade uma casa para furtar comete violação de domicílio e furto? Quem falsifica um documento para aplicar um golpe responde por falsidade e estelionato?
+
+Esse é o **conflito aparente de normas**. Ele é "aparente" porque, no fim, só uma norma será aplicada. Para descobrir qual, a doutrina usa quatro princípios: **especialidade**, **subsidiariedade**, **consunção** e **alternatividade**.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Requisitos: **unidade de fato**, **pluralidade de normas** e **vigência simultânea**.
+- **Especialidade**: a norma especial tem **todos** os elementos da geral **mais** algum especializante (infanticídio x homicídio).
+- **Subsidiariedade**: a norma primária (mais grave) afasta a subsidiária (soldado de reserva). Pode ser **expressa** ("se o fato não constitui crime mais grave").
+- **Consunção**: o crime-meio ou o fato menos grave é absorvido (Súmula 17 do STJ: falso absorvido pelo estelionato).
+- **Alternatividade**: tipos com vários verbos; praticar mais de um, no mesmo contexto, é **um só crime** (tráfico).
+:::
+
+# Conceito e requisitos
+
+Há **conflito aparente de normas** quando um **único fato** parece estar descrito em **duas ou mais normas penais vigentes**, mas apenas uma delas deve ser aplicada. Não se confunde com o **concurso de crimes**, em que há vários crimes e várias penas.
+
+| Requisito | Significado |
+|---|---|
+| **Unidade de fato** | há uma só conduta ou um só contexto fático |
+| **Pluralidade de normas** | duas ou mais normas parecem incidir |
+| **Vigência simultânea** | todas estão em vigor; se uma revogou a outra, o problema é de **lei penal no tempo** |
+
+# Princípio da especialidade
+
+A norma **especial** prevalece sobre a **geral**. Especial é a norma que contém **todos os elementos** da geral e mais algum elemento **especializante**, que pode dizer respeito ao sujeito, ao objeto, ao modo de execução ou a outra circunstância.
+
+| Norma geral | Norma especial | Elemento especializante |
+|---|---|---|
+| Homicídio (art. 121) | **Infanticídio** (art. 123) | mãe, sob influência do estado puerperal, mata o próprio filho durante o parto ou logo após |
+| Homicídio culposo (art. 121, § 3º) | **Homicídio culposo na direção de veículo automotor** (art. 302 do CTB) | praticado na direção de veículo |
+| Importação de mercadoria proibida (contrabando, art. 334-A) | **Tráfico internacional de drogas** (art. 33 c/c art. 40, I, da Lei nº 11.343/2006) | a mercadoria é droga |
+| Crime comum do CP | **Crime militar** do CPM | circunstâncias do art. 9º do CPM (militar em serviço, em lugar sujeito à administração militar etc.) |
+
+:::exemplo Na prática
+Um sargento, em serviço, agride um cabo dentro do quartel. A lesão corporal está tanto no Código Penal (art. 129) quanto no Código Penal Militar. Pela **especialidade**, aplica-se o **CPM**, porque o fato reúne as circunstâncias que o tornam crime militar. O caso vai à Justiça Militar estadual.
+:::
+
+:::atencao
+A especialidade é verificada **em abstrato**, comparando os tipos penais, e **não depende da pena**: a norma especial pode ter pena maior ou menor que a geral. O infanticídio, por exemplo, tem pena **menor** que o homicídio, e mesmo assim prevalece.
+:::
+
+:::cp me
+A mãe que, sob a influência do estado puerperal, mata o próprio filho logo após o parto responde por infanticídio, e não por homicídio, em razão do princípio da
+a) consunção.
+b) alternatividade.
+c) insignificância.
+d) subsidiariedade.
+e) especialidade.
+= E | O infanticídio tem todos os elementos do homicídio e mais elementos especializantes.
+:::
+
+# Princípio da subsidiariedade
+
+A norma **subsidiária** descreve um grau **menor** de violação do mesmo bem jurídico e só se aplica quando a norma **principal** (mais grave) não incide. A doutrina a chama de **soldado de reserva**.
+
+| Espécie | Como aparece | Exemplo |
+|---|---|---|
+| **Expressa** | a própria lei avisa, com fórmulas como "se o fato não constitui crime mais grave" | **perigo para a vida ou saúde de outrem** (art. 132 do CP); **vias de fato** (art. 21 da LCP), "se o fato não constitui crime" |
+| **Tácita** | decorre da comparação dos tipos | o **constrangimento ilegal** (art. 146) é subsidiário em relação ao **roubo**, que contém o constrangimento como meio |
+
+:::pegadinha Subsidiariedade x especialidade
+Na **especialidade**, a norma especial é uma espécie da geral e as duas descrevem a mesma conduta com detalhes diferentes. Na **subsidiariedade**, as normas descrevem **graus diferentes** de ofensa ao mesmo bem: a mais grave engole a mais leve. Uma dica: se a lei diz "se o fato não constitui crime mais grave", é subsidiariedade expressa.
+:::
+
+# Princípio da consunção
+
+Pela **consunção** (ou absorção), o fato mais grave e mais amplo **absorve** fatos menos graves que funcionam como **meio** necessário, fase normal de preparação ou execução, ou **exaurimento** de outro crime.
+
+| Hipótese | Ideia | Exemplo |
+|---|---|---|
+| **Crime progressivo** | para chegar ao crime mais grave, o agente passa **necessariamente** por um menos grave, com **um só dolo** desde o início | para matar, o agente provoca lesões: responde só por **homicídio** |
+| **Progressão criminosa** | o agente quer um crime menor e, **depois**, muda de ideia e pratica um mais grave, no mesmo contexto | quer só ferir e, no curso da agressão, decide matar: responde só por **homicídio** |
+| **Fato anterior impunível** (ante factum) | o crime-meio se esgota no crime-fim | a **violação de domicílio** para praticar furto fica absorvida |
+| **Fato posterior impunível** (post factum) | ato que apenas **aproveita** ou assegura o proveito do crime anterior, sem nova vítima | o ladrão que **destrói** a coisa que furtou não responde por **dano** |
+
+:::juris Súmula 17 do STJ
+Quando o **falso** se exaure no **estelionato**, sem mais potencialidade lesiva, é por este **absorvido**. Se o documento falso puder ser usado em outros golpes, não há absorção e o agente responde pelos dois crimes.
+:::
+
+:::juris Porte de arma e homicídio
+O STJ entende que o **porte ilegal de arma** fica absorvido pelo **homicídio** quando a arma é portada **apenas** para praticar aquele crime, no mesmo contexto. Se o agente já portava a arma antes, de forma autônoma, ou continua com ela depois, há **concurso de crimes**.
+:::
+
+:::cp me
+O agente falsifica uma carteira de identidade e a utiliza uma única vez para abrir crediário e obter mercadorias em loja, sem que o documento tenha outra potencialidade lesiva. Segundo o STJ, o agente responde
+a) por nenhum crime, por se tratar de crime impossível.
+b) pelos crimes de falsificação e estelionato, em concurso material.
+c) apenas pelo estelionato, que absorve o falso.
+d) apenas pela falsificação, crime mais grave.
+e) por uso de documento falso e estelionato, em concurso formal.
+= C | Súmula 17 do STJ: consunção.
+:::
+
+# Princípio da alternatividade
+
+Aplica-se aos **tipos mistos alternativos** (ou de conteúdo variado), que descrevem **vários verbos** para o mesmo crime. Se o agente pratica mais de um verbo, **no mesmo contexto fático** e em relação ao **mesmo objeto material**, comete **um só crime**.
+
+:::exemplo Na prática
+Uma guarnição surpreende um suspeito que **guardava** drogas em casa, **transportava** parte delas no carro e estava prestes a **vendê-las**. Os três verbos estão no art. 33 da Lei de Drogas. Como se trata do mesmo contexto e da mesma droga, há **um único crime de tráfico**. A quantidade de condutas pode influenciar a pena, mas não multiplica o número de crimes.
+:::
+
+:::atencao
+Parte da doutrina diz que a alternatividade não é propriamente um critério de conflito de **normas**, porque há uma só norma com vários verbos. Para a prova, basta saber que ela leva ao **crime único** nos tipos mistos alternativos. Já nos tipos **mistos cumulativos**, cada conduta é um crime diferente.
+:::
+
+# Resumo em pontos-chave
+
+- Conflito aparente: um fato, várias normas vigentes, só uma se aplica. Não é concurso de crimes.
+- Especialidade: norma especial contém a geral e algo a mais; análise em abstrato; independe da pena (infanticídio, CTB, crimes militares).
+- Subsidiariedade: norma mais grave afasta a menos grave; expressa ("se o fato não constitui crime mais grave", art. 132 do CP, vias de fato) ou tácita.
+- Consunção: crime progressivo, progressão criminosa, fato anterior impunível (violação de domicílio para furtar) e fato posterior impunível (dano à coisa furtada).
+- Súmula 17 do STJ: falso que se exaure no estelionato é absorvido. Porte de arma absorvido pelo homicídio só no mesmo contexto.
+- Alternatividade: tipos mistos alternativos; vários verbos no mesmo contexto e objeto, crime único (tráfico).
+
+# Bateria de questões
+
+:::cp me
+São requisitos do conflito aparente de normas penais
+a) sucessão de leis no tempo.
+b) concurso material de crimes.
+c) pluralidade de fatos e unidade de normas.
+d) unidade de fato, pluralidade de normas e vigência simultânea delas.
+e) pluralidade de agentes e de vítimas.
+= D | Se não houver vigência simultânea, o problema é de lei penal no tempo.
+:::
+
+:::cp me
+O homicídio culposo praticado na direção de veículo automotor é punido pelo Código de Trânsito Brasileiro, e não pelo Código Penal, em razão do princípio da
+a) consunção.
+b) especialidade.
+c) subsidiariedade.
+d) alternatividade.
+e) territorialidade.
+= B | O art. 302 do CTB tem elemento especializante.
+:::
+
+:::cp me
+O tipo penal de perigo para a vida ou saúde de outrem (art. 132 do CP) prevê a pena "se o fato não constitui crime mais grave". Trata-se de exemplo de
+a) subsidiariedade expressa.
+b) consunção.
+c) alternatividade.
+d) progressão criminosa.
+e) especialidade.
+= A | A própria lei indica o caráter subsidiário.
+:::
+
+:::cp me
+Pelo princípio da consunção,
+a) a lei posterior revoga a anterior.
+b) aplica-se sempre a norma com pena menor.
+c) a norma especial afasta a geral.
+d) o fato mais amplo e grave absorve outros menos amplos que funcionam como meio de preparação, execução ou exaurimento.
+e) o agente que pratica vários verbos responde por vários crimes.
+= D | É a lógica da absorção.
+:::
+
+:::cp me
+O agente invade residência alheia com a finalidade exclusiva de subtrair objetos, o que efetivamente faz. Ele responde
+a) apenas por furto, ficando a violação de domicílio absorvida.
+b) apenas por violação de domicílio.
+c) por roubo.
+d) por furto e dano.
+e) por violação de domicílio e furto, em concurso material.
+= A | A violação de domicílio é fato anterior impunível (crime-meio).
+:::
+
+:::cp me
+O ladrão que, após furtar um aparelho celular, o destrói para não ser identificado
+a) responde apenas por dano.
+b) não responde por nenhum crime.
+c) responde por furto qualificado.
+d) responde por furto e dano, em concurso material.
+e) responde apenas por furto, sendo o dano fato posterior impunível.
+= E | O dano à própria coisa furtada não atinge nova vítima.
+:::
+
+:::cp me
+O agente inicia agressão com a intenção de apenas lesionar a vítima, mas, no curso da ação, decide matá-la, o que faz. Trata-se de
+a) especialidade.
+b) crime progressivo.
+c) progressão criminosa.
+d) concurso material entre lesão e homicídio.
+e) alternatividade.
+= C | Houve mudança de dolo no mesmo contexto; responde só por homicídio.
+:::
+
+:::cp me
+No crime progressivo,
+a) o agente muda de dolo durante a execução.
+b) o agente, desde o início, quer o crime mais grave e passa necessariamente por um crime menos grave para alcançá-lo.
+c) há pluralidade de crimes com penas somadas.
+d) o agente pratica crimes independentes em contextos diferentes.
+e) aplica-se a norma subsidiária.
+= B | É o caso de quem provoca lesões para matar.
+:::
+
+:::cp me
+Indivíduo é flagrado transportando e guardando a mesma porção de cocaína, que pretendia vender. Ele responde
+a) por tráfico e associação para o tráfico.
+b) por dois crimes, em continuidade delitiva.
+c) apenas por posse para consumo pessoal.
+d) por três crimes de tráfico, em concurso material.
+e) por um único crime de tráfico, em razão da alternatividade.
+= E | O art. 33 da Lei de Drogas é tipo misto alternativo.
+:::
+
+:::cp me
+Segundo o STJ, o porte ilegal de arma de fogo é absorvido pelo homicídio
+a) nunca, pois os bens jurídicos são diferentes.
+b) somente se o agente for primário.
+c) em qualquer hipótese.
+d) quando a arma é portada apenas para a prática do homicídio, no mesmo contexto fático.
+e) apenas se a arma for de uso permitido.
+= D | Fora desse contexto, há concurso de crimes.
+:::

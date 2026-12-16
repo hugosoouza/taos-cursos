@@ -636,6 +636,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Conflito aparente de normas",
+   "f": "pmo-pen-1-e4.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
