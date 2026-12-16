@@ -824,5 +824,14 @@ window.TATICO_PDF = {
     3
    ]
   }
+ ],
+ "pen-8": [
+  {
+   "n": "Aula em PDF · Crimes contra a dignidade sexual e contra a família",
+   "f": "pmo-pen-8-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
