@@ -1197,6 +1197,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Crimes de responsabilidade dos funcionários públicos",
+   "f": "pmo-ppen-8-e4.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
