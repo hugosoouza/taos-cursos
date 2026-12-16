@@ -1153,6 +1153,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Prisão preventiva e prisão temporária",
+   "f": "pmo-ppen-7-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
