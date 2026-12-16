@@ -763,6 +763,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Povos indígenas e quilombolas",
+   "f": "pmo-dh-5-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ],
  "dpm-1": [
