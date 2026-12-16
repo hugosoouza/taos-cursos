@@ -255,6 +255,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Responsabilidade do Estado e controle",
+   "f": "pmo-adm-9-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
