@@ -757,5 +757,14 @@ window.TATICO_PDF = {
     3
    ]
   }
+ ],
+ "pen-6": [
+  {
+   "n": "Aula em PDF · Espécies de pena e medida de segurança",
+   "f": "pmo-pen-6-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
