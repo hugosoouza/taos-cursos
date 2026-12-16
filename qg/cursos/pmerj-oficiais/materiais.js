@@ -659,6 +659,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Desigualdades e grupos vulneráveis",
+   "f": "pmo-dh-2-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ],
  "dpm-1": [
