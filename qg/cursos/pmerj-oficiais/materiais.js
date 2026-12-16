@@ -1204,6 +1204,13 @@ window.TATICO_PDF = {
    "a": [
     4
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Procedimentos",
+   "f": "pmo-ppen-8-ex.pdf",
+   "a": [
+    5
+   ]
   }
  ]
 };
