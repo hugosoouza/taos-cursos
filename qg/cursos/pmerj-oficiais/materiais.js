@@ -869,6 +869,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Crimes contra a Administração",
+   "f": "pmo-pen-9-ex.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
