@@ -703,6 +703,13 @@ window.TATICO_PDF = {
    "a": [
     5
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Igualdade racial",
+   "f": "pmo-dh-3-ex.pdf",
+   "a": [
+    6
+   ]
   }
  ],
  "dpm-1": [
