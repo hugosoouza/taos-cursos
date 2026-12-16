@@ -651,5 +651,14 @@ window.TATICO_PDF = {
     5
    ]
   }
+ ],
+ "pen-2": [
+  {
+   "n": "Aula em PDF · Classificação das infrações e conceito de crime",
+   "f": "pmo-pen-2-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };

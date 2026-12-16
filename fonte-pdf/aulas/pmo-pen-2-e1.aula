@@ -1,0 +1,274 @@
+---
+id: pmo-pen-2-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime: fato típico
+etapa: 1
+total: 4
+titulo: Classificação das infrações e conceito de crime
+tempo: 90
+objetivos: Distinguir crime e contravenção penal pela pena e pelas regras próprias de cada um ; Conhecer os conceitos formal, material e analítico de crime ; Identificar sujeitos e objetos do crime ; Dominar as principais classificações doutrinárias dos crimes
+---
+# Introdução
+
+Esta etapa abre a **teoria do crime**, a parte mais técnica do Direito Penal e a que mais aparece nas provas. Antes de estudar cada elemento do crime, você precisa saber o que é uma **infração penal**, como se distinguem **crimes** e **contravenções** e qual é a linguagem que a doutrina usa para classificar os delitos.
+
+Essas classificações não são decoreba inútil. Saber que um crime é **permanente**, por exemplo, significa saber que o flagrante é possível enquanto durar a permanência, o que muda completamente a atuação da guarnição num cárcere privado ou num depósito de drogas.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Crime: **reclusão** ou **detenção**. Contravenção: **prisão simples** e/ou **multa** (art. 1º da LICP).
+- Contravenção: **tentativa não é punível**; não há extraterritorialidade; sempre na **Justiça estadual**.
+- Conceito analítico tripartido: **fato típico + ilícito + culpável**.
+- Fato típico: **conduta**, **resultado**, **nexo causal** e **tipicidade**.
+- Crime **permanente**: a consumação se prolonga no tempo, e o **flagrante** cabe enquanto não cessar a permanência.
+:::
+
+# Infração penal: crime e contravenção
+
+O Brasil adota o sistema **dicotômico** (ou binário): a **infração penal** é o gênero, que tem duas espécies, o **crime** (ou delito, que são sinônimos) e a **contravenção penal** (às vezes chamada de crime anão).
+
+:::doc Lei de Introdução ao Código Penal (Decreto-Lei nº 3.914/1941), art. 1º
+Art 1º Considera-se crime a infração penal que a lei comina pena de reclusão ou de detenção, quer isoladamente, quer alternativa ou cumulativamente com a pena de multa; contravenção, a infração penal a que a lei comina, isoladamente, pena de prisão simples ou de multa, ou ambas, alternativa ou cumulativamente.
+:::
+
+A diferença entre os dois é de **grau**, e não de essência: a escolha é **política**, feita pelo legislador conforme a gravidade da conduta.
+
+| Ponto | Crime | Contravenção |
+|---|---|---|
+| Pena | **reclusão** ou **detenção** (com ou sem multa) | **prisão simples** e/ou **multa** |
+| Tentativa | punível (art. 14, II, do CP) | **não é punível** (art. 4º da LCP) |
+| Extraterritorialidade | possível (art. 7º do CP) | **não** se aplica: só contravenção praticada **no território nacional** (art. 2º da LCP) |
+| Ação penal | pública ou privada, conforme a lei | **pública incondicionada** (art. 17 da LCP) |
+| Limite de cumprimento | **40 anos** (art. 75 do CP) | **5 anos** (art. 10 da LCP) |
+| Competência | estadual ou federal | sempre **Justiça estadual**, mesmo contra bens da União (art. 109, IV, da CF; **Súmula 38 do STJ**) |
+
+:::juris Porte de maconha para consumo
+O STF decidiu que o **porte de maconha para consumo pessoal** (art. 28 da Lei de Drogas) **não tem natureza penal**: continua ilícito, mas as consequências são **administrativas** (advertência e medida educativa), e fixou a presunção de usuário para quem porta até **40 gramas** ou **6 plantas fêmeas**, presunção que pode ser afastada por outros indícios de tráfico (RE 635.659, **Tema 506**). Para outras drogas, o art. 28 continua sendo tratado como infração penal sem pena privativa de liberdade.
+:::
+
+:::cp me
+Considera-se contravenção penal a infração a que a lei comina
+a) qualquer pena inferior a dois anos.
+b) reclusão, isolada ou cumulativamente com multa.
+c) detenção, alternativamente com multa.
+d) prisão simples ou multa, isolada, alternativa ou cumulativamente.
+e) reclusão ou detenção, apenas.
+= D | Art. 1º da Lei de Introdução ao Código Penal.
+:::
+
+# Conceito de crime
+
+| Conceito | Definição |
+|---|---|
+| **Formal** | crime é toda conduta que a **lei** descreve como crime e à qual comina pena |
+| **Material** | crime é a conduta que **lesa ou expõe a perigo** bens jurídicos relevantes |
+| **Analítico** | decompõe o crime em seus **elementos** estruturais |
+
+No conceito **analítico**, prevalece a teoria **tripartida**: crime é **fato típico**, **ilícito** (antijurídico) e **culpável**. Há também a teoria **bipartida**, para a qual o crime é só fato típico e ilícito, e a culpabilidade é **pressuposto da pena**.
+
+| Elemento | O que exige | Exclusão (exemplos) |
+|---|---|---|
+| **Fato típico** | conduta, resultado, nexo causal e tipicidade | coação física irresistível, insignificância |
+| **Ilicitude** | contrariedade ao direito | legítima defesa, estado de necessidade, estrito cumprimento do dever legal, exercício regular de direito |
+| **Culpabilidade** | imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa | menoridade, erro de proibição inevitável, coação moral irresistível |
+
+## Tipicidade formal e material
+
+A **tipicidade formal** é a adequação do fato à descrição legal. A **tipicidade material** exige que a conduta cause **lesão ou perigo relevante** ao bem jurídico. É por isso que o **princípio da insignificância** afasta a tipicidade: o fato se encaixa no texto da lei, mas não ofende de forma significativa o bem protegido.
+
+:::atencao
+Para a teoria da **tipicidade conglobante** (Zaffaroni), também não é típica a conduta **determinada ou fomentada** pelo próprio ordenamento jurídico, como o **estrito cumprimento do dever legal**. Para a doutrina tradicional, essas situações excluem a **ilicitude**, e não a tipicidade. Na prova, salvo se a questão mencionar a teoria conglobante, siga o CP: o estrito cumprimento do dever legal é **excludente de ilicitude** (art. 23, III).
+:::
+
+# Sujeitos e objetos do crime
+
+| Elemento | Conceito | Observação |
+|---|---|---|
+| **Sujeito ativo** | quem pratica a conduta | a **pessoa jurídica** pode ser sujeito ativo de crime **ambiental** (art. 225, § 3º, da CF) |
+| **Sujeito passivo formal** (constante) | o **Estado**, titular do direito de punir | está presente em todos os crimes |
+| **Sujeito passivo material** (eventual) | o **titular do bem jurídico** atingido | pessoa física, jurídica ou a coletividade |
+| **Objeto jurídico** | o **bem jurídico** protegido | no furto, o patrimônio |
+| **Objeto material** | a **pessoa ou coisa** sobre a qual recai a conduta | no furto, a coisa subtraída |
+
+:::pegadinha Crime vago
+Crime **vago** é aquele cujo sujeito passivo é uma **coletividade sem personalidade jurídica**, como a sociedade no **tráfico de drogas** ou a família no **ato obsceno**. Não confunda com crime sem vítima: no crime vago há vítima, mas ela é indeterminada.
+:::
+
+:::cp me
+No crime de furto de um celular, o objeto jurídico e o objeto material são, respectivamente,
+a) o patrimônio e o celular.
+b) o Estado e a vítima.
+c) a vítima e o celular.
+d) o patrimônio e o Estado.
+e) o celular e o patrimônio.
+= A | Objeto jurídico é o bem protegido; objeto material é a coisa atingida.
+:::
+
+# Classificações dos crimes
+
+## Quanto ao sujeito ativo
+
+| Classificação | Conceito | Exemplo |
+|---|---|---|
+| **Comum** | pode ser praticado por **qualquer pessoa** | furto, homicídio |
+| **Próprio** | exige **qualidade especial** do agente, mas **admite coautoria e participação** | peculato (funcionário público) |
+| **De mão própria** | só pode ser praticado **pessoalmente** pelo agente; em regra, **não admite coautoria**, só participação | falso testemunho |
+
+## Quanto ao resultado
+
+| Classificação | Conceito | Exemplo |
+|---|---|---|
+| **Material** | o tipo descreve conduta e **resultado naturalístico**, e exige o resultado para a consumação | homicídio, furto |
+| **Formal** (de consumação antecipada) | o tipo descreve um resultado, mas **não exige** que ele ocorra para a consumação | extorsão mediante sequestro, concussão |
+| **De mera conduta** | o tipo **não descreve** resultado naturalístico | violação de domicílio, porte ilegal de arma |
+
+:::juris Súmulas sobre consumação
+- O crime de **extorsão** consuma-se **independentemente da obtenção da vantagem** indevida (STJ, **Súmula 96**): é crime formal.
+- A **corrupção de menores** (art. 244-B do ECA) é crime **formal** e dispensa prova da efetiva corrupção (STJ, **Súmula 500**).
+:::
+
+## Quanto ao momento consumativo
+
+| Classificação | Conceito | Exemplo |
+|---|---|---|
+| **Instantâneo** | a consumação ocorre num **momento** determinado | furto |
+| **Permanente** | a consumação **se prolonga no tempo** pela vontade do agente | sequestro, cárcere privado, extorsão mediante sequestro, **guardar** ou **ter em depósito** drogas |
+| **Instantâneo de efeitos permanentes** | a consumação é instantânea, mas os **efeitos** são duradouros | homicídio, bigamia |
+
+:::exemplo Na prática
+Uma denúncia anônima indica que há drogas **guardadas** numa casa. Como "guardar" e "ter em depósito" são condutas **permanentes**, o crime está se consumando enquanto a droga estiver lá, o que caracteriza **flagrante** (art. 303 do CPP). O STF, porém, exige **fundadas razões**, justificadas posteriormente, para o ingresso em domicílio sem mandado (**Tema 280**). A denúncia anônima isolada, sem outras diligências, não basta.
+:::
+
+## Outras classificações
+
+| Classificação | Conceito |
+|---|---|
+| **Dano** x **perigo** | o crime de dano exige lesão ao bem; o de perigo basta a exposição a risco, que pode ser **concreto** (precisa ser provado) ou **abstrato** (presumido pela lei) |
+| **Unissubjetivo** x **plurissubjetivo** | o primeiro pode ser praticado por uma pessoa; o segundo exige **várias** (associação criminosa, rixa) |
+| **Unissubsistente** x **plurissubsistente** | o primeiro se realiza com **um só ato** e não admite tentativa; o segundo, com vários atos |
+| **Comissivo** x **omissivo** | ação x omissão; o omissivo pode ser **próprio** (a omissão está no tipo, como a omissão de socorro) ou **impróprio** (quem tinha o dever de agir responde pelo resultado) |
+| **Habitual** | exige **reiteração** de atos que revelam um estilo de vida (exercício ilegal da medicina); em regra não admite tentativa |
+| **Simples**, **qualificado** e **privilegiado** | tipo básico; tipo com nova pena, maior (qualificado) ou menor (privilegiado) |
+| **De ação múltipla** | tipo com **vários verbos** (tráfico) |
+
+# Resumo em pontos-chave
+
+- Infração penal = crime (reclusão ou detenção) + contravenção (prisão simples e/ou multa). Diferença de grau, escolha política.
+- Contravenção: tentativa impunível, sem extraterritorialidade, ação pública incondicionada, limite de 5 anos, Justiça estadual (Súmula 38 do STJ).
+- Porte de maconha para consumo: ilícito sem natureza penal, presunção de 40 g ou 6 plantas fêmeas (Tema 506).
+- Crime: conceito formal, material e analítico. Tripartido: fato típico, ilícito e culpável.
+- Fato típico: conduta, resultado, nexo e tipicidade (formal e material). Insignificância afasta a tipicidade material.
+- Sujeito ativo (PJ em crimes ambientais); passivo formal (Estado) e material (titular do bem); objeto jurídico e material; crime vago.
+- Comum, próprio (admite coautoria) e de mão própria (falso testemunho).
+- Material, formal (extorsão, Súmula 96) e de mera conduta (violação de domicílio).
+- Instantâneo, permanente (flagrante enquanto durar) e instantâneo de efeitos permanentes.
+- Dano e perigo (concreto e abstrato); unissubjetivo e plurissubjetivo; unissubsistente e plurissubsistente; omissivo próprio e impróprio; habitual.
+
+# Bateria de questões
+
+:::cp me
+Segundo a Lei de Introdução ao Código Penal, considera-se crime a infração penal à qual a lei comina pena de
+a) prestação de serviços à comunidade.
+b) prisão simples e multa.
+c) prisão simples.
+d) multa, isoladamente.
+e) reclusão ou detenção, isoladamente, ou alternativa ou cumulativamente com multa.
+= E | Art. 1º da LICP.
+:::
+
+:::cp me
+Sobre as contravenções penais, é correto afirmar que
+a) a tentativa é punível com a pena reduzida.
+b) a tentativa de contravenção não é punível.
+c) aplica-se a lei brasileira à contravenção praticada no estrangeiro.
+d) são julgadas pela Justiça Federal quando atingem bens da União.
+e) o limite de cumprimento da pena é de 40 anos.
+= B | Art. 4º da LCP.
+:::
+
+:::cp me
+Contravenção penal praticada em detrimento de bens da União será julgada
+a) pela Justiça Eleitoral.
+b) pela Justiça Federal.
+c) pela Justiça estadual.
+d) pela Justiça Militar.
+e) pelo STJ.
+= C | Súmula 38 do STJ e art. 109, IV, da CF.
+:::
+
+:::cp me
+Pela teoria tripartida, crime é
+a) fato ilícito e punível.
+b) fato típico, ilícito, culpável e punível.
+c) conduta e resultado.
+d) fato típico e culpável.
+e) fato típico, ilícito e culpável.
+= E | É a concepção majoritária.
+:::
+
+:::cp me
+O princípio da insignificância, quando aplicado, exclui
+a) a tipicidade material.
+b) a punibilidade.
+c) a imputabilidade.
+d) a ilicitude.
+e) a culpabilidade.
+= A | O fato é formalmente típico, mas não lesa de forma relevante o bem jurídico.
+:::
+
+:::cp me
+O crime de peculato, que exige do agente a condição de funcionário público, mas admite coautoria e participação, é classificado como crime
+a) comum.
+b) próprio.
+c) de mão própria.
+d) vago.
+e) habitual.
+= B | O crime de mão própria, como o falso testemunho, não admite coautoria.
+:::
+
+:::cp me
+Crime em que o tipo penal descreve conduta e resultado naturalístico, mas a consumação ocorre independentemente da produção desse resultado, é crime
+a) permanente.
+b) habitual.
+c) material.
+d) formal.
+e) de mera conduta.
+= D | É o caso da extorsão (Súmula 96 do STJ).
+:::
+
+:::cp me
+A violação de domicílio, cujo tipo não descreve qualquer resultado naturalístico, é crime
+a) material.
+b) formal.
+c) de mera conduta.
+d) de dano.
+e) preterdoloso.
+= C | O tipo descreve apenas o comportamento.
+:::
+
+:::cp me
+No crime de extorsão mediante sequestro, a vítima é mantida em cativeiro por vários dias. Durante todo esse período,
+a) não é possível a prisão em flagrante, pois o crime já se consumou no primeiro dia.
+b) é possível a prisão em flagrante, por se tratar de crime permanente.
+c) só é possível a prisão preventiva.
+d) a prisão depende de mandado judicial em qualquer hipótese.
+e) o crime é instantâneo de efeitos permanentes.
+= B | Art. 303 do CPP.
+:::
+
+:::cp me
+Crime que só pode ser praticado com a reiteração de atos que revelam um estilo de vida do agente, como o exercício ilegal da medicina, é crime
+a) plurissubjetivo.
+b) formal.
+c) vago.
+d) habitual.
+e) permanente.
+= D | Em regra, não admite tentativa.
+:::
