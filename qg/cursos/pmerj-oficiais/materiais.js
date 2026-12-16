@@ -742,6 +742,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Concurso de crimes",
+   "f": "pmo-pen-5-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };

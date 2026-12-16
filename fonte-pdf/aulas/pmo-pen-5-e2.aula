@@ -1,0 +1,248 @@
+---
+id: pmo-pen-5-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Concurso de pessoas e de crimes
+etapa: 2
+total: 3
+titulo: Concurso de crimes
+tempo: 90
+objetivos: Distinguir concurso material, concurso formal próprio e impróprio e crime continuado ; Aplicar os sistemas de cúmulo material e de exasperação da pena ; Dominar os requisitos do crime continuado e a fração de aumento conforme a Súmula 659 do STJ ; Conhecer o limite de 40 anos e as regras de multa e prescrição no concurso de crimes
+---
+# Introdução
+
+Na etapa anterior, várias pessoas praticavam um crime. Agora é o contrário: uma pessoa pratica **vários crimes**. O assaltante que, dentro de um ônibus, rouba dez passageiros comete dez roubos? Um só? Como se calcula a pena?
+
+A resposta está no **concurso de crimes** (arts. 69 a 72 do CP). Há três espécies, cada uma com sua forma de somar ou aumentar as penas. O tema é muito cobrado em provas, quase sempre com casos práticos, e é essencial para a discursiva.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Concurso material** (art. 69): **várias** condutas, vários crimes: **somam-se** as penas.
+- **Concurso formal** (art. 70): **uma** conduta, vários crimes: aplica-se a pena mais grave, aumentada de **1/6 até 1/2**; se houver **desígnios autônomos**, somam-se as penas.
+- **Crime continuado** (art. 71): várias condutas, crimes da **mesma espécie**, mesmas condições de **tempo, lugar e modo**: pena de um só, aumentada de **1/6 a 2/3**.
+- Fração do continuado pelo **número de crimes** (Súmula 659 do STJ).
+- Penas de **multa**: aplicadas **distinta e integralmente** (art. 72). Limite de cumprimento: **40 anos** (art. 75).
+:::
+
+# Concurso material
+
+:::doc Código Penal, art. 69, caput
+Art. 69 - Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplicam-se cumulativamente as penas privativas de liberdade em que haja incorrido. No caso de aplicação cumulativa de penas de reclusão e de detenção, executa-se primeiro aquela.
+:::
+
+| Ponto | Regra |
+|---|---|
+| Condutas | **mais de uma** ação ou omissão |
+| Crimes | dois ou mais, **idênticos** (homogêneo) ou **não** (heterogêneo) |
+| Sistema de aplicação | **cúmulo material**: as penas são **somadas** |
+| Ordem de execução | primeiro a **reclusão**, depois a **detenção** |
+
+:::exemplo Na prática
+Um homem furta um carro de madrugada e, horas depois, usa o mesmo carro para atropelar intencionalmente um desafeto. São duas condutas distintas e dois crimes diferentes: **furto** e **homicídio**, em **concurso material**. As penas serão somadas.
+:::
+
+# Concurso formal
+
+:::doc Código Penal, art. 70
+Art. 70 - Quando o agente, mediante uma só ação ou omissão, pratica dois ou mais crimes, idênticos ou não, aplica-se-lhe a mais grave das penas cabíveis ou, se iguais, somente uma delas, mas aumentada, em qualquer caso, de um sexto até metade. As penas aplicam-se, entretanto, cumulativamente, se a ação ou omissão é dolosa e os crimes concorrentes resultam de desígnios autônomos, consoante o disposto no artigo anterior.
+Parágrafo único - Não poderá a pena exceder a que seria cabível pela regra do art. 69 deste Código.
+:::
+
+| Espécie | Característica | Sistema |
+|---|---|---|
+| **Formal próprio** (perfeito) | uma conduta, vários crimes, **sem** desígnios autônomos (em regra, crimes culposos, ou um doloso e outro culposo) | **exasperação**: a pena mais grave, aumentada de **1/6 a 1/2** |
+| **Formal impróprio** (imperfeito) | uma conduta **dolosa**, vários crimes, **com desígnios autônomos** (o agente quer, ou aceita, cada resultado) | **cúmulo material**: as penas são **somadas** |
+
+O parágrafo único cria o **concurso material benéfico**: a exasperação do concurso formal nunca pode resultar em pena **maior** do que a soma das penas (regra do art. 69).
+
+:::exemplo Na prática
+Um motorista, distraído com o celular, atropela três pedestres num ponto de ônibus, que morrem. Há uma só conduta culposa e três homicídios culposos: **concurso formal próprio**, com a pena de um homicídio culposo aumentada (em regra, a fração cresce com o número de vítimas). Diferente é o caso de quem detona uma bomba num carro querendo matar os três ocupantes: uma só conduta, mas com **desígnios autônomos** em relação a cada morte. É **concurso formal impróprio**, e as penas dos três homicídios são **somadas**.
+:::
+
+:::juris Roubo contra várias vítimas
+O STJ entende que o roubo praticado **no mesmo contexto** contra **vítimas diferentes**, com patrimônios distintos (como o assalto aos passageiros de um ônibus), configura **concurso formal** de crimes, e não crime único. Se a subtração atinge patrimônio de **uma só** vítima, ainda que outras pessoas sejam ameaçadas, há **crime único**.
+:::
+
+:::cp me
+O agente, em um único contexto e com uma só ação, subtrai mediante grave ameaça os celulares de cinco passageiros de um ônibus. Segundo o STJ, há
+a) crime continuado.
+b) um roubo e quatro tentativas.
+c) crime único de roubo.
+d) concurso formal de crimes de roubo.
+e) concurso material de crimes de roubo.
+= D | Patrimônios distintos atingidos no mesmo contexto.
+:::
+
+# Crime continuado
+
+:::doc Código Penal, art. 71
+Art. 71 - Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes da mesma espécie e, pelas condições de tempo, lugar, maneira de execução e outras semelhantes, devem os subseqüentes ser havidos como continuação do primeiro, aplica-se-lhe a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, aumentada, em qualquer caso, de um sexto a dois terços.
+Parágrafo único - Nos crimes dolosos, contra vítimas diferentes, cometidos com violência ou grave ameaça à pessoa, poderá o juiz, considerando a culpabilidade, os antecedentes, a conduta social e a personalidade do agente, bem como os motivos e as circunstâncias, aumentar a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, até o triplo, observadas as regras do parágrafo único do art. 70 e do art. 75 deste Código.
+:::
+
+O crime continuado é uma **ficção jurídica** criada por política criminal: vários crimes são tratados como **um só**, para fins de pena.
+
+| Requisito | Observação |
+|---|---|
+| **Pluralidade de condutas** | mais de uma ação ou omissão |
+| **Crimes da mesma espécie** | previstos no **mesmo tipo penal** (furto e furto qualificado sim; furto e roubo não, segundo o STJ) |
+| **Condições de tempo** | a jurisprudência costuma aceitar intervalo de até **30 dias** entre os crimes |
+| **Condições de lugar** | mesma cidade ou cidades vizinhas |
+| **Maneira de execução** | mesmo modo de agir |
+| **Unidade de desígnios** | o STJ adota a teoria **objetivo-subjetiva**: os crimes devem fazer parte de um **plano** comum; a **habitualidade criminosa** afasta a continuidade |
+
+:::juris Súmula 659 do STJ
+A fração de aumento em razão da prática de crime continuado deve ser fixada de acordo com o **número de delitos** cometidos: **1/6** para duas infrações, **1/5** para três, **1/4** para quatro, **1/3** para cinco, **1/2** para seis e **2/3** para sete ou mais.
+:::
+
+| Espécie | Aumento |
+|---|---|
+| **Comum** (caput) | de **1/6 a 2/3**, conforme o número de crimes |
+| **Específico** (parágrafo único): crimes **dolosos**, **vítimas diferentes**, **violência ou grave ameaça** | **até o triplo**, observados o concurso material benéfico e o limite de 40 anos |
+
+:::exemplo Na prática
+Um caixa de supermercado subtrai pequenas quantias da gaveta todos os dias, durante duas semanas, sempre do mesmo modo. São vários furtos, da mesma espécie, nas mesmas condições: **crime continuado**, com a pena de um furto aumentada conforme o número de subtrações. Já o assaltante que roubou cinco pessoas diferentes, em dias seguidos, na mesma região e com o mesmo modo de agir, pode ter a pena aumentada **até o triplo** (continuidade específica), porque os crimes envolveram grave ameaça contra vítimas diferentes.
+:::
+
+:::cp me
+Segundo a Súmula 659 do STJ, no crime continuado comum com quatro infrações, a fração de aumento deve ser de
+a) 1/3.
+b) 2/3.
+c) 1/6.
+d) 1/5.
+e) 1/4.
+= E | A fração cresce com o número de crimes.
+:::
+
+# Regras comuns
+
+| Regra | Conteúdo |
+|---|---|
+| **Multa** (art. 72) | no concurso de crimes, as penas de multa são aplicadas **distinta e integralmente**, sem exasperação |
+| **Limite** (art. 75) | o tempo de cumprimento das penas privativas de liberdade não pode ser superior a **40 anos** (Lei nº 13.964/2019); se a soma for maior, as penas são **unificadas** para atender ao limite |
+| **Nova condenação** | por fato **posterior** ao início do cumprimento, faz-se nova unificação, desprezando-se o período já cumprido |
+| **Prescrição** (art. 119) | no concurso de crimes, a extinção da punibilidade incide sobre a pena de **cada um, isoladamente** |
+| **Continuado e prescrição** | a prescrição é regulada pela pena imposta na sentença, **não se computando o acréscimo** decorrente da continuação (Súmula 497 do STF) |
+
+:::atencao
+O limite de 40 anos serve só para o **cumprimento** da pena. Os benefícios da execução, como a progressão de regime e o livramento condicional, são calculados sobre a **pena total** aplicada, e não sobre o limite unificado (Súmula 715 do STF).
+:::
+
+# Resumo em pontos-chave
+
+- Concurso material (art. 69): várias condutas, vários crimes; soma das penas; reclusão antes de detenção.
+- Concurso formal próprio (art. 70): uma conduta, vários crimes, sem desígnios autônomos; pena mais grave aumentada de 1/6 a 1/2. Impróprio: conduta dolosa com desígnios autônomos; soma.
+- Concurso material benéfico: a exasperação não pode superar a soma.
+- Roubo a várias vítimas no mesmo contexto: concurso formal (STJ).
+- Crime continuado (art. 71): várias condutas, mesma espécie, tempo (até 30 dias), lugar, modo; unidade de desígnios (STJ); habitualidade afasta. Aumento de 1/6 a 2/3 (Súmula 659: 2=1/6, 3=1/5, 4=1/4, 5=1/3, 6=1/2, 7+=2/3).
+- Continuidade específica: dolosos, vítimas diferentes, violência ou grave ameaça; até o triplo.
+- Multas: distinta e integralmente (art. 72). Limite de 40 anos (art. 75); benefícios sobre a pena total (Súmula 715).
+- Prescrição: cada crime isoladamente (art. 119); no continuado, sem o acréscimo (Súmula 497).
+
+# Bateria de questões
+
+:::cp me
+Quando o agente, mediante mais de uma ação ou omissão, pratica dois ou mais crimes, idênticos ou não, ocorre
+a) concurso material.
+b) crime continuado, necessariamente.
+c) crime único.
+d) conflito aparente de normas.
+e) concurso formal.
+= A | Art. 69 do CP.
+:::
+
+:::cp me
+No concurso material, sendo aplicadas cumulativamente penas de reclusão e de detenção,
+a) executa-se primeiro a detenção.
+b) executa-se primeiro a reclusão.
+c) executam-se simultaneamente.
+d) aplica-se apenas a mais grave.
+e) converte-se a detenção em multa.
+= B | Art. 69, caput, parte final.
+:::
+
+:::cp me
+No concurso formal próprio, aplica-se a mais grave das penas, ou uma delas se iguais, aumentada de
+a) um quinto a um terço.
+b) um sexto a dois terços.
+c) um sexto até metade.
+d) um terço até metade.
+e) até o triplo.
+= C | Art. 70, caput, primeira parte.
+:::
+
+:::cp me
+Quando a ação é dolosa e os crimes resultam de desígnios autônomos,
+a) as penas aplicam-se cumulativamente, no chamado concurso formal impróprio.
+b) há crime continuado.
+c) aplica-se apenas a pena mais grave.
+d) há crime único.
+e) aplica-se a exasperação do concurso formal próprio.
+= A | Art. 70, caput, segunda parte.
+:::
+
+:::cp me
+A regra segundo a qual a pena do concurso formal não pode exceder a que seria cabível pela soma das penas é chamada de
+a) exasperação qualificada.
+b) cúmulo jurídico.
+c) absorção.
+d) continuidade delitiva.
+e) concurso material benéfico.
+= E | Art. 70, parágrafo único.
+:::
+
+:::cp me
+São requisitos do crime continuado, entre outros,
+a) habitualidade criminosa.
+b) vítimas diferentes, necessariamente.
+c) crimes de espécies diferentes e unidade de conduta.
+d) pluralidade de condutas, crimes da mesma espécie e condições semelhantes de tempo, lugar e maneira de execução.
+e) uma única conduta e pluralidade de resultados.
+= D | Art. 71, caput.
+:::
+
+:::cp me
+Segundo o STJ, quanto ao crime continuado, adota-se a teoria
+a) objetiva pura, que dispensa qualquer vínculo subjetivo.
+b) objetivo-subjetiva, que exige também unidade de desígnios.
+c) subjetiva pura.
+d) da habitualidade.
+e) do concurso material benéfico.
+= B | A habitualidade criminosa afasta a continuidade.
+:::
+
+:::cp me
+Nos crimes dolosos, contra vítimas diferentes, cometidos com violência ou grave ameaça à pessoa, em continuidade, o juiz poderá aumentar a pena
+a) em um terço, fixo.
+b) de um sexto a dois terços, apenas.
+c) até o triplo.
+d) até o dobro.
+e) até metade.
+= C | Art. 71, parágrafo único.
+:::
+
+:::cp me
+No concurso de crimes, as penas de multa
+a) são aplicadas distinta e integralmente.
+b) são somadas e reduzidas pela metade.
+c) são substituídas por prestação de serviços.
+d) não são aplicadas.
+e) são exasperadas como as privativas de liberdade.
+= A | Art. 72 do CP.
+:::
+
+:::cp me
+Segundo a Súmula 497 do STF, quando se tratar de crime continuado, a prescrição regula-se
+a) pelo limite de 40 anos.
+b) pela pena acrescida da fração da continuidade.
+c) pela soma das penas de todos os crimes.
+d) pela pena imposta na sentença, não se computando o acréscimo decorrente da continuação.
+e) pela pena máxima em abstrato do crime mais grave.
+= D | O acréscimo não entra no cálculo.
+:::
