@@ -765,6 +765,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Aplicação da pena",
+   "f": "pmo-pen-6-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
