@@ -8,6 +8,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Administração Pública: conceito, estrutura, poderes e deveres do administrador",
+   "f": "pmo-adm-1-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
