@@ -973,6 +973,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Disposições preliminares do CPP; aplicação e interpretação da lei processual",
+   "f": "pmo-ppen-1-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };

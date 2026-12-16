@@ -1,0 +1,221 @@
+---
+id: pmo-ppen-1-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Fundamentos do processo penal
+etapa: 3
+total: 4
+titulo: Disposições preliminares do CPP; aplicação e interpretação da lei processual
+tempo: 90
+objetivos: Conhecer as disposições preliminares do CPP (arts. 1º a 3º-F) ; Dominar a interpretação extensiva e a analogia no processo penal ; Entender o juiz das garantias e as decisões do STF sobre ele ; Distinguir as espécies de interpretação quanto ao sujeito, ao modo e ao resultado
+---
+# Introdução
+
+O Código de Processo Penal é de 1941 e foi escrito sob outra Constituição, com uma visão bem mais inquisitiva do processo. Desde então, ele vem sendo reformado aos poucos, e a maior dessas reformas foi o **Pacote Anticrime**, que acrescentou às disposições preliminares do código o **sistema acusatório** (art. 3º-A) e o **juiz das garantias** (arts. 3º-B a 3º-F).
+
+Nesta etapa você vê como o CPP começa, como suas normas devem ser interpretadas e como funciona o juiz das garantias, que hoje é o juiz responsável por controlar a legalidade da investigação e as prisões feitas pela polícia.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- A lei processual penal admite **interpretação extensiva**, **aplicação analógica** e o suplemento dos **princípios gerais de direito** (art. 3º).
+- No **Direito Penal**, a analogia só é permitida a favor do réu; no **processo penal**, ela é admitida como regra.
+- O **juiz das garantias** controla a legalidade da investigação e atua até o **oferecimento da denúncia** (STF).
+- O juiz das garantias **não** atua no **Júri**, na **violência doméstica**, nos processos de competência **originária** dos tribunais e nas infrações de **menor potencial ofensivo**.
+:::
+
+# Disposições preliminares
+
+| Artigo | Conteúdo |
+|---|---|
+| **Art. 1º** | **territorialidade**: o processo penal rege-se, em todo o território brasileiro, pelo CPP, ressalvados tratados, prerrogativas, Justiça Militar e leis especiais |
+| **Art. 2º** | **aplicação imediata** da lei processual, preservados os atos anteriores |
+| **Art. 3º** | a lei processual penal admite **interpretação extensiva** e **aplicação analógica**, bem como o suplemento dos **princípios gerais de direito** |
+| **Art. 3º-A** | estrutura **acusatória** do processo penal |
+| **Arts. 3º-B a 3º-F** | **juiz das garantias** |
+
+:::doc Código de Processo Penal, art. 3º
+Art. 3º A lei processual penal admitirá interpretação extensiva e aplicação analógica, bem como o suplemento dos princípios gerais de direito.
+:::
+
+# Interpretação e integração da lei processual
+
+| Critério | Espécies |
+|---|---|
+| **Quanto ao sujeito** | **autêntica** (feita pelo próprio legislador, no texto da lei ou em lei posterior), **doutrinária** (feita pelos estudiosos) e **jurisprudencial** (feita pelos tribunais) |
+| **Quanto ao modo** | **gramatical** ou literal, **lógica**, **histórica**, **sistemática** e **teleológica** (finalidade da norma) |
+| **Quanto ao resultado** | **declarativa** (a lei diz exatamente o que queria dizer), **restritiva** (a lei disse mais do que queria) e **extensiva** (a lei disse menos do que queria) |
+
+| Instituto | O que é | No processo penal |
+|---|---|---|
+| **Interpretação extensiva** | amplia o alcance das **palavras** da lei para alcançar o que ela quis dizer | **admitida** (art. 3º) |
+| **Interpretação analógica** | a lei dá exemplos e depois usa uma fórmula genérica ("ou outro meio..."), que o intérprete preenche | **admitida** |
+| **Analogia** (integração) | aplica a um caso **não previsto** a regra de um caso **semelhante**, por haver **lacuna** | **admitida** (art. 3º), inclusive em prejuízo do réu quando a norma é **puramente processual** |
+
+:::pegadinha Analogia no Direito Penal e no processo penal
+No **Direito Penal**, a analogia **in malam partem** é **proibida** pela legalidade estrita. No **processo penal**, o art. 3º autoriza a **analogia** como regra, por se tratar de normas de procedimento. A exceção são as normas **mistas** (que afetam a liberdade ou a punibilidade), às quais se aplicam as restrições do Direito Penal.
+:::
+
+:::exemplo Na prática
+O CPP não regula a gravação de imagens por **câmeras corporais** dos policiais. Mesmo assim, as imagens podem ser usadas como prova, por aplicação das regras gerais sobre provas documentais e da cadeia de custódia, interpretadas de forma **extensiva** e com apoio na **analogia**. Isso não dispensa os cuidados de preservação, que garantem a autenticidade do vídeo.
+:::
+
+:::cp me
+Segundo o CPP, a lei processual penal
+a) não admite interpretação extensiva.
+b) admite interpretação extensiva e aplicação analógica, bem como o suplemento dos princípios gerais de direito.
+c) só admite interpretação literal.
+d) admite analogia apenas em favor do réu, em qualquer caso.
+e) não admite o uso de princípios gerais.
+= B | Art. 3º do CPP.
+:::
+
+# Juiz das garantias
+
+:::doc Código de Processo Penal, art. 3º-B, caput
+Art. 3º-B. O juiz das garantias é responsável pelo controle da legalidade da investigação criminal e pela salvaguarda dos direitos individuais cuja franquia tenha sido reservada à autorização prévia do Poder Judiciário, competindo-lhe especialmente:
+:::
+
+| Competências do juiz das garantias (art. 3º-B) | |
+|---|---|
+| receber a **comunicação imediata da prisão** | decidir sobre o **requerimento de prisão provisória** ou outra cautelar |
+| ser informado da instauração de **investigação criminal** | **prorrogar** a prisão provisória ou outra cautelar |
+| decidir sobre a **produção antecipada de provas** | **prorrogar o prazo** do inquérito, estando o investigado preso |
+| decidir sobre **interceptação telefônica**, **busca e apreensão**, **quebra de sigilos** e outros meios de obtenção de prova | determinar o **trancamento** do inquérito quando não houver fundamento razoável |
+| julgar o **habeas corpus** impetrado antes do oferecimento da denúncia | decidir sobre a homologação de **acordo de não persecução penal** e de colaboração premiada, na fase de investigação |
+
+:::juris O que decidiu o STF (ADIs 6.298, 6.299, 6.300 e 6.305)
+- O juiz das garantias é **constitucional** e de implantação **obrigatória**, com prazo de **12 meses**, prorrogável por mais 12, a partir da publicação da ata do julgamento (2023).
+- A competência do juiz das garantias **cessa com o oferecimento da denúncia**, e não com o seu recebimento, como dizia a lei.
+- O juiz das garantias **não se aplica** aos processos de competência **originária dos tribunais**, aos do **Tribunal do Júri**, aos casos de **violência doméstica e familiar** e às **infrações de menor potencial ofensivo**.
+- Foi declarado **inconstitucional** o art. 3º-D, que impedia o juiz que tivesse praticado atos da investigação de atuar no processo, e os autos da investigação devem ser **remetidos** ao juiz da instrução.
+:::
+
+:::atencao
+O art. 3º-F proíbe que a autoridade **exponha o preso** à imprensa ou faça **acordos** com órgãos de comunicação para explorar sua imagem. A regra dialoga com a Lei de Abuso de Autoridade (art. 13) e alcança diretamente a atuação policial na divulgação de prisões.
+:::
+
+:::cp me
+Segundo o STF, a competência do juiz das garantias
+a) cessa com o oferecimento da denúncia.
+b) cessa com o recebimento da denúncia, como previa a lei.
+c) aplica-se a todos os processos, inclusive do Júri.
+d) é facultativa para os tribunais.
+e) estende-se até a sentença.
+= A | ADIs 6.298, 6.299, 6.300 e 6.305.
+:::
+
+# Resumo em pontos-chave
+
+- Disposições preliminares: territorialidade (art. 1º), aplicação imediata (art. 2º), interpretação extensiva, aplicação analógica e princípios gerais (art. 3º), sistema acusatório (art. 3º-A), juiz das garantias (arts. 3º-B a 3º-F).
+- Interpretação: autêntica, doutrinária, jurisprudencial; gramatical, lógica, histórica, sistemática, teleológica; declarativa, restritiva, extensiva. Interpretação analógica ≠ analogia (integração de lacuna).
+- Analogia: admitida no processo penal (inclusive contra o réu em normas puramente processuais); vedada in malam partem no Direito Penal e nas normas mistas.
+- Juiz das garantias: controle da legalidade da investigação; prisões, cautelares, interceptação, busca, quebra de sigilos, prorrogação do inquérito, HC antes da denúncia. STF: obrigatório, cessa com o oferecimento da denúncia, não se aplica a tribunais (originária), Júri, violência doméstica e menor potencial ofensivo; art. 3º-D inconstitucional.
+- Art. 3º-F: vedação da exploração da imagem do preso.
+
+# Bateria de questões
+
+:::cp me
+A interpretação feita pelo próprio legislador, no texto da lei ou em lei posterior, é chamada
+a) jurisprudencial.
+b) teleológica.
+c) histórica.
+d) doutrinária.
+e) autêntica.
+= E | Quanto ao sujeito.
+:::
+
+:::cp me
+Quando a lei disse menos do que pretendia, e o intérprete amplia o alcance de suas palavras, a interpretação é
+a) restritiva.
+b) declarativa.
+c) extensiva.
+d) autêntica.
+e) analógica.
+= C | Quanto ao resultado.
+:::
+
+:::cp me
+A analogia, como forma de integração da lei, consiste em
+a) interpretar a lei segundo sua história.
+b) aplicar costumes contra a lei.
+c) ampliar o sentido das palavras da lei.
+d) aplicar a um caso não previsto a regra de um caso semelhante, diante de uma lacuna.
+e) restringir o alcance da norma.
+= D | Integração.
+:::
+
+:::cp me
+No processo penal, a analogia
+a) só é admitida em favor do réu, em todas as normas.
+b) depende de autorização do tribunal.
+c) só é admitida no Tribunal do Júri.
+d) é proibida em qualquer caso.
+e) é admitida, nos termos do art. 3º do CPP.
+= E | Art. 3º do CPP.
+:::
+
+:::cp me
+O juiz das garantias é responsável, segundo o CPP,
+a) pelo julgamento do mérito da ação penal.
+b) pelo controle da legalidade da investigação criminal e pela salvaguarda dos direitos individuais.
+c) pela execução da pena.
+d) pelo julgamento dos recursos.
+e) pela presidência do Tribunal do Júri.
+= B | Art. 3º-B do CPP.
+:::
+
+:::cp me
+Compete ao juiz das garantias, entre outras atribuições,
+a) julgar a apelação.
+b) executar a pena.
+c) proferir a sentença.
+d) decidir sobre o requerimento de interceptação telefônica na fase de investigação.
+e) presidir a sessão do Júri.
+= D | Art. 3º-B, XI, a, do CPP.
+:::
+
+:::cp me
+Segundo o STF, o juiz das garantias não se aplica
+a) aos processos do Tribunal do Júri e aos casos de violência doméstica e familiar.
+b) aos crimes hediondos.
+c) aos crimes contra a Administração Pública.
+d) aos processos com réu preso.
+e) aos crimes contra o patrimônio.
+= A | ADIs 6.298 e outras.
+:::
+
+:::cp me
+O dispositivo que impedia o juiz que praticou atos na fase de investigação de atuar no processo (art. 3º-D do CPP)
+a) nunca entrou em vigor por falta de regulamentação, sem decisão do STF.
+b) foi declarado constitucional.
+c) foi declarado inconstitucional pelo STF.
+d) aplica-se apenas no Júri.
+e) foi ampliado pelo STF.
+= C | ADIs 6.298 e outras.
+:::
+
+:::cp me
+O art. 3º-F do CPP veda à autoridade
+a) informar o nome do delegado.
+b) registrar a ocorrência.
+c) divulgar estatísticas de crimes.
+d) explorar a imagem do preso por meio de acordo com órgãos da imprensa ou expô-lo indevidamente.
+e) comunicar a prisão à família.
+= D | Art. 3º-F do CPP.
+:::
+
+:::cp me
+A interpretação que busca a finalidade da norma é chamada
+a) gramatical.
+b) teleológica.
+c) histórica.
+d) autêntica.
+e) restritiva.
+= B | Quanto ao modo.
+:::
