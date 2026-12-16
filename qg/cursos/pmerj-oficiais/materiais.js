@@ -203,5 +203,14 @@ window.TATICO_PDF = {
     3
    ]
   }
+ ],
+ "adm-8": [
+  {
+   "n": "Aula em PDF · Bens públicos",
+   "f": "pmo-adm-8-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };

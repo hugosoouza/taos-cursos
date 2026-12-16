@@ -1,0 +1,288 @@
+---
+id: pmo-adm-8-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Bens públicos e intervenção na propriedade
+etapa: 1
+total: 4
+titulo: Bens públicos
+tempo: 90
+objetivos: Conceituar bem público e classificá-lo quanto à titularidade e à destinação ; Explicar afetação, desafetação e o regime jurídico (inalienabilidade, impenhorabilidade, imprescritibilidade, não onerabilidade) ; Aplicar as regras de alienação da Lei nº 14.133/2021 ; Distinguir autorização, permissão e concessão de uso e conhecer os bens da União e dos Estados
+---
+# Introdução
+
+O quartel do batalhão, a viatura, a rua onde você faz o patrulhamento e o terreno vazio que o Estado guarda para uma obra futura são todos bens públicos. Mas não são tratados da mesma forma: a rua é de todos, o quartel está a serviço da Administração, e o terreno vazio pode até ser vendido. Nesta aula você vai entender por quê.
+
+O tema mistura o Código Civil (arts. 98 a 103), a Constituição (arts. 20 e 26, que dizem o que é da União e dos Estados) e a Lei nº 14.133/2021 (alienação). A banca cobra principalmente a classificação, os atributos e as formas de uso por particulares.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Três espécies: **uso comum do povo**, **uso especial** e **dominicais**.
+- Uso comum e uso especial são **inalienáveis enquanto afetados**. Dominicais podem ser alienados, observada a lei.
+- Nenhum bem público pode ser **usucapido** (CF, arts. 183, § 3º, e 191, parágrafo único; CC, art. 102; Súmula 340 do STF).
+- Ocupação de bem público por particular é **mera detenção**, sem indenização por benfeitorias (Súmula 619 do STJ).
+- Uso privativo: **autorização** (precária, interesse do particular), **permissão** (precária, interesse coletivo) e **concessão** (contrato, mais estável).
+:::
+
+# Conceito e classificação
+
+:::doc Código Civil, art. 98
+Art. 98. São públicos os bens do domínio nacional pertencentes às pessoas jurídicas de direito público interno; todos os outros são particulares, seja qual for a pessoa a que pertencerem.
+:::
+
+O critério do Código Civil é a **titularidade**: bem público é o que pertence a pessoa jurídica de direito público interno (União, Estados, DF, Municípios, autarquias e fundações públicas de direito público). Os bens de empresas públicas e sociedades de economia mista são, pela regra, **privados**.
+
+:::atencao
+A doutrina e o STF dão tratamento especial aos bens das estatais **prestadoras de serviço público** que estejam **afetados** ao serviço: eles não podem ser penhorados se isso comprometer a continuidade do serviço. É o caso da Empresa Brasileira de Correios e Telégrafos, que tem o regime de Fazenda Pública (execução por precatório). Mas, pela letra do Código Civil, esses bens continuam sendo privados.
+:::
+
+## Classificação quanto à destinação
+
+:::doc Código Civil, art. 99
+Art. 99. São bens públicos:
+I - os de uso comum do povo, tais como rios, mares, estradas, ruas e praças;
+II - os de uso especial, tais como edifícios ou terrenos destinados a serviço ou estabelecimento da administração federal, estadual, territorial ou municipal, inclusive os de suas autarquias;
+III - os dominicais, que constituem o patrimônio das pessoas jurídicas de direito público, como objeto de direito pessoal, ou real, de cada uma dessas entidades.
+Parágrafo único. Não dispondo a lei em contrário, consideram-se dominicais os bens pertencentes às pessoas jurídicas de direito público a que se tenha dado estrutura de direito privado.
+:::
+
+| Espécie | Destinação | Exemplos |
+|---|---|---|
+| **Uso comum do povo** | uso de todos, em igualdade | ruas, praças, praias, rios, estradas |
+| **Uso especial** | serviço ou estabelecimento da Administração | quartel, hospital público, escola, viatura, armamento, delegacia |
+| **Dominicais** | patrimônio disponível, sem destinação pública | terreno vazio do Estado, imóvel desocupado, terras devolutas |
+
+Os bens de uso comum e de uso especial são **afetados**, isto é, estão ligados a uma finalidade pública. Os dominicais são **desafetados**.
+
+:::exemplo Na prática
+Um antigo destacamento da PMERJ foi desativado e o prédio ficou vazio. Enquanto funcionava como unidade policial, era bem de **uso especial**. Desativado e sem nova destinação, passa a ser **dominical**, e só então poderá ser vendido, cumpridos os requisitos legais.
+:::
+
+## Afetação e desafetação
+
+**Afetação** é dar ao bem uma destinação pública; **desafetação** é retirá-la. A afetação pode decorrer de lei, de ato administrativo ou até de um fato (a construção de uma praça em terreno público, por exemplo). A desafetação, pela doutrina majoritária, exige **lei ou ato administrativo** autorizado por lei. Um fato da natureza também pode desafetar (um incêndio que destrói o prédio). O simples **não uso** não desafeta o bem.
+
+:::cp me
+Um terreno de propriedade do Estado do Rio de Janeiro, sem qualquer destinação específica, reservado para futura construção, é classificado como bem
+a) de uso especial, por pertencer a pessoa jurídica de direito público.
+b) de uso comum do povo.
+c) de uso especial.
+d) dominical.
+e) privado do Estado, sujeito a usucapião.
+= D | Sem destinação pública, o bem integra o patrimônio disponível do Estado e é dominical (art. 99, III, do Código Civil). Nenhum bem público, nem mesmo o dominical, pode ser usucapido.
+:::
+
+# Regime jurídico
+
+Os bens públicos têm quatro atributos clássicos.
+
+**Inalienabilidade (relativa).** Uso comum e uso especial são inalienáveis **enquanto conservarem a sua qualificação** (art. 100 do CC). Os dominicais podem ser alienados, observadas as exigências da lei (art. 101). Por isso se diz que a inalienabilidade é **relativa** ou condicionada: depende da afetação.
+
+**Impenhorabilidade.** Bens públicos não podem ser penhorados. As dívidas judiciais da Fazenda são pagas pelo regime de **precatórios** ou de **requisições de pequeno valor** (art. 100 da Constituição).
+
+**Imprescritibilidade.** Bens públicos não podem ser adquiridos por **usucapião**, qualquer que seja a espécie.
+
+:::doc Constituição Federal, art. 183, § 3º, e art. 191, parágrafo único
+Art. 183, § 3º Os imóveis públicos não serão adquiridos por usucapião.
+Art. 191, parágrafo único. Os imóveis públicos não serão adquiridos por usucapião.
+:::
+
+**Não onerabilidade.** Bens públicos não podem ser dados em **garantia real** (penhor, hipoteca, anticrese), porque a garantia levaria, no fim, à alienação forçada.
+
+:::juris Súmulas importantes
+**Súmula 340 do STF**: desde a vigência do Código Civil, os bens dominicais, como os demais bens públicos, não podem ser adquiridos por usucapião.
+**Súmula 619 do STJ**: a ocupação indevida de bem público configura **detenção**, de natureza precária, insuscetível de retenção ou indenização por acessões e benfeitorias.
+O STJ admite, porém, que o particular que ocupa área pública use as ações possessórias **contra outro particular** (não contra o Poder Público), porque entre particulares a disputa é sobre a posse de fato.
+:::
+
+:::pegadinha Dominical e usucapião
+É comum a banca dizer que o bem dominical, por ser "disponível", pode ser usucapido. Errado. O dominical pode ser **alienado**, mas não **usucapido**. Alienação é ato de vontade da Administração com os requisitos legais; usucapião seria perda do bem por inércia, o que a Constituição proíbe.
+:::
+
+:::cp me
+Sobre o regime jurídico dos bens públicos, é correto afirmar que
+a) os bens públicos podem ser penhorados em execução comum contra a Fazenda.
+b) a ocupação prolongada de bem público gera direito à indenização por benfeitorias.
+c) os bens dominicais podem ser adquiridos por usucapião, por não estarem afetados.
+d) os bens de uso especial podem ser dados em hipoteca para garantir empréstimo do ente.
+e) os bens de uso comum e de uso especial são inalienáveis enquanto conservarem a sua qualificação.
+= E | É a regra do art. 100 do Código Civil. Os demais itens contrariam a imprescritibilidade, a não onerabilidade, a impenhorabilidade e a Súmula 619 do STJ.
+:::
+
+# Alienação de bens públicos
+
+A alienação exige, antes de tudo, que o bem esteja **desafetado** (dominical). A Lei nº 14.133/2021 trata do tema no art. 76: a alienação depende de **interesse público devidamente justificado** e de **avaliação prévia**.
+
+| | Imóveis (art. 76, I) | Móveis (art. 76, II) |
+|---|---|---|
+| Autorização legislativa | **exigida** (para órgãos da administração direta, autárquica e fundacional) | **não exigida** |
+| Avaliação prévia | sim | sim |
+| Licitação | **leilão** | **leilão** |
+| Dispensa de licitação | hipóteses do inciso I (dação em pagamento, doação a outro órgão, permuta, legitimação de posse, entre outras) | hipóteses do inciso II (doação para fins de interesse social, permuta entre órgãos, venda de ações e títulos, entre outras) |
+
+Para imóveis adquiridos por **procedimento judicial ou dação em pagamento**, a lei dispensa a autorização legislativa e exige apenas avaliação prévia e licitação na modalidade leilão (art. 76, § 1º).
+
+:::exemplo Na prática
+A PMERJ quer vender 40 viaturas antigas, já baixadas do serviço. Como são **móveis**, não é preciso lei autorizando; basta justificar o interesse público, avaliar e fazer o **leilão**. Se fosse vender o prédio do destacamento desativado (imóvel), seria preciso também **autorização legislativa**.
+:::
+
+# Uso de bens públicos por particulares
+
+Os bens públicos podem ser usados de forma **comum** (todos, em igualdade, como andar na calçada) ou **privativa** (uso exclusivo por alguém, mediante título dado pela Administração). O uso comum pode ser **gratuito ou retribuído**, conforme a lei do ente (art. 103 do CC), como no pedágio.
+
+Os instrumentos de uso privativo:
+
+| Instrumento | Natureza | Características |
+|---|---|---|
+| **Autorização de uso** | ato unilateral, discricionário e **precário** | interesse **predominante do particular**; uso eventual ou de curta duração (fechar a rua para uma festa) |
+| **Permissão de uso** | ato unilateral, discricionário e **precário** | interesse **coletivo** envolvido (banca de jornal, feira livre); em regra, exige licitação quando houver competição |
+| **Concessão de uso** | **contrato** administrativo | mais estável, prazo determinado, exige licitação em regra (restaurante em prédio público, box em mercado municipal) |
+| **Concessão de direito real de uso** | direito real (Decreto-Lei nº 271/1967) | transferível, para fins de urbanização, industrialização, cultivo, regularização fundiária de interesse social |
+| **Concessão de uso especial para fins de moradia (CUEM)** | direito real (MP nº 2.220/2001) | a quem ocupava imóvel público urbano para moradia, nos termos e prazos da lei; substitui a usucapião, que é vedada |
+
+:::pegadinha Permissão de uso e permissão de serviço
+Não confunda **permissão de uso** de bem público (ato unilateral e precário) com **permissão de serviço público** (contrato de adesão, art. 40 da Lei nº 8.987/1995). São institutos diferentes com o mesmo nome.
+:::
+
+:::cp me
+Um comerciante pediu à prefeitura autorização para instalar uma banca de jornal em praça pública. O instrumento normalmente utilizado é a
+a) concessão de direito real de uso, de natureza perpétua.
+b) permissão de uso, ato unilateral, discricionário e precário, em que há interesse coletivo envolvido.
+c) concessão de serviço público, precedida de concorrência.
+d) desapropriação de uso, com indenização prévia.
+e) autorização legislativa específica, sem ato administrativo.
+= B | A banca de jornal envolve interesse coletivo (oferta de produto à população) e é tradicionalmente outorgada por permissão de uso, ato precário e revogável.
+:::
+
+# Bens da União e dos Estados
+
+A Constituição lista os bens de cada ente. Os mais cobrados da **União** (art. 20):
+
+- as **terras devolutas indispensáveis** à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental;
+- **lagos, rios** e quaisquer correntes de água em terrenos de seu domínio, ou que banhem mais de um Estado, sirvam de limite com outros países ou se estendam a território estrangeiro;
+- **ilhas oceânicas e costeiras** (excluídas as que contenham sede de Município, salvo áreas afetadas ao serviço público e unidade ambiental federal) e ilhas fluviais e lacustres nas zonas limítrofes com outros países;
+- **praias marítimas**, **mar territorial**, recursos da plataforma continental e da zona econômica exclusiva;
+- **terrenos de marinha** e seus acrescidos;
+- **potenciais de energia hidráulica**, **recursos minerais**, inclusive do subsolo, e **cavidades naturais subterrâneas**;
+- **terras tradicionalmente ocupadas pelos índios**.
+
+Dos **Estados** (art. 26): as **águas superficiais ou subterrâneas** (ressalvadas as decorrentes de obras da União); áreas nas ilhas oceânicas e costeiras que estiverem em seu domínio; ilhas fluviais e lacustres não pertencentes à União; e as **terras devolutas** não compreendidas entre as da União.
+
+:::atencao
+Terras devolutas são terras públicas sem destinação e que nunca integraram o patrimônio particular. Em regra são dos **Estados**; só são da União as **indispensáveis** às finalidades do art. 20, II. São bens **dominicais**.
+:::
+
+# Resumo em pontos-chave
+
+- Bem público: pertence a pessoa jurídica de **direito público interno** (CC, art. 98).
+- Espécies: uso comum do povo, uso especial (afetados) e dominicais (desafetados).
+- Afetação dá destinação pública; desafetação a retira, em regra por lei ou ato autorizado. Não uso não desafeta.
+- Atributos: inalienabilidade relativa, impenhorabilidade, imprescritibilidade e não onerabilidade.
+- Nenhum bem público é usucapível (CF, arts. 183, § 3º, e 191; Súmula 340 do STF).
+- Ocupação de bem público: detenção, sem indenização por benfeitorias (Súmula 619 do STJ).
+- Alienação (Lei nº 14.133, art. 76): interesse público, avaliação e leilão; **imóveis** exigem também autorização legislativa.
+- Uso privativo: autorização (interesse do particular), permissão (interesse coletivo), concessão (contrato), CDRU e CUEM.
+- Terras devolutas: em regra dos Estados; da União só as indispensáveis do art. 20, II.
+
+# Bateria de questões
+
+:::cp me
+Segundo o Código Civil, consideram-se públicos os bens
+a) do domínio nacional pertencentes às pessoas jurídicas de direito público interno.
+b) utilizados na prestação de serviço público, independentemente do proprietário.
+c) de valor histórico, ainda que de particulares.
+d) de empresas públicas e sociedades de economia mista.
+e) de qualquer pessoa jurídica integrante da Administração indireta.
+= A | O art. 98 adota o critério da titularidade: são públicos os bens das pessoas jurídicas de direito público interno.
+:::
+:::cp me
+O edifício onde funciona o quartel-general da Polícia Militar é exemplo de bem público
+a) de uso comum, por ser aberto ao público em certos horários.
+b) de uso comum do povo.
+c) de uso especial.
+d) dominical.
+e) privado, por ser de corporação militar.
+= C | Prédio destinado a serviço ou estabelecimento da Administração é bem de uso especial (art. 99, II).
+:::
+:::cp me
+Sobre afetação e desafetação, é correto afirmar que
+a) a afetação vincula o bem a uma finalidade pública, e a desafetação, em regra, depende de lei ou ato administrativo autorizado por lei.
+b) bens dominicais não podem ser afetados.
+c) a desafetação torna o bem passível de usucapião.
+d) o simples desuso de um bem de uso especial o transforma automaticamente em dominical.
+e) a desafetação é sempre tácita.
+= A | A afetação liga o bem a uma finalidade pública; a desafetação, em regra, exige lei ou ato autorizado. O não uso não desafeta, e nenhum bem público é usucapível.
+:::
+:::cp me
+Um particular ocupa há 20 anos, de forma mansa e pacífica, um terreno dominical do Estado e nele construiu sua casa. Ele ajuizou ação de usucapião. O pedido deve ser
+a) rejeitado, mas com direito à indenização pelas benfeitorias.
+b) acolhido, porque bens dominicais são alienáveis.
+c) acolhido, se comprovada a função social da posse.
+d) rejeitado, porque os imóveis públicos não são adquiridos por usucapião, qualquer que seja a espécie.
+e) acolhido apenas se o terreno tiver menos de 250 m².
+= D | A Constituição (arts. 183, § 3º, e 191, parágrafo único), o Código Civil (art. 102) e a Súmula 340 do STF vedam a usucapião de bens públicos. Pela Súmula 619 do STJ, a ocupação é detenção e não gera indenização por benfeitorias.
+:::
+:::cp me
+A respeito da alienação de bens imóveis da Administração direta, a Lei nº 14.133/2021 exige
+a) licitação na modalidade concorrência, sem avaliação.
+b) autorização do Tribunal de Contas e pregão.
+c) apenas autorização legislativa.
+d) apenas avaliação prévia.
+e) interesse público justificado, autorização legislativa, avaliação prévia e licitação na modalidade leilão, ressalvadas as hipóteses de dispensa.
+= E | É o conteúdo do art. 76, caput e inciso I, da Lei nº 14.133/2021.
+:::
+:::cp me
+A Secretaria de Polícia Militar pretende vender, por leilão, motocicletas antigas já baixadas do serviço. Nesse caso,
+a) é indispensável autorização legislativa específica.
+b) dispensa-se a autorização legislativa, mas exigem-se interesse público justificado e avaliação prévia.
+c) a venda é proibida, pois bens de uso especial são inalienáveis.
+d) a venda deve ser feita por pregão eletrônico.
+e) a venda só pode ocorrer para outro órgão público.
+= B | Para bens móveis, o art. 76, II, exige avaliação prévia e leilão, sem autorização legislativa. Baixadas do serviço, as motos estão desafetadas.
+:::
+:::cp me
+Assinale a alternativa que relaciona corretamente o instrumento de uso privativo de bem público e sua natureza.
+a) Concessão de uso: ato unilateral e precário.
+b) Autorização de uso: contrato bilateral com prazo determinado.
+c) Permissão de uso: ato unilateral, discricionário e precário.
+d) Concessão de uso: ato vinculado, sem licitação.
+e) Autorização de uso: direito real transferível.
+= C | Autorização e permissão de uso são atos unilaterais, discricionários e precários. A concessão de uso é contrato administrativo.
+:::
+:::cp me
+Segundo a Constituição Federal, pertencem aos Estados
+a) os terrenos de marinha e seus acrescidos.
+b) as terras devolutas não compreendidas entre as da União.
+c) os recursos minerais, inclusive os do subsolo.
+d) as praias marítimas.
+e) o mar territorial.
+= B | O art. 26, IV, dá aos Estados as terras devolutas não compreendidas entre as da União. As demais alternativas trazem bens da União (art. 20).
+:::
+:::cp me
+Considere as afirmações sobre bens públicos.
+I. Os bens públicos não podem ser dados em garantia real.
+II. As dívidas judiciais da Fazenda Pública são pagas, em regra, por precatório, em razão da impenhorabilidade dos bens públicos.
+III. O uso comum dos bens públicos é sempre gratuito.
+Está correto o que se afirma em
+a) I e II, apenas.
+b) II e III, apenas.
+c) I, II e III.
+d) I, apenas.
+e) III, apenas.
+= A | As afirmações I e II refletem a não onerabilidade e a impenhorabilidade. A III está errada: o uso comum pode ser gratuito ou retribuído (art. 103 do Código Civil).
+:::
+:::cp me
+A respeito da ocupação de bens públicos por particulares, segundo a jurisprudência do STJ,
+a) após dez anos, a ocupação se converte em propriedade.
+b) a ocupação gera direito automático à concessão de uso.
+c) a ocupação indevida configura posse de boa-fé, com direito de retenção por benfeitorias.
+d) a ocupação indevida configura mera detenção, de natureza precária, insuscetível de retenção ou indenização por acessões e benfeitorias.
+e) o particular pode opor ações possessórias contra o próprio Poder Público titular do bem.
+= D | É o teor da Súmula 619 do STJ. A proteção possessória só é admitida contra outro particular, não contra o Poder Público.
+:::
