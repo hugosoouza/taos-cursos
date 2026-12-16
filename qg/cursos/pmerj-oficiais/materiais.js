@@ -742,6 +742,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "dh-5": [
+  {
+   "n": "Aula em PDF · Direitos dos indígenas e quilombolas; população e legislação indígena",
+   "f": "pmo-dh-5-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "dpm-1": [
   {
    "n": "Aula em PDF · Aplicação e especificidades da lei penal militar",
