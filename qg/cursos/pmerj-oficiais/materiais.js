@@ -1010,6 +1010,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Investigação criminal",
+   "f": "pmo-ppen-2-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
