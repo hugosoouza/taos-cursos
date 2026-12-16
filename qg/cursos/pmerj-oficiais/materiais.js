@@ -151,6 +151,20 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Cargo, emprego e função: provimento, vacância e concurso público",
+   "f": "pmo-adm-6-e2.pdf",
+   "a": [
+    2
+   ]
+  },
+  {
+   "n": "Aula em PDF · Responsabilidades civil, administrativa e penal; processo administrativo disciplinar",
+   "f": "pmo-adm-6-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
