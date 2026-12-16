@@ -680,6 +680,13 @@ window.TATICO_PDF = {
    "a": [
     4
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Legislação penal especial I",
+   "f": "pmo-pen-10-ex.pdf",
+   "a": [
+    5
+   ]
   }
  ],
  "pen-2": [
