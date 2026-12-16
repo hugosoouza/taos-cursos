@@ -668,6 +668,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "dpm-3": [
+  {
+   "n": "Aula em PDF · Crimes propriamente e impropriamente militares em tempo de paz",
+   "f": "pmo-dpm-3-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "pen-1": [
   {
    "n": "Aula em PDF · Conceito, fontes e princípios do Direito Penal",
