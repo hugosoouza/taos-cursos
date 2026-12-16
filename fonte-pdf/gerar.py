@@ -165,7 +165,8 @@ def html_secoes(secoes):
             out.append(f'<section class="cap"><div class="kicker">{e(s["kicker"])}</div><h1>{e(s["t"])}</h1></section>')
             continue
         k += 1
-        out.append(f'<section class="sec"><h2><span class="n">{k}.</span>{e(s["t"])}</h2>{"".join(s["html"])}</section>')
+        cls = 'sec gab' if s['t'].lower().startswith('padrão de resposta') else 'sec'
+        out.append(f'<section class="{cls}"><h2><span class="n">{k}.</span>{e(s["t"])}</h2>{"".join(s["html"])}</section>')
     return ''.join(out)
 
 def pagina(meta, titulo_doc, cabeca, topo, corpo_html, gab):
