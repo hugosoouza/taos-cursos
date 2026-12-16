@@ -114,8 +114,8 @@
     rotuloPatente: 'Seu posto',
     tema: { bg:'#080b14', surface:'#101626', surface2:'#0c111e', ink:'#e9ecf4', muted:'#8f98ad', line:'#1e2638', line2:'#273149',
       side:'#05070e', side2:'#131a2c', 'side-ink':'#cdd3e1', 'side-muted':'#717b92',
-      acc:'#e3b341', 'acc-ink':'#14100a', 'acc-soft':'#2a2311', gold:'#6fa3ff', 'gold-soft':'#121d33', 'gold-line':'#2a4677',
-      hero:'#0d1220', hero2:'#141b2e', 'hero-ink':'#f1f3f9', 'hero-muted':'#9aa3b8', sh:'5,7,14', 'acc-rgb':'227,179,65' },
+      acc:'#5b9bff', 'acc-ink':'#06142e', 'acc-soft':'#13254a', gold:'#2f6cc4', 'gold-soft':'#0f1d38', 'gold-line':'#234d8f',
+      hero:'#0b1a36', hero2:'#0b2a5b', 'hero-ink':'#f1f3f9', 'hero-muted':'#9aa3b8', sh:'5,7,14', 'acc-rgb':'91,155,255' },
     camo: ['#0d1220','#131a2c','#1a2338','#080b14']
   };
 
