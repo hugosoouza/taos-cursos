@@ -779,6 +779,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Ação penal e causas extintivas da punibilidade",
+   "f": "pmo-pen-6-e4.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
