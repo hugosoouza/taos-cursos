@@ -143,5 +143,14 @@ window.TATICO_PDF = {
     3
    ]
   }
+ ],
+ "adm-6": [
+  {
+   "n": "Aula em PDF · Agentes e servidores públicos: regime jurídico, categorias, direitos e deveres",
+   "f": "pmo-adm-6-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };

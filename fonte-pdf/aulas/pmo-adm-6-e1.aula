@@ -1,0 +1,308 @@
+---
+id: pmo-adm-6-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Agentes públicos
+etapa: 1
+total: 5
+titulo: Agentes e servidores públicos: regime jurídico, categorias, direitos e deveres
+tempo: 90
+objetivos: Classificar os agentes públicos (políticos, servidores, militares, particulares em colaboração) ; Distinguir regime estatutário, celetista e temporário e o regime jurídico único ; Conhecer os direitos constitucionais dos servidores: remuneração, teto, acumulação, greve e sindicalização ; Aplicar as regras próprias dos militares estaduais (arts. 42 e 142)
+---
+# Introdução
+
+Você vai ser um **agente público**. Mais precisamente, um **militar do Estado do Rio de Janeiro**, categoria com regras próprias na Constituição. Mas a prova de Direito Administrativo cobra o regime dos agentes públicos em geral, e boa parte do que vale para o servidor civil vale também para você, com adaptações. Nesta aula você vai organizar o mapa: quem são os agentes públicos, quais regimes existem e quais direitos e restrições a Constituição prevê.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Categorias:** agentes políticos, servidores (estatutários, empregados públicos, temporários), militares e particulares em colaboração.
+- **Acumulação** (art. 37, XVI): dois de professor; professor com outro de qualquer natureza (EC 138/2025); dois de saúde. Militar estadual pode acumular, com prevalência da atividade militar.
+- **Teto** (art. 37, XI) e **subsídio** (art. 39, § 4º).
+- **Militar:** proibida sindicalização e greve (art. 142, § 3º, IV).
+:::
+
+# Agentes públicos: conceito e categorias
+
+**Agente público** é toda pessoa física que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura, mandato, cargo, emprego ou função pública. É a definição ampla que a Lei de Improbidade usa (Lei nº 8.429/1992, art. 2º) e que a doutrina adota.
+
+A doutrina divide os agentes em grandes grupos:
+
+1. **Agentes políticos**: ocupam os cargos da cúpula do Estado e formam a vontade superior do Poder Público. Exemplos: Presidente, Governadores, Prefeitos, Ministros e Secretários, parlamentares. Para parte da doutrina, magistrados e membros do Ministério Público também. São remunerados por **subsídio**.
+2. **Servidores públicos** (em sentido amplo, servidores estatais):
+   - **estatutários**: ocupam **cargo público**, regidos por estatuto (lei do ente);
+   - **empregados públicos**: ocupam **emprego público**, regidos pela **CLT**, como os das empresas estatais;
+   - **temporários**: contratados por tempo determinado para necessidade temporária de excepcional interesse público (art. 37, IX), com regime especial definido em lei.
+3. **Militares**: integrantes das Forças Armadas (art. 142) e das Polícias Militares e Corpos de Bombeiros Militares (art. 42). Depois da EC 18/1998, a Constituição não os chama mais de "servidores militares"; formam categoria própria, com estatuto próprio.
+4. **Particulares em colaboração com o Poder Público**: exercem função pública sem perder a condição de particulares. Podem ser **requisitados** (mesários, jurados, conscritos), **voluntários** (gestores de negócio em situação de emergência, voluntários de programas públicos) ou **delegados** (titulares de cartórios, leiloeiros, tradutores juramentados, empregados de concessionárias).
+
+:::pegadinha O mesário é agente público?
+Sim. O particular em colaboração exerce função pública, ainda que transitória e sem remuneração. Por isso responde por improbidade e pode ser considerado funcionário público para fins penais (CP, art. 327). A banca gosta de afirmar que "só quem ocupa cargo efetivo é agente público".
+:::
+
+## Cargo, emprego e função
+
+- **Cargo público**: conjunto de atribuições e responsabilidades previstas na estrutura organizacional, criado por lei, com denominação própria e vencimento pago pelos cofres públicos. Ocupado por estatutário.
+- **Emprego público**: núcleo de encargos de trabalho ocupado por contratado sob regime da CLT.
+- **Função pública**: conjunto de atribuições sem cargo ou emprego correspondente. Abrange a **função de confiança** (direção, chefia e assessoramento, exercida só por ocupante de cargo efetivo) e a função exercida por **temporários**.
+
+Esse assunto é aprofundado na próxima etapa.
+
+:::cp me
+O cidadão convocado para atuar como mesário nas eleições é classificado pela doutrina como
+a) particular em colaboração com o Poder Público, por requisição.
+b) pessoa sem qualquer vínculo com a função pública.
+c) agente político.
+d) servidor estatutário.
+e) empregado público.
+= A | Mesários e jurados são particulares em colaboração requisitados: exercem função pública transitória, sem deixar de ser particulares.
+:::
+
+# Regimes jurídicos
+
+## Estatutário
+
+O vínculo é **legal**, não contratual: direitos e deveres estão no **estatuto** do ente, que pode ser alterado por lei a qualquer tempo, sem que o servidor possa invocar direito adquirido ao regime anterior (ressalvada a irredutibilidade de vencimentos). No plano federal, o estatuto é a **Lei nº 8.112/1990**; no Estado do Rio de Janeiro, o estatuto dos servidores civis é o Decreto-Lei nº 220/1975. Os militares estaduais do RJ têm estatuto próprio, a **Lei nº 443/1981**, que você estudará adiante.
+
+## Celetista (empregado público)
+
+O vínculo é **contratual**, regido pela CLT, com as derrogações do direito público (concurso, teto, acumulação, controle). É o regime típico das **empresas públicas e sociedades de economia mista**.
+
+## Regime jurídico único
+
+A redação original do art. 39 obrigava cada ente a adotar **um único regime** para a Administração direta, autárquica e fundacional. A EC 19/1998 retirou essa obrigação, mas a mudança ficou suspensa por liminar do STF na ADI 2.135 desde 2007. Em 2024, o STF concluiu o julgamento e considerou **válida** a alteração feita pela EC 19/1998, com efeitos apenas para o futuro. Assim, os entes podem adotar regime estatutário ou celetista para novas contratações, conforme lei própria, sem alterar a situação de quem já estava no regime anterior.
+
+:::pegadinha Funções típicas de Estado
+Mesmo com o fim da obrigatoriedade do regime único, atividades exclusivas de Estado (como polícia, fiscalização tributária, diplomacia e advocacia pública) exigem regime estatutário, pelas garantias que ele oferece. Militar, por definição, tem regime estatutário próprio.
+:::
+
+## Temporário
+
+A Constituição permite contratar por **tempo determinado** para **necessidade temporária de excepcional interesse público** (art. 37, IX), nos casos definidos em lei. Não há concurso, mas há processo seletivo simplificado na maioria dos casos. O STF exige: casos excepcionais previstos em lei, prazo predeterminado, necessidade temporária, interesse público excepcional e vedação para serviços ordinários e permanentes sem a devida excepcionalidade.
+
+:::cp me
+Segundo o entendimento do STF no julgamento da ADI 2.135, concluído em 2024, a alteração promovida pela EC 19/1998 no art. 39 da Constituição, que retirou a obrigatoriedade do regime jurídico único,
+a) obriga a conversão imediata de todos os estatutários em celetistas.
+b) aplica-se apenas à União.
+c) permite a adoção do regime celetista para militares estaduais.
+d) é inconstitucional, devendo todos os entes manter o regime estatutário único.
+e) é válida, com efeitos prospectivos, permitindo aos entes adotar regime estatutário ou celetista para novas contratações, conforme lei própria.
+= E | O STF considerou válida a mudança, com efeitos ex nunc, sem alterar o regime de quem já estava vinculado. Militares têm regime estatutário próprio.
+:::
+
+# Direitos e restrições constitucionais
+
+## Acesso e concurso
+
+Cargos, empregos e funções são acessíveis a **brasileiros** que preencham os requisitos legais e a **estrangeiros**, na forma da lei (art. 37, I). A investidura em cargo ou emprego depende de **concurso público** de provas ou de provas e títulos, ressalvados os cargos em comissão (art. 37, II). A lei reserva percentual de vagas para **pessoas com deficiência** (art. 37, VIII). O tema concurso é aprofundado na próxima etapa.
+
+## Remuneração e subsídio
+
+A remuneração e o subsídio só podem ser fixados ou alterados por **lei específica**, assegurada **revisão geral anual**, sempre na mesma data e sem distinção de índices (art. 37, X). Os vencimentos são **irredutíveis**, ressalvados o teto e outras exceções constitucionais (art. 37, XV).
+
+O **subsídio** é parcela única, vedado o acréscimo de gratificação, adicional, abono, prêmio ou verba de representação (art. 39, § 4º). É obrigatório para membros de Poder, detentores de mandato eletivo, Ministros e Secretários, e para outras carreiras indicadas na Constituição, como as **polícias** (art. 144, § 9º) e pode ser adotado para servidores organizados em carreira (art. 39, § 8º).
+
+A EC 143/2026 acrescentou o inciso **X-A** ao art. 37: **todo** valor recebido por agente público em razão do cargo, emprego ou função, qualquer que seja a natureza ou o nome da parcela, deve ser divulgado de forma **individualizada e discriminada** no portal da transparência do ente e em um **portal nacional de remunerações**, gerido pela União.
+
+## Teto remuneratório
+
+A remuneração, os proventos e as pensões, somados, inclusive vantagens pessoais, **não podem exceder o subsídio dos Ministros do STF** (art. 37, XI). Há **subtetos**: nos Municípios, o subsídio do Prefeito; nos Estados, o do **Governador** no Executivo, o dos Deputados Estaduais no Legislativo e o dos Desembargadores do TJ no Judiciário (limitado a 90,25% do subsídio dos Ministros do STF), este último aplicável também ao MP, à Procuradoria e à Defensoria. Não entram no teto as **parcelas indenizatórias** previstas em lei (art. 37, § 11).
+
+Exemplo: o oficial da PMERJ, servidor do Poder Executivo estadual, tem como subteto o subsídio do **Governador**, salvo se o Estado adotar o subteto único do art. 37, § 12, por emenda à Constituição estadual.
+
+## Acumulação de cargos
+
+:::doc Constituição Federal, art. 37, XVI e XVII (redação atual)
+XVI - é vedada a acumulação remunerada de cargos públicos, exceto, quando houver compatibilidade de horários, observado em qualquer caso o disposto no inciso XI:
+a) a de dois cargos de professor;
+b) a de um cargo de professor com outro de qualquer natureza;
+c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas;
+XVII - a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias, e sociedades controladas, direta ou indiretamente, pelo poder público;
+:::
+
+A EC 138/2025 ampliou a alínea "b": antes, o professor só podia acumular com cargo **técnico ou científico**; agora, com cargo **de qualquer natureza**. Em todos os casos, exige-se **compatibilidade de horários** e respeito ao **teto**, que, segundo o STF, incide sobre cada vínculo isoladamente nas acumulações lícitas.
+
+:::doc Constituição Federal, art. 42, § 3º
+§ 3º Aplica-se aos militares dos Estados, do Distrito Federal e dos Territórios o disposto no art. 37, inciso XVI, com prevalência da atividade militar.
+:::
+
+Assim, um oficial da PM pode ser também professor de uma universidade estadual, se houver compatibilidade de horários, mas a atividade militar prevalece.
+
+:::cp me
+Após a Emenda Constitucional nº 138/2025, a acumulação remunerada de cargos públicos é permitida, havendo compatibilidade de horários e observado o teto, no caso de
+a) dois cargos em comissão.
+b) dois empregos em sociedades de economia mista, sem limitação.
+c) dois cargos técnicos de qualquer natureza.
+d) um cargo de professor com outro de qualquer natureza.
+e) um cargo de policial civil com outro de agente penitenciário.
+= D | A EC 138/2025 deu nova redação ao art. 37, XVI, b. As outras hipóteses são dois cargos de professor e dois cargos ou empregos privativos de profissionais de saúde.
+:::
+
+## Greve e sindicalização
+
+O servidor **civil** tem direito à **livre associação sindical** (art. 37, VI) e de **greve**, nos termos e limites de **lei específica** (art. 37, VII). Enquanto a lei não vem, o STF manda aplicar, no que couber, a lei de greve do setor privado (Lei nº 7.783/1989), e admite o **desconto dos dias parados**, salvo acordo de compensação ou greve causada por conduta ilícita do Poder Público (Tema 531).
+
+Para a segurança pública, o STF foi mais rígido:
+
+:::juris STF, Tema 541 (ARE 654.432)
+O exercício do direito de greve, sob qualquer forma ou modalidade, é vedado aos policiais civis e a todos os servidores públicos que atuem diretamente na área de segurança pública. É obrigatória a participação do Poder Público em mediação instaurada pelos órgãos classistas das carreiras de segurança pública, nos termos do art. 165 do CPC, para vocalização dos interesses da categoria.
+:::
+
+Para os **militares**, a vedação é expressa na Constituição: ao militar são **proibidas a sindicalização e a greve** (art. 142, § 3º, IV, aplicável aos militares estaduais por força do art. 42, § 1º).
+
+# Regras próprias dos militares estaduais
+
+:::doc Constituição Federal, art. 42, caput e § 1º
+Art. 42. Os membros das Polícias Militares e Corpos de Bombeiros Militares, instituições organizadas com base na hierarquia e disciplina, são militares dos Estados, do Distrito Federal e dos Territórios.
+§ 1º Aplicam-se aos militares dos Estados, do Distrito Federal e dos Territórios, além do que vier a ser fixado em lei, as disposições do art. 14, § 8º; do art. 40, § 9º; e do art. 142, §§ 2º e 3º, cabendo a lei estadual específica dispor sobre as matérias do art. 142, § 3º, inciso X, sendo as patentes dos oficiais conferidas pelos respectivos governadores.
+:::
+
+O que isso significa na prática:
+
+- **Hierarquia e disciplina** são a base da instituição.
+- As **patentes** dos oficiais são conferidas pelo **Governador**.
+- **Lei estadual específica** dispõe sobre ingresso, limites de idade, estabilidade, transferência para a inatividade, direitos, deveres, remuneração e prerrogativas (art. 142, § 3º, X).
+- **Não cabe habeas corpus** em relação a **punições disciplinares militares** (art. 142, § 2º), mas o STF admite o HC para examinar a **legalidade** da punição (competência, hierarquia, previsão legal, pena), e não o mérito.
+- São **proibidas sindicalização e greve** (art. 142, § 3º, IV).
+- O militar **em serviço ativo** não pode estar **filiado a partido político** (art. 142, § 3º, V).
+- O militar alistável é **elegível**, com regras próprias (art. 14, § 8º): com menos de dez anos de serviço, deve afastar-se da atividade; com mais de dez, é agregado pela autoridade superior e, se eleito, passa automaticamente para a inatividade no ato da diplomação.
+
+:::cp me
+Sobre os militares dos Estados, é correto afirmar, à luz da Constituição Federal, que
+a) têm direito de greve nos termos de lei específica.
+b) têm suas patentes de oficiais conferidas pelos respectivos Governadores e são proibidos de sindicalizar-se e de fazer greve.
+c) não podem acumular nenhum cargo público.
+d) são regidos pela Lei nº 8.112/1990.
+e) podem filiar-se a partido político mesmo em serviço ativo.
+= B | É o art. 42, § 1º, combinado com o art. 142, § 3º, IV. Filiação partidária é vedada ao militar em serviço ativo, e o art. 42, § 3º, permite as acumulações do art. 37, XVI, com prevalência da atividade militar.
+:::
+
+# Deveres dos agentes públicos
+
+Os estatutos trazem listas de deveres e proibições. No plano federal, a Lei nº 8.112/1990 (art. 116) prevê, entre outros: exercer com zelo e dedicação as atribuições do cargo; ser leal às instituições; observar as normas legais e regulamentares; cumprir as ordens superiores, **exceto quando manifestamente ilegais**; atender com presteza ao público; levar as irregularidades ao conhecimento da autoridade superior; guardar sigilo sobre assuntos da repartição; manter conduta compatível com a moralidade administrativa; ser assíduo e pontual; tratar as pessoas com urbanidade; e representar contra ilegalidade, omissão ou abuso de poder.
+
+Na doutrina, aparecem os deveres clássicos do administrador público, que você viu na etapa 2 do curso: **poder-dever de agir**, **dever de eficiência**, **dever de probidade** e **dever de prestar contas**.
+
+:::exemplo Ordem manifestamente ilegal
+Um superior determina que o subordinado deixe de registrar uma ocorrência envolvendo um amigo. A ordem é manifestamente ilegal, e o dever de obediência não alcança ordens assim. O subordinado deve recusar o cumprimento e representar contra a ilegalidade. Esse raciocínio também aparece no Direito Penal (CP, art. 22, e CPM, art. 38) e no Direito Penal Militar.
+:::
+
+# Resumo em pontos-chave
+
+- Agente público: toda pessoa que exerce função pública, ainda que transitória e sem remuneração.
+- Categorias: políticos, servidores (estatutários, empregados públicos e temporários), militares e particulares em colaboração (requisitados, voluntários e delegados).
+- Estatutário: vínculo legal, sem direito adquirido a regime. Celetista: vínculo contratual (estatais). Temporário: art. 37, IX.
+- ADI 2.135 (2024): válida a EC 19/1998 no art. 39; fim da obrigatoriedade do regime único, com efeitos prospectivos.
+- Remuneração só por lei específica; revisão geral anual; irredutibilidade.
+- EC 143/2026: art. 37, X-A, divulgação individualizada de todos os valores recebidos em portal da transparência e portal nacional.
+- Teto: subsídio de Ministro do STF; subtetos estaduais (Governador no Executivo). Indenizatórias fora do teto.
+- Acumulação: dois de professor; professor com outro de qualquer natureza (EC 138/2025); dois de saúde. Militar estadual também, com prevalência da atividade militar.
+- Greve: civil, por lei específica (aplica-se a Lei nº 7.783/1989); vedada para segurança pública (Tema 541) e para militares (art. 142, § 3º, IV, com sindicalização).
+- Militar estadual: hierarquia e disciplina; patente conferida pelo Governador; lei estadual específica; sem filiação partidária na ativa; HC só para legalidade da punição disciplinar.
+
+# Bateria de questões
+
+:::cp me
+Considera-se agente público, em sentido amplo,
+a) somente o empregado de empresa estatal.
+b) apenas o servidor ocupante de cargo efetivo.
+c) toda pessoa física que exerce, ainda que transitoriamente ou sem remuneração, mandato, cargo, emprego ou função pública.
+d) apenas os agentes políticos.
+e) apenas quem recebe remuneração dos cofres públicos.
+= C | É o conceito amplo adotado pela doutrina e pela Lei de Improbidade, que inclui os particulares em colaboração.
+:::
+
+:::cp me
+Os titulares de serventias extrajudiciais (cartórios), que exercem atividade pública por delegação, são classificados como
+a) empregados públicos.
+b) particulares em colaboração com o Poder Público, por delegação.
+c) servidores estatutários.
+d) militares.
+e) agentes políticos.
+= B | Os notários e registradores exercem função pública delegada (CF, art. 236), sem integrar o quadro de servidores.
+:::
+
+:::cp me
+O regime de emprego público, regido pela CLT, é típico
+a) dos empregados das empresas públicas e das sociedades de economia mista.
+b) dos particulares requisitados.
+c) dos membros do Poder Judiciário.
+d) dos militares estaduais.
+e) dos agentes políticos.
+= A | Nas estatais, o vínculo é contratual e celetista, com as derrogações de direito público (concurso, teto quando recebem recursos para custeio, acumulação).
+:::
+
+:::cp me
+A respeito do teto remuneratório previsto no art. 37, XI, da Constituição Federal, é correto afirmar que
+a) inclui as parcelas de caráter indenizatório previstas em lei.
+b) não se aplica aos detentores de mandato eletivo.
+c) é fixado livremente por cada servidor.
+d) não se aplica aos proventos e pensões.
+e) tem como limite geral o subsídio mensal dos Ministros do STF e, nos Estados, no âmbito do Poder Executivo, o subsídio mensal do Governador.
+= E | O teto alcança remuneração, proventos e pensões, de todos os agentes, e exclui as parcelas indenizatórias previstas em lei (art. 37, § 11).
+:::
+
+:::cp me
+Segundo a jurisprudência do STF (Tema 541), o exercício do direito de greve
+a) depende apenas de aviso prévio de 72 horas.
+b) é permitido a todos os servidores, sem exceção.
+c) é assegurado aos policiais civis nos termos da Lei nº 7.783/1989.
+d) é vedado aos policiais civis e a todos os servidores públicos que atuem diretamente na área de segurança pública.
+e) é permitido aos militares estaduais, desde que mantido efetivo mínimo.
+= D | O STF também impôs ao Poder Público a participação obrigatória em mediação instaurada pelos órgãos classistas da segurança pública.
+:::
+
+:::cp me
+O subsídio, como forma de remuneração prevista no art. 39, § 4º, da Constituição,
+a) é fixado por decreto.
+b) admite o acréscimo de gratificações e adicionais.
+c) é fixado em parcela única, vedado o acréscimo de gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória.
+d) é aplicável apenas aos empregados públicos.
+e) não se submete ao teto constitucional.
+= C | É a letra do art. 39, § 4º. O subsídio respeita o teto e só pode ser fixado ou alterado por lei específica (art. 37, X e XI).
+:::
+
+:::cp me
+A vedação à filiação partidária, prevista no art. 142, § 3º, V, da Constituição e aplicável aos militares estaduais, alcança o militar
+a) apenas praça.
+b) da reserva remunerada.
+c) reformado.
+d) em serviço ativo.
+e) apenas oficial.
+= D | A Constituição veda a filiação a partido político ao militar enquanto em serviço ativo.
+:::
+
+:::cp me
+A contratação por tempo determinado prevista no art. 37, IX, da Constituição Federal
+a) exige concurso público de provas e títulos.
+b) gera estabilidade após três anos.
+c) é vedada nos Estados.
+d) é admitida para qualquer atividade, a critério do administrador.
+e) destina-se a atender necessidade temporária de excepcional interesse público, nos casos estabelecidos em lei.
+= E | Os temporários exercem função pública por prazo determinado, nos casos previstos em lei, sem estabilidade.
+:::
+
+:::cp me
+A respeito do habeas corpus em relação a punições disciplinares militares, é correto afirmar que
+a) não é cabível, mas o STF admite o seu uso para examinar a legalidade da punição, como competência, previsão legal e pena aplicada.
+b) é cabível em qualquer hipótese, como em qualquer restrição de liberdade.
+c) só é cabível quando o militar for oficial.
+d) depende de autorização do Comandante-Geral.
+e) é cabível para discutir o mérito da punição.
+= A | O art. 142, § 2º, veda o HC contra punição disciplinar militar, mas a jurisprudência admite o controle dos pressupostos de legalidade, sem entrar no mérito.
+:::
+
+:::cp me
+A Emenda Constitucional nº 143/2026 acrescentou ao art. 37 da Constituição Federal regra segundo a qual
+a) os servidores passam a ser remunerados exclusivamente por subsídio.
+b) todo e qualquer valor percebido por agente público em razão do cargo, emprego ou função deve ser divulgado de forma individualizada e discriminada em portal da transparência do ente e em portal nacional de remunerações gerido pela União.
+c) fica extinto o teto remuneratório.
+d) os militares passam a ter direito de greve.
+e) a acumulação de cargos fica proibida.
+= B | É o novo inciso X-A do art. 37, que reforça a transparência remuneratória, independentemente da natureza ou do nome da parcela.
+:::
