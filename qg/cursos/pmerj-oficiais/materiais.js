@@ -1116,6 +1116,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Citação, notificação e intimação",
+   "f": "pmo-ppen-6-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };

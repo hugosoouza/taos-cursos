@@ -1,0 +1,233 @@
+---
+id: pmo-ppen-6-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Sujeitos e atos processuais
+etapa: 2
+total: 4
+titulo: Citação, notificação e intimação
+tempo: 90
+objetivos: Distinguir citação, intimação e notificação ; Conhecer as espécies de citação real e ficta e suas regras especiais ; Aplicar o art. 366 do CPP e as súmulas sobre citação por edital ; Entender a revelia e a contagem de prazos a partir da intimação
+---
+# Introdução
+
+O processo só é válido se o acusado souber que está sendo acusado e tiver oportunidade de se defender. O ato que garante isso é a **citação**, que completa a relação processual entre juiz, acusação e defesa. Sem citação válida, todo o processo é nulo.
+
+Ao lado da citação, há os atos de **comunicação** do dia a dia do processo: as **intimações** e as **notificações**. O policial militar convive com eles quando é **intimado** como testemunha, e a forma correta da comunicação importa para que sua ausência não gere problemas.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Citação **real**: mandado, precatória, rogatória, ao militar e ao preso. **Ficta**: **edital** e **hora certa**.
+- **Art. 366**: citado por **edital**, não comparece nem constitui advogado: **suspendem-se o processo e a prescrição**.
+- **Militar** é citado por intermédio do **chefe do serviço** (art. 358).
+- Prazos correm da **intimação**, e não da juntada do mandado (**Súmula 710 do STF**).
+:::
+
+# Conceitos
+
+| Ato | Finalidade |
+|---|---|
+| **Citação** | chamar o acusado ao processo para que se **defenda**; completa a formação do processo (art. 363) |
+| **Intimação** | dar **ciência** de um ato **já praticado** no processo |
+| **Notificação** | comunicar a pessoa para que pratique ou deixe de praticar um ato **futuro**, como comparecer a uma audiência |
+
+Na prática, o CPP usa "intimação" de forma ampla, e a distinção é sobretudo doutrinária.
+
+# Citação real
+
+| Espécie | Regra |
+|---|---|
+| **Por mandado** (art. 351) | é a regra, quando o réu está no território do juiz que a ordenou; cumprida pelo **oficial de justiça** |
+| **Por carta precatória** (art. 353) | quando o réu está em **outra comarca**; se ele estiver em outra comarca ainda, a precatória tem caráter **itinerante** (art. 355, § 1º) |
+| **Por carta rogatória** (art. 368) | réu no **estrangeiro**, em lugar sabido; o prazo de **prescrição fica suspenso** até o cumprimento |
+| **Do militar** (art. 358) | por intermédio do **chefe do respectivo serviço** |
+| **Do funcionário público** (art. 359) | o dia designado para comparecimento é **notificado** também ao chefe da repartição |
+| **Do preso** (art. 360) | **pessoalmente** |
+
+:::doc Código de Processo Penal, art. 358
+Art. 358. A citação do militar far-se-á por intermédio do chefe do respectivo serviço.
+:::
+
+:::exemplo Na prática
+Um sargento da PMERJ é denunciado por lesão corporal praticada de folga, crime da Justiça comum. A citação é encaminhada ao **comandante da unidade** em que ele serve, que dá ciência ao militar. A regra preserva a **hierarquia e a disciplina** e evita que o oficial de justiça interrompa o serviço do militar no quartel ou em patrulhamento.
+:::
+
+:::cp me
+Segundo o CPP, a citação do militar far-se-á
+a) por hora certa.
+b) por edital, obrigatoriamente.
+c) por intermédio do chefe do respectivo serviço.
+d) por carta com aviso de recebimento.
+e) pelo Ministério Público.
+= C | Art. 358 do CPP.
+:::
+
+# Citação ficta
+
+| Espécie | Regra |
+|---|---|
+| **Por hora certa** (art. 362) | quando o oficial verificar que o réu **se oculta** para não ser citado, segue o procedimento do CPC; se o réu não comparecer, recebe **defensor dativo**, e o processo segue; o STF declarou essa forma **constitucional** |
+| **Por edital** (art. 361) | quando o réu **não for encontrado**, com prazo de **15 dias** |
+
+:::doc Código de Processo Penal, art. 366
+Art. 366. Se o acusado, citado por edital, não comparecer, nem constituir advogado, ficarão suspensos o processo e o curso do prazo prescricional, podendo o juiz determinar a produção antecipada das provas consideradas urgentes e, se for o caso, decretar prisão preventiva, nos termos do disposto no art. 312.
+:::
+
+:::juris Súmulas sobre citação por edital
+- **Súmula 415 do STJ**: o período de suspensão do prazo prescricional é regulado pelo **máximo da pena cominada**. Depois desse período, a prescrição volta a correr, embora o processo siga suspenso.
+- **Súmula 455 do STJ**: a decisão que determina a produção antecipada de provas com base no art. 366 deve ser **concretamente fundamentada**, não a justificando unicamente o mero decurso do tempo. O STJ admite, porém, a antecipação do depoimento de **policiais**, pelo risco de esquecimento diante do grande número de ocorrências que atendem.
+- **Súmula 351 do STF**: é **nula** a citação por edital de réu **preso** na mesma unidade da Federação em que o juiz exerce a sua jurisdição.
+- **Súmula 366 do STF**: não é nula a citação por edital que indica o dispositivo da lei penal, embora não transcreva a denúncia ou queixa, ou não resuma os fatos.
+:::
+
+:::pegadinha Juizados não admitem edital
+No **Juizado Especial Criminal**, não há citação por edital. Se o autor do fato não for encontrado para ser citado pessoalmente, o juiz encaminha as peças ao **juízo comum** (art. 66, parágrafo único, da Lei 9.099/1995).
+:::
+
+:::cp me
+Citado por edital, o acusado não comparece nem constitui advogado. Nesse caso,
+a) o juiz deve decretar a prisão preventiva, obrigatoriamente.
+b) o processo é extinto.
+c) a prescrição corre normalmente.
+d) o processo segue à revelia, com defensor dativo.
+e) ficam suspensos o processo e o curso do prazo prescricional.
+= E | Art. 366 do CPP.
+:::
+
+# Revelia, comparecimento espontâneo e intimações
+
+| Regra | Conteúdo |
+|---|---|
+| **Revelia** (art. 367) | o processo segue sem a presença do acusado que, citado ou intimado **pessoalmente**, deixar de comparecer sem motivo justificado, ou que mudar de residência sem comunicar o novo endereço; no processo penal, a revelia **não gera presunção** de veracidade dos fatos |
+| **Comparecimento espontâneo** (art. 570) | a falta ou nulidade da citação fica **sanada** se o interessado comparecer antes de o ato consumar-se, embora declare que o faz apenas para argui-la |
+| **Citação por aplicativo** | o STJ admite a citação por WhatsApp quando houver **segurança** sobre a identidade do citando |
+| **Intimação por publicação** (art. 370, § 1º) | do **defensor constituído**, do advogado do querelante e do assistente, pelo órgão oficial |
+| **Intimação pessoal** (art. 370, § 4º) | do **MP** e do **defensor nomeado**; a Defensoria Pública também tem intimação pessoal |
+| **Prazos** (Súmula 710 do STF) | contam-se da data da **intimação**, e não da juntada aos autos do mandado ou da carta precatória ou de ordem |
+
+:::cp me
+O acusado, citado pessoalmente, muda de residência sem comunicar o novo endereço ao juízo. Segundo o CPP,
+a) o processo fica suspenso até que ele seja localizado.
+b) o processo seguirá sem a sua presença.
+c) deve ser feita nova citação por edital.
+d) a prescrição fica suspensa.
+e) presumem-se verdadeiros os fatos narrados na denúncia.
+= B | Art. 367 do CPP.
+:::
+
+# Resumo em pontos-chave
+
+- Citação chama o réu para se defender e completa o processo; intimação dá ciência de ato passado; notificação, de ato futuro.
+- Real: mandado, precatória (itinerante), rogatória (suspende a prescrição), militar pelo chefe do serviço, funcionário com notificação ao chefe, preso pessoalmente.
+- Ficta: hora certa (réu se oculta; constitucional) e edital (15 dias).
+- Art. 366: edital sem comparecimento nem advogado suspende processo e prescrição; provas urgentes e preventiva. Súmulas 415 e 455 do STJ; 351 e 366 do STF. JECrim não admite edital.
+- Revelia sem efeitos de confissão; comparecimento espontâneo sana a citação.
+- Defensor constituído: publicação. MP e defensor nomeado: pessoal. Prazo da intimação (Súmula 710 do STF).
+
+# Bateria de questões
+
+:::cp me
+A citação que se faz quando o réu está fora do território da jurisdição do juiz processante, em outra comarca do país, é feita por
+a) carta precatória.
+b) edital.
+c) hora certa.
+d) carta de ordem.
+e) carta rogatória.
+= A | Art. 353 do CPP.
+:::
+
+:::cp me
+Estando o acusado no estrangeiro, em lugar sabido, será citado mediante carta rogatória,
+a) dispensando-se a defesa técnica.
+b) sendo vedada a suspensão do prazo prescricional.
+c) e o processo seguirá normalmente.
+d) suspendendo-se o curso do prazo de prescrição até o seu cumprimento.
+e) interrompendo-se a prescrição.
+= D | Art. 368 do CPP.
+:::
+
+:::cp me
+Verificando o oficial de justiça que o réu se oculta para não ser citado, deverá realizar a citação
+a) com hora certa.
+b) por carta precatória.
+c) pelo telefone.
+d) na pessoa do advogado.
+e) por edital.
+= A | Art. 362 do CPP.
+:::
+
+:::cp me
+O prazo do edital de citação, no processo penal, é de
+a) 10 dias.
+b) 30 dias.
+c) 60 dias.
+d) 5 dias.
+e) 15 dias.
+= E | Art. 361 do CPP.
+:::
+
+:::cp me
+Segundo a Súmula 415 do STJ, o período de suspensão do prazo prescricional, no caso do art. 366 do CPP, é regulado pelo
+a) mínimo da pena cominada.
+b) máximo da pena cominada.
+c) prazo de 20 anos, sempre.
+d) prazo fixado pelo juiz.
+e) dobro da pena aplicada.
+= B | Súmula 415 do STJ.
+:::
+
+:::cp me
+Segundo a Súmula 351 do STF, é nula a citação por edital de réu
+a) foragido.
+b) militar.
+c) solto, em qualquer caso.
+d) preso na mesma unidade da Federação em que o juiz exerce a sua jurisdição.
+e) estrangeiro.
+= D | Súmula 351 do STF.
+:::
+
+:::cp me
+No Juizado Especial Criminal, não encontrado o acusado para ser citado,
+a) haverá extinção da punibilidade.
+b) será citado por edital.
+c) o juiz encaminhará as peças existentes ao juízo comum.
+d) o processo será arquivado.
+e) será citado por hora certa, obrigatoriamente.
+= C | Art. 66, parágrafo único, da Lei 9.099/1995.
+:::
+
+:::cp me
+A falta ou a nulidade da citação estará sanada quando o interessado
+a) comparecer antes de o ato consumar-se, embora declare que o faz para o único fim de argui-la.
+b) constituir advogado após a sentença.
+c) for intimado da sentença.
+d) mudar de endereço.
+e) for preso.
+= A | Art. 570 do CPP.
+:::
+
+:::cp me
+A intimação do defensor constituído pelo acusado far-se-á, em regra,
+a) por carta com aviso de recebimento.
+b) por intermédio do MP.
+c) pessoalmente, por oficial de justiça.
+d) por publicação no órgão incumbido da publicidade dos atos judiciais da comarca.
+e) por edital.
+= D | Art. 370, § 1º, do CPP.
+:::
+
+:::cp me
+Segundo a Súmula 710 do STF, no processo penal, os prazos contam-se da data
+a) da juntada aos autos do mandado cumprido.
+b) da intimação, e não da juntada aos autos do mandado ou da carta precatória ou de ordem.
+c) da publicação da sentença.
+d) do despacho do juiz.
+e) do protocolo da petição.
+= B | Súmula 710 do STF.
+:::
