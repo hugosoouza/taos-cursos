@@ -802,6 +802,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "disc-1": [
+  {
+   "n": "Aula em PDF · Como a Cesgranrio corrige: padrão de resposta e espelho",
+   "f": "pmo-disc-1-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "dpm-1": [
   {
    "n": "Aula em PDF · Aplicação e especificidades da lei penal militar",
