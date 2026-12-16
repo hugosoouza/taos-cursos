@@ -666,6 +666,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Abuso de autoridade e organizações criminosas",
+   "f": "pmo-pen-10-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ],
  "pen-2": [
