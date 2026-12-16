@@ -793,6 +793,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Pessoa idosa e pessoa com deficiência",
+   "f": "pmo-dh-6-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ],
  "dpm-1": [
