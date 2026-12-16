@@ -710,6 +710,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Disposições penais do Pacote Anticrime e Pacto de São José",
+   "f": "pmo-pen-11-e4.pdf",
+   "a": [
+    4
+   ]
   }
  ],
  "pen-2": [
