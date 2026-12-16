@@ -426,6 +426,13 @@ window.TATICO_PDF = {
    "a": [
     6
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Direitos e garantias fundamentais",
+   "f": "pmo-const-4-ex.pdf",
+   "a": [
+    7
+   ]
   }
  ]
 };
