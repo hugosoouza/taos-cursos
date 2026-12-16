@@ -659,6 +659,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Penas e punibilidade no CPM",
+   "f": "pmo-dpm-2-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ],
  "pen-1": [
