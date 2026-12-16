@@ -659,6 +659,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Drogas e Estatuto do Desarmamento",
+   "f": "pmo-pen-10-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "pen-2": [
