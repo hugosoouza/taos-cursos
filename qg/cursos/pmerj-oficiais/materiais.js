@@ -666,6 +666,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Tipo: crime doloso, culposo e preterdoloso",
+   "f": "pmo-pen-2-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
