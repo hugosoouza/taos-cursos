@@ -516,6 +516,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Poder Judiciário e garantias da magistratura",
+   "f": "pmo-const-7-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
