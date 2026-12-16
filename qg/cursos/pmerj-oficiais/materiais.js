@@ -553,6 +553,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Defesa do Estado e segurança pública",
+   "f": "pmo-const-8-ex.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
