@@ -719,6 +719,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Erro de tipo, erro de proibição, erro na execução e resultado diverso",
+   "f": "pmo-pen-4-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
