@@ -1063,6 +1063,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Medidas assecuratórias (Decreto-Lei nº 3.240/1941)",
+   "f": "pmo-ppen-4-e4.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
