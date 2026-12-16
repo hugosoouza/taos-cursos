@@ -15,6 +15,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Administração direta e indireta",
+   "f": "pmo-adm-1-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
