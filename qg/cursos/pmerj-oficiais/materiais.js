@@ -980,6 +980,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Fundamentos do processo penal",
+   "f": "pmo-ppen-1-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
