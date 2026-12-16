@@ -1033,6 +1033,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Ação penal",
+   "f": "pmo-ppen-3-ex.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
