@@ -717,6 +717,13 @@ window.TATICO_PDF = {
    "a": [
     4
    ]
+  },
+  {
+   "n": "Aula em PDF · Disposições constitucionais aplicáveis ao Direito Penal e jurisprudência dos tribunais superiores",
+   "f": "pmo-pen-11-e5.pdf",
+   "a": [
+    5
+   ]
   }
  ],
  "pen-2": [
