@@ -38,6 +38,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · OS, OSCIP e parcerias com organizações da sociedade civil",
+   "f": "pmo-adm-2-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
