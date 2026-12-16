@@ -346,5 +346,21 @@ window.TATICO_PDF = {
     3
    ]
   }
+ ],
+ "const-3": [
+  {
+   "n": "Aula em PDF · Controle de constitucionalidade: conceito e sistemas",
+   "f": "pmo-const-3-e1.pdf",
+   "a": [
+    1
+   ]
+  },
+  {
+   "n": "Aula em PDF · Sistema brasileiro de controle de constitucionalidade",
+   "f": "pmo-const-3-e2.pdf",
+   "a": [
+    2
+   ]
+  }
  ]
 };
