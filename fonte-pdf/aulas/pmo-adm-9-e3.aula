@@ -1,0 +1,268 @@
+---
+id: pmo-adm-9-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Responsabilidade do Estado e controle
+etapa: 3
+total: 4
+titulo: Improbidade administrativa e Lei Anticorrupção (Lei nº 12.846/2013)
+tempo: 90
+objetivos: Aplicar a Lei nº 8.429/1992 com as mudanças da Lei nº 14.230/2021: dolo, sujeitos e espécies de atos ; Conhecer as sanções, o acordo de não persecução civil e a prescrição ; Entender as teses do STF no Tema 1.199 ; Distinguir a responsabilização objetiva da pessoa jurídica na Lei Anticorrupção e o acordo de leniência
+---
+# Introdução
+
+A Constituição manda punir a improbidade com suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, "sem prejuízo da ação penal cabível" (art. 37, § 4º). A lei que disciplina isso é a **Lei nº 8.429/1992**, profundamente reformada pela **Lei nº 14.230/2021**. A principal mudança: **não existe mais improbidade culposa**. Toda improbidade exige **dolo**.
+
+Ao lado dela está a **Lei nº 12.846/2013**, chamada Lei Anticorrupção ou Lei da Empresa Limpa, que responsabiliza as **pessoas jurídicas** por atos contra a Administração, de forma **objetiva**.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Improbidade: só **dolosa** (art. 1º, §§ 1º a 3º). Não basta voluntariedade; é preciso vontade de alcançar o resultado ilícito.
+- Três espécies: **enriquecimento ilícito** (art. 9º), **lesão ao erário** (art. 10) e **violação de princípios** (art. 11, rol **taxativo**).
+- Suspensão dos direitos políticos: até **14 anos** (art. 9º) e até **12 anos** (art. 10). No art. 11, **não há** suspensão de direitos nem perda da função.
+- Prescrição: **8 anos** do fato; intercorrente de **4 anos** entre marcos.
+- Lei nº 12.846: responsabilidade **objetiva** da pessoa jurídica; multa de **0,1% a 20%** do faturamento bruto.
+:::
+
+# Improbidade: conceitos centrais
+
+:::doc Lei nº 8.429/1992, art. 1º, §§ 1º a 3º
+§ 1º Consideram-se atos de improbidade administrativa as condutas dolosas tipificadas nos arts. 9º, 10 e 11 desta Lei, ressalvados tipos previstos em leis especiais.
+§ 2º Considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts. 9º, 10 e 11 desta Lei, não bastando a voluntariedade do agente.
+§ 3º O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por ato de improbidade administrativa.
+:::
+
+Outros pontos do art. 1º: aplicam-se ao sistema da improbidade os princípios do **direito administrativo sancionador** (§ 4º), e **não configura improbidade** a conduta baseada em **divergência interpretativa** da lei apoiada em jurisprudência, ainda que não pacificada (§ 8º).
+
+## Sujeitos
+
+- **Sujeito passivo**: a administração direta e indireta de todos os Poderes e entes, e também entidades privadas que recebam subvenção, benefício ou incentivo público, ou para cuja criação ou custeio o erário concorra (art. 1º, §§ 5º a 7º).
+- **Sujeito ativo**: o **agente público** em sentido amplo (agente político, servidor, militar, e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, mandato, cargo, emprego ou função) e o **particular** que induza ou concorra dolosamente para o ato (art. 3º). O particular não responde sozinho: precisa haver um agente público envolvido.
+
+# Espécies de atos
+
+| Espécie | Núcleo | Exemplos |
+|---|---|---|
+| **Enriquecimento ilícito** (art. 9º) | auferir vantagem patrimonial indevida em razão do cargo | receber propina para não lavrar flagrante; usar viatura e efetivo em obra particular; adquirir patrimônio desproporcional à renda |
+| **Lesão ao erário** (art. 10) | ação ou omissão dolosa que cause **perda patrimonial efetiva** | permitir compra por preço superior ao de mercado; frustrar licitação com prejuízo; liberar verba sem observar normas |
+| **Violação de princípios** (art. 11) | ação ou omissão dolosa que viole honestidade, imparcialidade e legalidade, **numa das condutas listadas** | revelar segredo funcional; negar publicidade a atos oficiais; frustrar o caráter concorrencial de concurso; **nepotismo**; publicidade com promoção pessoal |
+
+:::atencao
+Depois da reforma, o **rol do art. 11 é taxativo**: só há improbidade por violação de princípios se a conduta se encaixar em um dos incisos. Além disso, o § 1º exige que se comprove o **fim de obter proveito ou benefício indevido** para si ou para outrem, e o § 4º exige **lesividade relevante** ao bem jurídico. Os antigos incisos genéricos, como "praticar ato visando fim proibido em lei" e "retardar ou deixar de praticar ato de ofício", foram **revogados**.
+:::
+
+:::exemplo Na prática
+Um tenente recebe dinheiro de um comerciante para que a guarnição faça "ronda exclusiva" na porta da loja, desviando o policiamento da área: **enriquecimento ilícito** (art. 9º), além do crime de corrupção passiva. Se o comandante de uma unidade, dolosamente, direciona uma compra de pneus para empresa amiga a preço acima do de mercado: **lesão ao erário** (art. 10). Se ele nomeia o sobrinho para função gratificada sob sua chefia: **violação de princípios** (art. 11, XI, nepotismo).
+:::
+
+:::cp me
+Após a Lei nº 14.230/2021, o ato de improbidade administrativa
+a) configura-se pelo mero exercício irregular da função.
+b) pode ser doloso ou culposo, em todas as espécies.
+c) exige dolo, entendido como a vontade livre e consciente de alcançar o resultado ilícito, não bastando a voluntariedade do agente.
+d) admite modalidade culposa apenas na lesão ao erário.
+e) dispensa qualquer elemento subjetivo na violação de princípios.
+= C | O art. 1º, §§ 1º a 3º, exige dolo em todas as espécies e afasta a responsabilidade pelo mero exercício da função sem fim ilícito.
+:::
+
+# Sanções
+
+:::doc Lei nº 8.429/1992, art. 12, caput
+Art. 12. Independentemente do ressarcimento integral do dano patrimonial, se efetivo, e das sanções penais comuns e de responsabilidade, civis e administrativas previstas na legislação específica, está o responsável pelo ato de improbidade sujeito às seguintes cominações, que podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato:
+:::
+
+| | Art. 9º (enriquecimento) | Art. 10 (lesão ao erário) | Art. 11 (princípios) |
+|---|---|---|---|
+| Perda dos bens acrescidos | sim | se houver | não |
+| Perda da função pública | sim | sim | **não** |
+| Suspensão dos direitos políticos | até **14 anos** | até **12 anos** | **não** |
+| Multa civil | até o **valor do acréscimo** | até o **valor do dano** | até **24 vezes** a remuneração |
+| Proibição de contratar e receber benefícios | até **14 anos** | até **12 anos** | até **4 anos** |
+
+Outras regras do art. 12: as sanções podem ser aplicadas **isolada ou cumulativamente**; a multa pode ser aumentada **até o dobro** se ineficaz diante da situação econômica do réu (§ 2º); nos atos de **menor ofensa**, a sanção se limita à **multa** (§ 5º); e as sanções só podem ser **executadas após o trânsito em julgado** (§ 9º).
+
+:::pegadinha Ressarcimento não é sanção
+O ressarcimento do dano não está entre as "cominações" do art. 12: ele é **consequência** da lesão e é devido **independentemente** das sanções. Por isso a lei fala em "independentemente do ressarcimento integral do dano patrimonial".
+:::
+
+# Processo, acordo e prescrição
+
+- **Legitimidade**: a lei reformada deu legitimidade exclusiva ao Ministério Público, mas o **STF** (ADIs 7.042 e 7.043) restabeleceu a legitimidade **concorrente** da **pessoa jurídica interessada**.
+- **Indisponibilidade de bens**: medida cautelar que exige demonstração de perigo de dano irreparável ou de risco ao resultado útil do processo (art. 16).
+- **Acordo de não persecução civil (ANPC)**: o MP pode celebrá-lo desde que haja, no mínimo, **integral ressarcimento do dano** e **reversão da vantagem** indevida obtida (art. 17-B).
+- **Independência das instâncias**: a improbidade é apurada independentemente das esferas penal e administrativa, com os limites que a própria lei e a jurisprudência estabelecem.
+
+:::doc Lei nº 8.429/1992, art. 23, caput e § 5º
+Art. 23. A ação para a aplicação das sanções previstas nesta Lei prescreve em 8 (oito) anos, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência.
+§ 5º Interrompida a prescrição, o prazo recomeça a correr do dia da interrupção, pela metade do prazo previsto no caput deste artigo.
+:::
+
+A instauração de inquérito civil ou processo administrativo **suspende** o prazo por no máximo **180 dias** (§ 1º). O ajuizamento da ação e as decisões condenatórias **interrompem** o prazo (§ 4º), que recomeça pela metade, ou seja, **4 anos**. Se esse prazo correr entre dois marcos, o juiz reconhece a **prescrição intercorrente** (§ 8º).
+
+Lembre que a **ação de ressarcimento** por ato **doloso** de improbidade é **imprescritível** (art. 37, § 5º, da Constituição; Tema 897). O que prescreve em 8 anos é a aplicação das **sanções**.
+
+:::juris Tema 1.199 do STF
+1) É necessária a comprovação de responsabilidade subjetiva para a tipificação dos atos de improbidade, exigindo-se o **dolo** nos arts. 9º, 10 e 11.
+2) A revogação da modalidade culposa é **irretroativa**: não atinge a coisa julgada nem a execução das penas.
+3) A nova lei se aplica aos atos culposos praticados na vigência do texto anterior **sem condenação transitada em julgado**, cabendo ao juiz analisar eventual dolo.
+4) O novo regime prescricional é **irretroativo**, aplicando-se os novos marcos a partir da publicação da lei.
+:::
+
+:::cp me
+Um oficial foi acusado de ato de improbidade que, segundo a inicial, teria causado prejuízo ao erário por negligência na fiscalização de um contrato, sem qualquer intenção de causar dano. À luz da Lei nº 8.429/1992, com a redação atual,
+a) a conduta configura improbidade culposa por lesão ao erário.
+b) a conduta não configura improbidade, que exige dolo, sem prejuízo de outras responsabilidades, como a disciplinar e o ressarcimento na via própria.
+c) a conduta configura violação de princípios, punível com perda da função.
+d) basta provar o dano para a condenação.
+e) a conduta configura enriquecimento ilícito.
+= B | A improbidade exige dolo. A negligência pode gerar responsabilidade disciplinar e civil, mas não improbidade.
+:::
+
+# Lei Anticorrupção (Lei nº 12.846/2013)
+
+A Lei nº 12.846/2013 trata da responsabilização **administrativa e civil** de **pessoas jurídicas** pela prática de atos lesivos contra a administração pública, **nacional ou estrangeira**.
+
+- A responsabilidade da pessoa jurídica é **objetiva** (independe de culpa), bastando que o ato lesivo seja praticado em seu **interesse ou benefício**.
+- A responsabilização da empresa **não exclui** a responsabilidade individual de seus dirigentes, administradores e de qualquer pessoa que participe do ilícito, que respondem na medida de sua **culpabilidade** (subjetiva).
+- A responsabilidade subsiste em casos de alteração contratual, transformação, incorporação, fusão ou cisão.
+
+Atos lesivos (art. 5º): prometer ou dar vantagem indevida a agente público; financiar ou patrocinar atos ilícitos; usar interposta pessoa para ocultar interesses; fraudar licitações e contratos; dificultar investigação ou fiscalização.
+
+## Sanções
+
+| Esfera | Sanções |
+|---|---|
+| **Administrativa** (art. 6º) | **multa de 0,1% a 20% do faturamento bruto** do último exercício anterior à instauração do processo, excluídos os tributos, nunca inferior à vantagem auferida quando for possível estimá-la; e **publicação extraordinária** da decisão condenatória |
+| **Judicial** (art. 19) | perdimento de bens; suspensão ou interdição parcial das atividades; **dissolução compulsória**; proibição de receber incentivos, subsídios e empréstimos públicos por **1 a 5 anos** |
+
+As sanções administrativas não excluem a obrigação de **reparação integral** do dano.
+
+## Acordo de leniência
+
+O acordo de leniência (art. 16) é celebrado com a pessoa jurídica que **colabore efetivamente** com as investigações, resultando na identificação dos demais envolvidos e na obtenção célere de provas. Requisitos: ser a **primeira** a manifestar interesse em cooperar; **cessar** completamente o envolvimento no ilícito; **admitir** a participação; e cooperar plena e permanentemente.
+
+Efeitos: isenta a empresa da **publicação extraordinária** e da **proibição de receber incentivos**, e **reduz em até 2/3** o valor da multa. O acordo **não exime** a obrigação de reparar integralmente o dano.
+
+:::cp me
+Segundo a Lei nº 12.846/2013, a responsabilização administrativa e civil da pessoa jurídica por atos lesivos à administração pública
+a) alcança apenas atos contra a administração pública nacional.
+b) extingue-se com a fusão ou incorporação da empresa.
+c) impede a responsabilização de pessoas físicas.
+d) depende da comprovação de dolo de seus dirigentes.
+e) é objetiva, e não exclui a responsabilidade individual dos dirigentes, que respondem na medida de sua culpabilidade.
+= E | A lei prevê responsabilidade objetiva da pessoa jurídica e responsabilidade subjetiva das pessoas naturais envolvidas, alcança atos contra a administração estrangeira e subsiste em operações societárias.
+:::
+
+# Resumo em pontos-chave
+
+- Improbidade exige **dolo** específico (vontade de alcançar o resultado ilícito); não há modalidade culposa.
+- Espécies: enriquecimento ilícito (art. 9º), lesão ao erário com perda patrimonial efetiva (art. 10), violação de princípios em rol **taxativo** (art. 11).
+- Particular responde se induzir ou concorrer com agente público.
+- Sanções: art. 9º (até 14 anos), art. 10 (até 12 anos), art. 11 (multa até 24 remunerações e proibição de contratar até 4 anos, sem perda da função nem suspensão de direitos políticos). Execução só após o trânsito em julgado.
+- Legitimidade: MP e pessoa jurídica interessada (STF). ANPC exige ressarcimento integral e reversão da vantagem.
+- Prescrição: 8 anos; suspensão de até 180 dias; intercorrente de 4 anos. Ressarcimento por ato doloso de improbidade é imprescritível.
+- Tema 1.199: dolo; revogação da culpa não alcança coisa julgada; prescrição nova irretroativa.
+- Lei nº 12.846: PJ responde objetivamente; multa de 0,1% a 20% do faturamento bruto; leniência reduz a multa em até 2/3 e não afasta a reparação.
+
+# Bateria de questões
+
+:::cp me
+Constitui ato de improbidade que importa enriquecimento ilícito
+a) deixar de prestar contas, com vistas a ocultar irregularidades.
+b) frustrar o caráter concorrencial de concurso público.
+c) nomear parente de terceiro grau para cargo em comissão.
+d) receber vantagem econômica para tolerar a prática de atividade ilícita na área de policiamento.
+e) negar publicidade a ato oficial.
+= D | Receber vantagem em razão do cargo é hipótese do art. 9º. As demais condutas estão no art. 11.
+:::
+:::cp me
+Sobre o art. 11 da Lei nº 8.429/1992, após a reforma de 2021, é correto afirmar que
+a) o rol de condutas é taxativo, e exige-se a comprovação do fim de obter proveito ou benefício indevido para si ou para outrem.
+b) prevê a sanção de suspensão dos direitos políticos de até 14 anos.
+c) admite modalidade culposa.
+d) exige sempre a comprovação de dano ao erário.
+e) qualquer violação aos princípios da Administração configura improbidade.
+= A | O caput passou a listar condutas específicas, e o § 1º exige o fim de proveito indevido. O § 4º dispensa a prova de dano ao erário ou enriquecimento.
+:::
+:::cp me
+A suspensão dos direitos políticos por até 12 anos é sanção prevista para o ato de improbidade
+a) de qualquer espécie, a critério do juiz.
+b) culposo.
+c) que importa enriquecimento ilícito.
+d) que causa lesão ao erário.
+e) que atenta contra os princípios da Administração.
+= D | O art. 12, II, prevê até 12 anos para o art. 10. Para o art. 9º, até 14 anos; para o art. 11, não há suspensão.
+:::
+:::cp me
+Considere as afirmações sobre as sanções da Lei de Improbidade.
+I. Podem ser aplicadas isolada ou cumulativamente, de acordo com a gravidade do fato.
+II. Podem ser executadas antes do trânsito em julgado, se confirmadas em segunda instância.
+III. A multa pode ser aumentada até o dobro, se o valor calculado for ineficaz diante da situação econômica do réu.
+Está correto o que se afirma em
+a) I, apenas.
+b) II, apenas.
+c) I e III, apenas.
+d) II e III, apenas.
+e) I, II e III.
+= C | As afirmações I e III estão no art. 12, caput e § 2º. O § 9º só permite executar as sanções após o trânsito em julgado.
+:::
+:::cp me
+A ação para a aplicação das sanções da Lei de Improbidade prescreve em
+a) 5 anos, contados do término do mandato.
+b) 8 anos, contados da ocorrência do fato ou, nas infrações permanentes, da cessação da permanência.
+c) 10 anos, contados da ciência do fato.
+d) 20 anos, contados do fato.
+e) nunca prescreve.
+= B | É o art. 23, caput. Interrompido o prazo, ele recomeça pela metade, quatro anos, e pode haver prescrição intercorrente.
+:::
+:::cp me
+Sobre o acordo de não persecução civil previsto na Lei de Improbidade, é correto afirmar que
+a) exige, no mínimo, o integral ressarcimento do dano e a reversão da vantagem indevida obtida.
+b) só pode ser celebrado após o trânsito em julgado.
+c) é vedado em qualquer hipótese.
+d) é celebrado pelo Tribunal de Contas.
+e) dispensa o ressarcimento do dano.
+= A | É o art. 17-B, que prevê esses resultados mínimos.
+:::
+:::cp me
+Segundo o STF no Tema 1.199, a revogação da modalidade culposa do ato de improbidade
+a) não se aplica a nenhum processo em curso.
+b) aplica-se apenas aos agentes políticos.
+c) extinguiu a improbidade por lesão ao erário.
+d) retroage para desconstituir condenações transitadas em julgado.
+e) é irretroativa quanto à coisa julgada, mas alcança atos culposos sem condenação transitada em julgado, cabendo ao juiz analisar eventual dolo.
+= E | É o conteúdo dos itens 2 e 3 da tese do Tema 1.199.
+:::
+:::cp me
+Um particular, sem qualquer participação de agente público, fraudou documentos para obter vantagem de uma empresa privada sem vínculo com o Estado. À luz da Lei nº 8.429/1992,
+a) responde apenas se a empresa for estatal.
+b) responde por violação de princípios.
+c) responde por improbidade como sujeito ativo autônomo.
+d) não responde por improbidade, pois o particular só se sujeita à lei quando induz ou concorre dolosamente para ato de agente público.
+e) responde por improbidade culposa.
+= D | O art. 3º alcança o particular que induza ou concorra dolosamente para a prática do ato. Sem agente público envolvido, não há improbidade.
+:::
+:::cp me
+Na Lei nº 12.846/2013, a multa administrativa aplicada à pessoa jurídica é de
+a) 0,1% a 20% do faturamento bruto do último exercício anterior à instauração do processo, excluídos os tributos.
+b) até 24 vezes a remuneração do dirigente.
+c) valor fixo de R$ 1 milhão.
+d) até o dobro do contrato.
+e) 1% a 10% do lucro líquido.
+= A | É o art. 6º, I, da Lei nº 12.846/2013.
+:::
+:::cp me
+Sobre o acordo de leniência previsto na Lei nº 12.846/2013, é correto afirmar que
+a) extingue a responsabilidade penal dos dirigentes.
+b) exime a empresa de reparar integralmente o dano.
+c) pode reduzir em até 2/3 o valor da multa, e exige, entre outros requisitos, que a empresa seja a primeira a manifestar interesse em cooperar e cesse o envolvimento no ilícito.
+d) pode ser celebrado com pessoas físicas.
+e) dispensa a admissão de participação no ilícito.
+= C | O art. 16 prevê a redução de até 2/3 da multa e os requisitos citados. O acordo não afasta a reparação integral do dano.
+:::

@@ -248,6 +248,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Improbidade administrativa e Lei Anticorrupção (Lei nº 12.846/2013)",
+   "f": "pmo-adm-9-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
