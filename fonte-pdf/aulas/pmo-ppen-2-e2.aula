@@ -1,0 +1,225 @@
+---
+id: pmo-ppen-2-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Investigação criminal
+etapa: 2
+total: 4
+titulo: Arquivamento e desarquivamento
+tempo: 90
+objetivos: Entender o procedimento de arquivamento após o Pacote Anticrime e a decisão do STF ; Saber quando o arquivamento faz coisa julgada material ; Aplicar as regras de desarquivamento e a Súmula 524 do STF ; Distinguir arquivamento implícito, indireto e o papel da vítima
+---
+# Introdução
+
+Ao final do inquérito, o Ministério Público tem três caminhos: oferecer **denúncia**, pedir **novas diligências** ou promover o **arquivamento**. O arquivamento encerra a investigação quando não há base para a acusação, mas, em regra, não impede que ela seja reaberta se surgirem **provas novas**.
+
+O Pacote Anticrime mudou o procedimento de arquivamento, e o STF ajustou essas mudanças ao julgar as ações sobre a lei. Para o policial, é importante saber que a **autoridade policial nunca arquiva** o inquérito e que, mesmo arquivado, ele pode voltar a ser investigado com novos elementos.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Quem decide pelo arquivamento é o **Ministério Público**, que **submete** sua manifestação ao **juiz** e **comunica** a vítima, o investigado e a autoridade policial (STF).
+- A **vítima** pode pedir a **revisão** do arquivamento em **30 dias**.
+- Arquivamento por **atipicidade** ou por **extinção da punibilidade** faz **coisa julgada material**.
+- **Súmula 524 do STF**: arquivado o inquérito, a ação só pode começar com **novas provas**.
+:::
+
+# O procedimento de arquivamento
+
+| Momento | Regra |
+|---|---|
+| **Antes do Pacote Anticrime** | o promotor **requeria** o arquivamento ao juiz; se o juiz discordasse, remetia os autos ao **Procurador-Geral**, que oferecia a denúncia, designava outro promotor ou insistia no arquivamento (antigo art. 28) |
+| **Pacote Anticrime** (novo art. 28) | o MP **ordena** o arquivamento e o submete à **instância de revisão ministerial**, sem participação do juiz |
+| **Decisão do STF** (ADIs 6.298 e outras) | o MP **submete sua manifestação ao juiz** competente e **comunica** à vítima, ao investigado e à autoridade policial; o juiz pode submeter a matéria à **revisão** do órgão ministerial se verificar **patente ilegalidade ou teratologia** |
+
+:::doc Código de Processo Penal, art. 28, § 1º
+§ 1º Se a vítima, ou seu representante legal, não concordar com o arquivamento do inquérito policial, poderá, no prazo de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial, conforme dispuser a respectiva lei orgânica.
+:::
+
+Nos crimes praticados em detrimento da **União, dos Estados e dos Municípios**, a revisão do arquivamento pode ser provocada pela **chefia do órgão** a quem couber a sua representação judicial (art. 28, § 2º).
+
+:::cp me
+Segundo o CPP, a vítima que não concordar com o arquivamento do inquérito policial poderá submeter a matéria à revisão da instância competente do Ministério Público no prazo de
+a) 2 anos.
+b) 5 dias.
+c) 15 dias.
+d) 30 dias.
+e) 6 meses.
+= D | Art. 28, § 1º, do CPP.
+:::
+
+# Coisa julgada no arquivamento
+
+| Fundamento do arquivamento | Efeito |
+|---|---|
+| **Falta de provas** (ausência de justa causa) | coisa julgada **formal**: pode ser reaberto com **novas provas** |
+| **Atipicidade** do fato | coisa julgada **material**: **não** pode ser reaberto, segundo o STF |
+| **Extinção da punibilidade** (prescrição, morte etc.) | coisa julgada **material**; exceção: arquivamento baseado em **certidão de óbito falsa**, que pode ser revisto, pois a decisão é considerada inexistente |
+| **Excludente de ilicitude** (legítima defesa, estrito cumprimento do dever legal) | há **divergência**: o STF já decidiu que **não** faz coisa julgada material, permitindo a reabertura com novas provas; o STJ entende que **faz** |
+
+:::exemplo Na prática
+Um inquérito sobre a morte de um suspeito em confronto com a PM é arquivado porque o MP entendeu que os policiais agiram em **legítima defesa**. Anos depois, surge um vídeo mostrando que a vítima estava rendida. Para o STF, como o arquivamento por excludente de ilicitude não faz coisa julgada material, a investigação **pode ser reaberta** com essa prova nova. É mais um motivo para que a atuação policial seja bem documentada, inclusive com câmeras corporais.
+:::
+
+# Desarquivamento
+
+:::doc Código de Processo Penal, art. 18
+Art. 18. Depois de ordenado o arquivamento do inquérito pela autoridade judiciária, por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia.
+:::
+
+:::juris Súmula 524 do STF
+Arquivado o inquérito policial, por despacho do juiz, a requerimento do promotor de justiça, **não pode a ação penal ser iniciada, sem novas provas**. Provas novas são aquelas capazes de alterar o panorama probatório, e não apenas uma nova leitura das provas já existentes.
+:::
+
+| Distinção | |
+|---|---|
+| **Novas pesquisas** (art. 18) | a polícia pode continuar investigando se tiver **notícia** de outras provas |
+| **Oferecimento da denúncia** (Súmula 524) | o MP só pode denunciar se essas novas provas forem efetivamente **produzidas** |
+
+# Figuras especiais
+
+| Figura | Conceito | Admitida? |
+|---|---|---|
+| **Arquivamento implícito** | o MP denuncia alguns investigados ou alguns fatos e **silencia** quanto a outros | **não** é admitido pela jurisprudência: o silêncio não equivale a arquivamento, e o MP pode aditar a denúncia |
+| **Arquivamento indireto** | o MP deixa de oferecer denúncia por entender que o juízo é **incompetente** e pede a remessa dos autos | admitido pela doutrina; o juiz que discorda trata o caso como pedido de arquivamento |
+| **Ação privada subsidiária após arquivamento** | a vítima tenta propor queixa após o arquivamento pedido pelo MP | **não cabe**: a ação subsidiária pressupõe **inércia** do MP, e arquivar não é inércia |
+
+:::pegadinha Arquivamento não é inércia
+A ação privada subsidiária da pública só cabe quando o MP **não se manifesta** no prazo legal. Se o MP **promove o arquivamento**, ele agiu, e a vítima não pode propor queixa subsidiária. O caminho da vítima é pedir a **revisão** do arquivamento em 30 dias.
+:::
+
+:::cp me
+Segundo o STF, arquivado o inquérito policial por falta de provas, a ação penal
+a) só poderá ser proposta pela vítima.
+b) jamais poderá ser iniciada.
+c) não poderá ser iniciada sem novas provas.
+d) poderá ser iniciada a qualquer tempo, com as mesmas provas.
+e) dependerá de autorização da vítima.
+= C | Súmula 524 do STF.
+:::
+
+:::cp me
+O Ministério Público denuncia apenas um de três investigados, sem se manifestar sobre os outros dois. Segundo a jurisprudência,
+a) os demais estão absolvidos.
+b) cabe ação privada subsidiária contra os demais.
+c) os demais não podem mais ser investigados.
+d) houve arquivamento implícito quanto aos demais.
+e) não se admite o arquivamento implícito, e o MP pode aditar a denúncia.
+= E | O silêncio do MP não equivale a arquivamento.
+:::
+
+# Resumo em pontos-chave
+
+- Arquivamento: o MP submete sua manifestação ao juiz e comunica vítima, investigado e autoridade policial; o juiz pode provocar revisão em caso de patente ilegalidade ou teratologia (STF).
+- Vítima: revisão em 30 dias (art. 28, § 1º). Entes públicos: revisão provocada pela chefia da representação judicial (§ 2º).
+- Coisa julgada: falta de provas (formal); atipicidade e extinção da punibilidade (material; exceção: certidão de óbito falsa); excludente de ilicitude (STF: não faz material; STJ: faz).
+- Desarquivamento: novas pesquisas com notícia de outras provas (art. 18); denúncia só com novas provas (Súmula 524).
+- Arquivamento implícito não admitido; arquivamento indireto (incompetência); sem ação privada subsidiária após arquivamento.
+- A autoridade policial nunca arquiva o inquérito (art. 17).
+
+# Bateria de questões
+
+:::cp me
+Segundo o STF, ao se manifestar pelo arquivamento do inquérito, o Ministério Público
+a) arquiva sem dar ciência a ninguém.
+b) submete sua manifestação ao juiz competente e comunica a vítima, o investigado e a autoridade policial.
+c) remete os autos à polícia para arquivamento.
+d) depende de autorização do delegado.
+e) deve oferecer denúncia de qualquer forma.
+= B | ADIs 6.298 e outras.
+:::
+
+:::cp me
+Segundo o STF, o juiz pode submeter o arquivamento à revisão do órgão ministerial quando
+a) verificar patente ilegalidade ou teratologia.
+b) a vítima pedir verbalmente.
+c) o investigado for reincidente.
+d) o delegado discordar.
+e) discordar por qualquer motivo.
+= A | Interpretação conforme do art. 28.
+:::
+
+:::cp me
+O arquivamento do inquérito com fundamento na atipicidade do fato
+a) pode ser revisto com novas provas.
+b) depende de homologação do STF.
+c) não produz efeito algum.
+d) faz coisa julgada apenas formal.
+e) faz coisa julgada material.
+= E | Jurisprudência do STF.
+:::
+
+:::cp me
+O arquivamento baseado em extinção da punibilidade pela morte do agente, comprovada por certidão de óbito falsa,
+a) faz coisa julgada material e não pode ser revisto.
+b) pode ser revisto, pois a decisão baseada em documento falso é considerada inexistente.
+c) gera absolvição definitiva.
+d) só pode ser revisto pela vítima.
+e) transforma-se em condenação.
+= B | Jurisprudência do STF.
+:::
+
+:::cp me
+Depois de ordenado o arquivamento por falta de base para a denúncia, a autoridade policial
+a) só pode agir com ordem do STF.
+b) não pode realizar nenhuma diligência.
+c) poderá proceder a novas pesquisas, se de outras provas tiver notícia.
+d) deve destruir os autos.
+e) precisa de nova representação da vítima.
+= C | Art. 18 do CPP.
+:::
+
+:::cp me
+Para fins da Súmula 524 do STF, provas novas são aquelas
+a) produzidas em outro país.
+b) obtidas após 5 anos.
+c) que apenas reinterpretam os elementos já existentes.
+d) capazes de alterar o panorama probatório em que se baseou o arquivamento.
+e) produzidas pela defesa.
+= D | Conceito de prova nova.
+:::
+
+:::cp me
+Arquivado o inquérito a pedido do MP, a vítima
+a) não pode propor ação privada subsidiária, pois não houve inércia do MP.
+b) pode oferecer denúncia.
+c) deve aguardar 5 anos.
+d) pode recorrer ao STF diretamente.
+e) pode propor ação privada subsidiária da pública.
+= A | Ação subsidiária pressupõe inércia.
+:::
+
+:::cp me
+O chamado arquivamento indireto ocorre quando o MP
+a) desiste da ação penal.
+b) não comparece à audiência.
+c) silencia sobre um investigado.
+d) deixa de oferecer denúncia por entender que o juízo é incompetente.
+e) arquiva por atipicidade.
+= D | Construção doutrinária.
+:::
+
+:::cp me
+Nos crimes praticados em detrimento do Estado, a revisão do arquivamento do inquérito poderá ser provocada
+a) apenas pela vítima pessoa física.
+b) pela chefia do órgão a quem couber a representação judicial do ente.
+c) pelo delegado.
+d) pelo juiz, sempre.
+e) pela Assembleia Legislativa.
+= B | Art. 28, § 2º, do CPP.
+:::
+
+:::cp me
+Segundo o CPP, a autoridade policial
+a) pode arquivar com autorização do juiz.
+b) arquiva os inquéritos de menor potencial ofensivo.
+c) arquiva quando a vítima desiste.
+d) pode arquivar inquéritos por falta de provas.
+e) não poderá mandar arquivar autos de inquérito.
+= E | Art. 17 do CPP.
+:::
