@@ -652,6 +652,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Interseccionalidade: raça, gênero, idade, deficiência e população LGBTQIA+",
+   "f": "pmo-dh-2-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ],
  "dpm-1": [
