@@ -733,6 +733,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Segurança pública e direitos humanos",
+   "f": "pmo-dh-4-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ],
  "dpm-1": [
