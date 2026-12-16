@@ -756,6 +756,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Terras indígenas: tensões fundiárias, regime jurídico e processo de demarcação",
+   "f": "pmo-dh-5-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ],
  "dpm-1": [
