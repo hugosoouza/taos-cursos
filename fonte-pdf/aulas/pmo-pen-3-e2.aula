@@ -1,0 +1,254 @@
+---
+id: pmo-pen-3-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Iter criminis
+etapa: 2
+total: 3
+titulo: Desistência voluntária, arrependimento eficaz e posterior; crime impossível
+tempo: 90
+objetivos: Distinguir desistência voluntária, arrependimento eficaz e tentativa ; Aplicar os requisitos e a redução de pena do arrependimento posterior ; Reconhecer o crime impossível e diferenciá-lo da tentativa punível ; Aplicar as súmulas sobre flagrante preparado e vigilância eletrônica e as regras do agente disfarçado
+---
+# Introdução
+
+Na etapa anterior você viu que a tentativa exige que o crime não se consume por **circunstâncias alheias** à vontade do agente. Mas e se o agente **desiste** por conta própria? E se ele próprio **impede** o resultado? E se, depois do crime, **devolve** o que levou? E se o crime **nunca** poderia ter se consumado?
+
+Essas quatro situações são a **desistência voluntária**, o **arrependimento eficaz**, o **arrependimento posterior** e o **crime impossível**. A última tem enorme importância para a atividade policial: é ela que explica por que o **flagrante preparado** não vale e por que o **flagrante esperado** e o **agente disfarçado** são legítimos.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Desistência voluntária**: "posso prosseguir, mas não quero". **Tentativa**: "quero prosseguir, mas não posso" (fórmula de Frank).
+- Desistência e arrependimento eficaz: o agente **só responde pelos atos já praticados** (art. 15).
+- **Arrependimento posterior**: sem violência ou grave ameaça, reparação ou restituição **até o recebimento da denúncia**, por ato voluntário: redução de **1/3 a 2/3** (art. 16).
+- **Crime impossível**: ineficácia **absoluta** do meio ou impropriedade **absoluta** do objeto (art. 17).
+- **Súmula 145 do STF**: não há crime quando a preparação do flagrante pela polícia torna impossível a sua consumação.
+:::
+
+# Desistência voluntária e arrependimento eficaz
+
+:::doc Código Penal, art. 15
+Art. 15 - O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza, só responde pelos atos já praticados.
+:::
+
+| | Desistência voluntária | Arrependimento eficaz |
+|---|---|---|
+| Momento | **durante** a execução | **depois** de esgotados os atos de execução |
+| Conduta do agente | **para** de executar (omissão) | **age** para impedir o resultado |
+| Exemplo | tem mais balas, mas desiste de atirar após o primeiro tiro que não atingiu a vítima | depois de envenenar a vítima, dá a ela o antídoto e a leva ao hospital, salvando-a |
+| Consequência | responde só pelos **atos já praticados** (por exemplo, lesão corporal ou disparo de arma) | idem |
+
+A doutrina chama as duas figuras de **tentativa abandonada** (ou qualificada) e a ponte de ouro que a lei oferece ao agente para recuar.
+
+:::atencao
+**Voluntário** não é o mesmo que **espontâneo**. A desistência continua voluntária ainda que a ideia tenha partido de outra pessoa (a vítima implora, um amigo aconselha), desde que o agente **pudesse** prosseguir e tenha escolhido parar. Mas se ele para porque ouviu a **sirene da polícia** se aproximando, a interrupção decorre de circunstância alheia: há **tentativa**.
+:::
+
+:::pegadinha O arrependimento precisa ser eficaz
+Se o agente tenta salvar a vítima, mas o resultado **ocorre** mesmo assim, não há arrependimento eficaz: ele responde pelo **crime consumado**, podendo, no máximo, ter a pena atenuada por ter procurado evitar as consequências (art. 65, III, b). O nome do instituto é exigente: o arrependimento precisa **funcionar**.
+:::
+
+:::cp me
+O agente, com intenção de matar, efetua um disparo que atinge a vítima no braço. Embora tivesse mais munição e condições de continuar, decide não atirar novamente e vai embora. Ele responde
+a) por nenhum crime.
+b) por tentativa de homicídio.
+c) apenas pelos atos já praticados, por desistência voluntária.
+d) por homicídio consumado.
+e) por arrependimento posterior.
+= C | "Podia prosseguir, mas não quis" (art. 15).
+:::
+
+# Arrependimento posterior
+
+:::doc Código Penal, art. 16
+Art. 16 - Nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa, até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de um a dois terços.
+:::
+
+| Requisito | Observação |
+|---|---|
+| Crime **sem violência ou grave ameaça à pessoa** | não cabe no roubo nem na extorsão; a violência **contra a coisa** (furto qualificado por rompimento de obstáculo) não impede |
+| **Reparação do dano** ou **restituição da coisa** | a jurisprudência exige, em regra, reparação **integral** |
+| **Até o recebimento** da denúncia ou da queixa | depois disso, cabe só a **atenuante** genérica do art. 65, III, b |
+| **Ato voluntário** do agente | não precisa ser espontâneo |
+
+O arrependimento posterior é **causa de diminuição de pena**, e não de exclusão do crime: o crime está consumado. A fração varia conforme a **celeridade** e a **voluntariedade** da reparação. Por ser circunstância **objetiva**, a reparação feita por um dos coautores **beneficia** os demais.
+
+:::juris Regras especiais de reparação
+- No **peculato culposo**, a reparação do dano **antes da sentença irrecorrível** extingue a punibilidade; se posterior, reduz a pena pela **metade** (art. 312, § 3º, do CP).
+- No **estelionato por cheque sem fundos**, o pagamento **antes do recebimento da denúncia** impede a ação penal; depois, não obsta o prosseguimento (Súmula 554 do STF, interpretada a contrario sensu).
+:::
+
+:::cp me
+O agente furta uma bicicleta e, arrependido, a devolve intacta à vítima antes do oferecimento da denúncia. Ele
+a) responde por tentativa de furto.
+b) tem a punibilidade extinta.
+c) não tem qualquer benefício, pois o furto se consumou.
+d) não responde por crime, por arrependimento eficaz.
+e) tem direito à redução da pena de um a dois terços, por arrependimento posterior.
+= E | Art. 16 do CP.
+:::
+
+# Crime impossível
+
+:::doc Código Penal, art. 17
+Art. 17 - Não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime.
+:::
+
+| Hipótese | Exemplo |
+|---|---|
+| **Ineficácia absoluta do meio** | tentar matar alguém com uma arma de brinquedo ou com açúcar pensando ser veneno |
+| **Impropriedade absoluta do objeto** | "matar" quem já estava morto; praticar manobras abortivas em mulher que não está grávida |
+
+O CP adotou a teoria **objetiva temperada**: só há crime impossível se a ineficácia ou a impropriedade forem **absolutas**. Se forem **relativas**, há **tentativa punível**. Exemplo: o agente atira com arma que **falha** por defeito ocasional, mas que funciona normalmente: tentativa.
+
+:::atencao
+A **arma desmuniciada** ou de brinquedo torna impossível o **homicídio**, mas **não** o **roubo**, porque a **grave ameaça** se realiza do mesmo jeito: a vítima se intimida. O que muda é a **majorante**: sem potencial lesivo, o roubo não é majorado pelo emprego de arma de fogo.
+:::
+
+## Flagrante preparado, esperado e agente disfarçado
+
+:::juris Súmula 145 do STF
+Não há crime quando a preparação do flagrante pela polícia torna impossível a sua consumação.
+:::
+
+| Situação | O que ocorre | Validade |
+|---|---|---|
+| **Flagrante preparado** (provocado) | a polícia **induz** o agente a cometer o crime e, ao mesmo tempo, toma providências que tornam a consumação **impossível** | **crime impossível** (Súmula 145) |
+| **Flagrante esperado** | a polícia, sabendo que um crime vai ocorrer, **apenas aguarda** e intervém no momento da execução, sem induzir ninguém | **válido** |
+| **Agente policial disfarçado** (Pacote Anticrime) | o policial, sem revelar a identidade, **compra** droga ou arma de quem já tinha a conduta criminosa **preexistente** | **válido**: há crime quando presentes **elementos probatórios razoáveis** de conduta criminal preexistente (art. 33, § 1º, IV, da Lei nº 11.343/2006 e arts. 17, § 2º, e 18, parágrafo único, da Lei nº 10.826/2003) |
+
+:::exemplo Na prática
+Uma guarnição recebe informação de que um suspeito vende armas na comunidade. Um policial, à paisana, se apresenta como comprador e combina a compra. Se o suspeito já mantinha armas à venda (conduta **preexistente**), a prisão é válida: o crime não foi criado pela polícia, e o policial atuou como **agente disfarçado**. Diferente seria se o policial convencesse uma pessoa sem qualquer envolvimento com o crime a conseguir uma arma para ele, e a prendesse no ato: aí haveria flagrante **preparado**.
+:::
+
+:::juris Súmula 567 do STJ
+O **sistema de vigilância** realizado por monitoramento eletrônico ou por existência de segurança no interior de estabelecimento comercial, **por si só, não torna impossível** a configuração do crime de **furto**. Nesses casos, há tentativa punível, porque a ineficácia do meio é apenas **relativa**.
+:::
+
+:::cp me
+Policiais, sabendo que um assalto a uma agência bancária ocorreria em determinado horário, posicionam-se nas proximidades e prendem os assaltantes quando estes iniciam a execução. Trata-se de
+a) crime putativo.
+b) arrependimento eficaz.
+c) flagrante preparado, que torna o crime impossível.
+d) flagrante esperado, válido.
+e) flagrante forjado.
+= D | A polícia não induziu o crime; apenas aguardou.
+:::
+
+# Resumo em pontos-chave
+
+- Desistência voluntária (para durante a execução) e arrependimento eficaz (age depois de esgotada a execução e impede o resultado): responde só pelos atos praticados (art. 15).
+- Voluntário não é espontâneo; parar pela chegada da polícia é tentativa. Arrependimento ineficaz: crime consumado com atenuante.
+- Arrependimento posterior (art. 16): sem violência ou grave ameaça à pessoa, reparação integral ou restituição, até o recebimento da denúncia, ato voluntário; redução de 1/3 a 2/3; estende-se aos coautores. Depois do recebimento: atenuante.
+- Peculato culposo: reparação antes da sentença irrecorrível extingue a punibilidade; depois, reduz pela metade.
+- Crime impossível (art. 17): ineficácia absoluta do meio ou impropriedade absoluta do objeto; teoria objetiva temperada. Relativa: tentativa.
+- Arma de brinquedo: homicídio impossível, mas roubo possível (sem a majorante).
+- Súmula 145: flagrante preparado é crime impossível. Flagrante esperado é válido. Agente disfarçado: válido se há conduta preexistente.
+- Súmula 567 do STJ: vigilância eletrônica não torna o furto impossível.
+
+# Bateria de questões
+
+:::cp me
+O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza
+a) só responde pelos atos já praticados.
+b) fica isento de qualquer responsabilidade.
+c) tem a pena reduzida de um a dois terços.
+d) responde pelo crime consumado com atenuante.
+e) responde por tentativa.
+= A | Art. 15 do CP.
+:::
+
+:::cp me
+O agente inicia a execução de um furto em uma residência, mas interrompe a ação ao ouvir a sirene de uma viatura que se aproximava. Ele responde por
+a) desistência voluntária, só pelos atos praticados.
+b) tentativa de furto, pois a interrupção decorreu de circunstância alheia à sua vontade.
+c) arrependimento eficaz.
+d) crime impossível.
+e) furto consumado.
+= B | Não houve escolha livre de parar.
+:::
+
+:::cp me
+Após ministrar veneno à vítima com intenção de matá-la, o agente se arrepende e lhe dá o antídoto, mas a vítima morre mesmo assim. Ele responde
+a) por homicídio culposo.
+b) por nenhum crime.
+c) apenas por lesão corporal, por arrependimento eficaz.
+d) por homicídio consumado, pois o arrependimento não foi eficaz.
+e) por tentativa de homicídio.
+= D | O arrependimento precisa impedir o resultado.
+:::
+
+:::cp me
+O arrependimento posterior não é aplicável
+a) à apropriação indébita.
+b) ao estelionato.
+c) ao furto qualificado pelo rompimento de obstáculo.
+d) ao furto simples.
+e) ao roubo.
+= E | O roubo é cometido com violência ou grave ameaça à pessoa.
+:::
+
+:::cp me
+No arrependimento posterior, a reparação do dano deve ocorrer até
+a) o início do inquérito.
+b) o oferecimento da denúncia.
+c) o recebimento da denúncia ou da queixa.
+d) a sentença de primeiro grau.
+e) o trânsito em julgado.
+= C | Depois disso, cabe apenas a atenuante do art. 65, III, b.
+:::
+
+:::cp me
+No peculato culposo, a reparação do dano, se precede à sentença irrecorrível,
+a) extingue a punibilidade.
+b) reduz a pena pela metade.
+c) não produz efeito.
+d) converte o crime em contravenção.
+e) reduz a pena de um a dois terços.
+= A | Art. 312, § 3º, do CP.
+:::
+
+:::cp me
+Não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime. Quanto ao crime impossível, o Código Penal adotou a teoria
+a) objetiva pura.
+b) objetiva temperada.
+c) sintomática.
+d) da impressão.
+e) subjetiva.
+= B | Só a ineficácia ou impropriedade absoluta afasta a punição.
+:::
+
+:::cp me
+O agente, pensando que a vítima dormia, efetua disparos contra ela, que, porém, já havia morrido de causas naturais horas antes. Trata-se de
+a) homicídio consumado.
+b) crime impossível por ineficácia do meio.
+c) desistência voluntária.
+d) tentativa de homicídio.
+e) crime impossível por absoluta impropriedade do objeto.
+= E | Não há vida a ser protegida.
+:::
+
+:::cp me
+Segundo a Súmula 145 do STF,
+a) o flagrante diferido é proibido.
+b) o flagrante esperado é inválido.
+c) não há crime quando a preparação do flagrante pela polícia torna impossível a sua consumação.
+d) o flagrante preparado é válido nos crimes hediondos.
+e) a venda de droga a policial disfarçado é sempre atípica.
+= C | O flagrante preparado gera crime impossível.
+:::
+
+:::cp me
+Segundo o STJ, a existência de sistema de vigilância eletrônica ou de seguranças no interior de estabelecimento comercial
+a) torna impossível o crime de furto.
+b) por si só, não torna impossível a configuração do crime de furto.
+c) caracteriza flagrante preparado.
+d) exclui a culpabilidade.
+e) transforma o furto em contravenção.
+= B | Súmula 567 do STJ.
+:::

@@ -689,6 +689,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Desistência voluntária, arrependimento eficaz e posterior; crime impossível",
+   "f": "pmo-pen-3-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
