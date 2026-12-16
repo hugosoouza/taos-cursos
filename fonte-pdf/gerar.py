@@ -129,18 +129,10 @@ def montar(meta, texto, cps=None, grupo=None):
                     h = '<div class="cp"><div class="cp-b">' + enun_html
                 else:
                     rot = meta.get('estilo_questao') or ('Certo ou errado' if fmt == 'ce' else 'Múltipla escolha')
-                    if meta.get('tema') == 'militar':
-                        meta['_ncm'] = meta.get('_ncm', 0) + 1
-                        n = meta['_ncm']
-                        rot_n = 'Questão comentada %d' % n
-                    else:
-                        rot_n = 'Questão %d' % n
+                    rot_n = 'Questão %d' % n
                     h = '<div class="cp cp-meio"><div class="cp-h">%s <span>%s</span></div><div class="cp-b">' % (rot_n, rot) + enun_html
                 if fmt != 'ce':
                     h += '<ol class="alts">' + ''.join('<li>%s) %s</li>' % (a[0], inline(a[3:])) for a in alts) + '</ol>'
-                if meta.get('tema') == 'militar' and not final:
-                    cps.pop()  # comentada aqui mesmo, não vai para o gabarito do fim
-                    h += '<div class="cp-com"><b>Gabarito: %s.</b> %s</div>' % (html.escape(letra.strip()), inline(porque.strip()))
                 atual['html'].append(h + '</div></div>')
             else:
                 cab = CAIXAS[tipo] + (' · ' + tit if tit and CAIXAS[tipo] else tit)
@@ -206,10 +198,10 @@ def html_aula(meta, secoes, cps):
 def sumario_aula(meta, secoes, cps):
     e = html.escape
     itens = ''.join('<li><span class="sn">%d</span>%s</li>' % (k, e(s['t'])) for k, s in enumerate(secoes, 1))
-    nq = sum(len(re.findall(r'class="cp cp-meio"', ''.join(s['html']))) for s in secoes) + len(cps)
+    nq = len(cps)
     obj = [x.strip() for x in meta.get('objetivos', '').split(';') if x.strip()]
     ob = ('<div class="obj"><b>Ao terminar esta aula você vai saber</b><ul>' + ''.join('<li>' + inline(x) + '</li>' for x in obj) + '</ul></div>') if obj else ''
-    return f'<div class="sumario-a"><div class="sum-l"><b>Sumário</b><ol>{itens}</ol></div>{ob}<p class="sum-p">{nq} questões no estilo {e(meta.get("banca", "da banca"))}: as do meio do texto já vêm comentadas; as da bateria final têm gabarito comentado na última página. Tempo sugerido: {e(meta.get("tempo", "90"))} minutos.</p></div>'
+    return f'<div class="sumario-a"><div class="sum-l"><b>Sumário</b><ol>{itens}</ol></div>{ob}<p class="sum-p">{nq} questões no estilo {e(meta.get("banca", "da banca"))}, no meio do texto e na bateria final. O gabarito comentado de todas está no fim da aula, para você resolver antes de conferir. Tempo sugerido: {e(meta.get("tempo", "90"))} minutos.</p></div>'
 
 
 LOGO = '<svg viewBox="0 0 90 90" fill="currentColor" aria-hidden="true"><rect width="90" height="14"/><rect x="24" y="22" width="10" height="68"/><rect x="40" y="22" width="10" height="68"/><rect x="56" y="22" width="10" height="68"/></svg>'
