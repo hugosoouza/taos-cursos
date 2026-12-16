@@ -569,6 +569,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Educação, cultura, desporto, ciência, tecnologia, inovação e comunicação social",
+   "f": "pmo-const-9-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
