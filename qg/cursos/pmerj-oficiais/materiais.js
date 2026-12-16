@@ -120,5 +120,28 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "adm-5": [
+  {
+   "n": "Aula em PDF · Serviço público",
+   "f": "pmo-adm-5-e1.pdf",
+   "a": [
+    1
+   ]
+  },
+  {
+   "n": "Aula em PDF · Concessão de obras e serviços públicos (Leis nº 8.987/1995 e 9.074/1995)",
+   "f": "pmo-adm-5-e2.pdf",
+   "a": [
+    2
+   ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Serviços públicos",
+   "f": "pmo-adm-5-ex.pdf",
+   "a": [
+    3
+   ]
+  }
  ]
 };
