@@ -1100,6 +1100,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Provas",
+   "f": "pmo-ppen-5-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
