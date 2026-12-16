@@ -643,6 +643,13 @@ window.TATICO_PDF = {
    "a": [
     4
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Fundamentos e aplicação da lei penal",
+   "f": "pmo-pen-1-ex.pdf",
+   "a": [
+    5
+   ]
   }
  ]
 };
