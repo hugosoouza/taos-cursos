@@ -854,5 +854,14 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "pen-9": [
+  {
+   "n": "Aula em PDF · Crimes contra a Administração Pública",
+   "f": "pmo-pen-9-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
