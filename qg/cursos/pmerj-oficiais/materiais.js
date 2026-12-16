@@ -726,6 +726,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Violência contra a mulher: física, sexual, psicológica, patrimonial e moral",
+   "f": "pmo-dh-4-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ],
  "dpm-1": [
