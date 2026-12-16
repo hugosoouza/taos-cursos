@@ -682,6 +682,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Crimes contra a administração militar e crimes em tempo de guerra",
+   "f": "pmo-dpm-3-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ],
  "pen-1": [
