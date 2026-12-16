@@ -1,0 +1,343 @@
+---
+id: pmo-adm-4-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Licitações e contratos
+etapa: 3
+total: 4
+titulo: Contratos administrativos
+tempo: 90
+objetivos: Identificar as características e as cláusulas exorbitantes dos contratos administrativos ; Conhecer formalização, garantias e prazos de duração ; Aplicar as regras de alteração (25% e 50%) e de equilíbrio econômico-financeiro ; Dominar as hipóteses de extinção e as sanções da Lei nº 14.133/2021
+---
+# Introdução
+
+Vencida a licitação (ou feita a contratação direta), a Administração celebra o contrato. É ele que diz o que a empresa vai entregar, em quanto tempo, por quanto e o que acontece se algo der errado. O contrato que a PM assina com a empresa que fornece alimentação aos quartéis, com a que faz a manutenção das viaturas ou com a construtora de um novo batalhão é um **contrato administrativo**.
+
+O que diferencia esse contrato de um contrato entre particulares é a posição da Administração. Ela não está em pé de igualdade com o contratado: tem poderes especiais para proteger o interesse público, chamados de **cláusulas exorbitantes**. Em troca, o contratado tem uma garantia forte, o **equilíbrio econômico-financeiro**.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Cláusulas exorbitantes** (art. 104): modificar e extinguir unilateralmente, fiscalizar, sancionar e ocupar provisoriamente.
+- **Alteração unilateral:** até 25% (acréscimo ou supressão); 50% nos acréscimos de reforma.
+- **Duração:** serviços contínuos até 5 anos, prorrogáveis até 10.
+- **Sanções:** advertência, multa (0,5% a 30%), impedimento (até 3 anos, no ente) e inidoneidade (3 a 6 anos, em todos os entes).
+:::
+
+# Conceito, regime e características
+
+Contrato administrativo é o ajuste celebrado pela Administração, nessa qualidade, com particulares ou outras entidades, sob **regime de direito público**, para a realização de fins de interesse público.
+
+:::doc Lei nº 14.133/2021, art. 89, caput
+Art. 89. Os contratos de que trata esta Lei regular-se-ão pelas suas cláusulas e pelos preceitos de direito público, e a eles serão aplicados, supletivamente, os princípios da teoria geral dos contratos e as disposições de direito privado.
+:::
+
+Características frequentemente cobradas:
+
+- **formalismo**: em regra, escrito, com cláusulas obrigatórias;
+- **consensualidade e comutatividade**: obrigações recíprocas e equivalentes, conhecidas desde o início;
+- ***intuitu personae***: é celebrado com quem venceu a licitação; a subcontratação só cabe até o limite autorizado pela Administração (art. 122);
+- **presença de cláusulas exorbitantes**;
+- **mutabilidade**: pode ser alterado durante a execução, nos limites da lei.
+
+## Formalização
+
+O instrumento de contrato é **obrigatório**, salvo na **dispensa em razão do valor** e nas **compras com entrega imediata e integral** de que não resultem obrigações futuras (inclusive assistência técnica), independentemente do valor. Nesses casos, pode ser substituído por carta-contrato, nota de empenho, autorização de compra ou ordem de execução de serviço (art. 95). O **contrato verbal** é nulo, salvo o de pequenas compras ou serviços de pronto pagamento, de valor muito baixo (art. 95, § 2º).
+
+## Garantias
+
+A garantia é **facultativa**: a autoridade **pode** exigi-la, com previsão no edital (art. 96). Quem escolhe a modalidade é o **contratado**: caução em dinheiro ou títulos da dívida pública, seguro-garantia, fiança bancária ou título de capitalização. O valor é de até **5%** do valor inicial do contrato, podendo chegar a **10%** se justificado pela complexidade técnica e pelos riscos (art. 98).
+
+:::pegadinha Quem escolhe a modalidade da garantia?
+A Administração decide **se** exige garantia. O **contratado** escolhe **qual** modalidade oferece. A banca inverte isso com frequência.
+:::
+
+# Cláusulas exorbitantes
+
+:::doc Lei nº 14.133/2021, art. 104
+Art. 104. O regime jurídico dos contratos instituído por esta Lei confere à Administração, em relação a eles, as prerrogativas de:
+I - modificá-los, unilateralmente, para melhor adequação às finalidades de interesse público, respeitados os direitos do contratado;
+II - extingui-los, unilateralmente, nos casos especificados nesta Lei;
+III - fiscalizar sua execução;
+IV - aplicar sanções motivadas pela inexecução total ou parcial do ajuste;
+V - ocupar provisoriamente bens móveis e imóveis e utilizar pessoal e serviços vinculados ao objeto do contrato nas hipóteses de:
+a) risco à prestação de serviços essenciais;
+b) necessidade de acautelar apuração administrativa de faltas contratuais pelo contratado, inclusive após extinção do contrato.
+§ 1º As cláusulas econômico-financeiras e monetárias dos contratos não poderão ser alteradas sem prévia concordância do contratado.
+§ 2º Na hipótese prevista no inciso I do caput deste artigo, as cláusulas econômico-financeiras do contrato deverão ser revistas para que se mantenha o equilíbrio contratual.
+:::
+
+O § 1º é a contrapartida: a Administração pode mudar o objeto, mas **não pode mexer no preço sem a concordância** do contratado. Se ela alterar o objeto unilateralmente, deve rever as cláusulas financeiras para manter o equilíbrio.
+
+A **fiscalização** é feita por um ou mais **fiscais do contrato** designados (art. 117). E a fiscalização **não exclui nem reduz** a responsabilidade do contratado pelos danos que causar à Administração ou a terceiros (art. 120).
+
+:::cp me
+Constitui prerrogativa da Administração nos contratos administrativos, segundo a Lei nº 14.133/2021,
+a) alterar unilateralmente as cláusulas econômico-financeiras, independentemente da concordância do contratado.
+b) modificar unilateralmente o contrato para melhor adequação às finalidades de interesse público, respeitados os direitos do contratado.
+c) extinguir o contrato por qualquer motivo, sem contraditório.
+d) transferir ao contratado a responsabilidade pela fiscalização do próprio contrato.
+e) recusar o pagamento de serviços já executados.
+= B | É o art. 104, I. As cláusulas econômico-financeiras não podem ser alteradas sem concordância do contratado (§ 1º), e a extinção exige motivação, contraditório e ampla defesa (art. 137).
+:::
+
+# Duração dos contratos
+
+A regra é que a duração seja a prevista no edital, observada a disponibilidade de créditos orçamentários a cada exercício e a previsão no plano plurianual quando ultrapassar um exercício (art. 105). A lei de 2021 é bem mais flexível que a antiga.
+
+| Tipo de contrato | Prazo | Artigo |
+|---|---|---|
+| Serviços e fornecimentos contínuos | Até 5 anos, prorrogáveis sucessivamente até 10 anos | 106 e 107 |
+| Algumas dispensas (alta tecnologia, defesa, inovação etc.) | Até 10 anos | 108 |
+| Usuária de serviço público em monopólio | Prazo indeterminado | 109 |
+| Contrato que gere receita ou de eficiência, sem investimento | Até 10 anos | 110, I |
+| Contrato que gere receita ou de eficiência, com investimento | Até 35 anos | 110, II |
+
+A prorrogação dos contínuos depende de **previsão no edital** e de atestado da autoridade de que condições e preços continuam vantajosos (art. 107).
+
+:::exemplo Serviço contínuo
+O contrato de limpeza dos quartéis é serviço contínuo: a necessidade se renova todo dia. A PM pode contratar por até 5 anos e, se o edital previr e o serviço continuar vantajoso, prorrogar sucessivamente até completar 10 anos.
+:::
+
+# Alteração dos contratos
+
+O art. 124 separa as alterações **unilaterais** (feitas pela Administração) das **consensuais** (por acordo).
+
+**Unilaterais:**
+
+- **qualitativa**: modificação do projeto ou das especificações, para melhor adequação técnica;
+- **quantitativa**: acréscimo ou diminuição do objeto, nos limites legais.
+
+**Por acordo**: substituição da garantia; modificação do regime de execução; modificação da forma de pagamento (vedada antecipação sem contraprestação); e **restabelecimento do equilíbrio econômico-financeiro**.
+
+:::doc Lei nº 14.133/2021, art. 125
+Art. 125. Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial atualizado do contrato que se fizerem nas obras, nos serviços ou nas compras, e, no caso de reforma de edifício ou de equipamento, o limite para os acréscimos será de 50% (cinquenta por cento).
+:::
+
+:::pegadinha 50% só para acréscimo em reforma
+O limite de 50% vale apenas para **acréscimos** em **reforma** de edifício ou equipamento. Supressões, mesmo em reforma, ficam em 25%. E a base de cálculo é o **valor inicial atualizado** do contrato.
+:::
+
+## Equilíbrio econômico-financeiro
+
+É a relação entre os encargos do contratado e a remuneração, fixada no momento da proposta, que deve ser mantida durante toda a execução. Instrumentos para mantê-la:
+
+- **reajuste**: atualização periódica por índice previsto no contrato, para recompor a inflação (anual, contado da data do orçamento estimado);
+- **repactuação**: nos serviços contínuos com dedicação exclusiva de mão de obra, recompõe custos pela variação demonstrada (por exemplo, nova convenção coletiva);
+- **revisão** (ou recomposição): para fatos **extraordinários**, que exigem acordo entre as partes (art. 124, II, d).
+
+A revisão cabe em casos de **força maior**, **caso fortuito**, **fato do príncipe** ou **fatos imprevisíveis, ou previsíveis de consequências incalculáveis** (teoria da imprevisão), respeitada a **matriz de riscos** do contrato.
+
+- **Fato do príncipe**: ato geral do Poder Público, alheio ao contrato, que o onera indiretamente. Exemplo: aumento de tributo que encarece o insumo do contratado.
+- **Fato da Administração**: ação ou omissão da própria Administração contratante que impede ou retarda a execução, como não liberar o terreno da obra.
+- **Teoria da imprevisão** (álea econômica extraordinária): evento imprevisível que desequilibra o contrato, como uma alta brusca e anormal de um insumo.
+
+:::cp me
+Num contrato de reforma de um quartel, a Administração decidiu ampliar o escopo da obra. Segundo a Lei nº 14.133/2021, o contratado é obrigado a aceitar acréscimos de até
+a) 50% do valor inicial atualizado do contrato.
+b) 75% do valor inicial do contrato.
+c) 100% do valor inicial do contrato, por se tratar de reforma.
+d) 10% do valor inicial do contrato.
+e) 25% do valor inicial atualizado do contrato.
+= A | No caso de reforma de edifício ou equipamento, o limite para acréscimos é de 50% do valor inicial atualizado (art. 125). Para supressões e demais casos, o limite é de 25%.
+:::
+
+:::cp me
+O aumento da alíquota de um tributo federal, que encarece o principal insumo de um contrato de fornecimento celebrado por um Estado, constitui hipótese de
+a) inexecução culposa do contratado.
+b) caso de extinção automática do contrato.
+c) fato da Administração.
+d) fato do príncipe, que autoriza o restabelecimento do equilíbrio econômico-financeiro.
+e) álea ordinária, que deve ser suportada pelo contratado.
+= D | Fato do príncipe é ato geral do Poder Público, alheio ao contrato, que o onera. O art. 124, II, d, prevê o restabelecimento do equilíbrio nesse caso.
+:::
+
+# Extinção do contrato
+
+O contrato se extingue normalmente pela **conclusão do objeto** ou pelo **fim do prazo**. A extinção antecipada deve ser **formalmente motivada**, com **contraditório e ampla defesa** (art. 137).
+
+## Motivos (art. 137, caput)
+
+Entre os motivos estão: descumprimento de cláusulas, especificações ou prazos; desatendimento das determinações do fiscal; alteração da empresa que restrinja sua capacidade; falência, insolvência, dissolução ou falecimento do contratado; caso fortuito ou força maior; problemas de licença ambiental ou de liberação de áreas; **razões de interesse público** justificadas pela autoridade máxima; e descumprimento da reserva de cargos para pessoa com deficiência, reabilitado ou aprendiz.
+
+## Direito do contratado à extinção (art. 137, § 2º)
+
+O contratado pode pedir a extinção quando houver:
+
+- supressão além do limite do art. 125;
+- **suspensão** da execução por ordem escrita da Administração por **mais de 3 meses**;
+- **repetidas suspensões** que totalizem **90 dias úteis**;
+- **atraso de pagamento superior a 2 meses**, contado da emissão da nota fiscal;
+- não liberação de área, local ou objeto nos prazos contratuais.
+
+Nas hipóteses de suspensão e atraso de pagamento, o contratado pode, em vez de extinguir, **suspender o cumprimento** de suas obrigações até a normalização. Mas essas hipóteses **não se aplicam** em caso de **calamidade pública, grave perturbação da ordem interna ou guerra**, nem quando o próprio contratado contribuiu para a situação (§ 3º).
+
+:::pegadinha Exceção do contrato não cumprido mitigada
+No direito privado, uma parte pode deixar de cumprir se a outra não cumpre. No contrato administrativo, o contratado precisa suportar atraso de pagamento de **até 2 meses** antes de poder suspender a execução ou pedir a extinção. Na lei antiga, o prazo era de 90 dias.
+:::
+
+## Formas de extinção (art. 138)
+
+A extinção pode ser **unilateral** (por ato escrito da Administração, salvo quando o descumprimento decorrer da conduta dela própria), **consensual** (acordo, conciliação, mediação ou comitê de resolução de disputas, se houver interesse da Administração) ou **arbitral ou judicial**.
+
+:::cp me
+Segundo a Lei nº 14.133/2021, o contratado tem direito à extinção do contrato quando houver atraso nos pagamentos devidos pela Administração superior a
+a) 6 meses.
+b) 1 ano.
+c) 15 dias.
+d) 30 dias.
+e) 2 meses, contado da emissão da nota fiscal, salvo em caso de calamidade pública, grave perturbação da ordem interna ou guerra.
+= E | É o art. 137, § 2º, IV, com a ressalva do § 3º, I. Na lei antiga, o prazo era de 90 dias.
+:::
+
+# Infrações e sanções
+
+O art. 155 lista as infrações do licitante ou contratado: inexecução parcial ou total, não entregar documentação, não manter a proposta, não assinar o contrato, retardar a execução, apresentar documento falso, fraudar a licitação, comportar-se de modo inidôneo e praticar ato lesivo da Lei Anticorrupção.
+
+:::doc Lei nº 14.133/2021, art. 156, caput
+Art. 156. Serão aplicadas ao responsável pelas infrações administrativas previstas nesta Lei as seguintes sanções:
+I - advertência;
+II - multa;
+III - impedimento de licitar e contratar;
+IV - declaração de inidoneidade para licitar ou contratar.
+:::
+
+| Sanção | Quando | Alcance e prazo |
+|---|---|---|
+| Advertência | Só pela inexecução parcial, quando não se justificar sanção mais grave | Sem restrição |
+| Multa | Qualquer infração; pode ser cumulada com as demais | De 0,5% a 30% do valor do contrato |
+| Impedimento de licitar e contratar | Infrações intermediárias (inexecução total, não manter proposta, não assinar etc.) | Administração direta e indireta **do ente que aplicou**, por até **3 anos** |
+| Declaração de inidoneidade | Infrações graves (fraude, documento falso, ato lesivo) | Administração direta e indireta de **todos os entes**, de **3 a 6 anos** |
+
+A declaração de inidoneidade é precedida de análise jurídica e, no Poder Executivo, é de **competência exclusiva** de ministro de Estado ou de **secretário estadual ou municipal** (art. 156, § 6º). Na PMERJ, portanto, quem a aplica é o Secretário de Estado de Polícia Militar.
+
+Para impedimento e inidoneidade, é obrigatório um **processo de responsabilização** conduzido por comissão de **2 ou mais servidores estáveis**, com defesa escrita em **15 dias úteis** (art. 158). Na multa, a defesa também é de 15 dias úteis (art. 157).
+
+:::cp me
+Uma empresa que apresentou documento falso para vencer licitação promovida por um Estado está sujeita, segundo a Lei nº 14.133/2021, à sanção de
+a) suspensão temporária por até 2 anos, nos termos da Lei nº 8.666/1993.
+b) advertência, apenas.
+c) declaração de inidoneidade, que a impede de licitar ou contratar com a Administração de todos os entes federativos pelo prazo de 3 a 6 anos.
+d) impedimento de licitar somente com o órgão que promoveu a licitação, por 6 meses.
+e) multa de no máximo 5% do valor do contrato.
+= C | Apresentar declaração ou documentação falsa (art. 155, VIII) leva à declaração de inidoneidade (art. 156, § 5º), com efeitos em todos os entes, de 3 a 6 anos.
+:::
+
+# Resumo em pontos-chave
+
+- Contrato administrativo: regime de direito público, direito privado apenas supletivo (art. 89).
+- Instrumento obrigatório, salvo dispensa por valor e compra com entrega imediata e integral sem obrigações futuras.
+- Garantia: Administração decide se exige; contratado escolhe a modalidade; até 5% (até 10% se justificado).
+- Cláusulas exorbitantes: modificar, extinguir, fiscalizar, sancionar e ocupar provisoriamente. Cláusulas econômico-financeiras só mudam com concordância do contratado.
+- Duração: contínuos até 5 anos, prorrogáveis até 10; receita ou eficiência até 10 (sem investimento) ou 35 anos (com investimento); monopólio por prazo indeterminado.
+- Alteração unilateral: 25% (acréscimo ou supressão); 50% para acréscimo em reforma.
+- Equilíbrio: reajuste (índice), repactuação (mão de obra), revisão (fato do príncipe, força maior, caso fortuito, imprevisão).
+- Extinção motivada, com contraditório. Contratado pode extinguir por suspensão acima de 3 meses, suspensões de 90 dias úteis ou atraso de pagamento acima de 2 meses, salvo calamidade, grave perturbação da ordem ou guerra.
+- Sanções: advertência, multa (0,5% a 30%), impedimento (ente que aplicou, até 3 anos) e inidoneidade (todos os entes, 3 a 6 anos; secretário estadual).
+
+# Bateria de questões
+
+:::cp me
+Nos contratos administrativos regidos pela Lei nº 14.133/2021, as normas de direito privado
+a) não se aplicam em nenhuma hipótese.
+b) aplicam-se somente às empresas estatais.
+c) substituem os preceitos de direito público.
+d) prevalecem sobre as cláusulas contratuais.
+e) aplicam-se supletivamente, ao lado dos princípios da teoria geral dos contratos.
+= E | É o art. 89: os contratos regem-se pelas cláusulas e pelos preceitos de direito público, com aplicação supletiva do direito privado.
+:::
+
+:::cp me
+Sobre a garantia nos contratos administrativos, é correto afirmar que
+a) só pode ser prestada em dinheiro.
+b) é obrigatória em todos os contratos.
+c) a Administração escolhe a modalidade, e o contratado deve aceitá-la.
+d) pode ser exigida a critério da autoridade, com previsão no edital, cabendo ao contratado optar pela modalidade, em regra até 5% do valor inicial do contrato.
+e) não pode ultrapassar 1% do valor do contrato.
+= D | São os arts. 96 e 98. O percentual pode chegar a 10% se justificado pela complexidade técnica e pelos riscos.
+:::
+
+:::cp me
+Os contratos de serviços contínuos, segundo a Lei nº 14.133/2021, podem ser celebrados por até
+a) 5 anos e prorrogados sucessivamente, respeitada a vigência máxima de 10 anos, se houver previsão em edital e vantajosidade atestada.
+b) 60 meses, sem qualquer prorrogação.
+c) 35 anos.
+d) prazo indeterminado.
+e) 12 meses, improrrogáveis.
+= A | São os arts. 106 e 107. O prazo indeterminado só cabe quando a Administração é usuária de serviço público em monopólio (art. 109).
+:::
+
+:::cp me
+A ocupação provisória de bens e a utilização de pessoal vinculados ao objeto do contrato são admitidas, segundo a Lei nº 14.133/2021, nas hipóteses de
+a) qualquer atraso na execução.
+b) risco à prestação de serviços essenciais e necessidade de acautelar apuração administrativa de faltas contratuais pelo contratado.
+c) mera conveniência administrativa.
+d) falência do contratado, exclusivamente.
+e) pedido do contratado.
+= B | É o art. 104, V, a e b.
+:::
+
+:::cp me
+Na alteração unilateral do contrato administrativo, o contratado está obrigado a aceitar supressões de até
+a) qualquer percentual, a critério da Administração.
+b) 10% do valor inicial atualizado.
+c) 25% do valor inicial atualizado, inclusive nos contratos de reforma.
+d) 50% do valor inicial atualizado nos contratos de reforma.
+e) 75% do valor inicial atualizado.
+= C | O limite de 50% só vale para acréscimos em reforma. As supressões unilaterais ficam limitadas a 25% (art. 125).
+:::
+
+:::cp me
+O contrato administrativo pode ser alterado por acordo entre as partes, segundo a Lei nº 14.133/2021, para
+a) antecipar pagamento sem a correspondente contraprestação.
+b) restabelecer o equilíbrio econômico-financeiro inicial em caso de força maior, caso fortuito, fato do príncipe ou fatos imprevisíveis ou previsíveis de consequências incalculáveis.
+c) acrescer o objeto em percentual superior a 50% em qualquer contrato.
+d) substituir o contratado por outra empresa não licitante.
+e) dispensar a fiscalização.
+= B | É o art. 124, II, d. A antecipação de pagamento sem contraprestação é vedada (art. 124, II, c).
+:::
+
+:::cp me
+A respeito da sanção de impedimento de licitar e contratar, prevista na Lei nº 14.133/2021, é correto afirmar que
+a) só pode ser aplicada pelo Presidente da República.
+b) dispensa processo de responsabilização.
+c) produz efeitos em todos os entes federativos.
+d) tem prazo mínimo de 3 e máximo de 6 anos.
+e) impede o responsável de licitar ou contratar com a Administração direta e indireta do ente federativo que aplicou a sanção, pelo prazo máximo de 3 anos.
+= E | É o art. 156, § 4º. A declaração de inidoneidade é que alcança todos os entes por 3 a 6 anos, e ambas exigem processo de responsabilização (art. 158).
+:::
+
+:::cp me
+A multa prevista na Lei nº 14.133/2021 como sanção administrativa
+a) dispensa oportunidade de defesa.
+b) não pode ser cumulada com outras sanções.
+c) deve ser de no mínimo 0,5% e no máximo 30% do valor do contrato licitado ou celebrado com contratação direta.
+d) só se aplica à inexecução total do contrato.
+e) é fixada livremente, sem limites legais.
+= C | É o art. 156, § 3º. A defesa é facultada em 15 dias úteis (art. 157), e a multa pode ser aplicada com as demais sanções.
+:::
+
+:::cp me
+Nas hipóteses em que o contratado teria direito à extinção do contrato por suspensão prolongada ou atraso de pagamento, a Lei nº 14.133/2021 afasta esse direito quando houver
+a) alteração do fiscal do contrato.
+b) prorrogação do prazo contratual.
+c) mudança de governo.
+d) calamidade pública, grave perturbação da ordem interna ou guerra.
+e) qualquer crise fiscal do ente.
+= D | É o art. 137, § 3º, I. Nesses casos, permanece o direito ao restabelecimento do equilíbrio econômico-financeiro.
+:::
+
+:::cp me
+O ato da própria Administração contratante que impede ou retarda a execução do contrato, como a não liberação da área onde a obra seria realizada, é denominado
+a) fato da Administração.
+b) álea ordinária.
+c) força maior.
+d) fato do príncipe.
+e) caso fortuito.
+= A | O fato da Administração é conduta da própria contratante que incide diretamente sobre o contrato. O fato do príncipe é ato geral do Poder Público que o atinge indiretamente.
+:::

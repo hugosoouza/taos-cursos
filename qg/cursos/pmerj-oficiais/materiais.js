@@ -105,6 +105,20 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Contratos administrativos",
+   "f": "pmo-adm-4-e3.pdf",
+   "a": [
+    3
+   ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Licitações e contratos",
+   "f": "pmo-adm-4-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
