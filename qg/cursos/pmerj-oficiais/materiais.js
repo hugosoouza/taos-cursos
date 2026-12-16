@@ -464,5 +464,21 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "const-6": [
+  {
+   "n": "Aula em PDF · Organização político-administrativa",
+   "f": "pmo-const-6-e1.pdf",
+   "a": [
+    1
+   ]
+  },
+  {
+   "n": "Aula em PDF · Repartição de competências",
+   "f": "pmo-const-6-e2.pdf",
+   "a": [
+    2
+   ]
+  }
  ]
 };
