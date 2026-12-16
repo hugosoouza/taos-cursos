@@ -724,6 +724,13 @@ window.TATICO_PDF = {
    "a": [
     5
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Legislação penal especial II",
+   "f": "pmo-pen-11-ex.pdf",
+   "a": [
+    6
+   ]
   }
  ],
  "pen-2": [
