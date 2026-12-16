@@ -1010,6 +1010,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Execução penal e leis especiais",
+   "f": "pmo-ppen-10-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ],
  "ppen-2": [
