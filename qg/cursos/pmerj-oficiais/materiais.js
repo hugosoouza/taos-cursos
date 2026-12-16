@@ -719,6 +719,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Caso Favela Nova Brasília na Corte Interamericana",
+   "f": "pmo-dh-4-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "dpm-1": [
