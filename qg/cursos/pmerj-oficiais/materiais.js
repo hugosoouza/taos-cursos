@@ -689,6 +689,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "pen-11": [
+  {
+   "n": "Aula em PDF · Crimes no ECA, no Estatuto da Pessoa Idosa e no Estatuto da Pessoa com Deficiência",
+   "f": "pmo-pen-11-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "pen-2": [
   {
    "n": "Aula em PDF · Classificação das infrações e conceito de crime",
