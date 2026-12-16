@@ -1,0 +1,57 @@
+
+/* ===== Tema TAOS Militar (PMERJ e demais cursos policiais): mesma apostila, em azul ===== */
+:root { --ink: #0b1830; --mut: #5b6579; --line: #dde3ec; --acc: #2f6cc4; --acc-d: #0b2a5b; --sand: #e9f1ff; --navy: #0b2a5b; --mist: #f3f6fb; }
+@page {
+  @top-left { color: #2f6cc4; border-bottom-color: #dde3ec; }
+  @top-right { color: #5b6579; border-bottom-color: #dde3ec; }
+  @bottom-left { color: #8a93a6; }
+  @bottom-right { color: #2f6cc4; }
+}
+.topo { background: var(--navy); border-left: 2mm solid #5b9bff; color: #fff; }
+.topo h1 { color: #fff; }
+.topo .kicker { color: #9cc2ff; }
+.topo .sub { color: #c9d7ef; }
+.logo { color: var(--navy); }
+
+/* sumário da aula */
+.sumario-a { display: grid; grid-template-columns: 1.15fr 1fr; gap: 6mm; margin: 0 0 4mm; font-family: Outfit, sans-serif; text-align: left; break-inside: avoid; }
+.sum-l > b, .obj > b { display: block; font-size: 8.5pt; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--acc); margin-bottom: 2.5mm; }
+.sum-l ol { list-style: none; margin: 0; padding: 0; }
+.sum-l li { display: flex; gap: 3mm; align-items: baseline; font-size: 10.2pt; font-weight: 500; color: var(--ink); padding: 1.6mm 0; border-bottom: .25mm solid var(--line); }
+.sum-l .sn { flex: none; width: 6mm; font-weight: 800; color: var(--acc); }
+.obj { background: var(--mist); border-radius: 2mm; padding: 4.5mm 5mm; }
+.obj ul { margin: 0; padding-left: 4.5mm; font-size: 9.8pt; line-height: 1.45; }
+.obj li { margin-bottom: 1.4mm; }
+.sum-p { grid-column: 1 / -1; font-size: 9.2pt; color: var(--mut); margin: 0; padding-top: 1mm; }
+
+/* cada seção começa numa faixa azul, como capítulo */
+.sec { margin-top: 10mm; }
+.sec h2 { background: var(--navy); color: #fff; border: 0; padding: 2.6mm 4.5mm; border-radius: 1mm; font-size: 13.5pt; font-weight: 700; letter-spacing: .01em; }
+.sec h2 .n { color: #8fb8ff; }
+h3 { color: var(--acc-d); border-left: 1mm solid var(--acc); padding-left: 3mm; }
+
+/* quadros */
+.caixa { border-left-color: #9fbbe3; background: var(--mist); }
+.box-doc { background: #fff; border: .3mm solid var(--line); border-left: 1mm solid var(--navy); }
+.box-doc .cx-h { color: var(--navy); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+.box-doc p { font-style: italic; }
+.box-atencao { background: #e9f1ff; border-left-color: var(--acc); }
+.box-atencao .cx-h { color: var(--acc-d); }
+.box-pegadinha { background: #fdf1ef; border-left-color: #b4412f; }
+.box-pegadinha .cx-h { color: #9a3526; }
+.box-exemplo, .box-sala { background: var(--mist); border-left-color: #8a93a6; }
+.box-juris { background: #fff; border: .3mm solid var(--line); border-left: 1mm solid #5b9bff; }
+.box-juris .cx-h { color: var(--acc-d); }
+.box-macete { background: #fff; border: .35mm dashed var(--acc); border-left: 1mm solid var(--acc); }
+.box-macete .cx-h { color: var(--acc-d); }
+
+/* questões comentadas no meio do texto */
+.cp-meio { border-color: #c9d8f0; }
+.cp-h { color: var(--acc); }
+.cp-com { margin: 2.5mm 4.5mm 3.5mm; padding: 2.6mm 3.5mm; background: var(--mist); border-radius: 1.5mm; font-size: 10pt; line-height: 1.5; }
+.cp-com b { font-family: Outfit, sans-serif; color: var(--acc-d); }
+.cp-n { color: var(--acc); }
+th { color: var(--acc-d); border-bottom-color: var(--acc); }
+li::marker { color: var(--acc); }
+.gab-t td:first-child { color: var(--acc-d); }
+.gab h2 { background: var(--navy); color: #fff; padding: 2.6mm 4.5mm; border-radius: 1mm; font-size: 13.5pt; }

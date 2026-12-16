@@ -1,2 +1,13 @@
-/* PDFs da PMERJ Oficiais: nenhum por enquanto. */
-window.TATICO_PDF = {};
+/* PDFs da PMERJ Oficiais: um por etapa do plano (a = número da etapa no assunto).
+   Gerado por fonte-pdf/gerar.py a partir de fonte-pdf/aulas/pmo-*.aula. Não edite à mão. */
+window.TATICO_PDF = {
+ "adm-1": [
+  {
+   "n": "Aula em PDF · Princípios de Direito Administrativo",
+   "f": "pmo-adm-1-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ]
+};

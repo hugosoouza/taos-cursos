@@ -24,8 +24,9 @@ import html, os, re, subprocess, sys, tempfile
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
-CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
-PASTA_CURSO = {'ped': 'seedf-pedagogia', 'ana': 'seedf-analista', 'mon': 'seedf-monitor'}
+CHROME = os.environ.get('CHROME', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
+CHROME_EXTRA = os.environ.get('CHROME_ARGS', '').split()  # ex.: --no-sandbox no Linux
+PASTA_CURSO = {'ped': 'seedf-pedagogia', 'ana': 'seedf-analista', 'mon': 'seedf-monitor', 'pmo': 'pmerj-oficiais'}
 
 # ---------------------------------------------------------------- texto em linha
 def inline(t):
@@ -122,15 +123,24 @@ def montar(meta, texto, cps=None, grupo=None):
                 n = len(cps) + 1
                 cps.append((n, letra.strip(), porque.strip(), grupo))
                 enun_html = corpo(enun)
-                final = re.search(r'xerc|treino|simulado', atual['t'], re.I)
+                final = re.search(r'xerc|treino|simulado|bateria', atual['t'], re.I)
                 if final:
                     enun_html = enun_html.replace('<p>', '<p><span class="cp-n">%d.</span>' % n, 1)
                     h = '<div class="cp"><div class="cp-b">' + enun_html
                 else:
-                    h = '<div class="cp cp-meio"><div class="cp-h">Questão %d <span>%s</span></div><div class="cp-b">' % (
-                        n, 'Certo ou errado' if fmt == 'ce' else 'Múltipla escolha') + enun_html
+                    rot = meta.get('estilo_questao') or ('Certo ou errado' if fmt == 'ce' else 'Múltipla escolha')
+                    if meta.get('tema') == 'militar':
+                        meta['_ncm'] = meta.get('_ncm', 0) + 1
+                        n = meta['_ncm']
+                        rot_n = 'Questão comentada %d' % n
+                    else:
+                        rot_n = 'Questão %d' % n
+                    h = '<div class="cp cp-meio"><div class="cp-h">%s <span>%s</span></div><div class="cp-b">' % (rot_n, rot) + enun_html
                 if fmt != 'ce':
                     h += '<ol class="alts">' + ''.join('<li>%s) %s</li>' % (a[0], inline(a[3:])) for a in alts) + '</ol>'
+                if meta.get('tema') == 'militar' and not final:
+                    cps.pop()  # comentada aqui mesmo, não vai para o gabarito do fim
+                    h += '<div class="cp-com"><b>Gabarito: %s.</b> %s</div>' % (html.escape(letra.strip()), inline(porque.strip()))
                 atual['html'].append(h + '</div></div>')
             else:
                 cab = CAIXAS[tipo] + (' · ' + tit if tit and CAIXAS[tipo] else tit)
@@ -170,13 +180,16 @@ def pagina(meta, titulo_doc, cabeca, topo, corpo_html, gab):
     e = html.escape
     rodape = 'Material de uso individual do aluno · %s' % meta.get('rodape', 'Professor SEEDF · Pedagogia')
     css = CSS.replace('__CABECA__', cabeca.replace('"', '\\"')).replace('__RODAPE__', rodape)
-    return f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{e(titulo_doc)} · TAOS Educação</title>
+    if meta.get('tema') == 'militar':
+        css += open(os.path.join(AQUI, 'aula-militar.css'), encoding='utf-8').read()
+        css = css.replace('"TAOS EDUCAÇÃO"', '"TAOS MILITAR"')
+    return f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{e(titulo_doc)} · TAOS {'Militar' if meta.get('tema') == 'militar' else 'Educação'}</title>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;600;700&display=block" rel="stylesheet">
 <style>{css}</style></head><body>{topo}{corpo_html}{gab}</body></html>'''
 
 def marca(meta):
     e = html.escape
-    return f'''<div class="marca"><span class="logo">{LOGO}<span class="logo-t"><b>TAOS</b><i>EDUCAÇÃO</i></span></span><span class="marca-d">{e(meta['cargo'])}<b>{e(meta['curso'])}</b></span></div>'''
+    return f'''<div class="marca"><span class="logo">{LOGO}<span class="logo-t"><b>TAOS</b><i>{'MILITAR' if meta.get('tema') == 'militar' else 'EDUCAÇÃO'}</i></span></span><span class="marca-d">{e(meta['cargo'])}<b>{e(meta['curso'])}</b></span></div>'''
 
 def html_aula(meta, secoes, cps):
     e = html.escape
@@ -185,7 +198,18 @@ def html_aula(meta, secoes, cps):
     topo = marca(meta) + f'''
 <div class="topo"><div class="kicker">{e(meta['assunto'])} · Etapa {e(meta['etapa'])} de {e(meta['total'])}</div><h1>{e(meta['titulo'])}</h1><div class="sub">{e(meta['materia'])}</div></div>'''
     gab = html_gabarito(cps)
+    if meta.get('tema') == 'militar':
+        topo += sumario_aula(meta, secoes, cps)
     return pagina(meta, meta['titulo'], cabeca, topo, html_secoes(secoes), gab)
+
+
+def sumario_aula(meta, secoes, cps):
+    e = html.escape
+    itens = ''.join('<li><span class="sn">%d</span>%s</li>' % (k, e(s['t'])) for k, s in enumerate(secoes, 1))
+    nq = sum(len(re.findall(r'class="cp cp-meio"', ''.join(s['html']))) for s in secoes) + len(cps)
+    obj = [x.strip() for x in meta.get('objetivos', '').split(';') if x.strip()]
+    ob = ('<div class="obj"><b>Ao terminar esta aula você vai saber</b><ul>' + ''.join('<li>' + inline(x) + '</li>' for x in obj) + '</ul></div>') if obj else ''
+    return f'<div class="sumario-a"><div class="sum-l"><b>Sumário</b><ol>{itens}</ol></div>{ob}<p class="sum-p">{nq} questões no estilo {e(meta.get("banca", "da banca"))}: as do meio do texto já vêm comentadas; as da bateria final têm gabarito comentado na última página. Tempo sugerido: {e(meta.get("tempo", "90"))} minutos.</p></div>'
 
 
 LOGO = '<svg viewBox="0 0 90 90" fill="currentColor" aria-hidden="true"><rect width="90" height="14"/><rect x="24" y="22" width="10" height="68"/><rect x="40" y="22" width="10" height="68"/><rect x="56" y="22" width="10" height="68"/></svg>'
@@ -224,7 +248,7 @@ def gerar_apostila(prefixo):
     with tempfile.TemporaryDirectory() as tmp:
         h = os.path.join(tmp, prefixo + '.html')
         open(h, 'w', encoding='utf-8').write(doc)
-        subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--no-pdf-header-footer', '--virtual-time-budget=20000',
+        subprocess.run([CHROME] + CHROME_EXTRA + ['--headless=new', '--disable-gpu', '--no-pdf-header-footer', '--virtual-time-budget=20000',
                         '--print-to-pdf=' + destino, 'file://' + h], check=True, capture_output=True)
     print('%-45s %2d páginas  %2d questões (apostila)' % (prefixo, paginas(destino), ncps))
 
@@ -241,9 +265,31 @@ def gerar(caminho):
         open(h, 'w', encoding='utf-8').write(html_aula(meta, secoes, cps))
         if os.environ.get('SO_HTML'):
             import shutil; shutil.copy(h, os.environ['SO_HTML']); print('HTML em', os.environ['SO_HTML']); return
-        subprocess.run([CHROME, '--headless=new', '--disable-gpu', '--no-pdf-header-footer', '--virtual-time-budget=15000',
+        subprocess.run([CHROME] + CHROME_EXTRA + ['--headless=new', '--disable-gpu', '--no-pdf-header-footer', '--virtual-time-budget=15000',
                         '--print-to-pdf=' + destino, 'file://' + h], check=True, capture_output=True)
     print('%-45s %2d páginas  %2d checkpoints' % (meta['id'], paginas(destino), len(cps)))
+
+def atualizar_materiais_pmerj():
+    """Refaz qg/cursos/pmerj-oficiais/materiais.js com um PDF por etapa (botão "Abrir PDF" de cada aula)."""
+    import json
+    pasta = os.path.join(AQUI, 'aulas')
+    curso = os.path.join(RAIZ, 'qg', 'cursos', 'pmerj-oficiais')
+    lista = {}
+    for f in sorted(os.listdir(pasta)):
+        m = re.fullmatch(r'pmo-(\w+-\d+)-(e\d+|ex)\.aula', f)
+        if not m or not os.path.exists(os.path.join(curso, f[:-5] + '.pdf')):
+            continue
+        meta, _ = ler(os.path.join(pasta, f))
+        n = etapa_de(f[:-5])
+        n = int(meta['total']) if n == 999 else n
+        lista.setdefault(m.group(1), []).append({'n': 'Aula em PDF · ' + meta['titulo'], 'f': f[:-5] + '.pdf', 'a': [n]})
+    for v in lista.values():
+        v.sort(key=lambda x: x['a'][0])
+    with open(os.path.join(curso, 'materiais.js'), 'w', encoding='utf-8') as out:
+        out.write('/* PDFs da PMERJ Oficiais: um por etapa do plano (a = número da etapa no assunto).\n'
+                  '   Gerado por fonte-pdf/gerar.py a partir de fonte-pdf/aulas/pmo-*.aula. Não edite à mão. */\n')
+        out.write('window.TATICO_PDF = ' + json.dumps(lista, ensure_ascii=False, indent=1) + ';\n')
+    print('materiais.js da PMERJ: %d PDFs' % sum(len(v) for v in lista.values()))
 
 if __name__ == '__main__':
     pasta = os.path.join(AQUI, 'aulas')
@@ -255,3 +301,5 @@ if __name__ == '__main__':
     alvos = args or [f[:-5] for f in sorted(os.listdir(pasta)) if f.endswith('.aula')]
     for a in alvos:
         gerar(os.path.join(pasta, a + '.aula'))
+    if any(a.startswith('pmo-') for a in alvos):
+        atualizar_materiais_pmerj()
