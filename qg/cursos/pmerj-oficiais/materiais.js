@@ -324,6 +324,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "const-10": [
+  {
+   "n": "Aula em PDF · Constituição do Estado do Rio de Janeiro",
+   "f": "pmo-const-10-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "const-2": [
   {
    "n": "Aula em PDF · Poder constituinte: reforma, revisão, limitações e emendas",
