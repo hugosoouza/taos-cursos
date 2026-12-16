@@ -165,6 +165,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Regime previdenciário do servidor público",
+   "f": "pmo-adm-6-e4.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };

@@ -1,0 +1,279 @@
+---
+id: pmo-adm-6-e4
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Agentes públicos
+etapa: 4
+total: 5
+titulo: Regime previdenciário do servidor público
+tempo: 90
+objetivos: Conhecer as características do regime próprio de previdência (art. 40 da Constituição) após a EC 103/2019 ; Identificar quem está no regime próprio e quem está no regime geral ; Aplicar as regras de aposentadoria, pensão, previdência complementar, abono de permanência e acumulação ; Distinguir o sistema de proteção social dos militares estaduais e as mudanças das ECs 140 e 142 de 2026
+---
+# Introdução
+
+Previdência é um tema que muita gente deixa para depois, e as bancas sabem disso. Nesta aula você vai entender como funciona a previdência dos **servidores titulares de cargo efetivo** (o regime próprio do art. 40 da Constituição) e, no final, por que o **militar estadual** tem um sistema diferente, o **Sistema de Proteção Social dos Militares**.
+
+O texto do art. 40 mudou muito com a **EC 103/2019** (Reforma da Previdência) e recebeu ajustes em 2026: a **EC 140/2026** reescreveu o § 4º e criou regra para agentes comunitários de saúde, e a **EC 142/2026** passou a permitir tratamento mais favorável à pensão por morte de **policiais** mortos em razão da função.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- RPPS: **contributivo e solidário**, contribuição do ente, dos ativos, dos aposentados e dos pensionistas.
+- Comissionado puro, temporário, mandato eletivo e emprego público: **RGPS** (art. 40, § 13).
+- Aposentadorias: incapacidade permanente, **compulsória (75 anos)** e voluntária (62/65 na União; Estados fixam por emenda).
+- Policiais: requisitos diferenciados por **lei complementar** do ente (§ 4º-B); pensão mais favorável na morte em serviço (§ 7º, EC 142/2026).
+- Militar estadual: **não** está no RPPS; regras gerais no Decreto-Lei nº 667/1969 (Lei nº 13.954/2019).
+:::
+
+# Características do regime próprio
+
+:::doc Constituição Federal, art. 40, caput
+Art. 40. O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial.
+:::
+
+- **Contributivo**: só tem direito quem contribui. A lei **não pode** criar contagem de **tempo de contribuição fictício** (§ 10).
+- **Solidário**: aposentados e pensionistas também contribuem, porque o sistema financia todos. O STF considerou constitucional a contribuição dos inativos (ADI 3.105). No modelo do § 18, ela incide sobre a parcela dos proventos que supera o teto do regime geral.
+- **Equilíbrio financeiro e atuarial**: o regime deve ter receitas suficientes para pagar os benefícios no longo prazo.
+- Cada ente pode ter **um único** regime próprio e **uma única** unidade gestora, abrangendo todos os Poderes (§ 20). E a EC 103/2019 **proibiu a criação de novos** regimes próprios (§ 22).
+
+## Quem fica de fora
+
+:::doc Constituição Federal, art. 40, § 13
+§ 13. Aplica-se ao agente público ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, de outro cargo temporário, inclusive mandato eletivo, ou de emprego público, o Regime Geral de Previdência Social.
+:::
+
+O regime próprio é só para **titulares de cargo efetivo**. O comissionado puro, o temporário, o detentor de mandato eletivo e o empregado público contribuem para o **INSS** (regime geral). Se o efetivo ocupar também um cargo em comissão, continua no regime próprio.
+
+:::cp me
+Um cidadão sem vínculo efetivo com a Administração foi nomeado para cargo em comissão de assessor na Secretaria de Polícia Militar. Ele estará vinculado
+a) ao regime próprio federal.
+b) ao regime próprio de previdência do Estado.
+c) ao Regime Geral de Previdência Social.
+d) ao Sistema de Proteção Social dos Militares.
+e) a nenhum regime, por ser cargo de confiança.
+= C | O art. 40, § 13, manda ao regime geral o ocupante exclusivamente de cargo em comissão, de cargo temporário, de mandato eletivo ou de emprego público.
+:::
+
+# Aposentadorias
+
+:::doc Constituição Federal, art. 40, § 1º
+§ 1º O servidor abrangido por regime próprio de previdência social será aposentado:
+I - por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da aposentadoria, na forma de lei do respectivo ente federativo;
+II - compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70 (setenta) anos de idade, ou aos 75 (setenta e cinco) anos de idade, na forma de lei complementar;
+III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem, e, no âmbito dos Estados, do Distrito Federal e dos Municípios, na idade mínima estabelecida mediante emenda às respectivas Constituições e Leis Orgânicas, observados o tempo de contribuição e os demais requisitos estabelecidos em lei complementar do respectivo ente federativo.
+:::
+
+- **Incapacidade permanente**: antes chamada aposentadoria por invalidez. Só cabe se o servidor **não puder ser readaptado**, e exige **avaliações periódicas**. Se a incapacidade cessar, cabe a **reversão**, que você viu na etapa 2.
+- **Compulsória**: hoje aos **75 anos**, pela Lei Complementar nº 152/2015, com proventos **proporcionais** ao tempo de contribuição. Não se aplica aos comissionados puros, que estão no regime geral.
+- **Voluntária**: na União, **62 anos (mulher) e 65 anos (homem)**, mais tempo de contribuição e outros requisitos. Nos Estados e Municípios, a idade mínima é fixada por **emenda** à Constituição estadual ou à Lei Orgânica.
+
+Os proventos não podem ser **inferiores ao salário mínimo** nem **superiores ao teto do regime geral**, para quem estiver sujeito à previdência complementar (§ 2º). O cálculo é definido em **lei do ente** (§ 3º).
+
+:::pegadinha Integralidade e paridade acabaram?
+Para quem ingressou depois das reformas, sim: o provento é calculado pela média das contribuições, e o reajuste segue a regra geral de preservação do valor real (§ 8º). **Integralidade** (provento igual à última remuneração) e **paridade** (mesmo reajuste dos ativos) sobrevivem apenas nas **regras de transição** para quem já era servidor. A banca afirma que "todo servidor aposenta com integralidade e paridade": errado.
+:::
+
+## Requisitos diferenciados
+
+A regra geral é a **vedação** de critérios diferenciados (§ 4º, com redação da EC 140/2026), com as exceções expressas:
+
+- **§ 4º-A**: servidores com **deficiência**, com avaliação biopsicossocial, por lei complementar do ente.
+- **§ 4º-B**: **agentes penitenciários**, **agentes socioeducativos** e **policiais** dos órgãos da Câmara e do Senado (polícias legislativas) e dos incisos I a IV do art. 144 (polícia federal, rodoviária federal, ferroviária federal e **polícias civis**), por lei complementar do ente.
+- **§ 4º-C**: exposição efetiva a **agentes químicos, físicos e biológicos** prejudiciais à saúde, vedada a caracterização por categoria profissional.
+- **§ 5º**: **professores** da educação infantil e dos ensinos fundamental e médio, com idade reduzida em **5 anos**.
+- **§ 5º-A** (EC 140/2026): **agentes comunitários de saúde** e **agentes de combate às endemias**, aos **57 anos (mulher) e 60 anos (homem)**, com 25 anos de contribuição e exercício na atividade.
+
+Repare que o § 4º-B **não** menciona as polícias militares e os bombeiros (inciso V do art. 144), porque os militares estaduais **não estão** no regime próprio do art. 40. Eles têm sistema próprio, que você verá no fim da aula.
+
+## Pensão por morte
+
+:::doc Constituição Federal, art. 40, § 7º (redação da EC 142/2026)
+§ 7º Observado o disposto no § 2º do art. 201 desta Constituição, o benefício de pensão por morte ou invalidez será concedido nos termos de lei do respectivo ente federativo, a qual poderá tratar de forma mais favorável a hipótese de morte dos servidores de que trata o § 4º-B deste artigo, decorrente do exercício da função ou em razão dela.
+:::
+
+A pensão é regulada por **lei do ente**, respeitado o valor mínimo de um salário mínimo (art. 201, § 2º). A EC 142/2026 autoriza a lei a dar tratamento **mais favorável** à morte dos policiais, agentes penitenciários e socioeducativos do § 4º-B, quando decorrente do exercício da função ou em razão dela.
+
+:::cp me
+Segundo o art. 40 da Constituição Federal, com as alterações de 2026, a lei do ente federativo que disciplina a pensão por morte
+a) deve garantir pensão igual ao dobro da remuneração.
+b) é substituída por lei complementar federal.
+c) só se aplica a servidores com mais de 25 anos de serviço.
+d) não pode estabelecer qualquer regra diferenciada.
+e) poderá tratar de forma mais favorável a hipótese de morte dos policiais, agentes penitenciários e agentes socioeducativos de que trata o § 4º-B, decorrente do exercício da função ou em razão dela.
+= E | É a redação dada ao § 7º pela EC 142/2026, observado o valor mínimo do art. 201, § 2º.
+:::
+
+# Outras regras importantes
+
+**Previdência complementar** (§§ 14 a 16): todos os entes devem instituí-la, por lei de iniciativa do Executivo, para os servidores efetivos. Com ela, o regime próprio paga no máximo o **teto do regime geral**, e quem quiser receber mais contribui para o plano complementar, na modalidade **contribuição definida**. Quem ingressou **antes** da instituição só se submete ao teto se fizer **opção prévia e expressa**.
+
+**Abono de permanência** (§ 19): o servidor que já cumpriu os requisitos da aposentadoria voluntária e opta por continuar trabalhando pode receber um abono de **até** o valor da sua contribuição previdenciária, até a compulsória, nos critérios da lei do ente.
+
+**Acumulação de aposentadorias** (§ 6º): é **vedado** receber mais de uma aposentadoria do regime próprio, **salvo** as decorrentes de **cargos acumuláveis** (como dois de professor).
+
+**Teto** (§ 11): o limite do art. 37, XI, vale para a **soma** dos proventos, inclusive quando decorrentes de acumulação.
+
+**Contagem recíproca** (§ 9º): o tempo de contribuição em qualquer ente conta para aposentadoria, e o tempo de serviço correspondente conta para disponibilidade.
+
+:::cp me
+O servidor titular de cargo efetivo que completou as exigências para a aposentadoria voluntária e opta por permanecer em atividade
+a) passa a contribuir em dobro.
+b) recebe automaticamente o dobro da remuneração.
+c) é obrigado a se aposentar imediatamente.
+d) poderá fazer jus a abono de permanência equivalente, no máximo, ao valor de sua contribuição previdenciária, até completar a idade da compulsória.
+e) perde o direito à aposentadoria voluntária.
+= D | É o art. 40, § 19, com os critérios definidos em lei do ente federativo.
+:::
+
+# Militares estaduais: Sistema de Proteção Social
+
+Os militares dos Estados **não** se aposentam pelo art. 40. Eles passam para a **inatividade** (reserva remunerada ou reforma) e deixam **pensão militar**, num regime de natureza própria. Desde a EC 103/2019, compete **privativamente à União** legislar sobre **normas gerais** de inatividades e pensões das polícias militares e dos corpos de bombeiros militares (CF, art. 22, XXI). Essas normas gerais foram incluídas no **Decreto-Lei nº 667/1969** pela **Lei nº 13.954/2019**.
+
+:::doc Decreto-Lei nº 667/1969, art. 24-A, I e III (incluídos pela Lei nº 13.954/2019)
+I - a remuneração na inatividade, calculada com base na remuneração do posto ou da graduação que o militar possuir por ocasião da transferência para a inatividade remunerada, a pedido, pode ser:
+a) integral, desde que cumprido o tempo mínimo de 35 (trinta e cinco) anos de serviço, dos quais no mínimo 30 (trinta) anos de exercício de atividade de natureza militar; ou
+b) proporcional, com base em tantas quotas de remuneração do posto ou da graduação quantos forem os anos de serviço, se transferido para a inatividade sem atingir o referido tempo mínimo;
+III - a remuneração na inatividade é irredutível e deve ser revista automaticamente na mesma data da revisão da remuneração dos militares da ativa, para preservar o valor equivalente à remuneração do militar da ativa do correspondente posto ou graduação;
+:::
+
+Pontos de prova sobre o sistema dos militares estaduais:
+
+- **Integral** com **35 anos de serviço**, sendo **30 de atividade militar** (há regras de transição para quem já estava na ativa); **proporcional** abaixo disso.
+- **Reforma por invalidez** decorrente do serviço: **integral**.
+- **Paridade**: a remuneração na inatividade é revista na mesma data da dos militares da ativa.
+- **Pensão militar** igual à remuneração do militar, com a **mesma lista de beneficiários** das Forças Armadas.
+- **Contribuição** sobre a **totalidade** da remuneração de ativos, inativos e pensionistas, com a **mesma alíquota** das Forças Armadas; eventuais insuficiências são cobertas pelo ente, porque a inatividade militar **não tem natureza contributiva** (art. 24-C).
+- **Lei específica do Estado** trata dos demais aspectos, sem ampliar os direitos das normas gerais (art. 24-D).
+
+:::pegadinha Militar estadual não "se aposenta"
+O militar vai para a **reserva remunerada** (pode ser convocado) ou é **reformado** (desligamento definitivo, por idade ou incapacidade). E a inatividade militar não segue as idades mínimas do art. 40. Questões que aplicam ao policial militar os 62/65 anos do servidor civil estão erradas.
+:::
+
+:::cp me
+Segundo as normas gerais do Decreto-Lei nº 667/1969, incluídas pela Lei nº 13.954/2019, a remuneração do militar estadual transferido a pedido para a inatividade será integral quando cumprido o tempo mínimo de
+a) 35 anos de serviço, dos quais no mínimo 30 anos de exercício de atividade de natureza militar.
+b) 40 anos de serviço, sem exigência de atividade militar.
+c) 62 anos de idade, se mulher, e 65, se homem.
+d) 25 anos de serviço, todos de atividade militar.
+e) 30 anos de contribuição e 60 anos de idade.
+= A | É o art. 24-A, I, a, do Decreto-Lei nº 667/1969. As idades de 62 e 65 anos são da aposentadoria voluntária do servidor civil da União.
+:::
+
+# Resumo em pontos-chave
+
+- RPPS: contributivo e solidário (ente, ativos, aposentados e pensionistas), equilíbrio financeiro e atuarial; vedado tempo fictício; um só regime e uma só gestora por ente; proibidos novos RPPS.
+- Comissionado puro, temporário, mandato eletivo e emprego público: regime geral (§ 13).
+- Aposentadorias: incapacidade permanente (sem readaptação possível, com reavaliações), compulsória aos 75 anos (proporcional) e voluntária (62/65 na União; Estados por emenda).
+- Proventos entre o salário mínimo e o teto do RGPS (com previdência complementar); cálculo por lei do ente. Integralidade e paridade só em transição.
+- Critérios diferenciados só nas exceções: deficiência, policiais e agentes penitenciários e socioeducativos (§ 4º-B), agentes nocivos, professores (5 anos a menos), ACS e ACE (EC 140/2026).
+- Pensão por lei do ente; tratamento mais favorável à morte em serviço dos servidores do § 4º-B (EC 142/2026).
+- Previdência complementar obrigatória; contribuição definida; adesão de antigos só por opção.
+- Abono de permanência até o valor da contribuição; vedada mais de uma aposentadoria do RPPS, salvo cargos acumuláveis; teto sobre a soma.
+- Militares estaduais: fora do art. 40; normas gerais da União (CF, art. 22, XXI; DL 667/1969, arts. 24-A a 24-D): integral com 35 anos de serviço e 30 de atividade militar, paridade, pensão igual à remuneração, contribuição com alíquota das Forças Armadas.
+
+# Bateria de questões
+
+:::cp me
+O regime próprio de previdência social dos servidores titulares de cargos efetivos tem caráter
+a) facultativo e gratuito.
+b) contributivo e solidário, com contribuição do ente, de servidores ativos, de aposentados e de pensionistas.
+c) exclusivamente assistencial.
+d) contributivo apenas para os servidores ativos.
+e) não contributivo, custeado só pelo ente.
+= B | É o art. 40, caput, com redação da EC 103/2019.
+:::
+
+:::cp me
+A aposentadoria compulsória do servidor titular de cargo efetivo ocorre, atualmente, aos
+a) 80 anos, com proventos proporcionais.
+b) 62 anos, se mulher, e 65, se homem.
+c) 65 anos, com proventos integrais.
+d) 70 anos, com proventos integrais.
+e) 75 anos, na forma de lei complementar, com proventos proporcionais ao tempo de contribuição.
+= E | O art. 40, § 1º, II, prevê 70 anos ou 75 anos na forma de lei complementar; a LC nº 152/2015 fixou 75 anos.
+:::
+
+:::cp me
+No âmbito dos Estados, a idade mínima para aposentadoria voluntária do servidor titular de cargo efetivo é estabelecida
+a) mediante emenda à Constituição estadual, observados o tempo de contribuição e os demais requisitos de lei complementar do ente.
+b) por lei ordinária federal.
+c) por resolução do Tribunal de Contas.
+d) pela Constituição Federal, em 62 e 65 anos.
+e) por decreto do Governador.
+= A | É o art. 40, § 1º, III. As idades de 62 e 65 anos valem no âmbito da União.
+:::
+
+:::cp me
+A aposentadoria por incapacidade permanente do servidor
+a) é concedida mesmo que ele possa ser readaptado.
+b) só ocorre quando o servidor for insuscetível de readaptação e exige avaliações periódicas para verificar a continuidade das condições que a ensejaram.
+c) é sempre definitiva, sem reavaliação.
+d) depende de idade mínima de 60 anos.
+e) foi extinta pela EC 103/2019.
+= B | É o art. 40, § 1º, I. Cessada a incapacidade, cabe a reversão.
+:::
+
+:::cp me
+Sobre a acumulação de aposentadorias no regime próprio, a Constituição Federal estabelece que
+a) é permitida até três aposentadorias.
+b) só é vedada para agentes políticos.
+c) é livre, sem restrições.
+d) é vedada a percepção de mais de uma aposentadoria à conta de regime próprio, ressalvadas as decorrentes de cargos acumuláveis na forma da Constituição.
+e) é permitida apenas para militares.
+= D | É o art. 40, § 6º. O teto incide sobre a soma (§ 11).
+:::
+
+:::cp me
+A previdência complementar dos servidores públicos, segundo a Constituição,
+a) só existe na União.
+b) é facultativa para os entes.
+c) deve ser instituída por todos os entes, por lei de iniciativa do Executivo, e oferece plano somente na modalidade contribuição definida.
+d) aplica-se obrigatoriamente a quem ingressou antes de sua instituição.
+e) garante benefício definido igual à última remuneração.
+= C | São os §§ 14 e 15 do art. 40. Para quem ingressou antes, depende de prévia e expressa opção (§ 16).
+:::
+
+:::cp me
+Podem ter idade e tempo de contribuição diferenciados para aposentadoria, por lei complementar do ente, nos termos do art. 40, § 4º-B, da Constituição,
+a) os ocupantes de cargos em comissão.
+b) os agentes políticos.
+c) todos os servidores da área de segurança pública, inclusive policiais militares.
+d) os agentes penitenciários, os agentes socioeducativos e os policiais das polícias legislativas e dos órgãos dos incisos I a IV do art. 144.
+e) apenas os professores.
+= D | Policiais militares e bombeiros (inciso V do art. 144) não estão no § 4º-B, pois têm sistema próprio de inatividade.
+:::
+
+:::cp me
+A Emenda Constitucional nº 140/2026 incluiu no art. 40 da Constituição regra específica de idade mínima para aposentadoria de
+a) agentes comunitários de saúde e agentes de combate às endemias, aos 57 anos se mulher e 60 se homem, com 25 anos de contribuição e exercício na atividade.
+b) professores universitários.
+c) magistrados.
+d) servidores com deficiência, aos 50 anos.
+e) policiais militares.
+= A | É o novo § 5º-A do art. 40, incluído pela EC 140/2026.
+:::
+
+:::cp me
+A contribuição dos militares estaduais destinada ao custeio das pensões militares e da inatividade, segundo o Decreto-Lei nº 667/1969,
+a) incide apenas sobre os militares da ativa.
+b) incide sobre a totalidade da remuneração de ativos, inativos e pensionistas, com alíquota igual à aplicável às Forças Armadas.
+c) é facultativa.
+d) incide apenas sobre a parcela que supera o teto do regime geral.
+e) é fixada livremente por cada militar.
+= B | É o art. 24-C do Decreto-Lei nº 667/1969, incluído pela Lei nº 13.954/2019. Insuficiências são cobertas pelo ente.
+:::
+
+:::cp me
+Compete privativamente à União, segundo a Constituição Federal, legislar sobre normas gerais de
+a) remuneração dos policiais militares estaduais.
+b) promoção de oficiais da Polícia Militar.
+c) regulamento disciplinar de cada corporação.
+d) aposentadoria dos servidores civis estaduais.
+e) organização, efetivos, material bélico, garantias, convocação, mobilização, inatividades e pensões das polícias militares e dos corpos de bombeiros militares.
+= E | É o art. 22, XXI, com redação da EC 103/2019. Remuneração, promoções e disciplina são tratadas por lei estadual específica, respeitadas as normas gerais.
+:::
