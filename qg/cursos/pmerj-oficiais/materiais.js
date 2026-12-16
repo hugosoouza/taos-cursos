@@ -673,6 +673,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Teoria do crime: fato típico",
+   "f": "pmo-pen-2-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
