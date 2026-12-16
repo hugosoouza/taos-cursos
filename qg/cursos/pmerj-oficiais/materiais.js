@@ -1018,5 +1018,14 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "ppen-3": [
+  {
+   "n": "Aula em PDF · Ação penal pública e privada",
+   "f": "pmo-ppen-3-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
