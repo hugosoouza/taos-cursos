@@ -1,0 +1,239 @@
+---
+id: pmo-ppen-1-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Fundamentos do processo penal
+etapa: 2
+total: 4
+titulo: Lei processual no tempo, no espaço e em relação às pessoas
+tempo: 90
+objetivos: Aplicar a regra do tempus regit actum e o tratamento das normas mistas ; Conhecer a territorialidade da lei processual penal e suas exceções ; Dominar as imunidades diplomáticas e parlamentares e as prerrogativas do Presidente ; Entender o foro por prerrogativa de função e o entendimento atual do STF
+---
+# Introdução
+
+Uma lei processual nova entra em vigor no meio de um processo: os atos já praticados continuam válidos? Um crime é cometido em uma embaixada estrangeira: aplica-se o CPP? Um deputado é flagrado cometendo um crime: pode ser preso? Esta etapa responde a essas perguntas, que dependem das regras de aplicação da lei processual penal no **tempo**, no **espaço** e em relação às **pessoas**.
+
+Para o oficial, as imunidades têm consequência prática imediata na ocorrência: há autoridades que **não podem ser presas** em flagrante em certas situações, e saber disso evita uma prisão ilegal.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Tempo**: a lei processual tem **aplicação imediata**, sem prejuízo dos atos já realizados (**tempus regit actum**).
+- **Normas mistas** (processuais com conteúdo penal) seguem a regra penal: retroagem se forem **benéficas**.
+- **Espaço**: vale a **territorialidade** (art. 1º do CPP).
+- **Parlamentares**: só podem ser presos em **flagrante de crime inafiançável**.
+:::
+
+# Lei processual penal no tempo
+
+:::doc Código de Processo Penal, art. 2º
+Art. 2º A lei processual penal aplicar-se-á desde logo, sem prejuízo da validade dos atos realizados sob a vigência da lei anterior.
+:::
+
+| Tipo de norma | Regra |
+|---|---|
+| **Genuinamente processual** (forma dos atos, prazos, procedimentos, recursos) | **aplicação imediata** aos processos em curso, mesmo que prejudique o réu; os atos anteriores continuam válidos |
+| **Mista ou híbrida** (processual, mas com reflexo no direito de punir: representação, causas de extinção da punibilidade, regras de prisão) | segue o art. 5º, XL, da CF: **retroage** se for **benéfica** e **não retroage** se for prejudicial |
+| **Penal** | retroatividade benéfica e irretroatividade da lei mais grave |
+
+:::juris Representação no estelionato
+A exigência de **representação** no estelionato, criada pelo Pacote Anticrime, é norma **mista**. O STJ firmou que ela se aplica aos fatos anteriores, mas **apenas** aos processos em que a **denúncia ainda não havia sido oferecida** quando a lei entrou em vigor. Oferecida a denúncia, o ato jurídico perfeito não é afetado.
+:::
+
+:::cp me
+Uma lei processual penal nova, que altera apenas o prazo de um recurso, entra em vigor durante o processo. Segundo o CPP, ela
+a) só se aplica aos processos iniciados após sua vigência.
+b) aplica-se desde logo, sem prejuízo da validade dos atos realizados sob a lei anterior.
+c) retroage para anular os atos anteriores.
+d) só se aplica se for benéfica ao réu.
+e) depende de regulamentação para ser aplicada.
+= B | Art. 2º do CPP.
+:::
+
+# Lei processual penal no espaço
+
+O art. 1º do CPP adota o princípio da **territorialidade**: o processo penal, em todo o território brasileiro, rege-se pelo CPP (**lex fori**). Um juiz brasileiro não aplica lei processual estrangeira.
+
+| Ressalvas do art. 1º | Exemplo |
+|---|---|
+| **Tratados, convenções e regras de direito internacional** | imunidades diplomáticas |
+| **Prerrogativas constitucionais** do Presidente, dos ministros do STF e outros, nos **crimes de responsabilidade** | processo de impeachment |
+| **Processos da competência da Justiça Militar** | regidos pelo **Código de Processo Penal Militar** |
+| **Processos da competência do tribunal especial** e **crimes de imprensa** | hipóteses históricas, hoje sem aplicação prática |
+| **Leis especiais** | o CPP é aplicado **subsidiariamente** quando a lei especial dispuser de modo diverso (Lei de Drogas, Lei 9.099/1995) |
+
+# Lei processual penal em relação às pessoas
+
+## Imunidades diplomáticas
+
+Pela **Convenção de Viena sobre Relações Diplomáticas** (1961), os **agentes diplomáticos** (embaixadores, secretários de embaixada) e seus familiares têm **imunidade de jurisdição penal** no país em que servem: respondem pelo crime no **Estado de origem**. Eles **não podem ser presos** nem processados no Brasil. A imunidade pode ser **renunciada** pelo Estado acreditante, nunca pelo próprio agente. Os **cônsules** têm imunidade apenas quanto aos **atos de ofício**.
+
+:::atencao
+A **sede da embaixada** não é território estrangeiro. Um crime praticado ali por um brasileiro, sem imunidade, é crime cometido no Brasil. O que ocorre é a **inviolabilidade** do local: a polícia **não pode entrar** sem o consentimento do chefe da missão.
+:::
+
+## Imunidades parlamentares
+
+| Espécie | Alcance |
+|---|---|
+| **Material** (inviolabilidade, art. 53, caput) | deputados e senadores são **invioláveis, civil e penalmente**, por **opiniões, palavras e votos**; vale também para deputados estaduais (art. 27, § 1º) e para **vereadores**, estes apenas na **circunscrição do município** (art. 29, VIII) |
+| **Formal quanto à prisão** (art. 53, § 2º) | desde a **expedição do diploma**, os membros do Congresso **não podem ser presos**, salvo em **flagrante de crime inafiançável**; os autos são remetidos em 24 horas à Casa, que resolve sobre a prisão pelo **voto da maioria** de seus membros |
+| **Formal quanto ao processo** (art. 53, § 3º) | recebida a denúncia contra parlamentar por crime ocorrido **após a diplomação**, o STF dá ciência à Casa, que pode **sustar o andamento** da ação, por iniciativa de partido político e voto da maioria |
+
+:::pegadinha Vereador não tem imunidade formal
+O **vereador** tem apenas a imunidade **material**, limitada à **circunscrição do município** e ao exercício do mandato. Ele **pode ser preso** em flagrante de qualquer crime e **não tem foro** por prerrogativa de função na Constituição Federal.
+:::
+
+## Presidente da República
+
+| Regra | Conteúdo |
+|---|---|
+| **Juízo de admissibilidade** (art. 86) | a acusação por crime comum depende de autorização de **2/3 da Câmara dos Deputados**; o julgamento é feito pelo **STF** |
+| **Prisão** (art. 86, § 3º) | nas infrações comuns, o Presidente **não está sujeito a prisão** enquanto não sobrevier **sentença condenatória** |
+| **Irresponsabilidade temporária** (art. 86, § 4º) | na vigência do mandato, o Presidente **não pode ser responsabilizado por atos estranhos** ao exercício de suas funções |
+
+Essas prerrogativas são **exclusivas do Presidente da República**. O STF declarou inconstitucionais normas das constituições estaduais que as estendiam aos **governadores** e também a exigência de autorização da Assembleia Legislativa para processá-los.
+
+## Foro por prerrogativa de função
+
+Algumas autoridades são julgadas por tribunais, e não por juízes de primeiro grau. O STF, em 2018, restringiu o foro aos crimes cometidos **durante o exercício do cargo** e **relacionados às funções**. Em 2025, o tribunal fixou que o foro **se mantém** mesmo **após a saída do cargo**, quando o crime foi praticado no cargo e em razão dele.
+
+:::exemplo Na prática
+Uma guarnição flagra um deputado estadual dirigindo embriagado, sem vítimas. A embriaguez ao volante é crime **afiançável**, e o deputado estadual tem as mesmas imunidades dos federais (art. 27, § 1º, da CF): ele **não pode ser preso** em flagrante, mas a ocorrência deve ser registrada e comunicada. Já um **vereador**, na mesma situação, poderia ser preso normalmente.
+:::
+
+:::cp me
+Desde a expedição do diploma, os membros do Congresso Nacional
+a) podem ser presos preventivamente pelo juiz de primeiro grau.
+b) não podem ser presos em nenhuma hipótese.
+c) não podem ser presos, salvo em flagrante de crime inafiançável.
+d) podem ser presos em flagrante de qualquer crime.
+e) só podem ser presos com autorização do STF.
+= C | Art. 53, § 2º, da CF.
+:::
+
+:::cp me
+O embaixador de um país estrangeiro que comete crime no Brasil
+a) só pode ser processado pelo STF.
+b) perde a imunidade se o crime for grave.
+c) pode renunciar pessoalmente à imunidade.
+d) é preso e processado normalmente no Brasil.
+e) goza de imunidade de jurisdição penal, respondendo perante o Estado que representa.
+= E | Convenção de Viena sobre Relações Diplomáticas.
+:::
+
+# Resumo em pontos-chave
+
+- Tempo: aplicação imediata, preservados os atos anteriores (art. 2º). Normas mistas: retroagem se benéficas. Representação no estelionato: aplica-se se a denúncia ainda não havia sido oferecida (STJ).
+- Espaço: territorialidade (art. 1º); ressalvas: tratados, crimes de responsabilidade, Justiça Militar (CPPM), leis especiais.
+- Diplomatas: imunidade de jurisdição; renúncia só pelo Estado; cônsules só nos atos de ofício. Embaixada não é território estrangeiro, mas é inviolável.
+- Parlamentares: inviolabilidade por opiniões, palavras e votos; prisão só em flagrante de crime inafiançável, com deliberação da Casa em 24 h; sustação do processo. Deputados estaduais: mesmas regras. Vereadores: só imunidade material na circunscrição.
+- Presidente: admissibilidade por 2/3 da Câmara; sem prisão antes da sentença condenatória nas infrações comuns; irresponsabilidade por atos estranhos à função; prerrogativas não se estendem a governadores.
+- Foro: crimes no cargo e em razão dele; mantido após a saída do cargo (STF, 2025).
+
+# Bateria de questões
+
+:::cp me
+As normas processuais com conteúdo de direito material, chamadas mistas ou híbridas,
+a) só se aplicam a crimes futuros, mesmo se benéficas.
+b) dependem de regulamentação.
+c) aplicam-se imediatamente, mesmo se prejudiciais.
+d) retroagem se forem benéficas ao réu.
+e) nunca retroagem.
+= D | Art. 5º, XL, da CF.
+:::
+
+:::cp me
+O princípio que rege a aplicação da lei processual penal no espaço, segundo o art. 1º do CPP, é o da
+a) territorialidade.
+b) nacionalidade.
+c) defesa.
+d) justiça universal.
+e) extraterritorialidade.
+= A | Lex fori.
+:::
+
+:::cp me
+Os processos da competência da Justiça Militar regem-se
+a) pelo Código de Processo Penal comum.
+b) pelo Código de Processo Penal Militar, ressalvados pelo art. 1º do CPP.
+c) pelo Código Civil.
+d) pelo Regimento do Tribunal de Justiça.
+e) pela Lei 9.099/1995.
+= B | Art. 1º, III, do CPP.
+:::
+
+:::cp me
+A imunidade diplomática pode ser renunciada
+a) pelo Ministério Público.
+b) pela vítima.
+c) pelo próprio diplomata.
+d) pelo Estado acreditante (o que o diplomata representa).
+e) pelo juiz brasileiro.
+= D | Convenção de Viena.
+:::
+
+:::cp me
+A sede de embaixada estrangeira no Brasil
+a) não é território estrangeiro, mas é inviolável.
+b) pode ser invadida pela polícia em qualquer hipótese.
+c) é território neutro.
+d) submete-se exclusivamente à lei do país de origem para todos os fins.
+e) é território estrangeiro.
+= A | Inviolabilidade, não extraterritorialidade.
+:::
+
+:::cp me
+A imunidade material dos vereadores
+a) inclui a imunidade à prisão.
+b) inclui foro no Tribunal de Justiça pela Constituição Federal.
+c) não existe.
+d) abrange qualquer manifestação, em qualquer lugar.
+e) limita-se às opiniões, palavras e votos no exercício do mandato e na circunscrição do município.
+= E | Art. 29, VIII, da CF.
+:::
+
+:::cp me
+Recebida a denúncia contra deputado federal por crime ocorrido após a diplomação, a Câmara dos Deputados
+a) pode anular a denúncia.
+b) deve autorizar previamente o recebimento.
+c) pode sustar o andamento da ação, por iniciativa de partido político e voto da maioria de seus membros.
+d) julga o deputado.
+e) não tem qualquer papel.
+= C | Art. 53, § 3º, da CF.
+:::
+
+:::cp me
+Nas infrações penais comuns, o Presidente da República
+a) pode ser preso em flagrante.
+b) não está sujeito a prisão enquanto não sobrevier sentença condenatória.
+c) é julgado pelo Senado Federal.
+d) é julgado pelo STJ.
+e) pode ser preso preventivamente.
+= B | Art. 86, § 3º, da CF.
+:::
+
+:::cp me
+Segundo o STF, as prerrogativas do Presidente da República quanto à prisão e à irresponsabilidade temporária
+a) foram revogadas.
+b) estendem-se aos governadores, por simetria.
+c) são exclusivas do Presidente e não podem ser estendidas aos governadores pelas constituições estaduais.
+d) aplicam-se a prefeitos.
+e) aplicam-se a todos os parlamentares.
+= C | Jurisprudência do STF.
+:::
+
+:::cp me
+Segundo o entendimento fixado pelo STF em 2025, o foro por prerrogativa de função, para crimes praticados no cargo e em razão dele,
+a) só existe enquanto o processo estiver na fase de inquérito.
+b) não existe mais.
+c) aplica-se a qualquer crime, mesmo sem relação com o cargo.
+d) cessa com o fim do mandato.
+e) mantém-se mesmo após a saída do cargo.
+= E | HC 232.627 do STF.
+:::
