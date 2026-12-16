@@ -1175,5 +1175,14 @@ window.TATICO_PDF = {
     5
    ]
   }
+ ],
+ "ppen-8": [
+  {
+   "n": "Aula em PDF · Procedimento comum: ordinário, sumário e sumaríssimo",
+   "f": "pmo-ppen-8-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
