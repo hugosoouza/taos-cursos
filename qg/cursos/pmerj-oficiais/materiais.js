@@ -659,6 +659,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Conduta, resultado, relação de causalidade e imputação objetiva",
+   "f": "pmo-pen-2-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };

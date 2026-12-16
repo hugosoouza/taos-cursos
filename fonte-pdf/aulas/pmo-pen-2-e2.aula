@@ -1,0 +1,276 @@
+---
+id: pmo-pen-2-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime: fato típico
+etapa: 2
+total: 4
+titulo: Conduta, resultado, relação de causalidade e imputação objetiva
+tempo: 90
+objetivos: Conhecer as teorias da conduta e as hipóteses de ausência de conduta ; Aplicar a teoria da equivalência dos antecedentes e as concausas do art. 13 ; Dominar a omissão imprópria e o dever de agir do garantidor, incluindo o policial ; Entender os critérios da imputação objetiva
+---
+# Introdução
+
+O fato típico tem quatro elementos: **conduta**, **resultado**, **nexo causal** e **tipicidade**. Nesta etapa você vai estudar os três primeiros, que respondem a uma pergunta simples: **quem causou o quê?**
+
+Um ponto desta aula interessa diretamente ao policial: a **omissão imprópria**. O policial tem, por lei, o dever de agir para impedir crimes. Se ele presencia um crime e, podendo agir, se omite, pode responder pelo **resultado** como se o tivesse causado. É o art. 13, § 2º, do CP, um dos dispositivos mais cobrados em provas para carreiras policiais.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- O CP adotou a teoria **finalista**: dolo e culpa estão na **conduta** (no tipo).
+- Sem conduta não há crime: **coação física irresistível**, **atos reflexos**, **sonambulismo**.
+- Nexo causal: **equivalência dos antecedentes** (conditio sine qua non), art. 13, caput.
+- Causa **superveniente relativamente independente que por si só** produziu o resultado: o agente responde só pelos atos anteriores (art. 13, § 1º).
+- Garantidor (art. 13, § 2º): dever **legal** (policial, pais), **assunção** da responsabilidade e **ingerência** (criou o risco).
+:::
+
+# Conduta
+
+**Conduta** é o comportamento humano, **voluntário** e **consciente**, dirigido a uma finalidade, que pode se manifestar por **ação** ou **omissão**.
+
+| Teoria | Ideia central | Onde ficam dolo e culpa |
+|---|---|---|
+| **Causalista** (naturalista) | conduta é movimento corporal que causa modificação no mundo | na **culpabilidade** |
+| **Neokantista** | acrescenta elementos de valor ao tipo | na culpabilidade |
+| **Finalista** (Welzel) | conduta é atividade dirigida a um **fim** | na **conduta**, portanto no **tipo** |
+| **Social** | conduta é comportamento socialmente relevante | no tipo e na culpabilidade |
+
+O Código Penal, após a reforma de 1984, é tido como **finalista**. Por isso o **erro de tipo** exclui o **dolo** (art. 20): se o dolo está na conduta, quem erra sobre um elemento do tipo não age dolosamente.
+
+## Ausência de conduta
+
+Se não há vontade, não há conduta, e sem conduta **não há fato típico**.
+
+| Hipótese | Exemplo |
+|---|---|
+| **Coação física irresistível** (vis absoluta) | alguém segura a mão da pessoa e a obriga a apertar o gatilho |
+| **Movimentos reflexos** | espasmo involuntário após um choque elétrico |
+| **Estados de inconsciência** | sonambulismo, hipnose |
+| **Caso fortuito e força maior** | eventos imprevisíveis ou inevitáveis que fogem ao controle humano |
+
+:::pegadinha Coação física x coação moral
+A **coação física** irresistível elimina a **conduta** do coagido: o fato é **atípico** para ele. A **coação moral** irresistível (ameaça grave: "atire ou mato sua família") **não** elimina a conduta, porque o coagido escolhe agir; ela exclui a **culpabilidade** por inexigibilidade de conduta diversa (art. 22). Nos dois casos, quem responde é o **coator**.
+:::
+
+# Resultado
+
+| Espécie | Conceito | Exemplo |
+|---|---|---|
+| **Naturalístico** | modificação no **mundo exterior** provocada pela conduta | a morte, no homicídio; a diminuição do patrimônio, no furto |
+| **Jurídico** (normativo) | **lesão ou perigo de lesão** ao bem jurídico | existe em todos os crimes |
+
+Todo crime tem resultado **jurídico**, mas nem todo crime tem resultado **naturalístico**. Os crimes de **mera conduta** não o têm; os **formais** o descrevem, mas não o exigem; os **materiais** o exigem para a consumação.
+
+# Relação de causalidade
+
+:::doc Código Penal, art. 13, caput
+Art. 13 - O resultado, de que depende a existência do crime, somente é imputável a quem lhe deu causa. Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido.
+:::
+
+O CP adotou a teoria da **equivalência dos antecedentes causais** (conditio sine qua non). Para saber se algo é causa, usa-se o **processo de eliminação hipotética**: retira-se mentalmente a conduta; se o resultado desaparece, ela é causa.
+
+:::atencao
+Por essa teoria, até o fabricante da arma seria "causa" do homicídio. O que limita o regresso infinito é a exigência de **dolo ou culpa**: só responde quem agiu com dolo ou culpa em relação ao resultado. A causalidade é **física**; a responsabilidade exige o elemento **subjetivo**.
+:::
+
+## Concausas
+
+As **concausas** são causas que concorrem com a conduta do agente para produzir o resultado.
+
+| Concausa | Exemplo | Consequência |
+|---|---|---|
+| **Absolutamente independente** (preexistente, concomitante ou superveniente) | A envenena B, mas, antes de o veneno agir, B morre de um infarto sem relação com o veneno | o agente responde só pela **tentativa** |
+| **Relativamente independente preexistente** | A fere levemente B, que é **hemofílico** e morre pela hemorragia | o agente responde pelo **resultado** (se a condição era conhecida ou previsível, conforme a doutrina) |
+| **Relativamente independente concomitante** | A atira em B, que, assustado, sofre um infarto e morre | responde pelo **resultado** |
+| **Relativamente independente superveniente que, por si só, produz o resultado** | B, ferido, é levado ao hospital e morre num **acidente da ambulância** ou num **incêndio** no hospital | responde só pelos **atos anteriores** (tentativa ou lesão) |
+| **Relativamente independente superveniente que não produz o resultado por si só** | B, ferido, morre de **infecção hospitalar** ou de complicações cirúrgicas | responde pelo **resultado** |
+
+:::doc Código Penal, art. 13, § 1º
+§ 1º - A superveniência de causa relativamente independente exclui a imputação quando, por si só, produziu o resultado; os fatos anteriores, entretanto, imputam-se a quem os praticou.
+:::
+
+:::cp me
+A atira em B com intenção de matar. Socorrido, B é levado ao hospital, mas morre em razão de um incêndio que atingiu a enfermaria. A responde por
+a) tentativa de homicídio.
+b) lesão corporal seguida de morte.
+c) homicídio culposo.
+d) nenhum crime.
+e) homicídio consumado.
+= A | O incêndio é causa superveniente relativamente independente que, por si só, produziu o resultado (art. 13, § 1º).
+:::
+
+# Omissão penalmente relevante
+
+| | Omissivo **próprio** | Omissivo **impróprio** (comissivo por omissão) |
+|---|---|---|
+| Onde está a omissão | descrita no **próprio tipo** | não está no tipo: o agente responde por um crime de resultado |
+| Quem pode praticar | qualquer pessoa | só o **garantidor** |
+| Exemplo | **omissão de socorro** (art. 135) | mãe que deixa de alimentar o filho, que morre: **homicídio** |
+| Tentativa | não admite | admite |
+
+:::doc Código Penal, art. 13, § 2º
+§ 2º - A omissão é penalmente relevante quando o omitente devia e podia agir para evitar o resultado. O dever de agir incumbe a quem:
+a) tenha por lei obrigação de cuidado, proteção ou vigilância;
+b) de outra forma, assumiu a responsabilidade de impedir o resultado;
+c) com seu comportamento anterior, criou o risco da ocorrência do resultado.
+:::
+
+| Fonte do dever | Exemplos |
+|---|---|
+| **Dever legal** (alínea a) | pais em relação aos filhos menores; **policiais**, que têm o dever legal de proteger as pessoas e impedir crimes; bombeiros |
+| **Assunção** (alínea b) | babá, salva-vidas contratado, guia de montanha, enfermeiro particular |
+| **Ingerência** (alínea c) | quem empurra alguém que não sabe nadar na piscina, por brincadeira, e não o socorre |
+
+:::exemplo Na prática
+Um policial militar de serviço presencia um homem espancando outro na rua. Ele tem condições de intervir, mas prefere não se envolver, e a vítima morre. Como o policial tinha o **dever legal** de agir e **podia** agir, sua omissão é penalmente relevante: ele pode responder pelo **homicídio**, doloso ou culposo, conforme o seu elemento subjetivo. A lei exige as duas coisas: **dever** e **possibilidade** real de agir. Ninguém é obrigado a uma ação heroica impossível.
+:::
+
+:::cp me
+Sobre a omissão penalmente relevante, é correto afirmar que
+a) qualquer pessoa que presencia um crime responde pelo resultado se não o impedir.
+b) o dever de agir incumbe a quem tenha por lei obrigação de cuidado, proteção ou vigilância, a quem assumiu a responsabilidade de impedir o resultado e a quem criou o risco com seu comportamento anterior.
+c) o garantidor responde pelo resultado mesmo que não pudesse agir.
+d) a omissão de socorro é crime omissivo impróprio.
+e) os crimes omissivos impróprios não admitem tentativa.
+= B | Art. 13, § 2º. A lei exige que o omitente devesse e pudesse agir.
+:::
+
+# Imputação objetiva
+
+A **teoria da imputação objetiva**, desenvolvida principalmente por **Claus Roxin**, acrescenta à causalidade física um filtro **normativo**. Não basta que a conduta tenha causado o resultado: é preciso que o resultado possa ser **atribuído** ao agente como obra sua.
+
+| Requisito | Pergunta |
+|---|---|
+| **Criação de um risco proibido** | a conduta criou ou aumentou um risco **não permitido** pelo direito? |
+| **Realização do risco no resultado** | o resultado é a concretização **daquele** risco? |
+| **Resultado no alcance do tipo** | o resultado está dentro do que a norma quer evitar? |
+
+| Situação em que **não** há imputação | Exemplo |
+|---|---|
+| **Risco permitido** | o motorista que dirige respeitando as regras e atropela alguém que se joga na frente do carro |
+| **Diminuição do risco** | quem empurra a vítima para tirá-la da trajetória de um carro e lhe causa lesões leves |
+| **Princípio da confiança** | quem age corretamente pode confiar que os outros também agirão (o cirurgião confia na esterilização feita pela equipe) |
+| **Autocolocação da vítima em perigo** | a pessoa que, consciente do risco, decide participar de um racha como passageira |
+
+:::atencao
+A imputação objetiva **não** está expressamente no CP, mas é aceita pela doutrina e citada em decisões do STJ. Ela atua como limite à equivalência dos antecedentes **antes** mesmo da análise do dolo e da culpa.
+:::
+
+# Resumo em pontos-chave
+
+- Conduta: comportamento humano voluntário e consciente, por ação ou omissão. CP finalista: dolo e culpa no tipo.
+- Ausência de conduta: coação física irresistível, reflexos, inconsciência, caso fortuito. Coação moral exclui a culpabilidade.
+- Resultado naturalístico (nem todo crime) e jurídico (todo crime).
+- Nexo: equivalência dos antecedentes e eliminação hipotética; limite pelo dolo e pela culpa.
+- Concausas absolutamente independentes: tentativa. Relativamente independentes preexistentes e concomitantes: resultado. Supervenientes que por si sós causam o resultado: só atos anteriores (incêndio, acidente da ambulância). Infecção hospitalar: responde pelo resultado.
+- Omissivo próprio (no tipo, como a omissão de socorro) x impróprio (garantidor responde pelo resultado).
+- Garantidor: dever legal (policial, pais), assunção (babá, salva-vidas) e ingerência. Exige dever e possibilidade de agir.
+- Imputação objetiva: risco proibido, realização do risco, alcance do tipo; afastada por risco permitido, diminuição do risco, confiança e autocolocação em perigo.
+
+# Bateria de questões
+
+:::cp me
+Segundo a teoria finalista, adotada pelo Código Penal, o dolo e a culpa integram
+a) a ilicitude.
+b) a punibilidade.
+c) apenas a pena.
+d) a culpabilidade.
+e) a conduta, e portanto o fato típico.
+= E | Por isso o erro de tipo exclui o dolo.
+:::
+
+:::cp me
+Exclui a própria conduta, tornando o fato atípico para o executor,
+a) a embriaguez voluntária.
+b) a legítima defesa.
+c) a coação moral irresistível.
+d) a coação física irresistível.
+e) a obediência hierárquica.
+= D | Sem vontade, não há conduta.
+:::
+
+:::cp me
+Considera-se causa, nos termos do art. 13 do CP,
+a) apenas a causa adequada, segundo a experiência comum.
+b) apenas a condição mais eficaz para o resultado.
+c) a ação ou omissão sem a qual o resultado não teria ocorrido.
+d) apenas a última condição antes do resultado.
+e) somente a conduta dolosa.
+= C | Teoria da equivalência dos antecedentes.
+:::
+
+:::cp me
+A envenena B. Antes de o veneno produzir efeito, C, sem qualquer ligação com A, mata B a tiros. A responde por
+a) homicídio consumado.
+b) tentativa de homicídio.
+c) participação no homicídio praticado por C.
+d) nenhum crime.
+e) lesão corporal.
+= B | A conduta de C é causa absolutamente independente.
+:::
+
+:::cp me
+A golpeia B com uma faca. B, socorrido, morre em decorrência de infecção hospitalar adquirida durante o tratamento. Segundo o entendimento predominante, A responde
+a) por tentativa.
+b) por homicídio culposo.
+c) por nenhum crime.
+d) apenas por lesão corporal.
+e) pelo resultado morte, pois a infecção não produziu o resultado por si só.
+= E | A infecção está na linha de desdobramento causal da conduta.
+:::
+
+:::cp me
+É exemplo de crime omissivo próprio
+a) o furto.
+b) a lesão corporal praticada por omissão do policial.
+c) o homicídio praticado pela mãe que deixa de alimentar o filho.
+d) a omissão de socorro.
+e) o homicídio praticado por salva-vidas que não socorre banhista.
+= D | A omissão está descrita no próprio tipo (art. 135).
+:::
+
+:::cp me
+A babá contratada que, por desatenção dolosa, deixa a criança sob seus cuidados se afogar na piscina responde pelo resultado porque
+a) assumiu a responsabilidade de impedir o resultado.
+b) tem dever legal de proteção.
+c) criou o risco com comportamento anterior.
+d) praticou crime de mão própria.
+e) é crime omissivo próprio.
+= A | Art. 13, § 2º, b.
+:::
+
+:::cp me
+Policial militar de folga, desarmado e sozinho, presencia um roubo praticado por quatro homens fortemente armados e não intervém. Considerando o art. 13, § 2º, do CP,
+a) o dever de agir do policial independe da possibilidade de agir.
+b) o policial responde pelo roubo, pois tinha dever legal de agir.
+c) a omissão não é penalmente relevante se o policial não podia agir para evitar o resultado.
+d) o policial responde por prevaricação, em qualquer caso.
+e) o policial responde por omissão de socorro.
+= C | A lei exige que o omitente devesse e pudesse agir.
+:::
+
+:::cp me
+Não há imputação objetiva do resultado quando a conduta
+a) é praticada por funcionário público.
+b) produz resultado naturalístico.
+c) cria um risco juridicamente proibido que se realiza no resultado.
+d) diminui o risco para o bem jurídico.
+e) é dolosa.
+= D | A diminuição do risco afasta a imputação.
+:::
+
+:::cp me
+O motorista que dirige dentro dos limites legais e atropela pedestre que atravessa de forma inesperada fora da faixa, em local proibido, pode invocar
+a) o princípio da confiança.
+b) a coação moral irresistível.
+c) a legítima defesa.
+d) a obediência hierárquica.
+e) o erro de proibição.
+= A | Quem age corretamente pode confiar que os demais respeitarão as regras.
+:::
