@@ -689,6 +689,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Políticas de promoção da igualdade racial e políticas afirmativas",
+   "f": "pmo-dh-3-e4.pdf",
+   "a": [
+    4
+   ]
   }
  ],
  "dpm-1": [
