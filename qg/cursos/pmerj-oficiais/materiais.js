@@ -31,6 +31,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "adm-10": [
+  {
+   "n": "Aula em PDF · Infrações e sanções administrativas",
+   "f": "pmo-adm-10-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "adm-2": [
   {
    "n": "Aula em PDF · Terceiro setor, reforma do Estado e terceirização",
