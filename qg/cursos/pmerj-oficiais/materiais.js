@@ -675,6 +675,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Crimes contra a pessoa e contra o patrimônio",
+   "f": "pmo-dpm-3-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "pen-1": [
