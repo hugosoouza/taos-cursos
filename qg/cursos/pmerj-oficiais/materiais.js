@@ -338,6 +338,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Constituição do RJ e pessoa com deficiência",
+   "f": "pmo-const-10-ex.pdf",
+   "a": [
+    3
+   ]
   }
  ],
  "const-2": [
