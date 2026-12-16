@@ -1093,6 +1093,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Meios de obtenção de prova e interceptação telefônica (Lei nº 9.296/1996)",
+   "f": "pmo-ppen-5-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
