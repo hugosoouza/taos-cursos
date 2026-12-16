@@ -1,0 +1,298 @@
+---
+id: pmo-const-4-e4
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Constitucional
+materia_curta: Direito Constitucional
+assunto: Direitos e garantias fundamentais
+etapa: 4
+total: 7
+titulo: Nacionalidade
+tempo: 90
+objetivos: Distinguir nacionalidade primária e secundária e os critérios de aquisição ; Identificar os brasileiros natos e naturalizados (art. 12) ; Conhecer os cargos privativos de brasileiro nato e as demais distinções constitucionais ; Aplicar as regras de perda e reaquisição após a EC nº 131/2023
+---
+# Introdução
+
+Durante décadas, o Estatuto dos Policiais Militares do RJ exigiu que o candidato fosse brasileiro nato. Hoje essa exigência não se sustenta: a Constituição proíbe a lei de distinguir brasileiros natos e naturalizados, salvo nos casos que ela mesma prevê, e o cargo de oficial da PM não está nessa lista. Saber quem é nato, quem é naturalizado e quais são as diferenças entre eles é o tema desta aula.
+
+Nacionalidade é o vínculo jurídico-político que liga uma pessoa a um Estado. É assunto de memorização, com muitas pegadinhas de detalhe, e passou por mudança importante em 2023, com a EC nº 131, que alterou as regras de perda da nacionalidade.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Nato: nascido no Brasil (salvo filho de pais estrangeiros **a serviço do seu país**); nascido no exterior de pai ou mãe brasileiro **a serviço do Brasil**; nascido no exterior de pai ou mãe brasileiro **registrado** em repartição competente ou que **venha a residir** no Brasil e **opte** após a maioridade.
+- Naturalização extraordinária: **15 anos** ininterruptos de residência e sem condenação penal. Originário de país de língua portuguesa: **1 ano** ininterrupto e idoneidade moral.
+- Cargos privativos de nato: **Presidente e Vice, Presidente da Câmara e do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro da Defesa**.
+- EC nº 131/2023: perda só por **cancelamento da naturalização** (fraude ou atentado contra a ordem constitucional) ou **pedido expresso**, ressalvada a apatridia.
+:::
+
+# Conceitos e critérios
+
+**Nacionalidade** é o vínculo jurídico-político entre a pessoa e o Estado. **Povo** é o conjunto de nacionais. **População** é o conjunto de pessoas que estão no território, nacionais ou estrangeiras. **Cidadania**, em sentido estrito, é a titularidade de direitos políticos.
+
+A nacionalidade pode ser:
+
+- **primária (originária)**: decorre do **nascimento**, por critério fixado unilateralmente pelo Estado. Gera o **brasileiro nato**;
+- **secundária (adquirida)**: decorre de **ato de vontade** posterior ao nascimento, normalmente a naturalização. Gera o **brasileiro naturalizado**.
+
+Os critérios de atribuição da nacionalidade primária são dois:
+
+- ***jus soli*** (critério territorial): nacional é quem nasce no território;
+- ***jus sanguinis*** (critério sanguíneo): nacional é quem descende de nacional.
+
+O Brasil adota como regra o *jus soli*, com hipóteses de *jus sanguinis* combinadas com outros requisitos.
+
+:::atencao
+**Polipátrida** é quem tem mais de uma nacionalidade. **Apátrida** (*heimatlos*) é quem não tem nenhuma. A EC nº 131/2023 reforçou a preocupação constitucional em evitar a apatridia.
+:::
+
+# Brasileiros natos (art. 12, I)
+
+:::doc Constituição Federal, art. 12, I
+Art. 12. São brasileiros:
+I - natos:
+a) os nascidos na República Federativa do Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país;
+b) os nascidos no estrangeiro, de pai brasileiro ou mãe brasileira, desde que qualquer deles esteja a serviço da República Federativa do Brasil;
+c) os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira, desde que sejam registrados em repartição brasileira competente ou venham a residir na República Federativa do Brasil e optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira;
+:::
+
+| Alínea | Critério | Requisitos |
+|---|---|---|
+| a | *jus soli* | nascer no Brasil; exceção: os **dois** pais estrangeiros, e pelo menos um deles **a serviço do seu país** |
+| b | *jus sanguinis* + **serviço do Brasil** | pai **ou** mãe brasileiro, a serviço da República (União, Estados, Municípios, autarquias, missões) |
+| c | *jus sanguinis* + **registro** | pai ou mãe brasileiro e **registro** em repartição brasileira competente (consulado) |
+| c | *jus sanguinis* + **residência e opção** | pai ou mãe brasileiro, **residir** no Brasil e **optar**, a qualquer tempo, **depois da maioridade** |
+
+:::exemplo Na prática
+Filho de casal de diplomatas franceses nascido no Rio, enquanto os pais trabalham no consulado, **não** é brasileiro nato. Filho de casal de turistas franceses nascido no Rio **é** brasileiro nato: os pais não estavam a serviço da França. Filho de cabo do Exército brasileiro em missão de paz no exterior, nascido lá, é brasileiro nato pela alínea b.
+:::
+
+:::pegadinha A opção
+A **opção** é ato **personalíssimo** e só pode ser feita **depois da maioridade**, perante a **Justiça Federal** (art. 109, X). Antes da maioridade, quem vem residir no Brasil é considerado brasileiro nato sob **condição suspensiva**. A expressão "em qualquer tempo" significa que não há prazo máximo para optar.
+:::
+
+:::cp me
+É brasileiro nato
+a) o estrangeiro residente no Brasil há mais de quinze anos que requeira a nacionalidade.
+b) o português com residência permanente no Brasil.
+c) o originário de país de língua portuguesa com um ano de residência.
+d) o nascido no Brasil, filho de pais estrangeiros que estejam a serviço de seu país.
+e) o nascido no estrangeiro, de mãe brasileira, registrado em repartição brasileira competente.
+= E | É a hipótese do registro, na alínea c do art. 12, I.
+:::
+
+# Brasileiros naturalizados (art. 12, II)
+
+:::doc Constituição Federal, art. 12, II
+II - naturalizados:
+a) os que, na forma da lei, adquiram a nacionalidade brasileira, exigidas aos originários de países de língua portuguesa apenas residência por um ano ininterrupto e idoneidade moral;
+b) os estrangeiros de qualquer nacionalidade, residentes na República Federativa do Brasil há mais de quinze anos ininterruptos e sem condenação penal, desde que requeiram a nacionalidade brasileira.
+:::
+
+| Espécie | Requisitos | Natureza |
+|---|---|---|
+| **Ordinária** | os da lei (Lei de Migração, nº 13.445/2017) | **discricionária**: o Estado pode negar |
+| **Ordinária** para originários de países de **língua portuguesa** | **1 ano** ininterrupto de residência e **idoneidade moral** | discricionária |
+| **Extraordinária** (quinzenária) | **mais de 15 anos** ininterruptos de residência, **sem condenação penal** e **requerimento** | **vinculada**: cumpridos os requisitos, há direito subjetivo |
+
+## Quase-nacionalidade dos portugueses
+
+:::doc Constituição Federal, art. 12, § 1º
+§ 1º Aos portugueses com residência permanente no País, se houver reciprocidade em favor de brasileiros, serão atribuídos os direitos inerentes ao brasileiro, salvo os casos previstos nesta Constituição.
+:::
+
+O português **não** se torna brasileiro: ele continua português, mas recebe os direitos de **brasileiro naturalizado**, desde que haja **reciprocidade** e **residência permanente**.
+
+:::cp me
+A naturalização extraordinária, prevista no art. 12, II, b, da Constituição, exige
+a) apenas o casamento com brasileiro.
+b) decisão discricionária do Presidente da República.
+c) residência por um ano ininterrupto e idoneidade moral.
+d) residência há mais de quinze anos ininterruptos, ausência de condenação penal e requerimento.
+e) residência há mais de dez anos e domínio da língua portuguesa.
+= D | Preenchidos os requisitos, a naturalização extraordinária é direito do estrangeiro.
+:::
+
+# Distinções entre natos e naturalizados
+
+:::doc Constituição Federal, art. 12, § 2º
+§ 2º A lei não poderá estabelecer distinção entre brasileiros natos e naturalizados, salvo nos casos previstos nesta Constituição.
+:::
+
+Só a **Constituição** pode diferenciar. As hipóteses são quatro:
+
+**1. Cargos privativos de brasileiro nato (art. 12, § 3º)**:
+
+- Presidente e Vice-Presidente da República;
+- Presidente da Câmara dos Deputados;
+- Presidente do Senado Federal;
+- Ministro do Supremo Tribunal Federal;
+- carreira diplomática;
+- oficial das Forças Armadas;
+- Ministro de Estado da Defesa.
+
+**2. Conselho da República**: entre os seus membros, há **seis cidadãos brasileiros natos** (art. 89, VII).
+
+**3. Propriedade de empresa jornalística e de radiodifusão**: privativa de brasileiro **nato** ou **naturalizado há mais de dez anos** (art. 222).
+
+**4. Extradição**: o **nato nunca** será extraditado; o **naturalizado** pode ser, em caso de **crime comum praticado antes da naturalização** ou de **comprovado envolvimento em tráfico ilícito de entorpecentes**, na forma da lei (art. 5º, LI).
+
+:::macete Para lembrar os cargos
+Os cargos da linha sucessória do Presidente (Vice, Presidente da Câmara, Presidente do Senado e Ministros do STF, de onde sai o Presidente do STF), mais os ligados à **defesa e às relações exteriores** (diplomatas, oficiais das Forças Armadas e Ministro da Defesa). Deputado, senador, governador, ministro do STJ e **oficial da Polícia Militar** podem ser naturalizados.
+:::
+
+:::atencao
+Oficial das **Forças Armadas** é cargo privativo de nato. Oficial da **Polícia Militar** não é. Por isso, a exigência de "brasileiro nato" do art. 10 do Estatuto da PMERJ (Lei nº 443/1981) é incompatível com a Constituição de 1988, que não admite que a lei crie distinções não previstas por ela.
+:::
+
+:::cp me
+É cargo privativo de brasileiro nato
+a) Ministro do Superior Tribunal de Justiça.
+b) Oficial da Polícia Militar.
+c) Ministro de Estado da Defesa.
+d) Senador da República.
+e) Governador de Estado.
+= C | Os demais podem ser ocupados por naturalizados.
+:::
+
+# Perda e reaquisição (EC nº 131/2023)
+
+:::doc Constituição Federal, art. 12, §§ 4º e 5º (redação da EC nº 131/2023)
+§ 4º Será declarada a perda da nacionalidade do brasileiro que:
+I - tiver cancelada sua naturalização, por sentença judicial, em virtude de fraude relacionada ao processo de naturalização ou de atentado contra a ordem constitucional e o Estado Democrático;
+II - fizer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente, ressalvadas situações que acarretem apatridia.
+§ 5º A renúncia da nacionalidade, nos termos do inciso II do § 4º deste artigo, não impede o interessado de readquirir sua nacionalidade brasileira originária, nos termos da lei.
+:::
+
+Antes da EC nº 131/2023, o brasileiro que adquirisse **outra nacionalidade** voluntariamente perdia, em regra, a brasileira. Hoje, isso **não acontece mais**: a aquisição de outra nacionalidade não gera perda automática.
+
+| Hipótese | Quem | Como |
+|---|---|---|
+| Cancelamento da naturalização | só o **naturalizado** | **sentença judicial**, por **fraude** no processo de naturalização ou **atentado contra a ordem constitucional e o Estado Democrático** |
+| Pedido expresso | nato ou naturalizado | requerimento perante autoridade brasileira, **desde que não gere apatridia** |
+
+Quem renunciou pode **readquirir** a nacionalidade **originária**, nos termos da lei (§ 5º).
+
+:::pegadinha Antes e depois de 2023
+Alternativa que diga que o brasileiro que adquire outra nacionalidade perde a brasileira, salvo reconhecimento de nacionalidade originária pela lei estrangeira, reproduz a **redação antiga**. Hoje, a perda depende de **sentença** que cancele a naturalização ou de **pedido expresso**.
+:::
+
+# Língua e símbolos (art. 13)
+
+A **língua portuguesa** é o idioma oficial do Brasil. São **símbolos** da República a **bandeira**, o **hino**, as **armas** e o **selo** nacionais. Estados, Distrito Federal e Municípios **podem ter símbolos próprios**.
+
+# Resumo em pontos-chave
+
+- Nacionalidade primária (nascimento, nato) x secundária (vontade, naturalizado). Jus soli (regra) e jus sanguinis.
+- Natos: nascidos no Brasil (salvo pais estrangeiros a serviço do seu país); no exterior de pai ou mãe a serviço do Brasil; no exterior com registro em repartição competente; no exterior, residência no Brasil e opção após a maioridade (Justiça Federal).
+- Naturalizados: na forma da lei (discricionária); língua portuguesa: 1 ano e idoneidade; extraordinária: 15 anos, sem condenação, requerimento (vinculada).
+- Português: residência permanente e reciprocidade = direitos de brasileiro.
+- Lei não distingue; só a Constituição: cargos privativos (Presidente, Vice, Presidentes da Câmara e do Senado, Ministro do STF, diplomata, oficial das Forças Armadas, Ministro da Defesa), Conselho da República, empresa jornalística (naturalizado há mais de 10 anos), extradição.
+- Oficial da PM pode ser naturalizado; exigência de nato na Lei nº 443/1981 é incompatível com a CF.
+- EC nº 131/2023: perda por cancelamento judicial da naturalização (fraude ou atentado à ordem constitucional) ou pedido expresso sem apatridia; reaquisição possível.
+- Art. 13: português oficial; bandeira, hino, armas e selo.
+
+# Bateria de questões
+
+:::cp me
+O filho de casal de turistas argentinos, nascido no Rio de Janeiro, é
+a) brasileiro nato.
+b) brasileiro naturalizado.
+c) apátrida até a maioridade.
+d) brasileiro nato apenas se optar pela nacionalidade.
+e) argentino, apenas.
+= A | Os pais não estão a serviço do seu país, e se aplica o jus soli.
+:::
+
+:::cp me
+O nascido no exterior, filho de mãe brasileira que não estava a serviço do Brasil, não registrado em repartição brasileira, que vem residir no Brasil, será brasileiro nato se
+a) requerer a naturalização após 15 anos.
+b) optar, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira.
+c) optar antes de completar 18 anos.
+d) prestar serviço militar.
+e) obtiver decreto do Presidente da República.
+= B | É a hipótese de residência e opção do art. 12, I, c.
+:::
+
+:::cp me
+A opção pela nacionalidade brasileira deve ser feita perante
+a) o Ministério da Justiça.
+b) o cartório de registro civil.
+c) a Justiça Estadual.
+d) a Justiça Federal.
+e) o Ministério das Relações Exteriores.
+= D | A competência é dos juízes federais (art. 109, X).
+:::
+
+:::cp me
+Aos originários de países de língua portuguesa, para a naturalização, a Constituição exige apenas
+a) residência por quatro anos e proficiência na língua.
+b) reciprocidade de tratamento.
+c) casamento com brasileiro.
+d) residência por quinze anos e ausência de condenação.
+e) residência por um ano ininterrupto e idoneidade moral.
+= E | É o art. 12, II, a.
+:::
+
+:::cp me
+Segundo a Constituição, a lei
+a) não poderá estabelecer distinção entre brasileiros natos e naturalizados, salvo nos casos previstos na Constituição.
+b) pode reservar a natos os cargos de oficial das polícias militares.
+c) pode exigir nacionalidade originária para qualquer concurso.
+d) pode distinguir natos e naturalizados apenas para cargos eletivos.
+e) pode estabelecer livremente distinções entre brasileiros natos e naturalizados.
+= A | É o art. 12, § 2º.
+:::
+
+:::cp me
+São privativos de brasileiro nato os cargos de
+a) Ministro das Relações Exteriores e Advogado-Geral da União.
+b) Deputado Federal e Senador.
+c) Presidente da Câmara dos Deputados e Ministro do Supremo Tribunal Federal.
+d) Ministro do STJ e Procurador-Geral da República.
+e) Governador e Prefeito.
+= C | Ambos estão no art. 12, § 3º.
+:::
+
+:::cp me
+O brasileiro naturalizado pode ser extraditado
+a) em qualquer caso.
+b) em caso de crime comum praticado antes da naturalização ou de comprovado envolvimento em tráfico ilícito de entorpecentes, na forma da lei.
+c) apenas por crime político.
+d) nunca.
+e) apenas se renunciar à nacionalidade.
+= B | É o art. 5º, LI. O nato nunca é extraditado.
+:::
+
+:::cp me
+Após a EC nº 131/2023, o brasileiro nato que adquire voluntariamente a nacionalidade de outro país
+a) perde a nacionalidade por sentença judicial.
+b) perde automaticamente a nacionalidade brasileira.
+c) não perde a nacionalidade brasileira por esse fato, salvo se fizer pedido expresso de perda.
+d) torna-se brasileiro naturalizado.
+e) perde a nacionalidade apenas se residir no exterior.
+= C | A perda passou a depender de cancelamento judicial da naturalização ou de pedido expresso.
+:::
+
+:::cp me
+A propriedade de empresa jornalística e de radiodifusão sonora e de sons e imagens é privativa de brasileiros
+a) natos ou naturalizados há mais de dez anos.
+b) natos ou naturalizados há mais de cinco anos.
+c) naturalizados há mais de quinze anos.
+d) natos ou portugueses equiparados.
+e) natos.
+= A | É o art. 222.
+:::
+
+:::cp me
+São símbolos da República Federativa do Brasil
+a) a bandeira, o hino e o brasão dos Estados.
+b) a bandeira e a moeda nacional.
+c) o hino e a língua portuguesa.
+d) a bandeira, a Constituição e o selo.
+e) a bandeira, o hino, as armas e o selo nacionais.
+= E | É o art. 13, § 1º. Estados e Municípios podem ter símbolos próprios.
+:::

@@ -398,6 +398,20 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Direitos sociais e dos trabalhadores",
+   "f": "pmo-const-4-e3.pdf",
+   "a": [
+    3
+   ]
+  },
+  {
+   "n": "Aula em PDF · Nacionalidade",
+   "f": "pmo-const-4-e4.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
