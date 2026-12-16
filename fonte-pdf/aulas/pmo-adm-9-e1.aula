@@ -1,0 +1,267 @@
+---
+id: pmo-adm-9-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Responsabilidade do Estado e controle
+etapa: 1
+total: 4
+titulo: Responsabilidade civil do Estado
+tempo: 90
+objetivos: Conhecer a evolução das teorias sobre a responsabilidade do Estado ; Aplicar o art. 37, § 6º, da Constituição: sujeitos, requisitos, excludentes e ação regressiva ; Distinguir responsabilidade por ação e por omissão ; Dominar as teses do STF mais cobradas, especialmente as ligadas à atividade policial
+---
+# Introdução
+
+Durante uma operação, um disparo atinge uma pessoa que passava pela rua. Uma viatura em perseguição colide com um carro estacionado. Um preso é morto dentro de uma unidade prisional. Em todos esses casos surge a pergunta: **o Estado deve indenizar?** E o policial, responde?
+
+A resposta está no **art. 37, § 6º, da Constituição**, e em um conjunto de teses do STF que a banca adora cobrar. Para o futuro oficial, este tema tem peso dobrado: além de cair na prova objetiva e na discursiva, ele vai fazer parte da rotina de quem comanda tropa.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Regra: responsabilidade **objetiva**, teoria do **risco administrativo** (admite excludentes).
+- Alcança pessoas jurídicas de **direito público** e de **direito privado prestadoras de serviço público**, inclusive perante **não usuários** (Tema 130).
+- A vítima processa o **Estado**, não o agente (Tema 940, dupla garantia). O Estado tem **regresso** se houver **dolo ou culpa**.
+- Excludentes: culpa exclusiva da vítima, caso fortuito ou força maior, fato exclusivo de terceiro. Culpa concorrente **reduz**.
+- Operações policiais: o Estado responde por morte ou ferimento; **perícia inconclusiva não afasta** a responsabilidade (Tema 1.237).
+:::
+
+# Evolução das teorias
+
+| Fase | Ideia central |
+|---|---|
+| **Irresponsabilidade** | "o rei não erra"; o Estado não indeniza |
+| **Civilista** (culpa civil) | o Estado responde como um particular, se provada a culpa do agente; distinção entre atos de império e de gestão |
+| **Culpa administrativa** (culpa do serviço, *faute du service*) | basta provar que o **serviço** não funcionou, funcionou mal ou atrasou; a culpa é anônima, do serviço |
+| **Risco administrativo** | responsabilidade **objetiva**: basta conduta, dano e nexo; o Estado pode provar **excludentes** |
+| **Risco integral** | objetiva **sem excludentes**; aplica-se só em hipóteses excepcionais |
+
+O Brasil adota, como regra, o **risco administrativo**. O **risco integral** é reservado a situações como **dano nuclear** (art. 21, XXIII, *d*), **dano ambiental** (segundo o STJ) e danos causados por **atentados terroristas** contra aeronaves brasileiras (Lei nº 10.744/2003).
+
+# O art. 37, § 6º
+
+:::doc Constituição Federal, art. 37, § 6º
+§ 6º As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.
+:::
+
+Leia o dispositivo por partes:
+
+- **Quem responde**: pessoas jurídicas de direito público (União, Estados, Municípios, autarquias, fundações públicas) e de **direito privado prestadoras de serviço público** (concessionárias, permissionárias, estatais que prestam serviço). As estatais que **exploram atividade econômica** ficam fora do § 6º e respondem pelas regras do direito privado.
+- **Por quem**: por seus **agentes**, em sentido amplo (servidores, empregados, militares, contratados, particulares em colaboração).
+- **"Nessa qualidade"**: o agente deve estar agindo na condição de agente público, ou ao menos se valendo dela. O STF reconhece a responsabilidade do Estado quando o policial, **mesmo de folga**, causa dano usando a **arma da corporação**.
+- **A terceiros**: usuários ou não do serviço. O STF fixou que a concessionária de transporte responde objetivamente também perante **não usuários**, como o pedestre atropelado pelo ônibus (Tema 130).
+- **Regresso**: contra o agente, só se houver **dolo ou culpa**. A responsabilidade do agente é **subjetiva**.
+
+## Requisitos
+
+Para a responsabilidade objetiva bastam três elementos: **conduta** de agente público, **dano** (material ou moral, certo e juridicamente relevante) e **nexo causal** entre um e outro. Não é preciso provar culpa, e a conduta pode até ser **lícita**: se ela impõe a alguém um sacrifício **anormal e específico**, o Estado também indeniza (por exemplo, obra pública regular que inviabiliza o comércio de uma rua por anos).
+
+## Excludentes e atenuante
+
+O risco administrativo admite que o Estado prove a **quebra do nexo causal**:
+
+- **culpa exclusiva da vítima**;
+- **caso fortuito ou força maior** (evento imprevisível e inevitável);
+- **fato exclusivo de terceiro**.
+
+A **culpa concorrente** da vítima não exclui, mas **reduz** a indenização na proporção da participação de cada um.
+
+:::cp me
+Um ônibus de empresa concessionária de transporte público municipal atropelou um ciclista que não era passageiro. Segundo o entendimento do STF, a concessionária
+a) responde de forma integral, sem possibilidade de excludentes.
+b) responde subjetivamente, pois o ciclista não era usuário do serviço.
+c) responde objetivamente, porque a responsabilidade das prestadoras de serviço público alcança usuários e não usuários.
+d) não responde, cabendo a ação apenas contra o motorista.
+e) responde apenas se provada a culpa grave do motorista.
+= C | No Tema 130, o STF afirmou que a responsabilidade objetiva das prestadoras de serviço público alcança também terceiros não usuários. Continua cabível alegar excludentes, como culpa exclusiva da vítima.
+:::
+
+# Ação contra o Estado e regresso
+
+:::juris Tema 940 do STF (dupla garantia)
+A teor do disposto no art. 37, § 6º, da Constituição, a ação por danos causados por agente público deve ser ajuizada contra o Estado ou a pessoa jurídica de direito privado prestadora de serviço público, sendo **parte ilegítima** para a ação o autor do ato, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.
+:::
+
+A tese protege a **vítima** (que tem um devedor solvente e não precisa provar culpa) e o **agente** (que só responde perante o Estado). Ao condenado, o ente pode cobrar o valor em **ação regressiva**, provando dolo ou culpa do agente. A **denunciação da lide** ao agente, na ação da vítima, não é obrigatória, e a jurisprudência tende a rejeitá-la quando traria fundamento novo (a culpa) para a discussão.
+
+Prazos:
+
+- A vítima tem **5 anos** para cobrar o Estado (Decreto nº 20.910/1932, aplicado pelo STJ).
+- A ação de regresso por ilícito civil comum é **prescritível** (Tema 666). Já a ressarcitória por ato **doloso de improbidade** é **imprescritível** (Tema 897), conforme o art. 37, § 5º.
+
+# Omissão do Estado
+
+Quando o dano decorre de uma **omissão**, a discussão é mais delicada. A posição tradicional (e ainda frequente em provas) é a de que a omissão gera responsabilidade **subjetiva**, pela teoria da **culpa do serviço**: é preciso provar que o Estado tinha o **dever** de agir e falhou.
+
+O STF tem dado relevo à distinção entre:
+
+- **omissão genérica**: o Estado não tem como estar em todos os lugares; não há dever específico de evitar aquele dano (exige-se prova da falha do serviço);
+- **omissão específica**: o Estado tinha o **dever específico** de agir naquele caso e não agiu; aí a responsabilidade é **objetiva**.
+
+O exemplo mais importante é o de **pessoas sob custódia**. O Estado tem dever específico de proteger a integridade física e moral do preso (art. 5º, XLIX).
+
+:::juris Teses do STF sobre custódia e omissão
+**Tema 592**: em caso de inobservância do seu dever específico de proteção previsto no art. 5º, XLIX, da Constituição, o Estado é responsável pela **morte de detento**.
+**Tema 365**: o Estado deve indenizar, inclusive por danos morais, os presos submetidos a condições **degradantes** de encarceramento (superlotação, falta de condições mínimas).
+**Tema 362**: não há responsabilidade objetiva por crime praticado por **preso foragido** quando não demonstrado o **nexo causal direto** entre a fuga e o crime.
+**Tema 366**: no comércio de fogos de artifício, a responsabilidade por omissão exige violação de **dever específico** de agir (licença concedida sem as cautelas legais ou irregularidade conhecida pelo Poder Público).
+:::
+
+:::exemplo Na prática
+Um homem foge de uma unidade prisional e, dois anos depois, comete um roubo em outra cidade. Pelo Tema 362, o Estado **não** responde automaticamente: falta nexo causal direto entre a fuga e o crime. Agora, se o preso foge e, no mesmo dia, rouba o carro de um vizinho da unidade para escapar, o nexo é direto e a responsabilidade é reconhecida.
+:::
+
+# Atividade policial
+
+:::juris Tema 1.237 do STF (operações de segurança pública)
+O Estado é responsável, na esfera cível, por **morte ou ferimento** decorrente de operações de segurança pública, nos termos da teoria do **risco administrativo**. É ônus do ente federativo demonstrar eventuais excludentes de responsabilidade. A **perícia inconclusiva** sobre a origem do disparo fatal durante operações policiais e militares **não é suficiente, por si só, para afastar** a responsabilidade civil do Estado, por constituir elemento indiciário.
+:::
+
+Essa tese é central para a carreira. Durante uma operação em comunidade, se um morador é atingido por **bala perdida** e a perícia não consegue dizer se o disparo partiu da polícia ou dos criminosos, o Estado **continua respondendo**: cabe a ele provar uma excludente, e a dúvida da perícia não basta.
+
+:::juris Tema 1.055 do STF (imprensa em manifestações)
+É objetiva a responsabilidade do Estado em relação a **profissional da imprensa ferido por agentes policiais** durante cobertura jornalística em manifestações com tumulto. Cabe a excludente de **culpa exclusiva da vítima** se o profissional descumprir **ostensiva e clara advertência** sobre acesso a áreas delimitadas de grave risco.
+:::
+
+:::pegadinha Policial de folga
+Não é qualquer ato do policial de folga que gera responsabilidade do Estado. A jurisprudência reconhece o dever de indenizar quando o agente atua **em razão da função** ou se vale dos **meios** que ela lhe dá, como a arma da corporação. Uma briga de trânsito em que o policial, de folga, agride alguém com as próprias mãos, sem invocar a função, tende a ser tratada como ato pessoal, e a vítima deve processá-lo diretamente.
+:::
+
+:::cp me
+Durante operação policial em comunidade, um morador foi atingido por disparo de arma de fogo e morreu. A perícia não conseguiu determinar se o projétil partiu de arma de policiais ou de criminosos. Segundo o STF, nesse caso,
+a) a família deve processar os policiais que participaram da operação.
+b) a responsabilidade é subjetiva, exigindo prova de culpa dos policiais.
+c) aplica-se o risco integral, sem qualquer excludente.
+d) o Estado não responde, pois não há prova de que o disparo partiu de agente público.
+e) o Estado responde, pois a perícia inconclusiva não basta, por si só, para afastar a responsabilidade, cabendo ao ente provar eventuais excludentes.
+= E | É a tese do Tema 1.237. A teoria aplicada é a do risco administrativo, que admite excludentes, mas o ônus de prová-las é do Estado.
+:::
+
+# Atos legislativos e judiciais
+
+Em regra, o Estado **não** responde por atos **legislativos** (leis são gerais e abstratas) nem por atos **jurisdicionais** (há recursos para corrigir erros). As exceções:
+
+- **lei declarada inconstitucional** que tenha causado dano específico;
+- **lei de efeitos concretos**, que atinge pessoas determinadas como se fosse ato administrativo;
+- **erro judiciário** e **prisão além do tempo** fixado na sentença (art. 5º, LXXV, da Constituição);
+- dolo ou fraude do juiz (com responsabilidade pessoal do magistrado, nos termos da lei).
+
+:::doc Constituição Federal, art. 5º, LXXV
+LXXV - o Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença;
+:::
+
+O STF também fixou que o Estado responde **objetivamente** pelos atos de **tabeliães e registradores** que causem dano a terceiros, com **regresso obrigatório** contra eles em caso de dolo ou culpa (Tema 777).
+
+# Resumo em pontos-chave
+
+- Regra: **risco administrativo** (objetiva, com excludentes). Risco integral só em casos excepcionais (nuclear, ambiental, terrorismo contra aeronaves).
+- Art. 37, § 6º: direito público e direito privado **prestador de serviço público**; estatais de atividade econômica ficam fora.
+- Alcança usuários e **não usuários** (Tema 130).
+- Requisitos: conduta, dano e nexo; ato lícito também gera dever se o sacrifício for anormal e específico.
+- Excludentes: culpa exclusiva da vítima, caso fortuito ou força maior, fato de terceiro. Culpa concorrente reduz.
+- Ação contra o Estado; agente é parte ilegítima (Tema 940). Regresso exige dolo ou culpa.
+- Prazo da vítima: **5 anos**. Regresso por ilícito civil é prescritível (Tema 666); por improbidade dolosa, imprescritível (Tema 897).
+- Omissão: genérica (culpa do serviço) x específica (objetiva). Morte de detento: Estado responde (Tema 592).
+- Operações policiais: Estado responde; perícia inconclusiva não afasta (Tema 1.237).
+- Erro judiciário e prisão além do tempo: indenização (art. 5º, LXXV).
+
+# Bateria de questões
+
+:::cp me
+A teoria adotada como regra pela Constituição de 1988 para a responsabilidade civil do Estado por atos comissivos de seus agentes é a do
+a) risco administrativo.
+b) culpa civil.
+c) irresponsabilidade.
+d) culpa presumida do agente.
+e) risco integral.
+= A | O art. 37, § 6º, consagra a responsabilidade objetiva pelo risco administrativo, que admite excludentes.
+:::
+:::cp me
+Não se submete à regra de responsabilidade objetiva do art. 37, § 6º, da Constituição
+a) a concessionária de serviço público de energia elétrica.
+b) a sociedade de economia mista que explora atividade econômica em regime de concorrência.
+c) o Município.
+d) a autarquia estadual.
+e) a fundação pública de direito público.
+= B | O § 6º alcança as pessoas de direito público e as de direito privado prestadoras de serviço público. Estatais que exploram atividade econômica respondem pelas regras do direito privado.
+:::
+:::cp me
+Uma vítima de dano causado por policial militar em serviço ajuizou ação de indenização diretamente contra o policial. Segundo o STF,
+a) a ação só é cabível se o policial agiu com dolo.
+b) a vítima deve primeiro esgotar a via administrativa.
+c) a ação é cabível, à escolha da vítima.
+d) o policial é parte ilegítima, devendo a ação ser proposta contra o Estado, assegurado o regresso nos casos de dolo ou culpa.
+e) a ação deve incluir obrigatoriamente o Estado e o policial em litisconsórcio.
+= D | É a tese da dupla garantia, fixada no Tema 940.
+:::
+:::cp me
+Considere as afirmações sobre as excludentes de responsabilidade do Estado.
+I. A culpa exclusiva da vítima afasta a responsabilidade estatal.
+II. A culpa concorrente da vítima afasta integralmente o dever de indenizar.
+III. O caso fortuito e a força maior podem romper o nexo causal.
+Está correto o que se afirma em
+a) II, apenas.
+b) I e III, apenas.
+c) II e III, apenas.
+d) I, II e III.
+e) I, apenas.
+= B | A culpa exclusiva da vítima e o caso fortuito ou força maior excluem a responsabilidade. A culpa concorrente apenas reduz a indenização.
+:::
+:::cp me
+Um preso foi assassinado por outros detentos dentro de unidade prisional estadual. Segundo o STF,
+a) o Estado responde, por inobservância do dever específico de proteção do preso previsto no art. 5º, XLIX, da Constituição.
+b) só os agentes penitenciários de plantão respondem.
+c) a família deve provar dolo dos agentes.
+d) a responsabilidade depende de condenação criminal dos autores.
+e) o Estado não responde, pois o dano foi causado por terceiros.
+= A | É a tese do Tema 592. O Estado tem dever específico de garantir a integridade física e moral do custodiado.
+:::
+:::cp me
+Um indivíduo fugiu de presídio e, três anos depois, praticou latrocínio em outro Estado. Segundo o STF, o Estado de origem
+a) responde com base no risco integral.
+b) responde solidariamente com o Estado onde ocorreu o crime.
+c) responde apenas se o fugitivo for condenado novamente.
+d) responde objetivamente, porque a fuga decorreu de falha estatal.
+e) não responde objetivamente, se não demonstrado o nexo causal direto entre a fuga e o crime.
+= E | No Tema 362, o STF exigiu nexo causal direto entre o momento da fuga e a conduta praticada.
+:::
+:::cp me
+Um repórter fotográfico foi atingido por bala de borracha disparada por policiais durante manifestação com confronto. Ele havia permanecido na área de cobertura indicada. Segundo o STF,
+a) a ação deve ser proposta contra os policiais.
+b) o repórter assumiu o risco e não tem direito a indenização.
+c) a responsabilidade do Estado é subjetiva.
+d) a responsabilidade do Estado é objetiva, admitida a excludente de culpa exclusiva da vítima apenas se ele descumprisse ostensiva e clara advertência sobre área de grave risco.
+e) o Estado nunca responde em manifestações com tumulto.
+= D | É a tese do Tema 1.055.
+:::
+:::cp me
+Em regra, o Estado não responde por atos jurisdicionais. Constitui exceção expressamente prevista na Constituição
+a) a sentença reformada em grau de recurso.
+b) a demora razoável na tramitação do processo.
+c) o erro judiciário e a prisão além do tempo fixado na sentença.
+d) a decisão que nega liminar.
+e) qualquer decisão que cause prejuízo financeiro à parte.
+= C | É o art. 5º, LXXV, da Constituição.
+:::
+:::cp me
+Condenado a indenizar a vítima de acidente com viatura, o Estado ajuizou ação regressiva contra o policial que dirigia. Para obter o ressarcimento, o Estado deverá
+a) provar que o policial agiu com dolo ou culpa.
+b) provar dolo, pois a culpa não basta.
+c) dispensar qualquer prova, pois a condenação do Estado já basta.
+d) aguardar a condenação criminal do policial.
+e) provar apenas o dano e o nexo causal.
+= A | A responsabilidade do agente perante o Estado é subjetiva: o regresso exige dolo ou culpa (art. 37, § 6º).
+:::
+:::cp me
+Segundo a jurisprudência, a responsabilidade do Estado por danos ambientais e nucleares é regida pela teoria do
+a) culpa civil.
+b) irresponsabilidade.
+c) risco administrativo, com todas as excludentes.
+d) risco integral, que não admite excludentes.
+e) culpa administrativa.
+= D | Danos nucleares (art. 21, XXIII, d, da Constituição) e, segundo o STJ, danos ambientais seguem o risco integral.
+:::

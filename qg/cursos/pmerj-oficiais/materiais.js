@@ -233,5 +233,14 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "adm-9": [
+  {
+   "n": "Aula em PDF · Responsabilidade civil do Estado",
+   "f": "pmo-adm-9-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
