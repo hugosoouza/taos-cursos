@@ -1160,6 +1160,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Liberdade provisória, fiança, prisão domiciliar e cautelares diversas",
+   "f": "pmo-ppen-7-e4.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
