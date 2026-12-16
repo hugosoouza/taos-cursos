@@ -530,6 +530,13 @@ window.TATICO_PDF = {
    "a": [
     4
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Organização dos Poderes",
+   "f": "pmo-const-7-ex.pdf",
+   "a": [
+    5
+   ]
   }
  ]
 };
