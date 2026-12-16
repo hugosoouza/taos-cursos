@@ -809,6 +809,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Estrutura de uma resposta de até 30 linhas",
+   "f": "pmo-disc-1-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "dpm-1": [
