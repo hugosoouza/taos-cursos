@@ -1,0 +1,263 @@
+---
+id: pmo-pen-1-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Fundamentos e aplicação da lei penal
+etapa: 2
+total: 5
+titulo: Lei penal: interpretação, integração, analogia e irretroatividade
+tempo: 90
+objetivos: Conhecer a estrutura e as espécies de normas penais, incluindo a norma penal em branco ; Distinguir interpretação extensiva, interpretação analógica e analogia ; Dominar a irretroatividade da lei mais grave e a retroatividade da lei benéfica ; Aplicar as regras da abolitio criminis e das leis excepcionais e temporárias
+---
+# Introdução
+
+Saber que a conduta é crime é só o começo. Para aplicar a lei penal, é preciso **interpretá-la**, preencher eventuais **lacunas** e decidir **qual lei** vale quando ela muda com o tempo. Essas operações seguem regras próprias no Direito Penal, todas ligadas ao princípio da legalidade.
+
+O tema aparece na rotina policial de forma muito concreta. A Lei de Drogas, por exemplo, não diz quais substâncias são drogas: quem diz é uma portaria da Anvisa. Se essa lista muda, muda também o que é crime. E quando uma lei nova torna mais branda a pena de um crime, ela alcança até quem já foi condenado.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Norma penal em branco heterogênea**: complemento em ato **infralegal** (ex.: Lei de Drogas + Portaria SVS/MS nº 344/1998).
+- **Interpretação analógica** é permitida até contra o réu (a própria lei manda); **analogia** só **a favor** do réu.
+- A lei penal **não retroagirá, salvo para beneficiar o réu** (art. 5º, XL, da CF).
+- **Abolitio criminis**: cessam a execução e os **efeitos penais**; os **efeitos civis** permanecem.
+- Lei **excepcional ou temporária**: **ultra-ativa**, aplica-se aos fatos praticados durante sua vigência.
+:::
+
+# A norma penal
+
+A norma penal incriminadora tem duas partes:
+
+| Parte | Conteúdo | Exemplo (art. 121 do CP) |
+|---|---|---|
+| **Preceito primário** | descreve a conduta proibida | "Matar alguém" |
+| **Preceito secundário** | estabelece a pena | "reclusão, de seis a vinte anos" |
+
+| Espécie | Função | Exemplo |
+|---|---|---|
+| **Incriminadora** | define crimes e comina penas | os tipos da Parte Especial |
+| **Permissiva justificante** | afasta a ilicitude | legítima defesa (art. 25) |
+| **Permissiva exculpante** | afasta a culpabilidade | embriaguez completa por caso fortuito (art. 28, § 1º) |
+| **Explicativa** | esclarece conceitos | conceito de funcionário público (art. 327) |
+
+## Norma penal em branco
+
+É a norma cujo **preceito primário** é incompleto e precisa de **complemento** de outra norma.
+
+| Espécie | Complemento | Exemplo |
+|---|---|---|
+| **Homogênea** (em sentido amplo) | outra **lei** | o crime de conhecimento prévio de impedimento (art. 237 do CP) é complementado pelo Código Civil |
+| **Heterogênea** (em sentido estrito) | ato **infralegal** (portaria, resolução) | o tráfico de **drogas** (Lei nº 11.343/2006), complementado pela **Portaria SVS/MS nº 344/1998**, que lista as substâncias |
+| **Inversa** (ou ao avesso) | o **preceito secundário** está em outra norma | a Lei do Genocídio (Lei nº 2.889/1956), que remete às penas de outros crimes |
+
+:::exemplo Na prática
+Uma guarnição apreende uma substância desconhecida durante uma abordagem. Só haverá crime da Lei de Drogas se a substância constar da lista da **Portaria SVS/MS nº 344/1998**. Por isso o laudo pericial é indispensável: é ele que identifica a substância e permite ligar a conduta ao complemento da norma penal em branco.
+:::
+
+:::cp me
+O crime de tráfico de drogas, cujo conceito de "droga" depende de lista elaborada pelo Poder Executivo, é exemplo de norma penal em branco
+a) homogênea.
+b) heterogênea.
+c) inversa.
+d) imprópria.
+e) incompleta no preceito secundário.
+= B | O complemento vem de ato infralegal, a Portaria SVS/MS nº 344/1998.
+:::
+
+# Interpretação da lei penal
+
+| Critério | Espécies |
+|---|---|
+| **Quanto ao sujeito** | **autêntica** (feita pelo próprio legislador, no texto da lei ou em lei posterior), **doutrinária** (pelos estudiosos) e **jurisprudencial** (pelos tribunais) |
+| **Quanto ao meio** | **gramatical** (literal), **teleológica** (busca a finalidade), **histórica** e **sistemática** (relaciona com o ordenamento) |
+| **Quanto ao resultado** | **declarativa** (o texto diz o que a lei quis), **restritiva** (o texto disse mais do que queria) e **extensiva** (o texto disse menos do que queria) |
+
+:::atencao
+A **exposição de motivos** do Código Penal é interpretação **doutrinária**, e não autêntica, porque não foi votada como parte da lei. Já o conceito de **funcionário público** do art. 327 é interpretação **autêntica contextual**, feita no próprio texto legal.
+:::
+
+## Interpretação analógica x analogia
+
+| | Interpretação analógica | Analogia |
+|---|---|---|
+| Natureza | **interpretação** | **integração** (preenche lacuna) |
+| Como ocorre | a lei traz exemplos seguidos de uma **fórmula genérica** e manda o juiz aplicá-la a casos semelhantes | não há lei para o caso; o juiz aplica a norma de caso **semelhante** |
+| Exemplo | homicídio qualificado por "veneno, fogo, explosivo, asfixia, tortura **ou outro meio insidioso ou cruel**" (art. 121, § 2º, III) | aplicar ao companheiro uma isenção que a lei prevê só para o cônjuge |
+| Contra o réu? | **sim**, porque é a própria lei que determina | **não**: só a analogia **in bonam partem** é admitida |
+
+:::pegadinha Três expressões parecidas
+**Interpretação extensiva** amplia o alcance de uma **palavra** da lei (ex.: entender que a bigamia do art. 235 alcança também quem se casa mais de duas vezes). **Interpretação analógica** usa a **fórmula genérica** prevista na própria lei. **Analogia** cria a solução onde **não há lei**. Só a analogia incriminadora é proibida.
+:::
+
+:::cp me
+Assinale a alternativa correta sobre analogia e interpretação analógica no Direito Penal.
+a) A interpretação analógica é forma de integração de lacunas.
+b) A analogia é admitida para criar crimes, desde que haja semelhança relevante.
+c) A interpretação analógica decorre de fórmula genérica prevista na própria lei e pode ser aplicada mesmo em prejuízo do réu.
+d) A analogia in bonam partem é vedada.
+e) Interpretação analógica e analogia são sinônimos.
+= C | A analogia é integração e só é admitida para beneficiar.
+:::
+
+# Irretroatividade e retroatividade benéfica
+
+:::doc Constituição Federal, art. 5º, XL
+XL - a lei penal não retroagirá, salvo para beneficiar o réu;
+:::
+
+| Situação | Nome | Efeito |
+|---|---|---|
+| Lei nova cria crime | **novatio legis incriminadora** | **não retroage** |
+| Lei nova piora a situação (aumenta pena, cria qualificadora) | **novatio legis in pejus** (lex gravior) | **não retroage** |
+| Lei nova melhora a situação (reduz pena, cria benefício) | **novatio legis in mellius** (lex mitior) | **retroage**, mesmo após o trânsito em julgado |
+| Lei nova deixa de considerar o fato crime | **abolitio criminis** | **retroage** e extingue a punibilidade |
+
+:::doc Código Penal, art. 2º
+Art. 2º - Ninguém pode ser punido por fato que lei posterior deixa de considerar crime, cessando em virtude dela a execução e os efeitos penais da sentença condenatória.
+Parágrafo único - A lei posterior, que de qualquer modo favorecer o agente, aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado.
+:::
+
+:::atencao
+A **abolitio criminis** apaga a **execução** e os **efeitos penais** (reincidência, maus antecedentes), mas **não** apaga os **efeitos civis**, como a obrigação de indenizar. E, depois do trânsito em julgado, quem aplica a lei mais benigna é o **juízo da execução** (Súmula 611 do STF).
+:::
+
+## Continuidade normativo-típica
+
+Nem toda revogação de um artigo é abolitio criminis. Se a conduta continua proibida, só que **em outro tipo penal**, ocorre a **continuidade normativo-típica**. Foi o que aconteceu com o antigo **atentado violento ao pudor** (art. 214), revogado pela Lei nº 12.015/2009: a conduta passou a integrar o crime de **estupro** (art. 213). Não houve descriminalização.
+
+## Combinação de leis
+
+Pode o juiz pegar a parte boa da lei antiga e a parte boa da lei nova? O STJ responde que **não**: é cabível a aplicação **retroativa** da lei nova, **desde que** o resultado de sua incidência, na íntegra, seja mais favorável ao réu do que o advindo da aplicação da lei anterior, **sendo vedada a combinação de leis** (**Súmula 501**, sobre a Lei de Drogas).
+
+## Leis excepcionais e temporárias
+
+:::doc Código Penal, art. 3º
+Art. 3º - A lei excepcional ou temporária, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se ao fato praticado durante sua vigência.
+:::
+
+| Espécie | Característica |
+|---|---|
+| **Temporária** | tem **prazo de vigência** fixado no próprio texto |
+| **Excepcional** | vigora enquanto durar uma **situação** excepcional (guerra, calamidade, epidemia) |
+
+As duas são **ultra-ativas**: continuam sendo aplicadas aos fatos cometidos durante sua vigência, mesmo depois de revogadas. Sem essa regra, ninguém seria punido, porque bastaria esperar o fim da situação excepcional.
+
+# Resumo em pontos-chave
+
+- Norma incriminadora: preceito primário (conduta) e secundário (pena). Espécies: incriminadora, permissiva justificante, permissiva exculpante e explicativa.
+- Norma penal em branco: homogênea (lei), heterogênea (ato infralegal, como a Portaria 344/1998 da Lei de Drogas) e inversa (pena em outra norma).
+- Interpretação: autêntica, doutrinária, jurisprudencial; gramatical, teleológica, histórica, sistemática; declarativa, restritiva, extensiva. Exposição de motivos é doutrinária.
+- Interpretação analógica: fórmula genérica da lei, pode prejudicar. Analogia: integração, só in bonam partem.
+- Irretroatividade da lei mais grave; retroatividade da lei benéfica, mesmo após o trânsito em julgado; juízo da execução aplica (Súmula 611).
+- Abolitio criminis: extingue a punibilidade, cessa a execução e os efeitos penais; efeitos civis ficam.
+- Continuidade normativo-típica não é abolitio (atentado violento ao pudor e estupro).
+- Combinação de leis vedada (Súmula 501).
+- Leis excepcionais e temporárias: ultra-ativas.
+
+# Bateria de questões
+
+:::cp me
+Na norma penal incriminadora, o preceito secundário corresponde
+a) ao bem jurídico protegido.
+b) ao sujeito passivo.
+c) ao elemento subjetivo.
+d) à descrição da conduta proibida.
+e) à pena cominada.
+= E | O preceito primário descreve a conduta.
+:::
+
+:::cp me
+A norma penal em branco cujo complemento está em outra lei é chamada de
+a) imprópria por remissão a ato administrativo.
+b) aberta.
+c) heterogênea.
+d) homogênea.
+e) inversa.
+= D | Na heterogênea, o complemento é ato infralegal.
+:::
+
+:::cp me
+A norma penal em que o preceito primário é completo, mas o preceito secundário remete a outra norma, é chamada de norma penal em branco
+a) inversa ou ao avesso.
+b) própria.
+c) incriminadora autônoma.
+d) homogênea.
+e) heterogênea.
+= A | É o caso da Lei do Genocídio.
+:::
+
+:::cp me
+A interpretação feita pelo próprio legislador, no texto da lei, denomina-se
+a) jurisprudencial.
+b) autêntica.
+c) analógica.
+d) histórica.
+e) doutrinária.
+= B | Exemplo: o conceito de funcionário público do art. 327 do CP.
+:::
+
+:::cp me
+No homicídio qualificado pelo emprego de "veneno, fogo, explosivo, asfixia, tortura ou outro meio insidioso ou cruel", a expressão final autoriza
+a) interpretação restritiva.
+b) aplicação do costume.
+c) interpretação autêntica posterior.
+d) analogia in malam partem, vedada no Direito Penal.
+e) interpretação analógica.
+= E | A lei traz exemplos e uma fórmula genérica.
+:::
+
+:::cp me
+A analogia, no Direito Penal, é
+a) admitida para agravar penas, se houver lacuna.
+b) sinônimo de interpretação extensiva.
+c) vedada em qualquer hipótese.
+d) admitida apenas em favor do réu.
+e) admitida para criar crimes.
+= D | Só a analogia in bonam partem é admitida.
+:::
+
+:::cp me
+Lei posterior deixa de considerar crime determinado fato. Nesse caso,
+a) a lei só se aplica aos processos sem sentença.
+b) o condenado continua cumprindo a pena, mas não será reincidente.
+c) cessam a execução e os efeitos penais da sentença condenatória, permanecendo os efeitos civis.
+d) cessam todos os efeitos, inclusive civis.
+e) a lei só se aplica aos fatos futuros.
+= C | Art. 2º do CP.
+:::
+
+:::cp me
+Transitada em julgado a sentença condenatória, compete aplicar a lei mais benigna
+a) ao juízo das execuções.
+b) ao STF, em revisão criminal.
+c) ao juiz que proferiu a sentença, exclusivamente.
+d) ao Ministério Público.
+e) ao tribunal que proferiu a última decisão.
+= A | Súmula 611 do STF.
+:::
+
+:::cp me
+A revogação de um tipo penal com a transferência da mesma conduta para outro tipo incriminador caracteriza
+a) lei temporária.
+b) abolitio criminis.
+c) continuidade normativo-típica.
+d) novatio legis incriminadora.
+e) analogia in bonam partem.
+= C | Não há descriminalização.
+:::
+
+:::cp me
+Uma lei que vigora apenas durante situação de calamidade pública e prevê crime específico para esse período
+a) é ultra-ativa, aplicando-se aos fatos praticados durante sua vigência, mesmo após cessada a calamidade.
+b) é inconstitucional.
+c) retroage para alcançar fatos anteriores.
+d) depende de nova lei para ser aplicada.
+e) deixa de ser aplicada aos fatos ocorridos durante a calamidade, quando esta termina.
+= A | Art. 3º do CP: lei excepcional.
+:::

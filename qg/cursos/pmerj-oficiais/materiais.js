@@ -622,6 +622,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Lei penal: interpretação, integração, analogia e irretroatividade",
+   "f": "pmo-pen-1-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
