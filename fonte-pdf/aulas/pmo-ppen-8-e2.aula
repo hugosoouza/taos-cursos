@@ -1,0 +1,243 @@
+---
+id: pmo-ppen-8-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Procedimentos
+etapa: 2
+total: 5
+titulo: Juizados Especiais Criminais (Lei nº 9.099/1995)
+tempo: 90
+objetivos: Definir infração de menor potencial ofensivo e as exclusões do Juizado ; Conhecer o termo circunstanciado e a atuação da PM na fase preliminar ; Dominar a composição civil, a transação penal e o rito sumaríssimo ; Aplicar a suspensão condicional do processo e as súmulas sobre o tema
+---
+# Introdução
+
+Os **Juizados Especiais Criminais** (JECrim) foram criados pela Constituição (art. 98, I) para julgar as **infrações de menor potencial ofensivo** de forma rápida, com foco na **reparação do dano** e em penas **não privativas de liberdade**. A Lei 9.099/1995 trouxe os chamados institutos **despenalizadores**: composição civil, transação penal, representação na lesão leve e suspensão condicional do processo.
+
+Para o policial militar, o JECrim é parte da rotina: brigas, vias de fato, ameaças, perturbação do sossego e lesões leves são resolvidas, em grande parte, por **termo circunstanciado**, e não por prisão em flagrante.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Menor potencial ofensivo: **contravenções** e crimes com pena máxima **não superior a 2 anos**.
+- **Não** se aplica a Lei 9.099 na **violência doméstica contra a mulher** nem na **Justiça Militar**.
+- **Transação penal** não gera reincidência e impede novo benefício por **5 anos**.
+- **Suspensão condicional do processo**: pena **mínima** igual ou inferior a **1 ano**, período de prova de **2 a 4 anos**.
+:::
+
+# Competência e exclusões
+
+:::doc Lei 9.099/1995, art. 61
+Art. 61. Consideram-se infrações penais de menor potencial ofensivo, para os efeitos desta Lei, as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 (dois) anos, cumulada ou não com multa.
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Critérios** (art. 62) | oralidade, simplicidade, informalidade, economia processual e celeridade, buscando a **reparação dos danos** e a aplicação de pena **não privativa de liberdade** |
+| **Competência territorial** (art. 63) | lugar em que foi **praticada** a infração |
+| **Violência doméstica contra a mulher** | **não** se aplica a Lei 9.099/1995, independentemente da pena (art. 41 da Lei 11.340/2006); não cabem transação nem suspensão condicional do processo (**Súmula 536 do STJ**) |
+| **Justiça Militar** (art. 90-A) | as disposições da Lei 9.099 **não se aplicam** no âmbito da Justiça Militar |
+| **Conexão com crime comum** (art. 60, parágrafo único) | reunidos os processos no juízo comum ou no júri, ainda assim se aplicam a transação e a composição civil |
+
+# Fase preliminar: termo circunstanciado e audiência
+
+| Etapa | Regra |
+|---|---|
+| **Termo circunstanciado** (art. 69) | a autoridade policial que tomar conhecimento da ocorrência lavra **termo circunstanciado** e o encaminha imediatamente ao Juizado, com o autor do fato e a vítima, providenciando as requisições dos exames periciais |
+| **Sem prisão** (art. 69, parágrafo único) | ao autor do fato que for encaminhado ao Juizado ou assumir o **compromisso** de comparecer, **não se imporá prisão em flagrante**, nem se exigirá fiança; na violência doméstica, o juiz pode determinar o afastamento do lar |
+| **Composição civil** (art. 74) | acordo de reparação dos danos, homologado pelo juiz, com eficácia de **título executivo**; na ação **privada** ou **condicionada**, acarreta **renúncia** ao direito de queixa ou de representação |
+| **Representação** (art. 75) | não obtida a composição, a vítima pode representar na audiência; o não oferecimento não implica decadência, que observa o prazo legal |
+| **Transação penal** (art. 76) | o MP propõe a aplicação imediata de pena **restritiva de direitos** ou **multa** |
+
+:::juris Policial militar pode lavrar o termo circunstanciado
+O STF entendeu que o termo circunstanciado **não é ato exclusivo de polícia judiciária**, pois se trata de mero registro da ocorrência, sem investigação. Por isso, admitiu que a **Polícia Militar** e a **Polícia Rodoviária Federal** lavrem o TCO, conforme a regulamentação de cada ente (ADI 3.807 e ADI 5.637). A medida evita que a guarnição deixe o patrulhamento para conduzir as partes à delegacia.
+:::
+
+:::exemplo Na prática
+Dois vizinhos discutem e um dá um tapa no outro, sem lesão (vias de fato, contravenção). A guarnição da PM lavra o **termo circunstanciado** no local, colhe o compromisso de ambos de comparecer ao Juizado e os libera. Não há prisão em flagrante. No Juizado, pode haver **composição civil**; se não houver, o MP pode propor **transação penal**, como prestação de serviços ou multa.
+:::
+
+:::cp me
+Ao autor de infração de menor potencial ofensivo que, após a lavratura do termo circunstanciado, for encaminhado ao Juizado ou assumir o compromisso de a ele comparecer,
+a) será imposta prisão em flagrante, com fiança.
+b) não se imporá prisão em flagrante, nem se exigirá fiança.
+c) será imposta prisão temporária.
+d) será exigida fiança, sem prisão.
+e) será aplicada multa pela autoridade policial.
+= B | Art. 69, parágrafo único, da Lei 9.099/1995.
+:::
+
+# Transação penal
+
+| Regra | Conteúdo |
+|---|---|
+| **Não cabe** (art. 76, § 2º) | I - autor já **condenado** pela prática de crime à pena **privativa de liberdade**, por sentença definitiva; II - beneficiado anteriormente, no prazo de **5 anos**, por transação; III - antecedentes, conduta social, personalidade, motivos e circunstâncias não indicarem ser suficiente a medida |
+| **Efeitos** (art. 76, §§ 4º e 6º) | **não** importa reincidência; é registrada apenas para impedir novo benefício em 5 anos; **não** consta de certidão de antecedentes e não tem efeitos civis |
+| **Descumprimento** | segundo a **Súmula Vinculante 35**, a homologação da transação **não faz coisa julgada material**; descumpridas as cláusulas, retoma-se a situação anterior, e o MP pode oferecer **denúncia** ou requisitar o inquérito |
+
+# Procedimento sumaríssimo
+
+| Etapa | Regra |
+|---|---|
+| **Denúncia oral** (art. 77) | se não houver transação, o MP oferece **denúncia oral**, dispensado o inquérito; se a complexidade exigir, remete ao juízo comum |
+| **Citação** (art. 66) | **pessoal**, no próprio Juizado ou por mandado; **não** há citação por edital: não encontrado o acusado, os autos vão ao **juízo comum** |
+| **Audiência** (art. 81) | a defesa **responde à acusação antes do recebimento** da denúncia; recebida, ouvem-se vítima e testemunhas, interroga-se o acusado, seguem-se os debates orais e a sentença |
+| **Sentença** (art. 81, § 3º) | dispensado o **relatório** |
+| **Apelação** (art. 82) | para a **Turma Recursal**, no prazo de **10 dias**, com as razões já na petição |
+| **Embargos de declaração** (art. 83) | prazo de **5 dias** |
+
+# Suspensão condicional do processo (art. 89)
+
+| Ponto | Regra |
+|---|---|
+| **Cabimento** | crimes com pena **mínima** cominada **igual ou inferior a 1 ano**, abrangidos ou não pela Lei 9.099 (vale para qualquer rito) |
+| **Proposta** | feita pelo **MP** ao oferecer a denúncia |
+| **Requisitos** | o acusado não pode estar sendo **processado** nem ter sido **condenado** por outro crime, e devem estar presentes os requisitos do **sursis** (art. 77 do CP) |
+| **Período de prova** | **2 a 4 anos** |
+| **Condições** (§ 1º) | reparação do dano, salvo impossibilidade; proibição de frequentar determinados lugares; proibição de ausentar-se da comarca sem autorização; comparecimento pessoal e obrigatório a juízo, **mensalmente** |
+| **Revogação obrigatória** (§ 3º) | se o beneficiário vier a ser **processado por outro crime** ou não efetuar, sem motivo justificado, a **reparação do dano** |
+| **Revogação facultativa** (§ 4º) | se for processado por **contravenção** ou descumprir qualquer outra condição |
+| **Prescrição** (§ 6º) | **não corre** durante a suspensão |
+| **Fim** (§ 5º) | expirado o prazo sem revogação, o juiz declara **extinta a punibilidade** |
+
+:::juris Súmulas sobre a suspensão condicional do processo
+- **Súmula 696 do STF**: se o promotor se **recusa** a propor a suspensão e o juiz discorda, o juiz remete a questão ao **Procurador-Geral**, aplicando por analogia o art. 28 do CPP.
+- **Súmula 723 do STF**: não se admite a suspensão no **crime continuado** se a soma da pena mínima da infração mais grave com o aumento mínimo de **1/6** for superior a 1 ano.
+- **Súmula 243 do STJ**: o benefício não se aplica às infrações em **concurso material, formal ou continuidade delitiva** quando a pena mínima, pelo somatório ou pela majorante, ultrapassar 1 ano.
+:::
+
+:::cp me
+A suspensão condicional do processo é cabível nos crimes em que a pena mínima cominada for
+a) de até 6 meses.
+b) igual ou inferior a 3 anos.
+c) igual ou inferior a 2 anos.
+d) igual ou inferior a 1 ano.
+e) inferior a 4 anos.
+= D | Art. 89 da Lei 9.099/1995.
+:::
+
+:::cp me
+Segundo o STF, o termo circunstanciado de ocorrência
+a) só pode ser lavrado pelo juiz.
+b) depende de inquérito policial prévio.
+c) é vedado nas contravenções.
+d) é ato exclusivo do delegado de polícia.
+e) não é ato privativo de polícia judiciária e pode ser lavrado pela Polícia Militar, conforme a regulamentação.
+= E | ADI 3.807 e ADI 5.637.
+:::
+
+# Resumo em pontos-chave
+
+- Menor potencial: contravenções e crimes com pena máxima até 2 anos. Princípios: oralidade, simplicidade, informalidade, economia, celeridade.
+- Sem Lei 9.099 na violência doméstica contra a mulher (Súmula 536 do STJ) e na Justiça Militar (art. 90-A).
+- TCO: sem flagrante nem fiança com compromisso de comparecer; a PM pode lavrar (STF).
+- Composição civil: título executivo; na ação privada ou condicionada, renúncia.
+- Transação: restritiva ou multa; vedações do art. 76, § 2º; sem reincidência; 5 anos; SV 35 (descumprida, MP pode denunciar).
+- Sumaríssimo: denúncia oral; citação pessoal (sem edital); resposta antes do recebimento; sem relatório; apelação em 10 dias à Turma Recursal; embargos em 5 dias.
+- Sursis processual: pena mínima até 1 ano; 2 a 4 anos de prova; condições; revogação obrigatória e facultativa; prescrição suspensa; extinção da punibilidade. Súmulas 696 e 723 do STF, 243 do STJ.
+
+# Bateria de questões
+
+:::cp me
+Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes a que a lei comine pena máxima
+a) de detenção, qualquer que seja o máximo.
+b) não superior a 1 ano.
+c) não superior a 2 anos, cumulada ou não com multa.
+d) inferior a 4 anos.
+e) não superior a 3 anos.
+= C | Art. 61 da Lei 9.099/1995.
+:::
+
+:::cp me
+Aos crimes praticados com violência doméstica e familiar contra a mulher,
+a) não se aplica a Lei 9.099/1995, independentemente da pena prevista.
+b) aplica-se apenas a transação penal.
+c) aplica-se apenas a suspensão condicional do processo.
+d) aplica-se a Lei 9.099 se a pena for inferior a 1 ano.
+e) aplica-se integralmente a Lei 9.099/1995.
+= A | Art. 41 da Lei 11.340/2006 e Súmula 536 do STJ.
+:::
+
+:::cp me
+As disposições da Lei 9.099/1995, segundo seu art. 90-A,
+a) aplicam-se à Justiça Militar a pedido do réu.
+b) aplicam-se à Justiça Militar da União, mas não à estadual.
+c) aplicam-se integralmente à Justiça Militar.
+d) não se aplicam no âmbito da Justiça Militar.
+e) aplicam-se à Justiça Militar apenas nos crimes culposos.
+= D | Art. 90-A da Lei 9.099/1995.
+:::
+
+:::cp me
+Nos crimes de ação penal privada ou pública condicionada, o acordo de composição civil homologado
+a) suspende o processo por 2 anos.
+b) não produz efeitos penais.
+c) acarreta a renúncia ao direito de queixa ou de representação.
+d) gera reincidência.
+e) obriga o MP a oferecer denúncia.
+= C | Art. 74, parágrafo único, da Lei 9.099/1995.
+:::
+
+:::cp me
+Não se admitirá a proposta de transação penal se ficar comprovado ter sido o autor da infração beneficiado anteriormente, pela mesma medida, no prazo de
+a) 5 anos.
+b) 3 anos.
+c) 10 anos.
+d) 1 ano.
+e) 2 anos.
+= A | Art. 76, § 2º, II, da Lei 9.099/1995.
+:::
+
+:::cp me
+Segundo a Súmula Vinculante 35, descumpridas as cláusulas da transação penal homologada,
+a) o autor é preso automaticamente.
+b) a pena é convertida em privativa de liberdade.
+c) a punibilidade é extinta.
+d) a transação faz coisa julgada material e nada mais pode ser feito.
+e) retoma-se a situação anterior, possibilitando-se ao MP a continuidade da persecução penal.
+= E | Súmula Vinculante 35.
+:::
+
+:::cp me
+No procedimento sumaríssimo, a defesa responde à acusação
+a) após o recebimento da denúncia, em 10 dias.
+b) na audiência, antes do recebimento da denúncia.
+c) por escrito, em 15 dias.
+d) somente nas alegações finais.
+e) apenas em grau de recurso.
+= B | Art. 81 da Lei 9.099/1995.
+:::
+
+:::cp me
+A apelação contra a sentença no Juizado Especial Criminal será interposta no prazo de
+a) 30 dias.
+b) 5 dias, com razões em 8 dias.
+c) 10 dias, com as razões na própria petição.
+d) 15 dias.
+e) 2 dias.
+= C | Art. 82, § 1º, da Lei 9.099/1995.
+:::
+
+:::cp me
+Durante o prazo de suspensão condicional do processo,
+a) a prescrição corre pela metade.
+b) o processo segue normalmente.
+c) a prescrição corre normalmente.
+d) não correrá a prescrição.
+e) a prescrição é interrompida e recomeça.
+= D | Art. 89, § 6º, da Lei 9.099/1995.
+:::
+
+:::cp me
+A suspensão condicional do processo será revogada obrigatoriamente se, no curso do prazo, o beneficiário
+a) mudar de endereço com comunicação ao juízo.
+b) faltar a um comparecimento justificadamente.
+c) trocar de emprego.
+d) for processado por contravenção.
+e) vier a ser processado por outro crime.
+= E | Art. 89, § 3º, da Lei 9.099/1995.
+:::

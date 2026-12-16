@@ -1183,6 +1183,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Juizados Especiais Criminais (Lei nº 9.099/1995)",
+   "f": "pmo-ppen-8-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
