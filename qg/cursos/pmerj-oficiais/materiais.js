@@ -434,5 +434,21 @@ window.TATICO_PDF = {
     7
    ]
   }
+ ],
+ "const-5": [
+  {
+   "n": "Aula em PDF · Habeas corpus e habeas data (Lei nº 9.507/1997)",
+   "f": "pmo-const-5-e1.pdf",
+   "a": [
+    1
+   ]
+  },
+  {
+   "n": "Aula em PDF · Mandado de segurança (Lei nº 12.016/2009) e mandado de injunção (Lei nº 13.300/2016)",
+   "f": "pmo-const-5-e2.pdf",
+   "a": [
+    2
+   ]
+  }
  ]
 };
