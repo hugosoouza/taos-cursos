@@ -1190,6 +1190,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Procedimentos da Lei Maria da Penha e da Lei Henry Borel",
+   "f": "pmo-ppen-8-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
