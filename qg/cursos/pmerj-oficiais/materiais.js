@@ -180,5 +180,14 @@ window.TATICO_PDF = {
     5
    ]
   }
+ ],
+ "adm-7": [
+  {
+   "n": "Aula em PDF · Lei Orgânica Nacional das PMs e CBMs (Lei nº 14.751/2023)",
+   "f": "pmo-adm-7-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
