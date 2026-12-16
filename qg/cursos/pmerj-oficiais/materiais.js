@@ -652,6 +652,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "pen-10": [
+  {
+   "n": "Aula em PDF · Racismo, tortura e crimes hediondos",
+   "f": "pmo-pen-10-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "pen-2": [
   {
    "n": "Aula em PDF · Classificação das infrações e conceito de crime",
