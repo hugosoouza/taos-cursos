@@ -1,0 +1,227 @@
+---
+id: pmo-ppen-9-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Recursos e ações autônomas
+etapa: 3
+total: 4
+titulo: Nulidades
+tempo: 90
+objetivos: Distinguir inexistência, nulidade absoluta, nulidade relativa e irregularidade ; Aplicar os princípios do prejuízo, do interesse, da instrumentalidade e da causalidade ; Conhecer as hipóteses do art. 564 e os momentos para arguir nulidades ; Dominar as súmulas do STF sobre nulidades
+---
+# Introdução
+
+O processo penal é cheio de **formas**: citação, intimação, defesa técnica, fundamentação. Elas não existem por capricho, mas para garantir o contraditório, a ampla defesa e a correta apuração dos fatos. Quando uma forma essencial é desrespeitada, o ato pode ser declarado **nulo** e deixar de produzir efeitos.
+
+Ao mesmo tempo, o sistema evita anular atos por meras formalidades que não causaram dano a ninguém. Por isso, o princípio central das nulidades é o do **prejuízo**: sem prejuízo, não há nulidade.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Pas de nullité sans grief**: nenhum ato será declarado nulo se não resultar **prejuízo** (art. 563).
+- Ninguém pode arguir nulidade a que **deu causa** (art. 565).
+- Nulidade **relativa** não arguida no momento oportuno fica **sanada** (art. 572).
+- Incompetência anula só os atos **decisórios** (art. 567).
+:::
+
+# Espécies de vícios
+
+| Vício | Características |
+|---|---|
+| **Inexistência** | falta elemento essencial para que o ato exista, como sentença assinada por quem não é juiz; não precisa ser declarada e não convalida |
+| **Nulidade absoluta** | viola norma de **interesse público** ou garantia constitucional; pode ser reconhecida **de ofício** e a **qualquer tempo**; o prejuízo é, em regra, presumido, embora a jurisprudência recente exija sua demonstração em muitos casos |
+| **Nulidade relativa** | viola norma de interesse predominante da **parte**; deve ser arguida no **momento oportuno** e exige demonstração de **prejuízo** |
+| **Mera irregularidade** | desvio de forma sem consequência, como um erro de digitação no termo; não gera nulidade |
+
+# Princípios
+
+| Princípio | Regra |
+|---|---|
+| **Prejuízo** (art. 563) | nenhum ato será declarado nulo se da nulidade não resultar prejuízo para a acusação ou para a defesa |
+| **Interesse** (art. 565) | nenhuma das partes pode arguir nulidade a que haja **dado causa**, ou para que tenha concorrido, ou referente a formalidade cuja observância **só à parte contrária** interesse |
+| **Instrumentalidade das formas** (arts. 566 e 572, II) | não será declarada a nulidade de ato que **não houver influído** na apuração da verdade ou na decisão; o ato praticado de outra forma que tenha atingido seu **fim** é válido |
+| **Causalidade** ou consequencialidade (art. 573, § 1º) | a nulidade de um ato, uma vez declarada, causará a dos atos que **dele diretamente dependam** ou sejam consequência |
+| **Convalidação** (art. 572) | as nulidades relativas consideram-se **sanadas** se não arguidas em tempo oportuno, se a parte aceitar seus efeitos ou se o ato atingir seu fim |
+
+:::cp me
+Segundo o CPP, nenhum ato será declarado nulo se da nulidade não resultar prejuízo para a acusação ou para a defesa. Trata-se do princípio
+a) da convalidação.
+b) da instrumentalidade restrita.
+c) da causalidade.
+d) do prejuízo.
+e) do interesse.
+= D | Art. 563 do CPP.
+:::
+
+# Hipóteses do art. 564 e regras especiais
+
+| Hipótese (art. 564) | Exemplos |
+|---|---|
+| **I** | **incompetência**, **suspeição** ou **suborno** do juiz |
+| **II** | **ilegitimidade** de parte |
+| **III** | falta de fórmulas ou termos: denúncia ou queixa; **exame de corpo de delito** nos crimes que deixam vestígios, ressalvado o art. 167; nomeação de **defensor** ao réu presente que não o tiver; intervenção do **MP** nos termos da ação; **citação**, interrogatório e prazos para a defesa; **sentença** |
+| **IV** | omissão de formalidade que constitua elemento **essencial** do ato |
+| **V** | decisão carente de **fundamentação** (incluída pelo Pacote Anticrime) |
+
+| Regra | Conteúdo |
+|---|---|
+| **Incompetência** (art. 567) | anula somente os atos **decisórios**; os instrutórios podem ser aproveitados pelo juízo competente |
+| **Citação** (art. 570) | a falta ou nulidade da citação fica sanada se o interessado **comparecer** antes de o ato consumar-se |
+| **Momentos** (art. 571) | as nulidades devem ser arguidas em momentos próprios, como na resposta à acusação, nas alegações finais, logo depois de anunciado o julgamento no plenário do júri ou nas razões de recurso |
+| **Inquérito** | vícios do inquérito, por ser procedimento informativo, em regra **não** contaminam a ação penal |
+
+:::exemplo Na prática
+Na audiência, o juiz deixa de intimar a defesa sobre a expedição de carta precatória para ouvir um policial militar em outra comarca. A defesa só alega o vício após a sentença, sem apontar qual pergunta deixou de fazer. Pela **Súmula 155 do STF**, essa nulidade é **relativa**: como não foi alegada a tempo e não houve demonstração de prejuízo, o ato fica **convalidado**.
+:::
+
+:::pegadinha Quem deu causa não pode alegar
+Se a própria defesa pediu a inversão da ordem das testemunhas ou deixou de comparecer a um ato por vontade própria, ela **não** pode depois alegar a nulidade a que **deu causa** (art. 565). A regra impede que a parte "guarde" o vício para usá-lo apenas se o resultado lhe for desfavorável, a chamada **nulidade de algibeira**, rejeitada pelo STJ.
+:::
+
+:::cp me
+Declarada a incompetência do juízo, segundo o CPP,
+a) o réu deve ser absolvido.
+b) todos os atos do processo são anulados.
+c) anulam-se somente os atos decisórios, devendo o processo ser remetido ao juiz competente.
+d) nenhum ato é anulado.
+e) só a sentença é anulada.
+= C | Art. 567 do CPP.
+:::
+
+# Súmulas do STF sobre nulidades
+
+| Súmula | Conteúdo |
+|---|---|
+| **155** | é **relativa** a nulidade do processo criminal por falta de intimação da expedição de **precatória** para inquirição de testemunha |
+| **156** | é **absoluta** a nulidade do julgamento, pelo júri, por **falta de quesito obrigatório** |
+| **162** | é **absoluta** a nulidade do julgamento pelo júri quando os quesitos da defesa não precedem aos das circunstâncias agravantes |
+| **523** | a **falta** de defesa é nulidade absoluta; a **deficiência** só anula se houver prova de prejuízo |
+| **706** | é **relativa** a nulidade decorrente da inobservância da competência penal por **prevenção** |
+| **707** | é nula a falta de intimação do denunciado para contrarrazões ao recurso contra a **rejeição da denúncia** |
+| **708** | é nulo o julgamento da apelação se, após a renúncia do único defensor, o réu não foi intimado para constituir outro |
+| **712** | é nula a decisão que determina o **desaforamento** de processo da competência do júri **sem audiência da defesa** |
+
+:::cp me
+Segundo a Súmula 523 do STF, a falta de defesa no processo penal constitui nulidade
+a) relativa, que depende de prejuízo.
+b) absoluta, ao passo que a deficiência da defesa só anula o processo se houver prova de prejuízo.
+c) sanável pelo comparecimento do réu.
+d) irrelevante se o réu for absolvido.
+e) apenas no júri.
+= B | Súmula 523 do STF.
+:::
+
+# Resumo em pontos-chave
+
+- Inexistência, nulidade absoluta (interesse público, de ofício, a qualquer tempo), relativa (interesse da parte, momento oportuno, prejuízo) e irregularidade.
+- Princípios: prejuízo (art. 563), interesse (art. 565), instrumentalidade (arts. 566 e 572, II), causalidade (art. 573, § 1º), convalidação (art. 572). Nulidade de algibeira rejeitada.
+- Art. 564: incompetência, suspeição, suborno; ilegitimidade; falta de denúncia, corpo de delito, defensor, MP, citação, sentença; formalidade essencial; falta de fundamentação.
+- Incompetência anula só atos decisórios (art. 567). Comparecimento sana a citação (art. 570). Momentos do art. 571. Vício do inquérito não contamina a ação.
+- Súmulas do STF: 155 e 706 (relativas); 156 e 162 (absolutas no júri); 523; 707; 708; 712.
+
+# Bateria de questões
+
+:::cp me
+Nenhuma das partes poderá arguir nulidade a que haja dado causa, ou para que tenha concorrido. Essa regra expressa o princípio
+a) do interesse.
+b) da causalidade.
+c) da instrumentalidade.
+d) da publicidade.
+e) do prejuízo.
+= A | Art. 565 do CPP.
+:::
+
+:::cp me
+A nulidade de um ato, uma vez declarada, causará a dos atos que dele diretamente dependam ou sejam consequência. Trata-se do princípio da
+a) instrumentalidade.
+b) taxatividade.
+c) fungibilidade.
+d) convalidação.
+e) causalidade.
+= E | Art. 573, § 1º, do CPP.
+:::
+
+:::cp me
+As nulidades relativas consideram-se sanadas quando
+a) declaradas pelo tribunal.
+b) não forem arguidas em tempo oportuno.
+c) o réu for condenado.
+d) o MP recorrer.
+e) houver sentença absolutória.
+= B | Art. 572, I, do CPP.
+:::
+
+:::cp me
+Constitui nulidade, segundo o art. 564 do CPP, a falta do exame de corpo de delito nos crimes que deixam vestígios,
+a) ressalvado o disposto no art. 167, que admite a prova testemunhal quando os vestígios desaparecerem.
+b) salvo se houver confissão.
+c) salvo nos crimes de menor potencial ofensivo.
+d) salvo se o MP concordar.
+e) em qualquer hipótese.
+= A | Art. 564, III, b, do CPP.
+:::
+
+:::cp me
+O Pacote Anticrime incluiu entre as hipóteses de nulidade a
+a) inversão da ordem das testemunhas.
+b) ausência de relatório na sentença do JECrim.
+c) intimação por publicação.
+d) falta de assinatura do escrivão.
+e) decisão carente de fundamentação.
+= E | Art. 564, V, do CPP.
+:::
+
+:::cp me
+Segundo a Súmula 156 do STF, é absoluta a nulidade do julgamento pelo júri
+a) por ausência do assistente.
+b) por desistência de testemunha.
+c) por falta de intimação de precatória.
+d) por falta de quesito obrigatório.
+e) por inversão da ordem das testemunhas.
+= D | Súmula 156 do STF.
+:::
+
+:::cp me
+Segundo a Súmula 706 do STF, a nulidade decorrente da inobservância da competência penal por prevenção é
+a) causa de absolvição.
+b) absoluta.
+c) relativa.
+d) inexistência.
+e) mera irregularidade, sempre.
+= C | Súmula 706 do STF.
+:::
+
+:::cp me
+Segundo a Súmula 712 do STF, é nula a decisão que determina o desaforamento de processo da competência do júri
+a) por dúvida sobre a imparcialidade do júri.
+b) por excesso de serviço.
+c) após a pronúncia.
+d) a pedido do MP.
+e) sem audiência da defesa.
+= E | Súmula 712 do STF.
+:::
+
+:::cp me
+Não será declarada a nulidade de ato processual que
+a) for absolutamente nulo.
+b) tiver violado norma constitucional.
+c) não houver influído na apuração da verdade substancial ou na decisão da causa.
+d) tiver sido praticado por juiz incompetente.
+e) envolver falta de defesa.
+= C | Art. 566 do CPP.
+:::
+
+:::cp me
+Eventuais vícios ocorridos no inquérito policial, em regra,
+a) não contaminam a ação penal, por se tratar de procedimento informativo.
+b) geram a absolvição do réu.
+c) obrigam a repetição do inquérito.
+d) são nulidades absolutas.
+e) anulam a ação penal.
+= A | Jurisprudência do STF e do STJ.
+:::
