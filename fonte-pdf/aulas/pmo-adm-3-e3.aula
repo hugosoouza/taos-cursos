@@ -1,0 +1,357 @@
+---
+id: pmo-adm-3-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Poderes, atos e processo administrativo
+etapa: 3
+total: 4
+titulo: Processo administrativo
+tempo: 90
+objetivos: Saber a quem e como se aplica a Lei nº 9.784/1999 ; Conhecer direitos e deveres do administrado, interessados, impedimento e suspeição ; Dominar os prazos de intimação, instrução, decisão e recurso ; Aplicar as regras de recurso, revisão e as súmulas vinculantes do tema
+---
+# Introdução
+
+Processo administrativo é a sequência ordenada de atos que a Administração percorre até tomar uma decisão. É por meio dele que se apura uma transgressão disciplinar, se julga um pedido de licença, se aplica uma multa a uma empresa contratada. A ideia central é simples: antes de decidir algo que afeta a vida de alguém, a Administração precisa ouvir essa pessoa, colher provas e fundamentar a decisão.
+
+A Constituição garante isso no art. 5º, LV: aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e a ampla defesa, com os meios e recursos a ela inerentes. A Lei nº 9.784/1999 detalha como esse processo funciona na Administração Pública federal, e é ela que as bancas cobram.
+
+Nesta aula, o foco é a letra da lei. A Cesgranrio gosta de prazos, de listas e de exceções, e muitas questões se resolvem com a memória exata de um artigo. O gabarito comentado de todas as questões está no fim.
+
+:::macete Como o assunto costuma ser cobrado
+- **Prazos:** 5 dias para atos em geral, 3 dias úteis de antecedência na intimação, 10 dias para alegações finais e para recorrer, 30 dias para decidir.
+- **Recurso:** sem efeito suspensivo em regra, até três instâncias, independe de caução, reconsideração em 5 dias.
+- **Revisão** de sanção a qualquer tempo, sem agravamento; **recurso** pode agravar, desde que o recorrente seja ouvido antes.
+- **Súmulas vinculantes 3, 5 e 21.**
+:::
+
+# Âmbito de aplicação e princípios
+
+A Lei nº 9.784/1999 se aplica à Administração federal direta e indireta, e também aos Poderes Legislativo e Judiciário da União quando exercem função administrativa (art. 1º, § 1º). Ela tem caráter **subsidiário**: processos que têm lei própria, como o processo disciplinar do servidor federal, continuam regidos por ela, e a Lei nº 9.784 só preenche as lacunas.
+
+:::doc Lei nº 9.784/1999, art. 69
+Art. 69. Os processos administrativos específicos continuarão a reger-se por lei própria, aplicando-se-lhes apenas subsidiariamente os preceitos desta Lei.
+:::
+
+Embora a lei seja federal, o STJ admite aplicá-la por analogia quando o ente não tiver norma própria.
+
+:::juris STJ, Súmula 633
+A Lei nº 9.784/1999, especialmente no que diz respeito ao prazo decadencial para a revisão de atos administrativos no âmbito da Administração Pública federal, pode ser aplicada, de forma subsidiária, aos estados e municípios, se inexistente norma local e específica que regule a matéria.
+:::
+
+O Estado do Rio de Janeiro tem lei própria sobre o tema, a Lei estadual nº 5.427/2009, que segue a mesma linha da lei federal.
+
+Os princípios do art. 2º você já estudou na primeira aula do curso (legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência). Somam-se a eles alguns princípios próprios do processo:
+
+- **oficialidade** (impulso oficial): a Administração pode instaurar o processo de ofício e deve conduzi-lo até o fim, sem depender da provocação do interessado;
+- **informalismo** (ou formalismo moderado): os atos não dependem de forma determinada, salvo quando a lei exigir (art. 22);
+- **verdade material**: a Administração busca o que realmente aconteceu, e pode produzir provas por conta própria;
+- **gratuidade**: em regra, é proibida a cobrança de despesas processuais, ressalvadas as previstas em lei (art. 2º, parágrafo único, XI).
+
+# Direitos e deveres do administrado; interessados
+
+O art. 3º lista os direitos do administrado: ser tratado com respeito, ter ciência da tramitação do processo e vista dos autos, obter cópias, conhecer as decisões, formular alegações e apresentar documentos antes da decisão, e **fazer-se assistir, facultativamente, por advogado**, salvo quando a lei tornar obrigatória a representação.
+
+:::juris Súmula Vinculante 5
+A falta de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição.
+:::
+
+Exemplo prático: um soldado que responde a processo disciplinar pode se defender sozinho. A ausência de advogado, por si só, não anula o processo. O que não pode faltar é a oportunidade real de defesa.
+
+Os deveres do administrado (art. 4º) são expor os fatos conforme a verdade, proceder com lealdade, urbanidade e boa-fé, não agir de modo temerário e prestar as informações solicitadas.
+
+O processo pode começar **de ofício ou a pedido** do interessado (art. 5º). O requerimento é, em regra, escrito, e a Administração não pode recusar documentos sem motivo: o servidor deve orientar o interessado a corrigir eventuais falhas (art. 6º, parágrafo único).
+
+São **interessados** (art. 9º) quem inicia o processo, quem não o iniciou mas pode ser afetado pela decisão, as organizações e associações representativas (direitos coletivos) e as pessoas ou associações legalmente constituídas (direitos difusos). Para atuar sozinho no processo, a capacidade começa aos **18 anos**, ressalvada previsão especial (art. 10).
+
+:::cp me
+Um cabo responde a processo administrativo disciplinar e apresenta sua defesa pessoalmente, sem advogado. Ao final, é punido e alega nulidade do processo pela falta de defesa técnica. À luz da jurisprudência do STF, a alegação
+a) não procede, pois o processo disciplinar militar não admite contraditório.
+b) procede apenas se a punição for de prisão.
+c) procede, pois a defesa por advogado é obrigatória em todo processo administrativo.
+d) não procede, pois a falta de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição.
+e) procede, pois o contraditório só se realiza com defesa técnica.
+= D | É a Súmula Vinculante 5. A assistência por advogado é facultativa (art. 3º, IV, da Lei nº 9.784/1999), salvo quando a lei a tornar obrigatória. O contraditório e a ampla defesa valem em qualquer processo administrativo.
+:::
+
+# Impedimento e suspeição
+
+A imparcialidade de quem conduz o processo é garantida por duas figuras. O **impedimento** é objetivo e obrigatório; a **suspeição** é subjetiva e depende de ser arguida.
+
+:::doc Lei nº 9.784/1999, arts. 18 a 20
+Art. 18. É impedido de atuar em processo administrativo o servidor ou autoridade que:
+I - tenha interesse direto ou indireto na matéria;
+II - tenha participado ou venha a participar como perito, testemunha ou representante, ou se tais situações ocorrem quanto ao cônjuge, companheiro ou parente e afins até o terceiro grau;
+III - esteja litigando judicial ou administrativamente com o interessado ou respectivo cônjuge ou companheiro.
+Art. 19. A autoridade ou servidor que incorrer em impedimento deve comunicar o fato à autoridade competente, abstendo-se de atuar.
+Parágrafo único. A omissão do dever de comunicar o impedimento constitui falta grave, para efeitos disciplinares.
+Art. 20. Pode ser argüida a suspeição de autoridade ou servidor que tenha amizade íntima ou inimizade notória com algum dos interessados ou com os respectivos cônjuges, companheiros, parentes e afins até o terceiro grau.
+:::
+
+O indeferimento da alegação de suspeição pode ser objeto de recurso, **sem efeito suspensivo** (art. 21).
+
+:::pegadinha Amizade íntima é suspeição, não impedimento
+A banca troca as duas figuras. Interesse na matéria, atuação como perito ou testemunha e litígio com o interessado são **impedimento**. Amizade íntima e inimizade notória são **suspeição**. E só a omissão de comunicar o **impedimento** é falta grave por expressa previsão legal.
+:::
+
+:::cp me
+O oficial designado para presidir um processo administrativo é inimigo notório do interessado. Nos termos da Lei nº 9.784/1999, essa situação configura
+a) situação irrelevante, por se tratar de questão pessoal.
+b) impedimento, que o obriga a se abster de atuar sob pena de falta grave.
+c) suspeição, que pode ser arguida pelo interessado.
+d) incompetência absoluta.
+e) causa de nulidade automática de todo o processo.
+= C | Amizade íntima e inimizade notória são hipóteses de suspeição (art. 20), que pode ser arguida. Impedimento são as situações objetivas do art. 18.
+:::
+
+# Forma, tempo, intimação e instrução
+
+Os atos do processo não dependem de forma determinada, salvo exigência legal, mas devem ser escritos, em vernáculo, com data, local e assinatura (art. 22). Realizam-se em **dias úteis**, no horário normal da repartição (art. 23).
+
+Quando a lei não fixar outro prazo, os atos do órgão e dos administrados devem ser praticados em **cinco dias**, prazo que pode ser **dilatado até o dobro** mediante justificação (art. 24).
+
+## Intimação
+
+O interessado deve ser intimado dos atos que lhe imponham deveres, ônus, sanções ou restrições (art. 28). A intimação observa **antecedência mínima de três dias úteis** quanto à data de comparecimento (art. 26, § 2º), e o mesmo vale para a intimação de prova ou diligência (art. 41). Pode ser feita por ciência no processo, por via postal com aviso de recebimento, por telegrama ou outro meio que assegure a certeza da ciência; para interessados indeterminados, desconhecidos ou com domicílio indefinido, por publicação oficial.
+
+Um ponto delicado: o **desatendimento da intimação não importa reconhecimento da verdade dos fatos nem renúncia a direito** (art. 27). Não existe "revelia" com confissão no processo administrativo.
+
+## Instrução
+
+A instrução busca os dados necessários à decisão e se faz de ofício, sem prejuízo do direito dos interessados de propor provas (art. 29). Provas obtidas por meios ilícitos são inadmissíveis (art. 30). Alguns pontos frequentes:
+
+- **Parecer obrigatório** de órgão consultivo deve ser emitido em até **quinze dias** (art. 42). Se for obrigatório e **vinculante** e não sair no prazo, o processo **para** até a sua apresentação. Se for obrigatório e **não vinculante**, o processo pode seguir e ser decidido sem ele.
+- Encerrada a instrução, o interessado pode se manifestar em até **dez dias** (art. 44).
+- Em caso de **risco iminente**, a Administração pode, motivadamente, adotar providências acauteladoras sem ouvir antes o interessado (art. 45).
+
+## Decisão
+
+A Administração tem o **dever de decidir** expressamente (art. 48). Concluída a instrução, o prazo é de até **trinta dias**, prorrogável por igual período, de forma expressamente motivada (art. 49).
+
+O interessado pode **desistir** do pedido ou **renunciar** a direitos disponíveis, por escrito, mas isso não impede a Administração de prosseguir se o interesse público exigir (art. 51). E o processo pode ser declarado extinto quando exaurida sua finalidade ou quando o objeto se tornar impossível, inútil ou prejudicado (art. 52).
+
+:::cp me
+Em processo administrativo federal, encerrada a instrução, o interessado tem direito de se manifestar e a Administração deve decidir, salvo disposição legal diversa, respectivamente, nos prazos de
+a) dez dias e trinta dias, este prorrogável por igual período mediante motivação expressa.
+b) quinze dias e sessenta dias.
+c) dez dias e noventa dias, improrrogáveis.
+d) três dias úteis e trinta dias, improrrogáveis.
+e) cinco dias e quinze dias.
+= A | O art. 44 dá ao interessado até dez dias para alegações finais, e o art. 49 dá à Administração até trinta dias para decidir, prorrogáveis por igual período com motivação expressa.
+:::
+
+:::cp me
+Num processo administrativo, a lei exige a oitiva de órgão consultivo, cujo parecer é obrigatório mas não vinculante. O parecer não foi emitido no prazo legal. Nesse caso, segundo a Lei nº 9.784/1999,
+a) o processo é extinto sem decisão.
+b) o processo pode prosseguir e ser decidido com a dispensa do parecer, sem prejuízo da responsabilidade de quem se omitiu.
+c) a decisão deve ser tomada pelo próprio órgão consultivo.
+d) o interessado deve apresentar parecer particular substitutivo.
+e) o processo fica paralisado até a apresentação do parecer.
+= B | É o art. 42, § 2º. Só o parecer obrigatório e vinculante paralisa o processo (§ 1º).
+:::
+
+# Recurso administrativo
+
+Das decisões administrativas cabe recurso por razões de **legalidade e de mérito** (art. 56). Diferente do Judiciário, que só examina legalidade, a autoridade superior pode rever também a conveniência da decisão.
+
+:::doc Lei nº 9.784/1999, arts. 56, 57, 59 e 61
+Art. 56. Das decisões administrativas cabe recurso, em face de razões de legalidade e de mérito.
+§ 1º O recurso será dirigido à autoridade que proferiu a decisão, a qual, se não a reconsiderar no prazo de cinco dias, o encaminhará à autoridade superior.
+§ 2º Salvo exigência legal, a interposição de recurso administrativo independe de caução.
+Art. 57. O recurso administrativo tramitará no máximo por três instâncias administrativas, salvo disposição legal diversa.
+Art. 59. Salvo disposição legal específica, é de dez dias o prazo para interposição de recurso administrativo, contado a partir da ciência ou divulgação oficial da decisão recorrida.
+§ 1º Quando a lei não fixar prazo diferente, o recurso administrativo deverá ser decidido no prazo máximo de trinta dias, a partir do recebimento dos autos pelo órgão competente.
+Art. 61. Salvo disposição legal em contrário, o recurso não tem efeito suspensivo.
+:::
+
+Detalhes que caem:
+
+- O recurso é dirigido à **própria autoridade que decidiu**, que pode reconsiderar em cinco dias; se não reconsiderar, encaminha ao superior.
+- O prazo de decisão do recurso (trinta dias) pode ser **prorrogado por igual período**, com justificativa explícita (art. 59, § 2º).
+- Havendo **justo receio de prejuízo** de difícil ou incerta reparação, a autoridade recorrida ou a imediatamente superior pode dar **efeito suspensivo**, de ofício ou a pedido (art. 61, parágrafo único).
+- Interposto o recurso, os demais interessados são intimados para alegações em **cinco dias úteis** (art. 62).
+- Legitimados a recorrer (art. 58): os mesmos grupos do art. 9º (partes, afetados indiretamente, organizações representativas e cidadãos ou associações para direitos difusos).
+
+:::juris Súmula Vinculante 21
+É inconstitucional a exigência de depósito ou arrolamento prévios de dinheiro ou bens para admissibilidade de recurso administrativo.
+:::
+
+## Não conhecimento
+
+O recurso **não será conhecido** quando interposto fora do prazo, perante órgão incompetente, por quem não seja legitimado ou após exaurida a esfera administrativa (art. 63). Se o erro for de órgão incompetente, indica-se ao recorrente a autoridade correta e o prazo é **devolvido**. E o não conhecimento não impede a Administração de rever de ofício o ato ilegal, se não houve preclusão administrativa.
+
+## Agravamento no recurso e revisão
+
+O órgão que julga o recurso pode **confirmar, modificar, anular ou revogar** a decisão, total ou parcialmente (art. 64). Se puder resultar **gravame** ao recorrente, ele deve ser **cientificado para se manifestar antes** da decisão. No recurso administrativo, portanto, a *reformatio in pejus* é possível, com contraditório prévio.
+
+A **revisão** é diferente. Ela cabe nos processos de que resultem **sanções**, a **qualquer tempo**, a pedido ou de ofício, quando surgirem **fatos novos ou circunstâncias relevantes** que mostrem a inadequação da sanção. E da revisão **não pode resultar agravamento** da sanção (art. 65).
+
+| | Recurso | Revisão |
+|---|---|---|
+| Quando | Em até 10 dias da ciência | A qualquer tempo |
+| Fundamento | Legalidade e mérito | Fatos novos ou circunstâncias relevantes |
+| Cabimento | Qualquer decisão | Processos de que resultem sanções |
+| Agravamento | Possível, com ciência prévia do recorrente | Proibido |
+
+:::cp me
+Policial militar punido com detenção disciplinar interpôs recurso. A autoridade superior, ao examinar o caso, entendeu que a conduta merecia sanção mais grave. À luz da Lei nº 9.784/1999, aplicada subsidiariamente, a autoridade
+a) pode agravar a sanção livremente, sem necessidade de ouvir o recorrente.
+b) deve devolver o processo à primeira instância para nova decisão.
+c) só pode agravar a sanção em sede de revisão.
+d) não pode agravar a sanção em nenhuma hipótese, pois o recurso foi interposto apenas pelo punido.
+e) pode agravar a sanção, desde que antes cientifique o recorrente para que formule alegações.
+= E | O art. 64, parágrafo único, admite gravame no julgamento do recurso, desde que o recorrente seja cientificado para se manifestar antes. Na revisão, ao contrário, o agravamento é proibido (art. 65, parágrafo único).
+:::
+
+:::cp me
+Sobre o recurso administrativo na Lei nº 9.784/1999, é correto afirmar que
+a) independe de caução, salvo exigência legal, e é dirigido à autoridade que proferiu a decisão, que pode reconsiderá-la em cinco dias.
+b) só pode discutir a legalidade da decisão.
+c) tem efeito suspensivo como regra.
+d) tramita por no máximo duas instâncias.
+e) deve ser dirigido diretamente à autoridade superior.
+= A | Art. 56, §§ 1º e 2º. A regra é a ausência de efeito suspensivo, o limite é de três instâncias e o recurso abrange legalidade e mérito.
+:::
+
+# Prazos: contagem e quadro geral
+
+Os prazos começam a correr da **cientificação oficial**, excluindo-se o dia do começo e incluindo-se o do vencimento (art. 66). Se o vencimento cair em dia sem expediente, prorroga-se para o primeiro dia útil seguinte. Prazos em **dias** contam-se de modo **contínuo** (salvo quando a lei diz "dias úteis"), e prazos em meses ou anos, de data a data. Os prazos **não se suspendem**, salvo força maior comprovada (art. 67).
+
+| Ato | Prazo | Artigo |
+|---|---|---|
+| Atos em geral, sem prazo específico | 5 dias (até o dobro, justificado) | 24 |
+| Antecedência da intimação para comparecer | 3 dias úteis | 26, § 2º |
+| Intimação de prova ou diligência | 3 dias úteis de antecedência | 41 |
+| Parecer obrigatório | 15 dias | 42 |
+| Alegações finais | 10 dias | 44 |
+| Decisão | 30 dias, prorrogável por igual período | 49 |
+| Reconsideração | 5 dias | 56, § 1º |
+| Interposição do recurso | 10 dias | 59 |
+| Decisão do recurso | 30 dias, prorrogável por igual período | 59, §§ 1º e 2º |
+| Alegações dos demais interessados no recurso | 5 dias úteis | 62 |
+| Anulação de ato favorável (decadência) | 5 anos, salvo má-fé | 54 |
+
+Por fim, têm **prioridade** na tramitação os processos em que figure como parte ou interessado pessoa com **60 anos ou mais**, pessoa com deficiência ou portadora das doenças graves listadas na lei (art. 69-A).
+
+:::juris Súmula Vinculante 3
+Nos processos perante o Tribunal de Contas da União asseguram-se o contraditório e a ampla defesa quando da decisão puder resultar anulação ou revogação de ato administrativo que beneficie o interessado, excetuada a apreciação da legalidade do ato de concessão inicial de aposentadoria, reforma e pensão.
+:::
+
+# Resumo em pontos-chave
+
+- Contraditório e ampla defesa valem no processo administrativo (CF, art. 5º, LV).
+- A Lei nº 9.784/1999 é federal e subsidiária (art. 69); aplica-se a Estados e Municípios sem norma própria (Súmula 633 do STJ). O RJ tem a Lei estadual nº 5.427/2009.
+- Princípios próprios: oficialidade, informalismo (formalismo moderado), verdade material e gratuidade.
+- Advogado é facultativo (art. 3º, IV); falta de defesa técnica no PAD não ofende a Constituição (SV 5).
+- Impedimento: interesse na matéria, perito, testemunha ou representante, litígio com o interessado; omitir é falta grave. Suspeição: amizade íntima ou inimizade notória.
+- Desatender intimação não é confissão nem renúncia (art. 27).
+- Parecer obrigatório e vinculante atrasado paralisa o processo; o não vinculante pode ser dispensado.
+- Recurso: legalidade e mérito, 10 dias, à autoridade que decidiu (reconsidera em 5 dias), até 3 instâncias, sem caução (SV 21), sem efeito suspensivo em regra.
+- Recurso pode agravar a situação, com ciência prévia; revisão (a qualquer tempo, fatos novos, só sanções) não pode agravar.
+- Prazos em dias são contínuos; não se suspendem salvo força maior.
+
+# Bateria de questões
+
+:::cp me
+Segundo a Lei nº 9.784/1999, o processo administrativo
+a) depende sempre de requerimento escrito subscrito por advogado.
+b) só pode ser iniciado por autoridade de nível hierárquico superior.
+c) só pode ser iniciado a pedido do interessado.
+d) pode iniciar-se de ofício ou a pedido do interessado.
+e) só pode ser iniciado de ofício.
+= D | É o art. 5º. O requerimento do interessado é, em regra, escrito, mas não exige advogado.
+:::
+
+:::cp me
+A exigência de depósito prévio em dinheiro como condição para a admissibilidade de recurso administrativo é, segundo o STF,
+a) constitucional apenas em matéria tributária.
+b) constitucional, se substituída por arrolamento de bens.
+c) constitucional, se prevista em lei.
+d) constitucional, desde que limitada a 30% do valor discutido.
+e) inconstitucional.
+= E | Súmula Vinculante 21: é inconstitucional exigir depósito ou arrolamento prévios de dinheiro ou bens para admitir recurso administrativo.
+:::
+
+:::cp me
+O servidor designado para atuar em processo administrativo cujo irmão foi testemunha no caso e que não comunica essa situação à autoridade competente
+a) não comete qualquer irregularidade, pois a hipótese é de suspeição.
+b) comete falta grave, para efeitos disciplinares, por omitir causa de impedimento.
+c) pode continuar atuando, desde que o interessado concorde.
+d) comete crime de prevaricação, necessariamente.
+e) torna o processo inexistente.
+= B | A participação de parente até o terceiro grau como testemunha é causa de impedimento (art. 18, II). Omitir a comunicação é falta grave (art. 19, parágrafo único).
+:::
+
+:::cp me
+Em relação aos prazos no processo administrativo federal, é correto afirmar que
+a) não admitem prorrogação quando o vencimento cair em dia sem expediente.
+b) suspendem-se durante as férias coletivas da repartição.
+c) começam a correr da data da cientificação oficial, excluindo-se o dia do começo e incluindo-se o do vencimento.
+d) contam-se sempre em dias úteis.
+e) incluem o dia do começo e excluem o do vencimento.
+= C | Art. 66. Prazos em dias são contínuos, salvo previsão de dias úteis, e não se suspendem, salvo força maior (art. 67).
+:::
+
+:::cp me
+O interessado que, regularmente intimado, deixa de comparecer ao ato para o qual foi chamado
+a) provoca a extinção do processo.
+b) perde o direito de recorrer da decisão final.
+c) é considerado revel, presumindo-se verdadeiros os fatos contra ele alegados.
+d) renuncia automaticamente aos seus direitos no processo.
+e) não tem reconhecida a verdade dos fatos nem renuncia a direitos, sendo-lhe garantida ampla defesa no prosseguimento do processo.
+= E | É o art. 27 da Lei nº 9.784/1999. No processo administrativo não há confissão ficta pelo não comparecimento.
+:::
+
+:::cp me
+Recurso administrativo interposto perante órgão incompetente
+a) será julgado pelo órgão incompetente, que se torna competente pela preclusão.
+b) gera multa ao recorrente.
+c) deve ser conhecido e remetido de ofício ao órgão competente, sem qualquer outra providência.
+d) não será conhecido, devendo ser indicada ao recorrente a autoridade competente, com devolução do prazo para recurso.
+e) é nulo e impede a Administração de rever o ato de ofício.
+= D | Art. 63, II e § 1º. E o não conhecimento não impede a revisão de ofício do ato ilegal, se não houve preclusão (§ 2º).
+:::
+
+:::cp me
+A revisão dos processos administrativos de que resultem sanções
+a) depende sempre de pedido do interessado.
+b) pode ocorrer a qualquer tempo, a pedido ou de ofício, diante de fatos novos ou circunstâncias relevantes, e não pode resultar em agravamento da sanção.
+c) pode agravar a sanção, se surgirem fatos novos desfavoráveis.
+d) é cabível apenas quando houver erro de direito.
+e) só pode ocorrer no prazo de cinco anos.
+= B | É o art. 65 da Lei nº 9.784/1999 e seu parágrafo único.
+:::
+
+:::cp me
+Havendo justo receio de prejuízo de difícil ou incerta reparação decorrente da execução da decisão recorrida, a Lei nº 9.784/1999 prevê que
+a) a autoridade recorrida ou a imediatamente superior poderá, de ofício ou a pedido, dar efeito suspensivo ao recurso.
+b) o interessado deverá buscar o Judiciário, pois a Administração não pode suspender seus atos.
+c) somente o Ministro de Estado poderá conceder efeito suspensivo.
+d) a execução fica suspensa até o trânsito em julgado judicial.
+e) o recurso terá automaticamente efeito suspensivo.
+= A | Art. 61, parágrafo único. A regra geral é a ausência de efeito suspensivo.
+:::
+
+:::cp me
+Na ausência de disposição específica, o prazo para a prática de atos pelo órgão responsável pelo processo e pelos administrados é de
+a) trinta dias.
+b) três dias úteis, improrrogável.
+c) cinco dias, podendo ser dilatado até o dobro mediante comprovada justificação.
+d) dez dias, prorrogável por igual período.
+e) quinze dias, improrrogável.
+= C | É o art. 24 da Lei nº 9.784/1999 e seu parágrafo único.
+:::
+
+:::cp me
+Assinale a alternativa que indica corretamente um princípio próprio do processo administrativo.
+a) Onerosidade: as despesas processuais são, em regra, cobradas do interessado.
+b) Formalismo rígido: todos os atos dependem de forma prevista em lei.
+c) Inércia: o processo só se move por iniciativa do interessado.
+d) Verdade formal: a Administração deve se contentar com as provas trazidas pelas partes.
+e) Oficialidade: a Administração pode instaurar o processo e impulsioná-lo de ofício.
+= E | A oficialidade permite instaurar e impulsionar o processo de ofício. Vigoram ainda a verdade material, a gratuidade e o informalismo (formalismo moderado).
+:::

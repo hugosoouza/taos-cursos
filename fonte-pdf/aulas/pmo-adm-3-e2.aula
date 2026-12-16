@@ -1,0 +1,373 @@
+---
+id: pmo-adm-3-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Poderes, atos e processo administrativo
+etapa: 2
+total: 4
+titulo: Ato administrativo
+tempo: 90
+objetivos: Identificar os cinco elementos do ato administrativo e os vícios de cada um ; Explicar os atributos (presunção de legitimidade, imperatividade, autoexecutoriedade e tipicidade) ; Classificar atos e reconhecer as espécies mais cobradas ; Distinguir as formas de extinção (anulação, revogação, cassação, caducidade, contraposição) e aplicar a convalidação
+---
+# Introdução
+
+Ato administrativo é o tema mais cobrado de Direito Administrativo em quase todas as bancas. Ele reúne conceitos que se repetem em todo o resto da matéria: o elemento "motivo" reaparece na motivação do processo disciplinar, a revogação reaparece nas licitações, a anulação reaparece no controle judicial. Dominar esta aula facilita todas as outras.
+
+Pense na rotina de um batalhão. A portaria que escala o efetivo, a punição disciplinar aplicada a um soldado, a autorização para um evento numa praça, a licença concedida a um policial, a certidão de tempo de serviço: todos são atos administrativos. Cada um tem quem o pratica (competência), para que serve (finalidade), como se exterioriza (forma), por que foi praticado (motivo) e o que determina (objeto). Se um desses elementos tiver um defeito, o ato pode ser inválido.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Elementos (COFIFOMOB):** competência, finalidade, forma, motivo e objeto, e quais são vinculados ou discricionários.
+- **Atributos (PATI):** presunção de legitimidade, autoexecutoriedade, tipicidade e imperatividade, e quais atos não têm imperatividade ou autoexecutoriedade.
+- **Extinção:** anulação (ilegalidade), revogação (conveniência), cassação (descumprimento pelo beneficiário), caducidade (lei nova), contraposição (ato oposto).
+- **Convalidação:** só vícios sanáveis (competência não exclusiva e forma não essencial).
+:::
+
+# Conceito e diferença para os atos da Administração
+
+**Ato administrativo** é a manifestação unilateral de vontade da Administração, ou de quem lhe faça as vezes, que, agindo nessa qualidade e sob regime de direito público, tem por fim imediato produzir efeitos jurídicos (adquirir, resguardar, transferir, modificar, extinguir ou declarar direitos, ou impor obrigações).
+
+Nem tudo o que a Administração faz é ato administrativo em sentido estrito. A doutrina separa:
+
+- **atos de direito privado** da Administração, como a locação de um imóvel para instalar uma companhia, regidos predominantemente pelo direito privado;
+- **atos materiais** (fatos administrativos), que não manifestam vontade jurídica, como a pavimentação de uma rua ou o patrulhamento em si;
+- **contratos administrativos**, que são bilaterais;
+- **atos políticos** ou de governo, como a sanção de uma lei.
+
+A expressão "atos da Administração" é o gênero, que abrange todos esses; "ato administrativo" é uma espécie. E quem "faz as vezes" da Administração, como uma concessionária de serviço público, também pode praticar atos administrativos.
+
+# Elementos (ou requisitos) do ato
+
+A Lei nº 4.717/1965, a Lei da Ação Popular, lista os vícios que tornam um ato nulo. Desses vícios a doutrina extraiu os cinco elementos do ato administrativo.
+
+:::doc Lei nº 4.717/1965, art. 2º
+Art. 2º São nulos os atos lesivos ao patrimônio das entidades mencionadas no artigo anterior, nos casos de:
+a) incompetência;
+b) vício de forma;
+c) ilegalidade do objeto;
+d) inexistência dos motivos;
+e) desvio de finalidade.
+:::
+
+:::macete COFIFOMOB
+**CO**mpetência, **FI**nalidade, **FO**rma, **MO**tivo e **OB**jeto. Os três primeiros são sempre **vinculados**; motivo e objeto podem ser **discricionários** e formam o **mérito** do ato.
+:::
+
+## Competência (ou sujeito)
+
+É o poder atribuído pela lei ao agente para praticar o ato. É sempre **vinculada** (só a lei a define), **irrenunciável**, **imprescritível** (não se perde por falta de uso) e **improrrogável** (o incompetente não se torna competente por não ter havido contestação). Pode ser delegada e avocada nos limites da lei, como você já viu.
+
+Os vícios de competência são o **excesso de poder** (o agente vai além do que podia), a **usurpação de função** (alguém que não é agente público pratica o ato, o que é até crime) e a atuação do **funcionário de fato** (agente com investidura irregular, cujos atos podem ser mantidos perante terceiros de boa-fé).
+
+## Finalidade
+
+É o resultado que a Administração quer alcançar. Em **sentido amplo**, toda atuação deve visar ao **interesse público**. Em **sentido estrito**, cada ato tem a finalidade específica que a lei lhe atribuiu: a remoção serve para adequar a lotação, não para punir. A finalidade é sempre **vinculada**, e o vício correspondente é o **desvio de finalidade** (ou desvio de poder), que você já conhece.
+
+## Forma
+
+É o modo como o ato se exterioriza. Em regra, a forma é **escrita**, mas há atos verbais (ordens a subordinados numa situação de urgência), gestuais (o sinal do agente de trânsito) e por sinais (o semáforo). A forma inclui também as formalidades do procedimento, como a motivação escrita quando exigida. É elemento **vinculado**. O vício de forma pode ser **sanável**, quando a forma não é essencial, ou insanável, quando a lei a considera essencial à validade do ato.
+
+## Motivo
+
+É a **situação de fato e de direito** que autoriza ou determina a prática do ato. No ato disciplinar, o motivo é a infração cometida (o fato) mais a norma que a prevê (o direito).
+
+Não confunda **motivo** com **motivação**. Motivo é o fato que existe no mundo; motivação é a **exposição escrita** desse motivo no ato. Todo ato tem motivo; nem todo ato precisa ter motivação expressa (a Lei nº 9.784/1999, art. 50, lista quando ela é obrigatória).
+
+O motivo pode ser **vinculado** (a lei descreve exatamente a situação que leva ao ato, como na aposentadoria compulsória) ou **discricionário** (a lei deixa a avaliação ao administrador, como na conveniência de transferir um servidor). O vício é a **inexistência** ou a **falsidade** do motivo, e aqui se aplica a **teoria dos motivos determinantes**: o motivo declarado vincula a validade do ato.
+
+## Objeto
+
+É o **conteúdo** do ato, o efeito jurídico imediato que ele produz: a concessão de uma licença, a aplicação de uma suspensão, a nomeação. Deve ser **lícito, possível, certo e moral**. Pode ser vinculado ou discricionário (quando a lei permite escolher, por exemplo, entre suspensão de 1 a 30 dias). O vício é a ilegalidade do objeto.
+
+| Elemento | Pergunta | Vinculado ou discricionário? | Vício típico |
+|---|---|---|---|
+| Competência | Quem? | Sempre vinculado | Excesso de poder, usurpação |
+| Finalidade | Para quê? | Sempre vinculado | Desvio de finalidade |
+| Forma | Como? | Sempre vinculado | Vício de forma |
+| Motivo | Por quê? | Vinculado ou discricionário | Motivo inexistente ou falso |
+| Objeto | O quê? | Vinculado ou discricionário | Objeto ilegal |
+
+:::cp me
+O comandante de uma unidade, competente para movimentar o efetivo, transferiu um sargento alegando "necessidade do serviço". Posteriormente, comprovou-se que não havia qualquer necessidade e que a vaga de origem foi imediatamente ocupada por outro militar, com a mesma função. O ato de transferência apresenta vício no elemento
+a) competência.
+b) forma.
+c) motivo, por inexistência do motivo declarado, aplicando-se a teoria dos motivos determinantes.
+d) objeto, por ser impossível.
+e) sujeito, por usurpação de função.
+= C | O motivo declarado (necessidade do serviço) não existia. Pela teoria dos motivos determinantes, o motivo exposto vincula a validade do ato, que é nulo. A autoridade era competente e a forma foi respeitada.
+:::
+
+:::cp me
+Na doutrina majoritária, são elementos sempre vinculados do ato administrativo
+a) motivo e objeto.
+b) competência, finalidade e forma.
+c) competência e motivo.
+d) forma, motivo e objeto.
+e) finalidade e objeto.
+= B | Competência, finalidade e forma são sempre vinculados. Motivo e objeto podem ser discricionários e compõem o mérito administrativo.
+:::
+
+# Atributos do ato administrativo
+
+Os atributos são as características que distinguem o ato administrativo dos atos privados e decorrem da supremacia do interesse público.
+
+## Presunção de legitimidade e de veracidade
+
+Até prova em contrário, presume-se que o ato foi praticado de acordo com a lei (**legitimidade**) e que os fatos nele afirmados são verdadeiros (**veracidade**). A presunção é **relativa** (*juris tantum*): admite prova em contrário, e o ônus dessa prova é de quem alega o vício. Por causa dela, o ato produz efeitos imediatamente, mesmo que contenha um vício ainda não declarado. É o único atributo presente em **todos** os atos administrativos.
+
+Exemplo prático: o auto de infração lavrado por um agente público presume-se verdadeiro. Quem quiser derrubá-lo tem de provar que os fatos não ocorreram como descritos.
+
+## Imperatividade
+
+É a possibilidade de a Administração impor obrigações a terceiros **independentemente da concordância deles**. É o "poder extroverso" do Estado. A imperatividade **não existe** em todos os atos: atos que conferem direitos pedidos pelo particular (como licenças e autorizações) e atos enunciativos (certidões e pareceres) não impõem obrigações.
+
+## Autoexecutoriedade
+
+É a possibilidade de a Administração **executar diretamente** suas decisões, até com uso da força, sem precisar de ordem judicial prévia. Existe quando a **lei a prevê** ou em **situação de urgência**. Você já viu, na etapa anterior, que a **multa** não tem autoexecutoriedade: a Administração a aplica, mas a cobrança forçada depende de execução fiscal.
+
+Alguns autores dividem esse atributo em **exigibilidade** (meios indiretos de coerção, como a multa ou a recusa de licenciamento enquanto houver multas pendentes) e **executoriedade** (meios diretos, como a demolição de obra que ameaça ruir ou a apreensão de mercadoria).
+
+## Tipicidade
+
+O ato deve corresponder a uma **figura definida previamente em lei**, apta a produzir determinado resultado. A tipicidade impede que a Administração pratique atos inominados que imponham obrigações ao particular, e dá segurança jurídica a ele. Esse atributo é próprio dos atos unilaterais; não está presente nos contratos.
+
+:::macete PATI
+**P**resunção de legitimidade, **A**utoexecutoriedade, **T**ipicidade e **I**mperatividade. Só a **P** está em todos os atos.
+:::
+
+:::cp me
+O atributo do ato administrativo presente em todos os atos, segundo o qual se presume, até prova em contrário, que o ato foi praticado em conformidade com a lei e que os fatos nele narrados são verdadeiros, é a
+a) tipicidade.
+b) exigibilidade.
+c) imperatividade.
+d) autoexecutoriedade.
+e) presunção de legitimidade e de veracidade.
+= E | A presunção de legitimidade e veracidade é relativa e existe em todos os atos. Imperatividade e autoexecutoriedade não estão presentes em todos.
+:::
+
+# Classificação e espécies
+
+## Principais classificações
+
+- **Quanto à liberdade:** vinculados e discricionários.
+- **Quanto aos destinatários:** **gerais** (abstratos, para destinatários indeterminados, como um regulamento) e **individuais** (destinatários determinados, como uma nomeação).
+- **Quanto à formação da vontade:** **simples** (uma só manifestação, de órgão singular ou colegiado), **complexos** (manifestações de dois ou mais órgãos que se fundem para formar **um único ato**) e **compostos** (a vontade de um órgão, dependente da verificação de outro, que a aprova, homologa ou ratifica: são **dois atos**, um principal e um acessório).
+- **Quanto aos efeitos:** **constitutivos** (criam, modificam ou extinguem direitos, como a punição), **declaratórios** (reconhecem situação preexistente, como a certidão) e **enunciativos** (atestam ou emitem opinião, como o parecer).
+- **Quanto ao alcance:** **internos** (efeitos dentro da Administração, como uma ordem de serviço) e **externos** (atingem administrados, e por isso exigem publicação).
+
+:::pegadinha Complexo ou composto?
+No ato **complexo** há uma só vontade final, formada por órgãos diferentes, em igualdade (o exemplo que o STF usa é a aposentadoria do servidor, que só se aperfeiçoa com o registro pelo Tribunal de Contas). No ato **composto** há um ato principal e outro acessório que o confirma (como a nomeação que depende de aprovação prévia). A banca troca os dois conceitos.
+:::
+
+## Espécies
+
+A classificação de Hely Lopes Meirelles em cinco espécies é a mais cobrada.
+
+1. **Normativos:** contêm comandos gerais, como decretos regulamentares, regimentos, resoluções e deliberações.
+2. **Ordinatórios:** disciplinam o funcionamento interno da Administração e a conduta dos agentes, como instruções, circulares, avisos, portarias, ordens de serviço e despachos. Decorrem do poder hierárquico.
+3. **Negociais:** atendem a pedido do particular, coincidindo a vontade dele com a da Administração, como licenças, autorizações, permissões, aprovações, admissões, vistos, homologações e dispensas.
+4. **Enunciativos:** certificam ou atestam um fato ou emitem opinião, sem manifestar vontade decisória, como certidões, atestados e pareceres.
+5. **Punitivos:** aplicam sanções a servidores ou particulares, como multas, interdições e penalidades disciplinares.
+
+Entre os negociais, três são campeões de prova:
+
+| Ato | Natureza | Exemplo |
+|---|---|---|
+| Licença | Vinculado e definitivo | Habilitação para dirigir; licença para construir |
+| Autorização | Discricionário e precário | Porte de arma para particular; uso de praça para evento |
+| Permissão | Discricionário e precário | Uso de bem público por banca de jornal |
+
+:::cp me
+A aposentadoria do servidor público, que, segundo a jurisprudência do STF, só se aperfeiçoa com o registro pelo Tribunal de Contas, é classificada, quanto à formação da vontade, como ato
+a) normativo.
+b) simples.
+c) composto.
+d) complexo.
+e) enunciativo.
+= D | O STF trata a aposentadoria como ato complexo: a vontade do órgão de origem e a do Tribunal de Contas se fundem para formar um único ato.
+:::
+
+:::cp me
+O ato pelo qual a Administração, de forma discricionária e precária, consente que um particular utilize uma praça pública para realizar evento cultural de um dia denomina-se
+a) autorização.
+b) homologação.
+c) admissão.
+d) parecer.
+e) licença.
+= A | A autorização é ato negocial discricionário e precário, usado em situações como o uso episódico de bem público. A licença é vinculada e definitiva.
+:::
+
+# Extinção do ato administrativo
+
+Um ato pode deixar de existir de várias formas. Algumas são naturais: o ato **cumpre seus efeitos** (a autorização para o evento de um dia se esgota quando o evento acaba) ou desaparece o seu **sujeito ou objeto** (a licença para dirigir com a morte do titular). As demais resultam de um novo ato e são as mais cobradas.
+
+**Anulação** (ou invalidação) é a extinção do ato por **ilegalidade**. Pode ser feita pela **Administração**, de ofício ou provocada (autotutela), e pelo **Judiciário**, quando provocado. Produz efeitos **retroativos** (*ex tunc*), ressalvados os direitos de terceiros de boa-fé. Lembre o prazo decadencial de cinco anos para anular atos favoráveis aos destinatários, salvo má-fé (art. 54 da Lei nº 9.784/1999).
+
+**Revogação** é a extinção de ato **válido** por razões de **conveniência e oportunidade**. Só a **própria Administração** que praticou o ato pode revogá-lo; o Judiciário, em sua função jurisdicional, não revoga atos de outro Poder. Produz efeitos **para o futuro** (*ex nunc*). Alguns atos **não podem ser revogados**: os vinculados, os que já exauriram seus efeitos, os que geraram direitos adquiridos, os meramente enunciativos (certidões e pareceres) e os que integram um procedimento já ultrapassado (operou-se a preclusão).
+
+**Cassação** é a extinção porque o **beneficiário descumpriu** as condições que deveria manter. Exemplo: a licença de funcionamento de um estabelecimento que passa a desrespeitar as normas de segurança; o porte de arma de quem é flagrado armado embriagado.
+
+**Caducidade** é a extinção porque uma **norma jurídica superveniente** tornou inadmissível a situação antes permitida. Exemplo: uma permissão de uso de área para comércio que deixa de ser admitida por nova lei de zoneamento.
+
+**Contraposição** (ou derrubada) é a extinção porque foi praticado um **novo ato, com efeitos opostos** ao anterior. Exemplo: a exoneração extingue os efeitos da nomeação.
+
+**Renúncia** é a extinção pela recusa do próprio beneficiário, nos atos que conferem vantagens, como quem abre mão de uma permissão.
+
+| Forma | Causa | Quem pratica | Efeitos |
+|---|---|---|---|
+| Anulação | Ilegalidade | Administração ou Judiciário | Retroativos (*ex tunc*) |
+| Revogação | Conveniência e oportunidade | Só a Administração | Para o futuro (*ex nunc*) |
+| Cassação | Descumprimento pelo beneficiário | Administração | Para o futuro |
+| Caducidade | Lei nova incompatível | Decorre da lei | Para o futuro |
+| Contraposição | Ato posterior oposto | Administração | Para o futuro |
+
+## Convalidação
+
+Nem todo vício leva necessariamente à anulação. Quando o defeito é pequeno e pode ser corrigido sem prejuízo, a Administração pode **convalidar** o ato, suprindo o vício com efeitos retroativos.
+
+:::doc Lei nº 9.784/1999, art. 55
+Art. 55. Em decisão na qual se evidencie não acarretarem lesão ao interesse público nem prejuízo a terceiros, os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração.
+:::
+
+A doutrina majoritária aponta como **sanáveis** os vícios de **competência**, desde que **não exclusiva** (a autoridade competente ratifica o ato), e de **forma**, desde que **não essencial**. São **insanáveis** os vícios de finalidade, de motivo e de objeto, e o de competência exclusiva. Ninguém convalida um desvio de finalidade nem um ato com motivo inexistente.
+
+:::cp me
+Um ato administrativo foi praticado por autoridade incompetente, em matéria que não era de competência exclusiva, sem lesão ao interesse público nem prejuízo a terceiros. Nesse caso, a Administração
+a) deve necessariamente anular o ato, pois a competência é elemento vinculado.
+b) pode convalidar o ato, mediante ratificação pela autoridade competente.
+c) deve revogar o ato, com efeitos para o futuro.
+d) deve cassar o ato, por descumprimento de condições.
+e) só pode corrigir o vício mediante decisão judicial.
+= B | O art. 55 da Lei nº 9.784/1999 permite convalidar atos com defeitos sanáveis, sem lesão ao interesse público nem prejuízo a terceiros. Vício de competência não exclusiva é sanável, por ratificação da autoridade competente.
+:::
+
+:::cp me
+A licença de funcionamento de uma casa de shows foi extinta porque o estabelecimento passou a descumprir as normas de segurança contra incêndio que eram condição para o seu funcionamento. Essa forma de extinção denomina-se
+a) revogação.
+b) anulação.
+c) cassação.
+d) caducidade.
+e) contraposição.
+= C | Quando o beneficiário deixa de cumprir as condições que deveria manter, a extinção é por cassação. Caducidade decorre de lei nova; revogação, de conveniência; anulação, de ilegalidade originária.
+:::
+
+# Resumo em pontos-chave
+
+- Ato administrativo: manifestação unilateral de vontade da Administração (ou de quem lhe faça as vezes), sob regime de direito público, que produz efeitos jurídicos imediatos.
+- Elementos: competência, finalidade e forma (sempre vinculados); motivo e objeto (podem ser discricionários e formam o mérito).
+- Vícios (Lei nº 4.717/1965, art. 2º): incompetência, vício de forma, ilegalidade do objeto, inexistência dos motivos e desvio de finalidade.
+- Motivo é o fato e o direito; motivação é a exposição escrita do motivo. Motivo declarado vincula (motivos determinantes).
+- Atributos: presunção de legitimidade e veracidade (em todos, relativa), imperatividade (não em atos negociais e enunciativos), autoexecutoriedade (quando a lei prevê ou há urgência; multa não) e tipicidade.
+- Complexo: um ato com vontades fundidas de órgãos diferentes (aposentadoria, segundo o STF). Composto: um ato principal e outro acessório que o confirma.
+- Espécies: normativos, ordinatórios, negociais, enunciativos e punitivos. Licença é vinculada e definitiva; autorização e permissão são discricionárias e precárias.
+- Anulação (ilegalidade, Administração ou Judiciário, *ex tunc*); revogação (conveniência, só a Administração, *ex nunc*); cassação (descumprimento); caducidade (lei nova); contraposição (ato oposto); renúncia.
+- Não se revogam atos vinculados, exauridos, que geraram direito adquirido, enunciativos e os integrantes de procedimento já ultrapassado.
+- Convalidação (art. 55): sem lesão ao interesse público nem prejuízo a terceiros; vícios sanáveis de competência não exclusiva e de forma não essencial.
+
+# Bateria de questões
+
+:::cp me
+São requisitos ou elementos do ato administrativo, segundo a doutrina majoritária e a Lei nº 4.717/1965,
+a) presunção de legitimidade, forma e conteúdo.
+b) sujeito, vontade, causa e publicidade.
+c) competência, eficácia, validade e mérito.
+d) competência, finalidade, forma, motivo e objeto.
+e) imperatividade, tipicidade, motivo e objeto.
+= D | Os cinco elementos são competência, finalidade, forma, motivo e objeto, extraídos dos vícios do art. 2º da Lei da Ação Popular. Imperatividade e tipicidade são atributos.
+:::
+
+:::cp me
+O ato administrativo que impõe obrigação ao particular independentemente de sua concordância manifesta o atributo da
+a) tipicidade.
+b) motivação.
+c) finalidade.
+d) presunção de veracidade.
+e) imperatividade.
+= E | Imperatividade é a imposição unilateral de obrigações a terceiros, independentemente de sua concordância. Motivação e finalidade não são atributos.
+:::
+
+:::cp me
+A respeito da revogação do ato administrativo, assinale a alternativa correta.
+a) Incide sobre atos válidos, por razões de conveniência e oportunidade, e produz efeitos para o futuro.
+b) Pode atingir atos vinculados.
+c) Pode ser feita pelo Poder Judiciário, no exercício da função jurisdicional, sobre atos do Executivo.
+d) Produz efeitos retroativos.
+e) Incide sobre atos ilegais.
+= A | Revogação é a retirada de ato válido por conveniência e oportunidade, com efeitos *ex nunc*, privativa da Administração que o praticou. Atos vinculados não são revogáveis.
+:::
+
+:::cp me
+Não são passíveis de revogação, entre outros,
+a) as autorizações de uso de bem público.
+b) os atos vinculados e os que geraram direitos adquiridos.
+c) as permissões de uso a título precário.
+d) as portarias que disciplinam o horário de expediente.
+e) os atos discricionários que ainda produzem efeitos.
+= B | Atos vinculados e atos que geraram direitos adquiridos não podem ser revogados. Autorizações e permissões precárias e atos ordinatórios discricionários são revogáveis.
+:::
+
+:::cp me
+Uma permissão de uso de calçada para colocação de mesas por um bar foi extinta porque lei municipal posterior passou a proibir essa forma de ocupação na região. A extinção ocorreu por
+a) anulação.
+b) renúncia.
+c) cassação.
+d) caducidade.
+e) revogação.
+= D | Caducidade é a extinção decorrente de norma superveniente que torna inadmissível a situação antes permitida.
+:::
+
+:::cp me
+Sobre o motivo e a motivação do ato administrativo, é correto afirmar que
+a) a falsidade do motivo declarado não afeta a validade do ato discricionário.
+b) são expressões sinônimas.
+c) motivo é a situação de fato e de direito que autoriza ou determina o ato; motivação é a exposição desse motivo.
+d) todos os atos administrativos exigem motivação expressa.
+e) o motivo é sempre discricionário.
+= C | Motivo é o pressuposto fático e jurídico; motivação é sua exteriorização. Nem todo ato exige motivação expressa, o motivo pode ser vinculado e, pela teoria dos motivos determinantes, o motivo falso invalida o ato.
+:::
+
+:::cp me
+A certidão de tempo de serviço expedida pela Administração a pedido de um policial é exemplo de ato
+a) punitivo.
+b) normativo.
+c) ordinatório.
+d) negocial.
+e) enunciativo.
+= E | Certidões, atestados e pareceres são atos enunciativos: certificam fatos ou emitem opinião, sem manifestação de vontade decisória.
+:::
+
+:::cp me
+Quanto à convalidação dos atos administrativos, assinale a alternativa correta.
+a) Podem ser convalidados os atos com defeitos sanáveis, como o vício de competência não exclusiva, desde que não haja lesão ao interesse público nem prejuízo a terceiros.
+b) A convalidação depende sempre de autorização judicial.
+c) A convalidação produz efeitos apenas para o futuro.
+d) Admite-se a convalidação de ato praticado com desvio de finalidade.
+e) O vício de motivo inexistente pode ser convalidado pela autoridade superior.
+= A | É o art. 55 da Lei nº 9.784/1999. Vícios de finalidade, motivo e objeto são insanáveis, a convalidação é feita pela própria Administração e retroage à data do ato.
+:::
+
+:::cp me
+O sinal do agente de trânsito que manda um veículo parar e a luz vermelha do semáforo demonstram que
+a) o elemento forma é sempre discricionário.
+b) esses comandos não são atos administrativos.
+c) a forma só é exigida nos atos normativos.
+d) todo ato administrativo deve ser escrito.
+e) a forma do ato administrativo, embora em regra escrita, admite manifestações por gestos e sinais.
+= E | A forma escrita é a regra, mas o Direito admite atos verbais, gestuais e por sinais luminosos, como os de trânsito.
+:::
+
+:::cp me
+A presunção de legitimidade dos atos administrativos
+a) é relativa, cabendo o ônus da prova a quem alega o vício.
+b) existe apenas nos atos vinculados.
+c) impede que o ato produza efeitos antes do trânsito em julgado de eventual impugnação.
+d) transfere à Administração o ônus de provar a legalidade de todos os seus atos.
+e) é absoluta, não admitindo prova em contrário.
+= A | A presunção é *juris tantum*: admite prova em contrário, a cargo de quem a contesta, e permite que o ato produza efeitos imediatos.
+:::

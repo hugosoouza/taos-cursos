@@ -1,0 +1,269 @@
+---
+id: pmo-pen-1-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Fundamentos e aplicação da lei penal
+etapa: 1
+total: 5
+titulo: Conceito, fontes e princípios do Direito Penal
+tempo: 90
+objetivos: Entender o conceito e a missão do Direito Penal ; Distinguir as fontes materiais e formais do Direito Penal ; Dominar os princípios penais, em especial legalidade, intervenção mínima e insignificância ; Aplicar a jurisprudência do STF e do STJ sobre o princípio da insignificância
+---
+# Introdução
+
+O Direito Penal é a matéria que o oficial da PM mais usa na rua. Cada prisão em flagrante, cada condução e cada registro de ocorrência dependem de saber se a conduta é crime, qual crime e em que circunstâncias. Por isso a prova da PMERJ dá ao Direito Penal o mesmo peso de Administrativo e Constitucional: **15 questões** na objetiva e uma questão na discursiva.
+
+Esta primeira etapa trata da base de tudo: o que é o Direito Penal, de onde vêm suas normas e quais princípios limitam o poder do Estado de punir. Os princípios são cobrados em quase todas as provas, muitas vezes em questões que misturam a teoria com casos concretos.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Legalidade**: não há crime sem **lei anterior** que o defina, nem pena sem prévia cominação legal (art. 5º, XXXIX, da CF e art. 1º do CP).
+- Só a **lei em sentido estrito** cria crimes e penas; **medida provisória não** pode tratar de direito penal (art. 62, § 1º, I, b).
+- Competência para legislar sobre direito penal: **privativa da União** (art. 22, I).
+- **Insignificância**: quatro vetores do STF (mínima ofensividade, nenhuma periculosidade social, reduzidíssima reprovabilidade, inexpressividade da lesão).
+- A pena **não passa da pessoa do condenado** (art. 5º, XLV).
+:::
+
+# Conceito e missão
+
+O **Direito Penal** é o ramo do direito público que define as **infrações penais** (crimes e contravenções) e estabelece as **sanções** correspondentes: **penas** e **medidas de segurança**. Ele é o instrumento mais grave de que o Estado dispõe, porque atinge a liberdade da pessoa.
+
+Por isso, a doutrina majoritária entende que sua **missão** é a **proteção de bens jurídicos** essenciais à convivência social, como a vida, a integridade física, o patrimônio, a dignidade sexual e a administração pública. Não cabe ao Direito Penal punir condutas apenas imorais ou que não atinjam terceiros.
+
+| Classificação | Conteúdo |
+|---|---|
+| **Direito penal objetivo** | o conjunto de normas penais em vigor |
+| **Direito penal subjetivo** | o direito de punir do Estado (**jus puniendi**), que só nasce com a prática da infração |
+| **Direito penal comum** | aplicado pela justiça comum a qualquer pessoa (Código Penal e leis especiais) |
+| **Direito penal especial** | aplicado por justiça especializada, como o **Direito Penal Militar** (Código Penal Militar) |
+
+:::exemplo Na prática
+Um soldado que furta um celular de um civil na rua, de folga, comete crime comum, previsto no Código Penal. Se o mesmo soldado furtar material da unidade, comete crime militar, previsto no Código Penal Militar, e responde perante a Justiça Militar estadual. As duas situações fazem parte da sua matéria, mas cada uma segue suas próprias regras.
+:::
+
+# Fontes do Direito Penal
+
+| Fonte | Espécie | Conteúdo |
+|---|---|---|
+| **Material** (de produção) | quem cria a norma | a **União**, que tem competência privativa para legislar sobre direito penal (art. 22, I); lei complementar pode autorizar os Estados a legislar sobre **questões específicas** (art. 22, parágrafo único) |
+| **Formal imediata** | como a norma se exterioriza | a **lei** em sentido estrito; para a doutrina moderna, também a **Constituição**, os **tratados** de direitos humanos e as **súmulas vinculantes** |
+| **Formal mediata** | auxiliam a interpretação | **costumes**, **princípios gerais do direito**, doutrina e jurisprudência |
+
+:::pegadinha Costume não cria crime
+O **costume** não pode criar crimes nem aumentar penas, porque isso violaria a legalidade. Também **não revoga** a lei penal: uma conduta não deixa de ser crime só porque se tornou comum ou tolerada. O costume serve para **interpretar** expressões abertas da lei, como "ato obsceno" ou "honra".
+:::
+
+:::atencao
+**Medida provisória** não pode tratar de **direito penal** nem de **processo penal** (art. 62, § 1º, I, b, da CF). Parte da doutrina e precedentes do STF admitem MP em matéria penal **benéfica ao réu**, mas, para a prova, a regra é a vedação. **Lei delegada** também não pode versar sobre direitos individuais (art. 68, § 1º, II).
+:::
+
+:::cp me
+Sobre as fontes do Direito Penal, é correto afirmar que
+a) o costume não pode criar crimes nem revogar lei penal.
+b) a doutrina é fonte formal imediata incriminadora.
+c) o decreto do Governador pode prever penas.
+d) os Estados podem legislar livremente sobre direito penal.
+e) a medida provisória pode criar crimes, em caso de relevância e urgência.
+= A | Só a lei em sentido estrito cria crimes; o costume serve à interpretação.
+:::
+
+# Princípios do Direito Penal
+
+## Legalidade
+
+:::doc Código Penal, art. 1º
+Art. 1º - Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal.
+:::
+
+A legalidade se desdobra em quatro garantias:
+
+| Desdobramento | Significado |
+|---|---|
+| **Reserva legal** (lei escrita) | só a **lei** em sentido estrito pode criar crimes e penas |
+| **Anterioridade** (lei prévia) | a lei deve ser **anterior** ao fato; a lei penal mais grave não retroage |
+| **Taxatividade** (lei certa) | o tipo penal deve ser **claro e preciso**, sem expressões vagas que deixem tudo ao juiz |
+| **Proibição da analogia incriminadora** (lei estrita) | não se usa analogia para criar crime ou agravar pena (**analogia in malam partem**) |
+
+:::juris Homofobia e transfobia
+O STF enquadrou a homofobia e a transfobia nos crimes da **Lei do Racismo** (Lei nº 7.716/1989) até que o Congresso edite lei específica (ADO 26 e MI 4.733). O Tribunal entendeu que não houve analogia, e sim **interpretação conforme** do conceito de **racismo**, em sua dimensão social. A decisão é muito cobrada como exemplo de debate sobre os limites da legalidade.
+:::
+
+## Intervenção mínima, fragmentariedade e subsidiariedade
+
+O Direito Penal deve ser a **ultima ratio**: só deve intervir quando os outros ramos do direito (civil, administrativo) não forem suficientes para proteger o bem jurídico.
+
+- **Fragmentariedade**: o Direito Penal protege apenas **fragmentos** dos bens jurídicos, contra os ataques **mais graves**.
+- **Subsidiariedade**: o Direito Penal atua **depois** dos demais ramos, como reserva.
+
+## Lesividade, alteridade e adequação social
+
+- **Lesividade** (ou ofensividade): não há crime sem **lesão ou perigo de lesão** a um bem jurídico.
+- **Alteridade**: não se pune a conduta que só prejudica o **próprio agente** (por isso a autolesão, em regra, não é crime).
+- **Adequação social**: condutas aceitas e toleradas pela sociedade não devem ser consideradas típicas, como a furação da orelha para colocar brincos. Atenção: o STJ **não** aplica a adequação social à venda de CDs e DVDs piratas (**Súmula 502**).
+
+## Insignificância
+
+O princípio da **insignificância** afasta a **tipicidade material** de condutas que causam lesão ínfima ao bem jurídico. O STF exige quatro vetores (HC 84.412):
+
+| Vetor | Leitura |
+|---|---|
+| **Mínima ofensividade** da conduta | |
+| **Nenhuma periculosidade social** da ação | |
+| **Reduzidíssimo grau de reprovabilidade** do comportamento | |
+| **Inexpressividade da lesão jurídica** provocada | |
+
+:::macete Como lembrar
+Uma forma fácil de fixar: os vetores falam da **conduta**, da **ação**, do **comportamento** e da **lesão**. Não aparecem entre eles o valor exato do bem nem os antecedentes do agente, embora a reiteração criminosa possa pesar na análise do caso.
+:::
+
+:::juris Onde a insignificância não se aplica
+- Crimes ou contravenções contra a **mulher** no âmbito das **relações domésticas** (STJ, **Súmula 589**).
+- Crimes contra a **administração pública** (STJ, **Súmula 599**), com a ressalva do **descaminho**, em que STF e STJ admitem a insignificância até o limite fixado para a cobrança fiscal.
+- **Roubo** e outros crimes cometidos com **violência ou grave ameaça** à pessoa.
+- Na **Justiça Militar**, o STF costuma afastá-la em crimes que atingem a **hierarquia e a disciplina**, como a posse de droga em local sujeito à administração militar.
+:::
+
+:::cp me
+Segundo o STF, são vetores para o reconhecimento do princípio da insignificância, entre outros,
+a) o arrependimento do agente e a reparação do dano.
+b) a ausência de violência e a confissão espontânea.
+c) a natureza pública do bem atingido.
+d) a primariedade do agente e o valor do bem inferior a um salário mínimo.
+e) a mínima ofensividade da conduta e a inexpressividade da lesão jurídica provocada.
+= E | Os quatro vetores foram fixados no HC 84.412.
+:::
+
+## Culpabilidade, pessoalidade, individualização e humanidade
+
+| Princípio | Conteúdo |
+|---|---|
+| **Culpabilidade** | não há pena sem **dolo ou culpa**; fica vedada a **responsabilidade penal objetiva** |
+| **Pessoalidade** (intranscendência) | **nenhuma pena passará da pessoa do condenado**; a obrigação de reparar o dano e a decretação do perdimento de bens podem ser estendidas aos sucessores, até o limite do patrimônio transferido (art. 5º, XLV) |
+| **Individualização da pena** | a pena é individualizada na **lei**, na **sentença** e na **execução** (art. 5º, XLVI) |
+| **Humanidade** | não haverá penas de **morte** (salvo em caso de **guerra declarada**), de caráter **perpétuo**, de **trabalhos forçados**, de **banimento** ou **cruéis** (art. 5º, XLVII) |
+| **Proporcionalidade** | a pena deve ser proporcional à gravidade do fato; proíbe o excesso e também a **proteção deficiente** do bem jurídico |
+| **Ne bis in idem** | ninguém será punido duas vezes pelo mesmo fato |
+
+:::exemplo Na prática
+Um homem é preso por tráfico e morre antes do julgamento. A punibilidade se extingue e a pena não pode ser imposta aos filhos, pela **pessoalidade**. Mas, se ele tivesse sido condenado a reparar o dano ou perdido bens obtidos com o crime, essas obrigações poderiam alcançar os herdeiros, até o limite da herança.
+:::
+
+# Resumo em pontos-chave
+
+- Direito Penal: define infrações e sanções (penas e medidas de segurança); missão de proteger bens jurídicos essenciais.
+- Objetivo (normas) x subjetivo (jus puniendi). Comum (CP) x especial (CPM).
+- Fonte material: União (art. 22, I); LC pode autorizar Estados em questões específicas. Fonte formal imediata: lei. Mediatas: costumes e princípios gerais.
+- MP e lei delegada não tratam de direito penal (regra). Costume não cria nem revoga crime.
+- Legalidade: reserva legal, anterioridade, taxatividade, vedação da analogia in malam partem. Homofobia como racismo: ADO 26.
+- Intervenção mínima: ultima ratio; fragmentariedade e subsidiariedade.
+- Lesividade, alteridade e adequação social (não vale para pirataria, Súmula 502).
+- Insignificância: quatro vetores (HC 84.412); não se aplica na violência doméstica contra a mulher (Súmula 589), na administração pública (Súmula 599, salvo descaminho), em crimes com violência e, em regra, em crimes militares contra a hierarquia.
+- Culpabilidade (sem responsabilidade objetiva), pessoalidade, individualização, humanidade (morte só na guerra declarada), proporcionalidade e ne bis in idem.
+
+# Bateria de questões
+
+:::cp me
+O princípio segundo o qual não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal, é o da
+a) intervenção mínima.
+b) legalidade.
+c) insignificância.
+d) culpabilidade.
+e) humanidade.
+= B | Art. 1º do CP e art. 5º, XXXIX, da CF.
+:::
+
+:::cp me
+Compete privativamente à União legislar sobre direito penal, podendo lei complementar autorizar os Estados a legislar sobre
+a) penas de multa, apenas.
+b) qualquer crime.
+c) questões específicas das matérias da competência privativa da União.
+d) crimes militares.
+e) crimes hediondos.
+= C | Art. 22, parágrafo único, da CF.
+:::
+
+:::cp me
+A exigência de que a lei penal descreva a conduta proibida de forma clara e precisa decorre do princípio da
+a) adequação social.
+b) intranscendência.
+c) subsidiariedade.
+d) taxatividade.
+e) alteridade.
+= D | É um dos desdobramentos da legalidade.
+:::
+
+:::cp me
+O caráter fragmentário do Direito Penal significa que
+a) a pena pode ser cumprida de forma fracionada.
+b) o Direito Penal atua antes dos demais ramos.
+c) o juiz pode aplicar a lei por analogia.
+d) a lei penal deve ser dividida em fragmentos.
+e) o Direito Penal protege apenas os bens jurídicos mais relevantes contra os ataques mais graves.
+= E | É um dos aspectos da intervenção mínima.
+:::
+
+:::cp me
+O princípio que impede a punição de condutas que atingem apenas bens jurídicos do próprio agente é o da
+a) alteridade.
+b) taxatividade.
+c) anterioridade.
+d) individualização.
+e) proporcionalidade.
+= A | Por isso, em regra, a autolesão não é crime.
+:::
+
+:::cp me
+Segundo o STJ, o princípio da insignificância é inaplicável aos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas porque
+a) esses crimes são hediondos.
+b) a vítima não pode renunciar.
+c) a matéria é de competência da Justiça Militar.
+d) há súmula que afasta expressamente sua aplicação nessas hipóteses.
+e) a lesão é sempre de grande valor.
+= D | Súmula 589 do STJ.
+:::
+
+:::cp me
+É inaplicável o princípio da insignificância aos crimes contra a administração pública, segundo súmula do STJ, ressalvado entendimento jurisprudencial quanto ao
+a) prevaricação.
+b) peculato.
+c) descaminho.
+d) corrupção passiva.
+e) concussão.
+= C | Súmula 599 do STJ e jurisprudência sobre descaminho.
+:::
+
+:::cp me
+Segundo o STJ, é típica, formal e materialmente, a conduta de expor à venda CDs e DVDs piratas, não se aplicando o princípio da
+a) legalidade.
+b) adequação social.
+c) culpabilidade.
+d) humanidade.
+e) anterioridade.
+= B | Súmula 502 do STJ.
+:::
+
+:::cp me
+Nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser
+a) convertidas em pena privativa de liberdade dos herdeiros.
+b) aplicadas apenas se o condenado estiver vivo.
+c) estendidas aos sucessores sem limite.
+d) estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido.
+e) aplicadas a qualquer parente do condenado.
+= D | Art. 5º, XLV, da CF.
+:::
+
+:::cp me
+A Constituição admite a pena de morte
+a) nos crimes militares em tempo de paz.
+b) nos crimes contra a vida de policiais.
+c) em nenhuma hipótese.
+d) nos crimes hediondos.
+e) em caso de guerra declarada.
+= E | Art. 5º, XLVII, a.
+:::

@@ -1,0 +1,310 @@
+---
+id: pmo-adm-5-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Serviços públicos
+etapa: 2
+total: 3
+titulo: Concessão de obras e serviços públicos (Leis nº 8.987/1995 e 9.074/1995)
+tempo: 90
+objetivos: Distinguir concessão, concessão precedida de obra, permissão e autorização de serviço público ; Conhecer licitação, tarifa, encargos do poder concedente e da concessionária, subconcessão e transferência ; Aplicar as regras da intervenção ; Diferenciar as formas de extinção: advento do termo, encampação, caducidade, rescisão e anulação
+---
+# Introdução
+
+O ônibus intermunicipal que você pega, a rodovia com pedágio, a barca entre Rio e Niterói, a distribuição de energia elétrica: todos esses serviços são prestados por empresas privadas que receberam do Estado o direito de executá-los e de cobrar tarifa dos usuários. Elas são **concessionárias** ou **permissionárias** de serviço público.
+
+Na aula anterior você viu que, na delegação, o Estado transfere a **execução** e mantém a **titularidade**. Nesta aula você vai ver o regime desse contrato, regulado pela Lei nº 8.987/1995 (Lei Geral de Concessões) e complementado pela Lei nº 9.074/1995. As PPPs, que são concessões especiais, você já estudou no assunto de parcerias.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Concessão:** pessoa jurídica ou consórcio, concorrência ou diálogo competitivo, prazo determinado, por conta e risco.
+- **Permissão:** pessoa física ou jurídica, contrato de adesão, precária e revogável.
+- **Extinção:** encampação (interesse público, lei autorizativa, indenização prévia) x caducidade (inadimplência, decreto, processo prévio, sem indenização prévia).
+- **Rescisão** pela concessionária só por **ação judicial**, sem interromper o serviço.
+:::
+
+# Conceitos legais
+
+:::doc Lei nº 8.987/1995, art. 2º, II e IV (redação atual)
+II - concessão de serviço público: a delegação de sua prestação, feita pelo poder concedente, mediante licitação, na modalidade concorrência ou diálogo competitivo, a pessoa jurídica ou consórcio de empresas que demonstre capacidade para seu desempenho, por sua conta e risco e por prazo determinado;
+IV - permissão de serviço público: a delegação, a título precário, mediante licitação, da prestação de serviços públicos, feita pelo poder concedente à pessoa física ou jurídica que demonstre capacidade para seu desempenho, por sua conta e risco.
+:::
+
+**Poder concedente** é o ente político (União, Estado, DF ou Município) em cuja competência está o serviço (art. 2º, I). O transporte intermunicipal é do Estado; o municipal, do Município; o interestadual, da União.
+
+A **concessão precedida de obra pública** (art. 2º, III) é aquela em que a concessionária constrói, reforma ou amplia uma obra de interesse público e é remunerada pela exploração do serviço ou da obra. O exemplo típico é a rodovia em que a concessionária duplica a pista e cobra pedágio.
+
+| | Concessão | Permissão |
+|---|---|---|
+| Delegatário | Pessoa jurídica ou consórcio de empresas | Pessoa física ou jurídica |
+| Licitação | Concorrência ou diálogo competitivo | Licitação (modalidade não fixada na lei) |
+| Natureza | Contrato, com prazo determinado | Contrato de adesão, precário e revogável unilateralmente |
+| Prazo | Determinado | Não exige prazo determinado na definição legal |
+
+:::pegadinha Pessoa física
+Só a **permissão** admite **pessoa física**. A concessão é sempre para pessoa jurídica ou consórcio de empresas. A banca costuma afirmar que "a concessão pode ser outorgada a pessoa física que demonstre capacidade".
+:::
+
+A **autorização de serviço público** não está na Lei nº 8.987/1995. É ato unilateral, discricionário e precário, usado em situações específicas ou emergenciais e em alguns serviços previstos na Constituição (art. 21, XI e XII). Um exemplo frequente é a autorização para táxis em alguns Municípios.
+
+:::cp me
+Segundo a Lei nº 8.987/1995, a permissão de serviço público
+a) dispensa licitação.
+b) tem prazo mínimo de 20 anos.
+c) transfere a titularidade do serviço ao permissionário.
+d) só pode ser outorgada a pessoa jurídica ou consórcio de empresas.
+e) é a delegação, a título precário, mediante licitação, a pessoa física ou jurídica, formalizada por contrato de adesão.
+= E | É o art. 2º, IV, combinado com o art. 40. A precariedade e a revogabilidade unilateral são características da permissão.
+:::
+
+# Exigência de lei e licitação
+
+A Lei nº 9.074/1995 exige **lei autorizativa** para delegar serviços por concessão ou permissão:
+
+:::doc Lei nº 9.074/1995, art. 2º, caput
+Art. 2º É vedado à União, aos Estados, ao Distrito Federal e aos Municípios executarem obras e serviços públicos por meio de concessão e permissão de serviço público, sem lei que lhes autorize e fixe os termos, dispensada a lei autorizativa nos casos de saneamento básico e limpeza urbana e nos já referidos na Constituição Federal, nas Constituições Estaduais e nas Leis Orgânicas do Distrito Federal e Municípios, observado, em qualquer caso, os termos da Lei nº 8.987, de 1995.
+:::
+
+Antes do edital, o poder concedente publica ato justificando a conveniência da outorga, com objeto, área e prazo (art. 5º). A concessão **não tem caráter de exclusividade**, salvo inviabilidade técnica ou econômica justificada nesse ato (art. 16).
+
+Na licitação, os critérios de julgamento são (art. 15): **menor valor da tarifa**, **maior oferta** pela outorga, combinação dos dois, melhor proposta técnica com preço fixado no edital, entre outros. O edital pode prever a **inversão das fases** de habilitação e julgamento (art. 18-A).
+
+# Tarifa e equilíbrio
+
+A **tarifa** é fixada pelo **preço da proposta vencedora** e preservada pelas regras de revisão da lei, do edital e do contrato (art. 9º). Ela pode ser **diferenciada** conforme as características técnicas e os custos de cada segmento de usuários (art. 13), como a tarifa social de energia. O edital pode prever **receitas alternativas**, complementares ou acessórias para favorecer a **modicidade** tarifária (art. 11), como publicidade em estações.
+
+A tarifa não fica subordinada à legislação anterior, e só nos casos expressamente previstos em lei sua cobrança pode ser condicionada à existência de serviço público alternativo e gratuito (art. 9º, § 1º). Em regra, portanto, não se exige estrada alternativa gratuita para cobrar pedágio.
+
+Os contratos devem manter o **equilíbrio econômico-financeiro**: alterado o contrato unilateralmente, o poder concedente deve restabelecê-lo; criados ou extintos tributos que afetem a tarifa (salvo os impostos sobre a renda), ela será revista.
+
+# Encargos do poder concedente e da concessionária
+
+O **poder concedente** (art. 29) regulamenta e fiscaliza o serviço, aplica penalidades, **intervém** quando necessário, extingue a concessão, homologa reajustes e revê tarifas, recebe e responde queixas dos usuários (que devem ser cientificados em até **30 dias** das providências), declara a utilidade pública de bens para desapropriação e estimula a qualidade.
+
+A **concessionária** executa o serviço por sua conta e risco e **responde por todos os prejuízos** que causar ao poder concedente, aos usuários ou a terceiros, sem que a fiscalização exclua ou atenue essa responsabilidade (art. 25).
+
+:::juris Responsabilidade perante não usuários (STF, Tema 130)
+A responsabilidade civil das pessoas jurídicas de direito privado prestadoras de serviço público é objetiva relativamente a terceiros usuários e não usuários do serviço, segundo decorre do art. 37, § 6º, da Constituição Federal.
+:::
+
+Exemplo: o ônibus de uma concessionária atropela um pedestre. Ele não era usuário do serviço, mas a concessionária responde objetivamente, sem necessidade de provar culpa. Isso será aprofundado na aula de responsabilidade civil do Estado.
+
+## Contratação com terceiros, subconcessão e transferência
+
+- A concessionária pode **contratar terceiros** para atividades inerentes, acessórias ou complementares, sem prejuízo de sua responsabilidade (art. 25, § 1º). Esses contratos são de direito privado e não geram relação entre os terceiros e o poder concedente.
+- A **subconcessão** é admitida se prevista no contrato e **expressamente autorizada** pelo poder concedente, e é **sempre precedida de concorrência** (art. 26).
+- A **transferência** da concessão ou do **controle societário** sem prévia anuência do poder concedente leva à **caducidade** (art. 27).
+
+:::cp me
+Uma concessionária de transporte rodoviário intermunicipal transferiu seu controle societário a outro grupo empresarial sem prévia anuência do poder concedente. Segundo a Lei nº 8.987/1995, essa conduta implica
+a) conversão da concessão em permissão.
+b) mera advertência.
+c) encampação da concessão, mediante indenização prévia.
+d) caducidade da concessão.
+e) anulação da licitação original.
+= D | O art. 27 prevê a caducidade para a transferência da concessão ou do controle societário sem prévia anuência do poder concedente.
+:::
+
+# Intervenção
+
+O poder concedente pode **intervir** na concessão para assegurar a adequação do serviço e o cumprimento das normas (art. 32). A intervenção é feita por **decreto**, que designa o interventor e fixa prazo, objetivos e limites.
+
+Declarada a intervenção, o poder concedente deve, em **30 dias**, instaurar **procedimento administrativo** para comprovar as causas e apurar responsabilidades, com ampla defesa; esse procedimento deve terminar em até **180 dias**, sob pena de invalidade da intervenção (art. 33). Se a intervenção não respeitou os pressupostos legais, é declarada nula e o serviço volta imediatamente à concessionária, com direito a indenização. Cessada a intervenção sem extinção da concessão, o serviço é devolvido, precedido de prestação de contas do interventor (art. 34).
+
+:::pegadinha Decreto antes, processo depois
+Na intervenção, o **decreto vem primeiro** e o processo administrativo vem **depois** (30 dias para instaurar, 180 para concluir). Na caducidade é o contrário: o **processo vem antes** e o decreto que declara a caducidade vem no final.
+:::
+
+:::cp me
+Declarada a intervenção do poder concedente na concessão, a Lei nº 8.987/1995 determina que seja instaurado procedimento administrativo para comprovar as causas da medida e apurar responsabilidades no prazo de
+a) 5 dias, a ser concluído em 30 dias.
+b) 10 dias, a ser concluído em 60 dias.
+c) 30 dias, a ser concluído em até 180 dias.
+d) 60 dias, a ser concluído em até 1 ano.
+e) 90 dias, sem prazo para conclusão.
+= C | São os arts. 33, caput e § 2º. A intervenção em si é declarada por decreto do poder concedente (art. 32, parágrafo único).
+:::
+
+# Extinção da concessão
+
+:::doc Lei nº 8.987/1995, art. 35, caput
+Art. 35. Extingue-se a concessão por:
+I - advento do termo contratual;
+II - encampação;
+III - caducidade;
+IV - rescisão;
+V - anulação; e
+VI - falência ou extinção da empresa concessionária e falecimento ou incapacidade do titular, no caso de empresa individual.
+:::
+
+Extinta a concessão, retornam ao poder concedente os **bens reversíveis**, com **imediata assunção do serviço** (art. 35, §§ 1º a 3º). A reversão no termo contratual se faz com **indenização** das parcelas dos investimentos em bens reversíveis ainda não amortizados (art. 36).
+
+## Encampação
+
+:::doc Lei nº 8.987/1995, art. 37
+Art. 37. Considera-se encampação a retomada do serviço pelo poder concedente durante o prazo da concessão, por motivo de interesse público, mediante lei autorizativa específica e após prévio pagamento da indenização, na forma do artigo anterior.
+:::
+
+São quatro elementos: retomada **durante o prazo**, por **interesse público** (não por culpa da concessionária), com **lei autorizativa específica** e **indenização prévia**.
+
+## Caducidade
+
+É a extinção por **inadimplência da concessionária** (art. 38): serviço inadequado ou deficiente, descumprimento de cláusulas, paralisação do serviço (salvo caso fortuito ou força maior), perda das condições econômicas, técnicas ou operacionais, não cumprimento das penalidades, não atendimento de intimação para regularizar o serviço ou de intimação para apresentar documentação de regularidade fiscal em 180 dias.
+
+O rito é: o poder concedente **comunica** detalhadamente os descumprimentos e dá **prazo para corrigir**; se não corrigidos, instaura **processo administrativo** com **ampla defesa**; comprovada a inadimplência, a caducidade é declarada por **decreto**, **independentemente de indenização prévia**. A indenização eventual (pelos bens reversíveis não amortizados) é calculada no processo, **descontadas multas e danos**.
+
+## Rescisão
+
+É a extinção por **iniciativa da concessionária**, quando o **poder concedente descumpre** o contrato. Só pode ocorrer por **ação judicial** especialmente intentada para esse fim, e o serviço **não pode ser interrompido** até o trânsito em julgado (art. 39).
+
+## Anulação
+
+É a extinção por **ilegalidade** na licitação ou no contrato.
+
+| Forma | Causa | Como | Indenização |
+|---|---|---|---|
+| Advento do termo | Fim do prazo | Automática | Investimentos não amortizados |
+| Encampação | Interesse público | Lei autorizativa específica | **Prévia** |
+| Caducidade | Inadimplência da concessionária | Processo administrativo e decreto | Não prévia; descontadas multas e danos |
+| Rescisão | Inadimplência do poder concedente | Ação judicial | Fixada em juízo |
+| Anulação | Ilegalidade | Administrativa ou judicial | Conforme o caso |
+
+:::cp me
+O Estado decidiu retomar o serviço de transporte aquaviário concedido, antes do fim do prazo contratual, por entender que sua prestação direta atenderia melhor ao interesse público, sem que houvesse qualquer falta da concessionária. Essa forma de extinção chama-se
+a) encampação, que exige lei autorizativa específica e prévio pagamento de indenização.
+b) rescisão, por ação judicial.
+c) anulação, com efeitos retroativos.
+d) reversão, sem qualquer indenização.
+e) caducidade, declarada por decreto, sem indenização prévia.
+= A | É o art. 37. A caducidade pressupõe inadimplência da concessionária, e a rescisão é a iniciativa da concessionária por descumprimento do poder concedente.
+:::
+
+:::cp me
+Diante do descumprimento reiterado das obrigações contratuais pelo poder concedente, a concessionária
+a) pode declarar unilateralmente a rescisão do contrato.
+b) pode rescindir o contrato apenas por ação judicial, sem interromper o serviço até o trânsito em julgado.
+c) deve requerer a encampação.
+d) pode reduzir a qualidade do serviço proporcionalmente.
+e) pode paralisar imediatamente o serviço.
+= B | É o art. 39 e seu parágrafo único, reflexo do princípio da continuidade.
+:::
+
+# Resumo em pontos-chave
+
+- Concessão: pessoa jurídica ou consórcio, concorrência ou diálogo competitivo, prazo determinado, conta e risco. Precedida de obra: remunerada pela exploração da obra ou do serviço.
+- Permissão: pessoa física ou jurídica, contrato de adesão, precária e revogável unilateralmente. Autorização: ato unilateral e precário, fora da Lei nº 8.987/1995.
+- Lei autorizativa é exigida (Lei nº 9.074/1995, art. 2º), salvo saneamento básico, limpeza urbana e casos já previstos nas Constituições e Leis Orgânicas.
+- Sem exclusividade, salvo inviabilidade técnica ou econômica justificada.
+- Tarifa: preço da proposta vencedora; pode ser diferenciada; receitas alternativas favorecem a modicidade.
+- Concessionária responde por todos os prejuízos; responsabilidade objetiva também perante não usuários (Tema 130 do STF).
+- Subconcessão: prevista no contrato, autorizada e sempre por concorrência. Transferência sem anuência: caducidade.
+- Intervenção: decreto; processo em 30 dias, concluído em 180.
+- Extinção: termo, encampação (interesse público, lei, indenização prévia), caducidade (inadimplência, processo, decreto, sem indenização prévia), rescisão (concessionária, ação judicial, sem parar o serviço), anulação e falência.
+
+# Bateria de questões
+
+:::cp me
+A concessão de serviço público, nos termos da Lei nº 8.987/1995, é feita mediante licitação na modalidade
+a) concurso.
+b) convite.
+c) pregão.
+d) concorrência ou diálogo competitivo.
+e) leilão, exclusivamente.
+= D | É a redação do art. 2º, II, dada pela Lei nº 14.133/2021.
+:::
+
+:::cp me
+A outorga de concessão ou permissão de serviço público
+a) é sempre exclusiva nos serviços de transporte.
+b) tem sempre caráter de exclusividade.
+c) não terá caráter de exclusividade, salvo no caso de inviabilidade técnica ou econômica justificada.
+d) só pode ser exclusiva para pessoas físicas.
+e) depende de exclusividade fixada pelo Tribunal de Contas.
+= C | É o art. 16 da Lei nº 8.987/1995.
+:::
+
+:::cp me
+A caducidade da concessão
+a) deve ser precedida de processo administrativo com ampla defesa e é declarada por decreto, independentemente de indenização prévia.
+b) é a extinção por iniciativa da concessionária.
+c) decorre do advento do termo contratual.
+d) pode ser declarada sem processo administrativo, por simples ato do poder concedente.
+e) depende de lei autorizativa específica e de prévio pagamento de indenização.
+= A | São os §§ 2º e 4º do art. 38 da Lei nº 8.987/1995.
+:::
+
+:::cp me
+Segundo a Lei nº 9.074/1995, a execução de obras e serviços públicos por meio de concessão e permissão
+a) depende de emenda constitucional.
+b) é vedada aos Municípios.
+c) depende de autorização do Senado Federal.
+d) independe de lei em qualquer hipótese.
+e) depende de lei que a autorize e fixe os termos, dispensada a lei autorizativa nos casos de saneamento básico e limpeza urbana, entre outros.
+= E | É o art. 2º da Lei nº 9.074/1995.
+:::
+
+:::cp me
+A subconcessão de serviço público, segundo a Lei nº 8.987/1995,
+a) é vedada em qualquer hipótese.
+b) é admitida nos termos do contrato, desde que expressamente autorizada pelo poder concedente, e será sempre precedida de concorrência.
+c) dispensa autorização do poder concedente.
+d) pode ser feita por contratação direta.
+e) transfere a titularidade do serviço ao subconcessionário.
+= B | É o art. 26 e seu § 1º.
+:::
+
+:::cp me
+O pedestre atropelado por ônibus de concessionária de transporte coletivo municipal
+a) pode responsabilizar objetivamente a concessionária, pois a responsabilidade alcança usuários e não usuários do serviço.
+b) só pode acionar o Município.
+c) só pode acionar o motorista, pessoalmente.
+d) não pode responsabilizar a concessionária, pois não era usuário do serviço.
+e) deve provar a culpa do motorista para obter indenização da concessionária.
+= A | É a tese do Tema 130 do STF, baseada no art. 37, § 6º, da CF.
+:::
+
+:::cp me
+Na licitação para concessão de serviço público, pode ser adotado como critério de julgamento, segundo a Lei nº 8.987/1995,
+a) a preferência por empresas sediadas no Município.
+b) o menor prazo de concessão.
+c) o sorteio entre os licitantes.
+d) o menor valor da tarifa do serviço público a ser prestado.
+e) a maior tarifa possível.
+= D | O art. 15 prevê, entre outros, o menor valor da tarifa, a maior oferta pela outorga e a combinação desses critérios.
+:::
+
+:::cp me
+Extinta a concessão, segundo a Lei nº 8.987/1995,
+a) o serviço deve ser paralisado até nova licitação.
+b) a concessionária continua a prestar o serviço por mais cinco anos.
+c) os bens são leiloados.
+d) os bens reversíveis permanecem com a concessionária.
+e) retornam ao poder concedente todos os bens reversíveis, direitos e privilégios transferidos ao concessionário, com imediata assunção do serviço.
+= E | É o art. 35, §§ 1º e 2º.
+:::
+
+:::cp me
+O poder concedente deve cientificar os usuários das providências tomadas em relação às suas queixas e reclamações no prazo de até
+a) 10 dias.
+b) 15 dias.
+c) 30 dias.
+d) 60 dias.
+e) 5 dias.
+= C | É o art. 29, VII, da Lei nº 8.987/1995.
+:::
+
+:::cp me
+Sobre a tarifa do serviço público concedido, é correto afirmar que
+a) é fixada livremente pela concessionária durante a execução.
+b) é fixada pelo preço da proposta vencedora da licitação e preservada pelas regras de revisão previstas na lei, no edital e no contrato.
+c) não pode ser diferenciada em nenhuma hipótese.
+d) só pode ser cobrada se houver serviço alternativo gratuito, em qualquer caso.
+e) é fixada pelo Poder Legislativo a cada ano.
+= B | É o art. 9º. As tarifas podem ser diferenciadas (art. 13), e só nos casos previstos em lei se exige serviço alternativo gratuito (art. 9º, § 1º).
+:::

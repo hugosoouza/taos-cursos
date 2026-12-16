@@ -1,0 +1,262 @@
+---
+id: pmo-pen-2-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime: fato típico
+etapa: 3
+total: 4
+titulo: Tipo: crime doloso, culposo e preterdoloso
+tempo: 90
+objetivos: Distinguir dolo direto de primeiro e segundo grau e dolo eventual ; Identificar os elementos do crime culposo e as modalidades de culpa ; Diferenciar dolo eventual de culpa consciente em casos concretos ; Aplicar as regras do crime preterdoloso e do art. 19 do CP
+---
+# Introdução
+
+Dois motoristas atropelam e matam um pedestre. Um deles estava distraído com o celular; o outro disputava um racha a 150 km/h em área urbana, sabendo que podia matar alguém e pouco se importando com isso. O resultado é o mesmo, mas a responsabilidade é muito diferente: o primeiro responde por **homicídio culposo**; o segundo pode responder por **homicídio doloso**, com **dolo eventual**, perante o Tribunal do Júri.
+
+Essa distinção entre **dolo** e **culpa**, e em especial entre **dolo eventual** e **culpa consciente**, é uma das mais cobradas em concursos policiais. Nesta etapa você vai dominá-la e conhecer também o crime **preterdoloso**.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Doloso: o agente **quis** o resultado (dolo direto, teoria da **vontade**) ou **assumiu o risco** de produzi-lo (dolo eventual, teoria do **assentimento**).
+- Culposo: **imprudência** (ação), **negligência** (omissão) ou **imperícia** (falta de aptidão técnica).
+- O crime culposo só é punido se a lei prever **expressamente** a forma culposa (art. 18, parágrafo único).
+- **Culpa consciente**: prevê, mas acredita sinceramente que o resultado **não** ocorrerá. **Dolo eventual**: prevê e **aceita** o resultado.
+- **Preterdolo**: **dolo** no antecedente, **culpa** no consequente (lesão corporal seguida de morte).
+:::
+
+# Crime doloso
+
+:::doc Código Penal, art. 18, I
+Art. 18 - Diz-se o crime:
+I - doloso, quando o agente quis o resultado ou assumiu o risco de produzi-lo;
+:::
+
+O dolo é a **consciência** e a **vontade** de realizar os elementos do tipo. Tem um elemento **cognitivo** (saber o que faz) e um elemento **volitivo** (querer ou aceitar).
+
+| Espécie | Conceito | Exemplo |
+|---|---|---|
+| **Dolo direto de 1º grau** | o agente quer o resultado como **fim** | atirar no peito da vítima para matá-la |
+| **Dolo direto de 2º grau** (de consequências necessárias) | o agente não quer o efeito colateral, mas sabe que ele **ocorrerá necessariamente** pelo meio escolhido | explodir um avião para matar um passageiro, sabendo que todos os outros morrerão |
+| **Dolo eventual** | o agente prevê o resultado como **possível** e **assume o risco** de produzi-lo, com indiferença | atirar contra uma pessoa no meio de uma multidão, aceitando que pode atingir outras |
+| **Dolo alternativo** | o agente quer um ou outro resultado, indiferentemente | atirar querendo ferir ou matar, tanto faz |
+
+:::atencao
+O **elemento subjetivo especial** do tipo (o antigo "dolo específico") é uma finalidade **além** do dolo, exigida por alguns tipos. No furto, por exemplo, o agente subtrai coisa alheia "**para si ou para outrem**": sem esse fim de assenhoramento, o fato pode ser atípico, como no **furto de uso**. Na extorsão mediante sequestro, o fim é obter vantagem "como condição ou preço do resgate".
+:::
+
+# Crime culposo
+
+:::doc Código Penal, art. 18, II e parágrafo único
+II - culposo, quando o agente deu causa ao resultado por imprudência, negligência ou imperícia.
+Parágrafo único - Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente.
+:::
+
+| Modalidade | Conceito | Exemplo |
+|---|---|---|
+| **Imprudência** | **ação** descuidada, precipitada | dirigir em alta velocidade numa rua escolar |
+| **Negligência** | **omissão** de cuidado, desatenção | deixar arma carregada ao alcance de uma criança |
+| **Imperícia** | falta de **aptidão técnica** para atividade profissional, arte ou ofício | motorista profissional que perde o controle do veículo por falta de habilidade em manobra elementar da função |
+
+## Elementos do crime culposo
+
+- **conduta voluntária** (a vontade está na conduta, não no resultado);
+- **violação do dever objetivo de cuidado**;
+- **resultado naturalístico** involuntário (em regra, o crime culposo é **material**);
+- **nexo causal**;
+- **previsibilidade objetiva** do resultado (o homem médio poderia prevê-lo);
+- **tipicidade**: a forma culposa precisa estar prevista em lei (**excepcionalidade** do crime culposo).
+
+:::pegadinha Não existe furto culposo
+Como o crime culposo depende de previsão expressa, muitos crimes **não** têm forma culposa: **furto**, **roubo**, **estelionato**, **dano** (no CP). Já o **homicídio**, a **lesão corporal**, o **incêndio** e o **peculato** admitem a forma culposa. Se a questão falar em "dano culposo" no CP, o fato é atípico.
+:::
+
+## Espécies de culpa
+
+| Espécie | Conceito |
+|---|---|
+| **Inconsciente** | o agente **não prevê** o resultado, embora fosse previsível |
+| **Consciente** (com previsão) | o agente **prevê** o resultado, mas **acredita sinceramente** que ele não ocorrerá, confiando na sua habilidade |
+| **Imprópria** | o agente, por **erro evitável** sobre a situação de fato, supõe estar em legítima defesa e age **dolosamente**, mas a lei o pune a título de **culpa** (art. 20, § 1º); é a única modalidade culposa que **admite tentativa** |
+
+:::atencao
+No Direito Penal **não há compensação de culpas**: se o motorista e o pedestre agiram com culpa, o motorista responde pelo crime. A culpa da vítima pode apenas influenciar a dosimetria da pena. Se dois motoristas causam, culposamente, um acidente que fere um terceiro, ambos respondem (**concorrência de culpas**).
+:::
+
+## Dolo eventual x culpa consciente
+
+| | Dolo eventual | Culpa consciente |
+|---|---|---|
+| Previsão do resultado | **sim** | **sim** |
+| Atitude diante do resultado | **aceita**, é **indiferente** ("dane-se") | **rejeita**, acredita que **não** acontecerá ("comigo não acontece") |
+| Responde por | crime **doloso** | crime **culposo** |
+
+:::juris Embriaguez, racha e dolo eventual
+O STF já decidiu que a **embriaguez**, por si só, não autoriza presumir o **dolo eventual** em homicídio de trânsito: é preciso analisar as circunstâncias do caso (HC 107.801). Já o **racha** em via pública, com velocidade excessiva e assunção consciente do risco, pode configurar dolo eventual e levar o caso ao **Tribunal do Júri**, conforme as provas.
+:::
+
+:::exemplo Na prática
+Durante a limpeza do armamento na reserva da unidade, um soldado manuseia a pistola sem verificar se ela estava carregada e dispara, ferindo um colega. Ele não quis o resultado nem o aceitou: houve **negligência**, e o fato é **lesão corporal culposa** (crime militar, no caso, porque praticado em lugar sujeito à administração militar). Situação diferente é a do policial que, numa perseguição, atira várias vezes contra um carro em fuga numa rua cheia de pedestres: se ele prevê que pode atingir um passante e segue atirando com indiferença, há **dolo eventual**.
+:::
+
+:::cp me
+O agente que prevê a possibilidade de produzir o resultado, mas acredita sinceramente que ele não ocorrerá, confiando em sua habilidade, age com
+a) culpa inconsciente.
+b) dolo direto de segundo grau.
+c) preterdolo.
+d) dolo eventual.
+e) culpa consciente.
+= E | No dolo eventual, o agente aceita o resultado.
+:::
+
+# Crime preterdoloso
+
+O crime **qualificado pelo resultado** é aquele em que a lei prevê um resultado que **agrava** a pena do crime básico. O **preterdoloso** é a sua espécie mais cobrada: há **dolo** na conduta antecedente e **culpa** no resultado consequente.
+
+| Combinação | Exemplo |
+|---|---|
+| **Dolo + culpa** (preterdolo) | **lesão corporal seguida de morte** (art. 129, § 3º): o agente quis ferir, não quis nem assumiu o risco de matar, mas a morte era previsível |
+| **Dolo + dolo** | latrocínio com morte dolosa (roubo + morte querida) |
+| **Culpa + culpa** | incêndio culposo do qual resulta morte culposa |
+
+:::doc Código Penal, art. 19
+Art. 19 - Pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado ao menos culposamente.
+:::
+
+O art. 19 **proíbe a responsabilidade objetiva** nos crimes qualificados pelo resultado: se o resultado mais grave era **imprevisível**, o agente responde só pelo crime básico.
+
+:::exemplo Na prática
+Numa discussão, A dá um soco em B, que cai, bate a cabeça no meio-fio e morre. A quis só agredir, mas a queda e a morte eram previsíveis: há **lesão corporal seguida de morte**. Se, em vez disso, a morte fosse **imprevisível** nas circunstâncias, A responderia apenas pela lesão corporal, porque o art. 19 exige ao menos **culpa** quanto ao resultado mais grave.
+:::
+
+:::atencao
+O crime **preterdoloso não admite tentativa**: se o resultado mais grave não ocorre, o agente responde só pelo crime antecedente; e se ocorre, ele não era querido, então não há como "tentá-lo". A exceção, muito citada, é o **latrocínio**, que não é preterdoloso e admite tentativa (morte tentada e subtração consumada ou tentada).
+:::
+
+:::cp me
+A, com intenção apenas de lesionar, desfere um soco em B, que cai e morre ao bater a cabeça. Sendo a morte previsível, A responde por
+a) homicídio doloso.
+b) homicídio culposo.
+c) lesão corporal seguida de morte, crime preterdoloso.
+d) lesão corporal leve.
+e) tentativa de homicídio.
+= C | Dolo na lesão, culpa na morte (art. 129, § 3º).
+:::
+
+# Resumo em pontos-chave
+
+- Doloso: quis (vontade) ou assumiu o risco (assentimento). Dolo direto de 1º e 2º grau (consequências necessárias), eventual e alternativo. Elemento subjetivo especial: fim além do dolo (furto de uso é atípico).
+- Culposo: imprudência, negligência, imperícia. Elementos: conduta voluntária, violação do cuidado, resultado involuntário, nexo, previsibilidade objetiva, tipicidade.
+- Excepcionalidade: só há crime culposo se a lei prever. Não há furto, roubo ou dano culposo no CP.
+- Culpa inconsciente, consciente e imprópria (admite tentativa). Não há compensação de culpas.
+- Dolo eventual: prevê e aceita. Culpa consciente: prevê e acredita que não ocorrerá. Embriaguez sozinha não presume dolo eventual.
+- Qualificado pelo resultado: dolo+culpa (preterdolo), dolo+dolo, culpa+culpa.
+- Art. 19: resultado agravador exige ao menos culpa; veda responsabilidade objetiva.
+- Preterdoloso não admite tentativa; latrocínio admite.
+
+# Bateria de questões
+
+:::cp me
+Diz-se o crime doloso, segundo o Código Penal, quando o agente
+a) quis o resultado ou assumiu o risco de produzi-lo.
+b) previu o resultado e acreditou que ele não ocorreria.
+c) praticou o fato por imperícia.
+d) produziu resultado mais grave que o pretendido.
+e) deu causa ao resultado por imprudência.
+= A | Art. 18, I, do CP.
+:::
+
+:::cp me
+O agente que coloca uma bomba em um avião para matar um desafeto, sabendo que todos os demais passageiros morrerão, age, em relação aos demais passageiros, com
+a) dolo eventual.
+b) dolo direto de segundo grau.
+c) culpa consciente.
+d) dolo alternativo.
+e) preterdolo.
+= B | A morte dos demais é consequência necessária do meio escolhido.
+:::
+
+:::cp me
+Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime senão quando o pratica
+a) com dolo eventual, apenas.
+b) com imperícia.
+c) culposamente.
+d) dolosamente.
+e) com preterdolo.
+= D | Art. 18, parágrafo único: excepcionalidade do crime culposo.
+:::
+
+:::cp me
+A falta de aptidão técnica no exercício de arte, profissão ou ofício caracteriza
+a) dolo eventual.
+b) culpa imprópria.
+c) imprudência.
+d) negligência.
+e) imperícia.
+= E | Imprudência é ação descuidada; negligência é omissão de cuidado.
+:::
+
+:::cp me
+Deixar arma de fogo carregada sobre a mesa, ao alcance de crianças, que vêm a se ferir, é exemplo de
+a) caso fortuito.
+b) imprudência.
+c) negligência.
+d) imperícia.
+e) dolo direto.
+= C | Omissão de cuidado.
+:::
+
+:::cp me
+Pessoa que, por descuido, quebra a vitrine de uma loja ao manobrar o carro
+a) responde por dano culposo previsto no Código Penal.
+b) não comete crime de dano, pois o CP não prevê a forma culposa desse crime, respondendo apenas civilmente.
+c) responde por dano doloso.
+d) responde por crime de trânsito, em qualquer caso.
+e) responde por furto.
+= B | Excepcionalidade do crime culposo.
+:::
+
+:::cp me
+A única modalidade de culpa que, segundo a doutrina, admite tentativa é a culpa
+a) imprópria.
+b) presumida.
+c) concorrente.
+d) consciente.
+e) inconsciente.
+= A | Na culpa imprópria, a conduta é dolosa, mas a punição é culposa (art. 20, § 1º).
+:::
+
+:::cp me
+Em acidente de trânsito, ficou provado que o motorista e o pedestre agiram com culpa. Nesse caso,
+a) o fato é atípico.
+b) ambos respondem por dolo eventual.
+c) as culpas se compensam e o motorista não responde.
+d) não há compensação de culpas no Direito Penal, e o motorista responde pelo crime culposo.
+e) o pedestre responde pelo crime.
+= D | A culpa da vítima pode influenciar apenas a dosimetria.
+:::
+
+:::cp me
+Pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado
+a) com imperícia.
+b) dolosamente.
+c) ao menos culposamente.
+d) de forma objetiva.
+e) com dolo eventual.
+= C | Art. 19 do CP.
+:::
+
+:::cp me
+O crime preterdoloso caracteriza-se por
+a) dolo em ambas as fases.
+b) culpa em ambas as fases.
+c) ausência de dolo e de culpa.
+d) culpa no antecedente e dolo no consequente.
+e) dolo no antecedente e culpa no consequente.
+= E | Exemplo: lesão corporal seguida de morte.
+:::

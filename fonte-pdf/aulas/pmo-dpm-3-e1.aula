@@ -1,0 +1,250 @@
+---
+id: pmo-dpm-3-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal Militar
+materia_curta: Penal Militar
+assunto: Crimes militares
+etapa: 1
+total: 4
+titulo: Crimes propriamente e impropriamente militares em tempo de paz
+tempo: 90
+objetivos: Distinguir crimes propriamente militares, impropriamente militares e militares por extensão ; Conhecer as consequências constitucionais e penais dessa distinção ; Identificar os elementos dos crimes contra a autoridade e a disciplina militar mais cobrados ; Dominar deserção, abandono de posto, embriaguez e sono em serviço
+---
+# Introdução
+
+O CPM divide os crimes militares em **tempo de paz** (Livro I da Parte Especial) e em **tempo de guerra** (Livro II). Dentro dos crimes de tempo de paz, a doutrina faz uma distinção que tem consequências práticas importantes: há crimes que **só o militar** pode cometer, porque violam deveres próprios da vida castrense, e crimes que **qualquer pessoa** cometeria, mas que se tornam militares pelas circunstâncias do art. 9º.
+
+Nesta etapa você vai aprender essa classificação e estudar os crimes **propriamente militares** mais cobrados, que são justamente os que protegem a **autoridade**, a **disciplina** e o **serviço**.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Propriamente militar**: só o militar pratica, e o fato não tem correspondente na lei comum (deserção, insubordinação, dormir em serviço).
+- **Impropriamente militar**: existe também na lei comum, mas é militar pelas circunstâncias do art. 9º (furto no quartel, lesão contra colega da ativa).
+- A distinção importa para a **prisão sem ordem judicial** (art. 5º, LXI, da CF) e para a **reincidência** (art. 64, II, do CP).
+- **Deserção**: ausência sem licença por **mais de 8 dias**.
+:::
+
+# A classificação dos crimes militares
+
+| Espécie | Conceito | Exemplos |
+|---|---|---|
+| **Propriamente militar** | crime que só pode ser praticado por **militar**, porque consiste em violação de dever exclusivamente militar, sem correspondente na legislação penal comum | deserção, insubordinação, abandono de posto, dormir em serviço, motim |
+| **Impropriamente militar** | crime previsto no CPM com definição igual ou semelhante à da lei penal comum, que se torna militar pelas circunstâncias do art. 9º | homicídio, lesão corporal, furto, peculato, quando enquadrados no art. 9º, II ou III |
+| **Militar por extensão** | crime previsto **apenas** na legislação penal comum, que passa a ser militar quando praticado nas situações do art. 9º, II (Lei 13.491/2017) | tortura, abuso de autoridade, tráfico de drogas, porte ilegal de arma, quando praticados por militar em serviço |
+
+:::pegadinha Crime "tipicamente militar"
+Alguns autores usam ainda a expressão crime **tipicamente militar** para indicar aquele que só pode ser praticado por militar, por exigência do próprio tipo, como a insubmissão, que é praticada pelo **convocado** e não pelo militar. Na prova, guarde o essencial: se o fato só existe no CPM e exige a condição de militar, é propriamente militar; se existe também na lei comum, é impropriamente militar.
+:::
+
+## Por que a distinção importa
+
+| Consequência | Fundamento |
+|---|---|
+| **Prisão sem flagrante e sem ordem judicial** | a Constituição permite a prisão, fora do flagrante e sem ordem judicial, nos casos de **transgressão militar** ou **crime propriamente militar**, definidos em lei (art. 5º, LXI) |
+| **Reincidência** | para efeito de reincidência no CP comum, **não se consideram** os crimes **militares próprios** e os políticos (art. 64, II, do CP) |
+| **Habeas corpus** | não cabe habeas corpus em relação a **punições disciplinares** militares (art. 142, § 2º, da CF), mas o STF admite o exame da **legalidade** da punição (competência, hierarquia, pena prevista, procedimento) |
+
+:::exemplo Na prática
+Um soldado condenado anteriormente por **deserção** (crime propriamente militar) pratica, já como civil, um **furto** comum. Na Justiça Comum, aquela condenação **não gera reincidência** (art. 64, II, do CP). Já se a condenação anterior fosse por **furto** praticado no quartel (crime impropriamente militar), ela geraria reincidência, porque o fato também é crime na lei comum.
+:::
+
+:::cp me
+Um ex-cabo PM, condenado definitivamente pela Justiça Militar por abandono de posto, pratica, após a exclusão, um roubo, julgado pela Justiça Comum. Quanto à reincidência no Código Penal comum, a condenação anterior
+a) não gera reincidência, pois o abandono de posto é crime militar próprio.
+b) gera reincidência, pois o crime foi praticado em serviço.
+c) não gera reincidência, pois toda condenação da Justiça Militar é irrelevante na Justiça Comum.
+d) gera reincidência apenas se a pena tiver superado 2 anos.
+e) gera reincidência, pois toda condenação definitiva a gera.
+= A | Art. 64, II, do CP. Um crime impropriamente militar, como o furto, geraria reincidência.
+:::
+
+# Crimes contra a autoridade e a disciplina militar
+
+## Motim e revolta
+
+:::doc CPM, art. 149 (síntese)
+Comete **motim** quem se reúne, sendo **dois ou mais militares**, para agir contra ordem recebida de superior ou negar-se a cumpri-la; recusar obediência a superior quando estejam agindo sem ordem ou praticando violência; assentir em recusa conjunta de obediência, ou em resistência ou violência contra superior; ou ocupar quartel, fortaleza, arsenal, navio, aeronave ou outro local militar, ou utilizar-se de material militar, para ação militar ou prática de violência em desobediência a ordem superior ou em detrimento da ordem ou da disciplina militar. Pena: **reclusão, de 4 a 8 anos**, com **aumento de 1/3** para os **cabeças**. Se os agentes estavam **armados**, o crime é de **revolta**: reclusão, de **8 a 20 anos**, também com aumento de 1/3 para os cabeças.
+:::
+
+:::atencao
+Policiais militares não têm direito de **greve** nem de **sindicalização** (art. 142, § 3º, IV, da CF, aplicável pelo art. 42, § 1º), e o STF estendeu a vedação da greve a todos os servidores que atuam diretamente na segurança pública. Uma paralisação em que policiais ocupam batalhões e se recusam a cumprir ordens pode configurar **motim** ou, se armados, **revolta**, além da responsabilidade disciplinar.
+:::
+
+## Violência, desrespeito e insubordinação
+
+| Crime | Conduta | Pena |
+|---|---|---|
+| **Violência contra superior** (art. 157) | praticar violência contra superior | detenção, de **3 meses a 2 anos**; se o superior é **comandante da unidade** do agente ou **oficial-general**, reclusão de 3 a 9 anos; com **arma**, aumento de 1/3; com resultado **morte**, reclusão de 12 a 30 anos; **em serviço**, aumento de 1/6 |
+| **Violência contra militar de serviço** (art. 158) | praticar violência contra oficial de dia, de serviço ou de quarto, ou contra sentinela, vigia ou plantão | reclusão, de 3 a 8 anos |
+| **Desrespeito a superior** (art. 160) | desrespeitar superior **diante de outro militar** | detenção, de 3 meses a 1 ano, se o fato não constitui crime mais grave |
+| **Recusa de obediência** (art. 163) | recusar obedecer a ordem do superior sobre assunto ou matéria de **serviço**, ou relativa a dever imposto em lei, regulamento ou instrução | detenção, de **1 a 2 anos**, se o fato não constitui crime mais grave |
+| **Publicação ou crítica indevida** (art. 166) | publicar, sem licença, ato ou documento oficial, ou **criticar publicamente** ato de superior ou assunto atinente à disciplina militar, ou qualquer resolução do Governo | detenção, de 2 meses a 1 ano, se o fato não constitui crime mais grave |
+
+:::juris Crítica pública e liberdade de expressão
+A jurisprudência predominante considera o art. 166 do CPM compatível com a Constituição, porque ele protege a **hierarquia e a disciplina**, pilares das instituições militares. Mas a aplicação exige cuidado: a crítica deve ser **pública** e dirigida a **ato de superior** ou a assunto de disciplina. Na era das redes sociais, postagens de militares criticando ordens de comando são o exemplo clássico cobrado em prova.
+:::
+
+## Excessos do superior
+
+O CPM também protege o **inferior** contra o abuso do superior.
+
+| Crime | Conduta |
+|---|---|
+| **Rigor excessivo** (art. 174) | exceder a faculdade de punir o subordinado, fazendo-o com rigor não permitido, ou ofendendo-o por palavra, ato ou escrito; a Lei 14.688/2023 trocou a antiga pena de suspensão por **detenção** |
+| **Violência contra inferior** (art. 175) | praticar violência contra inferior; pena de detenção, de **3 meses a 2 anos**, após a Lei 14.688/2023 |
+| **Ofensa aviltante a inferior** (art. 176) | ofender inferior, mediante ato de violência que, por natureza ou pelo meio empregado, se considere aviltante; pena de detenção, de **1 a 2 anos**, após a Lei 14.688/2023 |
+
+# Crimes contra o serviço e o dever militar
+
+| Crime | Conduta | Pena |
+|---|---|---|
+| **Deserção** (art. 187) | ausentar-se o militar, **sem licença**, da unidade em que serve ou do lugar em que deve permanecer, por **mais de 8 dias** | detenção, de **6 meses a 2 anos**; se **oficial**, a pena é **agravada** |
+| **Abandono de posto** (art. 195) | abandonar, sem ordem superior, o posto ou lugar de serviço que lhe tenha sido designado, ou o serviço que lhe cumpria, antes de terminá-lo | detenção, de 3 meses a 1 ano |
+| **Embriaguez em serviço** (art. 202) | embriagar-se o militar quando em serviço, ou apresentar-se embriagado para prestá-lo | detenção, de **6 meses a 2 anos** |
+| **Dormir em serviço** (art. 203) | dormir quando em serviço como oficial de quarto ou de ronda, ou em situação equivalente, ou, não sendo oficial, em serviço de sentinela, vigia, plantão ou outro de natureza semelhante | detenção, de 3 meses a 1 ano |
+
+:::juris Deserção: súmulas do STM
+- **Súmula 3 do STM**: não constituem excludentes de culpabilidade, nos crimes de deserção e insubmissão, alegações de ordem **particular ou familiar** desacompanhadas de provas.
+- **Súmula 12 do STM**: a praça **sem estabilidade** não pode ser denunciada por deserção sem ter **readquirido a condição de militar**, por meio da reinclusão, que é condição de procedibilidade.
+:::
+
+:::exemplo Na prática
+Um soldado PM falta ao serviço numa segunda-feira e não justifica a ausência. Enquanto não se completarem **mais de 8 dias**, há apenas ausência, que gera providências administrativas e disciplinares. Consumado o prazo, a unidade lavra o **termo de deserção**, e a praça sem estabilidade é excluída do serviço ativo. Se ela se apresentar ou for capturada, será reincluída e só então poderá ser denunciada.
+:::
+
+:::cp me
+Segundo o CPM, consuma-se o crime de deserção quando o militar se ausenta, sem licença, da unidade em que serve ou do lugar em que deve permanecer, por
+a) mais de 15 dias.
+b) mais de 30 dias.
+c) qualquer tempo, desde que sem justificativa.
+d) mais de 24 horas.
+e) mais de 8 dias.
+= E | Art. 187 do CPM.
+:::
+
+:::cp me
+Durante a madrugada, um soldado PM escalado como sentinela do portão de um batalhão é encontrado dormindo no posto. O fato configura
+a) abandono de posto.
+b) crime de dormir em serviço, crime propriamente militar.
+c) crime impropriamente militar de prevaricação.
+d) crime de desobediência previsto no Código Penal comum.
+e) mera transgressão disciplinar, sem relevância penal.
+= B | Art. 203 do CPM.
+:::
+
+# Resumo em pontos-chave
+
+- Propriamente militar: só o militar pratica, sem correspondente na lei comum. Impropriamente militar: existe também na lei comum e é militar pelo art. 9º. Por extensão: só na lei comum, militar pelo art. 9º, II (Lei 13.491/2017).
+- Consequências: prisão sem ordem judicial em crime propriamente militar e transgressão (art. 5º, LXI, da CF); crime militar próprio não gera reincidência no CP (art. 64, II); sem HC no mérito de punição disciplinar (art. 142, § 2º).
+- Motim: 2 ou mais militares, reclusão de 4 a 8 anos; revolta (armados): 8 a 20; cabeças +1/3. PM não pode fazer greve.
+- Violência contra superior: 3 meses a 2 anos; comandante da unidade ou oficial-general: 3 a 9; arma +1/3; morte 12 a 30; em serviço +1/6. Violência contra militar de serviço: 3 a 8 anos.
+- Desrespeito: diante de outro militar. Recusa de obediência: ordem sobre serviço, 1 a 2 anos. Crítica indevida: crítica pública a ato de superior.
+- Rigor excessivo, violência contra inferior (3 meses a 2 anos) e ofensa aviltante (1 a 2 anos), com penas da Lei 14.688/2023.
+- Deserção: mais de 8 dias, 6 meses a 2 anos, agravada para oficial; Súmulas 3 e 12 do STM. Abandono de posto, embriaguez em serviço (6 meses a 2 anos) e dormir em serviço.
+
+# Bateria de questões
+
+:::cp me
+O crime que só pode ser praticado por militar e que não encontra correspondente na legislação penal comum é denominado
+a) crime militar por extensão.
+b) crime comum conexo.
+c) crime funcional impróprio.
+d) crime propriamente militar.
+e) crime impropriamente militar.
+= D | É o caso da deserção e da insubordinação.
+:::
+
+:::cp me
+O furto de um fuzil da reserva de armamento de um batalhão, praticado por um cabo PM da ativa, é exemplo de crime
+a) político.
+b) propriamente militar.
+c) impropriamente militar.
+d) comum, julgado pela Justiça Comum.
+e) militar por extensão.
+= C | O furto existe também no CP e é militar pelo art. 9º, II, e, do CPM.
+:::
+
+:::cp me
+A Constituição Federal admite a prisão sem flagrante delito e sem ordem escrita e fundamentada de autoridade judiciária competente nos casos de
+a) crime cometido por civil contra instituição militar.
+b) qualquer crime militar.
+c) crime hediondo.
+d) transgressão militar ou crime propriamente militar, definidos em lei.
+e) crime impropriamente militar praticado em serviço.
+= D | Art. 5º, LXI, da CF.
+:::
+
+:::cp me
+No crime de motim, a pena é aumentada de 1/3 em relação
+a) aos cabeças.
+b) aos reservistas.
+c) aos que estavam de folga.
+d) aos militares de menor graduação.
+e) aos que se arrependerem.
+= A | Art. 149 do CPM. A revolta, praticada por agentes armados, tem pena maior.
+:::
+
+:::cp me
+Policiais militares reúnem-se, armados, ocupam o pátio de um batalhão e recusam obediência ao comandante. Segundo o CPM, o fato caracteriza, em tese,
+a) reunião ilícita, apenas.
+b) exercício regular do direito de greve.
+c) motim simples.
+d) desrespeito a superior.
+e) revolta.
+= E | Motim com agentes armados é revolta (art. 149, parágrafo único, do CPM).
+:::
+
+:::cp me
+O crime de desrespeito a superior, previsto no art. 160 do CPM, exige que a conduta seja praticada
+a) dentro do quartel, exclusivamente.
+b) diante de outro militar.
+c) por escrito.
+d) em tempo de guerra.
+e) com violência.
+= B | Sem a presença de outro militar, o fato pode ser outro crime ou transgressão.
+:::
+
+:::cp me
+A violência contra superior, segundo o CPM, tem a pena aumentada de 1/3 quando
+a) o agente é oficial.
+b) o agente é primário.
+c) praticada com arma.
+d) o superior é de mesmo posto.
+e) praticada fora do quartel.
+= C | Art. 157, § 2º, do CPM.
+:::
+
+:::cp me
+O militar que recusa obedecer a ordem do superior sobre assunto ou matéria de serviço comete o crime de
+a) recusa de obediência, que integra os crimes de insubordinação.
+b) motim.
+c) abandono de posto.
+d) desobediência do Código Penal comum.
+e) desrespeito a superior.
+= A | Art. 163 do CPM.
+:::
+
+:::cp me
+Embriagar-se o militar quando em serviço, ou apresentar-se embriagado para prestá-lo, constitui
+a) crime previsto apenas no Código de Trânsito.
+b) crime previsto no CPM, punido com detenção.
+c) apenas transgressão disciplinar.
+d) contravenção penal.
+e) agravante genérica, e não crime autônomo.
+= B | Art. 202 do CPM: detenção, de 6 meses a 2 anos.
+:::
+
+:::cp me
+Segundo a Súmula 3 do STM, nos crimes de deserção e de insubmissão, alegações de ordem particular ou familiar desacompanhadas de provas
+a) reduzem a pena pela metade.
+b) excluem a culpabilidade.
+c) excluem a ilicitude.
+d) não constituem excludentes de culpabilidade.
+e) extinguem a punibilidade.
+= D | Súmula 3 do STM.
+:::

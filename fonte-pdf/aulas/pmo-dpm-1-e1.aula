@@ -1,0 +1,285 @@
+---
+id: pmo-dpm-1-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal Militar
+materia_curta: Penal Militar
+assunto: Parte geral do Código Penal Militar
+etapa: 1
+total: 3
+titulo: Aplicação e especificidades da lei penal militar
+tempo: 90
+objetivos: Aplicar as regras do CPM sobre lei penal no tempo, tempo e lugar do crime ; Distinguir territorialidade e extraterritorialidade na lei penal militar ; Reconhecer quem é militar, superior e inferior para o CPM, com as mudanças da Lei 14.688/2023 ; Situar a Justiça Militar estadual e as súmulas de competência mais cobradas
+---
+# Introdução
+
+O **Código Penal Militar** (Decreto-Lei 1.001/1969, o CPM) é a lei que você, como oficial da PMERJ, vai aplicar e fazer aplicar durante toda a carreira. Ele tutela, além dos bens jurídicos comuns, dois valores próprios das instituições militares: a **hierarquia** e a **disciplina** (art. 42 da Constituição).
+
+O CPM foi escrito em 1969 e ficou décadas sem grandes reformas. Isso mudou com duas leis que caem muito em prova: a **Lei 13.491/2017**, que ampliou o conceito de crime militar, e a **Lei 14.688/2023**, que aproximou o CPM do Código Penal comum e da Constituição de 1988. Nesta etapa você vai estudar as regras de aplicação da lei penal militar e as peculiaridades que a distinguem do Direito Penal comum.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Tempo do crime**: teoria da **atividade** (art. 5º). **Lugar do crime**: **ubiquidade** para crimes comissivos, mas, nos **omissivos**, o lugar é onde a ação omitida **deveria** ser realizada (art. 6º).
+- **Extraterritorialidade incondicionada**: o CPM se aplica ao crime cometido fora do território nacional, **ainda que** o agente esteja sendo processado ou já tenha sido julgado no estrangeiro (art. 7º).
+- **Contagem de prazo**: inclui-se o dia do começo (art. 16).
+- **Militar estadual** só é julgado pela Justiça Militar estadual; o **civil** nunca é julgado por ela (Súmula 53 do STJ).
+:::
+
+# Princípios e lei penal militar no tempo
+
+O CPM abre com o **princípio da legalidade** (art. 1º): não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal. As regras de direito intertemporal seguem a lógica do Código Penal comum, com algumas particularidades de redação.
+
+| Situação | Regra do CPM |
+|---|---|
+| **Lei supressiva de incriminação** (abolitio criminis) | ninguém pode ser punido por fato que lei posterior deixa de considerar crime; cessam a execução e os efeitos penais da condenação (art. 2º) |
+| **Lei posterior mais benéfica** | retroage, aplicando-se aos fatos anteriores, ainda que já decididos por sentença transitada em julgado (art. 2º, § 1º) |
+| **Apuração da lei mais favorável** | as leis anterior e posterior são consideradas **separadamente**, cada uma no conjunto de suas normas aplicáveis ao fato (art. 2º, § 2º), o que afasta a combinação de leis |
+| **Medidas de segurança** | regem-se pela lei vigente ao tempo da **sentença**, prevalecendo, se diversa, a lei vigente ao tempo da **execução** (art. 3º) |
+| **Lei excepcional ou temporária** | aplica-se ao fato praticado durante sua vigência, mesmo depois de decorrido o período ou cessadas as circunstâncias que a determinaram (art. 4º): é **ultra-ativa** |
+
+:::pegadinha Combinação de leis
+No Direito Penal comum, a vedação à combinação de leis vem da jurisprudência (Súmula 501 do STJ, sobre a Lei de Drogas). No CPM ela está **escrita na lei**: o juiz compara as duas leis **em bloco** e aplica a que, inteira, for mais favorável. Uma alternativa que diga que o juiz pode "aproveitar a parte benéfica de cada uma" está errada.
+:::
+
+## Tempo e lugar do crime
+
+| | Regra | Teoria |
+|---|---|---|
+| **Tempo do crime** (art. 5º) | considera-se praticado no momento da **ação ou omissão**, ainda que outro seja o do resultado | **atividade** |
+| **Lugar do crime comissivo** (art. 6º) | onde se desenvolveu a atividade criminosa, no todo ou em parte, e ainda onde se produziu ou deveria produzir-se o resultado | **ubiquidade** |
+| **Lugar do crime omissivo** (art. 6º) | onde **deveria realizar-se a ação omitida** | regra própria do CPM |
+
+:::exemplo Na prática
+Um sargento, escalado para render a sentinela do paiol de um batalhão em Niterói, deixa dolosamente de comparecer e fica em casa, no Rio de Janeiro. Para o CPM, o lugar desse crime omissivo é o **batalhão em Niterói**, onde ele deveria ter agido, e não a sua residência. O CP comum não tem essa regra específica para a omissão, e é justamente esse detalhe que a banca explora.
+:::
+
+:::cp me
+Um cabo PM, de folga, efetua disparos contra um colega de farda, ambos em situação de atividade. A vítima é socorrida, mas morre dez dias depois, quando já havia entrado em vigor lei mais gravosa. Segundo o CPM, considera-se praticado o crime
+a) no momento em que o resultado se tornou inevitável, a critério do juiz.
+b) no momento da ação ou do resultado, à escolha da acusação.
+c) no momento do resultado, aplicando-se a lei mais gravosa.
+d) no momento da ação, ainda que outro seja o do resultado.
+e) no momento da instauração do inquérito policial militar.
+= D | O art. 5º do CPM adota a teoria da atividade, e a lei mais gravosa posterior não alcança o fato.
+:::
+
+# Lei penal militar no espaço
+
+O art. 7º do CPM manda aplicar a lei penal militar, sem prejuízo de convenções, tratados e regras de direito internacional, ao crime cometido **no todo ou em parte no território nacional**, ou **fora dele**, **ainda que, neste, esteja sendo processado ou tenha sido julgado** pela justiça estrangeira.
+
+Compare com o CP comum. No art. 7º do CP, a extraterritorialidade tem hipóteses incondicionadas e condicionadas, e várias exigem que o agente não tenha sido julgado ou absolvido no exterior. No CPM, a extraterritorialidade é **ampla e incondicionada**: não depende de entrada do agente no Brasil nem de dupla tipicidade.
+
+| Regra | Conteúdo |
+|---|---|
+| **Território nacional por extensão** (art. 7º, § 1º) | aeronaves e navios brasileiros onde quer que se encontrem, sob comando militar ou militarmente utilizados ou ocupados por ordem legal de autoridade competente, ainda que de propriedade privada |
+| **Ampliação** (art. 7º, § 2º) | também se aplica ao crime praticado a bordo de aeronave ou navio estrangeiro, desde que em lugar sujeito à administração militar e que o crime atente contra as instituições militares |
+| **Pena cumprida no estrangeiro** (art. 8º) | **atenua** a pena imposta no Brasil pelo mesmo crime, quando diversas, ou nela é **computada**, quando idênticas |
+
+:::atencao
+Para o oficial da PMERJ, o que mais importa na prática não é o crime cometido no exterior, mas a **competência territorial** dentro do Estado. Ainda assim, as bancas cobram o art. 7º do CPM justamente pelo contraste com o art. 7º do CP.
+:::
+
+# Quem é militar para o CPM
+
+## Militar, reserva e reforma
+
+O art. 22, com a redação da Lei 14.688/2023, considera **militar**, para a aplicação do Código, qualquer pessoa que, em tempo de paz ou de guerra, seja **incorporada às instituições militares** para nelas servir em posto, em graduação ou em sujeição à disciplina militar. A troca de "Forças Armadas" por "instituições militares" deixou claro que o conceito alcança também os **militares dos Estados**, isto é, policiais e bombeiros militares (art. 42 da CF).
+
+| Situação | Tratamento no CPM |
+|---|---|
+| **Militar da reserva ou reformado empregado na administração militar** | equipara-se ao militar em situação de atividade, para efeito da aplicação da lei penal militar (art. 12) |
+| **Militar da reserva ou reformado em geral** | conserva as responsabilidades e prerrogativas do posto ou graduação quando pratica crime militar ou quando contra ele é praticado crime militar (art. 13) |
+| **Defeito de incorporação ou de matrícula** | não exclui a aplicação da lei penal militar, salvo se alegado ou conhecido antes da prática do crime (art. 14) |
+| **Assemelhado** | figura **extinta**: o art. 21 foi revogado pela Lei 14.688/2023, e o termo foi retirado do art. 9º e de vários tipos penais |
+
+## Superior e inferior hierárquico
+
+A Lei 14.688/2023 reescreveu o art. 24 e passou a definir as duas formas de superioridade.
+
+| Forma | Quem é o superior |
+|---|---|
+| **Superioridade hierárquica** (art. 24, I) | o militar de posto ou graduação mais elevado, ou mais antigo, conforme o Estatuto dos Militares e, para os militares estaduais, a legislação do respectivo Estado |
+| **Superioridade funcional** (art. 24, II) | o militar que, em razão da **função**, exerce autoridade sobre outro de **igual posto ou graduação** |
+| **Inferior hierárquico** (parágrafo único) | o militar que está sujeito à autoridade do superior nessas condições |
+
+:::exemplo Na prática
+Dois primeiros-tenentes da mesma turma servem numa UPP. Um deles é designado comandante da companhia. Embora tenham o mesmo posto, o comandante é **superior funcional** do outro, e uma agressão do subordinado contra ele, em razão da função, pode configurar **violência contra superior**. No Estatuto da PMERJ (Lei 443/1981), a precedência entre militares de mesmo posto segue a **antiguidade**, o que também gera superioridade hierárquica.
+:::
+
+:::cp me
+De acordo com o art. 24 do CPM, na redação da Lei 14.688/2023, o militar que, em virtude da função, exerce autoridade sobre outro de igual posto ou graduação é considerado
+a) inferior hierárquico.
+b) superior.
+c) assemelhado.
+d) par funcional, sem relação de superioridade.
+e) comandante equiparado, apenas em tempo de guerra.
+= B | É a superioridade funcional do art. 24, II. A figura do assemelhado foi extinta pela mesma lei.
+:::
+
+# Outras regras da parte introdutória
+
+| Regra | Conteúdo |
+|---|---|
+| **Contagem de prazo** (art. 16) | no cômputo dos prazos **inclui-se o dia do começo**; contam-se os dias, meses e anos pelo calendário comum |
+| **Legislação especial** (art. 17) | as regras gerais do CPM aplicam-se aos fatos incriminados por lei penal militar especial, se esta não dispuser de modo diverso |
+| **Infrações disciplinares** (art. 19) | o CPM **não** compreende as infrações dos regulamentos disciplinares: transgressão disciplinar não é crime |
+| **Crimes em tempo de guerra** (art. 20) | aos crimes praticados em tempo de guerra, salvo disposição especial, aplicam-se as penas cominadas para o tempo de paz, com **aumento de 1/3** |
+| **Tempo de guerra** (art. 15) | começa com a declaração ou o reconhecimento do estado de guerra, ou com o decreto de mobilização, e termina quando ordenada a cessação das hostilidades |
+
+:::pegadinha Crime militar não é transgressão disciplinar
+O mesmo fato pode ser, ao mesmo tempo, **crime militar** e **transgressão disciplinar**, e as duas esferas são independentes. Mas o CPM, por si, não pune a transgressão (art. 19). Quem a pune é a administração militar, com base no regulamento disciplinar. Na PMERJ, o Regulamento Disciplinar é o Decreto estadual 6.579/1983.
+:::
+
+# A Justiça Militar estadual
+
+As especificidades da lei penal militar só fazem sentido quando você sabe **quem a aplica**. A Constituição organiza a Justiça Militar dos Estados no art. 125, §§ 3º a 5º.
+
+:::doc Constituição Federal, art. 125, §§ 4º e 5º (síntese)
+Compete à Justiça Militar estadual processar e julgar os **militares dos Estados** nos crimes militares definidos em lei e as ações judiciais contra **atos disciplinares** militares, ressalvada a competência do **júri** quando a vítima for **civil**, cabendo ao tribunal competente decidir sobre a **perda do posto e da patente** dos oficiais e da **graduação** das praças. Compete aos **juízes de direito** do juízo militar processar e julgar, **singularmente**, os crimes militares cometidos **contra civis** e as ações contra atos disciplinares, cabendo ao **Conselho de Justiça**, sob a presidência de juiz de direito, processar e julgar os demais crimes militares.
+:::
+
+| Ponto | Como funciona |
+|---|---|
+| **Primeira instância no RJ** | Auditoria da Justiça Militar estadual, com o juiz de direito e os Conselhos de Justiça (Especial, para oficiais; Permanente, para praças) |
+| **Segunda instância no RJ** | o **Tribunal de Justiça** do Estado, pois só São Paulo, Minas Gerais e Rio Grande do Sul têm Tribunal de Justiça Militar (a CF exige efetivo superior a 20 mil integrantes para criá-lo) |
+| **Civil** | **nunca** é julgado pela Justiça Militar estadual, ainda que pratique crime contra a instituição militar estadual (Súmula 53 do STJ) |
+| **Crime doloso contra a vida de civil** | vai ao **Tribunal do Júri** (CF, art. 125, § 4º; CPM, art. 9º, § 1º) |
+
+:::juris Súmulas de competência mais cobradas
+- **Súmula 53 do STJ**: compete à Justiça Comum Estadual processar e julgar **civil** acusado de crime contra instituições militares estaduais.
+- **Súmula 90 do STJ**: compete à Justiça Militar estadual julgar o policial militar pelo **crime militar**, e à Justiça Comum pelo **crime comum simultâneo** àquele. Não há unidade de processo entre as duas justiças.
+- **Súmula 6 do STJ**: compete à Justiça Comum julgar delito decorrente de **acidente de trânsito** com viatura da PM, **salvo** se autor e vítima forem policiais militares em situação de atividade.
+- **Súmula 75 do STJ**: compete à Justiça Comum julgar o policial militar por **promover ou facilitar a fuga** de preso de estabelecimento penal.
+- **Súmula 673 do STF**: o art. 125, § 4º, da CF **não impede** a perda da graduação de praça por **processo administrativo**.
+:::
+
+:::atencao
+Algumas dessas súmulas são anteriores à **Lei 13.491/2017**, que passou a considerar crime militar também os crimes previstos na legislação penal comum, quando praticados nas hipóteses do art. 9º do CPM. Por isso a antiga **Súmula 172 do STJ** (abuso de autoridade sempre na Justiça Comum) perdeu força: hoje, o abuso de autoridade praticado por PM em serviço pode ser crime militar. A Súmula 6 também é lida com cautela pela doutrina após a reforma. Se a questão pedir "segundo a Súmula", responda pelo enunciado; se pedir o entendimento atual, considere a Lei 13.491/2017.
+:::
+
+:::cp me
+Um cabo PM, em serviço, pratica crime militar de lesão corporal contra um civil durante uma abordagem no Rio de Janeiro. Pela Constituição Federal, o processo e o julgamento cabem
+a) ao Tribunal do Júri.
+b) à Justiça Comum Estadual, pois a vítima é civil.
+c) ao juiz de direito do juízo militar, singularmente.
+d) ao Conselho Especial de Justiça.
+e) ao Conselho Permanente de Justiça.
+= C | Crime militar contra civil que não seja doloso contra a vida fica com o juiz de direito singular (art. 125, § 5º, da CF).
+:::
+
+# Resumo em pontos-chave
+
+- CPM: Decreto-Lei 1.001/1969, reformado pelas Leis 13.491/2017 (ampliou o crime militar) e 14.688/2023 (aproximou do CP e da CF).
+- Lei no tempo: abolitio cessa execução e efeitos penais; lei benéfica retroage mesmo após o trânsito; leis comparadas em bloco, sem combinação (art. 2º, § 2º); medida de segurança pela lei da sentença ou, se diversa, da execução; lei excepcional e temporária ultra-ativas.
+- Tempo: atividade. Lugar: ubiquidade nos comissivos; nos omissivos, onde a ação deveria ser realizada.
+- Espaço: extraterritorialidade ampla, ainda que processado ou julgado no estrangeiro; pena cumprida lá atenua ou é computada (art. 8º).
+- Militar: incorporado às instituições militares, inclusive estaduais. Reserva e reforma: art. 12 (empregado na administração militar = ativa) e art. 13. Assemelhado extinto.
+- Superior: hierárquico ou funcional (art. 24); inferior hierárquico no parágrafo único.
+- Prazo inclui o dia do começo; CPM não pune transgressão disciplinar; tempo de guerra: +1/3.
+- Justiça Militar estadual julga só militares estaduais; civil nunca (Súmula 53). Contra civil: juiz singular; demais: Conselho de Justiça; doloso contra a vida de civil: júri. RJ sem TJM, segunda instância no TJRJ.
+
+# Bateria de questões
+
+:::cp me
+Segundo o Código Penal Militar, nos crimes omissivos, considera-se lugar do crime
+a) o lugar em que deveria realizar-se a ação omitida.
+b) o lugar onde o resultado se produziu, exclusivamente.
+c) a sede da unidade em que o agente é lotado, em qualquer caso.
+d) o lugar onde foi instaurado o inquérito policial militar.
+e) o domicílio do agente.
+= A | Regra própria do art. 6º do CPM para a omissão.
+:::
+
+:::cp me
+Sobre a aplicação da lei penal militar no espaço, é correto afirmar que o CPM
+a) não se aplica se o agente tiver sido absolvido no estrangeiro.
+b) exige dupla tipicidade para alcançar fatos ocorridos no exterior.
+c) só se aplica a crimes cometidos no território nacional.
+d) aplica-se ao crime cometido fora do território nacional apenas se o agente ingressar no Brasil.
+e) aplica-se ao crime cometido fora do território nacional, ainda que o agente esteja sendo processado ou tenha sido julgado pela justiça estrangeira.
+= E | Art. 7º do CPM: extraterritorialidade ampla e incondicionada.
+:::
+
+:::cp me
+Um policial militar foi condenado no estrangeiro e cumpriu pena por crime idêntico ao que agora responde no Brasil. Segundo o CPM, a pena cumprida no estrangeiro
+a) é irrelevante.
+b) só atenua a pena se houver tratado.
+c) dobra a pena imposta no Brasil.
+d) é computada na pena imposta no Brasil.
+e) impede nova condenação.
+= D | Pelo art. 8º, a pena cumprida no estrangeiro é computada quando idênticas e atenua quando diversas.
+:::
+
+:::cp me
+Quanto à lei penal militar no tempo, assinale a alternativa correta.
+a) Para reconhecer a lei mais favorável, a lei anterior e a posterior devem ser consideradas separadamente, cada qual no conjunto de suas normas aplicáveis ao fato.
+b) A lei posterior mais benéfica não retroage se houver sentença condenatória transitada em julgado.
+c) A lei excepcional ou temporária deixa de se aplicar aos fatos praticados durante sua vigência quando ela se encerra.
+d) Para reconhecer a lei mais favorável, o juiz pode combinar as partes benéficas da lei anterior e da posterior.
+e) As medidas de segurança regem-se sempre pela lei vigente ao tempo do fato.
+= A | Art. 2º, § 2º, do CPM. A lei benéfica retroage mesmo após o trânsito, e a lei excepcional ou temporária é ultra-ativa.
+:::
+
+:::cp me
+Em relação ao militar da reserva ou reformado, o CPM estabelece que
+a) perde as prerrogativas do posto ao passar para a inatividade.
+b) não pode ser vítima de crime militar.
+c) só responde por crime militar em tempo de guerra.
+d) é sempre considerado civil para efeitos penais.
+e) o empregado na administração militar equipara-se ao militar em situação de atividade, para efeito da aplicação da lei penal militar.
+= E | Art. 12 do CPM. O art. 13 ainda preserva as responsabilidades e prerrogativas do posto ou graduação.
+:::
+
+:::cp me
+A Lei 14.688/2023, que alterou o Código Penal Militar,
+a) revogou o art. 9º do CPM.
+b) criou a figura do assemelhado.
+c) revogou o conceito de assemelhado e o retirou do art. 9º e de diversos tipos penais.
+d) transferiu os crimes militares para a Justiça Comum.
+e) extinguiu a Justiça Militar estadual.
+= C | O art. 21 do CPM foi revogado, e a figura do assemelhado deixou de existir.
+:::
+
+:::cp me
+No cômputo dos prazos previstos no Código Penal Militar,
+a) contam-se apenas os dias úteis.
+b) inclui-se o dia do começo, contando-se os dias, os meses e os anos pelo calendário comum.
+c) aplica-se o calendário militar próprio.
+d) contam-se os meses sempre com 30 dias.
+e) exclui-se o dia do começo.
+= B | Art. 16 do CPM, mesma lógica do art. 10 do CP.
+:::
+
+:::cp me
+Um civil invadiu o quartel de um batalhão da PMERJ e furtou armamento da reserva da unidade. Segundo a Súmula 53 do STJ, o julgamento compete
+a) à Justiça Militar da União.
+b) à Justiça Federal.
+c) ao Tribunal de Justiça, originariamente.
+d) à Justiça Comum Estadual.
+e) à Auditoria da Justiça Militar estadual.
+= D | A Justiça Militar estadual julga apenas militares dos Estados (art. 125, § 4º, da CF).
+:::
+
+:::cp me
+Segundo a Constituição Federal, compete aos juízes de direito do juízo militar processar e julgar, singularmente,
+a) os crimes militares em tempo de guerra.
+b) todos os crimes militares praticados por oficiais.
+c) os crimes militares cometidos contra civis e as ações judiciais contra atos disciplinares militares.
+d) os crimes dolosos contra a vida de civis praticados por militares.
+e) os crimes militares praticados por praças.
+= C | Art. 125, § 5º, da CF. Os demais crimes militares ficam com o Conselho de Justiça, e o doloso contra a vida de civil vai ao júri.
+:::
+
+:::cp me
+Um soldado PM, em serviço, pratica crime militar de lesão corporal contra preso e, no mesmo contexto, comete crime comum não previsto como militar. Segundo a Súmula 90 do STJ,
+a) ambos serão julgados pela Justiça Comum.
+b) o crime militar será julgado pela Justiça Militar estadual e o crime comum pela Justiça Comum.
+c) prevalece o juízo do crime mais grave.
+d) o Tribunal de Justiça decidirá qual justiça julgará ambos.
+e) ambos serão julgados pela Justiça Militar estadual, por conexão.
+= B | Súmula 90 do STJ: não há unidade de processo entre a Justiça Militar e a Comum.
+:::

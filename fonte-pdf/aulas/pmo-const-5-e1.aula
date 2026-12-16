@@ -1,0 +1,276 @@
+---
+id: pmo-const-5-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Constitucional
+materia_curta: Direito Constitucional
+assunto: Ações constitucionais
+etapa: 1
+total: 4
+titulo: Habeas corpus e habeas data (Lei nº 9.507/1997)
+tempo: 90
+objetivos: Conhecer o cabimento, as espécies e a legitimidade do habeas corpus ; Aplicar a regra do art. 142, § 2º, sobre habeas corpus e punições disciplinares militares ; Dominar as hipóteses de cabimento do habeas data e a exigência de recusa administrativa ; Conhecer as súmulas do STF sobre habeas corpus mais cobradas
+---
+# Introdução
+
+Os remédios constitucionais são as garantias que a pessoa usa quando um direito seu é violado. Para o policial, eles têm dupla importância: muitas vezes são impetrados contra atos da própria polícia (o habeas corpus contra uma prisão ilegal, por exemplo) e, em outras, são o instrumento do próprio militar para se defender de um ato da Administração.
+
+Nesta aula você vai estudar os dois remédios que começam com "habeas": o habeas corpus, que protege a liberdade de locomoção, e o habeas data, que protege o direito de conhecer e corrigir informações pessoais em bancos de dados públicos. A regra mais cobrada em concursos militares está no art. 142, § 2º: não cabe habeas corpus em relação a punições disciplinares militares.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- HC protege a **liberdade de locomoção**; é **gratuito**, dispensa **advogado** e pode ser impetrado por **qualquer pessoa**, até de ofício pelo juiz.
+- **Preventivo** (ameaça, gera salvo-conduto) x **repressivo ou liberatório** (violência já consumada).
+- **Não cabe HC** em relação a **punições disciplinares militares** (art. 142, § 2º), mas o STF admite o exame da **legalidade** da punição (competência, procedimento, previsão legal), nunca do **mérito**.
+- Habeas data: conhecer ou **retificar** informações **da própria pessoa** em bancos de dados governamentais ou de caráter público; exige **recusa administrativa prévia**; é gratuito, mas exige advogado.
+:::
+
+# Habeas corpus
+
+:::doc Constituição Federal, art. 5º, LXVIII
+LXVIII - conceder-se-á "habeas-corpus" sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder;
+:::
+
+## Natureza e espécies
+
+O habeas corpus é uma **ação constitucional de natureza penal**, embora possa ser usado também fora do processo penal (prisão civil do devedor de alimentos, internação compulsória ilegal). Tem duas espécies:
+
+| Espécie | Situação | Resultado |
+|---|---|---|
+| **Preventivo** | a pessoa **se acha ameaçada** de sofrer violência ou coação | **salvo-conduto** |
+| **Repressivo** (liberatório) | a pessoa **já sofre** violência ou coação | **alvará de soltura** ou cessação da coação |
+
+O juiz e os tribunais podem conceder habeas corpus **de ofício**, quando verificarem, no curso de um processo, que alguém sofre ou está ameaçado de sofrer coação ilegal (art. 654, § 2º, do CPP).
+
+## Partes
+
+- **Impetrante**: quem pede. **Qualquer pessoa**, física ou jurídica, nacional ou estrangeira, **sem necessidade de advogado**, inclusive o próprio paciente e o Ministério Público.
+- **Paciente**: quem sofre ou está ameaçado de sofrer a coação. Só pode ser **pessoa física**.
+- **Autoridade coatora** (impetrado): quem pratica a coação. Pode ser **autoridade pública** ou **particular** (o diretor de hospital que impede a saída de paciente que não pagou a conta, por exemplo).
+
+:::atencao
+A **gratuidade** está no art. 5º, LXXVII: são gratuitas as ações de **habeas corpus** e **habeas data** e, na forma da lei, os atos necessários ao exercício da cidadania. A pessoa jurídica pode **impetrar** HC em favor de uma pessoa física, mas **não pode ser paciente**, porque não tem liberdade de locomoção.
+:::
+
+:::cp me
+Sobre o habeas corpus, é correto afirmar que
+a) a pessoa jurídica pode figurar como paciente.
+b) não pode ser concedido de ofício pelo juiz.
+c) depende do pagamento de custas.
+d) só pode ser impetrado por advogado.
+e) pode ser impetrado por qualquer pessoa, em seu favor ou de outrem, sem necessidade de advogado.
+= E | É ação gratuita e de legitimidade universal; o paciente é sempre pessoa física.
+:::
+
+## Habeas corpus e punições disciplinares militares
+
+:::doc Constituição Federal, art. 142, § 2º
+§ 2º Não caberá "habeas-corpus" em relação a punições disciplinares militares.
+:::
+
+A regra vale para os militares dos Estados por força do art. 42, § 1º. Ela protege a **hierarquia e a disciplina**: a decisão sobre a conveniência e a medida da punição cabe ao comandante, e não ao juiz.
+
+Mas o STF interpreta a regra de forma restrita. A vedação alcança o **mérito** da punição (a sua conveniência e oportunidade). Cabe habeas corpus para examinar os **pressupostos de legalidade**:
+
+1. a existência de **hierarquia** entre quem pune e quem é punido;
+2. o **poder disciplinar** (competência) da autoridade;
+3. o **ato** ligado à **função**;
+4. a **pena** suscetível de ser aplicada disciplinarmente, prevista em lei e regulamento.
+
+:::exemplo Na prática
+Um soldado recebe prisão disciplinar de 10 dias aplicada por um sargento que não tem competência para isso, sem qualquer procedimento de defesa. Cabe HC, porque a discussão é de **legalidade** (competência e devido processo). Se o soldado apenas alegar que a punição foi "rigorosa demais" para a falta cometida, não cabe HC, porque a discussão é de **mérito**.
+:::
+
+:::juris Exclusão e perda do posto (Súmula 694 do STF)
+"Não cabe habeas corpus contra a imposição da pena de exclusão de militar ou de perda de patente ou de função pública." Nessas situações, não há ameaça direta à liberdade de locomoção; o instrumento adequado é o mandado de segurança ou a ação ordinária.
+:::
+
+:::cp me
+Oficial da PM aplica a um cabo, sem procedimento e sem competência regulamentar, a punição de prisão disciplinar. Segundo o STF, o cabo
+a) deve impetrar habeas data.
+b) não pode impetrar habeas corpus, em nenhuma hipótese, por se tratar de punição disciplinar militar.
+c) pode impetrar habeas corpus para discutir a legalidade da punição, como a competência da autoridade e o procedimento.
+d) pode impetrar habeas corpus para discutir a conveniência e a oportunidade da punição.
+e) só pode recorrer à Justiça após cumprir a punição.
+= C | A vedação do art. 142, § 2º, alcança o mérito, não a legalidade.
+:::
+
+## Outras hipóteses em que não cabe habeas corpus
+
+| Situação | Fundamento |
+|---|---|
+| Contra decisão condenatória a **pena de multa**, ou processo por infração para a qual a pena **pecuniária** seja a única cominada | Súmula 693 do STF |
+| Quando **já extinta** a pena privativa de liberdade | Súmula 695 do STF |
+| Contra a imposição de **exclusão de militar** ou **perda de patente ou função** | Súmula 694 do STF |
+| Para discutir **afastamento de cargo**, **perda de direitos políticos** ou questões **patrimoniais** | não há ameaça à liberdade de locomoção |
+
+:::pegadinha Multa e liberdade
+Como a pena de multa não pode ser convertida em prisão, a condenação exclusivamente a multa não ameaça a liberdade de locomoção. Por isso não cabe HC (Súmula 693). O mesmo vale para quem já cumpriu integralmente a pena privativa de liberdade (Súmula 695).
+:::
+
+## Competência
+
+A competência para julgar o HC depende de quem é a **autoridade coatora** ou o **paciente**. Exemplos: se a coação parte de **delegado** ou de **policial militar**, o HC vai ao **juiz de primeiro grau**; se parte de um **juiz estadual**, ao **Tribunal de Justiça**; se o paciente é **Governador**, ao **STJ** (art. 105, I, c); se o paciente é o **Presidente da República**, ao **STF** (art. 102, I, d).
+
+# Habeas data
+
+:::doc Constituição Federal, art. 5º, LXXII
+LXXII - conceder-se-á "habeas-data":
+a) para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público;
+b) para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo;
+:::
+
+A Lei nº 9.507/1997 acrescentou uma terceira hipótese: a **anotação** nos assentamentos do interessado de **contestação ou explicação** sobre dado verdadeiro, mas justificável e que esteja sob pendência judicial ou amigável (art. 7º, III).
+
+## Características
+
+| Ponto | Regra |
+|---|---|
+| Objeto | informações **relativas à própria pessoa** do impetrante |
+| Bancos de dados | de **entidades governamentais** ou de **caráter público** (inclui entidades privadas que mantêm cadastros acessíveis a terceiros, como os serviços de proteção ao crédito) |
+| Interesse de agir | exige **prévia recusa** administrativa (Súmula 2 do STJ) |
+| Custas | **gratuito** (art. 5º, LXXVII) |
+| Advogado | **necessário** (ao contrário do HC) |
+| Natureza | **personalíssima**; o STF admite a impetração por herdeiros ou cônjuge para dados do falecido |
+| Prioridade | tem prioridade sobre todos os atos judiciais, **exceto habeas corpus e mandado de segurança** (art. 19) |
+
+## A recusa prévia
+
+A petição inicial deve ser instruída com a prova (art. 8º, parágrafo único, da Lei nº 9.507/1997):
+
+- da **recusa** ao acesso às informações ou do **decurso de mais de 10 dias** sem decisão;
+- da **recusa** em fazer a retificação ou do **decurso de mais de 15 dias** sem decisão;
+- da **recusa** em fazer a anotação ou do **decurso de mais de 15 dias** sem decisão.
+
+:::exemplo Na prática
+Um candidato eliminado na investigação social de um concurso para a PM quer saber quais informações a seu respeito constam do banco de dados da Secretaria de Polícia Militar. Primeiro, ele deve **requerer administrativamente**. Se o pedido for negado ou não for respondido em 10 dias, cabe habeas data. Se o que ele quer é ter **vista do processo administrativo** do concurso ou obter **certidão**, o instrumento correto é o **mandado de segurança**, e não o habeas data.
+:::
+
+:::pegadinha Habeas data x mandado de segurança x LAI
+Informações **pessoais** em bancos de dados: **habeas data**. Informações de **interesse coletivo ou geral**, ou de terceiros: Lei de Acesso à Informação e, se negado, **mandado de segurança**. Certidões para defesa de direitos: direito de certidão (art. 5º, XXXIV, b), protegido por **mandado de segurança**.
+:::
+
+:::cp me
+O habeas data
+a) depende do pagamento de custas.
+b) tem prioridade sobre o habeas corpus.
+c) pode ser impetrado para obter informações de interesse coletivo.
+d) exige, para o interesse de agir, a prova da recusa administrativa ou do decurso do prazo legal sem decisão.
+e) dispensa a assistência de advogado.
+= D | É a exigência do art. 8º, parágrafo único, da Lei nº 9.507/1997, e da Súmula 2 do STJ.
+:::
+
+# Resumo em pontos-chave
+
+- HC: liberdade de locomoção; ilegalidade ou abuso de poder; preventivo (salvo-conduto) ou repressivo; de ofício pelo juiz; gratuito; sem advogado; qualquer impetrante; paciente só pessoa física; coator público ou particular.
+- Art. 142, § 2º: não cabe HC em punições disciplinares militares quanto ao mérito; cabe quanto à legalidade (hierarquia, competência, ato ligado à função, pena prevista).
+- Súmulas do STF: 693 (multa), 694 (exclusão de militar e perda de patente), 695 (pena extinta).
+- HD: conhecer, retificar ou anotar informações da própria pessoa em bancos de dados governamentais ou de caráter público.
+- HD: prévia recusa (10 dias para acesso; 15 para retificação ou anotação); gratuito; exige advogado; prioridade, salvo HC e MS.
+- Vista de processo e certidão: mandado de segurança, não habeas data.
+
+# Bateria de questões
+
+:::cp me
+O habeas corpus preventivo é cabível quando o paciente
+a) se acha ameaçado de sofrer violência ou coação em sua liberdade de locomoção.
+b) teve o nome incluído em cadastro de inadimplentes.
+c) foi exonerado de cargo público.
+d) sofreu multa administrativa.
+e) já está preso ilegalmente.
+= A | O resultado do HC preventivo é a expedição de salvo-conduto.
+:::
+
+:::cp me
+Pode figurar como paciente no habeas corpus
+a) a pessoa jurídica.
+b) a pessoa física.
+c) o espólio.
+d) o órgão público.
+e) a massa falida.
+= B | Somente a pessoa natural tem liberdade de locomoção.
+:::
+
+:::cp me
+Segundo o art. 142, § 2º, da Constituição, aplicado aos militares estaduais,
+a) a punição disciplinar militar depende de autorização judicial.
+b) cabe habeas corpus contra qualquer punição disciplinar militar.
+c) não caberá habeas corpus em relação a punições disciplinares militares.
+d) cabe habeas data contra punições disciplinares.
+e) cabe habeas corpus apenas para os oficiais.
+= C | O STF, porém, admite HC para exame dos pressupostos de legalidade.
+:::
+
+:::cp me
+Segundo a Súmula 694 do STF, não cabe habeas corpus contra
+a) a imposição da pena de exclusão de militar ou de perda de patente ou de função pública.
+b) prisão em flagrante.
+c) condenação a pena privativa de liberdade.
+d) prisão civil do devedor de alimentos.
+e) prisão preventiva.
+= A | Essas sanções não afetam diretamente a liberdade de locomoção.
+:::
+
+:::cp me
+Não cabe habeas corpus contra decisão condenatória a pena de multa, segundo
+a) a Súmula 2 do STJ.
+b) a Súmula 695 do STF.
+c) a Súmula 691 do STF.
+d) a Súmula 693 do STF.
+e) a Súmula Vinculante 11.
+= D | A multa não pode ser convertida em prisão.
+:::
+
+:::cp me
+Diretor de hospital particular impede que paciente deixe o estabelecimento enquanto não pagar a conta. Nessa situação,
+a) cabe apenas mandado de segurança.
+b) cabe habeas data.
+c) cabe ação popular.
+d) não cabe habeas corpus, porque o coator é particular.
+e) cabe habeas corpus, que pode ser impetrado contra ato de particular.
+= E | O HC protege contra coação ilegal à liberdade de locomoção, venha de autoridade ou de particular.
+:::
+
+:::cp me
+O habeas data pode ser utilizado para
+a) obter vista de processo administrativo disciplinar.
+b) assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de bancos de dados de entidades governamentais ou de caráter público.
+c) obter informações sobre terceiros.
+d) obter certidão de tempo de serviço.
+e) anular ato administrativo lesivo ao patrimônio público.
+= B | Vista de processo e certidão se obtêm por mandado de segurança.
+:::
+
+:::cp me
+Na ação de habeas data para retificação de dados, a petição inicial deve ser instruída com a prova da recusa ou do decurso de mais de
+a) sessenta dias sem decisão.
+b) cinco dias sem decisão.
+c) dez dias sem decisão.
+d) quinze dias sem decisão.
+e) trinta dias sem decisão.
+= D | Para o acesso, o prazo é de mais de dez dias; para retificação e anotação, de mais de quinze.
+:::
+
+:::cp me
+Sobre o habeas corpus e o habeas data, é correto afirmar que
+a) ambos podem ter pessoa jurídica como paciente.
+b) ambos dispensam advogado.
+c) ambos são gratuitos, mas apenas o habeas corpus dispensa advogado.
+d) apenas o habeas data é gratuito.
+e) ambos dependem de recusa administrativa prévia.
+= C | A gratuidade está no art. 5º, LXXVII.
+:::
+
+:::cp me
+Habeas corpus contra ato de policial militar que mantém pessoa detida ilegalmente em batalhão deve ser julgado, em regra,
+a) pelo juiz de primeiro grau.
+b) pelo Tribunal de Justiça.
+c) pelo comandante-geral.
+d) pelo STF.
+e) pelo STJ.
+= A | A competência segue a hierarquia da autoridade coatora.
+:::

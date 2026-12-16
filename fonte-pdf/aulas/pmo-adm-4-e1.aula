@@ -1,0 +1,375 @@
+---
+id: pmo-adm-4-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Licitações e contratos
+etapa: 1
+total: 4
+titulo: Licitação: conceito, princípios, modalidades e procedimento
+tempo: 90
+objetivos: Entender o fundamento constitucional e o alcance da Lei nº 14.133/2021 ; Conhecer os princípios e objetivos da licitação ; Distinguir as cinco modalidades e os critérios de julgamento ; Dominar as fases do procedimento, o agente de contratação e os recursos
+---
+# Introdução
+
+Quando a Polícia Militar precisa comprar coletes balísticos, viaturas, combustível ou contratar a reforma de um quartel, ela não pode simplesmente escolher o fornecedor de que mais gosta. O dinheiro é público, e a Constituição exige um procedimento que dê a todos os interessados a mesma chance e que leve a Administração à proposta mais vantajosa. Esse procedimento é a **licitação**.
+
+:::doc Constituição Federal, art. 37, XXI
+XXI - ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, o qual somente permitirá as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações.
+:::
+
+A lei que regula o tema hoje é a **Lei nº 14.133/2021**, a Nova Lei de Licitações e Contratos. Ela substituiu a Lei nº 8.666/1993, a Lei do Pregão (Lei nº 10.520/2002) e boa parte do RDC (Lei nº 12.462/2011), que foram revogadas de vez em 30 de dezembro de 2023. Questões que ainda falem em "tomada de preços" ou "convite" estão tratando de modalidades que não existem mais.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Modalidades:** pregão, concorrência, concurso, leilão e diálogo competitivo. Tomada de preços e convite foram extintos.
+- **Fases (art. 17):** preparatória, divulgação, propostas e lances, julgamento, habilitação, recursal e homologação. Habilitação vem **depois** do julgamento, em regra.
+- **Critérios de julgamento:** menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance e maior retorno econômico.
+- **Agente de contratação**, pregoeiro e comissão de contratação.
+:::
+
+# Competência para legislar e alcance da lei
+
+Compete **privativamente à União** editar **normas gerais** de licitação e contratação (CF, art. 22, XXVII). Estados e Municípios podem editar normas específicas, desde que respeitem as gerais. Por isso a Lei nº 14.133/2021 vale para todos os entes federados.
+
+:::doc Lei nº 14.133/2021, art. 1º
+Art. 1º Esta Lei estabelece normas gerais de licitação e contratação para as Administrações Públicas diretas, autárquicas e fundacionais da União, dos Estados, do Distrito Federal e dos Municípios, e abrange:
+I - os órgãos dos Poderes Legislativo e Judiciário da União, dos Estados e do Distrito Federal e os órgãos do Poder Legislativo dos Municípios, quando no desempenho de função administrativa;
+II - os fundos especiais e as demais entidades controladas direta ou indiretamente pela Administração Pública.
+§ 1º Não são abrangidas por esta Lei as empresas públicas, as sociedades de economia mista e as suas subsidiárias, regidas pela Lei nº 13.303, de 30 de junho de 2016, ressalvado o disposto no art. 178 desta Lei.
+:::
+
+A PMERJ, que é órgão da Administração direta do Estado, segue a Lei nº 14.133/2021. Já uma empresa estatal, como uma companhia estadual de saneamento, licita pela Lei nº 13.303/2016 (a exceção do art. 178 são os crimes em licitações, que valem para todos).
+
+:::pegadinha Estatais ficam de fora
+A banca afirma que a Lei nº 14.133/2021 se aplica a "toda a Administração direta e indireta". Está errado: empresas públicas e sociedades de economia mista têm regime próprio na Lei nº 13.303/2016. Autarquias e fundações, sim, seguem a Lei nº 14.133/2021.
+:::
+
+# Princípios e objetivos
+
+A lei traz uma lista longa de princípios. Não tente decorar todos de uma vez. Ela junta os do art. 37 da CF (LIMPE) com princípios próprios da licitação.
+
+:::doc Lei nº 14.133/2021, art. 5º
+Art. 5º Na aplicação desta Lei, serão observados os princípios da legalidade, da impessoalidade, da moralidade, da publicidade, da eficiência, do interesse público, da probidade administrativa, da igualdade, do planejamento, da transparência, da eficácia, da segregação de funções, da motivação, da vinculação ao edital, do julgamento objetivo, da segurança jurídica, da razoabilidade, da competitividade, da proporcionalidade, da celeridade, da economicidade e do desenvolvimento nacional sustentável, assim como as disposições do Decreto-Lei nº 4.657, de 4 de setembro de 1942 (Lei de Introdução às Normas do Direito Brasileiro).
+:::
+
+Os mais cobrados:
+
+- **Vinculação ao edital:** o edital é a "lei interna" da licitação. Administração e licitantes ficam presos a ele.
+- **Julgamento objetivo:** as propostas são julgadas pelos critérios definidos no edital, e não pelo gosto da comissão.
+- **Segregação de funções:** a mesma pessoa não pode acumular funções sujeitas a riscos, como elaborar o edital, julgar as propostas e fiscalizar o contrato. É novidade da lei de 2021 e aparece muito em prova.
+- **Planejamento:** a contratação nasce de estudos técnicos preliminares e deve se compatibilizar com o plano de contratações anual e as leis orçamentárias.
+- **Desenvolvimento nacional sustentável:** a licitação também serve a objetivos ambientais e sociais.
+
+Os **objetivos** do processo licitatório estão no art. 11: selecionar a proposta apta a gerar o resultado de contratação **mais vantajoso**, inclusive quanto ao **ciclo de vida do objeto**; assegurar **tratamento isonômico** e justa competição; **evitar sobrepreço**, preços inexequíveis e superfaturamento; e incentivar a **inovação** e o desenvolvimento nacional sustentável.
+
+:::exemplo Ciclo de vida
+Na compra de viaturas, a proposta mais vantajosa não é necessariamente a de menor preço de aquisição. Um modelo um pouco mais caro, mas com consumo e manutenção bem menores ao longo de cinco anos, pode gerar o resultado mais vantajoso. É isso que a lei chama de considerar o ciclo de vida do objeto.
+:::
+
+:::cp me
+Na Lei nº 14.133/2021, o princípio segundo o qual as funções de elaborar o edital, conduzir o certame e fiscalizar o contrato não devem ser concentradas no mesmo agente, para reduzir riscos de erros e fraudes, é o da
+a) julgamento objetivo.
+b) competitividade.
+c) impessoalidade.
+d) segregação de funções.
+e) vinculação ao edital.
+= D | A segregação de funções, prevista no art. 5º, veda a concentração de funções sujeitas a riscos no mesmo agente, para reduzir a possibilidade de ocultação de erros e fraudes.
+:::
+
+# Modalidades de licitação
+
+A lei de 2021 prevê **cinco** modalidades e proíbe criar outras ou combinar as existentes (art. 28, § 2º).
+
+:::doc Lei nº 14.133/2021, art. 28
+Art. 28. São modalidades de licitação:
+I - pregão;
+II - concorrência;
+III - concurso;
+IV - leilão;
+V - diálogo competitivo.
+:::
+
+## Pregão
+
+É a modalidade **obrigatória** para aquisição de **bens e serviços comuns**, aqueles cujos padrões de desempenho e qualidade podem ser objetivamente definidos no edital, por especificações usuais de mercado (art. 6º, XIII e XLI). Critério de julgamento: **menor preço** ou **maior desconto**. Quem conduz é o **pregoeiro**.
+
+O pregão **não se aplica** a serviços técnicos especializados de natureza predominantemente intelectual nem a obras e serviços de engenharia, **exceto** serviços **comuns** de engenharia (art. 29, parágrafo único). Combustível, munição padronizada, material de escritório, manutenção predial comum: tudo isso é pregão.
+
+## Concorrência
+
+É a modalidade para **bens e serviços especiais** e para **obras e serviços comuns e especiais de engenharia** (art. 6º, XXXVIII). Admite os critérios menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço e maior retorno econômico. Pregão e concorrência seguem o **mesmo rito** procedimental comum do art. 17; a diferença está no objeto e nos critérios.
+
+:::pegadinha O valor não define mais a modalidade
+Na lei antiga, o valor estimado escolhia entre concorrência, tomada de preços e convite. Na Lei nº 14.133/2021, a modalidade é definida pela **natureza do objeto**, não pelo valor. Bem comum é pregão, ainda que a compra seja milionária.
+:::
+
+## Concurso
+
+Serve para escolher **trabalho técnico, científico ou artístico**, com **prêmio ou remuneração** ao vencedor (art. 6º, XXXIX). Critério: **melhor técnica ou conteúdo artístico**. Exemplo: concurso para escolher o projeto arquitetônico do novo quartel-general ou o hino de um batalhão. No concurso de projeto, o vencedor cede à Administração os direitos patrimoniais sobre ele.
+
+## Leilão
+
+Serve para **alienar** bens **imóveis** ou bens **móveis inservíveis ou legalmente apreendidos**, a quem oferecer o **maior lance** (art. 6º, XL). Pode ser conduzido por **leiloeiro oficial** ou por **servidor designado**. O leilão não exige registro cadastral prévio e **não tem fase de habilitação** (art. 31, § 4º). Exemplo: leilão de viaturas antigas baixadas do patrimônio da PM.
+
+## Diálogo competitivo
+
+É a novidade da lei. Usado quando a Administração não sabe exatamente qual solução precisa: contratações que envolvam **inovação tecnológica ou técnica**, em que a necessidade não pode ser satisfeita sem adaptar soluções disponíveis e as especificações não podem ser definidas com precisão (art. 32). A Administração **dialoga com licitantes previamente selecionados** para desenvolver alternativas, e depois eles apresentam proposta final.
+
+Detalhes frequentes: prazo mínimo de **25 dias úteis** para manifestação de interesse, e condução por **comissão de contratação** de pelo menos **3 servidores efetivos ou empregados públicos** dos quadros permanentes, admitido assessoramento técnico contratado (art. 32, § 1º, I e XI).
+
+| Modalidade | Objeto | Critério de julgamento |
+|---|---|---|
+| Pregão | Bens e serviços comuns (inclusive serviço comum de engenharia) | Menor preço ou maior desconto |
+| Concorrência | Bens e serviços especiais; obras e serviços de engenharia | Menor preço, maior desconto, melhor técnica, técnica e preço, maior retorno econômico |
+| Concurso | Trabalho técnico, científico ou artístico | Melhor técnica ou conteúdo artístico |
+| Leilão | Alienação de imóveis e de móveis inservíveis ou apreendidos | Maior lance |
+| Diálogo competitivo | Inovação, solução não definida pela Administração | Definido no edital, após o diálogo |
+
+Além das modalidades, existem **procedimentos auxiliares** (art. 78): credenciamento, pré-qualificação, procedimento de manifestação de interesse, sistema de registro de preços e registro cadastral. Eles **não são modalidades**, e a banca gosta de colocá-los na lista para confundir.
+
+:::cp me
+A Polícia Militar de um Estado pretende adquirir 500 coletes balísticos de nível de proteção padronizado, cujas especificações técnicas são usuais no mercado e podem ser objetivamente descritas no edital. Segundo a Lei nº 14.133/2021, a modalidade adequada é
+a) a concorrência, em razão do elevado valor da contratação.
+b) o pregão, por se tratar de bem comum.
+c) a tomada de preços.
+d) o diálogo competitivo, por se tratar de equipamento de segurança.
+e) o concurso.
+= B | Bens com padrões de desempenho e qualidade objetivamente definidos por especificações usuais de mercado são bens comuns, e o pregão é obrigatório para eles. O valor não define a modalidade, e a tomada de preços não existe mais.
+:::
+
+:::cp me
+A alienação de viaturas inservíveis de uma corporação policial deve ser realizada, segundo a Lei nº 14.133/2021, por meio de
+a) leilão, a quem oferecer o maior lance.
+b) diálogo competitivo.
+c) credenciamento.
+d) pregão, com critério de menor preço.
+e) concurso.
+= A | O leilão é a modalidade para alienação de bens imóveis ou de bens móveis inservíveis ou legalmente apreendidos, com critério de maior lance.
+:::
+
+:::cp me
+Não constitui modalidade de licitação prevista na Lei nº 14.133/2021
+a) o concurso.
+b) o pregão.
+c) o diálogo competitivo.
+d) o leilão.
+e) o sistema de registro de preços.
+= E | O sistema de registro de preços é procedimento auxiliar (art. 78), e não modalidade. As modalidades são pregão, concorrência, concurso, leilão e diálogo competitivo.
+:::
+
+# Critérios de julgamento
+
+O art. 33 prevê seis critérios:
+
+1. **menor preço**;
+2. **maior desconto** (sobre o preço de referência);
+3. **melhor técnica ou conteúdo artístico**;
+4. **técnica e preço** (ponderação de notas de técnica e de preço, escolhida quando o estudo técnico preliminar mostrar que a qualidade técnica é relevante);
+5. **maior lance**, no caso de leilão;
+6. **maior retorno econômico** (usado nos contratos de eficiência, em que o contratado é remunerado por percentual da economia que gerar para a Administração).
+
+O **modo de disputa** pode ser **aberto** (lances públicos e sucessivos) ou **fechado** (propostas em sigilo até a abertura), isolada ou conjuntamente. O modo **fechado isolado** é **vedado** nos critérios de menor preço ou maior desconto (art. 56, § 1º).
+
+# O procedimento: fases da licitação
+
+:::doc Lei nº 14.133/2021, art. 17
+Art. 17. O processo de licitação observará as seguintes fases, em sequência:
+I - preparatória;
+II - de divulgação do edital de licitação;
+III - de apresentação de propostas e lances, quando for o caso;
+IV - de julgamento;
+V - de habilitação;
+VI - recursal;
+VII - de homologação.
+§ 1º A fase referida no inciso V do caput deste artigo poderá, mediante ato motivado com explicitação dos benefícios decorrentes, anteceder as fases referidas nos incisos III e IV do caput deste artigo, desde que expressamente previsto no edital de licitação.
+§ 2º As licitações serão realizadas preferencialmente sob a forma eletrônica, admitida a utilização da forma presencial, desde que motivada (...).
+:::
+
+## Fase preparatória
+
+É a fase do **planejamento** (art. 18): descrição da necessidade com base em **estudo técnico preliminar**, termo de referência ou projeto, orçamento estimado, minuta do edital e do contrato, análise de riscos. Termina com o parecer do órgão de assessoramento jurídico.
+
+## Divulgação do edital e prazos mínimos
+
+O edital é publicado no Portal Nacional de Contratações Públicas (PNCP), e a lei fixa prazos mínimos entre a divulgação e a apresentação das propostas (art. 55). Os mais cobrados:
+
+| Objeto e critério | Prazo mínimo |
+|---|---|
+| Bens, menor preço ou maior desconto | 8 dias úteis |
+| Serviços comuns e obras e serviços comuns de engenharia, menor preço ou maior desconto | 10 dias úteis |
+| Serviços especiais e obras e serviços especiais de engenharia, menor preço ou maior desconto | 25 dias úteis |
+| Maior lance (leilão) | 15 dias úteis |
+| Técnica e preço ou melhor técnica | 35 dias úteis |
+| Contratação integrada | 60 dias úteis |
+
+## Propostas, julgamento e habilitação
+
+Na regra da nova lei, a Administração **primeiro julga as propostas** e **depois verifica a habilitação**, e só do licitante **mais bem classificado** (art. 63, II). Isso evita examinar a documentação de dezenas de empresas que nem chegariam perto de vencer. A inversão (habilitação antes do julgamento) é possível, mas precisa de ato motivado e previsão expressa no edital (art. 17, § 1º).
+
+São desclassificadas as propostas com vícios insanáveis, que desobedeçam às especificações técnicas, com **preços inexequíveis** ou **acima do orçamento estimado**, ou que não demonstrem exequibilidade quando exigido (art. 59).
+
+A **habilitação** verifica se o licitante tem condições de cumprir o contrato: habilitação jurídica, técnica, fiscal, social e trabalhista e econômico-financeira.
+
+## Recursos
+
+:::doc Lei nº 14.133/2021, arts. 165 e 168
+Art. 165. Dos atos da Administração decorrentes da aplicação desta Lei cabem:
+I - recurso, no prazo de 3 (três) dias úteis, contado da data de intimação ou de lavratura da ata, em face de: (...) b) julgamento das propostas; c) ato de habilitação ou inabilitação de licitante; d) anulação ou revogação da licitação; (...)
+II - pedido de reconsideração, no prazo de 3 (três) dias úteis, contado da data de intimação, relativamente a ato do qual não caiba recurso hierárquico.
+Art. 168. O recurso e o pedido de reconsideração terão efeito suspensivo do ato ou da decisão recorrida até que sobrevenha decisão final da autoridade competente.
+:::
+
+Contra o julgamento e a habilitação, a **intenção de recorrer** deve ser manifestada **imediatamente**, sob pena de preclusão, e a fase recursal é **única**, depois da habilitação.
+
+:::pegadinha Efeito suspensivo: regra oposta à da Lei nº 9.784
+No processo administrativo geral, o recurso **não** tem efeito suspensivo, em regra. Na Lei nº 14.133/2021, o recurso e o pedido de reconsideração **têm** efeito suspensivo (art. 168). A banca adora misturar as duas leis.
+:::
+
+## Encerramento: homologação, revogação ou anulação
+
+Encerradas as fases e os recursos, o processo vai à **autoridade superior**, que pode (art. 71): devolver para saneamento; **revogar** a licitação por conveniência e oportunidade; **anular** por ilegalidade insanável, de ofício ou por provocação; ou **adjudicar** o objeto e **homologar** a licitação. A adjudicação atribui o objeto ao vencedor; a homologação confirma a regularidade de todo o procedimento.
+
+## Quem conduz a licitação
+
+A licitação é conduzida pelo **agente de contratação**, designado entre **servidores efetivos ou empregados públicos dos quadros permanentes**, auxiliado por equipe de apoio (art. 8º). No pregão, ele se chama **pregoeiro**. Em licitação de bens ou serviços **especiais**, pode ser substituído por **comissão de contratação** de no mínimo **3 membros**, que respondem solidariamente, salvo quem registrar divergência fundamentada em ata.
+
+:::cp me
+Segundo a Lei nº 14.133/2021, em regra, a fase de habilitação
+a) só existe na modalidade concorrência.
+b) antecede a apresentação de propostas, devendo todos os licitantes apresentar documentos.
+c) é posterior ao julgamento das propostas, podendo ser invertida por ato motivado com previsão expressa no edital.
+d) foi extinta pela nova lei.
+e) é realizada pela autoridade superior após a homologação.
+= C | O art. 17 coloca a habilitação depois do julgamento, e o § 1º admite a inversão motivada e prevista no edital. O leilão não tem fase de habilitação.
+:::
+
+:::cp me
+Contra o ato de inabilitação de licitante, na Lei nº 14.133/2021, cabe recurso no prazo de
+a) três dias úteis, com efeito suspensivo.
+b) quinze dias, com efeito suspensivo apenas se houver caução.
+c) três dias corridos, sem efeito suspensivo.
+d) cinco dias úteis, sem efeito suspensivo.
+e) dez dias corridos, sem efeito suspensivo.
+= A | O art. 165, I, c, fixa três dias úteis, e o art. 168 dá efeito suspensivo ao recurso até a decisão final.
+:::
+
+# Resumo em pontos-chave
+
+- Licitação é exigência do art. 37, XXI, da CF. Normas gerais são da União (art. 22, XXVII).
+- A Lei nº 14.133/2021 vale para Administração direta, autárquica e fundacional de todos os entes; estatais seguem a Lei nº 13.303/2016. A Lei nº 8.666/1993 foi revogada em 30/12/2023.
+- Princípios campeões: vinculação ao edital, julgamento objetivo, segregação de funções, planejamento, desenvolvimento nacional sustentável.
+- Objetivos (art. 11): proposta mais vantajosa considerando o ciclo de vida, isonomia, evitar sobrepreço e superfaturamento, inovação.
+- Cinco modalidades: pregão (bens e serviços comuns), concorrência (especiais e engenharia), concurso (trabalho técnico, científico ou artístico), leilão (alienação, maior lance, sem habilitação) e diálogo competitivo (inovação). Proibido criar ou combinar.
+- Modalidade se define pelo objeto, não pelo valor.
+- Procedimentos auxiliares (credenciamento, pré-qualificação, PMI, registro de preços, registro cadastral) não são modalidades.
+- Fases: preparatória, divulgação, propostas e lances, julgamento, habilitação, recursal, homologação. Forma eletrônica preferencial.
+- Recurso: 3 dias úteis, com efeito suspensivo; intenção de recorrer imediata.
+- Agente de contratação (servidor efetivo ou empregado permanente); pregoeiro no pregão; comissão de pelo menos 3 membros nos bens e serviços especiais e no diálogo competitivo.
+
+# Bateria de questões
+
+:::cp me
+Compete privativamente à União legislar sobre
+a) licitações e contratos, de forma integral, vedada a edição de normas específicas pelos Estados.
+b) normas gerais de licitação e contratação, em todas as modalidades, para as administrações públicas diretas, autárquicas e fundacionais de todos os entes.
+c) apenas licitações da Administração federal.
+d) licitações das empresas estatais estaduais, exclusivamente.
+e) normas específicas de licitação dos Municípios.
+= B | É o art. 22, XXVII, da CF. Estados e Municípios podem editar normas específicas, respeitando as gerais.
+:::
+
+:::cp me
+São modalidades de licitação na Lei nº 14.133/2021:
+a) concorrência, concurso, leilão e credenciamento.
+b) pregão, tomada de preços, leilão e diálogo competitivo.
+c) concorrência, tomada de preços, convite, concurso e leilão.
+d) pregão, concorrência, concurso, leilão e diálogo competitivo.
+e) pregão, concorrência, convite e registro de preços.
+= D | São as cinco do art. 28. Tomada de preços e convite foram extintos; registro de preços e credenciamento são procedimentos auxiliares.
+:::
+
+:::cp me
+A respeito do diálogo competitivo, assinale a alternativa correta.
+a) Tem como critério obrigatório o maior lance.
+b) Dispensa a publicação de edital.
+c) Destina-se à aquisição de bens comuns de baixo valor.
+d) É utilizado quando a Administração já definiu com precisão as especificações técnicas do objeto.
+e) É restrito a contratações que envolvam inovação tecnológica ou técnica, entre outras condições, e é conduzido por comissão de pelo menos três servidores efetivos ou empregados públicos permanentes.
+= E | É o art. 32, caput e § 1º, XI. O diálogo serve justamente quando a Administração não consegue definir a solução com precisão.
+:::
+
+:::cp me
+Segundo a Lei nº 14.133/2021, o pregão
+a) é conduzido por comissão de no mínimo cinco membros.
+b) aplica-se a serviços técnicos especializados de natureza predominantemente intelectual.
+c) é obrigatório para aquisição de bens e serviços comuns, com critério de menor preço ou maior desconto.
+d) aplica-se a todas as obras de engenharia.
+e) só pode ser realizado na forma presencial.
+= C | É a definição do art. 6º, XLI. O pregão não serve para serviços intelectuais nem para obras, admitindo apenas serviços comuns de engenharia, e é conduzido pelo pregoeiro.
+:::
+
+:::cp me
+No leilão regido pela Lei nº 14.133/2021,
+a) não se exige registro cadastral prévio nem há fase de habilitação, e o certame pode ser conduzido por leiloeiro oficial ou servidor designado.
+b) só podem ser alienados bens imóveis.
+c) é obrigatória a contratação de leiloeiro oficial.
+d) há fase de habilitação idêntica à da concorrência.
+e) o critério de julgamento é o menor preço.
+= A | É o art. 31, caput e § 4º. O leilão alcança imóveis e móveis inservíveis ou legalmente apreendidos, com critério de maior lance.
+:::
+
+:::cp me
+Em uma licitação para compra de bens com critério de menor preço, o prazo mínimo entre a divulgação do edital e a apresentação das propostas é de
+a) 30 dias corridos.
+b) 45 dias úteis.
+c) 5 dias úteis.
+d) 8 dias úteis.
+e) 15 dias corridos.
+= D | É o art. 55, I, a, da Lei nº 14.133/2021.
+:::
+
+:::cp me
+Encerradas as fases de julgamento e habilitação e exauridos os recursos, a autoridade superior pode, entre outras providências,
+a) apenas homologar o resultado, sem possibilidade de revogação.
+b) revogar a licitação por conveniência e oportunidade, anulá-la por ilegalidade insanável ou adjudicar o objeto e homologar a licitação.
+c) anular a licitação somente mediante autorização judicial.
+d) escolher livremente outro licitante que não o vencedor.
+e) reabrir a fase de lances sem justificativa.
+= B | É o art. 71 da Lei nº 14.133/2021, que prevê ainda o retorno dos autos para saneamento de irregularidades.
+:::
+
+:::cp me
+O critério de julgamento em que o licitante é remunerado com base em percentual da economia que gerar para a Administração, típico dos contratos de eficiência, é o de
+a) maior desconto.
+b) técnica e preço.
+c) maior retorno econômico.
+d) melhor técnica.
+e) maior lance.
+= C | O maior retorno econômico é utilizado exclusivamente nos contratos de eficiência, em que se considera a economia gerada.
+:::
+
+:::cp me
+Sobre o agente de contratação na Lei nº 14.133/2021, é correto afirmar que
+a) responde solidariamente por todos os atos da equipe de apoio, mesmo quando induzido a erro.
+b) é obrigatoriamente substituído por comissão em todas as licitações.
+c) atua apenas após a homologação.
+d) pode ser qualquer pessoa contratada pela Administração.
+e) é designado entre servidores efetivos ou empregados públicos dos quadros permanentes e, no pregão, é chamado de pregoeiro.
+= E | É o art. 8º, caput, § 1º e § 5º. A comissão de contratação é facultativa nos bens e serviços especiais e obrigatória no diálogo competitivo.
+:::
+
+:::cp me
+A Lei nº 14.133/2021 não se aplica, em regra, às licitações
+a) das fundações públicas municipais.
+b) das empresas públicas e sociedades de economia mista, regidas pela Lei nº 13.303/2016.
+c) dos órgãos do Poder Judiciário no exercício de função administrativa.
+d) dos fundos especiais.
+e) das autarquias estaduais.
+= B | É o art. 1º, § 1º. As estatais seguem a Lei nº 13.303/2016, ressalvados os crimes do art. 178.
+:::

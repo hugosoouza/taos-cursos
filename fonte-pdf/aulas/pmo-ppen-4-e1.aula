@@ -1,0 +1,257 @@
+---
+id: pmo-ppen-4-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Competência e incidentes
+etapa: 1
+total: 5
+titulo: Competência
+tempo: 90
+objetivos: Distinguir competência absoluta e relativa e os critérios do art. 69 do CPP ; Definir o foro pelo lugar da infração e pelas regras especiais ; Separar a competência da Justiça Federal, da Militar e da Estadual ; Aplicar as regras de foro por prerrogativa de função e do Tribunal do Júri
+---
+# Introdução
+
+**Jurisdição** é o poder de julgar, que todo juiz tem. **Competência** é a medida desse poder: a parcela de casos que cada órgão pode julgar. Descobrir o juiz competente é o primeiro passo de qualquer processo, e um erro aqui pode anular tudo o que for feito.
+
+Para o oficial da PM, o tema é diário. Um crime praticado por policial militar em serviço vai para a Justiça Militar ou para a Justiça Comum? Uma ocorrência envolvendo bens da União vai para a Justiça Federal? O homicídio de um civil por um PM em serviço vai para o júri? Esta aula responde a essas perguntas.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Regra do lugar: **consumação** do crime (art. 70); na tentativa, o lugar do **último ato de execução**.
+- Competência **territorial é relativa**; matéria, pessoa e funcional são **absolutas**.
+- **Crime doloso contra a vida de civil** praticado por **militar estadual**: **Tribunal do Júri** (art. 125, § 4º, da CF).
+- **Súmula 122 do STJ**: crime federal conexo com estadual vai todo para a **Justiça Federal**.
+:::
+
+# Critérios e espécies de competência
+
+:::doc Código de Processo Penal, art. 69
+Art. 69. Determinará a competência jurisdicional: I - o lugar da infração; II - o domicílio ou residência do réu; III - a natureza da infração; IV - a distribuição; V - a conexão ou continência; VI - a prevenção; VII - a prerrogativa de função.
+:::
+
+| Competência | Natureza | Consequência do erro |
+|---|---|---|
+| **Em razão da matéria** (Justiça Militar, Eleitoral, Federal, Estadual, júri) | **absoluta** | nulidade absoluta; pode ser reconhecida a qualquer tempo, de ofício |
+| **Por prerrogativa de função** | **absoluta** | nulidade absoluta |
+| **Funcional** (fase do processo, grau de jurisdição) | **absoluta** | nulidade absoluta |
+| **Territorial** (lugar da infração, domicílio) | **relativa** | deve ser alegada no momento oportuno, sob pena de **preclusão** (Súmula 706 do STF trata da prevenção como nulidade relativa) |
+
+O roteiro para fixar a competência segue uma ordem: primeiro, qual **Justiça** (especial ou comum, federal ou estadual); depois, se há **foro por prerrogativa**; em seguida, o **foro** (comarca ou seção); por fim, o **juízo** dentro do foro (vara, júri, distribuição, prevenção).
+
+# Competência pelo lugar e pelo domicílio
+
+| Regra | Conteúdo |
+|---|---|
+| **Regra geral** (art. 70) | lugar em que se **consumar** a infração; na tentativa, o lugar em que for praticado o **último ato de execução** |
+| **Crime à distância** (art. 70, §§ 1º e 2º) | iniciada a execução no Brasil e consumado fora, competente o lugar do último ato no Brasil; o inverso, o lugar onde o crime produziu ou devia produzir resultado no Brasil |
+| **Estelionato por depósito, cheque sem fundos, transferência** (art. 70, § 4º) | competência do **domicílio da vítima**; havendo várias vítimas, pela prevenção |
+| **Lugar incerto** ou divisa entre jurisdições (art. 70, § 3º) | **prevenção** |
+| **Lugar desconhecido** (art. 72) | **domicílio ou residência do réu** |
+| **Ação privada exclusiva** (art. 73) | o querelante pode **preferir o foro do domicílio do réu**, mesmo conhecido o lugar da infração |
+| **Juizados Especiais** (art. 63 da Lei 9.099/1995) | lugar em que foi **praticada** a infração |
+
+:::exemplo Na prática
+Um homem é baleado em uma troca de tiros em Belford Roxo e morre dias depois em um hospital do Rio de Janeiro. Pela letra do art. 70, o foro seria o do resultado (Rio). A jurisprudência do STJ, porém, admite fixar a competência no **lugar da ação** nos crimes contra a vida quando isso facilita a **colheita das provas**, como a oitiva de testemunhas e os policiais que atenderam a ocorrência. É a chamada **teoria do esboço do resultado**, aplicada de forma excepcional.
+:::
+
+:::cp me
+Segundo a regra geral do CPP, a competência é determinada pelo lugar em que
+a) o réu for preso.
+b) o réu tiver domicílio.
+c) a infração se consumar, ou, no caso de tentativa, onde for praticado o último ato de execução.
+d) a vítima residir.
+e) o inquérito for instaurado.
+= C | Art. 70 do CPP.
+:::
+
+# Competência em razão da matéria
+
+## Justiça Militar
+
+:::doc Constituição Federal, art. 125, § 4º
+§ 4º Compete à Justiça Militar estadual processar e julgar os militares dos Estados, nos crimes militares definidos em lei e as ações judiciais contra atos disciplinares militares, ressalvada a competência do júri quando a vítima for civil, cabendo ao tribunal competente decidir sobre a perda do posto e da patente dos oficiais e da graduação das praças.
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Justiça Militar estadual** | julga **apenas militares dos Estados** (PM e Bombeiros); civil que comete crime contra a PM é julgado na Justiça **comum** |
+| **Justiça Militar da União** | julga crimes militares federais, inclusive praticados por **civis** em certas hipóteses |
+| **Lei 13.491/2017** | crime militar passou a abranger também crimes previstos na **legislação penal comum** (não só no CPM), quando praticados nas situações do art. 9º do CPM |
+| **Doloso contra a vida de civil** | militar **estadual**: **júri** (art. 125, § 4º, CF; art. 9º, § 1º, do CPM) |
+
+:::juris Súmulas do STJ sobre militares
+- **Súmula 6**: compete à Justiça Comum processar e julgar delito decorrente de **acidente de trânsito** envolvendo viatura de Polícia Militar, salvo se autor e vítima forem policiais militares em situação de atividade.
+- **Súmula 75**: compete à Justiça Comum processar e julgar o policial militar por crime de promover ou facilitar a **fuga de preso** de estabelecimento penal.
+- **Súmula 53**: compete à Justiça Comum estadual processar e julgar **civil** acusado de prática de crime contra instituições militares estaduais.
+:::
+
+## Justiça Federal (art. 109 da CF)
+
+| Hipótese | Exemplo |
+|---|---|
+| **IV** - crimes em detrimento de bens, serviços ou interesse da **União**, autarquias ou empresas públicas federais, excluídas as **contravenções** | roubo a agência dos Correios; crime contra servidor federal no exercício da função (Súmula 147 do STJ) |
+| **V** - crimes previstos em **tratado** quando iniciada a execução no país e o resultado ocorrer no estrangeiro, ou o inverso | tráfico **internacional** de drogas |
+| **V-A** - **grave violação de direitos humanos**, mediante incidente de deslocamento suscitado pelo **PGR** no STJ | caso de chacina em que o Estado se mostra incapaz de investigar |
+| **VI** - crimes contra a **organização do trabalho** (lesão coletiva) e, nos casos da lei, contra o **sistema financeiro** e a ordem econômico-financeira | |
+| **IX** - crimes cometidos a bordo de **navios ou aeronaves**, ressalvada a Justiça Militar | |
+| **XI** - disputa sobre **direitos indígenas** | crime isolado contra indígena vai para a Estadual (Súmula 140 do STJ) |
+
+:::pegadinha Sociedade de economia mista não é empresa pública
+Crime contra o **Banco do Brasil** ou a **Petrobras** (sociedades de economia mista) é da Justiça **Estadual** (Súmula 42 do STJ). Crime contra a **Caixa Econômica Federal** ou os **Correios** (empresas públicas) é da Justiça **Federal**. E **contravenção penal** é sempre da Justiça Estadual, mesmo contra a União (Súmula 38 do STJ).
+:::
+
+:::cp me
+Policiais militares prendem um homem que acabara de roubar uma agência dos Correios e, logo depois, uma agência do Banco do Brasil, ambas no mesmo dia, em contextos distintos. A competência para julgar os crimes é, respectivamente, da Justiça
+a) Federal e Estadual.
+b) Federal e Federal.
+c) Militar e Estadual.
+d) Estadual e Federal.
+e) Estadual e Estadual.
+= A | Art. 109, IV, da CF e Súmula 42 do STJ.
+:::
+
+# Prerrogativa de função e Tribunal do Júri
+
+| Autoridade | Tribunal competente nos crimes comuns |
+|---|---|
+| Presidente, Vice, membros do Congresso, ministros do STF, PGR (art. 102, I, b) | **STF** |
+| Governadores, desembargadores, membros dos Tribunais de Contas dos Estados (art. 105, I, a) | **STJ** |
+| Prefeitos (art. 29, X) | **Tribunal de Justiça**; em crime federal, o **TRF** (Súmula 702 do STF) |
+| Juízes estaduais e membros do MP estadual (art. 96, III) | **Tribunal de Justiça**, ressalvada a Justiça Eleitoral |
+
+:::atencao
+A **Lei 15.358/2026** (Lei Antifacção) retirou do júri os homicídios praticados por integrantes de facção, milícia ou grupo paramilitar no contexto do crime de domínio social estruturado, que passam às **Varas Criminais Colegiadas**. A regra é questionada por restringir a competência constitucional do júri. Confira o texto atualizado antes da prova.
+:::
+
+:::juris Alcance do foro por prerrogativa
+- **AP 937 (2018)**: o foro por prerrogativa de função alcança apenas crimes cometidos **durante o exercício do cargo** e **relacionados às funções** desempenhadas.
+- Em **2025**, o STF decidiu que o foro **se mantém** mesmo depois que a autoridade deixa o cargo, quando o crime foi praticado no cargo e em razão dele.
+- **Súmula Vinculante 45**: a competência constitucional do **Tribunal do Júri** prevalece sobre o foro por prerrogativa de função estabelecido **exclusivamente pela Constituição estadual**.
+:::
+
+:::cp me
+Segundo a Súmula Vinculante 45, a competência constitucional do Tribunal do Júri
+a) foi afastada pelo Pacote Anticrime.
+b) prevalece sobre o foro do STF.
+c) cede sempre ao foro por prerrogativa de função.
+d) prevalece sobre o foro por prerrogativa de função estabelecido exclusivamente pela Constituição estadual.
+e) só se aplica a crimes praticados por civis.
+= D | Súmula Vinculante 45.
+:::
+
+# Resumo em pontos-chave
+
+- Critérios do art. 69: lugar, domicílio, natureza, distribuição, conexão ou continência, prevenção, prerrogativa de função.
+- Absoluta: matéria, pessoa e funcional. Relativa: territorial (preclui se não alegada).
+- Lugar da consumação; tentativa: último ato de execução. Estelionato por depósito ou transferência: domicílio da vítima. Lugar desconhecido: domicílio do réu. Ação privada: querelante pode escolher o domicílio do réu.
+- Justiça Militar estadual só julga militares estaduais; civil contra a PM vai para a Justiça Comum (Súmula 53). Doloso contra a vida de civil por PM: júri. Lei 13.491/2017 ampliou o conceito de crime militar.
+- Justiça Federal: art. 109 da CF. Contravenção sempre Estadual (Súmula 38); economia mista é Estadual (Súmula 42); servidor federal no exercício é Federal (Súmula 147).
+- Foro: STF, STJ, TJ e TRF conforme o cargo; só crimes no cargo e em razão dele, mantido após a saída (STF, 2025). SV 45: júri prevalece sobre foro só da Constituição estadual.
+
+# Bateria de questões
+
+:::cp me
+É exemplo de competência relativa no processo penal a fixada em razão
+a) da matéria.
+b) do lugar da infração.
+c) da prerrogativa de função.
+d) da hierarquia do órgão julgador.
+e) da natureza da infração.
+= B | A competência territorial é relativa.
+:::
+
+:::cp me
+Não sendo conhecido o lugar da infração, a competência regular-se-á pelo
+a) domicílio da vítima.
+b) lugar da instauração do inquérito.
+c) foro da capital.
+d) lugar da prisão.
+e) domicílio ou residência do réu.
+= E | Art. 72 do CPP.
+:::
+
+:::cp me
+Nos crimes de estelionato praticados mediante transferência de valores, a competência será definida pelo local
+a) onde o autor sacou o dinheiro.
+b) da agência bancária do autor.
+c) do domicílio da vítima.
+d) da sede do banco.
+e) da prisão do autor.
+= C | Art. 70, § 4º, do CPP.
+:::
+
+:::cp me
+Nos casos de ação penal exclusivamente privada, o querelante
+a) poderá preferir o foro do domicílio ou residência do réu, ainda quando conhecido o lugar da infração.
+b) pode escolher qualquer comarca do país.
+c) deve propor a queixa no seu próprio domicílio.
+d) depende de autorização do MP para escolher o foro.
+e) deve sempre propor a queixa no lugar da infração.
+= A | Art. 73 do CPP.
+:::
+
+:::cp me
+Um policial militar estadual, em serviço, mata dolosamente um civil durante uma abordagem. A competência para o julgamento é
+a) da Justiça Militar da União.
+b) da Justiça Federal.
+c) do Tribunal de Justiça, originariamente.
+d) da Justiça Militar estadual.
+e) do Tribunal do Júri.
+= E | Art. 125, § 4º, da CF.
+:::
+
+:::cp me
+Um civil agride um policial militar em serviço durante uma ocorrência. Segundo o STJ, o crime será julgado
+a) pela Justiça Militar estadual.
+b) pela Justiça Comum estadual.
+c) pela Justiça Federal.
+d) pela Justiça Militar da União.
+e) pelo Tribunal do Júri.
+= B | Súmula 53 do STJ; a Justiça Militar estadual só julga militares.
+:::
+
+:::cp me
+Acidente de trânsito envolvendo viatura da Polícia Militar e veículo particular conduzido por civil será julgado pela
+a) Auditoria Militar da União.
+b) Corregedoria da PM.
+c) Justiça Militar estadual.
+d) Justiça Comum.
+e) Justiça Federal.
+= D | Súmula 6 do STJ.
+:::
+
+:::cp me
+As contravenções penais praticadas em detrimento de bens da União são julgadas pela
+a) Justiça Federal.
+b) Justiça Estadual.
+c) Justiça Militar.
+d) Justiça Eleitoral.
+e) Justiça do Trabalho.
+= B | Art. 109, IV, da CF e Súmula 38 do STJ.
+:::
+
+:::cp me
+Segundo o STJ, havendo conexão entre crime de competência federal e crime de competência estadual,
+a) prevalece o lugar do crime mais grave.
+b) cada crime é julgado em sua Justiça.
+c) compete à Justiça Federal o processo e julgamento unificado.
+d) prevalece a Justiça Estadual.
+e) o STJ decide caso a caso.
+= C | Súmula 122 do STJ.
+:::
+
+:::cp me
+O incidente de deslocamento de competência para a Justiça Federal, nas hipóteses de grave violação de direitos humanos, é suscitado pelo
+a) Governador do Estado perante o TJ.
+b) Defensor Público-Geral perante o STF.
+c) juiz da causa, de ofício.
+d) Ministro da Justiça perante o STF.
+e) Procurador-Geral da República perante o STJ.
+= E | Art. 109, V-A e § 5º, da CF.
+:::

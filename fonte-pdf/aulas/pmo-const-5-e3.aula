@@ -1,0 +1,287 @@
+---
+id: pmo-const-5-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Constitucional
+materia_curta: Direito Constitucional
+assunto: Ações constitucionais
+etapa: 3
+total: 4
+titulo: Ação popular (Lei nº 4.717/1965), ação civil pública e acesso à informação
+tempo: 90
+objetivos: Conhecer a legitimidade, o objeto e os efeitos da ação popular ; Identificar os legitimados e o objeto da ação civil pública ; Distinguir as funções do Ministério Público em cada ação ; Aplicar o direito de acesso à informação, de petição e de certidão
+---
+# Introdução
+
+Um batalhão compra viaturas por preço muito acima do de mercado, sem licitação regular. Um cidadão comum pode ir à Justiça pedir a anulação do contrato? Pode, por meio da ação popular. E o Ministério Público pode, pela ação civil pública, buscar a reparação do dano ao patrimônio público e a proteção de interesses de toda a coletividade.
+
+Nesta aula você vai estudar as duas ações de defesa de interesses coletivos que a Constituição menciona: a ação popular, entregue ao cidadão, e a ação civil pública, atribuída principalmente ao Ministério Público. Ao final, vai rever os direitos de informação, petição e certidão, que servem de base para o controle da Administração pela sociedade.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Ação popular: só o **cidadão** (eleitor) propõe; **pessoa jurídica não** (Súmula 365). Protege **patrimônio público, moralidade administrativa, meio ambiente e patrimônio histórico e cultural**. Autor **isento de custas e sucumbência**, salvo **má-fé**.
+- O **MP não propõe** ação popular, mas acompanha e pode **assumir** se o autor desistir.
+- Ação civil pública: **MP, Defensoria, entes federativos, autarquias, empresas públicas, fundações, sociedades de economia mista e associações** com um ano de constituição.
+- Ação popular prescreve em **5 anos**. Coisa julgada **erga omnes**, salvo improcedência **por falta de provas**.
+:::
+
+# Ação popular
+
+:::doc Constituição Federal, art. 5º, LXXIII
+LXXIII - qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência;
+:::
+
+## Legitimidade ativa
+
+Só o **cidadão**, entendido como o brasileiro (nato ou naturalizado, e o português equiparado) **no gozo dos direitos políticos**. A prova da cidadania é feita com o **título eleitoral** ou documento equivalente (art. 1º, § 3º, da Lei nº 4.717/1965). Não podem propor:
+
+- **pessoa jurídica** (Súmula 365 do STF);
+- **estrangeiro**;
+- quem está com os **direitos políticos suspensos**;
+- o **Ministério Público**.
+
+:::atencao
+O eleitor de 16 ou 17 anos, alistado, pode propor ação popular. Prevalece que ele não precisa de assistência para isso, porque exerce direito político. O cidadão também pode **habilitar-se como litisconsorte** ou assistente do autor (art. 6º, § 5º).
+:::
+
+## Legitimidade passiva
+
+A ação é proposta contra (art. 6º):
+
+- as **pessoas jurídicas** públicas ou privadas em nome das quais foi praticado o ato;
+- as **autoridades, funcionários ou administradores** que o autorizaram, aprovaram ou praticaram, ou que se omitiram;
+- os **beneficiários diretos** do ato.
+
+A pessoa jurídica de direito público cujo ato é impugnado pode **abster-se de contestar** ou até **atuar ao lado do autor**, se isso for útil ao interesse público (art. 6º, § 3º). É a chamada legitimação bifronte.
+
+## O Ministério Público na ação popular
+
+O MP **acompanha** a ação, cabendo-lhe apressar a produção da prova e promover a responsabilidade civil ou criminal dos culpados. É **vedado** ao MP assumir a **defesa** do ato impugnado (art. 6º, § 4º). Se o autor **desistir** ou der motivo à extinção, qualquer cidadão ou o **MP** pode **promover o prosseguimento** da ação (art. 9º).
+
+## Objeto e lesividade
+
+A ação popular busca **anular** o ato lesivo e **condenar** os responsáveis e beneficiários em **perdas e danos** (art. 11). O STF entende que, para a ação popular que questiona ato lesivo à **moralidade administrativa**, **não é necessária a prova de prejuízo material** aos cofres públicos (Tema 836).
+
+:::exemplo Na prática
+Um cidadão descobre que um secretário estadual nomeou a própria irmã para cargo em comissão subordinado a ele, em violação à Súmula Vinculante 13. Ele pode propor ação popular para anular a nomeação, por lesão à moralidade administrativa, mesmo sem demonstrar prejuízo financeiro concreto.
+:::
+
+## Processo e sentença
+
+| Ponto | Regra |
+|---|---|
+| Custas | autor **isento**, salvo **má-fé** comprovada |
+| Competência | juízo de **primeiro grau**, conforme a origem do ato, **mesmo contra o Presidente da República**: não há foro por prerrogativa de função em ação popular |
+| Prescrição | **5 anos** (art. 21) |
+| Coisa julgada | **erga omnes**, **exceto** se a ação for julgada improcedente **por deficiência de prova**; nesse caso, qualquer cidadão pode propor outra ação com idêntico fundamento, valendo-se de nova prova (art. 18) |
+| Reexame necessário | a sentença de **improcedência** ou de **carência** está sujeita ao duplo grau obrigatório (art. 19) |
+| Lide temerária | o autor que propõe ação manifestamente temerária é condenado ao **décuplo das custas** (art. 13) |
+
+:::pegadinha Reexame necessário invertido
+Na maioria das ações contra a Fazenda, o reexame necessário protege a Fazenda quando ela perde. Na ação popular é ao contrário: sobe obrigatoriamente a sentença que dá **razão ao réu** (improcedência ou carência), para proteger o interesse público defendido pelo autor.
+:::
+
+:::cp me
+Sobre a ação popular, é correto afirmar que
+a) pode ser proposta pelo Ministério Público.
+b) qualquer cidadão é parte legítima para propô-la, ficando isento de custas e do ônus da sucumbência, salvo comprovada má-fé.
+c) exige sempre a prova de prejuízo material aos cofres públicos.
+d) deve ser proposta no STF quando o ato for do Presidente da República.
+e) pode ser proposta por pessoa jurídica de direito privado.
+= B | É o art. 5º, LXXIII. Pessoa jurídica (Súmula 365) e MP não propõem; não há foro privilegiado.
+:::
+
+# Ação civil pública
+
+A Constituição menciona a ação civil pública entre as funções institucionais do Ministério Público (art. 129, III), mas **sem exclusividade**: a legitimação do MP **não impede a de terceiros** (art. 129, § 1º). A ação é regulada pela **Lei nº 7.347/1985**.
+
+## Objeto
+
+A ação civil pública protege, entre outros (art. 1º da Lei nº 7.347/1985):
+
+- o **meio ambiente**;
+- o **consumidor**;
+- bens e direitos de valor **artístico, estético, histórico, turístico e paisagístico**;
+- **qualquer outro interesse difuso ou coletivo**;
+- a **ordem econômica** e a **ordem urbanística**;
+- a **honra e a dignidade de grupos raciais, étnicos ou religiosos**;
+- o **patrimônio público e social**.
+
+:::atencao
+**Não cabe** ação civil pública para veicular pretensões que envolvam **tributos**, **contribuições previdenciárias**, o **FGTS** ou outros fundos de natureza institucional cujos beneficiários possam ser individualmente determinados (art. 1º, parágrafo único).
+:::
+
+## Legitimados (art. 5º)
+
+| Legitimados |
+|---|
+| **Ministério Público** |
+| **Defensoria Pública** |
+| **União, Estados, Distrito Federal e Municípios** |
+| **Autarquias, empresas públicas, fundações e sociedades de economia mista** |
+| **Associações** constituídas há pelo menos **um ano** e que incluam entre suas finalidades a proteção do bem jurídico em questão (o juiz pode dispensar o requisito de pré-constituição em caso de manifesto interesse social) |
+
+O cidadão, isoladamente, **não** pode propor ação civil pública: para ele, existe a ação popular.
+
+## Instrumentos
+
+- **Inquérito civil**: procedimento investigatório **exclusivo do Ministério Público**, para reunir elementos antes da ação (art. 8º, § 1º).
+- **Termo de ajustamento de conduta (TAC)**: os **órgãos públicos** legitimados podem tomar dos interessados compromisso de ajustamento de conduta às exigências legais, com eficácia de **título executivo extrajudicial** (art. 5º, § 6º). Associações não podem tomar TAC.
+- Se o MP não for parte, atuará obrigatoriamente como **fiscal da lei** (art. 5º, § 1º).
+- Em caso de desistência infundada ou abandono por associação legitimada, o **MP ou outro legitimado** assume a titularidade ativa (art. 5º, § 3º).
+
+:::exemplo Na prática
+Se uma operação policial mal planejada causa danos coletivos a moradores de uma comunidade, o Ministério Público ou a Defensoria Pública podem propor ação civil pública para obrigar o Estado a reparar os danos e adotar protocolos de atuação. A ação civil pública também é muito usada para exigir do Estado políticas de segurança, como a instalação de câmeras corporais.
+:::
+
+:::cp me
+Não possui legitimidade para propor ação civil pública, segundo a Lei nº 7.347/1985,
+a) a associação constituída há mais de um ano, com finalidade institucional pertinente.
+b) o Município.
+c) a Defensoria Pública.
+d) a sociedade de economia mista.
+e) o cidadão, isoladamente.
+= E | O cidadão dispõe da ação popular.
+:::
+
+# Comparação
+
+| | Ação popular | Ação civil pública |
+|---|---|---|
+| Autor | **cidadão** | MP, Defensoria, entes, entidades da Administração indireta, associações |
+| MP | acompanha; pode prosseguir se o autor desistir; não defende o ato | principal autor; se não for parte, atua como fiscal |
+| Objeto | anular ato lesivo ao patrimônio público, moralidade, meio ambiente, patrimônio histórico e cultural | interesses difusos, coletivos e individuais homogêneos em geral |
+| Custas | autor isento, salvo má-fé | associação autora isenta, salvo má-fé (art. 18) |
+
+# Informação, petição e certidão
+
+:::doc Constituição Federal, art. 5º, XXXIII e XXXIV
+XXXIII - todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado;
+XXXIV - são a todos assegurados, independentemente do pagamento de taxas:
+a) o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder;
+b) a obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal;
+:::
+
+- O direito à informação do inciso XXXIII é regulamentado pela **Lei de Acesso à Informação** (Lei nº 12.527/2011), estudada em Direito Administrativo: pedido sem necessidade de motivação, resposta em até **20 dias**, prorrogáveis por mais **10**.
+- O **direito de petição** e o de **certidão** são **gratuitos** e independem de advogado.
+- O inciso XIV assegura a todos o acesso à informação e resguarda o **sigilo da fonte**, quando necessário ao exercício profissional (jornalistas, por exemplo).
+
+:::pegadinha Qual remédio usar?
+Negada uma **certidão** ou uma informação de interesse **coletivo**, o instrumento judicial é o **mandado de segurança**. Negada informação sobre a **própria pessoa** em banco de dados público, é o **habeas data**. A confusão entre os dois é uma das pegadinhas preferidas.
+:::
+
+# Resumo em pontos-chave
+
+- Ação popular: cidadão (título de eleitor); não podem PJ (Súmula 365), estrangeiro, MP.
+- Objeto: anular ato lesivo ao patrimônio público, moralidade administrativa, meio ambiente, patrimônio histórico e cultural; dispensa prova de prejuízo material para moralidade (Tema 836).
+- Réus: pessoas jurídicas, autoridades e beneficiários; a PJ pública pode atuar ao lado do autor.
+- MP: acompanha, não defende o ato, pode prosseguir se o autor desistir.
+- Isenção de custas salvo má-fé; primeiro grau, sem foro privilegiado; prescrição de 5 anos; coisa julgada erga omnes salvo improcedência por falta de provas; reexame da improcedência.
+- ACP: MP (inquérito civil exclusivo), Defensoria, entes, indireta, associações com 1 ano. TAC só por órgãos públicos. Não cabe para tributos, contribuições previdenciárias e FGTS.
+- Informação (XXXIII), petição e certidão (XXXIV) gratuitas. Certidão negada: MS. Dado pessoal: habeas data.
+
+# Bateria de questões
+
+:::cp me
+É parte legítima para propor ação popular
+a) o Ministério Público.
+b) o partido político.
+c) a pessoa jurídica de direito privado.
+d) o cidadão no gozo dos direitos políticos.
+e) o estrangeiro residente no Brasil.
+= D | A prova da cidadania é feita com o título eleitoral.
+:::
+
+:::cp me
+A ação popular pode ser proposta para anular ato lesivo
+a) apenas ao meio ambiente.
+b) apenas ao patrimônio público.
+c) ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural.
+d) apenas a direitos individuais do autor.
+e) a direitos do consumidor, exclusivamente.
+= C | É o art. 5º, LXXIII.
+:::
+
+:::cp me
+Se o autor da ação popular desistir da ação,
+a) qualquer cidadão ou o Ministério Público pode promover o prosseguimento da ação.
+b) a pessoa jurídica ré assume o polo ativo.
+c) o juiz arquiva os autos.
+d) o autor é condenado ao décuplo das custas.
+e) o processo é extinto obrigatoriamente.
+= A | É o art. 9º da Lei nº 4.717/1965.
+:::
+
+:::cp me
+Ação popular julgada improcedente por deficiência de prova
+a) faz coisa julgada erga omnes, impedindo nova ação.
+b) não impede que qualquer cidadão proponha outra ação com idêntico fundamento, valendo-se de nova prova.
+c) só pode ser reproposta pelo Ministério Público.
+d) gera condenação do autor em honorários.
+e) só pode ser reproposta após cinco anos.
+= B | É a coisa julgada secundum eventum probationis do art. 18.
+:::
+
+:::cp me
+A ação popular contra ato praticado pelo Governador do Estado deve ser proposta
+a) no STF.
+b) na Assembleia Legislativa.
+c) no Tribunal de Justiça.
+d) no STJ.
+e) no juízo de primeiro grau competente.
+= E | Não há foro por prerrogativa de função em ação popular.
+:::
+
+:::cp me
+O prazo prescricional da ação popular é de
+a) 5 anos.
+b) 10 anos.
+c) 20 anos.
+d) 120 dias.
+e) 2 anos.
+= A | É o art. 21 da Lei nº 4.717/1965.
+:::
+
+:::cp me
+O inquérito civil, instrumento de investigação prévia à ação civil pública, é atribuição
+a) das associações.
+b) de qualquer legitimado.
+c) exclusiva do Ministério Público.
+d) da Defensoria Pública.
+e) da autoridade policial.
+= C | É o art. 8º, § 1º, da Lei nº 7.347/1985.
+:::
+
+:::cp me
+Não pode ser objeto de ação civil pública pretensão que envolva
+a) honra e dignidade de grupos raciais.
+b) dano ao meio ambiente.
+c) lesão ao patrimônio histórico.
+d) tributos.
+e) ordem urbanística.
+= D | É a vedação do art. 1º, parágrafo único, da Lei nº 7.347/1985.
+:::
+
+:::cp me
+O compromisso de ajustamento de conduta, com eficácia de título executivo extrajudicial, pode ser tomado
+a) pelo cidadão.
+b) pelo juiz, de ofício.
+c) pela autoridade policial.
+d) por qualquer associação.
+e) pelos órgãos públicos legitimados à ação civil pública.
+= E | É o art. 5º, § 6º.
+:::
+
+:::cp me
+Um militar teve negada, pela Administração, certidão de tempo de serviço necessária para a defesa de seus direitos. O remédio constitucional adequado é o
+a) mandado de injunção.
+b) ação popular.
+c) habeas data.
+d) mandado de segurança.
+e) habeas corpus.
+= D | O direito de certidão (art. 5º, XXXIV, b) é protegido por mandado de segurança.
+:::

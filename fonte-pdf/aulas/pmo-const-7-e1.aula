@@ -1,0 +1,284 @@
+---
+id: pmo-const-7-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Constitucional
+materia_curta: Direito Constitucional
+assunto: Organização dos Poderes
+etapa: 1
+total: 5
+titulo: Poder Legislativo
+tempo: 90
+objetivos: Conhecer a estrutura do Congresso Nacional e as competências de cada Casa ; Aplicar as imunidades parlamentares, inclusive na prisão em flagrante de parlamentar ; Conhecer os poderes e limites das CPIs ; Dominar as etapas do processo legislativo e as regras das medidas provisórias
+---
+# Introdução
+
+Imagine que a guarnição prenda em flagrante um deputado estadual que está traficando drogas. O que fazer? A prisão é possível, porque o tráfico é crime inafiançável, mas os autos devem ser remetidos à Assembleia Legislativa em 24 horas, e a Casa pode, pelo voto da maioria dos seus membros, resolver sobre a prisão. Regras como essa, das imunidades parlamentares, interessam diretamente ao policial.
+
+Nesta aula você vai estudar o Poder Legislativo: a estrutura do Congresso, as competências da Câmara e do Senado, o estatuto dos congressistas, as comissões parlamentares de inquérito e o processo legislativo, incluindo as medidas provisórias.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Câmara: **representantes do povo**, sistema **proporcional**, de **8 a 70** deputados por Estado, mandato de **4 anos**. Senado: **representantes dos Estados e do DF**, sistema **majoritário**, **3 senadores** por Estado, mandato de **8 anos**.
+- Imunidade **material**: inviolabilidade por **opiniões, palavras e votos**. Imunidade **formal**: prisão só em **flagrante de crime inafiançável**, com autos à Casa em **24 horas**.
+- CPI: requerimento de **1/3**, **fato determinado**, **prazo certo**; tem poderes de investigação de autoridade judicial, mas **não** pode interceptar telefone, fazer busca domiciliar nem decretar prisão (salvo flagrante).
+- Medida provisória: **60 + 60 dias**; tranca a pauta após **45 dias**; não trata de **direito penal**, processual penal, processual civil, nacionalidade, direitos políticos e eleitoral.
+:::
+
+# Estrutura
+
+O Poder Legislativo federal é **bicameral**: o **Congresso Nacional** é composto pela **Câmara dos Deputados** e pelo **Senado Federal** (art. 44). Nos Estados, no DF e nos Municípios, o Legislativo é **unicameral** (Assembleia Legislativa, Câmara Legislativa e Câmara Municipal).
+
+| | Câmara dos Deputados | Senado Federal |
+|---|---|---|
+| Representa | o **povo** | os **Estados** e o **DF** |
+| Sistema eleitoral | **proporcional** | **majoritário** |
+| Número | proporcional à população, mínimo de **8** e máximo de **70** por Estado; **4** por Território | **3** por Estado e pelo DF, cada um com **2 suplentes** |
+| Mandato | **4 anos** | **8 anos** (duas legislaturas) |
+| Renovação | total, a cada 4 anos | alternadamente, de **1/3 e 2/3**, a cada 4 anos |
+| Idade mínima | 21 anos | 35 anos |
+
+**Legislatura** é o período de **4 anos** (art. 44, parágrafo único). **Sessão legislativa ordinária** é o período anual de reunião: de **2 de fevereiro a 17 de julho** e de **1º de agosto a 22 de dezembro** (art. 57).
+
+# Competências
+
+## Congresso Nacional
+
+- **Art. 48**: o Congresso legisla, **com sanção do Presidente**, sobre as matérias de competência da União (tributos, orçamento, efetivo das Forças Armadas, criação de cargos, entre outras).
+- **Art. 49**: competências **exclusivas**, exercidas por **decreto legislativo**, **sem sanção**. Entre elas: **aprovar o estado de defesa e a intervenção federal, autorizar o estado de sítio**, ou suspender qualquer dessas medidas (IV); **sustar os atos normativos do Executivo que exorbitem do poder regulamentar** (V); julgar anualmente as contas do Presidente (IX); **autorizar referendo e convocar plebiscito** (XV).
+
+## Câmara dos Deputados (art. 51) e Senado Federal (art. 52)
+
+| Câmara (privativas) | Senado (privativas) |
+|---|---|
+| **autorizar**, por **2/3** dos seus membros, a instauração de processo contra o Presidente, o Vice e os Ministros de Estado | **processar e julgar** o Presidente e o Vice nos **crimes de responsabilidade**, e os Ministros de Estado e os Comandantes das Forças Armadas nos crimes conexos |
+| proceder à tomada de contas do Presidente quando não apresentadas no prazo | processar e julgar os **Ministros do STF**, os membros do CNJ e do CNMP, o **PGR** e o **AGU** nos crimes de responsabilidade |
+| elaborar o seu regimento e dispor sobre sua organização | **aprovar** a escolha de magistrados (nos casos da Constituição), Ministros do TCU, Presidente e diretores do Banco Central, PGR e chefes de missão diplomática |
+| | **suspender a execução** de lei declarada inconstitucional pelo STF (X) |
+
+:::atencao
+No **impeachment** do Presidente, a **Câmara** faz o juízo de **admissibilidade** (2/3), e o **Senado** **processa e julga**, sob a presidência do **Presidente do STF**. A condenação exige **2/3** dos votos do Senado e gera **perda do cargo** com **inabilitação** por **8 anos** para o exercício de função pública (art. 52, parágrafo único).
+:::
+
+# Estatuto dos congressistas
+
+## Imunidade material
+
+:::doc Constituição Federal, art. 53, caput
+Art. 53. Os Deputados e Senadores são invioláveis, civil e penalmente, por quaisquer de suas opiniões, palavras e votos.
+:::
+
+A imunidade **material** exclui a responsabilidade **civil e penal** pelas manifestações ligadas ao exercício do mandato. Dentro da Casa, a proteção é ampla; fora dela, exige **nexo** com a função parlamentar. Ela **não** protege discursos que incitem a violência ou ataquem a ordem democrática, segundo o STF.
+
+## Imunidade formal (prisão e processo)
+
+:::doc Constituição Federal, art. 53, § 2º
+§ 2º Desde a expedição do diploma, os membros do Congresso Nacional não poderão ser presos, salvo em flagrante de crime inafiançável. Nesse caso, os autos serão remetidos dentro de vinte e quatro horas à Casa respectiva, para que, pelo voto da maioria de seus membros, resolva sobre a prisão.
+:::
+
+- **Prisão**: só em **flagrante de crime inafiançável**. Os autos vão à Casa em **24 horas**, que decide pela **maioria absoluta** dos seus membros.
+- **Processo**: recebida a denúncia contra parlamentar por **crime ocorrido após a diplomação**, o STF dá ciência à Casa, que, por iniciativa de partido político nela representado e pelo voto da **maioria** dos seus membros, pode **sustar o andamento** da ação até a decisão final. O pedido de sustação deve ser apreciado em **45 dias**, e a sustação **suspende a prescrição** (art. 53, §§ 3º a 5º).
+- **Foro**: os parlamentares federais são julgados pelo **STF** (art. 53, § 1º). O STF restringiu o foro aos crimes cometidos **durante o exercício do cargo e relacionados às funções** (AP 937) e, em 2025, passou a entender que o foro se **mantém** mesmo após o fim do mandato para esses crimes.
+- **Testemunho**: os parlamentares não são obrigados a testemunhar sobre informações recebidas ou prestadas em razão do mandato (§ 6º).
+- **Incorporação às Forças Armadas** de parlamentares, ainda que militares e em tempo de guerra, depende de **prévia licença** da Casa (§ 7º).
+
+:::exemplo Na prática
+Os **deputados estaduais** têm as mesmas imunidades dos federais (art. 27, § 1º). Assim, se um deputado estadual do RJ for flagrado praticando crime **inafiançável**, a prisão em flagrante é possível, mas os autos devem ir à **ALERJ** em 24 horas. Se o crime for **afiançável**, não cabe prisão em flagrante. Já os **vereadores** só têm imunidade **material**, na **circunscrição do Município** (art. 29, VIII), e podem ser presos em flagrante normalmente.
+:::
+
+:::cp me
+Desde a expedição do diploma, os membros do Congresso Nacional
+a) não poderão ser presos, salvo em flagrante de crime inafiançável, devendo os autos ser remetidos à Casa respectiva em 24 horas.
+b) podem ser presos preventivamente por ordem de qualquer juiz.
+c) só podem ser presos após autorização prévia da Casa.
+d) podem ser presos em flagrante de qualquer crime.
+e) não podem ser presos em nenhuma hipótese.
+= A | É o art. 53, § 2º; a Casa resolve sobre a prisão pela maioria de seus membros.
+:::
+
+## Incompatibilidades e perda do mandato
+
+Os parlamentares não podem, desde a **expedição do diploma**, firmar contrato com pessoa jurídica de direito público (salvo cláusulas uniformes) nem aceitar cargo demissível *ad nutum* nessas entidades; e, desde a **posse**, ser proprietários ou diretores de empresa que goze de favor decorrente de contrato com o Poder Público, ocupar cargo demissível *ad nutum*, patrocinar causa em que essas entidades sejam interessadas ou ser titulares de mais de um mandato eletivo (art. 54).
+
+Perdem o mandato (art. 55) por, entre outros: infringir as proibições do art. 54; procedimento **incompatível com o decoro**; faltar a **1/3** das sessões ordinárias sem licença; perder ou ter **suspensos os direitos políticos**; decretação da Justiça Eleitoral; e **condenação criminal transitada em julgado**. Nos casos de incompatibilidade, decoro e condenação, a perda é **decidida** pela Casa por **maioria absoluta**; nos de faltas, direitos políticos e Justiça Eleitoral, é **declarada** pela Mesa.
+
+# Comissões parlamentares de inquérito
+
+:::doc Constituição Federal, art. 58, § 3º
+§ 3º As comissões parlamentares de inquérito, que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos nos regimentos das respectivas Casas, serão criadas pela Câmara dos Deputados e pelo Senado Federal, em conjunto ou separadamente, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público, para que promova a responsabilidade civil ou criminal dos infratores.
+:::
+
+| A CPI pode | A CPI não pode |
+|---|---|
+| quebrar sigilo **bancário, fiscal e de dados** (inclusive registros telefônicos), por decisão fundamentada | decretar **interceptação telefônica** (reserva de jurisdição) |
+| ouvir testemunhas e investigados, com compromisso para as testemunhas | determinar **busca e apreensão domiciliar** |
+| requisitar documentos e informações de órgãos públicos | decretar **prisão**, salvo em **flagrante** |
+| determinar perícias e diligências | decretar **indisponibilidade de bens** ou outras medidas cautelares |
+| | **julgar** ou aplicar sanções |
+
+O investigado tem direito ao **silêncio** e à assistência de **advogado**. As conclusões vão ao **Ministério Público**, porque a CPI investiga, mas não acusa nem julga.
+
+:::cp me
+Segundo a jurisprudência do STF, a comissão parlamentar de inquérito pode
+a) decretar a prisão preventiva de investigados.
+b) decretar a indisponibilidade de bens.
+c) decretar interceptação telefônica.
+d) determinar busca e apreensão domiciliar.
+e) determinar a quebra de sigilo bancário e fiscal, por decisão fundamentada.
+= E | As demais medidas estão sujeitas à reserva de jurisdição.
+:::
+
+# Processo legislativo
+
+As espécies normativas do art. 59 são: **emendas à Constituição, leis complementares, leis ordinárias, leis delegadas, medidas provisórias, decretos legislativos e resoluções**.
+
+## Iniciativa
+
+A iniciativa das leis complementares e ordinárias cabe a qualquer **membro ou comissão** da Câmara, do Senado ou do Congresso, ao **Presidente da República**, ao **STF**, aos **Tribunais Superiores**, ao **PGR** e aos **cidadãos** (art. 61). São de iniciativa **privativa do Presidente**, entre outras, as leis que **fixem ou modifiquem os efetivos das Forças Armadas** e que disponham sobre **criação de cargos** e **aumento de remuneração** na administração direta e autárquica, **servidores públicos** e **militares das Forças Armadas** (art. 61, § 1º). Por simetria, o Governador tem iniciativa privativa nas leis sobre os **militares do Estado**.
+
+## Quóruns
+
+| Espécie | Quórum de aprovação |
+|---|---|
+| Lei ordinária | **maioria simples** (relativa), presente a maioria absoluta |
+| Lei complementar | **maioria absoluta** |
+| Emenda à Constituição | **3/5**, em dois turnos, em cada Casa |
+
+## Sanção, veto e promulgação
+
+- O Presidente tem **15 dias úteis** para sancionar ou vetar. O **silêncio** importa **sanção tácita** (art. 66, § 3º).
+- O **veto** pode ser **total ou parcial**. O veto parcial deve abranger **texto integral** de artigo, parágrafo, inciso ou alínea (§ 2º). Pode ser **jurídico** (inconstitucionalidade) ou **político** (contrariedade ao interesse público), e deve ser comunicado ao **Presidente do Senado** em **48 horas**.
+- O veto é apreciado em **sessão conjunta** em **30 dias**, e só pode ser **rejeitado** pela **maioria absoluta** dos deputados e senadores (§ 4º).
+- A lei deve ser **promulgada** pelo Presidente em **48 horas**; se não o fizer, o Presidente do Senado a promulga, e, se este não o fizer em igual prazo, o Vice-Presidente do Senado.
+
+## Medidas provisórias (art. 62)
+
+| Ponto | Regra |
+|---|---|
+| Pressupostos | **relevância e urgência** |
+| Prazo | **60 dias**, prorrogável **uma vez** por igual período; suspenso durante o recesso |
+| Trancamento | se não apreciada em **45 dias**, entra em **regime de urgência** e sobrestá as demais deliberações da Casa |
+| Perda de eficácia | se não convertida no prazo, perde a eficácia **desde a edição**; o Congresso disciplina as relações jurídicas por decreto legislativo |
+| Reedição | vedada **na mesma sessão legislativa** a MP rejeitada ou que tenha perdido eficácia por decurso de prazo |
+
+São **vedadas** medidas provisórias sobre (art. 62, § 1º): **nacionalidade, cidadania, direitos políticos, partidos políticos e direito eleitoral**; **direito penal, processual penal e processual civil**; organização do **Poder Judiciário** e do **Ministério Público**; planos plurianuais, diretrizes orçamentárias e orçamento (salvo créditos extraordinários); detenção ou sequestro de bens e poupança; matéria reservada a **lei complementar**; e matéria já disciplinada em projeto aprovado pelo Congresso e pendente de sanção.
+
+:::pegadinha Medida provisória e direito penal
+É vedada MP sobre **direito penal**. O STF, porém, já admitiu MP que trate de matéria penal **benéfica** ao réu. Para a prova, a regra é a vedação; a exceção jurisprudencial aparece com menos frequência.
+:::
+
+# Resumo em pontos-chave
+
+- Bicameralismo federal: Câmara (povo, proporcional, 8 a 70, 4 anos) e Senado (Estados, majoritário, 3, 8 anos, renovação de 1/3 e 2/3).
+- Art. 49: exclusivas do Congresso, por decreto legislativo, sem sanção (aprovar estado de defesa e intervenção, autorizar sítio, sustar atos normativos, referendo e plebiscito).
+- Câmara autoriza (2/3) processo contra o Presidente; Senado processa e julga nos crimes de responsabilidade (2/3, perda do cargo e inabilitação por 8 anos).
+- Imunidade material: opiniões, palavras e votos. Formal: prisão só em flagrante de crime inafiançável, autos à Casa em 24 horas; sustação do processo por crime posterior à diplomação. Deputados estaduais têm as mesmas; vereadores só a material no Município.
+- CPI: 1/3, fato determinado, prazo certo; quebra sigilos; não intercepta, não faz busca domiciliar, não prende (salvo flagrante), não decreta indisponibilidade.
+- LO: maioria simples. LC: maioria absoluta. Veto em 15 dias úteis; parcial só de texto integral; rejeição por maioria absoluta em sessão conjunta.
+- MP: relevância e urgência; 60 + 60; tranca a pauta em 45 dias; vedada para penal, processual, eleitoral, nacionalidade, Judiciário, MP, LC.
+
+# Bateria de questões
+
+:::cp me
+O Senado Federal compõe-se de representantes
+a) dos partidos políticos.
+b) das regiões do país.
+c) do povo, eleitos pelo sistema proporcional.
+d) dos Estados e do Distrito Federal, eleitos segundo o princípio majoritário.
+e) dos Municípios.
+= D | São três senadores por Estado e pelo DF, com mandato de oito anos.
+:::
+
+:::cp me
+Compete exclusivamente ao Congresso Nacional
+a) julgar o Presidente nos crimes comuns.
+b) sancionar as leis.
+c) aprovar o estado de defesa e a intervenção federal, autorizar o estado de sítio ou suspender qualquer dessas medidas.
+d) decretar o estado de sítio.
+e) nomear o interventor.
+= C | É o art. 49, IV; a decretação cabe ao Presidente.
+:::
+
+:::cp me
+A autorização para a instauração de processo contra o Presidente da República compete
+a) ao Senado Federal, por maioria absoluta.
+b) à Câmara dos Deputados, por dois terços de seus membros.
+c) ao STF.
+d) ao Congresso Nacional, em sessão conjunta.
+e) à Câmara dos Deputados, por maioria simples.
+= B | É o art. 51, I.
+:::
+
+:::cp me
+Os Deputados e Senadores são invioláveis, civil e penalmente, por
+a) crimes comuns praticados fora do mandato.
+b) atos de improbidade.
+c) crimes afiançáveis.
+d) quaisquer atos praticados durante o mandato.
+e) quaisquer de suas opiniões, palavras e votos.
+= E | É a imunidade material do art. 53, caput.
+:::
+
+:::cp me
+Policiais prendem em flagrante um vereador do Município do Rio de Janeiro pela prática de crime afiançável cometido fora do exercício do mandato. A prisão é
+a) possível, pois os vereadores não têm imunidade formal, apenas material, na circunscrição do Município.
+b) ilegal, se não houver autorização da Câmara Municipal.
+c) possível, mas os autos devem ser remetidos à Câmara em 24 horas.
+d) ilegal, porque vereadores têm foro no TJ.
+e) ilegal, pois vereadores só podem ser presos em flagrante de crime inafiançável.
+= A | É o art. 29, VIII. A imunidade formal é dos parlamentares federais e estaduais.
+:::
+
+:::cp me
+As comissões parlamentares de inquérito são criadas mediante requerimento de
+a) Mesa da Casa, exclusivamente.
+b) maioria absoluta dos membros da Casa.
+c) um terço dos membros da Casa, para apuração de fato determinado e por prazo certo.
+d) dois terços dos membros, para qualquer fato.
+e) líder de partido.
+= C | É o art. 58, § 3º.
+:::
+
+:::cp me
+A lei complementar é aprovada por
+a) dois terços.
+b) unanimidade.
+c) maioria simples.
+d) maioria absoluta.
+e) três quintos, em dois turnos.
+= D | É o art. 69.
+:::
+
+:::cp me
+O veto parcial
+a) pode abranger apenas palavras ou expressões.
+b) somente abrangerá texto integral de artigo, de parágrafo, de inciso ou de alínea.
+c) é vedado.
+d) dispensa motivação.
+e) é apreciado pelo STF.
+= B | É o art. 66, § 2º.
+:::
+
+:::cp me
+É vedada a edição de medida provisória sobre
+a) organização da administração pública federal.
+b) programas sociais.
+c) tributos.
+d) direito penal, processual penal e processual civil.
+e) crédito extraordinário.
+= D | É o art. 62, § 1º, I, b.
+:::
+
+:::cp me
+Se a medida provisória não for apreciada em até quarenta e cinco dias contados de sua publicação,
+a) entra em regime de urgência, sobrestando as demais deliberações legislativas da Casa em que estiver tramitando.
+b) é convertida em lei automaticamente.
+c) é prorrogada por mais 45 dias.
+d) é submetida ao STF.
+e) perde automaticamente a eficácia.
+= A | É o art. 62, § 6º.
+:::

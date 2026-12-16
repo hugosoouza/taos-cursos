@@ -1,0 +1,275 @@
+---
+id: pmo-const-3-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Constitucional
+materia_curta: Direito Constitucional
+assunto: Controle de constitucionalidade
+etapa: 1
+total: 5
+titulo: Controle de constitucionalidade: conceito e sistemas
+tempo: 90
+objetivos: Entender os pressupostos do controle de constitucionalidade ; Classificar as espécies de inconstitucionalidade ; Distinguir controle preventivo e repressivo e identificar quem o exerce ; Comparar os sistemas difuso e concentrado e as teorias da nulidade e da anulabilidade
+---
+# Introdução
+
+Imagine que a Assembleia Legislativa aprove uma lei permitindo que policiais militares façam greve com 30% do efetivo em serviço. A lei foi votada, sancionada e publicada. Mesmo assim, ela não vale, porque contraria o art. 142, § 3º, IV, da Constituição. Quem diz isso, como e com que efeitos é o assunto do controle de constitucionalidade.
+
+Esta primeira aula apresenta a teoria geral: por que existe controle, que tipos de vício uma norma pode ter, em que momento ele é feito e quais são os grandes modelos de controle no mundo. Nas próximas aulas você verá o sistema brasileiro em detalhe e as ações do controle concentrado.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Pressupostos: **supremacia** e **rigidez** da Constituição, e um **órgão** competente para o controle.
+- Inconstitucionalidade **formal** (vício no processo de elaboração ou de competência) x **material** (vício de conteúdo).
+- **Preventivo** (antes da lei existir: CCJ, veto jurídico, mandado de segurança do parlamentar) x **repressivo** (depois: principalmente o Judiciário).
+- **Difuso** (modelo americano, qualquer juiz, caso concreto) x **concentrado** (modelo austríaco, um tribunal, ação própria). O Brasil adota o **misto**.
+:::
+
+# Conceito e pressupostos
+
+**Controle de constitucionalidade** é a verificação da compatibilidade de uma lei ou ato normativo com a Constituição, com o objetivo de retirar ou afastar a norma incompatível. Ele protege a supremacia da Constituição.
+
+São pressupostos do controle:
+
+1. **Supremacia da Constituição**: a Constituição está no topo do ordenamento e é fundamento de validade das demais normas.
+2. **Rigidez constitucional**: a Constituição exige processo mais difícil de alteração que o das leis. Se fosse flexível, a lei contrária simplesmente a alteraria.
+3. **Existência de órgão competente** para exercer o controle.
+
+:::atencao
+Em uma Constituição **flexível**, não há controle de constitucionalidade em sentido próprio, porque a lei posterior que contraria a Constituição a modifica. A rigidez é que permite falar em lei inconstitucional.
+:::
+
+# Espécies de inconstitucionalidade
+
+## Por ação e por omissão
+
+**Por ação** (atuação positiva): o Poder Público edita norma contrária à Constituição.
+
+**Por omissão** (atuação negativa): o Poder Público deixa de editar a norma que a Constituição exige para dar efetividade a um direito, normalmente em normas de eficácia limitada. Pode ser **total** (nenhuma norma) ou **parcial** (norma insuficiente). Os instrumentos são a **ADO** e o **mandado de injunção**.
+
+## Formal e material
+
+| | Inconstitucionalidade formal | Inconstitucionalidade material |
+|---|---|---|
+| Vício | no **processo de elaboração** da norma ou na **competência** | no **conteúdo** da norma |
+| Também chamada | nomodinâmica | nomoestática |
+| Exemplo | lei ordinária tratando de matéria reservada a lei complementar | lei que institui pena de morte em tempo de paz |
+
+A inconstitucionalidade **formal** tem subespécies:
+
+- **orgânica**: vício de **competência** legislativa do ente. Exemplo: lei estadual que define crimes, matéria de competência privativa da União (art. 22, I);
+- **propriamente dita**: vício no **processo legislativo**. Pode ser **subjetiva** (vício de **iniciativa**) ou **objetiva** (vício nas demais fases, como quórum errado);
+- **por violação de pressupostos objetivos**: falta de requisito exigido para o ato, como relevância e urgência da medida provisória.
+
+:::exemplo Na prática
+Projeto de lei apresentado por deputado estadual que altera o regime jurídico, a remuneração ou a promoção dos militares do Estado tem **vício formal subjetivo**: a iniciativa dessas leis é privativa do Governador, por simetria com o art. 61, § 1º, II, f, da Constituição Federal. A sanção do Governador **não convalida** o vício de iniciativa, segundo o STF.
+:::
+
+:::cp me
+Lei estadual que tipifica como crime determinada conduta praticada contra policiais militares apresenta inconstitucionalidade
+a) formal orgânica, por invadir competência privativa da União para legislar sobre direito penal.
+b) formal subjetiva, por vício de iniciativa.
+c) por omissão.
+d) superveniente.
+e) material.
+= A | Legislar sobre direito penal é competência privativa da União (art. 22, I).
+:::
+
+## Outras classificações
+
+- **Total ou parcial**: atinge toda a norma ou parte dela. No controle, o STF pode declarar inconstitucional apenas uma palavra, ao contrário do veto parcial, que deve abranger texto integral de artigo, parágrafo, inciso ou alínea.
+- **Direta ou indireta**: a direta ocorre quando a norma ofende **diretamente** a Constituição. A indireta (ou reflexa) ocorre quando um ato infralegal, como um decreto, ofende a lei que regulamenta; nesse caso há **ilegalidade**, e não cabe ADI.
+- **Originária ou superveniente**: o STF **não admite inconstitucionalidade superveniente**. Lei anterior incompatível com a nova Constituição (ou com emenda) é **não recepcionada** (revogada).
+- **Por arrastamento (consequencial)**: a declaração de inconstitucionalidade de uma norma se estende a outras que dela dependem, mesmo que não impugnadas.
+
+:::pegadinha Decreto que contraria lei
+Se um decreto regulamentar ultrapassa a lei que regulamenta, a ofensa à Constituição é **reflexa**. O problema é de **legalidade**, e o STF não admite ADI. Só cabe ADI contra decreto **autônomo**, que retira o seu fundamento diretamente da Constituição.
+:::
+
+# Momentos do controle
+
+| Momento | Quando | Quem exerce |
+|---|---|---|
+| **Preventivo** | durante o processo de formação da norma | **Legislativo**: Comissões de Constituição e Justiça e o Plenário; **Executivo**: veto jurídico (art. 66, § 1º); **Judiciário**: mandado de segurança impetrado por **parlamentar** |
+| **Repressivo** | depois que a norma entra no ordenamento | **Judiciário** (regra: difuso e concentrado); **Legislativo**: sustação de atos do Executivo que exorbitem do poder regulamentar ou da delegação (art. 49, V) e rejeição de medida provisória inconstitucional; **Executivo**: o chefe do Executivo pode deixar de aplicar lei que considere inconstitucional, segundo parte da doutrina e do STF |
+
+:::atencao
+O mandado de segurança do parlamentar só cabe contra **PEC tendente a abolir cláusula pétrea** ou contra **vício formal** no processo legislativo. O STF não admite controle preventivo **material** de **projeto de lei** por esse caminho (MS 32.033). E só o parlamentar da Casa onde tramita o projeto tem legitimidade.
+:::
+
+:::cp me
+É hipótese de controle repressivo de constitucionalidade exercido pelo Poder Legislativo
+a) o veto jurídico do Presidente da República.
+b) a sustação, pelo Congresso Nacional, de atos normativos do Executivo que exorbitem do poder regulamentar.
+c) o mandado de segurança impetrado por parlamentar.
+d) a sanção presidencial.
+e) o parecer da Comissão de Constituição e Justiça sobre projeto de lei.
+= B | É o art. 49, V. As outras alternativas tratam de controle preventivo ou não são controle.
+:::
+
+# Sistemas de controle
+
+## Quanto ao órgão
+
+- **Político**: feito por órgão que não integra o Judiciário. O modelo histórico é o francês, com o Conselho Constitucional.
+- **Jurisdicional**: feito pelo Poder Judiciário. É o modelo adotado no Brasil.
+- **Misto**: algumas leis são controladas por órgão político e outras pelo Judiciário.
+
+## Quanto ao número de órgãos e à via
+
+| | Difuso | Concentrado |
+|---|---|---|
+| Origem | **Estados Unidos**, caso *Marbury v. Madison* (1803) | **Áustria**, Constituição de 1920, idealizada por **Kelsen** |
+| Quem controla | **qualquer juiz ou tribunal** | **um único órgão** (tribunal constitucional ou corte suprema) |
+| Via | **incidental**, de exceção ou de defesa: a inconstitucionalidade é questão prejudicial em um caso concreto | **principal** ou de ação: a inconstitucionalidade é o próprio pedido |
+| Tipo de processo | subjetivo, com partes e interesse concreto | objetivo, em abstrato, sem partes em sentido próprio |
+| Efeitos típicos | entre as partes (*inter partes*) | contra todos (*erga omnes*) |
+
+## O modelo brasileiro
+
+O Brasil adota o controle **jurisdicional misto**, que combina os dois modelos:
+
+- **difuso**, desde a Constituição de **1891**, por influência norte-americana;
+- **concentrado**, desde a **EC nº 16/1965** à Constituição de 1946, que criou a representação de inconstitucionalidade.
+
+A CF/88 ampliou muito o controle concentrado, com a ADI, a ADO, a ADC (EC nº 3/1993) e a ADPF.
+
+:::cp me
+O controle de constitucionalidade difuso, exercido por qualquer juiz ou tribunal no julgamento de um caso concreto, tem origem
+a) na Constituição brasileira de 1988.
+b) no direito inglês.
+c) no direito austríaco, por obra de Kelsen.
+d) no direito norte-americano, a partir do caso Marbury v. Madison.
+e) no direito francês, com o Conselho Constitucional.
+= D | O modelo concentrado é que tem origem austríaca.
+:::
+
+# Nulidade ou anulabilidade?
+
+Qual é o efeito da declaração de inconstitucionalidade?
+
+- **Teoria da nulidade** (norte-americana): a lei inconstitucional é **nula** desde o nascimento; a decisão é **declaratória** e produz efeitos **retroativos** (*ex tunc*).
+- **Teoria da anulabilidade** (Kelsen): a lei é válida até ser anulada pelo tribunal; a decisão é **constitutiva** e produz efeitos, em regra, **para o futuro** (*ex nunc*).
+
+O Brasil adota, como regra, a **teoria da nulidade**, com efeitos *ex tunc*. Mas admite a **modulação dos efeitos**: por razões de segurança jurídica ou excepcional interesse social, o STF pode, por **maioria de dois terços** dos seus membros, restringir os efeitos da declaração ou decidir que ela só terá eficácia a partir do trânsito em julgado ou de outro momento fixado (art. 27 da Lei nº 9.868/1999).
+
+:::exemplo Na prática
+Se o STF declara inconstitucional uma lei estadual que criou gratificação para militares sem a iniciativa do Governador, em regra os efeitos retroagem. Mas o Tribunal pode modular a decisão para não exigir a devolução de valores recebidos de boa-fé, preservando a segurança jurídica.
+:::
+
+# Resumo em pontos-chave
+
+- Pressupostos: supremacia, rigidez e órgão competente.
+- Ação x omissão (ADO e mandado de injunção). Formal (orgânica, propriamente dita subjetiva ou objetiva, pressupostos objetivos) x material.
+- Vício de iniciativa não é convalidado pela sanção.
+- Ofensa reflexa (decreto x lei) é ilegalidade: não cabe ADI. Inconstitucionalidade superveniente não existe: é não recepção.
+- Preventivo: CCJ, veto jurídico, MS de parlamentar (PEC contra cláusula pétrea ou vício formal). Repressivo: Judiciário; Legislativo (art. 49, V; rejeição de MP).
+- Difuso: EUA, Marbury v. Madison (1803), qualquer juiz, incidental, inter partes. Concentrado: Áustria (1920, Kelsen), um órgão, via principal, erga omnes.
+- Brasil: jurisdicional misto (difuso desde 1891, concentrado desde 1965).
+- Regra: nulidade, ex tunc. Modulação: 2/3 dos membros do STF (art. 27 da Lei nº 9.868/1999).
+
+# Bateria de questões
+
+:::cp me
+Constituem pressupostos do controle de constitucionalidade
+a) a inexistência de cláusulas pétreas.
+b) a adoção do parlamentarismo.
+c) a existência de Constituição costumeira.
+d) a flexibilidade da Constituição e a existência de Poder Moderador.
+e) a supremacia e a rigidez da Constituição e a existência de órgão competente.
+= E | Sem rigidez, a lei posterior simplesmente alteraria a Constituição.
+:::
+
+:::cp me
+Lei complementar que trata de matéria reservada a lei ordinária, segundo o STF,
+a) é inconstitucional por vício material.
+b) é inconstitucional por vício formal.
+c) é válida, mas pode ser alterada por lei ordinária, por ser materialmente ordinária.
+d) é nula.
+e) só pode ser alterada por emenda.
+= C | Não há vício, porque o quórum exigido foi superior; a norma é formalmente complementar e materialmente ordinária.
+:::
+
+:::cp me
+Projeto de lei de iniciativa parlamentar que dispõe sobre remuneração de militares estaduais é aprovado e sancionado pelo Governador. Segundo o STF,
+a) a sanção convalida o vício de iniciativa.
+b) a lei é formalmente inconstitucional, e a sanção não supre o vício de iniciativa.
+c) a lei é materialmente inconstitucional.
+d) não há vício, pois a matéria é de iniciativa concorrente.
+e) o vício só pode ser alegado pelo Governador.
+= B | O vício formal subjetivo não é convalidado pela sanção.
+:::
+
+:::cp me
+A inconstitucionalidade que decorre do conteúdo da norma, por contrariar princípio ou regra constitucional, é denominada
+a) reflexa.
+b) formal orgânica.
+c) formal propriamente dita.
+d) material ou nomoestática.
+e) por omissão.
+= D | O vício de conteúdo é a inconstitucionalidade material.
+:::
+
+:::cp me
+Decreto regulamentar que extrapola os limites da lei que regulamenta
+a) é constitucional, por ser ato do Executivo.
+b) só pode ser controlado pelo Tribunal de Contas.
+c) é inconstitucional por omissão.
+d) pode ser objeto de ADI, por ofensa direta à Constituição.
+e) apresenta vício de ilegalidade, com ofensa apenas reflexa à Constituição.
+= E | O STF não admite ADI contra ofensa reflexa; o Congresso pode sustar o ato (art. 49, V).
+:::
+
+:::cp me
+O controle preventivo de constitucionalidade realizado pelo Poder Judiciário
+a) é exercido de ofício pelo STF.
+b) pode ser provocado por qualquer cidadão, por ação popular.
+c) ocorre por mandado de segurança impetrado por parlamentar, para garantir o devido processo legislativo.
+d) é feito por ADI contra projeto de lei.
+e) não existe no Brasil.
+= C | É a única forma de controle judicial preventivo admitida pelo STF.
+:::
+
+:::cp me
+O veto do Presidente da República a projeto de lei por considerá-lo inconstitucional é exemplo de controle
+a) preventivo, pelo Executivo.
+b) repressivo, pelo Judiciário.
+c) difuso.
+d) concentrado.
+e) repressivo, pelo Executivo.
+= A | É o veto jurídico do art. 66, § 1º, feito antes de a lei existir.
+:::
+
+:::cp me
+O sistema de controle de constitucionalidade concentrado tem como característica
+a) a possibilidade de qualquer juiz declarar a inconstitucionalidade no caso concreto.
+b) a atribuição do controle a um único órgão, por meio de ação própria.
+c) a origem no caso Marbury v. Madison.
+d) efeitos restritos às partes.
+e) o exame da inconstitucionalidade apenas como questão prejudicial.
+= B | Concentrado: um órgão, via principal, processo objetivo.
+:::
+
+:::cp me
+Segundo a teoria da nulidade, adotada como regra no Brasil, a decisão que declara a inconstitucionalidade de uma lei tem natureza
+a) mandamental, com efeitos apenas futuros.
+b) constitutiva, com efeitos repristinatórios vedados.
+c) constitutiva, com efeitos ex nunc.
+d) declaratória, com efeitos ex tunc, admitida a modulação.
+e) condenatória.
+= D | A modulação exige dois terços dos membros do STF.
+:::
+
+:::cp me
+A modulação dos efeitos da declaração de inconstitucionalidade em ação direta exige
+a) unanimidade.
+b) autorização do Senado.
+c) maioria simples do STF.
+d) maioria absoluta do STF.
+e) maioria de dois terços dos membros do STF, por razões de segurança jurídica ou excepcional interesse social.
+= E | É o art. 27 da Lei nº 9.868/1999.
+:::

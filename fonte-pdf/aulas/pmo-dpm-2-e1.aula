@@ -1,0 +1,271 @@
+---
+id: pmo-dpm-2-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal Militar
+materia_curta: Penal Militar
+assunto: Penas e punibilidade no CPM
+etapa: 1
+total: 4
+titulo: Penas, aplicação da pena e penas acessórias
+tempo: 90
+objetivos: Conhecer as penas principais do CPM e as regras de cumprimento pelo militar ; Aplicar o sistema trifásico e as agravantes e atenuantes próprias do CPM ; Dominar o novo regime de concurso de crimes e crime continuado da Lei 14.688/2023 ; Identificar as penas acessórias e as garantias constitucionais do posto, da patente e da graduação
+---
+# Introdução
+
+O sistema de penas do CPM tem traços que não existem no Código Penal comum: a pena de **morte** para tempo de guerra, a pena de **prisão** para o militar condenado a até 2 anos, o **impedimento** e um rol próprio de **penas acessórias**, como a perda do posto e da patente. Ao mesmo tempo, a **Lei 14.688/2023** aproximou o cálculo da pena do CP, com o sistema trifásico expresso e um novo tratamento do concurso formal e do crime continuado.
+
+Para o oficial da PMERJ, este tema tem consequência direta: é aqui que se decide se uma condenação leva à **perda do posto e da patente** ou da **graduação**.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Penas principais** (art. 55): morte, reclusão, detenção, prisão e impedimento. O CPM **não** prevê pena de **multa**.
+- **Até 2 anos** imposta a **militar**: reclusão ou detenção convertida em **prisão** (art. 59).
+- Agravação ou atenuação sem quantum fixado em lei: entre **1/5 e 1/3** (art. 73).
+- **Concurso formal**: +1/6 até a metade. **Crime continuado**: +1/6 a 2/3 (Lei 14.688/2023).
+:::
+
+# Penas principais
+
+| Pena (art. 55) | Características |
+|---|---|
+| **Morte** | executada por **fuzilamento** (art. 56); só em **guerra declarada** (art. 5º, XLVII, *a*, da CF) |
+| **Reclusão** | mínimo de **1 ano** e máximo de **30 anos** (art. 58) |
+| **Detenção** | mínimo de **30 dias** e máximo de **10 anos** (art. 58) |
+| **Prisão** | resulta da **conversão** da reclusão ou detenção de até 2 anos imposta a militar (art. 59) |
+| **Impedimento** | obriga o condenado a permanecer no recinto da unidade, sem prejuízo da instrução militar (art. 63); é a pena do crime de **insubmissão** |
+
+:::atencao
+A Lei 14.688/2023 **revogou** duas antigas penas principais: a **suspensão do exercício do posto, graduação, cargo ou função** e a **reforma** (alíneas *f* e *g* do art. 55). Nos tipos que as previam, a pena passou a ser de **detenção**. Uma alternativa que liste a reforma como pena principal do CPM está desatualizada.
+:::
+
+## Onde o militar cumpre a pena
+
+| Situação | Regra |
+|---|---|
+| **Pena de até 2 anos** imposta a militar (art. 59) | convertida em **prisão**, cumprida pelo **oficial** em recinto de estabelecimento militar e pela **praça** em estabelecimento penal militar, separada de quem cumpre pena disciplinar ou pena superior a 2 anos |
+| **Pena superior a 2 anos** imposta a militar (art. 61) | cumprida em **penitenciária militar** ou, na falta, em **estabelecimento prisional civil**, com o regime da legislação penal comum |
+| **Civil** (art. 62) | cumpre a pena em estabelecimento prisional civil |
+
+:::pegadinha Sem multa e, em regra, sem pena restritiva de direitos
+O CPM não comina pena de **multa** em nenhum tipo, nem prevê **penas restritivas de direitos**. A jurisprudência do STF e do STM, em regra, **não admite** a substituição do art. 44 do CP nos crimes do CPM, justamente porque o Código Penal Militar tem sistema próprio, que inclui a suspensão condicional da pena. Também não se aplicam os institutos da **Lei 9.099/1995** na Justiça Militar (art. 90-A daquela lei).
+:::
+
+# Aplicação da pena
+
+A Lei 14.688/2023 deu ao art. 77 a ordem de fixação que você já conhece do CP: primeiro a **pena-base**, depois as **agravantes e atenuantes** e, por fim, as **causas de aumento e de diminuição**.
+
+| Fase | Base legal no CPM | O que o juiz considera |
+|---|---|---|
+| **1ª: pena-base** | art. 69 | gravidade do crime, personalidade do réu, intensidade do dolo ou grau da culpa, extensão do dano ou perigo, meios empregados, modo de execução, motivos, circunstâncias de tempo e lugar, antecedentes e a atitude do réu após o crime |
+| **2ª: agravantes e atenuantes** | arts. 70 a 73 | circunstâncias legais, dentro dos limites da pena cominada |
+| **3ª: aumento e diminuição** | parte geral e especial | frações fixas ou variáveis, que podem ultrapassar os limites |
+
+:::doc CPM, art. 73 (síntese)
+Quando a lei determina a agravação ou a atenuação da pena **sem mencionar o quantum**, o juiz deve fixá-lo entre **um quinto e um terço**, guardados os limites da pena cominada ao crime.
+:::
+
+## Agravantes e atenuantes próprias
+
+| Agravantes com sabor militar (art. 70) | Atenuantes com sabor militar (art. 72) |
+|---|---|
+| ter o agente cometido o crime **estando de serviço** | **meritório comportamento anterior** |
+| com emprego de **arma, material ou instrumento de serviço**, para esse fim procurado | ter cometido o crime em cumprimento de **ordem de superior** ou sob **coação resistível** |
+| depois de **embriagar-se**, ainda que não de forma preordenada, quando o agente é **militar** | ser o agente **menor de 21** ou **maior de 70 anos** |
+| em **auditório da Justiça Militar** ou local onde tenha sede a sua administração | ter **confessado espontaneamente**, perante a autoridade, a autoria de crime **ignorado ou imputado a outrem** |
+| contra criança, **pessoa maior de 60 anos**, enfermo, **mulher grávida** ou **pessoa com deficiência** (redação da Lei 14.688/2023) | motivo de relevante valor social ou moral; reparação do dano antes do julgamento |
+
+:::exemplo Na prática
+Um cabo PM, **de serviço**, usa a pistola da corporação para ameaçar o dono de um bar com quem tinha uma dívida pessoal. Na segunda fase, pesam contra ele as agravantes de estar **de serviço** e de empregar **arma de serviço**. A seu favor, pode pesar o **meritório comportamento anterior**, comprovado pelas alterações elogiosas na sua ficha. Como o CPM não fixa o quantum dessas circunstâncias, cada uma move a pena entre 1/5 e 1/3 (art. 73), sem ultrapassar os limites da pena cominada.
+:::
+
+:::cp me
+Um sargento PM é condenado por crime militar. Na segunda fase da dosimetria, o juiz reconhece uma agravante para a qual a lei não indica o quantum. Segundo o CPM, o aumento deve ser fixado entre
+a) 1/5 e 1/3, guardados os limites da pena cominada.
+b) 1/3 e 2/3, podendo ultrapassar o máximo.
+c) 1/8 e 1/6.
+d) 1/2 e o dobro.
+e) 1/6 e 1/2.
+= A | Art. 73 do CPM. No CP comum não há fração legal para agravantes e atenuantes.
+:::
+
+# Concurso de crimes e crime continuado
+
+Antes da Lei 14.688/2023, o CPM somava as penas também no concurso formal e no crime continuado, o que gerava penas muito altas. A reforma adotou soluções parecidas com as do CP.
+
+| Espécie | Regra atual do CPM |
+|---|---|
+| **Concurso material** (art. 79) | as penas privativas de liberdade são **somadas**; havendo reclusão e detenção, executa-se primeiro a reclusão |
+| **Concurso formal** (art. 79-A) | aplica-se a pena mais grave, ou uma delas se iguais, **aumentada de 1/6 até a metade**; se a ação é dolosa e os crimes resultam de **desígnios autônomos**, as penas são **somadas** |
+| **Crime continuado** (art. 80) | aplica-se a pena de um só dos crimes, a mais grave se diversas, **aumentada de 1/6 a 2/3** |
+| **Continuidade com violência** (art. 80) | nos crimes dolosos contra **vítimas diferentes**, com **violência ou grave ameaça**, o juiz pode aumentar a pena **até o triplo** |
+
+:::atencao
+A mesma lei **revogou** os arts. 78 e 82, que tratavam do **criminoso habitual ou por tendência**, figura incompatível com o Direito Penal do fato. Questões que mencionem a "pena indeterminada" do criminoso habitual no CPM estão desatualizadas.
+:::
+
+:::cp me
+Com uma única conduta dolosa, mas com desígnios autônomos, um soldado PM pratica dois crimes militares. Segundo o CPM, após a Lei 14.688/2023,
+a) aplica-se a pena mais grave aumentada de 1/6 até a metade.
+b) aplica-se apenas a pena mais grave.
+c) as penas são somadas.
+d) aplica-se a pena mais grave aumentada de 1/6 a 2/3.
+e) aplica-se a pena mais grave em dobro.
+= C | É o concurso formal impróprio do art. 79-A do CPM, como no art. 70, segunda parte, do CP.
+:::
+
+# Penas acessórias
+
+| Pena acessória (art. 98) | Observação |
+|---|---|
+| **Perda de posto e patente** | resulta de condenação a pena privativa de liberdade **superior a 2 anos** e importa a perda das condecorações (art. 99) |
+| **Indignidade para o oficialato** | para crimes que a lei indica, como traição e certos crimes contra o patrimônio e a administração militar (art. 100) |
+| **Incompatibilidade com o oficialato** | para os crimes que a lei indica (art. 101) |
+| **Exclusão das Forças Armadas** | para a **praça** condenada a pena privativa de liberdade **superior a 2 anos** (art. 102) |
+| **Perda da função pública**, ainda que eletiva | para o **civil**, após a Lei 14.688/2023 ter retirado o assemelhado (art. 103) |
+| **Inabilitação para o exercício de função pública** | |
+| **Suspensão do poder familiar, da tutela ou da curatela** | nova redação, que substituiu "pátrio poder" |
+| **Suspensão dos direitos políticos** | |
+
+## A garantia constitucional do posto, da patente e da graduação
+
+Para o oficial, a perda do posto e da patente **nunca é automática**. A Constituição exige julgamento próprio por tribunal.
+
+:::doc Constituição Federal, art. 142, § 3º, VI e VII (síntese), aplicável aos militares estaduais pelo art. 42, § 1º
+O oficial só perderá o posto e a patente se for julgado **indigno** do oficialato ou com ele **incompatível**, por decisão de **tribunal militar de caráter permanente**, em tempo de paz, ou de tribunal especial, em tempo de guerra. O oficial **condenado** na justiça comum ou militar a pena privativa de liberdade **superior a 2 anos**, por sentença transitada em julgado, será submetido a esse julgamento.
+:::
+
+| Militar estadual | Quem decide a perda |
+|---|---|
+| **Oficial** | o **tribunal competente** (art. 125, § 4º, da CF): no RJ, que não tem TJM, o **Tribunal de Justiça**, em processo próprio de indignidade ou incompatibilidade |
+| **Praça**, como pena acessória da condenação criminal | também o **tribunal competente** (art. 125, § 4º, da CF) |
+| **Praça**, na via disciplinar | pode perder a graduação por **processo administrativo**, com contraditório e ampla defesa (**Súmula 673 do STF**) |
+
+:::juris Perda do cargo por condenação na Justiça Comum
+O STF entende que a regra do art. 125, § 4º, da CF trata da perda do posto, da patente e da graduação como **pena acessória do crime militar**. Quando o militar estadual é condenado na **Justiça Comum** por crime comum, a perda do cargo pode ser decretada como **efeito da condenação** (art. 92, I, do CP), desde que fundamentada na sentença. Para o **oficial**, porém, a jurisprudência exige que a perda passe pelo tribunal competente, por força do art. 142, § 3º, VI e VII.
+:::
+
+:::cp me
+Um primeiro-tenente PM é condenado, por sentença transitada em julgado, a 3 anos de reclusão por crime militar. Quanto à perda do posto e da patente,
+a) é vedada, por se tratar de pena inferior a 4 anos.
+b) só ocorre em tempo de guerra.
+c) decorre automaticamente da sentença condenatória, sem outro julgamento.
+d) depende de processo administrativo no âmbito da corporação.
+e) depende de julgamento pelo tribunal competente, que decidirá sobre a indignidade ou a incompatibilidade com o oficialato.
+= E | Arts. 42, § 1º, 125, § 4º, e 142, § 3º, VI e VII, da CF.
+:::
+
+# Resumo em pontos-chave
+
+- Penas principais: morte (fuzilamento, só guerra declarada), reclusão (1 a 30), detenção (30 dias a 10 anos), prisão e impedimento. Suspensão do exercício e reforma foram revogadas. Sem multa e, em regra, sem restritivas de direitos. Lei 9.099 não se aplica (art. 90-A).
+- Militar com pena até 2 anos: prisão (oficial em recinto militar; praça em estabelecimento penal militar). Acima de 2 anos: penitenciária militar ou estabelecimento civil.
+- Sistema trifásico expresso (art. 77). Circunstâncias judiciais no art. 69. Agravante ou atenuante sem quantum: 1/5 a 1/3 (art. 73).
+- Agravantes militares: de serviço, arma de serviço, embriaguez do militar, auditório da Justiça Militar. Atenuantes: meritório comportamento anterior, ordem de superior, menor de 21 ou maior de 70, confissão de crime ignorado ou imputado a outrem.
+- Concurso material: soma. Formal: +1/6 a 1/2, ou soma nos desígnios autônomos. Continuado: +1/6 a 2/3, até o triplo com violência contra vítimas diferentes. Criminoso habitual revogado.
+- Penas acessórias do art. 98. Perda do posto e patente: pena acima de 2 anos, mas só por decisão de tribunal (CF, art. 142, § 3º, VI e VII; no RJ, o TJRJ). Praça: tribunal competente ou processo administrativo (Súmula 673 do STF).
+
+# Bateria de questões
+
+:::cp me
+São penas principais previstas no Código Penal Militar, após a Lei 14.688/2023,
+a) prisão simples, detenção e multa.
+b) morte, reclusão, detenção, prisão e impedimento.
+c) reclusão, detenção e multa.
+d) morte, reclusão, detenção, reforma e suspensão do exercício do posto.
+e) reclusão, detenção e restritivas de direitos.
+= B | Art. 55 do CPM, sem as alíneas f e g, revogadas.
+:::
+
+:::cp me
+A pena de morte, no Código Penal Militar, é executada por
+a) qualquer meio, a critério do comandante.
+b) enforcamento, em tempo de guerra.
+c) fuzilamento, em crimes hediondos.
+d) fuzilamento, e só pode ser aplicada em caso de guerra declarada.
+e) fuzilamento, em tempo de paz ou de guerra.
+= D | Art. 56 do CPM e art. 5º, XLVII, a, da CF.
+:::
+
+:::cp me
+Segundo o CPM, a pena de reclusão ou de detenção de até 2 anos aplicada a militar é
+a) convertida em pena de prisão.
+b) sempre substituída por restritiva de direitos.
+c) convertida em multa.
+d) cumprida obrigatoriamente em presídio civil.
+e) suspensa automaticamente.
+= A | Art. 59 do CPM.
+:::
+
+:::cp me
+O mínimo da pena de detenção, no CPM, é de
+a) 1 ano.
+b) 3 meses.
+c) 15 dias.
+d) 30 dias.
+e) 6 meses.
+= D | Art. 58 do CPM. A reclusão tem mínimo de 1 ano.
+:::
+
+:::cp me
+A pena de impedimento, no CPM,
+a) é pena acessória da perda do posto.
+b) foi revogada pela Lei 14.688/2023.
+c) sujeita o condenado a permanecer no recinto da unidade, sem prejuízo da instrução militar.
+d) impede o militar de ser promovido por 5 anos.
+e) consiste na perda dos vencimentos.
+= C | Art. 63 do CPM. É a pena do crime de insubmissão.
+:::
+
+:::cp me
+Na fixação da pena, após a Lei 14.688/2023, o CPM determina que o juiz
+a) aplique primeiro as causas de aumento e depois a pena-base.
+b) fixe a pena em duas fases.
+c) aplique as agravantes antes da pena-base.
+d) considere apenas a gravidade do crime.
+e) fixe a pena-base, depois considere as agravantes e as atenuantes e, por último, as causas de diminuição e de aumento.
+= E | Art. 77 do CPM.
+:::
+
+:::cp me
+É circunstância atenuante prevista no CPM, sem correspondente no Código Penal comum,
+a) a coação resistível.
+b) o meritório comportamento anterior.
+c) ser o agente menor de 21 anos na data do fato.
+d) o motivo de relevante valor social.
+e) a reparação do dano antes do julgamento.
+= B | Art. 72 do CPM. As demais têm correspondentes no art. 65 do CP.
+:::
+
+:::cp me
+No crime continuado, segundo o CPM com a redação da Lei 14.688/2023, aplica-se a pena de um só dos crimes, a mais grave se diversas,
+a) aumentada de 1/6 a 2/3.
+b) em dobro.
+c) sem qualquer aumento.
+d) somando-se as penas de todos os crimes.
+e) aumentada de 1/6 até a metade.
+= A | Art. 80 do CPM. Com violência contra vítimas diferentes, o aumento pode chegar ao triplo.
+:::
+
+:::cp me
+Sobre a pena de multa no Direito Penal Militar, é correto afirmar que
+a) é aplicada aos civis condenados pela Justiça Militar.
+b) não está prevista no CPM.
+c) é pena acessória.
+d) é cumulada com a pena privativa nos crimes contra o patrimônio.
+e) substitui penas de até 6 meses.
+= B | O CPM não comina multa em nenhum tipo penal.
+:::
+
+:::cp me
+Segundo a Súmula 673 do STF, o art. 125, § 4º, da Constituição Federal
+a) impede a perda da graduação de praças.
+b) só se aplica aos oficiais das Forças Armadas.
+c) foi revogado pela EC 45/2004.
+d) exige decisão judicial para qualquer punição disciplinar.
+e) não impede a perda da graduação de militar mediante procedimento administrativo.
+= E | Súmula 673 do STF.
+:::

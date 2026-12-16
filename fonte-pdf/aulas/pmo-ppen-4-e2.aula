@@ -1,0 +1,231 @@
+---
+id: pmo-ppen-4-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Competência e incidentes
+etapa: 2
+total: 5
+titulo: Conexão e continência
+tempo: 90
+objetivos: Identificar as espécies de conexão e de continência ; Aplicar as regras do art. 78 para definir o foro prevalente ; Distinguir separação obrigatória e facultativa de processos ; Conhecer a perpetuação da competência e as súmulas sobre o tema
+---
+# Introdução
+
+Às vezes, dois ou mais crimes estão tão ligados que julgá-los separadamente seria um desperdício, ou pior, levaria a decisões contraditórias. A **conexão** e a **continência** são as causas que **modificam** a competência para reunir esses crimes em um só processo, perante um só juiz.
+
+Pense em uma ocorrência típica: um grupo rouba um carro e, na fuga, atira contra a guarnição da PM. O roubo e a tentativa de homicídio são crimes diferentes, mas a prova é a mesma. A reunião garante **economia processual** e **decisões harmônicas**.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Conexão**: vários **crimes** ligados (art. 76). **Continência**: uma **conduta** que abrange várias pessoas ou vários resultados (art. 77).
+- Foro prevalente: **júri** vence a comum; entre iguais, **pena mais grave**, depois **número de infrações**, depois **prevenção**.
+- **Separação obrigatória**: Justiça **comum e militar**; comum e **menores**.
+- **Súmula 235 do STJ**: não há reunião se um dos processos **já foi julgado**.
+:::
+
+# Conexão (art. 76)
+
+| Espécie | Hipótese | Exemplo |
+|---|---|---|
+| **Intersubjetiva por simultaneidade** (I, 1ª parte) | duas ou mais infrações praticadas **ao mesmo tempo** por várias pessoas **reunidas**, sem prévio ajuste | saque coletivo a um caminhão tombado |
+| **Intersubjetiva concursal** (I, 2ª parte) | várias pessoas em **concurso**, embora diverso o tempo e o lugar | facção que pratica roubos em bairros diferentes, com divisão de tarefas |
+| **Intersubjetiva por reciprocidade** (I, 3ª parte) | várias pessoas, **umas contra as outras** | lesões recíprocas em briga entre torcidas |
+| **Objetiva, teleológica ou consequencial** (II) | uma infração praticada para **facilitar ou ocultar** outra, ou para conseguir **impunidade ou vantagem** | matar a testemunha de um roubo |
+| **Instrumental ou probatória** (III) | a prova de uma infração ou de suas circunstâncias **influi** na prova de outra | receptação e o furto que gerou o bem |
+
+:::exemplo Na prática
+Uma guarnição prende um homem com um carro roubado. Na delegacia, apura-se que ele mesmo havia roubado o veículo e que, dias depois, matou o frentista que o reconheceu no posto. O homicídio foi praticado para garantir a **impunidade** do roubo: há **conexão objetiva**. Os dois crimes serão julgados juntos, e, por haver crime doloso contra a vida, o foro prevalente é o **Tribunal do Júri**.
+:::
+
+# Continência (art. 77)
+
+| Espécie | Hipótese |
+|---|---|
+| **Cumulação subjetiva** (I) | **duas ou mais pessoas** acusadas pela **mesma infração** (concurso de pessoas) |
+| **Cumulação objetiva** (II) | **concurso formal** (art. 70 do CP), **erro na execução** com duplo resultado (art. 73, 2ª parte) e **resultado diverso do pretendido** com duplo resultado (art. 74, 2ª parte) |
+
+:::cp me
+Dois homens, em comunhão de desígnios, praticam um único roubo. Entre os delitos imputados a eles há
+a) continência por cumulação objetiva.
+b) conexão intersubjetiva por reciprocidade.
+c) continência por cumulação subjetiva.
+d) conexão instrumental.
+e) conexão objetiva.
+= C | Art. 77, I, do CPP.
+:::
+
+# Foro prevalente (art. 78)
+
+| Situação | Prevalece |
+|---|---|
+| **Júri e jurisdição comum** (I) | o **Tribunal do Júri** |
+| **Jurisdições da mesma categoria** (II) | a) o lugar da infração com **pena mais grave**; b) se iguais as penas, o lugar com **maior número de infrações**; c) nos demais casos, a **prevenção** |
+| **Jurisdições de categorias diversas** (III) | a de **maior graduação** |
+| **Jurisdição comum e especial** (IV) | a **especial** (por exemplo, a **Eleitoral**) |
+
+:::atencao
+A **Lei 15.358/2026** (Lei Antifacção) alterou o art. 78, I, do CPP para criar uma exceção: os homicídios, consumados ou tentados, praticados por integrantes de facção, milícia ou grupo paramilitar no contexto do crime de **domínio social estruturado** passam às **Varas Criminais Colegiadas** (art. 1º-A da Lei 12.694/2012), e não ao júri. A constitucionalidade dessa regra é discutida, porque o júri tem competência constitucional. Confira o texto atualizado antes da prova.
+:::
+
+:::cp me
+Havendo conexão entre um crime de competência do Tribunal do Júri e um crime de competência do juízo comum,
+a) prevalecerá a competência do Tribunal do Júri.
+b) prevalecerá o juízo do crime com maior pena.
+c) prevalecerá a prevenção.
+d) o Tribunal de Justiça definirá o juízo.
+e) cada crime será julgado em seu juízo.
+= A | Art. 78, I, do CPP.
+:::
+
+# Separação de processos
+
+| Separação | Hipóteses |
+|---|---|
+| **Obrigatória** (art. 79) | concurso entre jurisdição **comum e militar**; entre jurisdição comum e **juízo de menores**; superveniência de **doença mental** de um corréu (art. 152); corréu **foragido** que não possa ser julgado à revelia; no júri, quando as **recusas** impedirem a formação do mesmo conselho para todos os réus |
+| **Facultativa** (art. 80) | infrações praticadas em circunstâncias de **tempo ou lugar diferentes**; **excessivo número de acusados**, para não prolongar a prisão provisória; **outro motivo relevante** |
+
+:::juris Súmula 90 do STJ
+Compete à **Justiça Militar estadual** processar e julgar o policial militar pela prática do **crime militar**, e à **Comum** pela prática do **crime comum** simultâneo àquele. Como a reunião é vedada entre essas Justiças, cada uma julga o seu crime.
+:::
+
+:::pegadinha Militar e adolescente não se misturam
+Se um PM pratica crime militar e, no mesmo contexto, um crime comum, cada Justiça julga o seu. Se um adulto e um **adolescente** praticam juntos um roubo, o adulto responde no juízo criminal e o adolescente responde por **ato infracional** no juízo da infância. A conexão **não** reúne esses processos.
+:::
+
+# Perpetuação da competência e súmulas
+
+| Regra | Conteúdo |
+|---|---|
+| **Art. 81, caput** | o juízo que atraiu os processos pela conexão ou continência **continua competente** em relação aos demais crimes, mesmo se **absolver** ou **desclassificar** o crime que gerou a atração |
+| **Júri, na pronúncia** (art. 81, parágrafo único) | se o juiz **desclassificar** ou **impronunciar**, ou absolver sumariamente, remete os processos conexos ao juízo competente |
+| **Júri, em plenário** (art. 492, § 1º) | se os jurados desclassificarem o crime doloso contra a vida, o **juiz-presidente** julga o crime desclassificado e os conexos |
+| **Sentença definitiva** (art. 82) | se já houver sentença definitiva em algum processo, a unidade dos processos só se dará na **execução**, para soma ou unificação das penas |
+| **Súmula 235 do STJ** | a conexão **não determina a reunião** dos processos se um deles **já foi julgado** |
+| **Súmula 704 do STF** | não viola o juiz natural a atração por **continência ou conexão** do processo do corréu ao foro por **prerrogativa de função** de um dos denunciados |
+
+:::cp me
+Segundo a Súmula 235 do STJ, a conexão
+a) só existe na ação penal privada.
+b) prevalece sobre a coisa julgada.
+c) não se aplica aos crimes de menor potencial ofensivo.
+d) sempre determina a reunião dos processos.
+e) não determina a reunião dos processos se um deles já foi julgado.
+= E | Súmula 235 do STJ.
+:::
+
+# Resumo em pontos-chave
+
+- Conexão (art. 76): intersubjetiva (simultaneidade, concursal, reciprocidade), objetiva (facilitar, ocultar, impunidade, vantagem), instrumental (prova de uma influi na outra).
+- Continência (art. 77): várias pessoas na mesma infração; concurso formal, aberratio ictus e aberratio criminis com duplo resultado.
+- Foro prevalente (art. 78): júri (exceção da Lei Antifacção: homicídios ligados ao domínio social estruturado vão para Vara Criminal Colegiada); entre iguais, pena mais grave, maior número de infrações, prevenção; maior graduação; especial sobre comum.
+- Separação obrigatória: comum e militar (Súmula 90 do STJ), comum e menores, doença mental, foragido, recusas no júri. Facultativa: tempo ou lugar diferentes, muitos réus, motivo relevante.
+- Perpetuação (art. 81); júri: desclassificação na pronúncia remete; em plenário, o juiz-presidente julga (art. 492, § 1º).
+- Súmula 235 do STJ (já julgado, não reúne); Súmula 704 do STF (atração do corréu ao foro por prerrogativa).
+
+# Bateria de questões
+
+:::cp me
+Ocorre conexão intersubjetiva por reciprocidade quando duas ou mais infrações forem praticadas
+a) para ocultar outra infração.
+b) por uma única conduta com vários resultados.
+c) por várias pessoas em concurso, em tempos diferentes.
+d) por várias pessoas, umas contra as outras.
+e) por várias pessoas reunidas ocasionalmente.
+= D | Art. 76, I, do CPP.
+:::
+
+:::cp me
+O homicídio praticado para assegurar a impunidade de um roubo anterior caracteriza conexão
+a) intersubjetiva por simultaneidade.
+b) objetiva ou consequencial.
+c) instrumental.
+d) por reciprocidade.
+e) concursal.
+= B | Art. 76, II, do CPP.
+:::
+
+:::cp me
+Quando a prova de uma infração influir na prova de outra, há conexão
+a) por reciprocidade.
+b) por simultaneidade.
+c) subjetiva.
+d) teleológica.
+e) instrumental ou probatória.
+= E | Art. 76, III, do CPP.
+:::
+
+:::cp me
+O concurso formal de crimes é hipótese de
+a) separação obrigatória.
+b) continência por cumulação subjetiva.
+c) conexão intersubjetiva.
+d) continência por cumulação objetiva.
+e) conexão probatória.
+= D | Art. 77, II, do CPP.
+:::
+
+:::cp me
+No concurso de jurisdições da mesma categoria, com penas iguais, prevalece o lugar
+a) da capital do Estado.
+b) da prevenção, sempre.
+c) em que houver ocorrido o maior número de infrações.
+d) do domicílio do réu.
+e) da primeira infração.
+= C | Art. 78, II, b, do CPP.
+:::
+
+:::cp me
+No concurso entre a jurisdição comum e a especial eleitoral,
+a) prevalece a especial.
+b) os processos são sempre separados.
+c) prevalece a de maior pena.
+d) decide o STF.
+e) prevalece a comum.
+= A | Art. 78, IV, do CPP.
+:::
+
+:::cp me
+É hipótese de separação obrigatória de processos
+a) o excessivo número de acusados.
+b) o concurso entre a jurisdição comum e a militar.
+c) a prática dos crimes em lugares diferentes.
+d) a existência de motivo relevante.
+e) a complexidade da prova.
+= B | Art. 79, I, do CPP.
+:::
+
+:::cp me
+É hipótese de separação facultativa de processos
+a) o concurso entre jurisdição comum e militar.
+b) o corréu foragido que não possa ser julgado à revelia.
+c) a superveniência de doença mental de um corréu.
+d) o excessivo número de acusados, para não prolongar a prisão provisória.
+e) o concurso entre jurisdição comum e juízo de menores.
+= D | Art. 80 do CPP.
+:::
+
+:::cp me
+No julgamento pelo Tribunal do Júri, se os jurados desclassificarem o crime doloso contra a vida para crime de outra competência, o julgamento do crime desclassificado e dos conexos caberá
+a) ao juízo comum, por redistribuição.
+b) ao Tribunal de Justiça.
+c) aos mesmos jurados.
+d) a novo júri.
+e) ao juiz-presidente do Tribunal do Júri.
+= E | Art. 492, § 1º, do CPP.
+:::
+
+:::cp me
+Segundo a Súmula 704 do STF, a atração por continência ou conexão do processo do corréu ao foro por prerrogativa de função de um dos denunciados
+a) não viola as garantias do juiz natural, da ampla defesa e do devido processo legal.
+b) é proibida em qualquer caso.
+c) depende de concordância do corréu.
+d) só é admitida no STF.
+e) viola o juiz natural.
+= A | Súmula 704 do STF.
+:::

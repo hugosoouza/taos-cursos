@@ -1,0 +1,248 @@
+---
+id: pmo-ppen-4-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Competência e incidentes
+etapa: 3
+total: 5
+titulo: Questões prejudiciais, exceções e incidentes de falsidade e de sanidade mental
+tempo: 90
+objetivos: Distinguir questões prejudiciais obrigatórias e facultativas ; Conhecer as exceções do art. 95 do CPP e as causas de suspeição e impedimento ; Entender o incidente de falsidade documental e o de insanidade mental ; Aplicar as regras de restituição de coisas apreendidas
+---
+# Introdução
+
+Durante o processo, podem surgir questões que precisam ser resolvidas **antes** do mérito, ou à parte dele. São as **questões e processos incidentes** (arts. 92 a 154 do CPP). Algumas dizem respeito à própria existência do crime, como a validade de um casamento no crime de bigamia. Outras tratam da imparcialidade do juiz, da falsidade de um documento ou da saúde mental do acusado.
+
+Para o policial, alguns incidentes nascem na própria ocorrência: o objeto apreendido que a vítima quer de volta, ou o preso com sinais claros de transtorno mental. Saber o caminho processual ajuda a agir certo desde o início.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Prejudicial sobre **estado civil das pessoas**: suspensão **obrigatória** (art. 92). Outras questões cíveis: suspensão **facultativa** (art. 93).
+- Exceções do art. 95: **suspeição, incompetência, litispendência, ilegitimidade de parte e coisa julgada**. A **suspeição** é arguida **antes** das demais.
+- **Insanidade ao tempo do crime**: o processo **prossegue** com curador. **Doença superveniente**: o processo fica **suspenso**.
+- Não se restituem coisas apreendidas enquanto **interessarem ao processo** (art. 118).
+:::
+
+# Questões prejudiciais
+
+**Questão prejudicial** é aquela de cuja solução depende a existência do crime ou de uma circunstância dele, e que poderia ser objeto de processo autônomo, normalmente no cível.
+
+| | Obrigatória (art. 92) | Facultativa (art. 93) |
+|---|---|---|
+| **Matéria** | **estado civil das pessoas** (casamento, parentesco, filiação) | outras questões de competência do juízo **cível** |
+| **Requisitos** | controvérsia **séria e fundada** | questão de **difícil solução**, ação cível **já proposta** e direito cuja prova a lei civil não limite |
+| **Efeito** | o juiz **deve** suspender o processo até o trânsito em julgado no cível | o juiz **pode** suspender, marcando **prazo** prorrogável; expirado, ele mesmo resolve a questão |
+| **Durante a suspensão** | podem ser ouvidas testemunhas e produzidas provas **urgentes** | idem |
+
+Durante a suspensão do processo pela questão prejudicial, a **prescrição não corre** (art. 116, I, do CP). Da decisão que **suspende** o processo cabe **recurso em sentido estrito** (art. 581, XVI, do CPP); da que **nega** a suspensão, na prejudicial facultativa, não cabe recurso (art. 93, § 2º).
+
+:::exemplo Na prática
+Um homem é denunciado por **bigamia**, mas alega, em ação já proposta no cível, que o primeiro casamento é nulo. Se o primeiro casamento for nulo, não há crime. Como a questão envolve o **estado civil**, e a controvérsia é séria, o juiz criminal **deve** suspender o processo até a decisão cível definitiva.
+:::
+
+:::cp me
+Quando a existência da infração depender da solução de controvérsia séria e fundada sobre o estado civil das pessoas, o juiz criminal
+a) suspenderá o curso da ação penal até que a controvérsia seja dirimida por sentença passada em julgado no cível.
+b) deve absolver o réu.
+c) deve resolver a questão incidentalmente, sempre.
+d) remeterá o processo ao Tribunal de Justiça.
+e) pode, a seu critério, prosseguir no julgamento.
+= A | Art. 92 do CPP.
+:::
+
+# Exceções
+
+:::doc Código de Processo Penal, art. 95
+Art. 95. Poderão ser opostas as exceções de: I - suspeição; II - incompetência de juízo; III - litispendência; IV - ilegitimidade de parte; V - coisa julgada.
+:::
+
+| Exceção | Conteúdo |
+|---|---|
+| **Suspeição** (e impedimento) | ataca a **imparcialidade** do juiz; deve ser arguida **antes** das demais, salvo quando fundada em motivo superveniente (art. 96); o juiz pode e deve reconhecê-la **de ofício** (art. 97) |
+| **Incompetência** | pode ser oposta **verbalmente ou por escrito**, no prazo de defesa (art. 108); o juiz também pode reconhecê-la de ofício (art. 109) |
+| **Litispendência** | já existe processo em curso pelo **mesmo fato** contra o mesmo réu |
+| **Ilegitimidade de parte** | por exemplo, queixa oferecida em crime de ação pública incondicionada |
+| **Coisa julgada** | o mesmo fato já foi julgado definitivamente (*non bis in idem*) |
+
+| Impedimento (art. 252) | Suspeição (art. 254) |
+|---|---|
+| hipóteses **objetivas**, ligadas ao **processo**: o juiz atuou no caso como advogado, MP, autoridade policial ou testemunha; julgou a causa em outra instância; ele ou parente é parte ou diretamente interessado | hipóteses **subjetivas**, ligadas às **partes**: amizade íntima ou inimizade capital; o juiz aconselhou a parte; é credor, devedor, tutor ou curador da parte; ele ou parente responde a processo análogo |
+
+:::pegadinha Delegado não sofre exceção de suspeição
+Não se pode opor suspeição às **autoridades policiais** nos atos do inquérito, mas elas **deverão declarar-se suspeitas** quando ocorrer motivo legal (art. 107). As exceções tramitam em **autos apartados** e, em regra, **não suspendem** o andamento da ação penal (art. 111).
+:::
+
+Da decisão que julga **procedentes** as exceções, **salvo a de suspeição**, cabe **recurso em sentido estrito** (art. 581, III). A que **concluir pela incompetência** do juízo também é atacável por RESE (art. 581, II).
+
+# Incidente de falsidade
+
+| Etapa | Regra |
+|---|---|
+| **Arguição** (art. 145) | por **escrito**, contra documento constante dos autos; feita por procurador, exige **poderes especiais** (art. 146) |
+| **Procedimento** | autuação em **apartado**; a parte contrária responde em **48 horas**; prazo de **3 dias** para prova; diligências; decisão |
+| **De ofício** (art. 147) | o juiz pode proceder à verificação da falsidade |
+| **Reconhecida** | o documento é **desentranhado** e remetido ao **MP**, com os autos do incidente |
+| **Efeito** (art. 148) | a decisão **não faz coisa julgada** em ulterior processo penal ou civil |
+| **Recurso** | **recurso em sentido estrito** (art. 581, XVIII) |
+
+# Incidente de insanidade mental
+
+| Ponto | Regra |
+|---|---|
+| **Cabimento** (art. 149) | **dúvida** sobre a integridade mental do acusado |
+| **Quem pode pedir** | o juiz **de ofício**, ou a requerimento do **MP**, do **defensor**, do **curador**, do **ascendente, descendente, irmão ou cônjuge** do acusado |
+| **No inquérito** (§ 1º) | o exame pode ser ordenado pelo juiz mediante **representação da autoridade policial** |
+| **Curador e suspensão** (§ 2º) | o juiz nomeia **curador** e o processo fica **suspenso**, salvo diligências que possam ser prejudicadas pelo adiamento |
+| **Prazo do exame** (art. 150, § 1º) | **45 dias**, salvo se os peritos demonstrarem a necessidade de prazo maior |
+| **Autos** (art. 153) | o incidente corre em **autos apartados** e só depois da perícia é apensado ao processo principal |
+
+| Conclusão da perícia | Consequência |
+|---|---|
+| **Inimputável ao tempo da infração** (art. 151) | o processo **prossegue**, com a presença do **curador**; ao final, pode haver absolvição imprópria com medida de segurança |
+| **Doença mental superveniente** à infração (art. 152) | o processo continua **suspenso** até que o acusado se restabeleça; o juiz pode ordenar a internação em estabelecimento adequado |
+
+:::cp me
+Verificado pela perícia que a doença mental do acusado sobreveio à infração, o processo
+a) será arquivado.
+b) seguirá sem a presença do acusado.
+c) prosseguirá normalmente, com curador.
+d) continuará suspenso até que o acusado se restabeleça.
+e) será extinto, com absolvição imprópria.
+= D | Art. 152 do CPP.
+:::
+
+# Restituição de coisas apreendidas
+
+| Regra | Conteúdo |
+|---|---|
+| **Limite** (art. 118) | antes do trânsito em julgado, as coisas apreendidas **não podem ser restituídas enquanto interessarem ao processo** |
+| **Coisas não restituíveis** (art. 119) | instrumentos do crime de fabrico, uso ou porte ilícito e o produto do crime, salvo ao **lesado** ou ao **terceiro de boa-fé** (art. 91, II, do CP) |
+| **Sem dúvida sobre o direito** (art. 120) | a restituição pode ser ordenada pela **autoridade policial** ou pelo **juiz**, mediante termo nos autos |
+| **Com dúvida** | só o **juiz** decide, em autos apartados, com prazo de **5 dias** para prova; se persistir a dúvida, remete as partes ao **juízo cível** |
+
+:::cp me
+Um celular roubado é apreendido pela PM com o autor do crime. A vítima comprova a propriedade com nota fiscal e não há interesse do aparelho para o processo. Segundo o CPP, a restituição
+a) depende do trânsito em julgado.
+b) pode ser ordenada pela autoridade policial ou pelo juiz, por não haver dúvida quanto ao direito do reclamante.
+c) só pode ser feita pelo Tribunal de Justiça.
+d) é proibida, pois o bem é produto do crime.
+e) depende de concordância do autor do crime.
+= B | Art. 120 do CPP.
+:::
+
+# Resumo em pontos-chave
+
+- Prejudicial obrigatória: estado civil, controvérsia séria e fundada, suspensão até o trânsito no cível. Facultativa: outra questão cível, ação já proposta, prazo marcado. Prescrição suspensa (art. 116, I, CP).
+- Exceções (art. 95): suspeição, incompetência, litispendência, ilegitimidade de parte, coisa julgada. Suspeição primeiro; reconhecível de ofício. Autos apartados, sem suspender o processo.
+- Impedimento (art. 252, objetivo) e suspeição (art. 254, subjetivo). Autoridade policial não sofre exceção, mas deve declarar-se suspeita (art. 107).
+- Falsidade: arguição escrita; procurador com poderes especiais; 48 horas e 3 dias; documento desentranhado e enviado ao MP; sem coisa julgada (art. 148).
+- Insanidade: dúvida, exame de ofício ou a pedido; no inquérito por representação do delegado; curador; suspensão; 45 dias. Inimputável na época: prossegue. Doença superveniente: suspende.
+- Restituição: não enquanto interessar ao processo; sem dúvida, delegado ou juiz; com dúvida, só o juiz.
+
+# Bateria de questões
+
+:::cp me
+Na questão prejudicial facultativa, o juiz criminal pode suspender o processo quando, entre outros requisitos,
+a) a vítima requerer.
+b) a questão versar sobre estado civil das pessoas.
+c) já houver sido proposta ação no juízo cível sobre a questão, de difícil solução.
+d) o réu estiver preso.
+e) o MP concordar.
+= C | Art. 93 do CPP.
+:::
+
+:::cp me
+Segundo o CPP, a arguição de suspeição
+a) é vedada ao réu.
+b) só pode ser feita pelo MP.
+c) suspende automaticamente o processo.
+d) pode ser feita a qualquer tempo, depois das demais exceções.
+e) precederá a qualquer outra, salvo quando fundada em motivo superveniente.
+= E | Art. 96 do CPP.
+:::
+
+:::cp me
+Constitui hipótese de impedimento do juiz
+a) ter funcionado no processo como autoridade policial.
+b) ser credor de uma das partes.
+c) ter aconselhado uma das partes.
+d) ser inimigo capital da vítima.
+e) ser amigo íntimo do réu.
+= A | Art. 252, I, do CPP.
+:::
+
+:::cp me
+Quanto à suspeição das autoridades policiais nos atos do inquérito,
+a) pode ser oposta exceção de suspeição pelo investigado.
+b) não se pode opor suspeição, mas elas deverão declarar-se suspeitas quando ocorrer motivo legal.
+c) é decidida pelo juiz das garantias.
+d) gera a nulidade do inquérito.
+e) é decidida pelo Ministério Público.
+= B | Art. 107 do CPP.
+:::
+
+:::cp me
+A exceção de incompetência do juízo pode ser oposta
+a) somente em grau de recurso.
+b) apenas pelo juiz.
+c) somente por escrito, após a sentença.
+d) verbalmente ou por escrito, no prazo de defesa.
+e) apenas pelo MP.
+= D | Art. 108 do CPP.
+:::
+
+:::cp me
+A decisão proferida no incidente de falsidade documental
+a) é irrecorrível.
+b) faz coisa julgada em processo civil posterior.
+c) não fará coisa julgada em prejuízo de ulterior processo penal ou civil.
+d) vincula o juízo cível.
+e) impede a ação penal pelo crime de falso.
+= C | Art. 148 do CPP.
+:::
+
+:::cp me
+O exame de insanidade mental, durante o inquérito policial,
+a) é determinado diretamente pelo delegado.
+b) depende de requerimento da vítima.
+c) só pode ser feito após a denúncia.
+d) é vedado.
+e) pode ser ordenado pelo juiz, mediante representação da autoridade policial.
+= E | Art. 149, § 1º, do CPP.
+:::
+
+:::cp me
+O prazo para a realização do exame de insanidade mental, em regra, é de até
+a) 10 dias.
+b) 45 dias.
+c) 30 dias.
+d) 60 dias.
+e) 90 dias.
+= B | Art. 150, § 1º, do CPP.
+:::
+
+:::cp me
+Se os peritos concluírem que o acusado era inimputável ao tempo da infração, o processo
+a) será extinto sem julgamento de mérito.
+b) será remetido ao juízo cível.
+c) será arquivado.
+d) ficará suspenso até o restabelecimento.
+e) prosseguirá, com a presença do curador.
+= E | Art. 151 do CPP.
+:::
+
+:::cp me
+Antes de transitar em julgado a sentença, as coisas apreendidas
+a) não poderão ser restituídas enquanto interessarem ao processo.
+b) devem ser leiloadas.
+c) pertencem ao Estado.
+d) só podem ser restituídas ao réu.
+e) devem ser restituídas imediatamente.
+= A | Art. 118 do CPP.
+:::

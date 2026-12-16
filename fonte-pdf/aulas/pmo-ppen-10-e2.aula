@@ -1,0 +1,237 @@
+---
+id: pmo-ppen-10-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Execução penal e leis especiais
+etapa: 2
+total: 4
+titulo: Processo penal no ECA, na Lei do Crime Organizado e no Pacote Anticrime
+tempo: 90
+objetivos: Aplicar as regras de apreensão e apuração de ato infracional do ECA ; Conhecer a internação provisória e a internação definitiva e suas súmulas ; Dominar os meios de obtenção de prova da Lei 12.850/2013, em especial a colaboração premiada ; Revisar as principais mudanças processuais do Pacote Anticrime e sua interpretação pelo STF
+---
+# Introdução
+
+Esta aula reúne três temas de legislação especial que o edital agrupa no processo penal. O **ECA** traz um procedimento próprio para o **adolescente** autor de ato infracional, com regras rígidas para a atuação policial. A **Lei 12.850/2013** define organização criminosa e regula meios especiais de investigação, como a **colaboração premiada** e a **infiltração de agentes**. E o **Pacote Anticrime** (Lei 13.964/2019) mudou dezenas de pontos do CPP, já estudados ao longo do curso, que aqui são revisados de forma integrada.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Adolescente só é apreendido em **flagrante** ou por **ordem judicial** escrita e fundamentada (art. 106 do ECA).
+- **Internação provisória**: no máximo **45 dias**.
+- Organização criminosa: **4 ou mais** pessoas e infrações com pena máxima **superior a 4 anos** (ou transnacionais).
+- Ninguém é condenado **só** com base na palavra do **colaborador** (art. 4º, § 16, da Lei 12.850/2013).
+:::
+
+# Apuração de ato infracional no ECA
+
+| Regra | Conteúdo |
+|---|---|
+| **Apreensão** (art. 106) | nenhum adolescente será privado de liberdade senão em **flagrante de ato infracional** ou por **ordem escrita e fundamentada** da autoridade judiciária |
+| **Comunicação** (art. 107) | a apreensão e o local onde se encontra o adolescente serão comunicados **incontinenti** à autoridade judiciária e à **família** ou à pessoa por ele indicada |
+| **Encaminhamento** (art. 172) | o adolescente apreendido em flagrante é encaminhado à **autoridade policial**, preferencialmente a repartição especializada |
+| **Auto ou boletim** (art. 173) | ato com **violência ou grave ameaça**: lavra-se **auto de apreensão**; nos demais casos, pode ser substituído por **boletim de ocorrência circunstanciado** |
+| **Liberação** (art. 174) | comparecendo os pais, o adolescente é **liberado** com termo de compromisso de apresentação ao MP, salvo se a gravidade do ato e sua repercussão social exigirem a internação |
+| **Transporte** (art. 178) | o adolescente **não** pode ser conduzido ou transportado em **compartimento fechado** de veículo policial, em condições atentatórias à sua dignidade |
+| **MP** (arts. 179 e 180) | após a oitiva informal, o MP pode promover o **arquivamento**, conceder **remissão** ou oferecer **representação** |
+
+:::exemplo Na prática
+Uma guarnição apreende um adolescente de 16 anos logo após um roubo com arma de fogo. Ele deve ser encaminhado à delegacia especializada, com **auto de apreensão** (ato com grave ameaça), e sua família deve ser comunicada **imediatamente**. Os policiais não podem transportá-lo no **"cofre"** da viatura em condições degradantes (art. 178), e o uso de algemas segue as mesmas exigências da Súmula Vinculante 11.
+:::
+
+| Internação | Regra |
+|---|---|
+| **Provisória** (arts. 108 e 183) | antes da sentença, por no máximo **45 dias**, com decisão fundamentada em indícios de autoria e materialidade e necessidade imperiosa |
+| **Hipóteses** (art. 122) | ato cometido com **violência ou grave ameaça** a pessoa; **reiteração** no cometimento de outras infrações graves; **descumprimento** reiterado e injustificável de medida anterior (por até 3 meses) |
+| **Duração** (art. 121) | sem prazo determinado, reavaliada no máximo a cada **6 meses**, não podendo exceder **3 anos**; liberação compulsória aos **21 anos** |
+
+:::juris Súmulas do STJ sobre o ECA
+- **Súmula 108**: a aplicação de medidas socioeducativas ao adolescente é da competência **exclusiva do juiz**.
+- **Súmula 342**: é **nula** a desistência de outras provas em face da **confissão** do adolescente.
+- **Súmula 492**: o ato infracional análogo ao **tráfico de drogas**, por si só, **não** conduz obrigatoriamente à internação.
+- **Súmula 605**: a superveniência da **maioridade** penal não interfere na apuração de ato infracional nem na aplicação de medida socioeducativa, inclusive na liberdade assistida, enquanto não atingida a idade de **21 anos**.
+:::
+
+:::cp me
+Segundo o ECA, a internação antes da sentença pode ser determinada pelo prazo máximo de
+a) 6 meses.
+b) 30 dias.
+c) 45 dias.
+d) 60 dias.
+e) 90 dias.
+= C | Art. 108 do ECA.
+:::
+
+# Lei do Crime Organizado (Lei 12.850/2013)
+
+:::doc Lei 12.850/2013, art. 1º, § 1º
+§ 1º Considera-se organização criminosa a associação de 4 (quatro) ou mais pessoas estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente, com objetivo de obter, direta ou indiretamente, vantagem de qualquer natureza, mediante a prática de infrações penais cujas penas máximas sejam superiores a 4 (quatro) anos, ou que sejam de caráter transnacional.
+:::
+
+| Meio de obtenção de prova (art. 3º) | Regra principal |
+|---|---|
+| **Colaboração premiada** | **negócio jurídico processual** e meio de obtenção de prova (art. 3º-A); benefícios: **perdão judicial**, redução da pena em até **2/3** ou substituição por restritiva de direitos, conforme os **resultados** (identificar coautores, revelar a estrutura, prevenir infrações, recuperar o produto, localizar a vítima) |
+| **Ação controlada** (art. 8º) | **retardar** a intervenção policial para que se concretize no momento mais eficaz à prova; **comunicada previamente** ao juiz, que estabelece os limites |
+| **Infiltração de agentes** (arts. 10 a 14) | por **policiais**, mediante representação do delegado ou requerimento do MP e **autorização judicial** circunstanciada; prazo de até **6 meses**, renovável; exige indícios da infração e que a prova não possa ser produzida por outros meios |
+| **Outros** | captação ambiental, acesso a registros e dados cadastrais, interceptação, afastamento de sigilos financeiro, bancário e fiscal, cooperação entre órgãos |
+
+| Regras da colaboração premiada | |
+|---|---|
+| **Homologação** (art. 4º, § 7º) | o juiz analisa **regularidade**, **legalidade**, **adequação** dos benefícios e **voluntariedade**, ouvindo o colaborador na presença do defensor |
+| **Não denúncia** (art. 4º, § 4º) | o MP pode deixar de oferecer denúncia se o colaborador **não for o líder** da organização e for o **primeiro** a prestar efetiva colaboração |
+| **Após a sentença** (art. 4º, § 5º) | a pena pode ser reduzida até a **metade** ou admitida a progressão sem os requisitos objetivos |
+| **Limite probatório** (art. 4º, § 16) | nenhuma **sentença condenatória**, **medida cautelar** real ou pessoal ou **recebimento** de denúncia pode ser fundamentado **apenas** nas declarações do colaborador |
+| **Defensor** (art. 4º, § 15) | em todos os atos de negociação, confirmação e execução, o colaborador deve estar assistido por **defensor** |
+
+:::pegadinha Infiltrado só pode ser policial
+Na Lei 12.850/2013, a infiltração é feita por **agentes de polícia**, e não por particulares ou informantes. O agente que, no curso da infiltração, pratica crime **não é punível** quando **inexigível conduta diversa** (art. 13, parágrafo único), mas responde pelos **excessos** que não guardem proporcionalidade com a finalidade da investigação.
+:::
+
+:::cp me
+Segundo a Lei 12.850/2013, nenhuma sentença condenatória será proferida com fundamento
+a) em depoimento de policial.
+b) em documentos apreendidos.
+c) em interceptação telefônica.
+d) apenas nas declarações do colaborador.
+e) em prova pericial.
+= D | Art. 4º, § 16, da Lei 12.850/2013.
+:::
+
+# Pacote Anticrime: revisão processual
+
+| Tema | Mudança e posição do STF (ADIs 6.298, 6.299, 6.300 e 6.305) |
+|---|---|
+| **Sistema acusatório** (art. 3º-A) | vedada a iniciativa do juiz na fase de investigação e a substituição da atuação probatória do órgão de acusação; o juiz pode, pontualmente, dirimir dúvida |
+| **Juiz das garantias** (art. 3º-B) | declarado **constitucional** e **obrigatório**; atua até o **oferecimento** da denúncia; não se aplica aos processos de competência originária dos tribunais, do júri, de violência doméstica e dos Juizados |
+| **Arquivamento** (art. 28) | MP submete ao juiz e comunica vítima, investigado e polícia; vítima pede revisão em 30 dias |
+| **ANPP** (art. 28-A) | requisitos, condições e homologação judicial |
+| **Cadeia de custódia** (arts. 158-A a 158-F) | 10 etapas, do reconhecimento ao descarte |
+| **Cautelares** (arts. 282, 311 e 316) | sem decretação de **ofício**; revisão da preventiva a cada **90 dias**, sem revogação automática |
+| **Prova ilícita** (art. 157, § 5º) | impedimento do juiz que conheceu prova ilícita declarado **inconstitucional** |
+| **Custódia** (art. 310, § 4º) | atraso não gera relaxamento automático |
+| **Uso de bens apreendidos** (art. 133-A) | por órgãos de segurança pública, com autorização judicial |
+
+:::cp me
+Segundo o STF, o juiz das garantias não se aplica, entre outros, aos processos
+a) de crimes contra o patrimônio.
+b) de competência do Tribunal do Júri.
+c) de tráfico de drogas.
+d) de crimes praticados por policiais.
+e) de crimes contra a Administração Pública.
+= B | ADIs 6.298, 6.299, 6.300 e 6.305.
+:::
+
+# Resumo em pontos-chave
+
+- ECA: apreensão só em flagrante ou ordem judicial; comunicação imediata ao juiz e à família; auto de apreensão em ato com violência; liberação aos pais com termo; sem transporte em compartimento fechado degradante; MP arquiva, remite ou representa.
+- Internação provisória: 45 dias. Internação: violência ou grave ameaça, reiteração, descumprimento (até 3 meses); reavaliação a cada 6 meses; até 3 anos; liberação aos 21. Súmulas 108, 342, 492 e 605 do STJ.
+- Organização criminosa: 4 ou mais pessoas, estrutura, divisão de tarefas, penas máximas acima de 4 anos ou transnacional.
+- Colaboração: negócio jurídico; perdão, redução até 2/3 ou substituição; homologação (regularidade, legalidade, adequação, voluntariedade); não denúncia se não for líder e for o primeiro; após sentença, até metade; nunca condenação só com a palavra do colaborador; sempre com defensor.
+- Ação controlada comunicada ao juiz; infiltração só por policiais, com autorização judicial, 6 meses renováveis.
+- Pacote Anticrime: sistema acusatório, juiz das garantias obrigatório até a denúncia, arquivamento, ANPP, cadeia de custódia, cautelares sem ofício, revisão de 90 dias.
+
+# Bateria de questões
+
+:::cp me
+Nenhum adolescente será privado de sua liberdade senão
+a) por determinação do delegado.
+b) a pedido dos pais.
+c) por ordem do MP.
+d) por ordem do Conselho Tutelar.
+e) em flagrante de ato infracional ou por ordem escrita e fundamentada da autoridade judiciária competente.
+= E | Art. 106 do ECA.
+:::
+
+:::cp me
+O adolescente a quem se atribua autoria de ato infracional
+a) não poderá ser conduzido ou transportado em compartimento fechado de veículo policial, em condições atentatórias à sua dignidade.
+b) deve ser algemado em qualquer caso.
+c) deve ser conduzido ao presídio.
+d) pode ficar em cela com adultos.
+e) pode ser transportado em compartimento fechado de veículo policial, sempre.
+= A | Art. 178 do ECA.
+:::
+
+:::cp me
+Comparecendo qualquer dos pais ou responsável, o adolescente apreendido em flagrante
+a) será liberado sem qualquer compromisso.
+b) aguardará a sentença apreendido.
+c) será sempre internado.
+d) será prontamente liberado, sob termo de compromisso de apresentação ao MP, salvo quando a gravidade do ato e sua repercussão social exigirem a internação.
+e) será encaminhado ao presídio.
+= D | Art. 174 do ECA.
+:::
+
+:::cp me
+A medida de internação de adolescente, em nenhuma hipótese, excederá
+a) 3 anos.
+b) 5 anos.
+c) 6 meses.
+d) 2 anos.
+e) 1 ano.
+= A | Art. 121, § 3º, do ECA.
+:::
+
+:::cp me
+Segundo a Súmula 492 do STJ, o ato infracional análogo ao tráfico de drogas
+a) conduz obrigatoriamente à internação.
+b) por si só, não conduz obrigatoriamente à imposição de medida socioeducativa de internação.
+c) impede qualquer medida socioeducativa.
+d) só admite advertência.
+e) é sempre punido com semiliberdade.
+= B | Súmula 492 do STJ.
+:::
+
+:::cp me
+Para a Lei 12.850/2013, a organização criminosa é formada por
+a) 2 ou mais pessoas.
+b) 5 ou mais pessoas.
+c) 10 ou mais pessoas.
+d) 3 ou mais pessoas.
+e) 4 ou mais pessoas.
+= E | Art. 1º, § 1º, da Lei 12.850/2013.
+:::
+
+:::cp me
+A ação controlada, na Lei 12.850/2013, consiste em
+a) oferecer denúncia antes do inquérito.
+b) prender imediatamente todos os suspeitos.
+c) retardar a intervenção policial, comunicada previamente ao juiz, para que a medida se concretize no momento mais eficaz à formação de provas.
+d) infiltrar particulares na organização.
+e) interceptar comunicações sem ordem judicial.
+= C | Art. 8º da Lei 12.850/2013.
+:::
+
+:::cp me
+O Ministério Público poderá deixar de oferecer denúncia contra o colaborador se ele
+a) for o líder da organização.
+b) não for o líder da organização criminosa e for o primeiro a prestar efetiva colaboração.
+c) confessar apenas seus crimes.
+d) for primário, apenas.
+e) devolver metade do produto do crime.
+= B | Art. 4º, § 4º, da Lei 12.850/2013.
+:::
+
+:::cp me
+A infiltração de agentes prevista na Lei 12.850/2013 será autorizada pelo prazo de até
+a) 1 ano, improrrogável.
+b) 30 dias, improrrogáveis.
+c) 6 meses, sem prejuízo de eventuais renovações, desde que comprovada sua necessidade.
+d) 2 anos.
+e) 15 dias.
+= C | Art. 10, § 3º, da Lei 12.850/2013.
+:::
+
+:::cp me
+Segundo o STF, o juiz das garantias
+a) é facultativo para os tribunais estaduais.
+b) atua até a sentença.
+c) aplica-se aos processos do júri.
+d) é inconstitucional.
+e) é constitucional e obrigatório, atuando até o oferecimento da denúncia.
+= E | ADIs 6.298, 6.299, 6.300 e 6.305.
+:::

@@ -1,0 +1,312 @@
+---
+id: pmo-adm-4-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Licitações e contratos
+etapa: 2
+total: 4
+titulo: Dispensa e inexigibilidade
+tempo: 90
+objetivos: Distinguir licitação inexigível, dispensável e dispensada ; Reconhecer as hipóteses de inexigibilidade do art. 74 da Lei nº 14.133/2021 ; Aplicar as principais hipóteses de dispensa do art. 75, com os valores e a emergência ; Conhecer a instrução do processo de contratação direta e a responsabilidade por contratação indevida
+---
+# Introdução
+
+A regra é licitar, mas a própria Constituição abre espaço para exceções: o art. 37, XXI, começa com "ressalvados os casos especificados na legislação". Essas exceções formam a **contratação direta**, que a Lei nº 14.133/2021 divide em duas grandes famílias: **inexigibilidade** e **dispensa**.
+
+Pense no dia a dia de uma corporação policial. Se o único fabricante de um software de leitura de placas veiculares é uma empresa com exclusividade, não há como fazer disputa. Se uma enchente destrói o telhado de um batalhão e a tropa fica sem abrigo, esperar uma licitação de meses seria absurdo. Se a compra é de material de expediente de pequeno valor, o custo de uma licitação completa seria maior que a economia. São três situações diferentes, e a lei trata cada uma de um jeito.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Inexigível** = competição **inviável** (rol exemplificativo, art. 74).
+- **Dispensável** = competição possível, mas a lei **permite** não licitar (rol taxativo, art. 75).
+- **Dispensada** = a lei **determina** que não se licite, nas alienações (art. 76).
+- **Valores de pequeno valor**, **emergência** (1 ano, sem prorrogação) e **notória especialização** (sem publicidade).
+:::
+
+# Inexigibilidade, dispensa e licitação dispensada
+
+A diferença entre os institutos está na **possibilidade de competição**.
+
+Na **inexigibilidade**, a competição é **inviável**: não existe disputa possível, porque só há um fornecedor, porque o objeto é singular ou porque todos os interessados podem ser contratados. O art. 74 começa com "em especial nos casos de", o que mostra que a lista é **exemplificativa**: pode haver outras situações de inviabilidade.
+
+Na **dispensa**, a competição seria **possível**, mas o legislador autoriza a Administração a não licitar por razões de valor, urgência, interesse público ou situação especial. A lista do art. 75 é **taxativa**: só dispensa o que a lei expressamente prevê. E a dispensa é uma **faculdade**: a Administração pode licitar se preferir.
+
+A **licitação dispensada** aparece nas **alienações** de bens (art. 76). Ali é a própria lei que afasta a licitação em casos como dação em pagamento, doação a outro órgão público, permuta e venda a outro órgão público. A Administração não tem a opção de licitar.
+
+| Instituto | Competição | Rol | Base legal |
+|---|---|---|---|
+| Inexigibilidade | Inviável | Exemplificativo | Art. 74 |
+| Licitação dispensável | Viável, mas a lei faculta não licitar | Taxativo | Art. 75 |
+| Licitação dispensada | Viável, mas a lei afasta | Taxativo | Art. 76 (alienações) |
+
+:::cp me
+Sobre as hipóteses de contratação direta na Lei nº 14.133/2021, é correto afirmar que
+a) na licitação dispensável, a Administração é proibida de licitar.
+b) a inexigibilidade ocorre quando a competição é viável, mas a lei faculta a contratação direta.
+c) o rol de inexigibilidade é exemplificativo e pressupõe inviabilidade de competição, enquanto o de dispensa é taxativo.
+d) o rol de dispensa é exemplificativo, podendo a Administração criar novas hipóteses por decreto.
+e) dispensa e inexigibilidade são expressões sinônimas.
+= C | Inexigibilidade é inviabilidade de competição, com rol aberto ("em especial"). Dispensa supõe competição possível e só ocorre nas hipóteses taxativas da lei, como faculdade.
+:::
+
+# Inexigibilidade (art. 74)
+
+:::doc Lei nº 14.133/2021, art. 74, caput
+Art. 74. É inexigível a licitação quando inviável a competição, em especial nos casos de:
+I - aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos;
+II - contratação de profissional do setor artístico, diretamente ou por meio de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública;
+III - contratação dos seguintes serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização, vedada a inexigibilidade para serviços de publicidade e divulgação: (...)
+IV - objetos que devam ou possam ser contratados por meio de credenciamento;
+V - aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha.
+:::
+
+## Fornecedor exclusivo
+
+A exclusividade deve ser comprovada por atestado ou contrato de exclusividade, declaração do fabricante ou outro documento idôneo, e é **vedada a preferência por marca** (art. 74, § 1º). A Administração não pode escolher uma marca e depois alegar que só um vendedor a oferece.
+
+## Profissional do setor artístico
+
+Exige consagração pela crítica especializada ou pela opinião pública. Se a contratação for por empresário, ele deve ter **exclusividade permanente e contínua** de representação; empresário com exclusividade só para aquele evento não serve (art. 74, § 2º). Exemplo: contratar um cantor consagrado para o show de aniversário da corporação.
+
+## Serviços técnicos especializados com notória especialização
+
+São três requisitos ao mesmo tempo: o serviço deve estar na lista do inciso III (estudos e projetos, pareceres e perícias, assessorias e consultorias, auditorias, fiscalização de obras, patrocínio de causas, **treinamento e aperfeiçoamento de pessoal**, restauração de obras de arte, controles de qualidade), ser de natureza **predominantemente intelectual**, e o contratado deve ter **notória especialização**, isto é, um conceito que permita inferir que seu trabalho é essencial e reconhecidamente adequado ao objeto (§ 3º).
+
+Duas proibições caem bastante: é **vedada a inexigibilidade para serviços de publicidade e divulgação**, e é vedada a **subcontratação** ou a atuação de profissionais diferentes daqueles que justificaram a inexigibilidade (§ 4º).
+
+:::exemplo Treinamento de tiro
+A PM quer contratar um instrutor reconhecido internacionalmente em técnicas de tiro defensivo para capacitar seus instrutores. Treinamento e aperfeiçoamento de pessoal é serviço técnico especializado previsto no inciso III. Se o profissional tiver notória especialização demonstrada, a contratação pode ser direta, por inexigibilidade. Mas ele não pode mandar outra pessoa dar o curso no lugar dele.
+:::
+
+## Credenciamento e imóvel
+
+No **credenciamento**, a Administração abre a contratação a **todos** os interessados que preencham os requisitos (por exemplo, clínicas credenciadas para exames de saúde dos policiais). Como todos podem ser contratados, não há competição, e a contratação é inexigível.
+
+Na **aquisição ou locação de imóvel**, a inexigibilidade cabe quando as características de instalação e de localização tornam necessária a escolha daquele imóvel específico, com avaliação prévia, certificação de que não há imóveis públicos vagos adequados e justificativas da singularidade (art. 74, § 5º).
+
+:::cp me
+É vedada, segundo a Lei nº 14.133/2021, a contratação por inexigibilidade, com fundamento em notória especialização, de serviços de
+a) patrocínio ou defesa de causas judiciais.
+b) publicidade e divulgação.
+c) restauração de obras de arte.
+d) treinamento e aperfeiçoamento de pessoal.
+e) pareceres e perícias.
+= B | O art. 74, III, veda expressamente a inexigibilidade para serviços de publicidade e divulgação. Os demais estão no rol de serviços técnicos especializados.
+:::
+
+:::cp me
+Na contratação por inexigibilidade de fornecedor exclusivo, a Administração deve
+a) realizar pregão eletrônico antes da contratação.
+b) dispensar qualquer justificativa de preço.
+c) obter autorização prévia do Tribunal de Contas.
+d) indicar a marca preferida e contratar o único revendedor.
+e) demonstrar a inviabilidade de competição por atestado de exclusividade, declaração do fabricante ou outro documento idôneo, vedada a preferência por marca específica.
+= E | É o art. 74, § 1º. A justificativa de preço é exigida em toda contratação direta (art. 72, VII).
+:::
+
+# Dispensa (art. 75)
+
+O art. 75 tem dezenas de hipóteses. A banca se concentra em poucas: valor, licitação deserta ou fracassada, emergência e calamidade, guerra e grave perturbação da ordem, e algumas de interesse militar e policial.
+
+## Dispensa em razão do valor
+
+:::doc Lei nº 14.133/2021, art. 75, I e II
+Art. 75. É dispensável a licitação:
+I - para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores;
+II - para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras;
+:::
+
+Esses valores são **atualizados todo ano** por ato do Poder Executivo federal (art. 182). Para 2026, o Decreto nº 12.807/2025 fixou **R$ 130.984,20** (inciso I) e **R$ 65.492,11** (inciso II). Em prova, a Cesgranrio costuma cobrar os valores da letra da lei (100 mil e 50 mil); se a questão falar em valores "atualizados", use os do decreto vigente.
+
+Para evitar o **fracionamento** (dividir uma compra grande em várias pequenas para fugir da licitação), soma-se o que a unidade gestora gastar **no exercício financeiro** com objetos **de mesma natureza**, isto é, do mesmo ramo de atividade (art. 75, § 1º). A exceção é a manutenção de veículos de até R$ 8.000,00 (R$ 10.478,74 em 2026), que não entra nessa soma (§ 7º).
+
+Os limites são **duplicados** para consórcios públicos e para autarquias e fundações qualificadas como **agências executivas** (§ 2º). E essas contratações serão **preferencialmente** precedidas de aviso em sítio oficial por **3 dias úteis**, para receber propostas adicionais, e pagas preferencialmente por **cartão de pagamento** (§§ 3º e 4º).
+
+:::pegadinha Fracionamento
+Um batalhão compra material de limpeza de R$ 40 mil em março, R$ 30 mil em junho e R$ 25 mil em setembro, sempre por dispensa de valor. Isoladamente, cada compra cabe no limite. Somadas no exercício (R$ 95 mil, mesmo ramo de atividade), ultrapassam o teto do inciso II. É fracionamento ilegal.
+:::
+
+## Licitação deserta ou fracassada
+
+Dispensa-se a licitação para contratar mantendo **todas as condições** do edital de licitação realizada **há menos de 1 ano**, quando nela não surgiram interessados ou não houve propostas válidas (deserta), ou quando as propostas tinham preços manifestamente superiores aos de mercado (art. 75, III).
+
+## Emergência e calamidade pública
+
+:::doc Lei nº 14.133/2021, art. 75, VIII
+VIII - nos casos de emergência ou de calamidade pública, quando caracterizada urgência de atendimento de situação que possa ocasionar prejuízo ou comprometer a continuidade dos serviços públicos ou a segurança de pessoas, obras, serviços, equipamentos e outros bens, públicos ou particulares, e somente para aquisição dos bens necessários ao atendimento da situação emergencial ou calamitosa e para as parcelas de obras e serviços que possam ser concluídas no prazo máximo de 1 (um) ano, contado da data de ocorrência da emergência ou da calamidade, vedadas a prorrogação dos respectivos contratos e a recontratação de empresa já contratada com base no disposto neste inciso;
+:::
+
+Os pontos de prova são: o contrato emergencial cobre **só o necessário** para atender a emergência; o prazo máximo é de **1 ano** contado da **ocorrência** da emergência (não da assinatura do contrato); é **vedada a prorrogação** e a **recontratação** da mesma empresa com esse fundamento. A Administração deve, em paralelo, adotar as providências para concluir a licitação, e os agentes que deram causa à emergência (a chamada "emergência fabricada", por desídia) podem ser responsabilizados (§ 6º).
+
+:::pegadinha Prazo de 1 ano, não de 180 dias
+Na Lei nº 8.666/1993, o prazo da contratação emergencial era de 180 dias. Na Lei nº 14.133/2021, passou a ser de **1 ano**. Questões com "180 dias" estão usando a lei revogada.
+:::
+
+## Outras hipóteses de interesse policial e militar
+
+- **Guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem** (inciso VII).
+- Serviços especializados ou aquisição ou locação de equipamentos para **rastreamento e obtenção de provas** da Lei de Organizações Criminosas (Lei nº 12.850/2013, art. 3º, II e V: captação ambiental e interceptação), quando houver necessidade justificada de **sigilo** sobre a investigação (inciso IV, l).
+- **Abastecimento de efetivos militares** em estada eventual de curta duração fora de suas sedes, por movimentação operacional ou adestramento (inciso IV, i).
+- **Hortifrutigranjeiros, pães e perecíveis**, no período necessário à licitação, pelo preço do dia (inciso IV, e). Útil para ranchos de quartel.
+- Contratação de **associação de pessoas com deficiência**, sem fins lucrativos, com serviços prestados exclusivamente por elas (inciso XIV).
+- Contratação de instituição dedicada à **recuperação social da pessoa presa**, sem fins lucrativos e de inquestionável reputação (inciso XV).
+
+:::cp me
+Após forte temporal, parte do muro e do alojamento de um batalhão desabou, colocando em risco a segurança do efetivo e do armamento. A Administração contratou diretamente uma empresa para as obras emergenciais. Segundo a Lei nº 14.133/2021, esse contrato
+a) depende de prévia licitação na modalidade concorrência.
+b) pode incluir a reforma completa de todo o quartel, mesmo das partes não atingidas.
+c) pode ter duração de até 180 dias, prorrogável uma vez.
+d) deve limitar-se às parcelas de obras e serviços que possam ser concluídas em até 1 ano contado da ocorrência da emergência, vedadas a prorrogação e a recontratação da mesma empresa com esse fundamento.
+e) pode ser prorrogado enquanto durar a reconstrução.
+= D | É o art. 75, VIII. A dispensa emergencial alcança só o necessário à situação, com prazo máximo de 1 ano da ocorrência e sem prorrogação.
+:::
+
+:::cp me
+Para aferir se uma contratação respeita o limite da dispensa em razão do valor, a Lei nº 14.133/2021 determina que se observe
+a) o somatório do que for despendido no exercício financeiro pela unidade gestora com objetos de mesma natureza, entendidos como os do mesmo ramo de atividade.
+b) o somatório de todos os gastos do ente federativo nos últimos cinco anos.
+c) o valor médio das contratações do órgão no mês.
+d) somente o valor das contratações de obras.
+e) apenas o valor de cada contrato isoladamente.
+= A | É o art. 75, § 1º, que combate o fracionamento de despesas.
+:::
+
+# Instrução do processo de contratação direta
+
+Contratar sem licitar **não** significa contratar sem processo. O art. 72 exige: documento de formalização de demanda (e, se for o caso, estudo técnico preliminar, análise de riscos e termo de referência), estimativa de despesa, parecer jurídico e técnicos quando cabíveis, demonstração de recursos orçamentários, comprovação de que o contratado preenche os requisitos de habilitação, **razão da escolha do contratado**, **justificativa de preço** e autorização da autoridade competente. O ato que autoriza a contratação direta ou o extrato do contrato deve ser divulgado em sítio eletrônico oficial.
+
+:::doc Lei nº 14.133/2021, art. 73
+Art. 73. Na hipótese de contratação direta indevida ocorrida com dolo, fraude ou erro grosseiro, o contratado e o agente público responsável responderão solidariamente pelo dano causado ao erário, sem prejuízo de outras sanções legais cabíveis.
+:::
+
+Admitir, possibilitar ou dar causa à contratação direta fora das hipóteses legais também é **crime** (art. 337-E do Código Penal, incluído pela Lei nº 14.133/2021), tema que você verá em Direito Penal.
+
+:::cp me
+Na hipótese de contratação direta indevida ocorrida com dolo, fraude ou erro grosseiro, a Lei nº 14.133/2021 prevê que
+a) apenas o contratado responde, por ter sido beneficiado.
+b) o contratado e o agente público responsável respondem solidariamente pelo dano causado ao erário.
+c) não há responsabilidade se o serviço foi efetivamente prestado.
+d) a responsabilidade é exclusivamente penal.
+e) apenas o agente público responde pelo dano.
+= B | É o art. 73, sem prejuízo de outras sanções, inclusive penais (art. 337-E do CP).
+:::
+
+# Resumo em pontos-chave
+
+- Inexigibilidade: competição inviável; rol exemplificativo (art. 74).
+- Dispensável: competição viável, a lei faculta não licitar; rol taxativo (art. 75). Dispensada: alienações em que a lei afasta a licitação (art. 76).
+- Inexigibilidade: fornecedor exclusivo (vedada preferência por marca), artista consagrado (empresário com exclusividade permanente), serviço técnico especializado intelectual com notória especialização (vedado para publicidade, vedada subcontratação), credenciamento e imóvel singular.
+- Dispensa por valor: R$ 100 mil (obras, engenharia, manutenção de veículos) e R$ 50 mil (outros), atualizados anualmente (2026: R$ 130.984,20 e R$ 65.492,11). Soma no exercício por ramo de atividade; duplicados para consórcios e agências executivas.
+- Licitação deserta ou fracassada há menos de 1 ano, mantidas as condições do edital.
+- Emergência e calamidade: só o necessário, até 1 ano da ocorrência, sem prorrogação nem recontratação.
+- Guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem; equipamentos de investigação sigilosa contra organizações criminosas.
+- Toda contratação direta exige processo (art. 72): razão da escolha, justificativa de preço, autorização e divulgação.
+- Contratação direta indevida com dolo, fraude ou erro grosseiro: responsabilidade solidária do agente e do contratado (art. 73).
+
+# Bateria de questões
+
+:::cp me
+A contratação de um cantor consagrado pela opinião pública para apresentação em evento oficial de uma corporação, realizada por meio de empresário com contrato de exclusividade apenas para aquela data, é
+a) obrigatoriamente realizada por concurso.
+b) válida, por credenciamento.
+c) válida, por inexigibilidade.
+d) inválida como inexigibilidade, pois o empresário deve ter exclusividade permanente e contínua de representação do artista.
+e) válida, por dispensa em razão do valor.
+= D | O art. 74, § 2º, afasta a inexigibilidade por meio de empresário com representação restrita a evento ou local específico.
+:::
+
+:::cp me
+A Administração realizou licitação há quatro meses, que restou deserta por falta de interessados. Pretende agora contratar diretamente, mantendo todas as condições do edital. Essa contratação
+a) só é possível se o valor for inferior a R$ 50 mil.
+b) é inexigível, por inviabilidade de competição.
+c) é dispensável, com fundamento no art. 75, III, da Lei nº 14.133/2021.
+d) é vedada, devendo a licitação ser repetida obrigatoriamente.
+e) depende de autorização legislativa.
+= C | O art. 75, III, a, permite a dispensa quando, em licitação realizada há menos de 1 ano, não surgiram interessados, mantidas todas as condições do edital.
+:::
+
+:::cp me
+A respeito da licitação dispensável, é correto afirmar que
+a) só se aplica a alienações de bens.
+b) pressupõe a existência de fornecedor exclusivo.
+c) a Administração é obrigada a contratar diretamente sempre que presente uma das hipóteses legais.
+d) suas hipóteses podem ser ampliadas por regulamento.
+e) pressupõe competição viável, sendo faculdade da Administração deixar de licitar nas hipóteses taxativamente previstas em lei.
+= E | Na dispensa a competição é possível, e a lei autoriza a não licitar. As hipóteses estão em rol taxativo.
+:::
+
+:::cp me
+É hipótese de inexigibilidade de licitação na Lei nº 14.133/2021
+a) a contratação de objetos que devam ou possam ser contratados por meio de credenciamento.
+b) a contratação de associação de pessoas com deficiência.
+c) a contratação de pequeno valor.
+d) a contratação em caso de grave perturbação da ordem.
+e) a compra de pães e hortifrutigranjeiros no período necessário à licitação.
+= A | O credenciamento está no art. 74, IV. As demais alternativas são hipóteses de dispensa do art. 75.
+:::
+
+:::cp me
+Considera-se de notória especialização, para fins de inexigibilidade, o profissional ou a empresa
+a) indicado pela autoridade máxima do órgão.
+b) com o menor preço do mercado.
+c) cujo conceito no campo de sua especialidade, decorrente de desempenho anterior, estudos, experiência, publicações, equipe técnica e outros requisitos, permita inferir que seu trabalho é essencial e reconhecidamente adequado à plena satisfação do objeto.
+d) registrado há mais de dez anos no conselho profissional.
+e) que já tenha sido contratado anteriormente pela Administração.
+= C | É a definição do art. 74, § 3º, da Lei nº 14.133/2021.
+:::
+
+:::cp me
+Os limites de valor para dispensa de licitação previstos no art. 75, I e II, da Lei nº 14.133/2021
+a) aplicam-se apenas à União.
+b) podem ser livremente alterados por cada ente federativo.
+c) são fixos e não sofrem atualização.
+d) são duplicados para compras, obras e serviços contratados por consórcio público ou por autarquia ou fundação qualificadas como agências executivas.
+e) são reduzidos à metade para os Municípios.
+= D | É o art. 75, § 2º. Os valores são atualizados anualmente por ato do Executivo federal (art. 182).
+:::
+
+:::cp me
+Segundo a Lei nº 14.133/2021, as contratações diretas por dispensa em razão do valor serão preferencialmente
+a) autorizadas pelo Tribunal de Contas.
+b) pagas em espécie.
+c) formalizadas sem qualquer registro.
+d) precedidas de concorrência simplificada.
+e) precedidas de divulgação de aviso em sítio eletrônico oficial pelo prazo mínimo de 3 dias úteis, para obtenção de propostas adicionais.
+= E | É o art. 75, § 3º. O § 4º acrescenta o pagamento preferencial por cartão, com extrato divulgado no PNCP.
+:::
+
+:::cp me
+Uma polícia civil precisa contratar equipamentos de captação ambiental para investigação sobre organização criminosa, com necessidade justificada de sigilo. A Lei nº 14.133/2021 prevê para essa situação
+a) inexigibilidade, por fornecedor exclusivo.
+b) dispensa de licitação.
+c) licitação obrigatória na modalidade pregão, com sigilo do orçamento.
+d) licitação dispensada, por se tratar de alienação.
+e) concurso.
+= B | O art. 75, IV, l, prevê dispensa para serviços especializados ou aquisição ou locação de equipamentos destinados ao rastreamento e à obtenção de provas da Lei nº 12.850/2013, quando houver necessidade justificada de sigilo.
+:::
+
+:::cp me
+Na contratação direta, segundo o art. 72 da Lei nº 14.133/2021, o processo deve ser instruído, entre outros documentos, com
+a) a razão da escolha do contratado e a justificativa de preço.
+b) o resultado de pregão eletrônico.
+c) a homologação do Tribunal de Contas.
+d) a ata de sessão pública de lances.
+e) apenas a autorização verbal da autoridade competente.
+= A | O art. 72 exige, entre outros, razão da escolha do contratado (VI), justificativa de preço (VII) e autorização da autoridade competente (VIII).
+:::
+
+:::cp me
+A doação de bem imóvel de uma autarquia estadual a outro órgão da Administração Pública configura, segundo a Lei nº 14.133/2021, hipótese de
+a) concorrência obrigatória.
+b) licitação inexigível.
+c) licitação dispensável, a critério do administrador.
+d) licitação dispensada, que exige ainda autorização legislativa e avaliação prévia.
+e) leilão obrigatório.
+= D | O art. 76, I, b, prevê a doação de imóvel a outro órgão ou entidade da Administração como caso de licitação dispensada, mantidas as exigências de interesse público justificado, avaliação e autorização legislativa.
+:::

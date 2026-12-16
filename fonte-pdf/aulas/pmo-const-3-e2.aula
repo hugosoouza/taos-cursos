@@ -1,0 +1,280 @@
+---
+id: pmo-const-3-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Constitucional
+materia_curta: Direito Constitucional
+assunto: Controle de constitucionalidade
+etapa: 2
+total: 5
+titulo: Sistema brasileiro de controle de constitucionalidade
+tempo: 90
+objetivos: Entender o funcionamento do controle difuso no Brasil ; Aplicar a cláusula de reserva de plenário e a Súmula Vinculante 10 ; Conhecer o papel do Senado e a tendência de abstrativização do controle difuso ; Compreender o controle concentrado no âmbito estadual
+---
+# Introdução
+
+Um soldado é excluído da corporação com base em lei estadual que ele considera inconstitucional. Ele não precisa esperar que alguém proponha uma ação no STF: pode ir ao juiz da sua comarca, pedir a reintegração e alegar, como fundamento, que a lei não vale. O juiz pode deixar de aplicá-la naquele caso. Isso é o controle difuso, que todo juiz brasileiro exerce.
+
+Nesta aula você vai estudar como o controle funciona no Brasil: o controle difuso, a reserva de plenário dos tribunais, o recurso extraordinário, o papel do Senado e o controle de constitucionalidade feito pelos Tribunais de Justiça em face das Constituições estaduais.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Difuso: **qualquer juiz ou tribunal**, em **caso concreto**, como questão **incidental**; efeitos em regra **inter partes** e **ex tunc**.
+- **Reserva de plenário** (art. 97): tribunal só declara inconstitucionalidade pela **maioria absoluta** do plenário ou do órgão especial. Não se aplica a juiz singular, turma recursal, nem a lei anterior à Constituição.
+- **Súmula Vinculante 10**: órgão fracionário que afasta a lei sem declarar expressamente a inconstitucionalidade também viola o art. 97.
+- **Senado** (art. 52, X): suspende a execução da lei declarada inconstitucional pelo STF em decisão definitiva no controle difuso.
+- Controle estadual (art. 125, § 2º): leis **estaduais e municipais** em face da **Constituição Estadual**, perante o **TJ**.
+:::
+
+# Controle difuso
+
+No Brasil, todo juiz é juiz da Constituição. O controle difuso tem estas características:
+
+- é feito por **qualquer juiz ou tribunal**, inclusive de ofício;
+- ocorre em um **caso concreto**, em qualquer tipo de ação (mandado de segurança, ação ordinária, habeas corpus, ação civil pública);
+- a inconstitucionalidade é **questão prejudicial**: está na fundamentação da decisão, não no dispositivo;
+- qualquer das partes, o Ministério Público ou terceiros interessados podem alegá-la;
+- os efeitos são, em regra, **entre as partes** e **retroativos**.
+
+:::exemplo Na prática
+Um tenente impetra mandado de segurança contra ato do comandante que aplicou punição com base em decreto estadual que, segundo ele, criou transgressão não prevista em lei. O juiz pode, ao julgar o mandado de segurança, reconhecer incidentalmente o vício e anular a punição. A decisão vale para aquele tenente; o decreto continua no ordenamento para os demais.
+:::
+
+:::juris Ação civil pública e controle difuso
+O STF admite o controle difuso em ação civil pública, desde que a inconstitucionalidade seja **causa de pedir** (fundamento), e não o **pedido principal**. Se a ação civil pública for usada para obter, em abstrato e com efeito geral, a declaração de inconstitucionalidade de uma lei, ela estaria substituindo indevidamente a ADI.
+:::
+
+# Cláusula de reserva de plenário
+
+:::doc Constituição Federal, art. 97
+Art. 97. Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público.
+:::
+
+Nos tribunais, uma **turma ou câmara** (órgão fracionário) não pode declarar a inconstitucionalidade de uma lei. Ela deve suspender o julgamento e remeter a questão ao **plenário** ou ao **órgão especial**, que decide pela **maioria absoluta**. Depois, a turma retoma o julgamento aplicando a decisão. É a chamada **cisão funcional de competência**.
+
+:::doc Súmula Vinculante 10
+Viola a cláusula de reserva de plenário (CF, artigo 97) a decisão de órgão fracionário de tribunal que, embora não declare expressamente a inconstitucionalidade de lei ou ato normativo do poder público, afasta sua incidência, no todo ou em parte.
+:::
+
+## Quando a reserva de plenário não se aplica
+
+- **Juiz de primeiro grau**: não é tribunal.
+- **Turmas recursais** dos juizados especiais: não são tribunais.
+- Quando **já houver pronunciamento** do plenário ou órgão especial do próprio tribunal, ou do **plenário do STF**, sobre a questão (art. 949, parágrafo único, do CPC).
+- Quando o tribunal declara a **constitucionalidade** da lei ou faz **interpretação conforme**.
+- Quando se trata de **não recepção** de lei anterior à Constituição, porque não há declaração de inconstitucionalidade, mas de revogação.
+
+:::pegadinha Juiz singular e turma recursal
+Juiz singular **pode** declarar a inconstitucionalidade de lei no caso concreto, sem qualquer reserva. A reserva de plenário é regra para **tribunais**. Alternativa que diga que o juiz de primeiro grau deve remeter a questão ao tribunal está errada.
+:::
+
+:::cp me
+A cláusula de reserva de plenário
+a) aplica-se às turmas recursais dos juizados especiais.
+b) impede o controle difuso pelos tribunais.
+c) é exigida para declarar a não recepção de lei anterior à Constituição.
+d) aplica-se aos juízes de primeiro grau.
+e) exige que os tribunais declarem a inconstitucionalidade de lei pela maioria absoluta dos seus membros ou do órgão especial.
+= E | É o art. 97. Juízes singulares e turmas recursais não se submetem a ele, nem a análise de recepção.
+:::
+
+# Recurso extraordinário
+
+O controle difuso chega ao STF principalmente pelo **recurso extraordinário** (art. 102, III), cabível contra decisão de **única ou última instância** que:
+
+a) contrariar dispositivo da Constituição;
+b) declarar a inconstitucionalidade de tratado ou lei federal;
+c) julgar válida lei ou ato de governo local contestado em face da Constituição;
+d) julgar válida lei local contestada em face de lei federal.
+
+O recorrente deve demonstrar a **repercussão geral** das questões constitucionais (art. 102, § 3º), e o STF só pode recusar o recurso por esse motivo pela manifestação de **dois terços** dos seus membros. As teses fixadas em repercussão geral devem ser observadas pelos juízes e tribunais (art. 927 do CPC), o que aproxima o controle difuso dos efeitos do concentrado.
+
+# O papel do Senado
+
+:::doc Constituição Federal, art. 52, X
+Art. 52. Compete privativamente ao Senado Federal:
+X - suspender a execução, no todo ou em parte, de lei declarada inconstitucional por decisão definitiva do Supremo Tribunal Federal;
+:::
+
+Quando o STF declara a inconstitucionalidade de uma lei no **controle difuso**, a decisão vale entre as partes. O Senado pode, por **resolução**, **suspender a execução** da lei, estendendo os efeitos a todos (*erga omnes*), com efeitos **para o futuro** (*ex nunc*), segundo a posição tradicional.
+
+Características da atuação do Senado:
+
+- só se aplica ao **controle difuso**; no concentrado, a decisão do STF já tem eficácia contra todos;
+- é **discricionária**: o Senado não é obrigado a suspender;
+- alcança leis **federais, estaduais e municipais**;
+- o Senado não pode ampliar nem restringir o alcance da decisão do STF.
+
+:::juris Abstrativização do controle difuso (ADI 3.406 e 3.470)
+Em 2017, o STF entendeu que a declaração de inconstitucionalidade, mesmo incidental, feita pelo Plenário, tem efeito vinculante e eficácia contra todos. Para o Tribunal, houve **mutação constitucional** do art. 52, X: o papel do Senado passaria a ser o de dar **publicidade** à decisão. O tema ainda gera debate na doutrina, e as provas costumam cobrar as duas posições: a literal (Senado suspende a execução) e a do STF (abstrativização).
+:::
+
+:::cp me
+Em relação à competência do Senado Federal prevista no art. 52, X, da Constituição, é correto afirmar que
+a) refere-se à suspensão da execução de lei declarada inconstitucional pelo STF em decisão definitiva no controle difuso.
+b) obriga o Senado a suspender a lei no prazo de 30 dias.
+c) alcança apenas leis federais.
+d) permite ao Senado ampliar o alcance da decisão do STF.
+e) aplica-se às decisões do STF em ADI.
+= A | A atuação é discricionária e alcança leis federais, estaduais e municipais.
+:::
+
+# Controle concentrado: visão geral
+
+No âmbito federal, o controle concentrado é feito pelo **STF**, tendo a **Constituição Federal** como parâmetro. As ações são:
+
+| Ação | Objeto principal |
+|---|---|
+| **ADI** (ação direta de inconstitucionalidade) | lei ou ato normativo federal ou estadual contrário à Constituição |
+| **ADC** (ação declaratória de constitucionalidade) | lei ou ato normativo federal com controvérsia judicial relevante sobre sua validade |
+| **ADO** (ação direta de inconstitucionalidade por omissão) | omissão do Poder Público em tornar efetiva norma constitucional |
+| **ADPF** (arguição de descumprimento de preceito fundamental) | ato do Poder Público que viole preceito fundamental, quando não houver outro meio eficaz |
+| **Representação interventiva** (ADI interventiva) | violação de princípio sensível por Estado-membro, proposta pelo PGR |
+
+Essas ações serão estudadas em detalhe na próxima aula.
+
+# Controle no âmbito estadual
+
+:::doc Constituição Federal, art. 125, § 2º
+§ 2º Cabe aos Estados a instituição de representação de inconstitucionalidade de leis ou atos normativos estaduais ou municipais em face da Constituição Estadual, vedada a atribuição da legitimação para agir a um único órgão.
+:::
+
+Cada Estado pode prever, na sua Constituição, a **representação de inconstitucionalidade** perante o **Tribunal de Justiça**, tendo:
+
+- como **objeto**: leis e atos normativos **estaduais ou municipais**;
+- como **parâmetro**: a **Constituição Estadual**;
+- como regra: legitimidade **plural** (é vedado atribuí-la a um único órgão).
+
+:::atencao
+Lei **municipal** em face da **Constituição Federal** não pode ser objeto de ADI no STF nem no TJ. O caminho é o controle difuso ou a **ADPF**. Mas, quando a norma da Constituição Estadual que serve de parâmetro for de **reprodução obrigatória** da Constituição Federal, o TJ pode julgar a representação e cabe **recurso extraordinário** ao STF contra a decisão.
+:::
+
+:::exemplo Na prática
+Lei municipal do Rio de Janeiro que crie guarda municipal com atribuições de polícia ostensiva pode ser questionada, em ação direta, no TJRJ, tendo como parâmetro a Constituição do Estado do RJ. Se o parâmetro estadual reproduzir regra obrigatória da Constituição Federal, a decisão do TJRJ pode chegar ao STF por recurso extraordinário.
+:::
+
+:::cp me
+Lei municipal que contrarie a Constituição Federal pode ser objeto de
+a) ADI no STF.
+b) ADI no Tribunal de Justiça, tendo a Constituição Federal como parâmetro.
+c) ADPF no STF, ou controle difuso.
+d) ADC no STF.
+e) representação interventiva.
+= C | Não cabe ADI contra lei municipal em face da Constituição Federal.
+:::
+
+# Resumo em pontos-chave
+
+- Difuso: qualquer juiz, caso concreto, questão prejudicial, efeitos inter partes e ex tunc. Cabe em ação civil pública se a inconstitucionalidade for causa de pedir.
+- Art. 97: tribunais declaram inconstitucionalidade só por maioria absoluta do plenário ou do órgão especial. SV 10: afastar a lei sem declarar também viola.
+- Reserva de plenário não se aplica: juiz singular, turma recursal, precedente do plenário ou do STF, declaração de constitucionalidade, interpretação conforme, não recepção.
+- RE: decisão de única ou última instância; repercussão geral (recusa por 2/3).
+- Senado (art. 52, X): suspende a execução de lei declarada inconstitucional pelo STF no difuso; discricionário; leis federais, estaduais e municipais. STF: abstrativização (ADI 3.406 e 3.470).
+- Concentrado federal: ADI, ADC, ADO, ADPF, representação interventiva.
+- Estadual (art. 125, § 2º): leis estaduais e municipais x Constituição Estadual, no TJ, legitimidade plural. Lei municipal x CF: só difuso ou ADPF.
+
+# Bateria de questões
+
+:::cp me
+No controle difuso de constitucionalidade, a inconstitucionalidade da lei
+a) é o pedido principal da ação.
+b) é apreciada como questão prejudicial, na fundamentação da decisão.
+c) só pode ser declarada pelo STF.
+d) produz sempre efeitos contra todos.
+e) depende de provocação do Procurador-Geral da República.
+= B | No difuso, a inconstitucionalidade é incidental.
+:::
+
+:::cp me
+Câmara de Tribunal de Justiça, sem declarar expressamente a inconstitucionalidade de uma lei estadual, afasta a sua incidência no caso concreto por considerá-la incompatível com a Constituição. Essa decisão
+a) só é inválida se a lei for federal.
+b) é válida, por se tratar de controle difuso.
+c) é válida, porque não houve declaração expressa.
+d) viola a cláusula de reserva de plenário, nos termos da Súmula Vinculante 10.
+e) é válida, se unânime.
+= D | Afastar a incidência equivale a declarar a inconstitucionalidade para fins do art. 97.
+:::
+
+:::cp me
+Não se submete à cláusula de reserva de plenário
+a) o juiz de direito de primeiro grau.
+b) a turma do STJ que afasta lei federal por inconstitucionalidade.
+c) a seção especializada do TST que declara inconstitucional lei federal.
+d) a câmara de Tribunal de Justiça que afasta lei estadual por inconstitucionalidade.
+e) a turma de Tribunal Regional Federal que declara inconstitucional lei federal, sem precedente do plenário.
+= A | O art. 97 se dirige aos tribunais.
+:::
+
+:::cp me
+O órgão fracionário de tribunal fica dispensado de submeter a arguição de inconstitucionalidade ao plenário quando
+a) as partes concordarem.
+b) já houver pronunciamento do plenário do próprio tribunal ou do plenário do STF sobre a questão.
+c) a lei for municipal.
+d) a decisão for unânime.
+e) o Ministério Público opinar pela inconstitucionalidade.
+= B | É o art. 949, parágrafo único, do CPC.
+:::
+
+:::cp me
+O STF pode recusar o recurso extraordinário por ausência de repercussão geral pela manifestação de
+a) três quintos dos seus membros.
+b) unanimidade.
+c) maioria simples.
+d) maioria absoluta.
+e) dois terços dos seus membros.
+= E | É o art. 102, § 3º.
+:::
+
+:::cp me
+A resolução do Senado que suspende a execução de lei declarada inconstitucional pelo STF
+a) só alcança leis federais.
+b) é ato vinculado, de edição obrigatória.
+c) é ato discricionário e pode alcançar leis federais, estaduais e municipais.
+d) aplica-se às decisões em ADI.
+e) pode ampliar os efeitos da decisão do STF para outras leis.
+= C | O Senado não está obrigado a suspender e não pode ir além da decisão.
+:::
+
+:::cp me
+A tese segundo a qual a declaração incidental de inconstitucionalidade pelo Plenário do STF tem efeito vinculante e eficácia contra todos, cabendo ao Senado apenas dar publicidade à decisão, é conhecida como
+a) interpretação conforme.
+b) repristinação.
+c) desconstitucionalização.
+d) abstrativização do controle difuso.
+e) inconstitucionalidade por arrastamento.
+= D | O STF a adotou nas ADI 3.406 e 3.470.
+:::
+
+:::cp me
+Segundo o art. 125, § 2º, da Constituição, cabe aos Estados instituir representação de inconstitucionalidade de
+a) leis municipais em face da Constituição Federal.
+b) leis estaduais em face da Constituição Federal, com legitimação exclusiva do Governador.
+c) atos da União em face da Lei Orgânica.
+d) leis federais em face da Constituição Estadual.
+e) leis estaduais ou municipais em face da Constituição Estadual, vedada a legitimação a um único órgão.
+= E | O parâmetro é a Constituição Estadual, e a legitimidade deve ser plural.
+:::
+
+:::cp me
+Sobre o controle de constitucionalidade em ação civil pública, o STF entende que
+a) é admitido como controle difuso, desde que a inconstitucionalidade seja causa de pedir e não o pedido principal.
+b) substitui a ADI quando o autor for o Ministério Público.
+c) produz efeitos vinculantes para todos os tribunais.
+d) só é possível em face de lei municipal.
+e) é sempre vedado.
+= A | A ação civil pública não pode ser usada como sucedâneo da ADI.
+:::
+
+:::cp me
+Cabe recurso extraordinário contra decisão de única ou última instância que
+a) julgar inválido ato de governo local contestado em face de lei federal.
+b) contrariar o regimento interno do tribunal.
+c) julgar válida lei local contestada em face de lei federal.
+d) contrariar lei federal, apenas.
+e) contrariar súmula do STJ.
+= C | É o art. 102, III, d. Ofensa a lei federal, em regra, é matéria de recurso especial ao STJ.
+:::

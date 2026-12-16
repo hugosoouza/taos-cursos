@@ -1,0 +1,246 @@
+---
+id: pmo-pen-4-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Ilicitude, culpabilidade e erro
+etapa: 3
+total: 4
+titulo: Erro de tipo, erro de proibição, erro na execução e resultado diverso
+tempo: 90
+objetivos: Distinguir erro de tipo essencial e acidental e seus efeitos ; Aplicar as descriminantes putativas e a teoria limitada da culpabilidade ; Dominar o erro de proibição evitável e inevitável ; Resolver casos de erro sobre a pessoa, erro na execução e resultado diverso do pretendido
+---
+# Introdução
+
+Imagine esta cena, infelizmente comum: um policial, em patrulhamento noturno numa área conflagrada, vê um homem tirar rapidamente do bolso um objeto escuro e apontá-lo em sua direção. O policial atira. Depois se descobre que o objeto era um **celular**. O policial cometeu homicídio doloso? Culposo? Nenhum crime?
+
+A resposta está na teoria do **erro**, um dos temas mais técnicos e mais cobrados do Direito Penal. Nesta etapa você vai estudar o **erro de tipo**, as **descriminantes putativas**, o **erro de proibição** e os erros **acidentais** (sobre a pessoa, na execução e quanto ao resultado).
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Erro de tipo** (art. 20): o agente **não sabe o que faz**. Sempre exclui o **dolo**; se evitável, permite punição por **culpa**.
+- **Erro de proibição** (art. 21): o agente **sabe o que faz**, mas pensa que é **permitido**. Inevitável: **isenta de pena**. Evitável: **reduz de 1/6 a 1/3**.
+- **Descriminante putativa** sobre situação de fato (art. 20, § 1º): erro justificado isenta; erro culposo, pune por culpa.
+- **Erro sobre a pessoa** e **erro na execução**: responde como se tivesse atingido a **vítima pretendida**.
+- **Resultado diverso**: responde por **culpa**, se previsto (art. 74).
+:::
+
+# Erro de tipo
+
+:::doc Código Penal, art. 20, caput
+Art. 20 - O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.
+:::
+
+No erro de tipo, o agente tem uma **falsa percepção da realidade** sobre um elemento do tipo. Ele não sabe que está realizando a conduta proibida.
+
+| Espécie | Conceito | Efeito |
+|---|---|---|
+| **Essencial inevitável** (escusável) | qualquer pessoa, com a cautela normal, erraria | exclui **dolo e culpa**: o fato é **atípico** |
+| **Essencial evitável** (inescusável) | com mais cuidado, o erro seria evitado | exclui o **dolo**, mas o agente responde por **culpa**, se houver forma culposa |
+
+:::exemplo Na prática
+Um caçador, numa mata fechada, vê um vulto se mexer entre os arbustos e atira pensando ser um animal; era outro caçador. Ele não sabia que estava "matando **alguém**": houve **erro de tipo**. Se as circunstâncias tornavam o erro inevitável (pouca luz, roupas camufladas, local onde ninguém costumava passar), o fato é atípico. Se ele atirou sem a cautela devida, responde por **homicídio culposo**.
+:::
+
+:::atencao
+O **erro determinado por terceiro** (art. 20, § 2º) faz responder **quem o provocou**. Se o médico, querendo matar o paciente, entrega à enfermeira uma seringa com veneno dizendo ser remédio, a enfermeira age em erro de tipo, e o médico é **autor mediato** do homicídio.
+:::
+
+# Descriminantes putativas
+
+"Putativo" significa **imaginário**. Nas descriminantes putativas, o agente **supõe** estar em situação que, se existisse, tornaria sua ação lícita.
+
+:::doc Código Penal, art. 20, § 1º
+§ 1º - É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima. Não há isenção de pena quando o erro deriva de culpa e o fato é punível como crime culposo.
+:::
+
+O CP adotou a teoria **limitada da culpabilidade** (está na Exposição de Motivos). Por ela, as descriminantes putativas se dividem em dois grupos:
+
+| Erro sobre | Natureza | Efeito |
+|---|---|---|
+| os **pressupostos fáticos** da excludente (o agente imagina uma agressão que não existe) | **erro de tipo permissivo** (art. 20, § 1º) | inevitável: **isenta de pena**; evitável: responde por **culpa** (é a **culpa imprópria**) |
+| a **existência** ou os **limites** da excludente (o agente acha que a lei permite matar quem invade sua casa, mesmo sem agressão) | **erro de proibição indireto** (art. 21) | inevitável: **isenta de pena**; evitável: **reduz** a pena de 1/6 a 1/3 |
+
+:::exemplo Na prática
+Voltando ao caso do celular: se, nas circunstâncias, qualquer policial bem treinado e cauteloso teria interpretado o gesto como o saque de uma arma (local de confrontos recentes, informação de suspeito armado, movimento brusco em direção à guarnição), o erro foi **plenamente justificado**: há **legítima defesa putativa** e o policial é **isento de pena**. Se, ao contrário, ele atirou de forma precipitada, sem que as circunstâncias indicassem perigo real, o erro foi **evitável**, e ele responde por **homicídio culposo**. Cada detalhe registrado na ocorrência e na perícia pesa nessa avaliação.
+:::
+
+:::cp me
+Policial, de madrugada, vê um homem sacar bruscamente um objeto escuro e apontá-lo em sua direção, e atira, matando-o. Descobre-se que o objeto era um celular. Considerando que o erro foi plenamente justificado pelas circunstâncias, o policial
+a) responde por homicídio doloso.
+b) responde por homicídio culposo.
+c) é isento de pena, por legítima defesa putativa decorrente de erro sobre a situação de fato.
+d) age em estrito cumprimento do dever legal real.
+e) responde por homicídio doloso com pena reduzida.
+= C | Art. 20, § 1º, do CP.
+:::
+
+# Erro de proibição
+
+:::doc Código Penal, art. 21
+Art. 21 - O desconhecimento da lei é inescusável. O erro sobre a ilicitude do fato, se inevitável, isenta de pena; se evitável, poderá diminuí-la de um sexto a um terço.
+Parágrafo único - Considera-se evitável o erro se o agente atua ou se omite sem a consciência da ilicitude do fato, quando lhe era possível, nas circunstâncias, ter ou atingir essa consciência.
+:::
+
+No **erro de proibição**, o agente **sabe exatamente o que está fazendo**, mas acredita que sua conduta é **permitida**. O erro recai sobre a **ilicitude**, e não sobre os fatos. Ele afeta a **potencial consciência da ilicitude**, elemento da **culpabilidade**.
+
+| Espécie | Exemplo |
+|---|---|
+| **Direto** | o estrangeiro que vem de um país onde certa conduta é permitida e a pratica no Brasil, achando que também é lícita aqui |
+| **Indireto** (descriminante putativa por erro de proibição) | o agente acha que a lei autoriza agredir quem o ofendeu verbalmente minutos antes |
+| **Mandamental** | erro sobre o dever de agir nos crimes omissivos |
+
+:::pegadinha Desconhecer a lei x errar sobre a ilicitude
+"Eu não sabia que existia essa lei" **não isenta** ninguém: o desconhecimento da lei é **inescusável**, e no máximo gera uma **atenuante** (art. 65, II). O erro de proibição é outra coisa: é a falsa percepção de que **aquele fato concreto** é permitido, muitas vezes por razões culturais ou por informação equivocada de quem deveria saber.
+:::
+
+| | Erro de tipo | Erro de proibição |
+|---|---|---|
+| O agente | **não sabe o que faz** | **sabe o que faz**, mas acha **permitido** |
+| Afeta | o **dolo** (tipicidade) | a **culpabilidade** |
+| Inevitável | exclui dolo e culpa | **isenta de pena** |
+| Evitável | pune por **culpa**, se previsto | **reduz** a pena de **1/6 a 1/3** |
+
+# Erros acidentais
+
+Os erros **acidentais** recaem sobre dados **secundários** do crime. Eles **não** excluem o dolo: o agente responde normalmente, com ajustes.
+
+| Erro | Conceito | Consequência |
+|---|---|---|
+| **Sobre o objeto** | o agente furta açúcar pensando ser sal | **irrelevante** |
+| **Sobre a pessoa** (error in persona, art. 20, § 3º) | o agente **confunde** a vítima: mata B pensando que era A | responde como se tivesse atingido a vítima **pretendida**: consideram-se as **condições e qualidades** de A |
+| **Sobre o nexo causal** (aberratio causae) | o resultado ocorre por **outro** caminho causal; ex.: o agente estrangula a vítima, pensa que ela morreu, joga o corpo no rio, e ela morre afogada | responde pelo **crime consumado** (dolo geral) |
+| **Na execução** (aberratio ictus, art. 73) | por **acidente ou erro no uso dos meios**, atinge pessoa **diversa** da pretendida (erra a mira) | responde como se tivesse atingido a **pretendida**; se atingir **também** a pretendida, **concurso formal** (art. 70) |
+| **Resultado diverso do pretendido** (aberratio criminis, art. 74) | atinge **bem jurídico diverso** (coisa x pessoa) | responde pelo resultado diverso a título de **culpa**, se previsto; se ocorrer também o pretendido, **concurso formal** |
+
+:::pegadinha Erro sobre a pessoa x erro na execução
+No **erro sobre a pessoa**, a mira está perfeita, mas o agente **confundiu** quem era a vítima. No **erro na execução**, ele sabia quem era a vítima, mas **errou o golpe** e atingiu outra pessoa. A consequência é a mesma: responde como se tivesse atingido quem queria atingir. Exemplo: quem quer matar o pai e, por erro, mata um desconhecido responde com a agravante de crime contra **ascendente** (art. 61, II, e).
+:::
+
+:::exemplo Na prática
+Um homem atira uma pedra contra a vitrine de uma loja para quebrá-la, mas erra e atinge a cabeça de um pedestre, que fica ferido. Houve **resultado diverso do pretendido**: ele responde por **lesão corporal culposa** (art. 74). No caso inverso, quem atira a pedra no pedestre e acaba quebrando a vitrine responde por **tentativa de lesão corporal**, já que o dano culposo não é crime no CP.
+:::
+
+:::cp me
+A, querendo matar B, efetua um disparo, mas erra a pontaria e atinge C, que morre. A responde por
+a) apenas tentativa de homicídio de B.
+b) lesão corporal seguida de morte.
+c) nenhum crime, por erro de tipo.
+d) homicídio culposo de C e tentativa de homicídio de B.
+e) homicídio doloso consumado, como se tivesse atingido B.
+= E | Aberratio ictus com unidade de resultado (art. 73).
+:::
+
+# Resumo em pontos-chave
+
+- Erro de tipo (art. 20): falsa percepção sobre elemento do tipo; exclui o dolo. Inevitável: atípico. Evitável: culpa, se prevista. Erro provocado por terceiro: responde o terceiro.
+- Descriminantes putativas: teoria limitada da culpabilidade. Erro sobre a situação de fato: erro de tipo permissivo (art. 20, § 1º), isenta se justificado, culpa imprópria se evitável. Erro sobre existência ou limites: erro de proibição indireto (art. 21).
+- Erro de proibição (art. 21): sabe o que faz, acha permitido. Desconhecimento da lei é inescusável (atenuante). Inevitável isenta; evitável reduz de 1/6 a 1/3.
+- Erros acidentais: objeto (irrelevante); pessoa (condições da vítima virtual); nexo (dolo geral); execução (art. 73, vítima pretendida; se atingir as duas, concurso formal); resultado diverso (art. 74, culpa se prevista; se ocorrer também o pretendido, concurso formal).
+
+# Bateria de questões
+
+:::cp me
+O erro sobre elemento constitutivo do tipo legal de crime
+a) exclui a culpabilidade.
+b) exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.
+c) reduz a pena de um sexto a um terço.
+d) é sempre irrelevante.
+e) exclui a ilicitude.
+= B | Art. 20, caput, do CP.
+:::
+
+:::cp me
+O agente leva para casa, por engano, um guarda-chuva idêntico ao seu, que pertencia a outra pessoa. Trata-se de
+a) furto culposo.
+b) apropriação indébita.
+c) furto doloso.
+d) erro de tipo, que exclui o dolo, sendo o fato atípico, pois não há furto culposo.
+e) erro de proibição.
+= D | Ele não sabia que a coisa era "alheia".
+:::
+
+:::cp me
+Quando o erro sobre elemento do tipo é determinado por terceiro,
+a) responde pelo crime o terceiro que determinou o erro.
+b) ninguém responde.
+c) ambos respondem com pena reduzida.
+d) o fato é sempre atípico.
+e) responde apenas quem agiu em erro.
+= A | Art. 20, § 2º, do CP.
+:::
+
+:::cp me
+Quanto às descriminantes putativas, o Código Penal adotou a teoria
+a) dos elementos negativos do tipo.
+b) causalista.
+c) extremada da culpabilidade.
+d) limitada da culpabilidade.
+e) psicológica.
+= D | Conforme a Exposição de Motivos da Parte Geral.
+:::
+
+:::cp me
+Na legítima defesa putativa decorrente de erro evitável sobre a situação de fato, o agente
+a) age em legítima defesa real.
+b) é isento de pena.
+c) responde por crime culposo, se previsto em lei.
+d) responde por crime doloso com pena reduzida de um sexto a um terço.
+e) responde por crime doloso sem redução.
+= C | É a chamada culpa imprópria (art. 20, § 1º, parte final).
+:::
+
+:::cp me
+O desconhecimento da lei, segundo o Código Penal,
+a) isenta de pena.
+b) é inescusável.
+c) reduz a pena de um a dois terços.
+d) exclui o dolo.
+e) exclui a ilicitude.
+= B | Pode, no máximo, funcionar como atenuante (art. 65, II).
+:::
+
+:::cp me
+O erro sobre a ilicitude do fato, se evitável,
+a) poderá diminuir a pena de um sexto a um terço.
+b) exclui o dolo.
+c) permite a punição por culpa.
+d) é irrelevante.
+e) isenta de pena.
+= A | Art. 21, caput, do CP.
+:::
+
+:::cp me
+A, querendo matar seu desafeto B, mata C, irmão gêmeo de B, confundindo-o com este. A responde
+a) por tentativa de homicídio de B.
+b) por nenhum crime.
+c) por homicídio doloso, consideradas apenas as condições de C.
+d) por homicídio culposo de C.
+e) por homicídio doloso, consideradas as condições e qualidades de B.
+= E | Erro sobre a pessoa (art. 20, § 3º).
+:::
+
+:::cp me
+A atira em B para matá-lo e, por erro na execução, atinge B e também C, matando ambos. A responde
+a) pelos dois crimes, em concurso formal.
+b) por homicídio doloso e lesão culposa.
+c) pelos dois crimes, em concurso material obrigatório.
+d) por nenhum crime em relação a C.
+e) por um só homicídio doloso.
+= A | Art. 73, parte final, combinado com o art. 70 do CP.
+:::
+
+:::cp me
+O agente arremessa uma pedra contra a janela de um carro estacionado e, por erro, atinge o motorista, que se fere. Ele responde por
+a) tentativa de dano e lesão dolosa.
+b) lesão corporal dolosa.
+c) nenhum crime.
+d) dano doloso.
+e) lesão corporal culposa, por resultado diverso do pretendido.
+= E | Art. 74 do CP.
+:::

@@ -1,0 +1,263 @@
+---
+id: pmo-adm-10-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Sanções, LRF e acesso à informação
+etapa: 2
+total: 4
+titulo: Infrações administrativas na Lei de Responsabilidade Fiscal
+tempo: 90
+objetivos: Conhecer os pilares da LRF (LC nº 101/2000) e seus limites de despesa com pessoal ; Aplicar o limite de alerta, o limite prudencial e as regras de recondução ; Identificar as infrações administrativas do art. 5º da Lei nº 10.028/2000 e sua sanção ; Distinguir as esferas de responsabilização por descumprimento da LRF
+---
+# Introdução
+
+A Lei Complementar nº 101/2000, a **Lei de Responsabilidade Fiscal (LRF)**, impõe ao gestor público uma regra simples de enunciar e difícil de cumprir: não gastar mais do que arrecada e não deixar contas para o sucessor. Para a Polícia Militar, que é uma das maiores folhas de pagamento do Estado, a LRF explica por que concursos, promoções e reajustes às vezes "travam".
+
+A LRF não traz, ela mesma, as sanções pessoais ao gestor. Quem faz isso é a **Lei nº 10.028/2000**, que criou crimes no Código Penal e, no seu art. 5º, as **infrações administrativas contra as leis de finanças públicas**, tema central desta aula.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Pessoal: **50%** da RCL (União) e **60%** (Estados e Municípios). No Estado: Executivo **49%**, Judiciário **6%**, Legislativo com TCE **3%**, MP **2%**.
+- **90%** do limite: **alerta** do Tribunal de Contas. **95%**: limite **prudencial**, com vedações.
+- Excesso: eliminar em **2 quadrimestres**, pelo menos **1/3 no primeiro**.
+- Infração administrativa (Lei nº 10.028, art. 5º): **4 condutas**, multa de **30% dos vencimentos anuais**, paga pelo agente, **julgada pelo Tribunal de Contas**.
+:::
+
+# Pilares da LRF
+
+A LRF estabelece normas de finanças públicas voltadas para a **responsabilidade na gestão fiscal**, que pressupõe ação **planejada e transparente**, prevenção de riscos, correção de desvios, cumprimento de metas de resultados e obediência a limites (art. 1º, § 1º). Os quatro pilares costumam ser lembrados assim: **planejamento, transparência, controle e responsabilização**.
+
+Ela se aplica a **todos os entes** e Poderes, incluindo Tribunais de Contas, Ministério Público e a administração indireta dependente.
+
+**Receita corrente líquida (RCL)** é a base de cálculo dos limites. De forma simplificada, é o somatório das receitas correntes (tributos, contribuições, transferências correntes) com algumas deduções previstas na lei.
+
+# Despesa com pessoal
+
+:::doc LC nº 101/2000, art. 19, caput
+Art. 19. Para os fins do disposto no caput do art. 169 da Constituição, a despesa total com pessoal, em cada período de apuração e em cada ente da Federação, não poderá exceder os percentuais da receita corrente líquida, a seguir discriminados:
+I - União: 50% (cinqüenta por cento);
+II - Estados: 60% (sessenta por cento);
+III - Municípios: 60% (sessenta por cento).
+:::
+
+Na esfera **estadual**, o limite de 60% é repartido (art. 20, II):
+
+| Poder ou órgão | Limite da RCL |
+|---|---|
+| Executivo (inclui a PMERJ) | **49%** |
+| Judiciário | **6%** |
+| Legislativo, incluído o Tribunal de Contas | **3%** |
+| Ministério Público | **2%** |
+
+A verificação é feita ao final de cada **quadrimestre** (art. 22).
+
+## Alerta, prudencial e excesso
+
+| Situação | Consequência |
+|---|---|
+| Despesa acima de **90%** do limite | o Tribunal de Contas **alerta** o Poder ou órgão (art. 59, § 1º, II) |
+| Despesa acima de **95%** do limite (**prudencial**) | ficam **vedados**: concessão de vantagem, aumento ou reajuste (salvo sentença, determinação legal ou contratual e a revisão geral anual); criação de cargo; alteração de carreira com aumento de despesa; provimento e contratação (salvo reposição por aposentadoria ou falecimento em **educação, saúde e segurança**); hora extra (com ressalvas) (art. 22, parágrafo único) |
+| Despesa acima do **limite** | o excedente deve ser eliminado nos **dois quadrimestres seguintes**, sendo pelo menos **um terço no primeiro** (art. 23) |
+| Excesso não corrigido no prazo | o Poder ou órgão não pode **receber transferências voluntárias**, **obter garantia** de outro ente nem **contratar operações de crédito** (salvo as exceções legais) (art. 23, § 3º) |
+
+:::atencao
+Atenção à exceção do limite prudencial: mesmo acima de 95%, é permitida a **reposição** decorrente de **aposentadoria ou falecimento** de servidores das áreas de **educação, saúde e segurança**. Isso permite repor policiais que se aposentaram ou morreram, mas não autoriza ampliar o efetivo.
+:::
+
+:::exemplo Na prática
+O Executivo estadual atingiu 47,5% da RCL com pessoal, acima de 95% do seu limite de 49% (que é 46,55%). Nessa situação, o governador não pode conceder reajuste à tropa (salvo a revisão geral anual), nem criar cargos ou nomear novos soldados para ampliar o efetivo. Pode, porém, nomear para repor policiais aposentados ou falecidos.
+:::
+
+## Fim de mandato
+
+A LRF protege o sucessor:
+
+- é **nulo de pleno direito** o ato que provoque aumento da despesa com pessoal nos **180 dias anteriores ao final do mandato** do titular do Poder ou órgão, ou que preveja parcelas para depois do mandato (art. 21, II e III);
+- é vedado ao titular, nos **dois últimos quadrimestres** do mandato, **contrair obrigação de despesa** que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a pagar no exercício seguinte sem disponibilidade de caixa (art. 42);
+- se o limite for excedido no **primeiro quadrimestre do último ano** do mandato, as restrições do art. 23, § 3º, aplicam-se **imediatamente** (art. 23, § 4º).
+
+:::cp me
+Segundo a LRF, a despesa total com pessoal do Poder Executivo estadual não pode exceder
+a) 54% da receita corrente líquida.
+b) 50% da receita corrente líquida.
+c) 49% da receita corrente líquida.
+d) 60% da receita corrente líquida.
+e) 40,9% da receita corrente líquida.
+= C | O art. 20, II, c, fixa 49% para o Executivo estadual. O limite global do Estado é de 60% (art. 19, II).
+:::
+
+# Infrações administrativas da Lei nº 10.028/2000
+
+:::doc Lei nº 10.028/2000, art. 5º
+Art. 5º Constitui infração administrativa contra as leis de finanças públicas:
+I – deixar de divulgar ou de enviar ao Poder Legislativo e ao Tribunal de Contas o relatório de gestão fiscal, nos prazos e condições estabelecidos em lei;
+II – propor lei de diretrizes orçamentárias anual que não contenha as metas fiscais na forma da lei;
+III – deixar de expedir ato determinando limitação de empenho e movimentação financeira, nos casos e condições estabelecidos em lei;
+IV – deixar de ordenar ou de promover, na forma e nos prazos da lei, a execução de medida para a redução do montante da despesa total com pessoal que houver excedido a repartição por Poder do limite máximo.
+§ 1º A infração prevista neste artigo é punida com multa de trinta por cento dos vencimentos anuais do agente que lhe der causa, sendo o pagamento da multa de sua responsabilidade pessoal.
+§ 2º A infração a que se refere este artigo será processada e julgada pelo Tribunal de Contas a que competir a fiscalização contábil, financeira e orçamentária da pessoa jurídica de direito público envolvida.
+:::
+
+Entenda cada conduta:
+
+- **Relatório de gestão fiscal (RGF)**: é emitido ao final de cada **quadrimestre** pelos titulares dos Poderes e órgãos e mostra, entre outros dados, a despesa com pessoal e a dívida. Deixar de divulgá-lo ou de enviá-lo é infração.
+- **LDO sem metas fiscais**: a LDO deve ter o **Anexo de Metas Fiscais**, com metas de receitas, despesas, resultados e dívida. Propor LDO sem elas é infração.
+- **Limitação de empenho**: se, ao final de um bimestre, a receita não comportar o cumprimento das metas, os Poderes devem limitar empenho e movimentação financeira nos 30 dias seguintes (art. 9º da LRF). Deixar de expedir esse ato é infração.
+- **Redução da despesa com pessoal**: deixar de ordenar ou promover as medidas do art. 23 da LRF quando o limite for ultrapassado.
+
+Características da sanção:
+
+| Ponto | Regra |
+|---|---|
+| Sanção | **multa de 30% dos vencimentos anuais** do agente |
+| Quem paga | o **próprio agente** (responsabilidade pessoal), não o ente |
+| Quem processa e julga | o **Tribunal de Contas** competente |
+
+:::pegadinha Quem julga a infração administrativa
+A infração do art. 5º **não** é julgada pelo Judiciário nem pelo Legislativo: quem processa e julga é o **Tribunal de Contas**. Já os **crimes** criados pela mesma Lei nº 10.028/2000 no Código Penal são julgados pelo **Judiciário**.
+:::
+
+:::cp me
+O governador deixou de expedir, nos casos e condições previstos em lei, o ato de limitação de empenho e movimentação financeira. Segundo a Lei nº 10.028/2000, essa conduta
+a) não gera qualquer sanção pessoal.
+b) é punida com multa paga pelo Estado.
+c) é infração julgada pelo Supremo Tribunal Federal.
+d) é crime de responsabilidade julgado pela Assembleia Legislativa.
+e) é infração administrativa punida com multa de 30% dos vencimentos anuais do agente, processada e julgada pelo Tribunal de Contas.
+= E | É o art. 5º, III, com a sanção do § 1º e a competência do § 2º.
+:::
+
+# Outras esferas de responsabilização
+
+O descumprimento da LRF pode gerar várias consequências ao mesmo tempo:
+
+- **Sanções institucionais** ao ente ou Poder (art. 23, § 3º): bloqueio de transferências voluntárias, garantias e operações de crédito.
+- **Infração administrativa** (Lei nº 10.028, art. 5º): multa pessoal julgada pelo Tribunal de Contas.
+- **Crimes contra as finanças públicas** (arts. 359-A a 359-H do Código Penal, incluídos pela Lei nº 10.028), como contratação irregular de operação de crédito, assunção de obrigação nos dois últimos quadrimestres do mandato sem disponibilidade de caixa e aumento de despesa com pessoal nos 180 dias anteriores ao fim do mandato.
+- **Crimes de responsabilidade** (Lei nº 1.079/1950 e Decreto-Lei nº 201/1967) e **improbidade** (Lei nº 8.429/1992), conforme o art. 73 da LRF.
+
+Qualquer **cidadão, partido político, associação ou sindicato** é parte legítima para denunciar ao Tribunal de Contas e ao Ministério Público o descumprimento da LRF (art. 73-A).
+
+:::cp me
+Considere as afirmações sobre a responsabilização por descumprimento da LRF.
+I. Excedido o limite de pessoal e não reconduzido no prazo, o Poder fica impedido de receber transferências voluntárias.
+II. A multa por infração administrativa da Lei nº 10.028/2000 é paga com recursos do ente.
+III. Qualquer cidadão pode denunciar o descumprimento da LRF ao Tribunal de Contas e ao Ministério Público.
+Está correto o que se afirma em
+a) II, apenas.
+b) I e III, apenas.
+c) II e III, apenas.
+d) I, II e III.
+e) I, apenas.
+= B | As afirmações I e III estão nos arts. 23, § 3º, e 73-A da LRF. A multa do art. 5º da Lei nº 10.028/2000 é de responsabilidade pessoal do agente.
+:::
+
+# Resumo em pontos-chave
+
+- LRF: gestão fiscal planejada e transparente; vale para todos os entes e Poderes.
+- Pessoal: 50% (União), 60% (Estados e Municípios). Estado: Executivo 49%, Judiciário 6%, Legislativo com TCE 3%, MP 2%.
+- Verificação quadrimestral. 90%: alerta. 95%: prudencial, com vedações (reposição em educação, saúde e segurança permitida).
+- Excesso: eliminar em 2 quadrimestres, 1/3 no primeiro; se não, sem transferências voluntárias, garantias e operações de crédito.
+- Fim de mandato: nulo aumento de pessoal nos 180 dias finais; vedada obrigação sem caixa nos 2 últimos quadrimestres.
+- Lei nº 10.028, art. 5º: não divulgar ou enviar RGF; LDO sem metas fiscais; não limitar empenho; não reduzir despesa com pessoal excedente.
+- Sanção: multa de 30% dos vencimentos anuais, paga pelo agente, julgada pelo Tribunal de Contas.
+- Também há crimes (CP, arts. 359-A a 359-H), crime de responsabilidade e improbidade.
+
+# Bateria de questões
+
+:::cp me
+O limite global de despesa com pessoal dos Estados, previsto na LRF, é de
+a) 60% da receita corrente líquida.
+b) 49% da receita corrente líquida.
+c) 70% da receita corrente líquida.
+d) 50% da receita corrente líquida.
+e) 54% da receita corrente líquida.
+= A | É o art. 19, II, da LRF.
+:::
+:::cp me
+Na esfera estadual, o limite de despesa com pessoal do Poder Legislativo, incluído o Tribunal de Contas do Estado, é de
+a) 2,5% da receita corrente líquida.
+b) 49% da receita corrente líquida.
+c) 2% da receita corrente líquida.
+d) 3% da receita corrente líquida.
+e) 6% da receita corrente líquida.
+= D | É o art. 20, II, a, da LRF.
+:::
+:::cp me
+O Tribunal de Contas deve alertar o Poder ou órgão quando a despesa total com pessoal ultrapassar
+a) 95% do limite.
+b) 100% do limite.
+c) 110% do limite.
+d) 80% do limite.
+e) 90% do limite.
+= E | É o art. 59, § 1º, II. O limite prudencial, com vedações, é de 95%.
+:::
+:::cp me
+Ultrapassado o limite prudencial de despesa com pessoal, é vedado ao Poder Executivo estadual, entre outras medidas,
+a) conceder a revisão geral anual prevista no art. 37, X, da Constituição.
+b) criar cargos, empregos ou funções.
+c) cumprir sentença judicial que determine pagamento de vantagem.
+d) repor servidores da saúde falecidos.
+e) repor policiais militares aposentados.
+= B | O art. 22, parágrafo único, II, veda criar cargos. A revisão geral anual, as sentenças judiciais e a reposição em educação, saúde e segurança são ressalvadas.
+:::
+:::cp me
+Se a despesa total com pessoal ultrapassar o limite, a LRF determina que o excedente seja eliminado
+a) em três quadrimestres, metade no primeiro.
+b) em até 12 meses, de uma só vez.
+c) nos dois quadrimestres seguintes, sendo pelo menos um terço no primeiro.
+d) no exercício seguinte.
+e) até o fim do mandato.
+= C | É o art. 23, caput, da LRF.
+:::
+:::cp me
+Segundo a LRF, é nulo de pleno direito o ato de que resulte aumento da despesa com pessoal
+a) nos dois primeiros quadrimestres do mandato.
+b) apenas se aprovado por lei.
+c) nos 90 dias anteriores ao final do mandato do titular do Poder.
+d) nos 180 dias anteriores ao final do mandato do titular do Poder ou órgão.
+e) no último ano do mandato, em qualquer hipótese.
+= D | É o art. 21, II, da LRF.
+:::
+:::cp me
+Constitui infração administrativa contra as leis de finanças públicas, nos termos do art. 5º da Lei nº 10.028/2000,
+a) propor lei de diretrizes orçamentárias anual que não contenha as metas fiscais na forma da lei.
+b) contratar operação de crédito sem autorização legislativa.
+c) aumentar a despesa com pessoal nos 180 dias anteriores ao fim do mandato.
+d) ordenar despesa não autorizada por lei.
+e) prestar garantia graciosa.
+= A | É o art. 5º, II. As demais condutas são crimes contra as finanças públicas previstos no Código Penal.
+:::
+:::cp me
+A infração administrativa prevista no art. 5º da Lei nº 10.028/2000 é processada e julgada
+a) pelo Poder Legislativo.
+b) pelo Tribunal de Contas a que competir a fiscalização da pessoa jurídica envolvida.
+c) pelo Ministério Público.
+d) pelo Poder Executivo, em processo disciplinar.
+e) pelo Poder Judiciário.
+= B | É o art. 5º, § 2º, da Lei nº 10.028/2000.
+:::
+:::cp me
+A sanção aplicável à infração administrativa do art. 5º da Lei nº 10.028/2000 é
+a) a inelegibilidade.
+b) a perda do cargo.
+c) a suspensão dos direitos políticos por oito anos.
+d) a multa de 30% dos vencimentos anuais do agente, de sua responsabilidade pessoal.
+e) a multa de 30% da receita corrente líquida, paga pelo ente.
+= D | É o art. 5º, § 1º.
+:::
+:::cp me
+Excedido o limite de despesa com pessoal no primeiro quadrimestre do último ano do mandato do titular do Poder, as restrições de não receber transferências voluntárias, não obter garantias e não contratar operações de crédito
+a) aplicam-se imediatamente.
+b) não se aplicam no último ano do mandato.
+c) dependem de decisão judicial.
+d) aplicam-se apenas ao sucessor.
+e) só se aplicam após dois quadrimestres.
+= A | É o art. 23, § 4º, da LRF.
+:::

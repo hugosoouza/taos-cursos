@@ -1,0 +1,277 @@
+---
+id: pmo-pen-7-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a pessoa e o patrimônio
+etapa: 2
+total: 3
+titulo: Crimes contra o patrimônio e a propriedade imaterial
+tempo: 90
+objetivos: Distinguir furto, roubo, extorsão, apropriação indébita, estelionato e receptação ; Conhecer qualificadoras, majorantes e o momento de consumação desses crimes ; Aplicar as imunidades patrimoniais dos arts. 181 a 183 ; Entender o crime de violação de direito autoral e as súmulas sobre pirataria
+---
+# Introdução
+
+Os crimes contra o patrimônio são os mais registrados pelas polícias. O furto de celular, o roubo de veículo, o golpe pelo telefone e a receptação de peças são a rotina das ocorrências no Rio de Janeiro. Para o oficial, o desafio é **classificar corretamente** o fato logo na apresentação: furto ou roubo, roubo ou extorsão, apropriação indébita ou estelionato. Cada resposta muda a pena, a fiança e a possibilidade de prisão preventiva.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Furto**: subtração **sem** violência ou grave ameaça. **Roubo**: subtração **com** violência ou grave ameaça.
+- **Extorsão**: a vítima é **constrangida a agir**; sem a colaboração dela, o agente não obtém a vantagem.
+- **Apropriação indébita**: o agente **já tem a posse** lícita e depois se apropria. **Estelionato**: a vítima **entrega** enganada por **fraude**.
+- **Consumação** do furto e do roubo: com a **inversão da posse**, ainda que breve (teoria da **amotio**).
+:::
+
+# Furto (art. 155)
+
+| Forma | Pena | Hipóteses |
+|---|---|---|
+| **Simples** (caput) | reclusão de **1 a 4 anos** e multa | subtrair, para si ou para outrem, coisa alheia móvel |
+| **Repouso noturno** (§ 1º) | aumento de **1/3** | |
+| **Privilegiado** (§ 2º) | detenção no lugar de reclusão, redução de **1/3 a 2/3** ou só multa | criminoso **primário** e coisa de **pequeno valor** (a jurisprudência adota, em regra, até 1 salário mínimo) |
+| **Qualificado** (§ 4º) | reclusão de **2 a 8 anos** | **destruição ou rompimento de obstáculo**; **abuso de confiança**, **fraude**, **escalada** ou **destreza**; **chave falsa**; **concurso de duas ou mais pessoas** |
+| **Com explosivo** (§ 4º-A) | reclusão de 4 a 10 anos | emprego de explosivo ou artefato análogo que cause perigo comum |
+| **Mediante fraude eletrônica** (§ 4º-B) | reclusão de 4 a 8 anos | por meio de dispositivo eletrônico ou informático |
+| **Veículo levado a outro Estado ou ao exterior** (§ 5º) | reclusão de 3 a 8 anos | |
+
+Equipara-se à coisa móvel a **energia elétrica** ou qualquer outra que tenha valor econômico (§ 3º), o que inclui o "gato" de energia.
+
+:::juris Súmulas do furto
+- **Súmula 511 do STJ**: é possível o **furto privilegiado-qualificado**, desde que a qualificadora seja de ordem **objetiva** e estejam presentes a primariedade e o pequeno valor.
+- **Súmula 567 do STJ**: o **sistema de vigilância** por monitoramento eletrônico ou por seguranças no estabelecimento **não torna impossível** a configuração do furto.
+- **Princípio da insignificância**: o STF exige mínima ofensividade, nenhuma periculosidade social da ação, reduzido grau de reprovabilidade e inexpressividade da lesão.
+:::
+
+:::exemplo Na prática
+Um homem é filmado pelas câmeras de um supermercado escondendo produtos na mochila. Os seguranças o acompanham e ele é detido ao passar pelo caixa. Pela Súmula 567, a vigilância não torna o crime impossível: há, no mínimo, **tentativa** de furto, e a PM conduz o caso normalmente à delegacia.
+:::
+
+:::cp me
+O furto praticado por duas pessoas, durante o repouso noturno, em uma residência,
+a) é furto privilegiado, necessariamente.
+b) é atípico, se a coisa for recuperada.
+c) é furto simples.
+d) é furto qualificado pelo concurso de pessoas.
+e) é roubo, pela atuação conjunta.
+= D | Art. 155, § 4º, IV, do CP. O STJ admite, ainda, a majorante do repouso noturno também no furto qualificado.
+:::
+
+# Roubo (art. 157)
+
+| Ponto | Regra |
+|---|---|
+| **Pena** | reclusão de **4 a 10 anos** e multa |
+| **Roubo próprio** (caput) | a violência ou grave ameaça vem **antes ou durante** a subtração |
+| **Roubo impróprio** (§ 1º) | a violência ou grave ameaça vem **logo depois** da subtração, para assegurar a **impunidade** ou a **detenção da coisa** |
+| **Aumento de 1/3 até a metade** (§ 2º) | **concurso de duas ou mais pessoas**; vítima em serviço de **transporte de valores**; **veículo levado a outro Estado** ou ao exterior; vítima mantida em seu poder, **restringindo sua liberdade**; subtração de **explosivos**; emprego de **arma branca** |
+| **Aumento de 2/3** (§ 2º-A) | **arma de fogo**; destruição ou rompimento de obstáculo com **explosivo** |
+| **Pena em dobro** (§ 2º-B) | arma de fogo de **uso restrito ou proibido** |
+| **Qualificado** (§ 3º) | **lesão grave**: reclusão de 7 a 18 anos; **morte** (latrocínio): reclusão de **20 a 30 anos** |
+
+:::juris Súmulas do roubo
+- **Súmula 582 do STJ**: consuma-se o roubo com a **inversão da posse** do bem, mediante violência ou grave ameaça, **ainda que por breve tempo** e em seguida à perseguição imediata e recuperação da coisa, sendo **prescindível a posse mansa e pacífica** ou desvigiada.
+- **Súmula 610 do STF**: há **latrocínio consumado** quando o homicídio se consuma, ainda que o agente não realize a subtração.
+- **Súmula 603 do STF**: o **latrocínio** é julgado pelo **juiz singular**, não pelo Júri, por ser crime contra o patrimônio.
+:::
+
+:::pegadinha Roubo hediondo
+São hediondos: o roubo com **restrição da liberdade** da vítima, com emprego de **arma de fogo**, com arma de **uso restrito ou proibido**, e o roubo **qualificado** pela **lesão grave** ou pela **morte**. O roubo simples e o roubo com arma branca **não** são hediondos.
+:::
+
+:::cp me
+Dois homens armados com revólver abordam um motorista e levam seu carro. São perseguidos pela PM e presos 10 minutos depois, com o veículo. O roubo
+a) consumou-se com a inversão da posse, ainda que por breve tempo.
+b) é crime impossível, pela perseguição imediata.
+c) é furto qualificado.
+d) só se consumaria após 24 horas.
+e) foi apenas tentado, pois não houve posse mansa e pacífica.
+= A | Súmula 582 do STJ. Incidem o concurso de pessoas (§ 2º, II) e a arma de fogo (§ 2º-A, I).
+:::
+
+
+:::atencao
+A **Lei Antifacção** (Lei 15.358/2026) acrescentou formas agravadas de furto (art. 155, § 9º), roubo (art. 157, §§ 4º e 5º, com latrocínio de 20 a 40 anos), extorsão, extorsão mediante sequestro e receptação para os crimes ligados à atuação de **organização criminosa ultraviolenta**, **grupo paramilitar** ou **milícia privada**. Confira o texto atualizado antes da prova.
+:::
+
+# Extorsão e extorsão mediante sequestro
+
+| Crime | Conduta | Pena |
+|---|---|---|
+| **Extorsão** (art. 158) | constranger alguém, com violência ou grave ameaça, a **fazer, tolerar ou deixar de fazer** algo, para obter **vantagem econômica** indevida | reclusão de 4 a 10 anos |
+| **Sequestro relâmpago** (art. 158, § 3º) | extorsão com **restrição da liberdade** da vítima, sendo essa condição necessária para obter a vantagem | reclusão de 6 a 12 anos |
+| **Extorsão mediante sequestro** (art. 159) | **sequestrar** pessoa para obter **qualquer vantagem** como condição ou preço do resgate | reclusão de **8 a 15 anos**; **hediondo** |
+
+:::juris Súmula 96 do STJ
+O crime de extorsão **consuma-se independentemente da obtenção da vantagem** indevida. É crime **formal**: basta que a vítima faça, tolere ou deixe de fazer o que foi exigido.
+:::
+
+:::atencao
+A diferença entre roubo e extorsão está na **colaboração da vítima**. Se o agente pode pegar a coisa sozinho, é roubo. Se depende de uma ação da vítima (fornecer a senha do cartão, fazer uma transferência), é extorsão. A extorsão mediante sequestro é crime **permanente** e admite **delação premiada** com redução de 1/3 a 2/3 da pena (art. 159, § 4º).
+:::
+
+# Apropriação indébita, estelionato e receptação
+
+| Crime | Conduta | Ponto-chave |
+|---|---|---|
+| **Apropriação indébita** (art. 168) | apropriar-se de coisa alheia móvel de que tem a **posse ou a detenção** | a posse é **lícita e anterior**; o dolo de se apropriar surge **depois** |
+| **Estelionato** (art. 171) | obter vantagem ilícita, em prejuízo alheio, induzindo ou mantendo alguém em **erro**, mediante artifício, ardil ou **fraude** | a fraude é **anterior** à entrega; pena de 1 a 5 anos; **fraude eletrônica** (§ 2º-A) de 4 a 8 anos |
+| **Receptação** (art. 180) | adquirir, receber, transportar, conduzir ou ocultar coisa que **sabe ser produto de crime**, ou influir para que terceiro de boa-fé a adquira | pena de 1 a 4 anos; **qualificada** na atividade comercial ou industrial (3 a 8 anos); há forma **culposa** (§ 3º) |
+| **Dano** (art. 163) | destruir, inutilizar ou deteriorar coisa alheia | qualificado se contra patrimônio público, com violência, com explosivo, entre outros |
+
+:::juris Súmula 17 do STJ
+Quando o **falso** se exaure no estelionato, sem mais potencialidade lesiva, é por este **absorvido**. É o caso do cheque falsificado usado uma única vez para obter a vantagem.
+:::
+
+:::cp me
+Um homem recebe, para conserto, o celular de um cliente e, dias depois, decide vendê-lo e ficar com o dinheiro. Ele comete
+a) estelionato.
+b) apropriação indébita.
+c) receptação.
+d) roubo.
+e) furto.
+= B | A posse era lícita e anterior; o dolo de se apropriar surgiu depois (art. 168 do CP).
+:::
+
+# Imunidades patrimoniais (arts. 181 a 183)
+
+| Espécie | Quem | Efeito |
+|---|---|---|
+| **Absoluta** (art. 181) | **cônjuge**, na constância da sociedade conjugal; **ascendente ou descendente** | **isenção de pena** |
+| **Relativa** (art. 182) | cônjuge separado judicialmente; **irmão**; **tio ou sobrinho** com quem o agente **coabita** | ação penal passa a depender de **representação** |
+| **Exceções** (art. 183) | **roubo** e **extorsão**, e crimes com **violência ou grave ameaça**; **estranho** que participa do crime; vítima com **60 anos ou mais** | **não** se aplicam as imunidades |
+
+:::exemplo Na prática
+Um filho furta o cartão do pai e faz saques. Em regra, ele é **isento de pena** (art. 181, II). Se o pai tiver 60 anos ou mais, a imunidade **não** se aplica (art. 183, III), e o filho responde normalmente, inclusive pelo Estatuto da Pessoa Idosa, conforme o caso.
+:::
+
+# Propriedade imaterial: violação de direito autoral
+
+O art. 184 do CP pune quem **viola direito autoral** e os que lhe são conexos. A forma mais cobrada é a do § 2º: **distribuir, vender, expor à venda, alugar** ou ter em depósito, **com intuito de lucro**, cópia de obra reproduzida com violação do direito autoral (a **pirataria**), com pena de reclusão de **2 a 4 anos** e multa. As infrações à **propriedade industrial** (marcas e patentes) estão na Lei 9.279/1996.
+
+:::juris Súmulas sobre pirataria
+- **Súmula 502 do STJ**: presentes a materialidade e a autoria, é **típica** a conduta de expor à venda CDs e DVDs piratas. A **adequação social** não afasta o crime.
+- **Súmula 574 do STJ**: para a materialidade, basta **perícia por amostragem** nos aspectos externos do material, **sem necessidade de identificar os titulares** dos direitos violados.
+:::
+
+| Hipótese (art. 186) | Ação penal |
+|---|---|
+| Violação simples (art. 184, caput) | **privada** (queixa) |
+| Com intuito de lucro (§§ 1º e 2º) | **pública incondicionada** |
+| Contra entidades de direito público | **pública incondicionada** |
+| Oferecimento ao público por cabo, fibra ou outro sistema (§ 3º) | **pública condicionada à representação** |
+
+# Resumo em pontos-chave
+
+- Furto: 1 a 4; noturno +1/3; privilegiado (primário e pequeno valor); qualificado (obstáculo, confiança, fraude, escalada, destreza, chave falsa, concurso); fraude eletrônica 4 a 8. Súmulas 511 e 567.
+- Roubo: 4 a 10; próprio e impróprio; majorantes de 1/3 à metade (concurso, transporte de valores, veículo para outro Estado, restrição de liberdade, explosivos, arma branca), 2/3 (arma de fogo, explosivo) e dobro (uso restrito ou proibido); latrocínio 20 a 30. Súmulas 582, 610 e 603.
+- Extorsão: depende da colaboração da vítima; formal (Súmula 96). Sequestro relâmpago 6 a 12. Extorsão mediante sequestro: 8 a 15, hediondo, permanente.
+- Apropriação indébita: posse lícita anterior. Estelionato: fraude anterior; representação (regra). Receptação: dolosa, qualificada e culposa. Súmula 17 (falso absorvido).
+- Imunidades: absoluta (cônjuge, ascendente, descendente); relativa (separado, irmão, tio ou sobrinho que coabita); não valem para roubo, extorsão, violência, estranho ou vítima com 60 anos ou mais.
+- Direito autoral: pirataria com lucro, 2 a 4 anos, ação incondicionada; Súmulas 502 e 574.
+
+# Bateria de questões
+
+:::cp me
+Subtrair coisa alheia móvel mediante escalada caracteriza
+a) roubo.
+b) dano.
+c) estelionato.
+d) furto simples.
+e) furto qualificado.
+= E | Art. 155, § 4º, II, do CP.
+:::
+
+:::cp me
+Segundo o STJ, o furto privilegiado-qualificado
+a) é crime hediondo.
+b) é sempre vedado.
+c) é possível, se a qualificadora for de ordem objetiva.
+d) é possível, se a qualificadora for de ordem subjetiva.
+e) só é possível para reincidentes.
+= C | Súmula 511 do STJ.
+:::
+
+:::cp me
+A existência de sistema de vigilância eletrônica no estabelecimento comercial
+a) torna o furto privilegiado.
+b) afasta a tentativa.
+c) torna impossível o furto.
+d) não torna impossível, por si só, a configuração do furto.
+e) transforma o furto em contravenção.
+= D | Súmula 567 do STJ.
+:::
+
+:::cp me
+O agente que, após subtrair a carteira, empurra a vítima para garantir a fuga comete
+a) roubo impróprio.
+b) extorsão.
+c) roubo próprio.
+d) furto qualificado.
+e) furto, seguido de lesão corporal.
+= A | Art. 157, § 1º, do CP.
+:::
+
+:::cp me
+O roubo praticado com emprego de arma de fogo de uso permitido tem a pena
+a) aplicada em dobro.
+b) aumentada de 1/6.
+c) sem aumento.
+d) aumentada de 1/3 até a metade.
+e) aumentada de 2/3.
+= E | Art. 157, § 2º-A, I, do CP.
+:::
+
+:::cp me
+Segundo o STF, há latrocínio consumado quando
+a) a subtração se consuma, ainda que a morte não ocorra.
+b) o homicídio se consuma, ainda que o agente não realize a subtração.
+c) ambos se consumam, apenas.
+d) a vítima sofre lesão grave.
+e) a arma é de uso restrito.
+= B | Súmula 610 do STF.
+:::
+
+:::cp me
+O crime de extorsão, segundo o STJ,
+a) é sempre hediondo.
+b) consuma-se apenas com a obtenção da vantagem.
+c) consuma-se independentemente da obtenção da vantagem indevida.
+d) é crime material.
+e) não admite tentativa em nenhuma hipótese.
+= C | Súmula 96 do STJ.
+:::
+
+:::cp me
+É crime hediondo
+a) a receptação qualificada.
+b) a apropriação indébita.
+c) o furto qualificado.
+d) a extorsão mediante sequestro.
+e) o estelionato.
+= D | Art. 1º, IV, da Lei 8.072/1990.
+:::
+
+:::cp me
+As imunidades patrimoniais dos arts. 181 e 182 do CP não se aplicam quando
+a) o crime é furto entre irmãos.
+b) a vítima tem 60 anos ou mais.
+c) o crime é praticado contra cônjuge.
+d) o agente é descendente da vítima.
+e) o crime é estelionato entre primos.
+= B | Art. 183, III, do CP.
+:::
+
+:::cp me
+Segundo o STJ, a conduta de expor à venda CDs e DVDs piratas
+a) é contravenção.
+b) depende de queixa do autor da obra.
+c) exige identificação de todos os titulares dos direitos.
+d) é atípica, pela adequação social.
+e) é típica, presentes a materialidade e a autoria.
+= E | Súmula 502 do STJ.
+:::

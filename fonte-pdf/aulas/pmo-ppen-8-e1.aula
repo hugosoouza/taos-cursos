@@ -1,0 +1,229 @@
+---
+id: pmo-ppen-8-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Procedimentos
+etapa: 1
+total: 5
+titulo: Procedimento comum: ordinário, sumário e sumaríssimo
+tempo: 90
+objetivos: Identificar o procedimento aplicável pelo critério da pena máxima ; Conhecer as fases do procedimento ordinário, da denúncia à sentença ; Dominar a resposta à acusação e a absolvição sumária ; Comparar o rito ordinário, o sumário e o sumaríssimo
+---
+# Introdução
+
+**Procedimento** (ou rito) é a sequência ordenada de atos que leva da acusação à sentença. O CPP divide o procedimento em **comum** e **especial**. O comum se subdivide em **ordinário**, **sumário** e **sumaríssimo**, e o critério de escolha é, basicamente, a **pena máxima** do crime.
+
+Conhecer o rito é importante para o policial que será testemunha: saber em que momento será ouvido, quantas testemunhas cada parte pode arrolar e por que o interrogatório do réu fica para o final da audiência.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Ordinário**: pena máxima **igual ou superior a 4 anos**. **Sumário**: **inferior a 4 anos**. **Sumaríssimo**: menor potencial ofensivo (até **2 anos**).
+- **Resposta à acusação** em **10 dias**, obrigatória.
+- **Absolvição sumária** (art. 397): excludente de ilicitude manifesta, excludente de culpabilidade (salvo inimputabilidade), fato atípico, extinção da punibilidade.
+- Testemunhas: **8** no ordinário, **5** no sumário.
+:::
+
+# Espécies de procedimento
+
+:::doc Código de Processo Penal, art. 394, § 1º
+§ 1º O procedimento comum será ordinário, sumário ou sumaríssimo: I - ordinário, quando tiver por objeto crime cuja sanção máxima cominada for igual ou superior a 4 (quatro) anos de pena privativa de liberdade; II - sumário, quando tiver por objeto crime cuja sanção máxima cominada seja inferior a 4 (quatro) anos de pena privativa de liberdade; III - sumaríssimo, para as infrações penais de menor potencial ofensivo, na forma da lei.
+:::
+
+| Regra | Conteúdo |
+|---|---|
+| **Procedimentos especiais** | júri, crimes de responsabilidade de funcionários, crimes contra a honra, drogas e outros previstos em lei |
+| **Aplicação geral** (art. 394, § 4º) | as regras dos arts. 395 a 398 (rejeição, resposta à acusação, absolvição sumária) aplicam-se a **todos** os procedimentos de primeiro grau, ainda que não regulados no CPP |
+| **Subsidiariedade** (§ 5º) | aplicam-se subsidiariamente aos procedimentos especial, sumário e sumaríssimo as disposições do procedimento ordinário |
+
+:::cp me
+O procedimento comum ordinário é aplicável aos crimes cuja sanção máxima cominada for
+a) igual ou superior a 4 anos de pena privativa de liberdade.
+b) superior a 8 anos.
+c) de até 2 anos.
+d) de qualquer duração, se o réu estiver preso.
+e) inferior a 4 anos.
+= A | Art. 394, § 1º, I, do CPP.
+:::
+
+# Procedimento ordinário passo a passo
+
+| Fase | Regra |
+|---|---|
+| **1. Oferecimento da denúncia ou queixa** | com os requisitos do art. 41 |
+| **2. Rejeição liminar ou recebimento** (arts. 395 e 396) | o juiz rejeita se a peça for inepta, faltar pressuposto ou condição da ação, ou justa causa; não rejeitando, **recebe** e ordena a **citação** |
+| **3. Resposta à acusação** (arts. 396 e 396-A) | no prazo de **10 dias**; o acusado pode arguir preliminares, alegar tudo o que interesse à defesa, juntar documentos, especificar provas e arrolar testemunhas; se não for apresentada, o juiz nomeia **defensor** para oferecê-la em 10 dias |
+| **4. Absolvição sumária** (art. 397) | o juiz absolve sumariamente nas hipóteses legais |
+| **5. Audiência de instrução e julgamento** (art. 400) | em até **60 dias**: ofendido, testemunhas de **acusação**, testemunhas de **defesa**, esclarecimentos dos peritos, acareações, reconhecimento e, por último, o **interrogatório** |
+| **6. Diligências** (art. 402) | ao fim da audiência, as partes podem requerer diligências cuja necessidade surja da instrução |
+| **7. Alegações finais** (art. 403) | **orais**, por **20 minutos**, prorrogáveis por mais **10**; havendo complexidade ou muitos réus, **memoriais** em **5 dias** |
+| **8. Sentença** | na audiência ou em **10 dias**, se houver memoriais |
+
+:::doc Código de Processo Penal, art. 397
+Art. 397. Após o cumprimento do disposto no art. 396-A, e parágrafos, deste Código, o juiz deverá absolver sumariamente o acusado quando verificar: I - a existência manifesta de causa excludente da ilicitude do fato; II - a existência manifesta de causa excludente da culpabilidade do agente, salvo inimputabilidade; III - que o fato narrado evidentemente não constitui crime; ou IV - extinta a punibilidade do agente.
+:::
+
+:::pegadinha Inimputável não é absolvido sumariamente
+A inimputabilidade está fora da absolvição sumária do art. 397, II, porque o inimputável recebe **absolvição imprópria**, com **medida de segurança**, o que exige instrução para provar que ele praticou o fato. Absolver sumariamente o inimputável o deixaria sem tratamento e sem a apuração dos fatos.
+:::
+
+:::exemplo Na prática
+Um policial militar é denunciado por lesão corporal após uma abordagem, mas a própria denúncia e os vídeos das câmeras corporais mostram que ele apenas repeliu uma agressão com uma faca. Na **resposta à acusação**, a defesa junta os vídeos e pede a **absolvição sumária** por **legítima defesa manifesta** (art. 397, I). Se a excludente for evidente, o juiz pode absolver o policial sem a audiência de instrução.
+:::
+
+# Regras importantes da instrução
+
+| Regra | Conteúdo |
+|---|---|
+| **Número de testemunhas** | **8** por parte no ordinário (art. 401); **5** no sumário (art. 532); não se computam as que não prestem compromisso e as referidas |
+| **Identidade física do juiz** (art. 399, § 2º) | o juiz que presidiu a instrução deverá proferir a sentença |
+| **Interrogatório ao final** | o STF estendeu a regra do art. 400 aos **procedimentos especiais**, inclusive ao **processo penal militar** e à Lei de Drogas, por ser mais favorável à defesa |
+| **Desistência de testemunha** (art. 401, § 2º) | a parte pode desistir da inquirição de qualquer das testemunhas arroladas |
+| **Ordem de inquirição** | a inversão da ordem (ouvir testemunha de defesa antes da de acusação) gera nulidade **relativa**, que exige demonstração de prejuízo, segundo o STJ |
+
+:::cp me
+No procedimento comum, o interrogatório do acusado ocorre
+a) antes da resposta à acusação.
+b) somente na fase de inquérito.
+c) antes da oitiva do ofendido.
+d) logo após o recebimento da denúncia.
+e) ao final da audiência de instrução, depois da oitiva do ofendido, das testemunhas e dos peritos.
+= E | Art. 400 do CPP.
+:::
+
+# Procedimento sumário e sumaríssimo
+
+| | Sumário | Sumaríssimo |
+|---|---|---|
+| **Cabimento** | pena máxima **inferior a 4 anos** | infrações de **menor potencial ofensivo**: contravenções e crimes com pena máxima **não superior a 2 anos** |
+| **Audiência** | em até **30 dias** (art. 531) | audiência preliminar e audiência de instrução e julgamento (Lei 9.099/1995) |
+| **Testemunhas** | **5** por parte | em regra, até **3**, segundo a doutrina |
+| **Alegações** | orais | orais |
+| **Particularidades** | não há diligências do art. 402 | composição civil, transação penal, denúncia oral; não admite citação por edital |
+| **Remessa ao comum** | | se a complexidade ou as circunstâncias do caso não permitirem a formulação da denúncia, ou se o acusado não for encontrado |
+
+:::cp me
+Não se aplica a absolvição sumária do art. 397 do CPP quando a causa excludente da culpabilidade for a
+a) erro de proibição inevitável.
+b) coação moral irresistível.
+c) inimputabilidade.
+d) obediência hierárquica.
+e) inexigibilidade de conduta diversa.
+= C | Art. 397, II, do CPP.
+:::
+
+# Resumo em pontos-chave
+
+- Ordinário: pena máxima igual ou superior a 4 anos. Sumário: inferior a 4. Sumaríssimo: menor potencial (até 2 anos e contravenções).
+- Arts. 395 a 398 valem para todos os procedimentos de 1º grau; o ordinário é subsidiário.
+- Ordinário: denúncia, rejeição ou recebimento, citação, resposta em 10 dias (obrigatória), absolvição sumária, audiência em 60 dias, diligências, alegações orais (20 + 10) ou memoriais (5 dias), sentença.
+- Absolvição sumária: excludente de ilicitude manifesta; excludente de culpabilidade manifesta, salvo inimputabilidade; fato evidentemente atípico; extinção da punibilidade.
+- Audiência: ofendido, acusação, defesa, peritos, acareação, reconhecimento, interrogatório por último (vale também nos especiais e no militar, segundo o STF). Identidade física do juiz.
+- Testemunhas: 8 no ordinário, 5 no sumário. Sumário: audiência em 30 dias.
+
+# Bateria de questões
+
+:::cp me
+O procedimento sumário é aplicável aos crimes cuja sanção máxima seja
+a) superior a 8 anos.
+b) apenas de multa.
+c) igual ou superior a 4 anos.
+d) inferior a 4 anos de pena privativa de liberdade.
+e) inferior a 2 anos, sempre.
+= D | Art. 394, § 1º, II, do CPP.
+:::
+
+:::cp me
+Recebida a denúncia, o juiz ordenará a citação do acusado para responder à acusação, por escrito, no prazo de
+a) 5 dias.
+b) 10 dias.
+c) 15 dias.
+d) 20 dias.
+e) 3 dias.
+= B | Art. 396 do CPP.
+:::
+
+:::cp me
+Não apresentada a resposta à acusação no prazo legal, o juiz
+a) suspenderá o processo.
+b) absolverá sumariamente o réu.
+c) decretará a revelia e julgará o processo.
+d) nomeará defensor para oferecê-la, concedendo-lhe vista dos autos por 10 dias.
+e) condenará o réu.
+= D | Art. 396-A, § 2º, do CPP.
+:::
+
+:::cp me
+O juiz deverá absolver sumariamente o acusado quando verificar, entre outras hipóteses,
+a) a confissão do acusado.
+b) a existência de dúvida sobre a autoria.
+c) que o fato narrado evidentemente não constitui crime.
+d) a inimputabilidade do acusado.
+e) a falta de testemunhas de acusação.
+= C | Art. 397, III, do CPP.
+:::
+
+:::cp me
+A audiência de instrução e julgamento, no procedimento ordinário, será realizada no prazo máximo de
+a) 90 dias.
+b) 120 dias.
+c) 15 dias.
+d) 30 dias.
+e) 60 dias.
+= E | Art. 400 do CPP.
+:::
+
+:::cp me
+No procedimento ordinário, poderão ser inquiridas até
+a) 8 testemunhas arroladas pela acusação e 8 pela defesa.
+b) 3 testemunhas por parte.
+c) 10 testemunhas por parte.
+d) 8 testemunhas no total.
+e) 5 testemunhas arroladas pela acusação e 5 pela defesa.
+= A | Art. 401 do CPP.
+:::
+
+:::cp me
+As alegações finais orais no procedimento ordinário serão de
+a) 10 minutos, improrrogáveis.
+b) 20 minutos, prorrogáveis por mais 10.
+c) 30 minutos, prorrogáveis por mais 15.
+d) 1 hora para cada parte.
+e) 15 minutos, prorrogáveis por mais 5.
+= B | Art. 403 do CPP.
+:::
+
+:::cp me
+Considerada a complexidade do caso ou o número de acusados, o juiz poderá conceder às partes prazo para apresentação de memoriais de
+a) 30 dias.
+b) 3 dias.
+c) 5 dias sucessivamente.
+d) 10 dias.
+e) 15 dias.
+= C | Art. 403, § 3º, do CPP.
+:::
+
+:::cp me
+O princípio segundo o qual o juiz que presidiu a instrução deverá proferir a sentença é o da
+a) imediatidade.
+b) identidade física do juiz.
+c) oralidade.
+d) concentração.
+e) publicidade.
+= B | Art. 399, § 2º, do CPP.
+:::
+
+:::cp me
+No procedimento sumário, a audiência de instrução e julgamento deverá ser realizada no prazo máximo de
+a) 15 dias.
+b) 10 dias.
+c) 90 dias.
+d) 60 dias.
+e) 30 dias.
+= E | Art. 531 do CPP.
+:::

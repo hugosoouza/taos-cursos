@@ -1,0 +1,254 @@
+---
+id: pmo-adm-10-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Sanções, LRF e acesso à informação
+etapa: 1
+total: 4
+titulo: Infrações e sanções administrativas
+tempo: 90
+objetivos: Entender o direito administrativo sancionador e seus princípios ; Distinguir sanções disciplinares, sanções de polícia e sanções contratuais ; Aplicar a dosimetria da LINDB, a responsabilidade pessoal por dolo ou erro grosseiro e as regras de prescrição ; Relacionar o tema ao regime disciplinar militar
+---
+# Introdução
+
+Uma multa de trânsito, a interdição de um bar que vende bebida a menores, a suspensão de um servidor, a declaração de inidoneidade de uma empresa que fraudou licitação e a prisão disciplinar de um militar têm algo em comum: todas são **sanções administrativas**. A Administração pune sem precisar do Judiciário, mas não pode punir de qualquer jeito.
+
+Esse conjunto de regras forma o chamado **direito administrativo sancionador**, que toma emprestados do direito penal várias garantias, adaptadas à esfera administrativa. Nesta aula você vai organizar as espécies de sanção e os limites ao poder de punir.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Princípios: **legalidade, tipicidade, culpabilidade, proporcionalidade, devido processo e non bis in idem**.
+- Sanção **disciplinar** (vínculo especial, poder disciplinar) x sanção **de polícia** (particulares em geral, poder de polícia).
+- Instâncias **independentes**: o mesmo fato pode gerar sanção penal, civil e administrativa.
+- LINDB: dosimetria considera natureza, gravidade, danos, agravantes, atenuantes e antecedentes (art. 22, § 2º); agente responde pessoalmente só por **dolo ou erro grosseiro** (art. 28).
+- Prescrição da ação punitiva federal: **5 anos**; intercorrente: **3 anos** (Lei nº 9.873/1999).
+:::
+
+# Conceito e fundamentos
+
+**Infração administrativa** é o comportamento que a lei descreve como proibido e ao qual associa uma **sanção administrativa**, aplicada por autoridade administrativa no exercício de função administrativa. Sanção administrativa é a consequência desfavorável imposta ao infrator, com finalidade **repressiva e preventiva**.
+
+A sanção decorre de um de três fundamentos principais:
+
+| Fundamento | Destinatário | Exemplos de sanção |
+|---|---|---|
+| **Poder disciplinar** | quem tem vínculo especial com a Administração (servidores, militares, alunos de escola pública, contratados) | advertência, suspensão, demissão, prisão disciplinar, exclusão a bem da disciplina |
+| **Poder de polícia** | particulares em geral | multa, interdição de estabelecimento, apreensão de mercadorias, suspensão de licença |
+| **Vínculo contratual** | contratados da Administração | advertência, multa, impedimento de licitar, declaração de inidoneidade |
+
+:::atencao
+As sanções contratuais da Lei nº 14.133/2021 (art. 156) são quatro: **advertência**, **multa**, **impedimento de licitar e contratar** (até 3 anos, no âmbito do ente que sancionou) e **declaração de inidoneidade** (de 3 a 6 anos, alcançando todos os entes). Você estudou isso na aula de contratos.
+:::
+
+# Princípios do direito administrativo sancionador
+
+**Legalidade e tipicidade.** Infração e sanção devem estar previstas em **lei**. A tipicidade administrativa é menos rígida que a penal: admite tipos mais abertos ("conduta incompatível com a função") e o complemento por regulamento, desde que a lei dê o núcleo da conduta e a sanção.
+
+**Culpabilidade.** Em regra, exige-se **dolo ou culpa** do infrator; a responsabilidade administrativa é subjetiva. Há exceções legais de responsabilidade objetiva, como na Lei Anticorrupção para pessoas jurídicas.
+
+**Proporcionalidade.** A sanção deve ser **adequada, necessária e proporcional** à gravidade da conduta. A desproporção permite o controle judicial, como você viu na aula de controle.
+
+**Devido processo legal.** Nenhuma sanção pode ser aplicada sem **contraditório e ampla defesa** (art. 5º, LV, da Constituição), inclusive nas sanções aparentemente simples, como a advertência. A chamada "verdade sabida" (punir sem processo porque a autoridade presenciou o fato) não é compatível com a Constituição.
+
+**Non bis in idem.** O mesmo fato não pode gerar **duas sanções administrativas da mesma natureza** pelo mesmo fundamento. Isso não impede a cumulação de sanções de **esferas diferentes** (penal, civil e administrativa), porque as instâncias são independentes.
+
+**Retroatividade da norma mais benéfica.** É tema controvertido. A Lei de Improbidade manda aplicar os princípios do direito administrativo sancionador (art. 1º, § 4º), mas o STF, no Tema 1.199, negou retroatividade automática à lei mais benéfica nos casos já transitados em julgado. Em prova, siga o que a questão pedir e a lei específica.
+
+:::juris Defesa técnica
+**Súmula Vinculante 5**: a falta de defesa técnica por advogado no processo administrativo disciplinar **não ofende** a Constituição. A defesa técnica é facultativa; o que não pode faltar é a oportunidade de defesa.
+:::
+
+:::cp me
+Um oficial, ao presenciar a falta de um soldado, aplicou-lhe imediatamente a punição disciplinar, sem ouvi-lo, sob o argumento de que "viu com os próprios olhos". Essa conduta
+a) é válida, se a punição for de advertência.
+b) só pode ser questionada por habeas corpus quanto ao mérito.
+c) é válida, pela teoria da verdade sabida.
+d) é inválida, porque toda sanção administrativa exige contraditório e ampla defesa.
+e) é válida, porque punições disciplinares militares dispensam processo.
+= D | O art. 5º, LV, da Constituição assegura contraditório e ampla defesa em processo administrativo. A verdade sabida é incompatível com essa garantia.
+:::
+
+# Independência das instâncias
+
+Uma mesma conduta pode ser, ao mesmo tempo, **crime**, **ilícito civil** e **infração administrativa**. As três responsabilidades são **independentes** e podem ser cumuladas.
+
+A comunicação entre as esferas ocorre em situações específicas. A absolvição penal repercute na administrativa quando reconhece a **inexistência do fato** ou a **negativa de autoria**. Absolvição por **falta de provas** não impede a punição administrativa, inclusive pela chamada **falta residual** (conduta que, embora não seja crime, é infração disciplinar), conforme a Súmula 18 do STF.
+
+:::exemplo Na prática
+Um cabo é acusado de agredir um detido. No processo penal, é absolvido por insuficiência de provas. No Conselho de Disciplina, porém, ficou comprovado que ele tratou o detido com desrespeito e linguagem ofensiva, conduta que é transgressão disciplinar. Ele pode ser punido administrativamente por essa **falta residual**, porque a absolvição penal não negou o fato nem a autoria.
+:::
+
+# Dosimetria e responsabilidade do agente na LINDB
+
+A Lei de Introdução às Normas do Direito Brasileiro (LINDB), com as alterações da Lei nº 13.655/2018, trouxe regras importantes para quem aplica sanções e para quem decide.
+
+:::doc LINDB (Decreto-Lei nº 4.657/1942), art. 22, §§ 2º e 3º
+§ 2º Na aplicação de sanções, serão consideradas a natureza e a gravidade da infração cometida, os danos que dela provierem para a administração pública, as circunstâncias agravantes ou atenuantes e os antecedentes do agente.
+§ 3º As sanções aplicadas ao agente serão levadas em conta na dosimetria das demais sanções de mesma natureza e relativas ao mesmo fato.
+:::
+
+O § 3º concretiza a ideia de evitar punição excessiva quando há várias sanções da mesma natureza pelo mesmo fato.
+
+:::doc LINDB, art. 28
+Art. 28. O agente público responderá pessoalmente por suas decisões ou opiniões técnicas em caso de dolo ou erro grosseiro.
+:::
+
+**Erro grosseiro** é o erro manifesto, evidente e inescusável, praticado com culpa grave. A regra protege o gestor de boa-fé que decide em cenário de incerteza: ele não deve ser punido pessoalmente por uma decisão razoável que depois se mostrou equivocada.
+
+:::cp me
+Segundo a LINDB, o agente público responderá pessoalmente por suas decisões ou opiniões técnicas
+a) somente após condenação criminal.
+b) sempre que causarem prejuízo ao erário.
+c) em caso de dolo ou erro grosseiro.
+d) apenas em caso de dolo.
+e) em caso de qualquer culpa, ainda que leve.
+= C | É o art. 28 da LINDB. Erro grosseiro é o erro manifesto, praticado com culpa grave.
+:::
+
+# Prescrição da pretensão punitiva
+
+No âmbito **federal**, a Lei nº 9.873/1999 regula a prescrição da ação punitiva da Administração no exercício do **poder de polícia**:
+
+- prescreve em **5 anos**, contados da data da prática do ato ou, no caso de infração **permanente ou continuada**, do dia em que tiver cessado (art. 1º);
+- incide a prescrição **intercorrente** no procedimento paralisado por mais de **3 anos**, pendente de julgamento ou despacho (art. 1º, § 1º);
+- quando o fato também constituir **crime**, a prescrição segue o prazo da **lei penal** (art. 1º, § 2º).
+
+Na esfera **disciplinar**, cada estatuto tem suas regras. Na Lei nº 8.112/1990, a ação disciplinar prescreve em 5 anos (demissão, cassação, destituição), 2 anos (suspensão) e 180 dias (advertência), contados da data em que o fato se tornou **conhecido** (art. 142). Para os militares estaduais, valem as normas do ente (no RJ, o Estatuto e o Regulamento Disciplinar).
+
+:::pegadinha Termo inicial
+Na Lei nº 9.873/1999 o prazo começa da **prática do ato**. Na Lei nº 8.112/1990, começa de quando o fato se torna **conhecido** pela Administração. A banca troca os dois.
+:::
+
+# Regime disciplinar militar
+
+As sanções disciplinares aplicadas aos policiais militares do RJ seguem o **Estatuto** (Lei nº 443/1981) e o **Regulamento Disciplinar da PMERJ**, que classifica as transgressões, as punições e os recursos. Alguns pontos se conectam com esta aula:
+
+- as punições de **detenção ou prisão disciplinar** não podem passar de **30 dias** (art. 45, § 2º, do Estatuto);
+- no concurso de crime militar e transgressão da mesma natureza, aplica-se **somente a pena do crime** (art. 40, § 2º), regra que concretiza o **non bis in idem**;
+- a Lei nº 14.751/2023 assegura regime disciplinar em **código de ética**, com **devido processo legal, ampla defesa e contraditório** (art. 18, XXXIII);
+- a Constituição admite a **prisão disciplinar** sem ordem judicial (art. 5º, LXI) e veda **habeas corpus** quanto ao **mérito** das punições disciplinares militares (art. 142, § 2º).
+
+:::cp me
+Sobre o direito administrativo sancionador aplicado aos militares estaduais, é correto afirmar que
+a) a punição disciplinar dispensa o devido processo legal.
+b) a Constituição admite a prisão por transgressão militar sem ordem judicial, e a Lei nº 14.751/2023 assegura regime disciplinar com devido processo legal, ampla defesa e contraditório.
+c) o habeas corpus permite rediscutir o mérito da punição disciplinar.
+d) a prisão disciplinar pode durar até 90 dias.
+e) a prisão disciplinar exige sempre ordem judicial.
+= B | O art. 5º, LXI, ressalva a transgressão militar, e o art. 18, XXXIII, da Lei nº 14.751/2023 garante o devido processo. O limite do Estatuto é de 30 dias, e o habeas corpus não alcança o mérito.
+:::
+
+# Resumo em pontos-chave
+
+- Sanção administrativa: aplicada pela Administração, com finalidade repressiva e preventiva.
+- Fundamentos: poder disciplinar (vínculo especial), poder de polícia (particulares) e vínculo contratual (contratados).
+- Princípios: legalidade e tipicidade (mais flexível que a penal), culpabilidade, proporcionalidade, devido processo e non bis in idem.
+- Verdade sabida é inconstitucional. Defesa técnica é facultativa (SV 5).
+- Instâncias independentes; absolvição penal por inexistência do fato ou negativa de autoria repercute; falta residual pode ser punida (Súmula 18).
+- LINDB: dosimetria (art. 22, §§ 2º e 3º) e responsabilidade pessoal só por dolo ou erro grosseiro (art. 28).
+- Lei nº 9.873/1999: 5 anos da prática do ato; intercorrente de 3 anos; crime segue o prazo penal.
+- Lei nº 8.112: 5 anos, 2 anos e 180 dias, contados do conhecimento do fato.
+- Militar: prisão disciplinar até 30 dias, sem ordem judicial, com devido processo.
+
+# Bateria de questões
+
+:::cp me
+A multa aplicada pela vigilância sanitária a um restaurante que descumpriu normas de higiene é exemplo de sanção decorrente do
+a) poder de polícia.
+b) poder hierárquico.
+c) poder regulamentar.
+d) vínculo contratual.
+e) poder disciplinar.
+= A | O restaurante é particular sem vínculo especial com a Administração, sujeito ao poder de polícia.
+:::
+:::cp me
+A suspensão aplicada a um servidor que faltou injustificadamente ao serviço decorre do
+a) poder regulamentar.
+b) vínculo contratual.
+c) poder normativo.
+d) poder de polícia.
+e) poder disciplinar.
+= E | O poder disciplinar alcança quem tem vínculo especial com a Administração.
+:::
+:::cp me
+Sobre a tipicidade no direito administrativo sancionador, é correto afirmar que
+a) exige previsão legal da infração e da sanção, admitindo tipos mais abertos e complemento por regulamento, nos limites da lei.
+b) só se aplica às sanções contratuais.
+c) foi abolida pela LINDB.
+d) é idêntica à tipicidade penal, sem admitir conceitos abertos.
+e) é dispensável, podendo a autoridade punir qualquer conduta que considere inadequada.
+= A | A tipicidade administrativa é mais flexível que a penal, mas não dispensa a base legal.
+:::
+:::cp me
+Um servidor foi absolvido em ação penal por insuficiência de provas. Quanto ao processo disciplinar sobre o mesmo fato,
+a) a absolvição obriga a Administração a indenizar o servidor.
+b) a absolvição penal impede automaticamente qualquer punição.
+c) a punição administrativa continua possível, inclusive pela falta residual.
+d) o processo deve ser arquivado de ofício.
+e) a Administração deve aguardar nova ação penal.
+= C | Só a absolvição por inexistência do fato ou negativa de autoria repercute na esfera administrativa (Súmula 18 do STF).
+:::
+:::cp me
+Considere as afirmações sobre o non bis in idem.
+I. Impede que o mesmo fato gere duas sanções administrativas da mesma natureza pelo mesmo fundamento.
+II. Impede a cumulação de sanção penal e sanção administrativa pelo mesmo fato.
+III. É concretizado pela regra do Estatuto da PMERJ que, no concurso de crime militar e transgressão da mesma natureza, manda aplicar somente a pena do crime.
+Está correto o que se afirma em
+a) II e III, apenas.
+b) I, II e III.
+c) I, apenas.
+d) II, apenas.
+e) I e III, apenas.
+= E | O non bis in idem atua dentro da mesma esfera; a independência das instâncias permite cumular sanções penais e administrativas.
+:::
+:::cp me
+Segundo o art. 22, § 2º, da LINDB, na aplicação de sanções deverão ser consideradas
+a) apenas a gravidade da infração.
+b) a natureza e a gravidade da infração, os danos para a administração, as circunstâncias agravantes ou atenuantes e os antecedentes do agente.
+c) somente os antecedentes do agente.
+d) a opinião pública sobre o fato.
+e) a situação econômica do ente público.
+= B | É a literalidade do art. 22, § 2º.
+:::
+:::cp me
+Segundo a Súmula Vinculante 5, a falta de defesa técnica por advogado no processo administrativo disciplinar
+a) impede a aplicação de demissão.
+b) exige nomeação de defensor dativo advogado.
+c) gera nulidade absoluta.
+d) não ofende a Constituição.
+e) só é admitida em sindicância.
+= D | A defesa técnica é facultativa; o que a Constituição exige é a oportunidade de defesa.
+:::
+:::cp me
+Segundo a Lei nº 9.873/1999, a ação punitiva da Administração Pública Federal no exercício do poder de polícia prescreve em
+a) 8 anos, como na improbidade.
+b) 2 anos, contados do conhecimento do fato.
+c) 5 anos, contados da prática do ato ou, na infração permanente ou continuada, do dia em que cessou.
+d) 10 anos, contados da prática do ato.
+e) 180 dias, contados da autuação.
+= C | É o art. 1º da Lei nº 9.873/1999. Se o fato também for crime, aplica-se o prazo penal.
+:::
+:::cp me
+Um processo administrativo sancionador federal ficou paralisado, sem despacho ou julgamento, por mais de três anos. Nesse caso,
+a) incide a prescrição intercorrente.
+b) o prazo é suspenso indefinidamente.
+c) a sanção é aplicada automaticamente.
+d) o processo é convertido em ação judicial.
+e) nada ocorre, pois a prescrição só corre antes da instauração.
+= A | É o art. 1º, § 1º, da Lei nº 9.873/1999.
+:::
+:::cp me
+Na Lei nº 8.112/1990, o prazo de prescrição da ação disciplinar começa a correr
+a) do julgamento.
+b) da posse do servidor.
+c) da data da prática do fato.
+d) da data em que o fato se tornou conhecido.
+e) da instauração do processo.
+= D | É o art. 142, § 1º, da Lei nº 8.112/1990. A banca costuma confundir com o termo inicial da Lei nº 9.873/1999, que é a prática do ato.
+:::

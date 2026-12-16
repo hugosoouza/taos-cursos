@@ -1,0 +1,230 @@
+---
+id: pmo-ppen-3-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Ação penal
+etapa: 2
+total: 3
+titulo: Ação privada subsidiária da pública e regras de cada espécie
+tempo: 90
+objetivos: Entender quando cabe a ação privada subsidiária da pública e o papel do MP nela ; Distinguir renúncia, perdão, perempção e decadência ; Conhecer a sucessão processual e as regras sobre a queixa ; Aplicar as causas de extinção da punibilidade ligadas à ação privada
+---
+# Introdução
+
+Na etapa anterior você viu as espécies de ação penal. Agora o foco são as **regras de funcionamento** de cada uma, principalmente as da ação privada, que tem institutos próprios: **renúncia**, **perdão**, **perempção** e **decadência**. Todos eles levam à **extinção da punibilidade** (art. 107, IV e V, do CP) e aparecem muito em prova.
+
+Você também vai estudar a **ação privada subsidiária da pública**, garantia constitucional que permite à vítima agir quando o Ministério Público fica inerte.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Subsidiária**: só cabe se o MP ficar **inerte**; nunca depois de pedido de arquivamento.
+- **Renúncia**: **antes** da queixa, **unilateral**. **Perdão**: **depois** da queixa, **bilateral** (precisa ser aceito).
+- **Perempção**: desídia do querelante **durante** o processo (art. 60).
+- Renúncia ou perdão a um dos autores **se estende** a todos.
+:::
+
+# Ação privada subsidiária da pública
+
+:::doc Constituição Federal, art. 5º, LIX
+LIX - será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal;
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Pressuposto** | **inércia** do MP: esgotado o prazo do art. 46 (5 dias preso, 15 solto) sem denúncia, sem pedido de arquivamento e sem requisição de diligências |
+| **Prazo** | **6 meses** contados do **fim do prazo** do MP (art. 38, parágrafo único, c/c art. 29) |
+| **Natureza do crime** | continua sendo de **ação pública**; o MP não perde a legitimidade |
+| **Poderes do MP** (art. 29) | **aditar** a queixa, **repudiá-la** e oferecer **denúncia substitutiva**, intervir em todos os termos, fornecer provas, interpor recurso e, em caso de **negligência** do querelante, **retomar a ação** como parte principal |
+| **Perempção e perdão** | **não se aplicam**: se o querelante abandona, o MP retoma a ação |
+
+:::pegadinha Arquivamento não é inércia
+Se o MP promoveu o arquivamento ou pediu diligências, ele **agiu**. A vítima não pode propor a ação subsidiária. O decurso do prazo de 6 meses para a subsidiária também não extingue a punibilidade: o MP pode denunciar enquanto não houver prescrição.
+:::
+
+:::exemplo Na prática
+Um policial militar é vítima de lesão corporal grave em serviço. O inquérito chega ao MP com o autor solto e passam três meses sem nenhuma manifestação do promotor. O policial, por meio de advogado, pode oferecer **queixa subsidiária**. O MP será intimado e poderá aditá-la ou oferecer denúncia substitutiva. Se o advogado do policial abandonar o processo, o MP **retoma** a ação, e não há perempção.
+:::
+
+:::cp me
+Na ação penal privada subsidiária da pública, se o querelante for negligente, o Ministério Público
+a) precisa de autorização da vítima para prosseguir.
+b) deve pedir a extinção da punibilidade pela perempção.
+c) retomará a ação como parte principal.
+d) deverá arquivar o processo.
+e) nada poderá fazer.
+= C | Art. 29 do CPP.
+:::
+
+# Renúncia e perdão
+
+| | Renúncia | Perdão |
+|---|---|---|
+| **Momento** | **antes** do oferecimento da queixa | **depois** de oferecida a queixa, até o **trânsito em julgado** (art. 106, § 2º, do CP) |
+| **Natureza** | ato **unilateral**: não depende do autor do fato | ato **bilateral**: só extingue a punibilidade se **aceito** |
+| **Forma** | expressa (declaração assinada) ou **tácita** (ato incompatível com a vontade de processar, como convidar o ofensor para padrinho de casamento) | expresso ou tácito, processual ou extraprocessual |
+| **Extensão** | a renúncia a um dos autores **se estende a todos** (art. 49 do CPP) | concedido a um, **aproveita a todos**, mas não produz efeito para quem o **recusar** (art. 51) |
+| **Cabimento** | ação privada e, segundo a doutrina, também a representação | só na ação **privada exclusiva** ou personalíssima |
+
+Receber a **indenização** do dano não importa renúncia tácita (art. 104, parágrafo único, do CP). A exceção está nos **Juizados Especiais**: a composição civil homologada nos crimes de ação privada ou condicionada **acarreta a renúncia** ao direito de queixa ou de representação (art. 74, parágrafo único, da Lei 9.099/1995).
+
+O silêncio do querelado intimado para dizer se aceita o perdão, no prazo de **3 dias**, vale como **aceitação** (art. 58 do CPP).
+
+:::cp me
+Sobre o perdão do ofendido na ação penal privada, é correto afirmar que
+a) é cabível na ação pública condicionada.
+b) pode ser concedido após o trânsito em julgado.
+c) é ato unilateral e independe de aceitação.
+d) concedido a um dos querelados, aproveita a todos, mas não produz efeito em relação ao que o recusar.
+e) pode ser concedido antes do oferecimento da queixa.
+= D | Art. 51 do CPP e art. 106 do CP.
+:::
+
+# Perempção e decadência
+
+:::doc Código de Processo Penal, art. 60 (síntese)
+Nos casos em que somente se procede mediante queixa, considera-se perempta a ação penal: I - quando o querelante deixar de promover o andamento do processo durante **30 dias** seguidos; II - quando, falecendo o querelante ou sobrevindo sua incapacidade, não comparecer em juízo, para prosseguir no processo, dentro de **60 dias**, qualquer das pessoas a quem couber fazê-lo; III - quando o querelante deixar de comparecer, sem motivo justificado, a qualquer ato do processo a que deva estar presente, ou deixar de formular o **pedido de condenação** nas alegações finais; IV - quando, sendo o querelante pessoa jurídica, esta se extinguir sem deixar sucessor.
+:::
+
+| Instituto | Momento | Causa |
+|---|---|---|
+| **Decadência** | **antes** da queixa | perda do prazo de **6 meses** (art. 38) |
+| **Renúncia** | **antes** da queixa | abdicação do direito de queixa |
+| **Perdão** | **durante** o processo | desistência aceita pelo querelado |
+| **Perempção** | **durante** o processo | sanção à **desídia** do querelante (art. 60) |
+
+# Sucessão processual e outras regras
+
+| Regra | Conteúdo |
+|---|---|
+| **Sucessão** (art. 31) | morte ou ausência do ofendido: o direito de queixa ou de representação passa ao **cônjuge, ascendente, descendente ou irmão**, nessa ordem; a jurisprudência inclui o **companheiro** |
+| **Ofendido menor de 18 anos** | o direito é exercido pelo **representante legal**; se não houver, ou se os interesses colidirem, o juiz nomeia **curador especial** (art. 33) |
+| **Pessoa jurídica** | pode exercer a ação privada, representada por quem o contrato ou estatuto designar (art. 37) |
+| **Pobreza** | o juiz nomeia **advogado** para promover a ação ao ofendido pobre (art. 32) |
+| **MP na ação privada** | atua como **fiscal da lei** e pode **aditar** a queixa em 3 dias para corrigir aspectos formais (art. 45 e art. 46, § 2º) |
+
+:::cp me
+Morto o ofendido, o direito de oferecer queixa passará, na ordem legal, a
+a) cônjuge, ascendente, descendente ou irmão.
+b) Ministério Público, exclusivamente.
+c) Defensoria Pública.
+d) herdeiro testamentário, exclusivamente.
+e) qualquer pessoa do povo.
+= A | Art. 31 do CPP.
+:::
+
+# Resumo em pontos-chave
+
+- Subsidiária (art. 5º, LIX, CF; art. 29 do CPP): só na inércia do MP; prazo de 6 meses do fim do prazo do MP; o crime continua de ação pública.
+- MP na subsidiária: adita, repudia e oferece denúncia substitutiva, intervém, recorre e retoma a ação se o querelante for negligente. Não há perempção.
+- Renúncia: antes da queixa, unilateral, expressa ou tácita; a um se estende a todos. Receber indenização não é renúncia, salvo composição civil no JECrim.
+- Perdão: depois da queixa, até o trânsito; bilateral; aproveita a todos, menos a quem recusar; silêncio em 3 dias é aceitação.
+- Perempção (art. 60): 30 dias sem andamento, 60 dias sem sucessor, ausência injustificada, falta de pedido de condenação, PJ extinta sem sucessor.
+- Sucessão: cônjuge (e companheiro), ascendente, descendente, irmão. Menor sem representante: curador especial.
+
+# Bateria de questões
+
+:::cp me
+A ação penal privada subsidiária da pública é cabível quando o Ministério Público
+a) requisita novas diligências.
+b) oferece denúncia por crime menos grave.
+c) propõe acordo de não persecução penal.
+d) promove o arquivamento do inquérito.
+e) não oferece denúncia no prazo legal, sem requerer diligências nem promover o arquivamento.
+= E | Art. 29 do CPP e art. 5º, LIX, da CF.
+:::
+
+:::cp me
+O prazo para o oferecimento da queixa subsidiária é de 6 meses contados
+a) da data do fato.
+b) do dia em que se esgotar o prazo para o oferecimento da denúncia.
+c) do conhecimento da autoria.
+d) da instauração do inquérito.
+e) do trânsito em julgado.
+= B | Art. 38, parágrafo único, do CPP.
+:::
+
+:::cp me
+A renúncia ao direito de queixa
+a) só pode ser expressa.
+b) ocorre após o recebimento da queixa.
+c) beneficia apenas o autor a quem foi dirigida.
+d) é ato bilateral.
+e) é ato unilateral e ocorre antes do oferecimento da queixa.
+= E | Arts. 49 e 50 do CPP e art. 104 do CP.
+:::
+
+:::cp me
+Fora dos Juizados Especiais Criminais, o fato de o ofendido receber a indenização do dano causado pelo crime
+a) extingue a punibilidade.
+b) equivale ao perdão.
+c) importa renúncia tácita.
+d) não importa renúncia tácita ao direito de queixa.
+e) gera perempção.
+= D | Art. 104, parágrafo único, do CP.
+:::
+
+:::cp me
+Nos Juizados Especiais Criminais, a composição dos danos civis homologada em crime de ação penal privada
+a) só produz efeitos após o trânsito.
+b) não produz efeito penal.
+c) acarreta a renúncia ao direito de queixa.
+d) gera condenação.
+e) suspende o processo por 2 anos.
+= C | Art. 74, parágrafo único, da Lei 9.099/1995.
+:::
+
+:::cp me
+Considera-se perempta a ação penal privada quando o querelante deixar de promover o andamento do processo durante
+a) 30 dias seguidos.
+b) 60 dias seguidos.
+c) 6 meses.
+d) 1 ano.
+e) 10 dias seguidos.
+= A | Art. 60, I, do CPP.
+:::
+
+:::cp me
+Também gera perempção na ação penal privada
+a) a ausência do querelado à audiência.
+b) a falta de pedido de condenação nas alegações finais.
+c) a recusa do perdão.
+d) a juntada de rol de testemunhas fora do prazo.
+e) a sentença condenatória.
+= B | Art. 60, III, do CPP.
+:::
+
+:::cp me
+Intimado para dizer se aceita o perdão, o querelado que se cala no prazo de 3 dias
+a) deve ser intimado novamente.
+b) é declarado revel.
+c) tem a punibilidade extinta independentemente do perdão.
+d) recusa o perdão.
+e) aceita o perdão.
+= E | Art. 58 do CPP.
+:::
+
+:::cp me
+Na ação penal privada exclusiva, o Ministério Público
+a) é o titular da ação.
+b) atua como fiscal da lei e pode aditar a queixa.
+c) não tem nenhuma participação.
+d) pode desistir da ação em nome do querelante.
+e) pode conceder perdão.
+= B | Art. 45 do CPP.
+:::
+
+:::cp me
+Se o ofendido for menor de 18 anos e não tiver representante legal, o direito de queixa será exercido por
+a) curador especial nomeado pelo juiz.
+b) Conselho Tutelar.
+c) delegado de polícia.
+d) Defensoria Pública, por queixa, obrigatoriamente.
+e) Ministério Público, mediante denúncia.
+= A | Art. 33 do CPP.
+:::

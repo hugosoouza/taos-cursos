@@ -1,0 +1,241 @@
+---
+id: pmo-ppen-9-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Recursos e ações autônomas
+etapa: 2
+total: 4
+titulo: Habeas corpus, mandado de segurança criminal e revisão criminal
+tempo: 90
+objetivos: Conhecer o cabimento, as espécies e a legitimidade do habeas corpus ; Aplicar as súmulas do STF sobre habeas corpus, inclusive na punição disciplinar militar ; Identificar o uso do mandado de segurança em matéria criminal ; Dominar as hipóteses, a legitimidade e os efeitos da revisão criminal
+---
+# Introdução
+
+Além dos recursos, existem **ações autônomas de impugnação**, que formam um novo processo para atacar uma decisão ou uma situação de ilegalidade. As principais no processo penal são o **habeas corpus**, o **mandado de segurança** criminal e a **revisão criminal**.
+
+O habeas corpus interessa diretamente ao oficial da PM, tanto como autoridade que pode figurar como **coatora**, ao cumprir uma ordem de prisão, quanto como militar sujeito a **punições disciplinares**, nas quais o HC tem regras próprias.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- HC protege a **liberdade de locomoção**; qualquer pessoa pode impetrar, **sem advogado**.
+- **Punição disciplinar militar**: não cabe HC quanto ao **mérito**, mas cabe quanto à **legalidade** (STF).
+- Revisão criminal: **só a favor do réu**, a **qualquer tempo**, depois do **trânsito em julgado**.
+- Na revisão, a pena **não pode ser agravada** (art. 626, parágrafo único).
+:::
+
+# Habeas corpus
+
+:::doc Constituição Federal, art. 5º, LXVIII
+LXVIII - conceder-se-á "habeas-corpus" sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder;
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Espécies** | **preventivo** (ameaça de coação; concede-se **salvo-conduto**) e **liberatório** ou repressivo (coação já consumada; concede-se **alvará de soltura**) |
+| **Legitimidade ativa** (art. 654) | **qualquer pessoa**, em seu favor ou de outrem, e o **MP**; dispensa advogado; pessoa jurídica pode impetrar, mas não pode ser paciente |
+| **De ofício** (art. 654, § 2º) | juízes e tribunais podem expedir ordem de HC de ofício quando verificarem coação ilegal |
+| **Gratuidade** | é ação gratuita (art. 5º, LXXVII, da CF) |
+| **Recurso de ofício** | a sentença que **concede** HC está sujeita a recurso de ofício (art. 574, I) |
+
+| Coação ilegal (art. 648) | |
+|---|---|
+| I | quando não houver **justa causa** |
+| II | quando alguém estiver preso por **mais tempo** do que determina a lei |
+| III | quando quem ordenar a coação **não tiver competência** para fazê-lo |
+| IV | quando houver **cessado o motivo** que autorizou a coação |
+| V | quando não for alguém admitido a prestar **fiança**, nos casos em que a lei a autoriza |
+| VI | quando o processo for manifestamente **nulo** |
+| VII | quando extinta a **punibilidade** |
+
+:::doc Constituição Federal, art. 142, § 2º
+§ 2º Não caberá "habeas-corpus" em relação a punições disciplinares militares.
+:::
+
+:::juris HC e punição disciplinar militar
+O STF interpreta o art. 142, § 2º, da CF (aplicável também aos militares estaduais, art. 42, § 1º) de forma restritiva: o HC não serve para discutir o **mérito** da punição disciplinar (conveniência e oportunidade), mas **cabe** para examinar sua **legalidade**: a **hierarquia**, o **poder disciplinar**, o **ato ligado à função** e a **pena** suscetível de ser aplicada disciplinarmente. Assim, uma prisão disciplinar imposta por autoridade incompetente ou sem previsão no regulamento pode ser atacada por HC.
+:::
+
+:::exemplo Na prática
+Um soldado da PMERJ recebe 10 dias de detenção disciplinar, determinada por um sargento que não tem competência para aplicar essa punição segundo o regulamento. O militar pode impetrar **habeas corpus**, porque a discussão é sobre a **legalidade** (competência da autoridade), e não sobre o mérito da punição. Se, porém, a punição foi aplicada pelo comandante competente e o soldado apenas discorda da gravidade, o HC não é o caminho.
+:::
+
+:::juris Súmulas do STF sobre HC
+- **Súmula 693**: não cabe HC contra decisão condenatória a pena de **multa**, ou relativo a processo em curso por infração penal a que a pena pecuniária seja a única cominada.
+- **Súmula 694**: não cabe HC contra a imposição da pena de **exclusão de militar** ou de **perda de patente** ou de **função pública**.
+- **Súmula 695**: não cabe HC quando já **extinta** a pena privativa de liberdade.
+- **Súmula 691**: não compete ao STF conhecer de HC impetrado contra decisão do relator que, em HC requerido a tribunal superior, **indefere a liminar**; o STF afasta a súmula em casos de flagrante ilegalidade.
+:::
+
+:::cp me
+Segundo a Súmula 694 do STF, não cabe habeas corpus contra a imposição da pena de
+a) prisão disciplinar aplicada por autoridade incompetente.
+b) prisão em flagrante.
+c) prisão preventiva.
+d) exclusão de militar ou de perda de patente ou de função pública.
+e) prisão temporária.
+= D | Súmula 694 do STF.
+:::
+
+# Mandado de segurança criminal
+
+| Ponto | Regra |
+|---|---|
+| **Cabimento** | proteger **direito líquido e certo**, não amparado por HC ou habeas data, contra ato ilegal ou abusivo de autoridade (art. 5º, LXIX, da CF; Lei 12.016/2009) |
+| **Prazo** | **120 dias** da ciência do ato |
+| **Exemplos** | garantir ao advogado acesso aos autos do inquérito; impugnar a **apreensão** de bens de terceiro de boa-fé; atacar decisão que não admite o assistente de acusação |
+| **Limite** | segundo a **Súmula 604 do STJ**, o mandado de segurança **não se presta** para atribuir **efeito suspensivo** a recurso criminal interposto pelo MP |
+
+# Revisão criminal
+
+| Ponto | Regra |
+|---|---|
+| **Natureza** | ação autônoma de impugnação, **exclusiva da defesa** (*pro reo*) |
+| **Objeto** | sentença **condenatória** (ou absolutória imprópria) **transitada em julgado**, inclusive do júri |
+| **Momento** (art. 622) | **a qualquer tempo**, antes da extinção da pena ou **após** |
+| **Hipóteses** (art. 621) | I - sentença contrária ao **texto expresso da lei** ou à **evidência dos autos**; II - sentença fundada em depoimentos, exames ou documentos **comprovadamente falsos**; III - descoberta de **novas provas de inocência** ou de circunstância que autorize **diminuição** da pena |
+| **Legitimidade** (art. 623) | o **próprio réu** ou procurador legalmente habilitado ou, no caso de **morte**, o cônjuge, ascendente, descendente ou irmão |
+| **Competência** | sempre dos **tribunais** (TJ, TRF, STJ, STF), nunca do juiz de primeiro grau |
+| **Reiteração** (art. 622, parágrafo único) | não é admissível, salvo se fundada em **novas provas** |
+| **Efeitos** (art. 626) | o tribunal pode **absolver**, **alterar a classificação**, **modificar a pena** ou **anular** o processo; em **nenhum caso** a pena pode ser **agravada** |
+| **Indenização** (art. 630) | o tribunal pode reconhecer o direito a **justa indenização** pelos prejuízos sofridos; não é devida se o erro ou a injustiça decorrer de ato ou falta imputável ao próprio interessado, como a confissão ou a ocultação de prova em seu poder |
+
+:::pegadinha Não existe revisão pro societate
+Uma absolvição transitada em julgado **nunca** pode ser revista para condenar o réu, mesmo que surjam provas decisivas da culpa depois. A revisão criminal existe **só a favor do condenado**. Por isso, a investigação bem feita, desde a ocorrência policial, é tão importante: depois do trânsito da absolvição, não há segunda chance.
+:::
+
+:::cp me
+A revisão criminal poderá ser requerida
+a) no prazo de 2 anos do trânsito em julgado.
+b) apenas pelo Ministério Público.
+c) contra sentença absolutória própria, para condenar o réu.
+d) somente antes da extinção da pena.
+e) em qualquer tempo, antes da extinção da pena ou após.
+= E | Art. 622 do CPP.
+:::
+
+:::cp me
+O advogado de um investigado tem negado, pelo delegado, o acesso aos elementos de prova já documentados no inquérito. Além da reclamação ao STF pela Súmula Vinculante 14, a medida adequada para garantir esse direito líquido e certo, sem risco à liberdade de locomoção, é o
+a) mandado de segurança.
+b) habeas data.
+c) revisão criminal.
+d) agravo em execução.
+e) recurso em sentido estrito.
+= A | Art. 5º, LXIX, da CF.
+:::
+
+# Resumo em pontos-chave
+
+- HC: liberdade de locomoção; preventivo (salvo-conduto) e liberatório; qualquer pessoa e o MP; sem advogado; de ofício; gratuito; concessão sujeita a recurso de ofício.
+- Coação ilegal (art. 648): sem justa causa, excesso de prazo, incompetência, cessação do motivo, fiança negada, nulidade, punibilidade extinta.
+- Punição disciplinar militar (art. 142, § 2º): sem HC quanto ao mérito; cabe quanto à legalidade (STF).
+- Súmulas 691, 693, 694 e 695 do STF.
+- MS criminal: direito líquido e certo, 120 dias; não dá efeito suspensivo a recurso do MP (Súmula 604 do STJ).
+- Revisão criminal: só pro reo; após o trânsito; a qualquer tempo; hipóteses do art. 621; réu ou CADI; tribunais; reiteração só com novas provas; sem agravar a pena; indenização (art. 630).
+
+# Bateria de questões
+
+:::cp me
+O habeas corpus preventivo é cabível quando alguém
+a) teve a patente cassada.
+b) já está preso ilegalmente.
+c) se acha ameaçado de sofrer violência ou coação em sua liberdade de locomoção.
+d) tem bens apreendidos.
+e) foi condenado à pena de multa.
+= C | Art. 5º, LXVIII, da CF.
+:::
+
+:::cp me
+O habeas corpus poderá ser impetrado
+a) somente por advogado.
+b) por qualquer pessoa, em seu favor ou de outrem, bem como pelo Ministério Público.
+c) apenas pelo próprio paciente.
+d) apenas pela Defensoria Pública.
+e) somente pelo juiz.
+= B | Art. 654 do CPP.
+:::
+
+:::cp me
+Considera-se ilegal a coação quando
+a) alguém estiver preso por mais tempo do que determina a lei.
+b) a prisão for decretada por juiz competente.
+c) a fiança for negada em crime inafiançável.
+d) o processo for regular.
+e) houver justa causa.
+= A | Art. 648, II, do CPP.
+:::
+
+:::cp me
+Segundo o STF, em relação às punições disciplinares militares, o habeas corpus
+a) cabe em qualquer caso.
+b) nunca cabe, nem quanto à legalidade.
+c) só cabe para oficiais.
+d) cabe para discutir o mérito da punição.
+e) não cabe quanto ao mérito, mas cabe para examinar a legalidade, como a competência da autoridade e a previsão da pena.
+= E | Art. 142, § 2º, da CF e jurisprudência do STF.
+:::
+
+:::cp me
+Segundo a Súmula 693 do STF, não cabe habeas corpus contra decisão condenatória a pena de
+a) restritiva de direitos convertida em prisão.
+b) reclusão.
+c) multa.
+d) detenção.
+e) prisão simples.
+= C | Súmula 693 do STF.
+:::
+
+:::cp me
+Segundo a Súmula 695 do STF, não cabe habeas corpus quando
+a) o processo estiver em curso.
+b) o paciente for militar.
+c) o réu estiver preso.
+d) já extinta a pena privativa de liberdade.
+e) houver recurso pendente.
+= D | Súmula 695 do STF.
+:::
+
+:::cp me
+Segundo a Súmula 604 do STJ, o mandado de segurança em matéria criminal
+a) serve para atribuir efeito suspensivo a recurso do MP.
+b) não se presta para atribuir efeito suspensivo a recurso criminal interposto pelo Ministério Público.
+c) substitui o habeas corpus.
+d) é cabível contra sentença absolutória transitada.
+e) é privativo da defesa.
+= B | Súmula 604 do STJ.
+:::
+
+:::cp me
+É hipótese de revisão criminal a sentença condenatória
+a) que aplicou pena no mínimo legal.
+b) confirmada pelo tribunal.
+c) proferida por juiz que o réu considera severo.
+d) que se fundar em depoimentos, exames ou documentos comprovadamente falsos.
+e) ainda não transitada em julgado.
+= D | Art. 621, II, do CPP.
+:::
+
+:::cp me
+No caso de morte do réu, a revisão criminal poderá ser pedida
+a) pelo cônjuge, ascendente, descendente ou irmão.
+b) por qualquer pessoa do povo.
+c) pela vítima.
+d) não pode mais ser pedida.
+e) pelo Ministério Público, exclusivamente.
+= A | Art. 623 do CPP.
+:::
+
+:::cp me
+Julgando procedente a revisão criminal, o tribunal
+a) poderá agravar a pena, se houver novas provas.
+b) poderá absolver o réu, alterar a classificação, modificar a pena ou anular o processo, mas não poderá agravar a pena.
+c) deverá determinar novo júri, sempre.
+d) deverá manter a pena.
+e) remeterá os autos ao juiz de primeiro grau para nova sentença, sempre.
+= B | Art. 626 do CPP.
+:::

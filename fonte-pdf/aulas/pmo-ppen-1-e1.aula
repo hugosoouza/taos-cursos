@@ -1,0 +1,225 @@
+---
+id: pmo-ppen-1-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Fundamentos do processo penal
+etapa: 1
+total: 4
+titulo: Princípios e sistemas processuais penais
+tempo: 90
+objetivos: Distinguir os sistemas inquisitivo, acusatório e misto e saber qual o Brasil adota ; Conhecer o art. 3º-A do CPP e a posição do STF sobre ele ; Dominar os princípios constitucionais do processo penal ; Aplicar princípios como juiz natural, presunção de inocência, não autoincriminação e vedação das provas ilícitas
+---
+# Introdução
+
+O processo penal é o caminho que o Estado precisa percorrer para aplicar uma pena. Ele existe porque o Estado não pode punir de forma imediata, sem ouvir o acusado e sem provas: entre o crime e a pena, há um conjunto de **garantias** que protegem o inocente e legitimam a condenação do culpado.
+
+Para o policial militar, o processo penal começa na rua. A abordagem, a busca pessoal, a prisão em flagrante, a apreensão de objetos e o depoimento como testemunha são atos que vão parar no processo e podem ser **anulados** se desrespeitarem esses princípios. Por isso, esta disciplina começa pelos fundamentos.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- O Brasil adota o sistema **acusatório** (art. 3º-A do CPP, incluído pelo Pacote Anticrime).
+- No acusatório, as funções de **acusar**, **defender** e **julgar** estão em mãos diferentes.
+- **Presunção de inocência**: ninguém é culpado até o **trânsito em julgado** (art. 5º, LVII).
+- **Provas ilícitas** são inadmissíveis (art. 5º, LVI), assim como as **derivadas** delas, em regra.
+:::
+
+# Sistemas processuais
+
+| Sistema | Características |
+|---|---|
+| **Inquisitivo** | as funções de **acusar e julgar** se concentram no mesmo órgão; o acusado é **objeto** da investigação; processo em regra **sigiloso** e **escrito**; a confissão é a "rainha das provas" |
+| **Acusatório** | funções **separadas**: acusador, defensor e juiz **imparcial**; o acusado é **sujeito de direitos**; processo **público**, **oral** e **contraditório**; o juiz não toma a iniciativa da acusação nem da produção de provas no lugar das partes |
+| **Misto** (ou francês) | uma fase **inquisitiva** de investigação preliminar, seguida de uma fase **acusatória** de julgamento |
+
+:::doc Código de Processo Penal, art. 3º-A
+Art. 3º-A. O processo penal terá estrutura acusatória, vedadas a iniciativa do juiz na fase de investigação e a substituição da atuação probatória do órgão de acusação.
+:::
+
+:::juris O STF e o sistema acusatório (ADIs 6.298, 6.299, 6.300 e 6.305)
+O STF declarou **constitucional** o art. 3º-A, mas deu a ele **interpretação conforme**: o juiz pode, **pontualmente** e nos limites legalmente autorizados, determinar a realização de **diligências suplementares** para dirimir dúvida sobre questão relevante para o julgamento do mérito. O que ele **não pode** é assumir o papel de investigador ou de acusador.
+:::
+
+:::atencao
+O **inquérito policial** é procedimento de natureza **inquisitiva**: não há contraditório nem ampla defesa plenos nessa fase, embora o investigado tenha direitos (silêncio, advogado, acesso aos elementos já documentados). Isso não torna o sistema brasileiro misto, porque o inquérito é **administrativo** e pré-processual. A doutrina majoritária, reforçada pelo art. 3º-A, afirma que o Brasil adota o sistema **acusatório**.
+:::
+
+:::cp me
+Segundo o art. 3º-A do CPP, o processo penal brasileiro tem estrutura
+a) acusatória, permitindo ao juiz iniciar a ação penal de ofício.
+b) inquisitiva na fase judicial.
+c) inquisitiva.
+d) acusatória, vedadas a iniciativa do juiz na fase de investigação e a substituição da atuação probatória do órgão de acusação.
+e) mista, com predominância inquisitiva.
+= D | Art. 3º-A do CPP.
+:::
+
+# Princípios constitucionais
+
+| Princípio | Fundamento | Conteúdo |
+|---|---|---|
+| **Devido processo legal** | art. 5º, LIV | ninguém será privado da liberdade ou de seus bens sem o devido processo legal |
+| **Contraditório e ampla defesa** | art. 5º, LV | direito de ser informado e de reagir (contraditório); **defesa técnica** (advogado) e **autodefesa** (o próprio acusado) |
+| **Presunção de inocência** (não culpabilidade) | art. 5º, LVII | ninguém será considerado culpado até o **trânsito em julgado**; o **ônus da prova** é da acusação; na dúvida, absolve-se (**in dubio pro reo**) |
+| **Juiz natural** | art. 5º, XXXVII e LIII | ninguém será processado nem sentenciado senão pela autoridade **competente**, fixada **antes** do fato; não haverá **juízo ou tribunal de exceção** |
+| **Promotor natural** | art. 5º, LIII, e art. 129 | veda a designação casuística de promotor para um caso específico |
+| **Publicidade** | art. 5º, LX, e art. 93, IX | os atos são públicos; a lei pode restringir a publicidade para defesa da **intimidade** ou do **interesse social** |
+| **Motivação das decisões** | art. 93, IX | todas as decisões judiciais devem ser **fundamentadas**, sob pena de nulidade |
+| **Vedação das provas ilícitas** | art. 5º, LVI | são inadmissíveis, no processo, as provas obtidas por meios ilícitos |
+| **Não autoincriminação** (nemo tenetur se detegere) | art. 5º, LXIII, e Pacto de São José | o acusado não é obrigado a produzir prova contra si; o **silêncio** não importa confissão nem pode ser interpretado em seu prejuízo |
+| **Razoável duração do processo** | art. 5º, LXXVIII | celeridade na tramitação, especialmente com réu preso |
+
+:::pegadinha O silêncio não pode prejudicar o réu
+O art. 186, parágrafo único, do CPP diz que o silêncio **não importará confissão** e **não poderá ser interpretado em prejuízo da defesa**. A antiga regra do art. 198 do CPP, que permitia ao juiz usar o silêncio para formar seu convencimento, **não foi recepcionada** pela Constituição.
+:::
+
+## Outros princípios do processo penal
+
+| Princípio | Conteúdo |
+|---|---|
+| **Busca da verdade** | o processo busca reconstruir os fatos da forma mais fiel possível, sempre dentro dos limites legais |
+| **Obrigatoriedade** | presentes os requisitos, o MP **deve** oferecer denúncia na ação pública; é mitigado pela **transação penal**, pelo **ANPP** e pela colaboração premiada |
+| **Indisponibilidade** | o MP **não pode desistir** da ação penal pública já proposta (art. 42 do CPP) nem do recurso interposto (art. 576) |
+| **Oficialidade** | a persecução penal pública é feita por **órgãos oficiais** (polícia e MP) |
+| **Identidade física do juiz** | o juiz que presidiu a instrução deverá proferir a sentença (art. 399, § 2º, do CPP) |
+| **Duplo grau de jurisdição** | direito de recorrer a um tribunal superior (art. 8º, 2, h, do Pacto de São José) |
+| **Ne bis in idem** | ninguém pode ser processado duas vezes pelo mesmo fato |
+| **Favor rei** | na dúvida, a interpretação deve favorecer o acusado |
+
+:::exemplo Na prática
+Um suspeito preso em flagrante se recusa a responder às perguntas na delegacia e a fornecer a senha do celular. Ele está exercendo o direito ao **silêncio** e à **não autoincriminação**. O policial não pode forçá-lo, ameaçá-lo nem registrar que "o silêncio demonstra culpa". O acesso ao conteúdo do celular, em regra, depende de **autorização judicial**, e uma prova obtida com coação seria **ilícita** e contaminaria as provas dela derivadas.
+:::
+
+:::cp me
+O princípio segundo o qual ninguém será processado nem sentenciado senão pela autoridade competente, previamente estabelecida, vedados os tribunais de exceção, é o do
+a) devido processo legal, apenas.
+b) duplo grau de jurisdição.
+c) contraditório.
+d) promotor natural.
+e) juiz natural.
+= E | Art. 5º, XXXVII e LIII, da CF.
+:::
+
+:::cp me
+O princípio da obrigatoriedade da ação penal pública é mitigado, no ordenamento brasileiro, por institutos como
+a) a prisão preventiva.
+b) a transação penal e o acordo de não persecução penal.
+c) o habeas corpus.
+d) a revisão criminal.
+e) a citação por edital.
+= B | Lei 9.099/1995 e art. 28-A do CPP.
+:::
+
+# Resumo em pontos-chave
+
+- Sistemas: inquisitivo (acusar e julgar juntos), acusatório (funções separadas, juiz imparcial, publicidade, contraditório) e misto. O Brasil adota o acusatório (art. 3º-A do CPP); o STF admite diligências pontuais do juiz para dirimir dúvida.
+- O inquérito é inquisitivo e administrativo, o que não torna o sistema misto.
+- Princípios constitucionais: devido processo legal, contraditório e ampla defesa (técnica e autodefesa), presunção de inocência (ônus da acusação, in dubio pro reo), juiz natural, promotor natural, publicidade, motivação, vedação das provas ilícitas, não autoincriminação (silêncio sem prejuízo), razoável duração.
+- Outros: busca da verdade, obrigatoriedade (mitigada por transação, ANPP e colaboração), indisponibilidade (MP não desiste da ação nem do recurso), oficialidade, identidade física do juiz, duplo grau, ne bis in idem, favor rei.
+
+# Bateria de questões
+
+:::cp me
+No sistema processual acusatório,
+a) a confissão é a prova mais importante.
+b) o juiz acumula as funções de acusar e julgar.
+c) as funções de acusar, defender e julgar são atribuídas a sujeitos distintos.
+d) o processo é sigiloso e escrito.
+e) o acusado é objeto da investigação.
+= C | Separação das funções.
+:::
+
+:::cp me
+O sistema processual em que há uma fase inicial inquisitiva, seguida de uma fase judicial acusatória, é chamado de
+a) misto.
+b) adversarial.
+c) dispositivo.
+d) inquisitivo puro.
+e) acusatório puro.
+= A | Também chamado de sistema francês.
+:::
+
+:::cp me
+A ampla defesa compreende
+a) apenas a autodefesa.
+b) apenas o direito de recorrer.
+c) apenas o direito ao silêncio.
+d) apenas a defesa técnica.
+e) a defesa técnica e a autodefesa.
+= E | Art. 5º, LV, da CF.
+:::
+
+:::cp me
+Pelo princípio da presunção de inocência, o ônus de provar a culpa do acusado recai sobre
+a) o próprio acusado.
+b) a acusação.
+c) o juiz.
+d) a vítima, exclusivamente.
+e) a polícia, exclusivamente.
+= B | Art. 5º, LVII, da CF.
+:::
+
+:::cp me
+Segundo o CPP, o silêncio do acusado
+a) não importará confissão nem poderá ser interpretado em prejuízo da defesa.
+b) pode ser usado pelo juiz para formar seu convencimento.
+c) gera revelia.
+d) é crime de desobediência.
+e) importa confissão.
+= A | Art. 186, parágrafo único, do CPP.
+:::
+
+:::cp me
+São inadmissíveis, no processo, segundo a Constituição,
+a) as perícias feitas por um só perito.
+b) as provas produzidas no inquérito.
+c) as provas documentais.
+d) as provas obtidas por meios ilícitos.
+e) as provas testemunhais de policiais.
+= D | Art. 5º, LVI, da CF.
+:::
+
+:::cp me
+O Ministério Público, depois de oferecida a denúncia,
+a) pode transferi-la à vítima.
+b) pode desistir da ação penal a qualquer tempo.
+c) não pode desistir da ação penal.
+d) pode desistir se a vítima concordar.
+e) pode desistir se o réu confessar.
+= C | Art. 42 do CPP: indisponibilidade.
+:::
+
+:::cp me
+O juiz que presidiu a instrução deverá proferir a sentença. Essa regra expressa o princípio da
+a) identidade física do juiz.
+b) inércia.
+c) publicidade.
+d) oralidade, apenas.
+e) imparcialidade.
+= A | Art. 399, § 2º, do CPP.
+:::
+
+:::cp me
+A publicidade dos atos processuais, segundo a Constituição,
+a) depende de autorização do réu.
+b) não se aplica ao processo penal.
+c) é absoluta.
+d) pode ser restringida por lei quando a defesa da intimidade ou o interesse social o exigirem.
+e) só existe no Tribunal do Júri.
+= D | Art. 5º, LX, da CF.
+:::
+
+:::cp me
+O direito de recorrer da sentença a um juiz ou tribunal superior está expressamente previsto
+a) apenas no Regimento do STF.
+b) apenas no Código Penal.
+c) na Convenção Americana de Direitos Humanos.
+d) na Lei de Execução Penal.
+e) no Código Civil.
+= C | Art. 8º, 2, h, do Pacto de São José.
+:::

@@ -1,0 +1,231 @@
+---
+id: pmo-ppen-4-e4
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Competência e incidentes
+etapa: 4
+total: 5
+titulo: Medidas assecuratórias (Decreto-Lei nº 3.240/1941)
+tempo: 90
+objetivos: Distinguir sequestro, hipoteca legal e arresto no CPP ; Conhecer as hipóteses de levantamento do sequestro e a alienação antecipada de bens ; Aplicar o sequestro especial do Decreto-Lei 3.240/1941 nos crimes contra a Fazenda Pública ; Relacionar as medidas com o confisco e o uso de bens apreendidos pelas forças de segurança
+---
+# Introdução
+
+O crime raramente termina com a prisão do autor. Muitas vezes, ele gerou **dinheiro, bens ou prejuízo** que precisam ser recuperados. As **medidas assecuratórias** (arts. 125 a 144-A do CPP) são providências cautelares de natureza **real**: recaem sobre **bens**, e não sobre a pessoa, para garantir que, ao final, o Estado possa confiscar o produto do crime e a vítima possa ser indenizada.
+
+Ao lado do CPP, há um regime especial e mais rigoroso para os crimes que causam prejuízo aos cofres públicos: o **Decreto-Lei 3.240/1941**, que continua em vigor e é usado com frequência em casos de corrupção e desvio de verbas.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Sequestro**: bens adquiridos com os **proventos do crime** (origem ilícita).
+- **Hipoteca legal** e **arresto**: bens de origem **lícita**, para garantir a **reparação do dano** e as despesas.
+- **Levantamento do sequestro**: ação penal não intentada em **60 dias** (CPP).
+- **DL 3.240/1941**: crimes com prejuízo à **Fazenda Pública**; alcança **todos os bens** do indiciado; ação penal em **90 dias**.
+:::
+
+# Visão geral
+
+| Medida | Recai sobre | Finalidade | Requisito |
+|---|---|---|---|
+| **Sequestro** (arts. 125 a 133-A) | bens **imóveis e móveis** adquiridos com os **proventos** da infração, ainda que transferidos a terceiro | evitar que o autor lucre com o crime; garantir o **confisco** | **indícios veementes** da proveniência ilícita dos bens (art. 126) |
+| **Hipoteca legal** (arts. 134 e 135) | **imóveis** do acusado, mesmo de origem **lícita** | garantir a **reparação do dano** à vítima | **certeza da infração** e **indícios suficientes da autoria** |
+| **Arresto prévio de imóveis** (art. 136) | imóveis, como preparação da hipoteca | evitar a dilapidação enquanto a hipoteca é especializada | revogado se a hipoteca não for promovida em **15 dias** |
+| **Arresto de móveis** (art. 137) | bens **móveis** de origem lícita, quando o acusado não tiver imóveis suficientes | reparação do dano e despesas processuais | os mesmos da hipoteca |
+
+O sequestro pode ser decretado em **qualquer fase** do processo ou **ainda antes** de oferecida a denúncia, a requerimento do **MP**, do **ofendido** ou mediante **representação da autoridade policial** (art. 127). O texto legal também menciona a decretação de ofício, mas, com a estrutura acusatória do art. 3º-A, a doutrina majoritária recomenda que o juiz, ao menos na investigação, aja mediante provocação.
+
+:::exemplo Na prática
+Uma operação da PM com a Polícia Civil desarticula um grupo que vendia drogas em uma comunidade. Descobre-se que o líder comprou três imóveis e dois carros de luxo com o dinheiro do tráfico. O delegado pode **representar** pelo **sequestro** desses bens, demonstrando indícios veementes de que foram adquiridos com os proventos do crime. Se a vítima de um crime quiser garantir sua indenização sobre a casa que o réu herdou dos pais, o caminho é a **hipoteca legal**, porque o bem tem origem lícita.
+:::
+
+:::cp me
+O sequestro de bens previsto no CPP recai sobre bens
+a) de origem lícita do acusado, para garantir a indenização.
+b) adquiridos pelo indiciado com os proventos da infração, ainda que já transferidos a terceiro.
+c) exclusivamente móveis.
+d) de qualquer pessoa da família do indiciado.
+e) públicos, para evitar desvios.
+= B | Art. 125 do CPP.
+:::
+
+# Sequestro: defesa, levantamento e destino
+
+| Ponto | Regra |
+|---|---|
+| **Embargos** (arts. 129 e 130) | podem ser opostos pelo **acusado**, alegando que os bens não foram adquiridos com os proventos do crime, ou pelo **terceiro de boa-fé** que os adquiriu a título oneroso; o juiz só decide depois do trânsito em julgado da sentença condenatória |
+| **Levantamento** (art. 131) | I - se a ação penal **não for intentada em 60 dias** da conclusão da diligência; II - se o **terceiro** prestar **caução**; III - se for julgada **extinta a punibilidade** ou **absolvido** o réu, por sentença transitada em julgado |
+| **Após a condenação** (art. 133) | transitada em julgado a condenação, o juiz determina a **avaliação** e a **venda** dos bens em leilão público; o que não couber ao lesado ou ao terceiro de boa-fé é recolhido aos **cofres públicos** |
+
+:::cp me
+Segundo o CPP, o sequestro será levantado se a ação penal não for intentada no prazo de
+a) 90 dias.
+b) 6 meses.
+c) 1 ano.
+d) 30 dias.
+e) 60 dias, contado da data em que ficar concluída a diligência.
+= E | Art. 131, I, do CPP.
+:::
+
+# Alienação antecipada e uso dos bens apreendidos
+
+| Regra | Conteúdo |
+|---|---|
+| **Alienação antecipada** (art. 144-A) | o juiz determina a venda antecipada de bens sujeitos a **deterioração**, **depreciação** ou de **difícil manutenção**, para preservar seu valor |
+| **Leilão** | preferencialmente **eletrônico**; no primeiro leilão, o bem não pode ser vendido por menos de **75%** da avaliação; o valor fica depositado em conta judicial até o fim do processo |
+| **Uso pelos órgãos de segurança** (art. 133-A) | o juiz pode autorizar a utilização de bem sequestrado, apreendido ou sujeito a medida assecuratória pelos **órgãos de segurança pública**, do sistema prisional, do sistema socioeducativo, da **Força Nacional** e do **Instituto Geral de Perícias**, para desempenho de suas atividades, havendo **interesse público** |
+| **Prioridade** | o órgão de segurança que participou das ações de investigação ou repressão da infração terá **prioridade** na utilização do bem |
+
+:::pegadinha Viatura apreendida não é da PM automaticamente
+O uso de um carro apreendido pela corporação depende de **autorização judicial** e de interesse público (art. 133-A). Com o trânsito em julgado da condenação, o juiz pode determinar a **transferência definitiva** do bem ao órgão que o utilizava. Até lá, a PM é apenas **usuária** do bem, responsável por sua conservação.
+:::
+
+O **confisco alargado** (art. 91-A do CP), criado pelo Pacote Anticrime, permite decretar a perda, como produto ou proveito do crime, dos bens correspondentes à **diferença** entre o patrimônio do condenado e aquele **compatível com seu rendimento lícito**, nas infrações com pena máxima **superior a 6 anos**. O pedido deve ser feito pelo MP na **denúncia**.
+
+# O sequestro do Decreto-Lei 3.240/1941
+
+| Ponto | Regra do DL 3.240/1941 |
+|---|---|
+| **Cabimento** (art. 1º) | crimes de que resulta **prejuízo para a Fazenda Pública**, e outros crimes que gerem locupletamento ilícito previstos no decreto |
+| **Decretação** (art. 2º) | pelo juiz, **sem audiência da parte**, a requerimento do **Ministério Público**, fundado em representação da autoridade que conduz o processo administrativo ou o inquérito |
+| **Requisito** (art. 3º) | **indícios veementes da responsabilidade**, com indicação dos bens a sequestrar |
+| **Alcance** (art. 4º) | pode recair sobre **todos os bens do indiciado**, sem necessidade de provar a origem ilícita de cada um, e sobre bens em poder de **terceiros** que os tenham adquirido **dolosamente ou com culpa grave** |
+| **Prazo** (art. 2º) | a ação penal deve ser iniciada em **90 dias** contados da decretação |
+| **Cessação** (art. 6º) | se a ação penal não for iniciada no prazo, ou se, por sentença transitada em julgado, for extinta a ação ou absolvido o réu |
+
+:::juris Vigência do decreto
+O STJ entende que o DL 3.240/1941 **não foi revogado** pelo CPP: por ser **norma especial**, prevalece sobre o regime geral dos arts. 125 e seguintes nos crimes que causam prejuízo à Fazenda Pública. Por isso, nesses crimes, o sequestro pode atingir bens de origem **lícita** do indiciado, o que o CPP não permite no sequestro comum.
+:::
+
+| Comparação | CPP | DL 3.240/1941 |
+|---|---|---|
+| **Crimes** | qualquer crime | crimes com prejuízo à **Fazenda Pública** |
+| **Bens** | só os adquiridos com os **proventos** do crime | **todos os bens** do indiciado |
+| **Prazo para a ação penal** | **60 dias** | **90 dias** |
+
+:::cp me
+Um servidor é investigado por desviar verbas da Secretaria de Saúde. O MP pede o sequestro de um imóvel que ele herdou antes dos fatos. Com base no Decreto-Lei 3.240/1941, o pedido
+a) é inviável, pois o decreto foi revogado pelo CPP.
+b) deve ser negado, pois o bem tem origem lícita.
+c) pode ser deferido, pois o sequestro especial pode recair sobre todos os bens do indiciado.
+d) só pode ser deferido após o trânsito em julgado.
+e) depende de concordância do investigado.
+= C | Art. 4º do DL 3.240/1941 e jurisprudência do STJ.
+:::
+
+# Resumo em pontos-chave
+
+- Sequestro (CPP): bens adquiridos com os proventos do crime; indícios veementes; qualquer fase, até antes da denúncia; requerimento do MP, do ofendido ou representação do delegado.
+- Hipoteca legal e arresto: bens lícitos, para a reparação do dano; certeza da infração e indícios suficientes de autoria; arresto prévio revogado se a hipoteca não for promovida em 15 dias.
+- Levantamento do sequestro: ação não intentada em 60 dias; caução do terceiro; extinção da punibilidade ou absolvição.
+- Alienação antecipada (art. 144-A): deterioração ou depreciação; leilão eletrônico; mínimo de 75% no primeiro.
+- Uso por órgãos de segurança (art. 133-A): autorização judicial, interesse público, prioridade para quem participou da apreensão.
+- Confisco alargado (art. 91-A do CP): pena máxima acima de 6 anos; diferença entre patrimônio e renda lícita.
+- DL 3.240/1941: Fazenda Pública; sem audiência da parte; todos os bens e de terceiros com dolo ou culpa grave; ação em 90 dias; em vigor (STJ).
+
+# Bateria de questões
+
+:::cp me
+Para a decretação do sequestro previsto no CPP, basta a existência de
+a) indícios veementes da proveniência ilícita dos bens.
+b) sentença condenatória recorrível.
+c) confissão do investigado.
+d) requerimento da vítima, sem indícios.
+e) prova plena da autoria.
+= A | Art. 126 do CPP.
+:::
+
+:::cp me
+O sequestro de bens no CPP pode ser decretado
+a) somente na fase de execução.
+b) apenas em crimes hediondos.
+c) somente após o recebimento da denúncia.
+d) em qualquer fase do processo ou ainda antes de oferecida a denúncia.
+e) apenas após a sentença.
+= D | Art. 127 do CPP.
+:::
+
+:::cp me
+A hipoteca legal sobre os imóveis do acusado exige
+a) certeza da infração e indícios suficientes da autoria.
+b) trânsito em julgado da condenação.
+c) prisão preventiva do acusado.
+d) prova de que os imóveis foram comprados com dinheiro do crime.
+e) indícios veementes da proveniência ilícita dos bens.
+= A | Art. 134 do CPP.
+:::
+
+:::cp me
+O arresto prévio do imóvel, decretado para preparar a hipoteca legal, será revogado se, no prazo de 15 dias, não for
+a) ouvido o acusado.
+b) realizado o leilão.
+c) oferecida a denúncia.
+d) promovido o processo de inscrição da hipoteca legal.
+e) proferida a sentença.
+= D | Art. 136 do CPP.
+:::
+
+:::cp me
+É causa de levantamento do sequestro, segundo o CPP,
+a) o oferecimento da denúncia.
+b) a decretação da prisão preventiva.
+c) o pedido do acusado, sem garantia.
+d) a mudança de domicílio do acusado.
+e) a prestação de caução pelo terceiro a quem os bens foram transferidos.
+= E | Art. 131, II, do CPP.
+:::
+
+:::cp me
+A alienação antecipada de bens objeto de medidas assecuratórias destina-se a
+a) punir antecipadamente o acusado.
+b) preservar o valor de bens sujeitos a deterioração ou depreciação, ou de difícil manutenção.
+c) custear a defesa do acusado.
+d) indenizar o Estado pelos gastos do inquérito.
+e) remunerar os policiais da operação.
+= B | Art. 144-A do CPP.
+:::
+
+:::cp me
+A utilização, por órgão de segurança pública, de bem sequestrado ou apreendido
+a) só é admitida para bens imóveis.
+b) é vedada até o trânsito em julgado.
+c) pode ser autorizada pelo juiz, constatado o interesse público.
+d) depende apenas de ato do comandante da unidade.
+e) é automática quando a PM fez a apreensão.
+= C | Art. 133-A do CPP.
+:::
+
+:::cp me
+O Decreto-Lei 3.240/1941 trata do sequestro de bens de pessoas indiciadas por crimes
+a) de que resulta prejuízo para a Fazenda Pública.
+b) contra a honra.
+c) de menor potencial ofensivo.
+d) militares.
+e) contra a vida.
+= A | Art. 1º do DL 3.240/1941.
+:::
+
+:::cp me
+Pelo Decreto-Lei 3.240/1941, o sequestro pode alcançar bens em poder de terceiros
+a) em qualquer hipótese.
+b) desde que estes os tenham adquirido dolosamente ou com culpa grave.
+c) somente se forem parentes do indiciado.
+d) apenas se houver confissão.
+e) somente após a condenação.
+= B | Art. 4º do DL 3.240/1941.
+:::
+
+:::cp me
+O confisco alargado previsto no art. 91-A do CP é aplicável às infrações com pena máxima
+a) superior a 8 anos.
+b) superior a 12 anos.
+c) superior a 2 anos.
+d) superior a 6 anos.
+e) superior a 4 anos.
+= D | Art. 91-A do CP.
+:::

@@ -1,0 +1,237 @@
+---
+id: pmo-ppen-7-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Prisão e medidas cautelares
+etapa: 3
+total: 5
+titulo: Prisão preventiva e prisão temporária
+tempo: 90
+objetivos: Dominar os pressupostos, fundamentos e hipóteses de cabimento da prisão preventiva ; Conhecer as vedações, a fundamentação e a revisão periódica da preventiva ; Aplicar a Lei 7.960/1989 sobre prisão temporária ; Comparar preventiva e temporária com base na jurisprudência do STF
+---
+# Introdução
+
+A **prisão preventiva** é a principal prisão cautelar do sistema: pode ser decretada na investigação ou no processo, não tem prazo fixo e exige demonstração concreta do risco que a liberdade do investigado representa. A **prisão temporária** é mais restrita: existe só na **investigação**, tem **prazo certo** e se limita a um rol de crimes graves.
+
+As duas aparecem em quase toda prova de processo penal e no dia a dia da polícia, que cumpre os mandados e, muitas vezes, fornece os elementos que justificam a prisão.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Preventiva: **prova do crime** + **indício suficiente de autoria** + **perigo da liberdade** + um fundamento do art. 312.
+- Cabimento (art. 313): crime doloso com pena máxima **superior a 4 anos**, **reincidente** em crime doloso, **violência doméstica**, dúvida sobre **identidade**.
+- Temporária: **5 + 5 dias**; nos hediondos e equiparados, **30 + 30 dias**.
+- Nenhuma das duas pode ser decretada **de ofício**.
+:::
+
+# Prisão preventiva: pressupostos e fundamentos
+
+| Ponto | Regra |
+|---|---|
+| **Momento** (art. 311) | em **qualquer fase** da investigação policial ou do processo |
+| **Iniciativa** | requerimento do **MP**, do **querelante** ou do **assistente**, ou **representação da autoridade policial**; nunca de ofício |
+| **Pressupostos** (art. 312) | **prova da existência do crime** e **indício suficiente de autoria** (*fumus comissi delicti*), e **perigo gerado pelo estado de liberdade** do imputado (*periculum libertatis*) |
+| **Fundamentos** (art. 312) | garantia da **ordem pública**, da **ordem econômica**, por **conveniência da instrução criminal** ou para assegurar a **aplicação da lei penal** |
+| **Descumprimento de cautelar** (art. 312, § 1º) | também pode ser decretada em caso de descumprimento de obrigações impostas por outras medidas cautelares |
+| **Contemporaneidade** (art. 312, § 2º) | a decisão deve ser motivada em **fatos novos ou contemporâneos** que justifiquem a medida |
+
+:::exemplo Na prática
+A PM prende um homem acusado de ameaçar e agredir a ex-companheira, que tem medida protetiva contra ele. Ao ser solto, ele volta a rondar a casa dela e envia mensagens de ameaça. O descumprimento da medida protetiva e as novas ameaças são **fatos contemporâneos** que demonstram o perigo da liberdade. O MP ou a autoridade policial pode pedir a **preventiva** com base na garantia da ordem pública e na hipótese do art. 313, III.
+:::
+
+# Hipóteses de cabimento e vedações
+
+| Cabimento (art. 313) | Hipótese |
+|---|---|
+| **I** | crimes **dolosos** punidos com pena privativa de liberdade **máxima superior a 4 anos** |
+| **II** | condenado por outro crime **doloso**, em sentença transitada em julgado, ressalvado o período depurador da reincidência (art. 64, I, do CP) |
+| **III** | crime que envolva **violência doméstica e familiar** contra a mulher, criança, adolescente, idoso, enfermo ou pessoa com deficiência, para garantir a execução das **medidas protetivas de urgência** |
+| **§ 1º** | **dúvida sobre a identidade civil** da pessoa ou falta de elementos para esclarecê-la; a pessoa é solta assim que identificada, salvo outra hipótese |
+| **V** (Lei 15.358/2026) | crimes praticados por **integrante de facção, milícia ou grupo paramilitar** no contexto da atuação dessas organizações; ainda exige os fundamentos do art. 312 |
+
+| Vedação ou limite | Regra |
+|---|---|
+| **Antecipação de pena** (art. 313, § 2º) | não se admite preventiva com finalidade de **antecipação de cumprimento de pena** ou como decorrência imediata de investigação ou do oferecimento da denúncia |
+| **Excludentes** (art. 314) | a preventiva **não** será decretada se o juiz verificar que o agente praticou o fato em **estado de necessidade, legítima defesa, estrito cumprimento do dever legal ou exercício regular de direito** |
+| **Fundamentação** (art. 315) | a decisão deve ser **motivada e fundamentada**; não se considera fundamentada a decisão que apenas reproduz o texto da lei, usa conceitos jurídicos indeterminados sem explicar sua incidência ou invoca motivos que serviriam para qualquer outra decisão |
+| **Revisão** (art. 316, parágrafo único) | o órgão que decretou a preventiva deve **revisar** a necessidade de sua manutenção a cada **90 dias**; para o STF, a falta de revisão **não gera revogação automática**, mas o juiz deve ser instado a reavaliar |
+
+:::pegadinha Gravidade abstrata não basta
+A **gravidade abstrata** do crime ("o tráfico é crime grave", "o roubo assusta a população") **não** justifica a preventiva, segundo o STF e o STJ. É preciso apontar elementos **concretos**: o modo de execução violento, a reiteração criminosa, a participação em organização, ameaças a testemunhas, risco de fuga demonstrado.
+:::
+
+:::cp me
+Segundo o CPP, será admitida a prisão preventiva nos crimes dolosos punidos com pena privativa de liberdade máxima
+a) igual a 4 anos.
+b) igual ou superior a 2 anos.
+c) superior a 4 anos.
+d) superior a 8 anos.
+e) de qualquer duração.
+= C | Art. 313, I, do CPP.
+:::
+
+:::cp me
+A prisão preventiva não será decretada se o juiz verificar, pelas provas constantes dos autos, que o agente praticou o fato
+a) em concurso de pessoas.
+b) com emprego de arma.
+c) em situação de reincidência.
+d) em legítima defesa.
+e) durante a noite.
+= D | Art. 314 do CPP.
+:::
+
+# Prisão temporária (Lei 7.960/1989)
+
+| Cabimento (art. 1º) | Hipótese |
+|---|---|
+| **I** | quando **imprescindível** para as investigações do inquérito policial |
+| **II** | quando o indiciado **não tiver residência fixa** ou não fornecer elementos necessários ao esclarecimento de sua **identidade** |
+| **III** | quando houver **fundadas razões** de autoria ou participação nos crimes do rol: homicídio doloso, sequestro ou cárcere privado, roubo, extorsão, extorsão mediante sequestro, estupro, epidemia e envenenamento com resultado morte, associação criminosa, genocídio, tráfico de drogas, crimes contra o sistema financeiro e terrorismo |
+
+:::juris Requisitos cumulativos da temporária (STF, ADIs 3.360 e 4.109)
+Em 2022, o STF fixou que a temporária só pode ser decretada quando, **cumulativamente**: for **imprescindível** para as investigações, com base em elementos concretos (inciso I); houver **fundadas razões** de autoria ou participação em crime do rol (inciso III); estiver justificada em **fatos novos ou contemporâneos**; for **adequada** à gravidade do crime e às condições do investigado; e não for suficiente outra **medida cautelar** diversa. O inciso II, sozinho, **não** autoriza a prisão.
+:::
+
+| Regra | Conteúdo |
+|---|---|
+| **Fase** | **somente na investigação**; não existe temporária durante o processo |
+| **Iniciativa** (art. 2º) | decretada pelo juiz, em face da **representação da autoridade policial** ou de **requerimento do MP**; na representação do delegado, o juiz ouve o MP antes; o juiz decide em **24 horas** |
+| **Prazo** | **5 dias**, prorrogável por igual período em caso de **extrema e comprovada necessidade** |
+| **Hediondos e equiparados** | **30 dias**, prorrogável por igual período (art. 2º, § 4º, da Lei 8.072/1990) |
+| **Mandado** | expedido em duas vias, uma entregue ao preso, servindo como **nota de culpa** |
+| **Fim do prazo** (art. 2º, § 7º) | o preso deve ser **posto imediatamente em liberdade**, independentemente de nova ordem, salvo se já tiver sido prorrogada a temporária ou decretada a preventiva |
+| **Separação** (art. 3º) | os presos temporários ficam separados dos demais detentos |
+
+:::cp me
+O prazo da prisão temporária nos crimes hediondos, prática de tortura, tráfico de drogas e terrorismo é de
+a) 5 dias, prorrogável por igual período.
+b) 30 dias, prorrogável por igual período em caso de extrema e comprovada necessidade.
+c) 10 dias, improrrogável.
+d) 60 dias, improrrogável.
+e) 15 dias, prorrogável uma vez.
+= B | Art. 2º, § 4º, da Lei 8.072/1990.
+:::
+
+# Comparação
+
+| | Preventiva | Temporária |
+|---|---|---|
+| **Fase** | investigação ou processo | só investigação |
+| **Prazo** | indeterminado, com revisão a cada 90 dias | 5 + 5 dias; hediondos 30 + 30 |
+| **Crimes** | os do art. 313 | rol do art. 1º, III, da Lei 7.960/1989 |
+| **Quem pede** | MP, querelante, assistente, autoridade policial | MP ou autoridade policial |
+| **Fim** | revogação por decisão judicial | soltura automática ao fim do prazo |
+
+# Resumo em pontos-chave
+
+- Preventiva: qualquer fase; sem decretação de ofício; prova do crime, indício de autoria e perigo da liberdade; ordem pública, ordem econômica, instrução, aplicação da lei penal; fatos contemporâneos.
+- Cabimento: doloso com máxima acima de 4 anos; reincidente doloso; violência doméstica para garantir protetivas; dúvida de identidade; integrante de facção ou milícia no contexto da atuação (Lei 15.358/2026).
+- Vedações: antecipação de pena; excludentes de ilicitude. Fundamentação concreta (art. 315); gravidade abstrata não basta. Revisão a cada 90 dias, sem revogação automática.
+- Temporária: só no inquérito; delegado ou MP pedem; juiz decide em 24h; 5 + 5 dias; hediondos 30 + 30; soltura imediata ao fim do prazo; requisitos cumulativos fixados pelo STF.
+
+# Bateria de questões
+
+:::cp me
+A prisão preventiva poderá ser decretada
+a) em qualquer fase da investigação policial ou do processo penal.
+b) apenas após a sentença condenatória.
+c) somente na fase do inquérito.
+d) apenas em crimes hediondos.
+e) somente durante o processo.
+= A | Art. 311 do CPP.
+:::
+
+:::cp me
+São pressupostos da prisão preventiva, entre outros,
+a) a reincidência e os maus antecedentes.
+b) o clamor público.
+c) a condenação em primeira instância.
+d) a confissão do investigado.
+e) a prova da existência do crime e o indício suficiente de autoria.
+= E | Art. 312 do CPP.
+:::
+
+:::cp me
+Segundo o CPP, a decisão que decretar a prisão preventiva deve ser motivada em
+a) fatos antigos, ainda que superados.
+b) receio de perigo e existência concreta de fatos novos ou contemporâneos que justifiquem a medida.
+c) gravidade abstrata do crime.
+d) clamor social.
+e) opinião da vítima.
+= B | Art. 312, § 2º, do CPP.
+:::
+
+:::cp me
+Não será admitida a decretação da prisão preventiva
+a) para assegurar a aplicação da lei penal.
+b) em crimes dolosos com pena máxima superior a 4 anos.
+c) com a finalidade de antecipação de cumprimento de pena.
+d) para garantir medida protetiva de urgência.
+e) por descumprimento de cautelar.
+= C | Art. 313, § 2º, do CPP.
+:::
+
+:::cp me
+Decretada a prisão preventiva, o órgão emissor deverá revisar a necessidade de sua manutenção a cada
+a) 120 dias.
+b) 180 dias.
+c) 30 dias.
+d) 90 dias.
+e) 60 dias.
+= D | Art. 316, parágrafo único, do CPP.
+:::
+
+:::cp me
+A prisão temporária
+a) só pode ser decretada durante a investigação.
+b) pode ser decretada de ofício pelo juiz.
+c) não tem prazo determinado.
+d) pode ser requerida pela vítima.
+e) pode ser decretada durante o processo.
+= A | Lei 7.960/1989.
+:::
+
+:::cp me
+Na representação da autoridade policial pela prisão temporária, o juiz, antes de decidir,
+a) ouvirá a vítima.
+b) designará audiência.
+c) consultará o tribunal.
+d) ouvirá o investigado.
+e) ouvirá o Ministério Público.
+= E | Art. 2º, § 1º, da Lei 7.960/1989.
+:::
+
+:::cp me
+Fora dos crimes hediondos e equiparados, o prazo da prisão temporária é de
+a) 5 dias, prorrogável por igual período em caso de extrema e comprovada necessidade.
+b) 10 dias, improrrogável.
+c) 30 dias, prorrogável.
+d) 15 dias, improrrogável.
+e) 48 horas.
+= B | Art. 2º da Lei 7.960/1989.
+:::
+
+:::cp me
+Decorrido o prazo da prisão temporária, o preso
+a) permanece preso até a denúncia.
+b) é transferido para a preventiva automaticamente.
+c) deve ser ouvido pelo MP antes da soltura.
+d) deve aguardar o alvará de soltura.
+e) deverá ser posto imediatamente em liberdade, salvo se já tiver sido prorrogada a temporária ou decretada a preventiva.
+= E | Art. 2º, § 7º, da Lei 7.960/1989.
+:::
+
+:::cp me
+Segundo o STF, o fato de o indiciado não ter residência fixa
+a) não autoriza, isoladamente, a decretação da prisão temporária.
+b) obriga a prisão preventiva.
+c) é irrelevante para qualquer cautelar.
+d) gera a prisão em flagrante.
+e) basta, isoladamente, para a decretação da temporária.
+= A | ADIs 3.360 e 4.109.
+:::

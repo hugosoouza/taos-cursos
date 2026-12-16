@@ -1,0 +1,238 @@
+---
+id: pmo-pen-10-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Legislação penal especial I
+etapa: 2
+total: 5
+titulo: Drogas e Estatuto do Desarmamento
+tempo: 90
+objetivos: Distinguir porte para consumo pessoal e tráfico, inclusive após a decisão do STF sobre a maconha ; Conhecer o tráfico privilegiado, a associação para o tráfico e as majorantes do art. 40 ; Diferenciar posse e porte de arma de uso permitido, restrito e proibido ; Aplicar a jurisprudência sobre arma desmuniciada, numeração raspada e munição
+---
+# Introdução
+
+A Lei de Drogas (Lei 11.343/2006) e o Estatuto do Desarmamento (Lei 10.826/2003) estão entre as leis mais aplicadas pela Polícia Militar. A maioria das prisões em flagrante no Rio de Janeiro envolve tráfico de drogas ou porte ilegal de arma, muitas vezes juntos. Por isso, essas leis são presença certa em provas de oficial.
+
+Mais do que decorar penas, você precisa saber **classificar** a conduta no momento da ocorrência: usuário ou traficante, posse ou porte, arma de uso permitido ou restrito. Essa classificação define se haverá prisão em flagrante, termo circunstanciado ou apenas notificação.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Usuário** (art. 28): **não há prisão**; penas de advertência, prestação de serviços e medida educativa.
+- **Tráfico** (art. 33): reclusão de **5 a 15 anos**; **privilegiado** (§ 4º) com redução de **1/6 a 2/3**, que **não é hediondo**.
+- **Associação para o tráfico** (art. 35): **2 ou mais** pessoas, com **estabilidade**.
+- **Posse** (dentro de casa ou do trabalho) ≠ **porte** (fora). **Numeração raspada** leva ao art. 16, mesmo em arma de uso permitido.
+:::
+
+# Lei de Drogas: usuário e traficante
+
+| Conduta | Dispositivo | Consequência |
+|---|---|---|
+| **Porte para consumo pessoal** | art. 28 | **advertência**, **prestação de serviços** à comunidade ou **medida educativa**; **não cabe prisão** |
+| **Tráfico** | art. 33, caput (18 verbos: importar, exportar, preparar, produzir, adquirir, vender, expor à venda, oferecer, ter em depósito, transportar, trazer consigo, guardar, entregar a consumo, fornecer, ainda que gratuitamente etc.) | reclusão de **5 a 15 anos** e 500 a 1.500 dias-multa |
+| **Uso compartilhado** | art. 33, § 3º: oferecer droga, **eventualmente** e **sem lucro**, a pessoa de seu relacionamento, para **juntos** consumirem | detenção de 6 meses a 1 ano |
+| **Tráfico privilegiado** | art. 33, § 4º: agente **primário**, de **bons antecedentes**, que **não se dedica a atividades criminosas** nem **integra organização criminosa** | redução de **1/6 a 2/3**; **não é hediondo** |
+| **Associação para o tráfico** | art. 35: associarem-se **2 ou mais** pessoas para praticar, reiteradamente ou não, o tráfico | reclusão de 3 a 10 anos; exige **estabilidade** e **permanência** |
+| **Financiar ou custear** o tráfico | art. 36 | reclusão de 8 a 20 anos |
+| **Informante** | art. 37: colaborar como informante com grupo ou associação destinados ao tráfico | reclusão de 2 a 6 anos |
+
+Para distinguir usuário de traficante, o juiz considera a **natureza e a quantidade** da droga, o **local** e as **condições** da ação, as **circunstâncias sociais e pessoais**, a **conduta** e os **antecedentes** do agente (art. 28, § 2º).
+
+:::juris STF e o porte de maconha (RE 635.659)
+Em 2024, o STF decidiu que o porte de **maconha** para consumo pessoal **não é crime**, mas **ilícito administrativo**, sem efeitos penais. Fixou uma **presunção relativa** de usuário para quem estiver com até **40 gramas** de maconha ou **seis plantas-fêmeas**. A presunção pode ser afastada por outros elementos, como balança de precisão, anotações de venda ou droga fracionada. Nesses casos, a autoridade policial **apreende** a droga e **notifica** o usuário, sem prisão em flagrante. Para as **demais drogas**, o art. 28 continua a ser crime.
+:::
+
+:::exemplo Na prática
+A guarnição aborda um jovem com 15 gramas de maconha em um único invólucro, sem dinheiro trocado nem anotações. Pela decisão do STF, presume-se que ele é **usuário**: a droga é apreendida e ele é notificado, sem prisão. Se, ao contrário, ele estivesse com 30 gramas divididas em 30 sacolés, dinheiro em notas miúdas e um rádio transmissor, a presunção cairia, e os elementos indicariam **tráfico**, com prisão em flagrante.
+:::
+
+:::cp me
+Para determinar se a droga se destinava a consumo pessoal, o juiz deve considerar, segundo a Lei 11.343/2006,
+a) a natureza e a quantidade da droga, o local e as condições da ação, as circunstâncias sociais e pessoais, a conduta e os antecedentes do agente.
+b) apenas a confissão do agente.
+c) apenas o laudo toxicológico.
+d) a renda do agente, exclusivamente.
+e) apenas a quantidade da droga.
+= A | Art. 28, § 2º, da Lei 11.343/2006.
+:::
+
+## Majorantes e regras especiais
+
+| Ponto | Regra |
+|---|---|
+| **Aumento de 1/6 a 2/3** (art. 40) | **transnacionalidade**; **tráfico interestadual**; agente que se prevalece de **função pública**; crime **nas imediações** de escolas, hospitais, **unidades militares ou policiais**, transporte público; **violência**, grave ameaça ou **arma de fogo**; envolver **criança ou adolescente**; **financiar** ou custear a prática |
+| **Súmula 587 do STJ** | para o tráfico **interestadual**, é **desnecessária** a efetiva transposição da fronteira entre Estados, bastando a prova de que a droga se destinava a outro Estado |
+| **Dosimetria** (art. 42) | a **natureza** e a **quantidade** da droga **preponderam** sobre as circunstâncias do art. 59 do CP |
+| **Colaboração** (art. 41) | redução de 1/3 a 2/3 para quem colabora na identificação dos coautores e na recuperação do produto |
+| **Súmula 630 do STJ** | a atenuante da **confissão** no tráfico exige que o acusado **reconheça a traficância**; não basta admitir a posse para uso próprio |
+
+:::pegadinha Vedações que o STF derrubou
+O art. 44 da lei proíbe a **liberdade provisória** e a **conversão em penas restritivas de direitos** no tráfico. O STF declarou as duas vedações **inconstitucionais**. Continuam valendo as vedações de **fiança**, **graça**, **anistia** e **indulto**, por força da Constituição e da Lei dos Crimes Hediondos.
+:::
+
+:::cp me
+Agente primário, de bons antecedentes, que não se dedica a atividades criminosas nem integra organização criminosa, é condenado por tráfico. Ele
+a) tem direito à redução, mas o crime continua hediondo.
+b) não tem direito a qualquer redução.
+c) deve ser tratado como usuário.
+d) tem a pena aumentada.
+e) tem direito à redução de 1/6 a 2/3, e o crime não é hediondo.
+= E | Art. 33, § 4º, da Lei 11.343/2006 e art. 112, § 5º, da LEP.
+:::
+
+
+:::atencao
+A **Lei Antifacção** (Lei 15.358/2026) incluiu o art. 40-A na Lei de Drogas, com penas dos arts. 33 a 37 aplicadas **em dobro**, e o art. 21-A no Estatuto do Desarmamento, com aumento de **2/3** nos arts. 12, 14 e 16, em contextos ligados à atuação de facções criminosas. Confira o texto atualizado antes da prova.
+:::
+
+# Estatuto do Desarmamento
+
+| Crime | Conduta | Pena |
+|---|---|---|
+| **Posse irregular** de arma de **uso permitido** (art. 12) | possuir ou manter sob guarda, **no interior de sua residência** ou no **local de trabalho**, sendo o titular ou responsável | **detenção de 1 a 3 anos** |
+| **Omissão de cautela** (art. 13) | deixar de observar as cautelas para impedir que **menor de 18** ou pessoa com deficiência mental se apodere de arma | detenção de 1 a 2 anos |
+| **Porte ilegal** de arma de **uso permitido** (art. 14) | portar, deter, adquirir, transportar, ceder arma, acessório ou munição de uso permitido, **sem autorização** | reclusão de **2 a 4 anos** |
+| **Disparo de arma de fogo** (art. 15) | disparar arma ou acionar munição em **lugar habitado** ou em **via pública**, desde que a conduta não tenha como finalidade outro crime | reclusão de 2 a 4 anos |
+| **Posse ou porte de arma de uso restrito** (art. 16) | | reclusão de **3 a 6 anos** |
+| **Arma com numeração raspada** (art. 16, § 1º, IV) | portar, possuir ou transportar arma com numeração, marca ou sinal de identificação **raspado, suprimido ou adulterado** | 3 a 6 anos, **mesmo** que a arma seja de uso permitido |
+| **Arma de uso proibido** (art. 16, § 2º) | | reclusão de **4 a 12 anos**; **hediondo** |
+| **Comércio ilegal** (art. 17) | | reclusão de 6 a 12 anos; hediondo |
+| **Tráfico internacional** (art. 18) | | reclusão de 8 a 16 anos; hediondo |
+
+:::atencao
+As penas dos arts. 14 a 18 são **aumentadas de metade** se o crime é praticado por integrante dos órgãos e empresas que a lei autoriza a portar arma, como **policiais**, guardas municipais e vigilantes (art. 20). O STF declarou **inconstitucionais** as regras que tornavam inafiançáveis os crimes dos arts. 14 e 15 e que proibiam a liberdade provisória nos arts. 16 a 18 (ADI 3.112).
+:::
+
+:::juris Jurisprudência sobre armas
+- Os crimes do Estatuto são de **perigo abstrato**: o porte de arma **desmuniciada** é crime, e também o porte de **munição** isolada.
+- O STJ admite a **insignificância** para **pequena quantidade de munição**, desacompanhada de arma, quando o contexto demonstrar a ausência de perigo.
+- Se a arma é **inapta** para disparar, comprovada por perícia, o crime é **impossível** quanto ao porte da arma.
+- **Súmula 513 do STJ**: a **abolitio criminis temporária** prevista no Estatuto alcança a posse de arma de uso permitido com numeração raspada praticada **até 23/10/2005**.
+:::
+
+:::cp me
+Um homem guarda, dentro de casa, um revólver de uso permitido sem registro, com a numeração intacta. Ele comete
+a) fato atípico.
+b) omissão de cautela.
+c) porte ilegal de arma de fogo de uso permitido.
+d) posse irregular de arma de fogo de uso permitido.
+e) posse de arma de uso restrito.
+= D | Art. 12 da Lei 10.826/2003: dentro da residência.
+:::
+
+# Resumo em pontos-chave
+
+- Art. 28: usuário, sem prisão. Maconha até 40 g ou 6 plantas-fêmeas: presunção relativa de usuário e ilícito administrativo (RE 635.659); demais drogas continuam crime.
+- Art. 33: tráfico (5 a 15); uso compartilhado (§ 3º); privilegiado (§ 4º, 1/6 a 2/3, não hediondo).
+- Art. 35: associação para o tráfico (2+, estável). Art. 36: financiamento. Art. 37: informante.
+- Art. 40: majorantes de 1/6 a 2/3 (transnacional, interestadual, função pública, imediações de escolas e unidades policiais, arma, criança, financiamento). Súmulas 587 e 630. Art. 42: natureza e quantidade preponderam.
+- Vedação de liberdade provisória e de penas restritivas no tráfico: inconstitucionais.
+- Estatuto: posse irregular (art. 12, detenção 1 a 3); omissão de cautela; porte ilegal (art. 14, 2 a 4); disparo (art. 15); uso restrito e numeração raspada (art. 16, 3 a 6); uso proibido (4 a 12, hediondo); comércio ilegal e tráfico internacional (hediondos). Aumento de metade para policiais e vigilantes.
+- Perigo abstrato: arma desmuniciada e munição isolada são crime; insignificância para pouca munição sem arma; arma inapta, crime impossível.
+
+# Bateria de questões
+
+:::cp me
+Quem adquire, guarda ou traz consigo droga para consumo pessoal está sujeito a
+a) pena de detenção de 6 meses a 2 anos.
+b) advertência, prestação de serviços à comunidade ou medida educativa.
+c) prisão em flagrante e fiança.
+d) reclusão de 5 a 15 anos.
+e) multa, apenas.
+= B | Art. 28 da Lei 11.343/2006.
+:::
+
+:::cp me
+Segundo o STF, no RE 635.659, presume-se usuário, de forma relativa, quem estiver com até
+a) uma planta de maconha, apenas.
+b) 10 gramas de qualquer droga.
+c) 40 gramas de maconha ou seis plantas-fêmeas.
+d) 100 gramas de maconha.
+e) 25 gramas de cocaína.
+= C | Presunção relativa, que pode ser afastada por outros elementos.
+:::
+
+:::cp me
+Oferecer droga, eventualmente e sem objetivo de lucro, a pessoa de seu relacionamento, para juntos a consumirem, configura
+a) porte para uso, sem pena.
+b) associação para o tráfico.
+c) fato atípico.
+d) tráfico, com pena de 5 a 15 anos.
+e) o crime do art. 33, § 3º, com pena de detenção de 6 meses a 1 ano.
+= E | Art. 33, § 3º, da Lei 11.343/2006.
+:::
+
+:::cp me
+A associação para o tráfico exige
+a) duas ou mais pessoas, com estabilidade e permanência.
+b) prática efetiva de vários crimes de tráfico.
+c) estrutura de organização criminosa.
+d) participação de menor.
+e) três ou mais pessoas.
+= A | Art. 35 da Lei 11.343/2006.
+:::
+
+:::cp me
+Segundo o STJ, para a incidência da majorante do tráfico interestadual,
+a) é necessária a participação de estrangeiro.
+b) é necessária a efetiva transposição da fronteira.
+c) é desnecessária a efetiva transposição da fronteira, bastando a prova da destinação a outro Estado.
+d) é preciso que o agente resida em outro Estado.
+e) a droga deve ser apreendida em dois Estados.
+= C | Súmula 587 do STJ.
+:::
+
+:::cp me
+O tráfico praticado nas imediações de unidade policial
+a) é crime militar.
+b) é tráfico privilegiado.
+c) não tem aumento.
+d) tem a pena aumentada de 1/6 a 2/3.
+e) tem a pena dobrada.
+= D | Art. 40, III, da Lei 11.343/2006.
+:::
+
+:::cp me
+Portar, em via pública, pistola de uso permitido, sem autorização, caracteriza
+a) posse irregular.
+b) porte ilegal de arma de fogo de uso permitido.
+c) disparo de arma de fogo.
+d) contravenção.
+e) porte de arma de uso restrito.
+= B | Art. 14 da Lei 10.826/2003.
+:::
+
+:::cp me
+Portar revólver de uso permitido com a numeração raspada configura
+a) fato atípico, se a arma for permitida.
+b) posse irregular.
+c) porte ilegal de arma de uso permitido (art. 14).
+d) o crime do art. 16, § 1º, IV, com pena de reclusão de 3 a 6 anos.
+e) receptação.
+= D | Art. 16, § 1º, IV, da Lei 10.826/2003.
+:::
+
+:::cp me
+Segundo a jurisprudência dos tribunais superiores, o porte de arma de fogo desmuniciada
+a) é crime, por se tratar de delito de perigo abstrato.
+b) é contravenção.
+c) é crime impossível.
+d) só é crime se houver munição no local.
+e) é atípico.
+= A | Crime de perigo abstrato.
+:::
+
+:::cp me
+Os crimes de porte ilegal, disparo, comércio e tráfico de armas têm a pena aumentada de metade quando praticados por
+a) reincidentes.
+b) integrantes dos órgãos e empresas autorizados a portar arma, como policiais.
+c) menores de 21 anos.
+d) estrangeiros.
+e) pessoas sem antecedentes.
+= B | Art. 20 da Lei 10.826/2003.
+:::

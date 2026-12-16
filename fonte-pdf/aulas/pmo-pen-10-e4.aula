@@ -1,0 +1,230 @@
+---
+id: pmo-pen-10-e4
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Legislação penal especial I
+etapa: 4
+total: 5
+titulo: Lavagem de dinheiro
+tempo: 90
+objetivos: Compreender o conceito e as fases da lavagem de dinheiro ; Conhecer o tipo do art. 1º da Lei 9.613/1998 e suas formas equiparadas ; Entender a autonomia em relação à infração antecedente, a competência e as regras processuais ; Conhecer os efeitos da condenação, a colaboração premiada e o papel do COAF
+---
+# Introdução
+
+O crime organizado só se sustenta se conseguir **usar** o dinheiro que obtém. O traficante que guarda milhões em espécie, o miliciano que cobra taxas de moradores e o corrupto que recebe propina precisam dar a esse dinheiro uma **aparência lícita** para comprar imóveis, carros e empresas sem chamar atenção. Esse processo é a **lavagem de dinheiro**.
+
+A Lei 9.613/1998 pune a lavagem e cria um sistema de prevenção, com bancos, imobiliárias, joalherias e outros setores obrigados a comunicar operações suspeitas. Para a PM, o tema aparece na apreensão de grandes quantias, de bens de luxo em nome de "laranjas" e nas investigações sobre o patrimônio de milícias e facções.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Qualquer infração penal** pode ser antecedente, inclusive **contravenção** (desde a Lei 12.683/2012).
+- **Fases**: colocação, ocultação (ou dissimulação) e integração. Não é preciso completar as três.
+- **Autonomia**: a lavagem é punível ainda que **desconhecido ou isento de pena** o autor da infração antecedente.
+- Pena de **3 a 10 anos**, aumentada de **1/3 a 2/3** se reiterada ou por organização criminosa.
+:::
+
+# O crime de lavagem
+
+:::doc Lei 9.613/1998, art. 1º, caput
+Art. 1º Ocultar ou dissimular a natureza, origem, localização, disposição, movimentação ou propriedade de bens, direitos ou valores provenientes, direta ou indiretamente, de infração penal.
+Pena: reclusão, de 3 (três) a 10 (dez) anos, e multa.
+:::
+
+| Fase | O que acontece | Exemplo |
+|---|---|---|
+| **Colocação** (placement) | o dinheiro ilícito entra no sistema econômico | depósitos fracionados em várias contas, compra de bens com dinheiro vivo |
+| **Ocultação ou dissimulação** (layering) | sucessivas operações para apagar o rastro da origem | transferências entre contas de "laranjas", empresas de fachada, remessas ao exterior |
+| **Integração** (integration) | o dinheiro volta com aparência lícita | compra de imóveis, investimento em empresas, lucros "declarados" |
+
+:::atencao
+A lei brasileira é de **terceira geração**: desde a Lei 12.683/2012, **qualquer infração penal** pode gerar o dinheiro lavado, inclusive **contravenções**, como o **jogo do bicho**. Antes, a lei trazia um **rol fechado** de crimes antecedentes (tráfico, terrorismo, crimes contra a Administração etc.).
+:::
+
+## Formas equiparadas e aumentos
+
+| Dispositivo | Conduta |
+|---|---|
+| **§ 1º** | para ocultar ou dissimular a utilização de bens de infração penal: os **converte em ativos lícitos**; os **adquire, recebe, troca, negocia**, dá ou recebe em garantia, guarda, tem em depósito, movimenta ou transfere; **importa ou exporta** bens com valores não correspondentes aos verdadeiros |
+| **§ 2º** | **utiliza**, na atividade econômica ou financeira, bens que sabe serem provenientes de infração penal; **participa** de grupo, associação ou escritório sabendo que sua atividade principal ou secundária é dirigida à lavagem |
+| **§ 4º** | aumento de **1/3 a 2/3** se o crime for cometido de forma **reiterada** ou por intermédio de **organização criminosa** |
+| **§ 5º** | **colaboração**: redução de **1/3 a 2/3**, início em regime **aberto ou semiaberto**, **perdão judicial** ou substituição por restritiva de direitos, se o autor colaborar espontaneamente com as autoridades |
+
+:::exemplo Na prática
+Uma investigação sobre milícia na Zona Oeste identifica que o chefe do grupo, sem renda declarada, comprou cinco imóveis em nome da cunhada, pagos em dinheiro vivo, e abriu uma loja de material de construção que declara faturamento incompatível com o movimento real. Os imóveis em nome de terceiro e a empresa de fachada são típicos da **ocultação** e da **integração** do dinheiro obtido com extorsões. A cunhada, se sabia da origem, pode responder pela lavagem.
+:::
+
+:::cp me
+Desde a Lei 12.683/2012, a infração penal antecedente da lavagem de dinheiro
+a) deve ser crime contra a Administração Pública.
+b) deve ser crime com pena superior a 4 anos.
+c) deve constar de rol taxativo da lei.
+d) pode ser qualquer infração penal, inclusive contravenção.
+e) deve ser crime hediondo.
+= D | Art. 1º, caput, da Lei 9.613/1998.
+:::
+
+# Autonomia e regras processuais
+
+| Ponto | Regra |
+|---|---|
+| **Autonomia** (art. 2º, II) | o processo e julgamento da lavagem **independem** do processo e julgamento da infração antecedente, ainda que praticada em outro país |
+| **Denúncia** (art. 2º, § 1º) | basta estar instruída com **indícios suficientes** da existência da infração antecedente; a lavagem é punível ainda que **desconhecido ou isento de pena** o autor daquela infração, ou **extinta a punibilidade** |
+| **Competência** (art. 2º, III) | em regra, **Justiça Estadual**; será **federal** quando praticada contra o sistema financeiro ou em detrimento de bens, serviços ou interesses da União, ou quando a **infração antecedente** for de competência federal |
+| **Réu citado por edital** (art. 2º, § 2º) | **não** se aplica o art. 366 do CPP: o processo **prossegue** com defensor dativo |
+| **Medidas assecuratórias** (art. 4º) | o juiz pode decretar o **bloqueio** de bens, direitos ou valores do investigado ou de interpostas pessoas |
+| **Autolavagem** | o próprio autor da infração antecedente pode responder pela lavagem, em concurso, segundo o STF e o STJ |
+
+:::pegadinha Lavagem exige ato de ocultação
+Gastar o dinheiro do crime em proveito próprio, sem qualquer ato de ocultação ou dissimulação, **não** é lavagem: é mero **exaurimento** da infração antecedente. A lavagem exige que o agente procure **esconder a origem** ou a **propriedade** dos valores.
+:::
+
+# Efeitos da condenação e prevenção
+
+| Ponto | Regra |
+|---|---|
+| **Perda de bens** (art. 7º, I) | perda, em favor da **União** ou do **Estado**, conforme a competência, dos bens, direitos e valores relacionados à lavagem |
+| **Interdição** (art. 7º, II) | interdição do exercício de **cargo ou função pública** e de cargo de **diretor** ou membro de conselho de pessoas jurídicas obrigadas pela lei, pelo **dobro do tempo** da pena privativa aplicada |
+| **Pessoas obrigadas** (art. 9º) | bancos, corretoras, seguradoras, imobiliárias, joalherias, comerciantes de bens de luxo, entre outras, devem **identificar clientes**, **manter registros** e **comunicar operações suspeitas** |
+| **COAF** (art. 14) | **Conselho de Controle de Atividades Financeiras**: recebe e analisa as comunicações e produz **relatórios de inteligência financeira**; hoje vinculado administrativamente ao **Banco Central** |
+
+:::juris COAF e relatórios de inteligência
+O STF decidiu que é **constitucional** o **compartilhamento** dos relatórios de inteligência financeira do COAF e da íntegra do procedimento fiscalizatório da Receita Federal com a polícia e o MP, **sem prévia autorização judicial**, desde que por comunicações formais e com garantia de sigilo (Tema 990).
+:::
+
+:::cp me
+O processo pelo crime de lavagem de dinheiro
+a) depende da condenação prévia pela infração antecedente.
+b) independe do processo e julgamento da infração antecedente, bastando indícios suficientes de sua existência.
+c) só pode começar após o trânsito em julgado da infração antecedente.
+d) é sempre de competência federal.
+e) exige que o autor da infração antecedente seja identificado.
+= B | Art. 2º, II e § 1º, da Lei 9.613/1998.
+:::
+
+:::cp me
+Segundo o STF, o compartilhamento de relatórios de inteligência financeira do COAF com o Ministério Público
+a) é constitucional, sem prévia autorização judicial, por comunicações formais e com garantia de sigilo.
+b) é vedado.
+c) só é possível em crimes hediondos.
+d) depende de autorização do investigado.
+e) depende sempre de autorização judicial.
+= A | Tema 990 do STF.
+:::
+
+# Resumo em pontos-chave
+
+- Lavagem (art. 1º): ocultar ou dissimular natureza, origem, localização, disposição, movimentação ou propriedade de bens provenientes de infração penal; 3 a 10 anos.
+- Terceira geração: qualquer infração penal, inclusive contravenção (Lei 12.683/2012).
+- Fases: colocação, ocultação e integração; não é preciso completar todas.
+- Equiparadas: converter em ativos lícitos, adquirir, guardar, importar ou exportar com valor falso (§ 1º); usar na atividade econômica ou participar de grupo de lavagem (§ 2º).
+- Aumento de 1/3 a 2/3 se reiterada ou por organização criminosa; colaboração com redução, regime mais brando ou perdão.
+- Autonomia: indícios da antecedente bastam; punível mesmo com autor desconhecido ou isento. Competência estadual, salvo interesse da União ou antecedente federal. Não se aplica o art. 366 do CPP. Autolavagem é punível. Gastar sem ocultar é exaurimento.
+- Efeitos: perda dos bens; interdição de cargo e de direção pelo dobro da pena. Pessoas obrigadas comunicam ao COAF; compartilhamento de RIF sem ordem judicial é válido (Tema 990).
+
+# Bateria de questões
+
+:::cp me
+A pena do crime de lavagem de dinheiro, na forma do art. 1º da Lei 9.613/1998, é de reclusão de
+a) 1 a 4 anos.
+b) 2 a 8 anos.
+c) 3 a 10 anos.
+d) 4 a 12 anos.
+e) 5 a 15 anos.
+= C | Art. 1º, caput.
+:::
+
+:::cp me
+A fase da lavagem em que o dinheiro ilícito retorna à economia com aparência lícita, por exemplo pela compra de imóveis, é a
+a) estratificação inicial.
+b) exaurimento.
+c) colocação.
+d) ocultação.
+e) integração.
+= E | Última fase do ciclo.
+:::
+
+:::cp me
+O dinheiro obtido com o jogo do bicho
+a) é atípico.
+b) não pode ser objeto de lavagem, por se tratar de contravenção.
+c) pode ser objeto de lavagem, pois a lei alcança qualquer infração penal.
+d) só pode ser lavado se o valor superar 100 salários mínimos.
+e) é objeto apenas de crime contra a ordem tributária.
+= C | Lei 12.683/2012.
+:::
+
+:::cp me
+A pena da lavagem de dinheiro é aumentada de 1/3 a 2/3 se o crime for cometido
+a) no exterior.
+b) por estrangeiro.
+c) por funcionário público.
+d) de forma reiterada ou por intermédio de organização criminosa.
+e) com valores superiores a um milhão de reais.
+= D | Art. 1º, § 4º.
+:::
+
+:::cp me
+Quem utiliza, na atividade econômica, bens que sabe serem provenientes de infração penal
+a) não comete crime, se não participou da infração antecedente.
+b) incorre nas penas da lavagem de dinheiro.
+c) comete receptação, apenas.
+d) comete favorecimento real, apenas.
+e) comete crime contra a ordem tributária.
+= B | Art. 1º, § 2º, I.
+:::
+
+:::cp me
+A lavagem de dinheiro é punível ainda que
+a) desconhecido ou isento de pena o autor da infração antecedente.
+b) o fato antecedente seja atípico.
+c) não haja bens.
+d) não haja dolo.
+e) inexistam indícios da infração antecedente.
+= A | Art. 2º, § 1º.
+:::
+
+:::cp me
+Em regra, o crime de lavagem de dinheiro é julgado pela
+a) Justiça Militar.
+b) Justiça Eleitoral.
+c) Justiça do Trabalho.
+d) Justiça Federal.
+e) Justiça Estadual.
+= E | Art. 2º, III: federal apenas nas hipóteses legais.
+:::
+
+:::cp me
+No processo por lavagem de dinheiro, ao réu citado por edital que não comparece nem constitui advogado
+a) aplica-se a suspensão do processo e da prescrição do art. 366 do CPP.
+b) não se aplica o art. 366 do CPP, prosseguindo o processo com defensor dativo.
+c) aplica-se a revelia com absolvição sumária.
+d) o processo é arquivado.
+e) decreta-se a extinção da punibilidade.
+= B | Art. 2º, § 2º.
+:::
+
+:::cp me
+É efeito da condenação por lavagem de dinheiro
+a) a cassação da nacionalidade.
+b) a proibição perpétua de contratar com o poder público.
+c) a prisão civil.
+d) a interdição do exercício de cargo ou função pública pelo dobro do tempo da pena privativa aplicada.
+e) a perda automática dos direitos políticos por 20 anos.
+= D | Art. 7º, II.
+:::
+
+:::cp me
+O órgão que recebe e analisa as comunicações de operações suspeitas e produz relatórios de inteligência financeira é
+a) a Comissão de Valores Mobiliários.
+b) a Polícia Federal.
+c) o COAF.
+d) o Tribunal de Contas da União.
+e) a Receita Federal, exclusivamente.
+= C | Art. 14 da Lei 9.613/1998.
+:::

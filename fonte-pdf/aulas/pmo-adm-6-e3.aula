@@ -1,0 +1,290 @@
+---
+id: pmo-adm-6-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Agentes públicos
+etapa: 3
+total: 5
+titulo: Responsabilidades civil, administrativa e penal; processo administrativo disciplinar
+tempo: 90
+objetivos: Explicar a independência das instâncias e quando a absolvição penal repercute na esfera administrativa ; Aplicar a responsabilidade civil do agente (regresso e dupla garantia) ; Conhecer penalidades, prescrição e o rito da sindicância e do PAD ; Usar as súmulas do STF e do STJ sobre processo disciplinar
+---
+# Introdução
+
+Imagine um policial que, durante uma abordagem, agride sem motivo um cidadão e quebra o celular dele. Esse único fato pode gerar três consequências diferentes: uma **ação de indenização** (esfera civil), um **processo disciplinar** (esfera administrativa) e uma **ação penal** por lesão corporal ou abuso de autoridade (esfera penal). Cada uma tem regras próprias, e o resultado de uma, em regra, não depende das outras.
+
+Nesta aula você vai estudar essas três responsabilidades e o processo disciplinar, usando como referência o modelo da Lei nº 8.112/1990, que é o mais cobrado. O militar estadual responde disciplinarmente segundo o regulamento disciplinar da corporação (no RJ, o Regulamento Disciplinar da PMERJ, aprovado por decreto), mas as garantias constitucionais e boa parte da jurisprudência são as mesmas.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Independência das instâncias**, com exceção da absolvição penal por **inexistência do fato** ou **negativa de autoria**.
+- **Dupla garantia** (Tema 940): a vítima processa o Estado, e o Estado cobra do agente em regresso, se houve dolo ou culpa.
+- **Prescrição disciplinar:** 5 anos (demissão), 2 anos (suspensão), 180 dias (advertência).
+- **PAD:** comissão de 3 servidores estáveis, 60 dias prorrogáveis por mais 60; sindicância em 30 dias.
+:::
+
+# Independência das instâncias
+
+:::doc Lei nº 8.112/1990, arts. 121, 125 e 126
+Art. 121. O servidor responde civil, penal e administrativamente pelo exercício irregular de suas atribuições.
+Art. 125. As sanções civis, penais e administrativas poderão cumular-se, sendo independentes entre si.
+Art. 126. A responsabilidade administrativa do servidor será afastada no caso de absolvição criminal que negue a existência do fato ou sua autoria.
+:::
+
+A regra é a **independência**: o servidor pode ser punido administrativamente mesmo sem condenação penal, e a punição administrativa não espera o fim do processo criminal.
+
+A exceção está no art. 126: se o juiz criminal **absolve** porque o **fato não existiu** ou porque **o servidor não foi o autor**, essa decisão vincula a Administração, que não pode punir pelo mesmo fato. Faz sentido: se a Justiça afirmou que o fato não aconteceu, a Administração não pode dizer que aconteceu.
+
+A absolvição por **falta de provas**, por **não constituir o fato infração penal** ou por **extinção da punibilidade** (prescrição, por exemplo) **não** impede a punição administrativa. Pode sobrar a chamada **falta residual**: conduta que não é crime, mas é infração disciplinar.
+
+:::juris Súmula 18 do STF
+Pela falta residual, não compreendida na absolvição pelo juízo criminal, é admissível a punição administrativa do servidor público.
+:::
+
+:::cp me
+Um policial foi absolvido na esfera criminal por insuficiência de provas quanto à prática de concussão. Em relação ao processo disciplinar pelo mesmo fato, é correto afirmar que
+a) a absolvição penal impede automaticamente qualquer punição administrativa.
+b) a Administração pode prosseguir e aplicar sanção disciplinar, pois somente a absolvição que nega a existência do fato ou a autoria repercute na esfera administrativa.
+c) o processo disciplinar deve ser anulado.
+d) a Administração deve aguardar nova ação penal.
+e) a punição só é possível se houver condenação civil.
+= B | É o art. 126 da Lei nº 8.112/1990 e a lógica da Súmula 18 do STF. Absolvição por falta de provas não vincula a Administração.
+:::
+
+# Responsabilidade civil do agente
+
+A responsabilidade civil decorre de ato **omissivo ou comissivo**, **doloso ou culposo**, que cause prejuízo ao erário ou a terceiros (Lei nº 8.112/1990, art. 122). Note: a responsabilidade **do agente** é **subjetiva** (depende de dolo ou culpa), enquanto a do Estado, como você verá adiante, é em regra **objetiva**.
+
+- **Dano ao erário**: o servidor indeniza a Administração. Na falta de bens, o desconto pode ser feito em folha, nos limites legais.
+- **Dano a terceiros**: a vítima aciona o **Estado**, que responde objetivamente, e o Estado cobra do servidor em **ação regressiva**, se houver dolo ou culpa (CF, art. 37, § 6º).
+- A obrigação de reparar passa aos **herdeiros**, até o limite da herança.
+
+:::juris STF, Tema 940 (dupla garantia)
+A teor do disposto no art. 37, § 6º, da Constituição Federal, a ação por danos causados por agente público deve ser ajuizada contra o Estado ou a pessoa jurídica de direito privado prestadora de serviço público, sendo parte ilegítima para a ação o autor do ato, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.
+:::
+
+A "dupla garantia" protege os dois lados: a **vítima**, que processa quem tem dinheiro (o Estado) sem precisar provar culpa; e o **agente**, que só responde perante o próprio Estado, e só se agiu com dolo ou culpa.
+
+:::exemplo Na abordagem
+O cidadão agredido na abordagem deve processar o **Estado do Rio de Janeiro**, não o policial. Se o Estado for condenado e pagar, poderá mover ação regressiva contra o policial, provando dolo ou culpa. A reparação de danos à Fazenda decorrente de ilícito civil comum prescreve (Tema 666 do STF); só é imprescritível o ressarcimento fundado em ato doloso de improbidade (Tema 897).
+:::
+
+# Responsabilidade penal
+
+A responsabilidade penal abrange os **crimes e contravenções** imputados ao servidor nessa qualidade. Para fins penais, o conceito de funcionário público é amplo (CP, art. 327) e inclui quem exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração. Os crimes militares seguem o Código Penal Militar. Esse tema volta em Direito Penal e Penal Militar.
+
+# Penalidades disciplinares
+
+:::doc Lei nº 8.112/1990, art. 127
+Art. 127. São penalidades disciplinares: I - advertência; II - suspensão; III - demissão; IV - cassação de aposentadoria ou disponibilidade; V - destituição de cargo em comissão; VI - destituição de função comissionada.
+:::
+
+- **Advertência**: por escrito, para faltas leves.
+- **Suspensão**: até **90 dias**, para reincidência em faltas punidas com advertência e para outras violações que não justifiquem demissão. Pode ser convertida em **multa** de 50% por dia de remuneração, com o servidor obrigado a trabalhar, quando houver conveniência para o serviço.
+- **Demissão**: para faltas graves, como crime contra a Administração, abandono de cargo, improbidade, insubordinação grave em serviço, ofensa física em serviço (salvo legítima defesa), aplicação irregular de dinheiro público, corrupção e outras do art. 132.
+- **Cassação de aposentadoria ou disponibilidade**: para inativo que praticou, na atividade, falta punível com demissão. O STF considerou essa penalidade **constitucional** (ADPF 418).
+
+Na aplicação, consideram-se a **natureza e a gravidade** da infração, os **danos** ao serviço, as **circunstâncias** agravantes e atenuantes e os **antecedentes** (art. 128). E o ato de imposição da penalidade deve mencionar sempre o **fundamento legal** e a **causa** da sanção.
+
+## Prescrição
+
+:::doc Lei nº 8.112/1990, art. 142, caput e §§ 1º a 3º
+Art. 142. A ação disciplinar prescreverá:
+I - em 5 (cinco) anos, quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão;
+II - em 2 (dois) anos, quanto à suspensão;
+III - em 180 (cento e oitenta) dias, quanto à advertência.
+§ 1º O prazo de prescrição começa a correr da data em que o fato se tornou conhecido.
+§ 2º Os prazos de prescrição previstos na lei penal aplicam-se às infrações disciplinares capituladas também como crime.
+§ 3º A abertura de sindicância ou a instauração de processo disciplinar interrompe a prescrição, até a decisão final proferida por autoridade competente.
+:::
+
+:::juris Súmula 635 do STJ
+Os prazos prescricionais previstos no art. 142 da Lei nº 8.112/1990 iniciam-se na data em que a autoridade competente para a abertura do procedimento administrativo toma conhecimento do fato, interrompem-se com o primeiro ato de instauração válido (sindicância de caráter punitivo ou processo disciplinar) e voltam a fluir por inteiro, após decorridos 140 dias desde a interrupção.
+:::
+
+Os 140 dias da súmula são a soma do prazo máximo do PAD (60 + 60) com o prazo de julgamento (20 dias).
+
+:::cp me
+Na Lei nº 8.112/1990, a ação disciplinar quanto às infrações puníveis com suspensão prescreve em
+a) 5 anos.
+b) 10 anos.
+c) 180 dias.
+d) 1 ano.
+e) 2 anos.
+= E | É o art. 142, II. Advertência prescreve em 180 dias, e demissão em 5 anos, salvo se o fato também for crime, quando se aplicam os prazos da lei penal.
+:::
+
+# Sindicância e processo administrativo disciplinar
+
+A autoridade que tomar ciência de irregularidade é **obrigada** a promover sua apuração imediata, por **sindicância** ou **processo administrativo disciplinar** (Lei nº 8.112/1990, art. 143).
+
+## Sindicância
+
+Pode resultar em **arquivamento**, aplicação de **advertência ou suspensão de até 30 dias**, ou **instauração de PAD** (art. 145). O prazo é de até **30 dias**, prorrogável por igual período. A sindicância que pode resultar em punição (acusatória ou punitiva) exige contraditório e ampla defesa; a meramente investigativa, não.
+
+## Processo administrativo disciplinar
+
+O PAD é **obrigatório** sempre que a infração puder levar a **suspensão por mais de 30 dias**, **demissão**, **cassação** ou **destituição** (art. 146).
+
+- **Comissão**: **3 servidores estáveis**, designados pela autoridade competente, que indica o presidente (este deve ocupar cargo efetivo superior ou de mesmo nível, ou ter escolaridade igual ou superior à do indiciado) (art. 149).
+- **Afastamento preventivo**: como medida cautelar, para que o servidor não influa na apuração, por até **60 dias**, **sem prejuízo da remuneração**, prorrogável por igual prazo (art. 147).
+- **Fases** (art. 151): **instauração** (publicação do ato que constitui a comissão); **inquérito administrativo** (instrução, defesa e relatório); e **julgamento**.
+- **Prazo**: até **60 dias**, prorrogável por igual prazo (art. 152).
+- No inquérito, se a comissão entender que há infração, faz a **indiciação**, com especificação dos fatos e das provas, e **cita** o servidor para defesa escrita em **10 dias**. O indiciado revel recebe **defensor dativo**.
+- O **julgamento** ocorre em **20 dias** do recebimento do processo, e a autoridade **acata o relatório** da comissão, salvo quando contrário às provas dos autos.
+- **Revisão**: a qualquer tempo, a pedido ou de ofício, diante de **fatos novos** ou circunstâncias que justifiquem a inocência ou a inadequação da pena, **sem agravamento** (arts. 174 a 182).
+
+## Súmulas sobre o processo disciplinar
+
+| Súmula | Conteúdo |
+|---|---|
+| SV 5 (STF) | A falta de defesa técnica por advogado no PAD não ofende a Constituição. |
+| 611 (STJ) | É permitido instaurar PAD com base em denúncia anônima, desde que motivada e com amparo em investigação ou sindicância. |
+| 641 (STJ) | A portaria de instauração do PAD prescinde da exposição detalhada dos fatos a serem apurados. |
+| 591 (STJ) | É permitida a prova emprestada no PAD, autorizada pelo juízo competente e respeitados o contraditório e a ampla defesa. |
+| 592 (STJ) | O excesso de prazo para a conclusão do PAD só causa nulidade se houver demonstração de prejuízo à defesa. |
+| 665 (STJ) | O controle judicial do PAD se restringe à regularidade do procedimento e à legalidade do ato, sem incursão no mérito, ressalvadas flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção. |
+
+:::pegadinha Portaria genérica e prova emprestada
+A portaria que instaura o PAD **não** precisa descrever os fatos em detalhe; a descrição minuciosa vem na **indiciação**. E a interceptação telefônica feita no processo penal pode ser usada no PAD como prova emprestada, com autorização do juízo e contraditório.
+:::
+
+:::cp me
+O processo administrativo disciplinar, na Lei nº 8.112/1990, é conduzido por comissão composta de
+a) 3 servidores em estágio probatório.
+b) um único servidor estável.
+c) 2 servidores quaisquer.
+d) 3 servidores estáveis designados pela autoridade competente.
+e) 5 servidores, sendo ao menos um advogado.
+= D | É o art. 149. O presidente deve ocupar cargo efetivo superior ou de mesmo nível, ou ter escolaridade igual ou superior à do indiciado.
+:::
+
+:::cp me
+Segundo a jurisprudência do STJ, o excesso de prazo para a conclusão do processo administrativo disciplinar
+a) impede a aplicação de qualquer sanção.
+b) gera nulidade absoluta do processo.
+c) só causa nulidade se houver demonstração de prejuízo à defesa.
+d) extingue automaticamente a punibilidade.
+e) obriga a reintegração do servidor afastado.
+= C | É a Súmula 592 do STJ.
+:::
+
+# Resumo em pontos-chave
+
+- Responsabilidades civil, penal e administrativa são independentes e cumuláveis (arts. 121 e 125).
+- Absolvição penal por inexistência do fato ou negativa de autoria afasta a responsabilidade administrativa (art. 126). Falta de provas não afasta; falta residual pode ser punida (Súmula 18 do STF).
+- Responsabilidade civil do agente é subjetiva; perante terceiros, a vítima aciona o Estado, que cobra do agente em regresso (Tema 940, dupla garantia).
+- Penalidades: advertência, suspensão (até 90 dias, conversível em multa de 50%), demissão, cassação de aposentadoria ou disponibilidade (constitucional), destituição de cargo em comissão e de função comissionada.
+- Prescrição: 5 anos (demissão), 2 anos (suspensão), 180 dias (advertência), da ciência da autoridade competente; crime: prazo penal; interrupção e volta a fluir após 140 dias (Súmula 635 do STJ).
+- Sindicância: 30 dias (+30); pode levar a advertência ou suspensão de até 30 dias.
+- PAD obrigatório para suspensão acima de 30 dias, demissão, cassação e destituição. Comissão de 3 estáveis; 60 dias (+60); afastamento preventivo de até 60 dias (+60) com remuneração; defesa em 10 dias; julgamento em 20 dias.
+- Revisão a qualquer tempo, por fatos novos, sem agravamento.
+- Súmulas: SV 5, 591, 592, 611, 641 e 665 do STJ.
+
+# Bateria de questões
+
+:::cp me
+As sanções civis, penais e administrativas aplicáveis ao servidor público, segundo a Lei nº 8.112/1990,
+a) poderão cumular-se, sendo independentes entre si.
+b) dependem sempre de prévia condenação penal.
+c) são aplicadas apenas pelo Poder Judiciário.
+d) excluem-se mutuamente quando o fato for crime.
+e) não podem ser cumuladas.
+= A | É o art. 125 da Lei nº 8.112/1990.
+:::
+
+:::cp me
+Segundo o STF (Tema 940), a vítima de dano causado por agente público no exercício da função deve ajuizar a ação de indenização
+a) apenas contra o agente, se houver dolo.
+b) no Tribunal de Contas.
+c) diretamente contra o agente, que responde objetivamente.
+d) contra o Estado ou a pessoa jurídica de direito privado prestadora de serviço público, sendo o agente parte ilegítima, assegurado o regresso em caso de dolo ou culpa.
+e) contra o Estado e o agente, obrigatoriamente em litisconsórcio.
+= D | É a tese da dupla garantia, extraída do art. 37, § 6º, da Constituição.
+:::
+
+:::cp me
+O afastamento preventivo do servidor durante o processo administrativo disciplinar, na Lei nº 8.112/1990,
+a) ocorre sem remuneração.
+b) é medida cautelar, por até 60 dias, sem prejuízo da remuneração, prorrogável por igual prazo.
+c) dura até o trânsito em julgado da ação penal.
+d) depende de autorização judicial.
+e) é uma penalidade.
+= B | É o art. 147. Findo o prazo, cessam seus efeitos, ainda que não concluído o processo.
+:::
+
+:::cp me
+Da sindicância, segundo a Lei nº 8.112/1990, poderá resultar
+a) arquivamento do processo, aplicação de advertência ou suspensão de até 30 dias, ou instauração de processo disciplinar.
+b) cassação de aposentadoria.
+c) destituição de cargo em comissão.
+d) suspensão de até 90 dias.
+e) aplicação de demissão.
+= A | É o art. 145. Penalidades mais graves exigem PAD (art. 146).
+:::
+
+:::cp me
+O processo disciplinar desenvolve-se, segundo a Lei nº 8.112/1990, nas fases de
+a) sindicância, recurso e revisão.
+b) notificação, contestação e decisão.
+c) investigação, acusação e execução.
+d) denúncia, instrução e sentença.
+e) instauração, inquérito administrativo (instrução, defesa e relatório) e julgamento.
+= E | É o art. 151 da Lei nº 8.112/1990.
+:::
+
+:::cp me
+A instauração de processo administrativo disciplinar com base em denúncia anônima, segundo o STJ,
+a) só é admitida para servidores militares.
+b) é sempre vedada, pela proibição do anonimato.
+c) é permitida, desde que devidamente motivada e com amparo em investigação ou sindicância.
+d) é permitida sem qualquer apuração prévia.
+e) depende de autorização judicial.
+= C | É a Súmula 611 do STJ, fundada no poder-dever de autotutela.
+:::
+
+:::cp me
+O controle judicial sobre o processo administrativo disciplinar, segundo a Súmula 665 do STJ,
+a) restringe-se à regularidade do procedimento e à legalidade do ato, sem incursão no mérito, ressalvadas flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção.
+b) é vedado em qualquer hipótese.
+c) só é possível após esgotada a via administrativa.
+d) limita-se à verificação do prazo de conclusão.
+e) permite ao juiz rever livremente o mérito da punição.
+= A | É o texto da Súmula 665 do STJ.
+:::
+
+:::cp me
+O processo disciplinar pode ser revisto, segundo a Lei nº 8.112/1990,
+a) apenas por decisão judicial.
+b) somente se houver absolvição criminal.
+c) apenas no prazo de 5 anos, a pedido do servidor.
+d) a qualquer tempo, a pedido ou de ofício, quando se aduzirem fatos novos ou circunstâncias suscetíveis de justificar a inocência do punido ou a inadequação da penalidade.
+e) somente para agravar a penalidade.
+= D | É o art. 174. Da revisão não pode resultar agravamento da penalidade.
+:::
+
+:::cp me
+O prazo prescricional da ação disciplinar, segundo a Lei nº 8.112/1990 e a Súmula 635 do STJ, começa a correr
+a) da data da sentença penal.
+b) da data da posse do servidor.
+c) da data da publicação do relatório da comissão.
+d) da data do fato, sempre.
+e) da data em que a autoridade competente para a abertura do procedimento toma conhecimento do fato.
+= E | O art. 142, § 1º, fala na data em que o fato se tornou conhecido, e o STJ esclareceu que é o conhecimento pela autoridade competente.
+:::
+
+:::cp me
+A prova obtida por interceptação telefônica em processo penal pode ser utilizada no processo administrativo disciplinar, segundo o STJ,
+a) em nenhuma hipótese.
+b) como prova emprestada, desde que autorizada pelo juízo competente e respeitados o contraditório e a ampla defesa.
+c) independentemente de autorização judicial.
+d) somente se o servidor concordar.
+e) apenas para servidores militares.
+= B | É a Súmula 591 do STJ.
+:::

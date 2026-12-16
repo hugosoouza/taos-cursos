@@ -1,0 +1,282 @@
+---
+id: pmo-pen-6-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e punibilidade
+etapa: 2
+total: 6
+titulo: Aplicação da pena
+tempo: 90
+objetivos: Dominar o sistema trifásico de aplicação da pena (art. 68) ; Conhecer as circunstâncias judiciais, agravantes e atenuantes e as súmulas sobre o tema ; Entender a reincidência, o período depurador e suas exceções ; Distinguir qualificadoras, causas de aumento e de diminuição e seus efeitos
+---
+# Introdução
+
+Quando o juiz condena alguém, ele não escolhe a pena livremente. O CP estabelece um método em **três fases**, criado por Nelson Hungria, que garante a **individualização** da pena e permite que as partes controlem cada passo da decisão.
+
+Conhecer esse método ajuda o policial a entender a importância do que ele registra. Circunstâncias como o **motivo** do crime, o **meio** empregado, a **condição da vítima** (criança, idosa, grávida) e as **consequências** do fato influenciam diretamente a pena. Um boletim de ocorrência bem feito é a primeira prova dessas circunstâncias.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **1ª fase**: pena-base pelas **circunstâncias judiciais** do art. 59, dentro dos limites legais.
+- **2ª fase**: **agravantes** e **atenuantes** (arts. 61 a 66); não podem levar a pena abaixo do mínimo (**Súmula 231 do STJ**).
+- **3ª fase**: **causas de aumento e de diminuição** (frações), que **podem** ultrapassar os limites legais.
+- **Reincidência**: crime após o trânsito em julgado de condenação anterior; período depurador de **5 anos**.
+- **Inquéritos e ações em curso** não servem para agravar a pena-base (**Súmula 444 do STJ**).
+:::
+
+# O sistema trifásico
+
+:::doc Código Penal, art. 68, caput
+Art. 68 - A pena-base será fixada atendendo-se ao critério do art. 59 deste Código; em seguida serão consideradas as circunstâncias atenuantes e agravantes; por último, as causas de diminuição e de aumento.
+:::
+
+| Fase | O que o juiz analisa | Limites |
+|---|---|---|
+| **1ª** | **circunstâncias judiciais** (art. 59) | não pode sair dos limites mínimo e máximo do tipo |
+| **2ª** | **agravantes** e **atenuantes** (arts. 61 a 67) | também não sai dos limites (Súmula 231 do STJ) |
+| **3ª** | **causas de aumento e de diminuição** (majorantes e minorantes) | **pode** ficar abaixo do mínimo ou acima do máximo |
+
+:::atencao
+**Qualificadora** não entra em nenhuma das três fases: ela cria um **novo tipo**, com **nova pena** (mínimo e máximo próprios). Ela define o **ponto de partida** da dosimetria. O furto simples tem pena de 1 a 4 anos; o furto qualificado, de 2 a 8. Já a **causa de aumento** é uma **fração** aplicada na 3ª fase (por exemplo, o roubo com emprego de arma de fogo, aumentado de 2/3).
+:::
+
+# Primeira fase: circunstâncias judiciais
+
+| Circunstância (art. 59) | Exemplo de valoração negativa |
+|---|---|
+| **Culpabilidade** | grau elevado de reprovação (crime premeditado com frieza) |
+| **Antecedentes** | condenações definitivas anteriores que não geram reincidência |
+| **Conduta social** | comportamento na família, no trabalho, na comunidade |
+| **Personalidade** do agente | traços desfavoráveis comprovados nos autos |
+| **Motivos** | quando não configuram agravante ou qualificadora |
+| **Circunstâncias** do crime | modo de execução, local, tempo |
+| **Consequências** do crime | dano grave à vítima ou à família |
+| **Comportamento da vítima** | só pode **favorecer** o réu ou ser neutro, segundo o STJ |
+
+:::juris Súmulas da primeira fase
+- **Súmula 444 do STJ**: é vedada a utilização de **inquéritos policiais e ações penais em curso** para agravar a pena-base.
+- **Súmula 636 do STJ**: a **folha de antecedentes criminais** é documento suficiente a comprovar os maus antecedentes e a reincidência.
+- O STF fixou que condenações anteriores **atingidas pelo período depurador** de 5 anos, embora não gerem reincidência, **podem** ser consideradas **maus antecedentes** (Tema 150).
+:::
+
+# Segunda fase: agravantes e atenuantes
+
+## Agravantes (arts. 61 e 62)
+
+| Agravante | Observação |
+|---|---|
+| **Reincidência** | a mais cobrada; ver adiante |
+| Motivo **fútil** ou **torpe** | |
+| Para **facilitar ou assegurar** outro crime | |
+| **Traição, emboscada, dissimulação** | |
+| **Veneno, fogo, explosivo, tortura** ou meio cruel | |
+| Contra **ascendente, descendente, irmão ou cônjuge** | |
+| Com **abuso de autoridade** ou prevalecendo-se de relações domésticas | |
+| Com **abuso de poder** ou **violação de dever inerente a cargo**, ofício, ministério ou profissão | atinge o **policial** que comete crime abusando da função |
+| Contra **criança**, **maior de 60 anos**, **enfermo** ou **mulher grávida** | |
+| Em ocasião de **calamidade** pública ou desgraça particular do ofendido | |
+| Em estado de **embriaguez preordenada** | |
+| Quem **organiza** ou **dirige** a atividade dos demais, ou **coage** outrem à execução | art. 62 |
+
+:::pegadinha A mesma circunstância não conta duas vezes
+Se uma circunstância já é **elementar** do tipo ou **qualificadora**, ela não pode ser usada de novo como agravante (proibição do **bis in idem**). O motivo torpe que qualifica o homicídio não serve, também, como agravante.
+:::
+
+## Atenuantes (arts. 65 e 66)
+
+| Atenuante | Observação |
+|---|---|
+| Agente **menor de 21 anos** na data do **fato** ou **maior de 70 anos** na data da **sentença** | |
+| **Desconhecimento da lei** | |
+| Motivo de **relevante valor social ou moral** | |
+| Procurar **evitar ou minorar** as consequências, ou **reparar o dano** antes do julgamento | |
+| **Coação resistível**, cumprimento de **ordem de superior** ou **violenta emoção** provocada por ato injusto da vítima | |
+| **Confissão espontânea** | se usada pelo juiz para formar o convencimento, deve ser reconhecida (**Súmula 545 do STJ**) |
+| Influência de **multidão em tumulto**, se o agente não o provocou | |
+| **Atenuante inominada** (art. 66) | circunstância relevante, anterior ou posterior ao crime, não prevista em lei |
+
+:::juris Súmula 231 do STJ
+A incidência da circunstância **atenuante** não pode conduzir à redução da pena **abaixo do mínimo legal**. Da mesma forma, a agravante não pode levar a pena acima do máximo.
+:::
+
+Quando há agravantes e atenuantes ao mesmo tempo, preponderam as que resultam dos **motivos**, da **personalidade** e da **reincidência** (art. 67). O STJ admite a **compensação** entre a **confissão espontânea** e a **reincidência**.
+
+:::cp me
+Na segunda fase da dosimetria, o juiz reconhece a atenuante da confissão espontânea, mas a pena-base já foi fixada no mínimo legal. Segundo o STJ,
+a) a pena deve ser substituída por multa.
+b) a pena deve ser reduzida abaixo do mínimo.
+c) a atenuante não pode conduzir à redução da pena abaixo do mínimo legal.
+d) a atenuante deve ser convertida em causa de diminuição.
+e) a confissão deve ser desconsiderada.
+= C | Súmula 231 do STJ.
+:::
+
+# Reincidência
+
+:::doc Código Penal, art. 63
+Art. 63 - Verifica-se a reincidência quando o agente comete novo crime, depois de transitar em julgado a sentença que, no País ou no estrangeiro, o tenha condenado por crime anterior.
+:::
+
+| Situação | Gera reincidência? |
+|---|---|
+| Crime após condenação **definitiva** por crime | **sim** |
+| Contravenção após condenação definitiva por **crime** ou por **contravenção** (no Brasil) | **sim** (art. 7º da LCP) |
+| **Crime** após condenação definitiva por **contravenção** | **não** (lacuna legal) |
+| Condenação anterior há **mais de 5 anos**, contados do cumprimento ou da extinção da pena | **não** (**período depurador**, art. 64, I); pode valer como **maus antecedentes** |
+| Condenação anterior por **crime militar próprio** ou **crime político** | **não** (art. 64, II) |
+| Condenação anterior só à pena de **multa** | **sim** |
+
+:::exemplo Na prática
+Um homem preso em flagrante por roubo tem, na folha de antecedentes, uma condenação definitiva por furto, cuja pena terminou de cumprir há três anos. Ele é **reincidente**: está dentro do período depurador de cinco anos. Essa informação, que a polícia levanta logo na lavratura do flagrante, influencia a pena, o regime inicial, a substituição da pena e até a decisão sobre a prisão preventiva.
+:::
+
+:::cp me
+Um réu foi condenado definitivamente por crime militar próprio e, depois, cometeu um furto. Quanto à reincidência,
+a) a reincidência depende do tempo de pena aplicada.
+b) a reincidência só se afasta se a pena anterior foi de multa.
+c) ele é reincidente, pois a condenação anterior transitou em julgado.
+d) ele não é reincidente, pois crimes militares próprios não são considerados para esse efeito.
+e) ele é reincidente específico.
+= D | Art. 64, II, do CP.
+:::
+
+# Terceira fase: causas de aumento e de diminuição
+
+As **causas de aumento** e de **diminuição** são previstas em **frações** (1/3, metade, 2/3) e estão tanto na Parte Geral (tentativa, arrependimento posterior, semi-imputabilidade) quanto na Parte Especial (majorantes do roubo, por exemplo).
+
+:::doc Código Penal, art. 68, parágrafo único
+Parágrafo único - No concurso de causas de aumento ou de diminuição previstas na parte especial, pode o juiz limitar-se a um só aumento ou a uma só diminuição, prevalecendo, todavia, a causa que mais aumente ou diminua.
+:::
+
+:::juris Súmula 443 do STJ
+O aumento na terceira fase de aplicação da pena no crime de **roubo circunstanciado** exige **fundamentação concreta**, não sendo suficiente para a sua exasperação a mera indicação do **número de majorantes**.
+:::
+
+:::cp me
+Diferentemente das agravantes e atenuantes, as causas de aumento e de diminuição de pena
+a) não podem ultrapassar os limites mínimo e máximo previstos no tipo.
+b) podem levar a pena abaixo do mínimo ou acima do máximo legal.
+c) são aplicadas na primeira fase.
+d) criam novo tipo penal.
+e) são sempre fixas.
+= B | Elas atuam na terceira fase, em frações.
+:::
+
+# Resumo em pontos-chave
+
+- Sistema trifásico (art. 68): pena-base (art. 59), agravantes e atenuantes, causas de aumento e diminuição.
+- Qualificadora cria nova pena (ponto de partida); majorante é fração da 3ª fase.
+- Art. 59: culpabilidade, antecedentes, conduta social, personalidade, motivos, circunstâncias, consequências, comportamento da vítima. Súmulas 444 (inquéritos e ações em curso não) e 636 (folha de antecedentes basta). Condenação depurada pode ser mau antecedente (Tema 150).
+- Agravantes: reincidência, motivos fútil e torpe, meio cruel, contra parentes, abuso de poder ou violação de dever do cargo, contra criança, idoso, enfermo e grávida, embriaguez preordenada. Sem bis in idem.
+- Atenuantes: menor de 21 no fato, maior de 70 na sentença, desconhecimento da lei, relevante valor, reparação, coação resistível, ordem de superior, violenta emoção, confissão (Súmula 545), multidão; inominada (art. 66).
+- Súmula 231: atenuante não leva abaixo do mínimo. Preponderam motivos, personalidade e reincidência; confissão compensa reincidência.
+- Reincidência: novo crime após trânsito em julgado; período depurador de 5 anos; crimes militares próprios e políticos não contam; crime após contravenção não gera.
+- 3ª fase pode ultrapassar limites; concurso de causas da Parte Especial (art. 68, parágrafo único); Súmula 443.
+
+# Bateria de questões
+
+:::cp me
+O Código Penal adotou, para a aplicação da pena privativa de liberdade, o sistema
+a) trifásico.
+b) unifásico.
+c) do duplo binário.
+d) vicariante.
+e) bifásico.
+= A | Art. 68 do CP.
+:::
+
+:::cp me
+Na primeira fase da dosimetria, o juiz fixa a pena-base com base
+a) nas causas de aumento e diminuição.
+b) apenas na reincidência.
+c) nas qualificadoras.
+d) nas agravantes e atenuantes.
+e) nas circunstâncias judiciais do art. 59 do CP.
+= E | Art. 68, caput.
+:::
+
+:::cp me
+Segundo o STJ, inquéritos policiais e ações penais em curso
+a) justificam o regime fechado.
+b) impedem a substituição da pena.
+c) podem agravar a pena-base como maus antecedentes.
+d) não podem ser utilizados para agravar a pena-base.
+e) geram reincidência.
+= D | Súmula 444 do STJ.
+:::
+
+:::cp me
+É circunstância agravante, nos termos do Código Penal, ter o agente cometido o crime
+a) com violação de dever inerente a cargo, ofício, ministério ou profissão.
+b) sob a influência de multidão em tumulto.
+c) após confessar espontaneamente.
+d) sob coação a que podia resistir.
+e) por motivo de relevante valor moral.
+= A | Art. 61, II, g, do CP.
+:::
+
+:::cp me
+É circunstância atenuante
+a) a reincidência.
+b) ser o agente menor de 21 anos na data do fato.
+c) ser o agente maior de 60 anos na data do fato.
+d) ter cometido o crime contra cônjuge.
+e) a embriaguez preordenada.
+= B | Art. 65, I. Maior de 70 anos na data da sentença também atenua.
+:::
+
+:::cp me
+Segundo o STJ, quando a confissão for utilizada para a formação do convencimento do julgador,
+a) a pena será fixada no mínimo, obrigatoriamente.
+b) a atenuante é facultativa.
+c) o réu fará jus à atenuante da confissão espontânea.
+d) a confissão vira causa de diminuição.
+e) a confissão é irrelevante se houver outras provas.
+= C | Súmula 545 do STJ.
+:::
+
+:::cp me
+Verifica-se a reincidência quando o agente comete novo crime depois de
+a) ser denunciado por crime anterior.
+b) ser preso em flagrante anteriormente.
+c) cumprir medida socioeducativa.
+d) ser indiciado em inquérito.
+e) transitar em julgado a sentença que o tenha condenado por crime anterior.
+= E | Art. 63 do CP.
+:::
+
+:::cp me
+Para efeito de reincidência, não prevalece a condenação anterior se, entre a data do cumprimento ou extinção da pena e a infração posterior, tiver decorrido período superior a
+a) 5 anos.
+b) 10 anos.
+c) 20 anos.
+d) 2 anos.
+e) 3 anos.
+= A | Art. 64, I. É o período depurador.
+:::
+
+:::cp me
+Para efeito de reincidência, não se consideram os crimes
+a) punidos apenas com multa.
+b) praticados no estrangeiro.
+c) de menor potencial ofensivo.
+d) culposos.
+e) militares próprios e políticos.
+= E | Art. 64, II, do CP.
+:::
+
+:::cp me
+No concurso de causas de aumento previstas na Parte Especial, o juiz
+a) deve converter uma delas em agravante.
+b) deve aplicar todas, cumulativamente.
+c) pode limitar-se a um só aumento, prevalecendo a causa que mais aumente.
+d) deve aplicar apenas a menor.
+e) não pode aplicar nenhuma.
+= C | Art. 68, parágrafo único.
+:::

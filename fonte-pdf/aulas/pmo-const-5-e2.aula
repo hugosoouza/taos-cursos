@@ -1,0 +1,291 @@
+---
+id: pmo-const-5-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Constitucional
+materia_curta: Direito Constitucional
+assunto: Ações constitucionais
+etapa: 2
+total: 4
+titulo: Mandado de segurança (Lei nº 12.016/2009) e mandado de injunção (Lei nº 13.300/2016)
+tempo: 90
+objetivos: Conhecer o cabimento, o prazo e as vedações do mandado de segurança ; Distinguir mandado de segurança individual e coletivo e seus legitimados ; Entender o mandado de injunção, as teorias sobre seus efeitos e a solução da Lei nº 13.300/2016 ; Aplicar as súmulas do STF sobre mandado de segurança
+---
+# Introdução
+
+O mandado de segurança é, de longe, o remédio constitucional mais usado por servidores e militares contra a Administração. É por ele que um candidato eliminado ilegalmente de um concurso volta à disputa, que um oficial preterido em uma promoção discute o ato, que um militar obtém vista do processo disciplinar que responde. O mandado de injunção, por sua vez, é a garantia contra a omissão do legislador que torna um direito constitucional impossível de exercer.
+
+Nesta aula você vai estudar os dois mandados: o de segurança, com a Lei nº 12.016/2009 e as súmulas do STF, e o de injunção, com a Lei nº 13.300/2016.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- MS: **direito líquido e certo** (provado de plano, por documentos), **não amparado por HC ou HD**, contra **ilegalidade ou abuso de poder** de **autoridade pública** ou de agente de pessoa jurídica no exercício de atribuições do Poder Público.
+- Prazo: **120 dias** da ciência do ato (decadencial; constitucional, Súmula 632).
+- Coletivo: **partido político** com representação no Congresso; **organização sindical, entidade de classe ou associação** em funcionamento há pelo menos **um ano**. Não depende de autorização dos associados (Súmula 629).
+- MI: falta de **norma regulamentadora** que torne **inviável** o exercício de direito constitucional. A Lei nº 13.300/2016 adota, em regra, a **posição concretista individual intermediária**: primeiro fixa prazo; se não cumprido, o Judiciário define as condições.
+:::
+
+# Mandado de segurança
+
+:::doc Constituição Federal, art. 5º, LXIX
+LXIX - conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por "habeas-corpus" ou "habeas-data", quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público;
+:::
+
+## Requisitos
+
+**Direito líquido e certo** é o que se prova **de plano**, por **documentos**, sem necessidade de produzir outras provas no processo. Não há **dilação probatória** (não se ouvem testemunhas nem se fazem perícias). Se os fatos dependerem de prova, o caminho é a ação ordinária. A complexidade da questão **jurídica** não afasta o mandado de segurança (Súmula 625 do STF): o que precisa ser certo são os **fatos**.
+
+**Caráter residual**: o MS só cabe quando o direito **não for amparado por habeas corpus ou habeas data**.
+
+**Autoridade coatora**: autoridade pública de qualquer Poder ou esfera, ou **agente de pessoa jurídica de direito privado** no exercício de atribuições do Poder Público (dirigente de concessionária, de entidade privada de ensino superior, por exemplo).
+
+:::atencao
+Não cabe MS contra **atos de gestão comercial** praticados pelos administradores de empresas públicas, de sociedades de economia mista e de concessionárias de serviço público (art. 1º, § 2º, da Lei nº 12.016/2009). Esses atos são de direito privado.
+:::
+
+## Prazo
+
+:::doc Lei nº 12.016/2009, art. 23
+Art. 23. O direito de requerer mandado de segurança extinguir-se-á decorridos 120 (cento e vinte) dias, contados da ciência, pelo interessado, do ato impugnado.
+:::
+
+O prazo é **decadencial**, não se suspende nem se interrompe. O STF entende que a fixação de prazo por lei é **constitucional** (Súmula 632). Perdido o prazo, a pessoa ainda pode buscar o direito pela via ordinária.
+
+## Quando não cabe mandado de segurança
+
+| Situação | Fundamento |
+|---|---|
+| Ato do qual caiba **recurso administrativo com efeito suspensivo**, independentemente de caução | art. 5º, I, da Lei nº 12.016/2009 |
+| **Decisão judicial** da qual caiba recurso com efeito suspensivo | art. 5º, II |
+| **Decisão judicial transitada em julgado** | art. 5º, III, e Súmula 268 do STF |
+| **Lei em tese** (sem ato concreto de aplicação) | Súmula 266 do STF |
+| Como **substituto de ação de cobrança** | Súmula 269 do STF |
+| Atos de **gestão comercial** de estatais e concessionárias | art. 1º, § 2º |
+
+:::juris Efeitos patrimoniais
+"Concessão de mandado de segurança não produz efeitos patrimoniais em relação a período pretérito, os quais devem ser reclamados administrativamente ou pela via judicial própria" (Súmula 271 do STF). Assim, um militar que obtém, por MS, o direito a uma gratificação recebe os valores a partir da impetração; os atrasados anteriores devem ser cobrados por outra via.
+:::
+
+:::exemplo Na prática
+Um candidato ao CFO é eliminado no exame de saúde por uma condição que não está prevista no edital. Ele tem o edital e o laudo, documentos que provam os fatos de plano. Cabe MS, no prazo de 120 dias da ciência da eliminação. Se, ao contrário, ele precisar de uma perícia para provar que não tem a doença apontada, o MS não é adequado, por exigir dilação probatória.
+:::
+
+:::cp me
+Sobre o mandado de segurança, é correto afirmar que
+a) protege direito líquido e certo, comprovado de plano por prova documental.
+b) pode ser impetrado contra lei em tese.
+c) tem prazo prescricional de 2 anos.
+d) substitui a ação de cobrança.
+e) admite ampla produção de provas, inclusive testemunhal.
+= A | Não há dilação probatória; o prazo é decadencial de 120 dias; as Súmulas 266 e 269 afastam as alternativas sobre lei em tese e cobrança.
+:::
+
+## Liminar e procedimento
+
+O juiz pode **suspender o ato** que deu motivo ao pedido quando houver **fundamento relevante** e do ato puder resultar a **ineficácia** da medida, caso concedida ao final, facultado exigir caução (art. 7º, III). O STF, na ADI 4.296, declarou **inconstitucional** o dispositivo que proibia liminares em certas matérias, como a extensão de vantagens a servidores (art. 7º, § 2º), por restringir indevidamente o poder geral de cautela do juiz.
+
+Outros pontos do procedimento:
+
+- não cabem **honorários advocatícios** de sucumbência (art. 25 e Súmula 512 do STF);
+- a sentença que **concede** a segurança está sujeita ao **reexame necessário** (art. 14, § 1º);
+- o MS tem prioridade sobre todos os atos judiciais, **salvo habeas corpus** (art. 20).
+
+# Mandado de segurança coletivo
+
+:::doc Constituição Federal, art. 5º, LXX
+LXX - o mandado de segurança coletivo pode ser impetrado por:
+a) partido político com representação no Congresso Nacional;
+b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados;
+:::
+
+| Ponto | Regra |
+|---|---|
+| Partido político | na defesa de interesses legítimos relativos a seus integrantes ou à **finalidade partidária** (art. 21 da Lei nº 12.016/2009) |
+| Requisito de **um ano** de funcionamento | segundo o STF, aplica-se apenas às **associações**, não aos sindicatos e entidades de classe |
+| Autorização dos associados | **dispensada** (Súmula 629 do STF): é **substituição processual** |
+| Interesse de parte da categoria | a entidade pode impetrar ainda que a pretensão interesse apenas **parte** dos associados (Súmula 630 do STF) |
+| Direitos protegidos | **coletivos** e **individuais homogêneos** (art. 21, parágrafo único) |
+| Coisa julgada | limitada aos membros do grupo ou categoria substituídos (art. 22) |
+| Relação com o MS individual | não induz **litispendência**, mas o impetrante individual só se beneficia da decisão coletiva se **desistir** do seu MS em **30 dias** da ciência da impetração coletiva (art. 22, § 1º) |
+
+:::pegadinha Militares e associações
+Os militares não podem se **sindicalizar** (art. 142, § 3º, IV), mas podem integrar **associações**. Uma associação de oficiais da PM, constituída há mais de um ano, pode impetrar MS coletivo em defesa de seus associados, sem precisar da autorização individual de cada um.
+:::
+
+:::cp me
+Associação de praças da Polícia Militar, legalmente constituída e em funcionamento há dois anos, impetra mandado de segurança coletivo em favor de seus associados. Segundo o STF,
+a) a associação não tem legitimidade, por serem os militares proibidos de se sindicalizar.
+b) é necessária a autorização da assembleia geral, por maioria absoluta.
+c) só cabe se o direito for de toda a categoria.
+d) é necessária a autorização expressa de cada associado.
+e) a impetração independe da autorização dos associados.
+= E | É a Súmula 629; e a Súmula 630 admite a defesa de interesse de parte da categoria.
+:::
+
+# Mandado de injunção
+
+:::doc Constituição Federal, art. 5º, LXXI
+LXXI - conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania;
+:::
+
+## Requisitos
+
+1. Existência de **norma constitucional** que preveja um direito e dependa de regulamentação (norma de **eficácia limitada**).
+2. **Falta de norma regulamentadora**, total ou parcial (a lei existe, mas é insuficiente).
+3. **Inviabilidade** do exercício do direito por causa dessa falta.
+
+O MI pode ser **individual** (qualquer pessoa titular do direito) ou **coletivo** (art. 12 da Lei nº 13.300/2016: **Ministério Público**, **partido político** com representação no Congresso, **organização sindical, entidade de classe ou associação** em funcionamento há pelo menos um ano, e **Defensoria Pública**).
+
+## O que o juiz decide: as teorias
+
+| Teoria | Efeito da decisão |
+|---|---|
+| **Não concretista** | o Judiciário apenas declara a mora e dá **ciência** ao órgão omisso (posição antiga do STF) |
+| **Concretista geral** | o Judiciário supre a omissão com efeitos **para todos** |
+| **Concretista individual direta** | supre a omissão imediatamente, só para o **impetrante** |
+| **Concretista individual intermediária** | fixa **prazo** para o órgão omisso legislar; se não legislar, o Judiciário estabelece as **condições** para o exercício do direito pelo impetrante |
+
+:::doc Lei nº 13.300/2016, art. 8º
+Art. 8º Reconhecido o estado de mora legislativa, será deferida a injunção para:
+I - determinar prazo razoável para que o impetrado promova a edição da norma regulamentadora;
+II - estabelecer as condições em que se dará o exercício dos direitos, das liberdades ou das prerrogativas reclamados ou, se for o caso, as condições em que poderá o interessado promover ação própria visando a exercê-los, caso não seja suprida a mora legislativa no prazo determinado.
+Parágrafo único. Será dispensada a determinação a que se refere o inciso I do caput quando comprovado que o impetrado deixou de atender, em mandado de injunção anterior, ao prazo estabelecido para a edição da norma.
+:::
+
+A lei adotou, como regra, a teoria **concretista individual intermediária**. Quanto aos **efeitos subjetivos**, a decisão tem eficácia **entre as partes** (art. 9º), mas pode ser conferida eficácia **ultra partes** ou **erga omnes** quando isso for inerente ou indispensável ao exercício do direito (art. 9º, § 1º). Foi o que o STF fez na greve dos servidores (MI 670, 708 e 712).
+
+Se a norma regulamentadora for editada depois, ela produz efeitos **ex nunc** em relação aos beneficiados por decisão transitada em julgado, **salvo se a aplicação da norma editada lhes for mais favorável** (art. 11).
+
+:::juris Aposentadoria especial do servidor (Súmula Vinculante 33)
+Diante de vários mandados de injunção sobre a falta de lei para a aposentadoria especial de servidores expostos a agentes nocivos, o STF editou a SV 33: aplicam-se ao servidor público, no que couber, as regras do regime geral de previdência social sobre aposentadoria especial, até a edição de lei complementar específica.
+:::
+
+:::cp me
+Segundo a Lei nº 13.300/2016, reconhecida a mora legislativa no mandado de injunção, o juiz, em regra,
+a) extingue o processo, por violação da separação dos Poderes.
+b) apenas dá ciência ao órgão omisso.
+c) edita a norma regulamentadora com eficácia geral e definitiva.
+d) determina prazo razoável para a edição da norma e, se não suprida a mora, estabelece as condições para o exercício do direito.
+e) condena o Poder Legislativo ao pagamento de indenização.
+= D | É o art. 8º, que adota a posição concretista intermediária.
+:::
+
+# Resumo em pontos-chave
+
+- MS: direito líquido e certo (prova documental, sem dilação), residual (não HC nem HD), contra autoridade ou agente no exercício de atribuição pública.
+- Prazo de 120 dias da ciência, decadencial e constitucional (Súmula 632).
+- Não cabe: recurso administrativo com efeito suspensivo sem caução; decisão judicial com recurso suspensivo; coisa julgada; lei em tese (266); substituto de cobrança (269); gestão comercial de estatais. Efeitos patrimoniais só a partir da impetração (271).
+- Sem honorários; reexame necessário da sentença concessiva; ADI 4.296 derrubou as vedações de liminar.
+- MS coletivo: partido com representação no Congresso; sindicato, entidade de classe ou associação (1 ano só para associação). Sem autorização (629); parte da categoria (630); individual se beneficia se desistir em 30 dias.
+- MI: falta de norma regulamentadora que inviabilize direito constitucional. Coletivo: MP, partido, sindicato/entidade/associação, Defensoria.
+- Lei nº 13.300/2016: prazo para legislar e, depois, condições de exercício (concretista intermediária); efeitos inter partes, podendo ser ultra partes ou erga omnes; norma posterior ex nunc, salvo se mais favorável.
+
+# Bateria de questões
+
+:::cp me
+O direito de requerer mandado de segurança extingue-se decorridos
+a) 30 dias da publicação do ato.
+b) 60 dias da ciência do ato.
+c) 120 dias da ciência, pelo interessado, do ato impugnado.
+d) 1 ano do ato.
+e) 5 anos do ato.
+= C | É o art. 23 da Lei nº 12.016/2009.
+:::
+
+:::cp me
+Não cabe mandado de segurança contra
+a) ato de comandante que nega vista de processo disciplinar ao acusado.
+b) lei em tese.
+c) ato de diretor de universidade privada no exercício de função delegada.
+d) ato de autoridade estadual que elimina candidato de concurso.
+e) ato de secretário que nega certidão.
+= B | É a Súmula 266 do STF.
+:::
+
+:::cp me
+Segundo a Lei nº 12.016/2009, não se concederá mandado de segurança quando se tratar de
+a) ato praticado por particular no exercício de função delegada.
+b) ato de autoridade municipal.
+c) ato do qual caiba recurso administrativo com efeito suspensivo, independentemente de caução.
+d) ato que envolva questão jurídica complexa.
+e) ato de autoridade federal.
+= C | É o art. 5º, I, da lei.
+:::
+
+:::cp me
+O mandado de segurança coletivo pode ser impetrado por
+a) Prefeito Municipal.
+b) partido político sem representação parlamentar.
+c) Defensoria Pública, por expressa previsão constitucional.
+d) qualquer cidadão.
+e) partido político com representação no Congresso Nacional.
+= E | É o art. 5º, LXX, a.
+:::
+
+:::cp me
+Segundo a Súmula 271 do STF, a concessão de mandado de segurança
+a) substitui a ação de cobrança.
+b) produz efeitos apenas após o trânsito em julgado.
+c) produz efeitos patrimoniais desde a data do ato ilegal.
+d) não produz efeitos patrimoniais em relação a período pretérito, que devem ser reclamados administrativamente ou pela via judicial própria.
+e) obriga a Administração a pagar indenização por danos morais.
+= D | O MS não é substituto de ação de cobrança.
+:::
+
+:::cp me
+O impetrante de mandado de segurança individual que deseja beneficiar-se da decisão proferida em mandado de segurança coletivo deve
+a) aguardar o julgamento de ambos.
+b) requerer a desistência de seu mandado de segurança no prazo de 30 dias a contar da ciência comprovada da impetração coletiva.
+c) ingressar como litisconsorte no processo coletivo.
+d) obter autorização da entidade impetrante.
+e) propor nova ação ordinária.
+= B | É o art. 22, § 1º, da Lei nº 12.016/2009.
+:::
+
+:::cp me
+O mandado de injunção é cabível quando
+a) a falta de norma regulamentadora tornar inviável o exercício de direitos e liberdades constitucionais.
+b) houver lei inconstitucional em vigor.
+c) o impetrante pretender anular ato lesivo ao patrimônio público.
+d) houver dados incorretos em banco de dados público.
+e) houver lesão a direito líquido e certo por ato de autoridade.
+= A | É o art. 5º, LXXI.
+:::
+
+:::cp me
+Pode impetrar mandado de injunção coletivo, segundo a Lei nº 13.300/2016,
+a) qualquer cidadão.
+b) a Defensoria Pública.
+c) o Advogado-Geral da União.
+d) o Presidente do Senado.
+e) a Mesa da Câmara Municipal.
+= B | O art. 12 também legitima o MP, partidos com representação no Congresso e entidades de classe, sindicatos e associações.
+:::
+
+:::cp me
+A norma regulamentadora editada após a decisão em mandado de injunção transitada em julgado
+a) produz efeitos ex nunc em relação aos beneficiados, salvo se a sua aplicação lhes for mais favorável.
+b) não se aplica aos beneficiados pela decisão.
+c) anula a decisão judicial.
+d) depende de nova ação para ser aplicada.
+e) produz efeitos retroativos em qualquer caso.
+= A | É o art. 11 da Lei nº 13.300/2016.
+:::
+
+:::cp me
+Considere as afirmações sobre o mandado de segurança.
+I. Não cabe condenação ao pagamento de honorários advocatícios de sucumbência.
+II. A sentença que concede a segurança está sujeita ao duplo grau de jurisdição obrigatório.
+III. A controvérsia sobre matéria de direito impede a concessão da segurança.
+Está correto o que se afirma em
+a) II e III, apenas.
+b) I, II e III.
+c) I, apenas.
+d) III, apenas.
+e) I e II, apenas.
+= E | A Súmula 625 do STF afirma que a controvérsia sobre matéria de direito não impede a concessão.
+:::

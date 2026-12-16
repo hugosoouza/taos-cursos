@@ -1,0 +1,239 @@
+---
+id: pmo-ppen-5-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Provas
+etapa: 3
+total: 4
+titulo: Meios de obtenção de prova e interceptação telefônica (Lei nº 9.296/1996)
+tempo: 90
+objetivos: Distinguir meio de prova e meio de obtenção de prova ; Aplicar as regras de busca domiciliar e busca pessoal na atividade policial ; Dominar os requisitos, o prazo e o procedimento da interceptação telefônica ; Conhecer a captação ambiental e os crimes da Lei 9.296/1996
+---
+# Introdução
+
+**Meio de prova** é aquilo que leva o fato ao juiz, como o depoimento ou o laudo. **Meio de obtenção de prova** é o procedimento usado para **encontrar** e colher elementos de prova, normalmente na investigação: a busca e apreensão, a interceptação telefônica, a captação ambiental, a infiltração de agentes, a colaboração premiada.
+
+Esses meios interferem em direitos fundamentais, como a **inviolabilidade do domicílio** e o **sigilo das comunicações**. Por isso têm requisitos rígidos, e o descumprimento leva à ilicitude da prova. Para o policial militar, a busca pessoal e a busca domiciliar são parte da rotina, e a interceptação é cada vez mais usada nas operações integradas.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Busca pessoal** independe de mandado quando houver **prisão** ou **fundada suspeita** (art. 244).
+- **Busca domiciliar** com mandado: só **durante o dia**. Sem mandado: **flagrante, desastre, socorro**.
+- Interceptação: só para crimes punidos com **reclusão**, com **indícios razoáveis** de autoria, quando a prova **não puder ser feita por outros meios**.
+- Prazo de **15 dias**, renovável por igual período, comprovada a **indispensabilidade**.
+:::
+
+# Busca e apreensão
+
+:::doc Constituição Federal, art. 5º, XI
+XI - a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial;
+:::
+
+| | Busca domiciliar | Busca pessoal |
+|---|---|---|
+| **Fundamento** | **fundadas razões** (art. 240, § 1º) | **fundada suspeita** de que a pessoa oculte arma proibida ou objetos ligados ao crime (art. 240, § 2º) |
+| **Mandado** | exige ordem **judicial**, salvo flagrante, desastre, socorro ou consentimento válido do morador | **independe** de mandado no caso de **prisão**, de **fundada suspeita** ou quando feita no curso de busca domiciliar (art. 244) |
+| **Horário** | com mandado, **durante o dia**; cumprir mandado de busca domiciliar **após as 21h ou antes das 5h** é crime de abuso de autoridade (art. 22, § 1º, III, da Lei 13.869/2019) | qualquer horário |
+| **Particularidades** | o mandado indica a casa e o morador, o motivo e os fins da diligência (art. 243); a busca deve ser feita com moderação | a busca em **mulher** é feita por **outra mulher**, se não importar retardamento ou prejuízo da diligência (art. 249) |
+
+| Situação | Tratamento |
+|---|---|
+| **Veículo** | equiparado à **busca pessoal**; exceção: quando usado como **moradia**, como a cabine-leito de caminhão ou o trailer |
+| **Escritório de advocacia** | só por decisão judicial **fundamentada**, com mandado **específico** e na presença de representante da **OAB** (art. 7º, § 6º, da Lei 8.906/1994) |
+| **Consentimento do morador** | o STJ exige que seja **livre e comprovado**, de preferência por escrito e com registro em áudio e vídeo; o ônus da prova é do Estado |
+
+:::exemplo Na prática
+Uma guarnição persegue um suspeito de roubo, que entra correndo em uma casa. Há **flagrante** e perseguição contínua: os policiais podem entrar sem mandado, a qualquer hora. Já se a informação é apenas de que um foragido "costuma dormir" naquela casa, a entrada exige **mandado judicial** e deve ocorrer de dia. Nesse caso, a guarnição pode cercar o imóvel e aguardar o amanhecer ou a chegada do mandado.
+:::
+
+:::cp me
+Segundo o CPP, a busca pessoal independerá de mandado
+a) somente durante o dia.
+b) apenas em locais públicos com autorização do comandante.
+c) apenas quando o suspeito consentir.
+d) em qualquer hipótese, a critério do policial.
+e) no caso de prisão ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito.
+= E | Art. 244 do CPP.
+:::
+
+# Interceptação telefônica: requisitos
+
+:::doc Constituição Federal, art. 5º, XII
+XII - é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal;
+:::
+
+:::doc Lei 9.296/1996, art. 2º
+Art. 2º Não será admitida a interceptação de comunicações telefônicas quando ocorrer qualquer das seguintes hipóteses: I - não houver indícios razoáveis da autoria ou participação em infração penal; II - a prova puder ser feita por outros meios disponíveis; III - o fato investigado constituir infração penal punida, no máximo, com pena de detenção.
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Abrangência** (art. 1º, parágrafo único) | aplica-se também ao fluxo de comunicações em sistemas de **informática e telemática** |
+| **Finalidade** | só para **investigação criminal** ou **instrução processual penal** |
+| **Reserva de jurisdição** | só o **juiz** pode autorizar; nem o MP nem CPI podem decretá-la |
+| **Quem pede** (art. 3º) | a **autoridade policial**, na investigação, e o **Ministério Público**, na investigação e na instrução; o texto admite decretação de ofício, mas, no modelo acusatório, a doutrina restringe essa possibilidade |
+| **Pedido** (art. 4º) | demonstra a necessidade e os meios a empregar; excepcionalmente pode ser **verbal**, reduzido a termo; o juiz decide em **24 horas** |
+| **Prazo** (art. 5º) | **15 dias**, renovável por igual tempo, uma vez comprovada a **indispensabilidade**; o STF admite **renovações sucessivas**, desde que fundamentadas |
+| **Sigilo** (art. 8º) | corre em **autos apartados**, apensados aos autos do processo só depois da conclusão das diligências |
+| **Inutilização** (art. 9º) | a gravação que não interessar à prova é inutilizada por decisão judicial, facultada a presença do acusado ou de seu representante |
+
+:::pegadinha Interceptação, escuta e gravação não são a mesma coisa
+- **Interceptação**: terceiro capta a conversa **sem conhecimento** dos interlocutores. Exige ordem judicial (Lei 9.296).
+- **Escuta**: terceiro capta a conversa com o **conhecimento de um** dos interlocutores.
+- **Gravação clandestina**: um dos **próprios interlocutores** grava a conversa sem que o outro saiba. Para o STF, é **lícita** como prova quando não há causa legal de sigilo ou reserva da conversa.
+- **Registros telefônicos** (quem ligou para quem, e quando) não são interceptação: o acesso exige ordem judicial, mas não segue a Lei 9.296.
+:::
+
+:::cp me
+Não será admitida a interceptação de comunicações telefônicas quando o fato investigado constituir infração penal punida, no máximo, com pena de
+a) reclusão superior a 8 anos.
+b) multa cumulada com reclusão.
+c) reclusão.
+d) detenção.
+e) reclusão superior a 4 anos.
+= D | Art. 2º, III, da Lei 9.296/1996.
+:::
+
+# Captação ambiental, encontro fortuito e crimes
+
+| Captação ambiental (art. 8º-A, incluído pelo Pacote Anticrime) | |
+|---|---|
+| **Quem pede** | autoridade policial ou MP; decisão **judicial** |
+| **Requisitos** | a prova não puder ser feita por outros meios igualmente eficazes, e houver elementos probatórios razoáveis de autoria e participação em infrações com pena máxima **superior a 4 anos** ou em infrações conexas |
+| **Prazo** | **15 dias**, renovável por iguais períodos se comprovada a indispensabilidade e quando presente atividade criminal **permanente, habitual ou continuada** |
+
+| Crime | Pena |
+|---|---|
+| Realizar interceptação de comunicações telefônicas, de informática ou telemática, promover escuta ambiental ou quebrar segredo da Justiça, **sem autorização judicial** ou com objetivos não autorizados em lei (art. 10) | reclusão de **2 a 4 anos** e multa |
+| Realizar **captação ambiental** de sinais para investigação ou instrução criminal **sem autorização judicial**, quando exigida (art. 10-A) | reclusão de **2 a 4 anos** e multa; **não há crime** se a captação for feita por **um dos interlocutores** |
+
+:::juris Encontro fortuito na interceptação
+O STF e o STJ admitem a utilização de provas obtidas fortuitamente em interceptação **legalmente autorizada**, inclusive de crimes punidos com **detenção**, quando conexos ao crime investigado, e também contra terceiros não investigados. O que importa é a **licitude** da medida original.
+:::
+
+:::cp me
+Durante interceptação judicialmente autorizada para apurar tráfico de drogas, surgem conversas que revelam crime de ameaça, punido com detenção, conexo ao tráfico. Segundo a jurisprudência, essa prova
+a) deve ser inutilizada imediatamente.
+b) é ilícita, pois a ameaça é punida com detenção.
+c) pode ser utilizada, pois foi obtida fortuitamente em interceptação lícita e o crime é conexo.
+d) só pode ser usada pela defesa.
+e) depende de nova interceptação.
+= C | Encontro fortuito em interceptação lícita.
+:::
+
+# Resumo em pontos-chave
+
+- Meio de prova leva o fato ao juiz; meio de obtenção encontra a prova (busca, interceptação, captação, infiltração, colaboração).
+- Domicílio: flagrante, desastre, socorro ou, de dia, ordem judicial. Mandado após 21h ou antes das 5h: abuso de autoridade. Consentimento livre e comprovado.
+- Busca pessoal: fundada suspeita; sem mandado na prisão, na fundada suspeita e na busca domiciliar; mulher por mulher. Veículo equiparado, salvo moradia. Escritório de advocacia: mandado específico e OAB.
+- Interceptação: reserva de jurisdição; não cabe sem indícios razoáveis, se houver outro meio ou para crime punido só com detenção; delegado e MP pedem; 15 dias renováveis; autos apartados; inutilização do que não interessa.
+- Gravação por interlocutor é lícita (STF). Registros telefônicos não são interceptação.
+- Captação ambiental: pena máxima acima de 4 anos; 15 dias renováveis. Crimes dos arts. 10 e 10-A: 2 a 4 anos. Encontro fortuito válido se a medida for lícita.
+
+# Bateria de questões
+
+:::cp me
+A entrada em casa alheia sem consentimento do morador, por determinação judicial, só pode ocorrer
+a) a qualquer hora.
+b) durante o dia.
+c) durante a noite.
+d) com a presença do juiz.
+e) com a presença do MP.
+= B | Art. 5º, XI, da CF.
+:::
+
+:::cp me
+Segundo a Lei 13.869/2019, constitui crime de abuso de autoridade cumprir mandado de busca e apreensão domiciliar
+a) após as 21h ou antes das 5h.
+b) aos domingos.
+c) sem a presença do MP.
+d) com uso de algemas.
+e) entre 6h e 18h.
+= A | Art. 22, § 1º, III, da Lei 13.869/2019.
+:::
+
+:::cp me
+A busca em mulher será feita
+a) somente com a presença de advogado.
+b) sempre por policial feminina, sob pena de nulidade absoluta.
+c) por outra mulher, se não importar retardamento ou prejuízo da diligência.
+d) somente na delegacia.
+e) apenas com mandado judicial.
+= C | Art. 249 do CPP.
+:::
+
+:::cp me
+A busca em veículo, em regra,
+a) só pode ser feita durante o dia.
+b) depende de autorização do DETRAN.
+c) exige mandado judicial.
+d) equipara-se à busca pessoal, salvo quando o veículo é utilizado como moradia.
+e) é proibida sem a presença do proprietário.
+= D | Jurisprudência do STF e do STJ.
+:::
+
+:::cp me
+A interceptação das comunicações telefônicas poderá ser determinada pelo juiz a requerimento
+a) de CPI, diretamente à operadora.
+b) do comandante da unidade policial.
+c) do defensor do investigado.
+d) da vítima, exclusivamente.
+e) da autoridade policial, na investigação criminal, ou do Ministério Público, na investigação e na instrução processual penal.
+= E | Art. 3º da Lei 9.296/1996.
+:::
+
+:::cp me
+O prazo da interceptação telefônica é de
+a) 30 dias, improrrogável.
+b) 15 dias, renovável por igual tempo, uma vez comprovada a indispensabilidade do meio de prova.
+c) 60 dias, renovável uma vez.
+d) 10 dias, improrrogável.
+e) 15 dias, improrrogável.
+= B | Art. 5º da Lei 9.296/1996.
+:::
+
+:::cp me
+Excepcionalmente, o pedido de interceptação poderá ser formulado verbalmente, desde que
+a) estejam presentes os pressupostos que autorizem a interceptação, caso em que a concessão será condicionada à sua redução a termo.
+b) haja concordância do investigado.
+c) o crime seja hediondo.
+d) a vítima autorize.
+e) o juiz esteja de plantão.
+= A | Art. 4º, § 1º, da Lei 9.296/1996.
+:::
+
+:::cp me
+A gravação de conversa feita por um dos interlocutores sem o conhecimento do outro, segundo o STF,
+a) é crime previsto na Lei 9.296/1996.
+b) só vale para a defesa.
+c) é sempre ilícita.
+d) é lícita, salvo quando houver causa legal específica de sigilo ou reserva da conversa.
+e) depende de autorização judicial prévia.
+= D | Tema 237 do STF.
+:::
+
+:::cp me
+A captação ambiental, prevista no art. 8º-A da Lei 9.296/1996, é cabível em infrações penais com pena máxima
+a) superior a 8 anos.
+b) de qualquer duração.
+c) inferior a 4 anos.
+d) superior a 2 anos.
+e) superior a 4 anos, ou em infrações conexas.
+= E | Art. 8º-A, II, da Lei 9.296/1996.
+:::
+
+:::cp me
+Realizar interceptação de comunicações telefônicas sem autorização judicial é crime punido com
+a) detenção de 1 a 3 anos.
+b) detenção de 6 meses a 1 ano.
+c) reclusão de 2 a 4 anos e multa.
+d) reclusão de 4 a 8 anos.
+e) apenas multa.
+= C | Art. 10 da Lei 9.296/1996.
+:::

@@ -1,0 +1,311 @@
+---
+id: pmo-const-3-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Constitucional
+materia_curta: Direito Constitucional
+assunto: Controle de constitucionalidade
+etapa: 3
+total: 5
+titulo: ADI, ADC, ADO e ADPF
+tempo: 90
+objetivos: Identificar os legitimados do art. 103 e a exigência de pertinência temática ; Saber o objeto de cada ação do controle concentrado ; Conhecer o procedimento e os quóruns da Lei nº 9.868/1999 ; Entender os efeitos das decisões e o caráter subsidiário da ADPF
+---
+# Introdução
+
+Grande parte das discussões que mudaram a atuação da polícia no Rio de Janeiro passou por uma ação de controle concentrado. A ADPF 635, conhecida como ADPF das Favelas, levou o STF a fixar regras para operações policiais em comunidades durante e depois da pandemia, como uso de câmeras corporais e presença de ambulâncias. Ações desse tipo produzem decisões que valem para todos e vinculam a Administração.
+
+Nesta aula você vai estudar as quatro ações do controle concentrado no STF: ADI, ADC, ADO e ADPF. É o tema mais detalhado do controle de constitucionalidade e o que mais rende questões, quase sempre com base na literalidade do art. 103 da Constituição e das Leis nº 9.868/1999 e nº 9.882/1999.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Nove legitimados (art. 103). **Especiais**, que precisam de **pertinência temática**: Mesa de Assembleia Legislativa ou da Câmara Legislativa, Governador e confederação sindical ou entidade de classe de âmbito nacional.
+- ADI: lei ou ato normativo **federal ou estadual**. ADC: lei ou ato normativo **federal**, com **controvérsia judicial relevante**. ADPF: **subsidiária**, alcança lei **municipal** e **anterior à Constituição**.
+- Quóruns: sessão com **8 ministros**; decisão com **6 votos** (maioria absoluta); modulação com **2/3**.
+- Não cabe **desistência**, **intervenção de terceiros** nem **ação rescisória**. Cabe **amicus curiae**.
+:::
+
+# Legitimados (art. 103)
+
+:::doc Constituição Federal, art. 103, caput
+Art. 103. Podem propor a ação direta de inconstitucionalidade e a ação declaratória de constitucionalidade:
+I - o Presidente da República;
+II - a Mesa do Senado Federal;
+III - a Mesa da Câmara dos Deputados;
+IV - a Mesa de Assembléia Legislativa ou da Câmara Legislativa do Distrito Federal;
+V - o Governador de Estado ou do Distrito Federal;
+VI - o Procurador-Geral da República;
+VII - o Conselho Federal da Ordem dos Advogados do Brasil;
+VIII - partido político com representação no Congresso Nacional;
+IX - confederação sindical ou entidade de classe de âmbito nacional.
+:::
+
+Os mesmos legitimados podem propor a **ADO** (Lei nº 9.868/1999, art. 12-A) e a **ADPF** (Lei nº 9.882/1999, art. 2º, I). Desde a EC nº 45/2004, a ADC tem os mesmos legitimados da ADI.
+
+## Universais e especiais
+
+| Universais (sem pertinência temática) | Especiais (com pertinência temática) |
+|---|---|
+| Presidente da República | Mesa de Assembleia Legislativa ou da Câmara Legislativa do DF |
+| Mesa do Senado e Mesa da Câmara | Governador de Estado ou do DF |
+| Procurador-Geral da República | Confederação sindical ou entidade de classe de âmbito nacional |
+| Conselho Federal da OAB | |
+| Partido político com representação no Congresso | |
+
+**Pertinência temática** é a relação entre o objeto da ação e os interesses do legitimado. O Governador do Rio de Janeiro pode impugnar lei de outro Estado, desde que ela afete os interesses do RJ.
+
+:::pegadinha Detalhes que derrubam candidatos
+- Legitimado é a **Mesa** das Casas, e não o Presidente do Senado ou da Câmara.
+- Partido político: basta **um parlamentar** em qualquer das Casas. A representação é verificada na **data da propositura**; a perda superveniente não prejudica a ação.
+- Partidos, confederações e entidades de classe precisam de **advogado**. Os demais legitimados têm capacidade postulatória própria.
+- **Não** são legitimados: Prefeito, Mesa de Câmara Municipal, Conselho Seccional da OAB, sindicatos e federações sindicais, Advogado-Geral da União, cidadão.
+:::
+
+:::cp me
+Entre os legitimados à propositura de ação direta de inconstitucionalidade, deve demonstrar pertinência temática
+a) o Presidente da República.
+b) o Procurador-Geral da República.
+c) o Conselho Federal da OAB.
+d) o Governador de Estado.
+e) partido político com representação no Congresso Nacional.
+= D | Governador, Mesa de Assembleia e confederação ou entidade de classe nacional são legitimados especiais.
+:::
+
+# ADI: ação direta de inconstitucionalidade
+
+## Objeto
+
+Cabe ADI contra **lei ou ato normativo federal ou estadual** (art. 102, I, a), editado **depois da Constituição** e **em vigor**. Incluem-se emendas constitucionais, leis de todas as espécies, medidas provisórias, decretos autônomos, resoluções e regimentos de tribunais, e tratados internacionais.
+
+Normas do **Distrito Federal** podem ser objeto de ADI quando editadas no exercício de competência **estadual**; se forem de natureza municipal, não.
+
+**Não cabe ADI** contra:
+
+- lei **municipal** em face da Constituição Federal;
+- norma **anterior** à Constituição (caso de recepção, discutível em ADPF);
+- normas constitucionais **originárias**;
+- atos **regulamentares** que apenas desrespeitam a lei (ofensa reflexa);
+- **súmulas** de tribunais;
+- lei **revogada** ou de eficácia exaurida (a revogação durante o processo, em regra, prejudica a ação).
+
+## Procedimento (Lei nº 9.868/1999)
+
+- O relator pede **informações** aos órgãos que editaram a norma.
+- O **Advogado-Geral da União** é citado para **defender** a norma impugnada (art. 103, § 3º, da CF). O STF admite que ele deixe de defendê-la quando já houver decisão da Corte pela inconstitucionalidade.
+- O **Procurador-Geral da República** é ouvido em todos os processos de competência do STF (art. 103, § 1º).
+- **Não se admite desistência** (art. 5º) nem **intervenção de terceiros** (art. 7º).
+- O relator pode admitir o **amicus curiae** (amigo da Corte), considerando a relevância da matéria e a representatividade do postulante (art. 7º, § 2º).
+- Não há **prazo** para propor a ação: a inconstitucionalidade não se convalida pelo tempo.
+
+## Medida cautelar
+
+É concedida pela **maioria absoluta** dos membros do Tribunal (art. 10), salvo no recesso. Tem eficácia **contra todos** e, em regra, efeitos **ex nunc**, salvo se o Tribunal conceder eficácia retroativa (art. 11, § 1º). A concessão torna aplicável a legislação anterior, se existente, salvo manifestação expressa em contrário (art. 11, § 2º).
+
+## Decisão final
+
+| Ponto | Regra |
+|---|---|
+| Quórum de instalação | presença de pelo menos **8 ministros** (art. 22) |
+| Quórum de decisão | **6 votos** em um sentido (art. 23) |
+| Recursos | **irrecorrível**, salvo **embargos de declaração**; não cabe **ação rescisória** (art. 26) |
+| Efeitos | **contra todos**, **ex tunc** em regra e **vinculantes** para os demais órgãos do Judiciário e a Administração direta e indireta, federal, estadual e municipal (art. 28, parágrafo único, e art. 102, § 2º, da CF) |
+| Modulação | **2/3** dos membros (art. 27) |
+
+:::atencao
+O efeito vinculante **não alcança o Poder Legislativo** na sua função de legislar: o Parlamento pode editar nova lei com o mesmo conteúdo, o que evita a "fossilização" da Constituição. Também não vincula o próprio Plenário do STF, que pode rever seu entendimento.
+:::
+
+:::cp me
+Em ação direta de inconstitucionalidade, segundo a Lei nº 9.868/1999,
+a) admite-se a desistência, se houver concordância do AGU.
+b) admite-se a intervenção de terceiros como assistentes.
+c) a decisão de mérito exige a manifestação de pelo menos seis ministros em um mesmo sentido.
+d) cabe ação rescisória contra a decisão final.
+e) a cautelar pode ser concedida por qualquer ministro, a qualquer tempo.
+= C | Os arts. 5º, 7º, 23 e 26 tratam desses pontos. A cautelar, fora do recesso, depende da maioria absoluta.
+:::
+
+# ADC: ação declaratória de constitucionalidade
+
+Criada pela **EC nº 3/1993**, serve para afastar a insegurança gerada por decisões judiciais conflitantes sobre uma lei.
+
+- **Objeto**: lei ou ato normativo **federal** (não cabe contra lei estadual).
+- **Requisito**: comprovação de **controvérsia judicial relevante** sobre a aplicação da norma (art. 14, III).
+- Não há citação do AGU, porque não há norma a ser defendida contra ataque.
+- A cautelar pode determinar que juízes e tribunais **suspendam o julgamento** dos processos que envolvam a aplicação da lei, por até 180 dias (art. 21).
+
+:::juris Caráter dúplice ou ambivalente
+ADI e ADC são ações de **sinal trocado**. Se a ADI for julgada improcedente, a lei é declarada constitucional; se a ADC for julgada improcedente, a lei é declarada inconstitucional (art. 24 da Lei nº 9.868/1999).
+:::
+
+# ADO: ação direta de inconstitucionalidade por omissão
+
+Combate a **omissão** do Poder Público em adotar medida para tornar efetiva norma constitucional. Tem os mesmos legitimados da ADI.
+
+:::doc Constituição Federal, art. 103, § 2º
+§ 2º Declarada a inconstitucionalidade por omissão de medida para tornar efetiva norma constitucional, será dada ciência ao Poder competente para a adoção das providências necessárias e, em se tratando de órgão administrativo, para fazê-lo em trinta dias.
+:::
+
+Para o Poder Legislativo, a decisão dá **ciência**, sem prazo constitucional. Para **órgão administrativo**, o prazo é de **30 dias**, ou outro razoável fixado pelo Tribunal (Lei nº 9.868/1999, art. 12-H, § 1º).
+
+:::pegadinha ADO x mandado de injunção
+A **ADO** é processo objetivo, proposto pelos legitimados do art. 103, com efeitos gerais. O **mandado de injunção** é ação de qualquer pessoa que tenha um direito inviabilizado pela falta de norma, em processo subjetivo. Ambos combatem omissões, mas com legitimidade e finalidade diferentes.
+:::
+
+# ADPF: arguição de descumprimento de preceito fundamental
+
+Prevista no art. 102, § 1º, da Constituição e regulada pela **Lei nº 9.882/1999**.
+
+- **Objeto**: evitar ou reparar lesão a **preceito fundamental** resultante de **ato do Poder Público**, inclusive quando houver controvérsia constitucional relevante sobre lei ou ato normativo **federal, estadual ou municipal**, **incluídos os anteriores à Constituição** (art. 1º).
+- **Preceito fundamental**: a lei não o define. O STF inclui os princípios fundamentais (arts. 1º a 4º), os direitos e garantias fundamentais, as cláusulas pétreas e os princípios sensíveis.
+- **Subsidiariedade**: não será admitida quando houver **outro meio eficaz** de sanar a lesividade (art. 4º, § 1º). O STF entende que o "outro meio" deve ser de controle concentrado, com a mesma efetividade.
+- **Liminar**: maioria absoluta; em caso de extrema urgência, perigo de lesão grave ou recesso, o **relator** pode concedê-la, *ad referendum* do Plenário (art. 5º, § 1º).
+- **Decisão**: mesmos quóruns da ADI; irrecorrível; não cabe rescisória; eficácia contra todos e efeito vinculante.
+
+:::exemplo Na prática
+A ADPF 635 discutiu a **política de segurança pública** do Estado do Rio de Janeiro, um conjunto de atos e omissões do Poder Público, e não uma lei específica. Por isso não caberia ADI. A ADPF permitiu ao STF fixar medidas como a restrição de operações próximas a escolas e hospitais, a preservação de locais de crime e a obrigatoriedade de câmeras corporais, com efeitos sobre toda a atuação policial no Estado.
+:::
+
+:::cp me
+Lei municipal anterior à Constituição de 1988, que se alega incompatível com preceito fundamental, pode ser impugnada no controle concentrado por meio de
+a) ADPF.
+b) ADO.
+c) representação interventiva.
+d) ADI.
+e) ADC.
+= A | A ADPF alcança atos municipais e anteriores à Constituição, que não podem ser objeto de ADI.
+:::
+
+## Fungibilidade
+
+O STF admite a **fungibilidade** entre ADI e ADPF: uma ADPF proposta quando cabia ADI pode ser conhecida como ADI, e vice-versa, desde que presentes os requisitos da ação correta e não haja erro grosseiro.
+
+# Quadro comparativo
+
+| | ADI | ADC | ADO | ADPF |
+|---|---|---|---|---|
+| Objeto | lei federal ou estadual | lei federal | omissão | ato do Poder Público (inclusive municipal e pré-constitucional) |
+| Requisito especial | | controvérsia judicial relevante | omissão inconstitucional | subsidiariedade |
+| AGU defende | sim | não | em regra não | não |
+| Legitimados | art. 103 | art. 103 | art. 103 | art. 103 |
+
+# Resumo em pontos-chave
+
+- Legitimados: Presidente, Mesas do Senado e da Câmara, Mesa de AL ou CLDF, Governador, PGR, CFOAB, partido com representação no Congresso, confederação sindical ou entidade de classe nacional.
+- Pertinência temática: Mesa de AL, Governador, confederação ou entidade de classe.
+- ADI: lei federal ou estadual, posterior à CF e em vigor. Não cabe: lei municipal x CF, pré-constitucional, norma originária, ofensa reflexa, súmula.
+- AGU defende a norma; PGR opina; sem desistência, sem intervenção de terceiros; amicus curiae admitido.
+- Cautelar: maioria absoluta, ex nunc em regra. Mérito: 8 presentes, 6 votos; irrecorrível (só embargos); sem rescisória; erga omnes, ex tunc, vinculante (não para o Legislativo). Modulação: 2/3.
+- ADC: lei federal; controvérsia judicial relevante; caráter dúplice com a ADI.
+- ADO: ciência ao Poder; órgão administrativo, 30 dias.
+- ADPF: preceito fundamental, ato do Poder Público, inclusive municipal e anterior à CF; subsidiária; relator pode dar liminar em urgência ad referendum.
+
+# Bateria de questões
+
+:::cp me
+Não possui legitimidade para propor ação direta de inconstitucionalidade perante o STF
+a) o Conselho Federal da Ordem dos Advogados do Brasil.
+b) o Prefeito de capital.
+c) o Governador do Distrito Federal.
+d) a Mesa do Senado Federal.
+e) a Mesa da Câmara Legislativa do Distrito Federal.
+= B | O art. 103 não inclui autoridades municipais.
+:::
+
+:::cp me
+Partido político que tinha um deputado federal quando propôs ADI perde a sua representação no Congresso durante o processo. Segundo o STF,
+a) o processo é suspenso até nova eleição.
+b) o PGR deve assumir o polo ativo.
+c) a ação se converte em ADPF.
+d) a ação deve ser extinta por ilegitimidade superveniente.
+e) a legitimidade é aferida no momento da propositura, e a ação prossegue.
+= E | A perda superveniente de representação não afeta a ação já proposta.
+:::
+
+:::cp me
+Na ação direta de inconstitucionalidade, cabe ao Advogado-Geral da União
+a) propor a ação.
+b) defender o ato ou texto impugnado.
+c) julgar a medida cautelar.
+d) atuar como fiscal da lei.
+e) recorrer da decisão final.
+= B | É o art. 103, § 3º. O STF admite que ele deixe de defender norma já declarada inconstitucional pela Corte.
+:::
+
+:::cp me
+A ação declaratória de constitucionalidade
+a) exige a demonstração de controvérsia judicial relevante sobre a aplicação da norma federal.
+b) tem como legitimados apenas o Presidente, as Mesas do Congresso e o PGR.
+c) exige a citação do AGU para defender a norma.
+d) não tem efeito vinculante.
+e) pode ter por objeto lei estadual.
+= A | É o art. 14, III, da Lei nº 9.868/1999; a EC nº 45/2004 igualou os legitimados aos da ADI.
+:::
+
+:::cp me
+Declarada a inconstitucionalidade por omissão de medida a cargo de órgão administrativo, será dada ciência para que este adote as providências necessárias no prazo de
+a) 10 dias.
+b) 15 dias.
+c) 30 dias.
+d) 60 dias.
+e) 180 dias.
+= C | É o art. 103, § 2º, da Constituição.
+:::
+
+:::cp me
+Sobre a ADPF, é correto afirmar que
+a) não alcança normas anteriores à Constituição.
+b) sua decisão não tem efeito vinculante.
+c) pode ser proposta por qualquer cidadão.
+d) não será admitida quando houver outro meio eficaz de sanar a lesividade.
+e) não alcança atos municipais.
+= D | É o princípio da subsidiariedade (art. 4º, § 1º, da Lei nº 9.882/1999).
+:::
+
+:::cp me
+A decisão de mérito em ADI
+a) pode ser rescindida em dois anos.
+b) só produz efeitos após resolução do Senado.
+c) vincula o Poder Legislativo na sua função de legislar.
+d) admite recurso extraordinário.
+e) é irrecorrível, ressalvados os embargos de declaração, e não pode ser objeto de ação rescisória.
+= E | É o art. 26 da Lei nº 9.868/1999.
+:::
+
+:::cp me
+O julgamento de ADI só pode ser iniciado com a presença de, no mínimo,
+a) sete ministros.
+b) oito ministros.
+c) nove ministros.
+d) onze ministros.
+e) seis ministros.
+= B | É o quórum de instalação do art. 22; a decisão exige seis votos.
+:::
+
+:::cp me
+Considere as afirmações sobre o amicus curiae no controle concentrado.
+I. Pode ser admitido pelo relator, considerando a relevância da matéria e a representatividade do postulante.
+II. É forma de intervenção de terceiros admitida amplamente na ADI.
+III. Contribui para pluralizar o debate constitucional.
+Está correto o que se afirma em
+a) I, II e III.
+b) I, apenas.
+c) II, apenas.
+d) I e III, apenas.
+e) II e III, apenas.
+= D | A Lei nº 9.868/1999 veda a intervenção de terceiros, admitindo o amicus curiae como figura própria.
+:::
+
+:::cp me
+A medida cautelar em ADI, concedida pelo STF, em regra
+a) produz efeitos ex nunc e torna aplicável a legislação anterior, se existente, salvo manifestação expressa em contrário.
+b) tem eficácia apenas entre as partes.
+c) pode ser concedida pelo relator em qualquer caso.
+d) suspende a vigência da Constituição.
+e) produz efeitos retroativos.
+= A | É o art. 11, §§ 1º e 2º, da Lei nº 9.868/1999.
+:::

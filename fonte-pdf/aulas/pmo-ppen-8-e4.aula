@@ -1,0 +1,221 @@
+---
+id: pmo-ppen-8-e4
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Procedimentos
+etapa: 4
+total: 5
+titulo: Crimes de responsabilidade dos funcionários públicos
+tempo: 90
+objetivos: Identificar quando se aplica o procedimento especial dos arts. 513 a 518 do CPP ; Dominar a defesa preliminar do art. 514 e a Súmula 330 do STJ ; Distinguir crimes funcionais, crimes de responsabilidade e infrações político-administrativas ; Conhecer as regras do Decreto-Lei 201/1967 para prefeitos
+---
+# Introdução
+
+O CPP chama de "crimes de responsabilidade dos funcionários públicos" os **crimes funcionais** praticados por servidores contra a Administração Pública, como peculato, concussão, corrupção passiva e prevaricação (arts. 312 a 326 do CP). Para eles, há um procedimento especial com uma particularidade: antes de receber a denúncia, o juiz dá ao servidor a oportunidade de se defender por escrito, a chamada **defesa preliminar**.
+
+A ideia é proteger a Administração e o próprio servidor de acusações temerárias, que poderiam ser usadas como instrumento de perseguição. O tema não se confunde com os **crimes de responsabilidade** em sentido político, que levam ao impeachment.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Procedimento para **crimes funcionais afiançáveis** (arts. 513 a 518).
+- **Defesa preliminar** em **15 dias**, **antes** do recebimento da denúncia (art. 514).
+- **Súmula 330 do STJ**: dispensada a defesa preliminar quando a ação é instruída por **inquérito policial**.
+- Depois do recebimento, segue o **rito ordinário** (art. 517).
+:::
+
+# Âmbito do procedimento
+
+| Ponto | Regra |
+|---|---|
+| **Crimes** | **funcionais típicos** praticados por funcionário público contra a Administração (arts. 312 a 326 do CP), desde que **afiançáveis** |
+| **Quem** | o **funcionário público**, no conceito do art. 327 do CP; para o STJ, não se aplica ao **ex-servidor** que já deixou o cargo quando oferecida a denúncia |
+| **Policial militar** | crimes funcionais previstos no **Código Penal Militar** e praticados em situação de crime militar tramitam na **Justiça Militar**, com o rito do CPPM; o procedimento do CPP vale para os crimes funcionais **comuns** |
+| **Instrução da denúncia** (art. 513) | a denúncia ou queixa deve ser instruída com **documentos ou justificação** que façam presumir a existência do delito, ou com declaração fundamentada da impossibilidade de apresentar essas provas |
+
+# Defesa preliminar
+
+:::doc Código de Processo Penal, art. 514
+Art. 514. Nos crimes afiançáveis, estando a denúncia ou queixa em devida forma, o juiz mandará autuá-la e ordenará a notificação do acusado, para responder por escrito, dentro do prazo de quinze dias.
+Parágrafo único. Se não for conhecida a residência do acusado, ou este se achar fora da jurisdição do juiz, ser-lhe-á nomeado defensor, a quem caberá apresentar a resposta preliminar.
+:::
+
+| Etapa | Regra |
+|---|---|
+| **1. Denúncia** | instruída com documentos ou justificação (art. 513) |
+| **2. Notificação** (art. 514) | o acusado é **notificado** para responder **por escrito** em **15 dias**; os autos ficam em cartório, onde podem ser examinados pelo acusado ou seu defensor (art. 515) |
+| **3. Decisão** (art. 516) | o juiz **rejeita** a denúncia ou queixa se, convencido pela resposta, entender inexistente o crime ou improcedente a ação |
+| **4. Recebimento** (art. 517) | recebida a denúncia, o acusado é **citado** e o processo segue o **procedimento comum ordinário** |
+
+:::juris Súmula 330 do STJ e posição do STF
+- **Súmula 330 do STJ**: é **desnecessária** a resposta preliminar de que trata o art. 514 do CPP na ação penal instruída por **inquérito policial**.
+- O **STF** já decidiu de forma diferente em alguns casos, mas a posição atual das duas Cortes é que a ausência da defesa preliminar gera nulidade **relativa**, que exige demonstração de **prejuízo** e deve ser alegada no momento oportuno.
+:::
+
+:::exemplo Na prática
+Um servidor da Secretaria de Fazenda é denunciado por **peculato** com base apenas em um relatório de auditoria interna, sem inquérito policial. Antes de receber a denúncia, o juiz deve notificá-lo para apresentar **defesa preliminar** em **15 dias**. Se a denúncia viesse acompanhada de **inquérito policial**, a defesa preliminar seria dispensável, conforme a Súmula 330 do STJ.
+:::
+
+:::cp me
+Nos crimes funcionais afiançáveis, estando a denúncia em devida forma, o juiz ordenará a notificação do acusado para responder por escrito no prazo de
+a) 20 dias.
+b) 30 dias.
+c) 5 dias.
+d) 15 dias.
+e) 10 dias.
+= D | Art. 514 do CPP.
+:::
+
+:::cp me
+Segundo a Súmula 330 do STJ, a resposta preliminar do art. 514 do CPP é desnecessária quando a ação penal
+a) for privada.
+b) for instruída por inquérito policial.
+c) tratar de crime hediondo.
+d) envolver mais de um réu.
+e) for proposta pelo Procurador-Geral.
+= B | Súmula 330 do STJ.
+:::
+
+# Crimes de responsabilidade em sentido político
+
+| | Crimes funcionais (CPP, arts. 513 a 518) | Crimes de responsabilidade (Lei 1.079/1950) | Prefeitos (Decreto-Lei 201/1967) |
+|---|---|---|---|
+| **Natureza** | crimes **comuns** praticados por servidor | **infrações político-administrativas** | art. 1º: **crimes** (comuns), julgados pelo **Judiciário**; art. 4º: **infrações político-administrativas**, julgadas pela **Câmara Municipal** |
+| **Quem julga** | juiz criminal | Senado (Presidente, ministros do STF), tribunais especiais (governadores) | crimes do art. 1º: **Tribunal de Justiça** (art. 29, X, da CF) |
+| **Sanção** | pena criminal | perda do cargo e inabilitação | crimes do art. 1º: pena criminal, perda do cargo e inabilitação por 5 anos; infrações do art. 4º: cassação do mandato |
+
+:::juris Súmulas sobre prefeitos
+- **Súmula 703 do STF**: a extinção do mandato do prefeito **não impede** a instauração de processo pela prática dos crimes previstos no art. 1º do Decreto-Lei 201/1967.
+- **Súmula 164 do STJ**: o prefeito municipal, após a extinção do mandato, continua sujeito a processo por crime previsto no art. 1º do Decreto-Lei 201/1967.
+- **Súmula 702 do STF**: a competência do TJ para julgar prefeitos restringe-se aos crimes de competência da Justiça comum estadual; nos demais casos, a competência originária cabe ao respectivo tribunal de segundo grau.
+:::
+
+:::pegadinha "Crime de responsabilidade" tem dois sentidos
+No CPP, a expressão designa **crimes funcionais comuns** (peculato, concussão etc.), com pena criminal. Na Constituição e na Lei 1.079/1950, designa **infrações político-administrativas** que levam ao **impeachment**. A banca costuma explorar essa confusão: a defesa preliminar do art. 514 só tem a ver com o primeiro sentido.
+:::
+
+:::cp me
+No Código de Processo Penal, a expressão "crimes de responsabilidade dos funcionários públicos" refere-se
+a) aos crimes militares próprios.
+b) às infrações disciplinares.
+c) aos atos de improbidade administrativa.
+d) às infrações político-administrativas que levam ao impeachment.
+e) aos crimes funcionais comuns praticados por servidores contra a Administração, como o peculato.
+= E | Arts. 513 a 518 do CPP.
+:::
+
+# Resumo em pontos-chave
+
+- Arts. 513 a 518 do CPP: crimes funcionais afiançáveis (arts. 312 a 326 do CP) praticados por funcionário público.
+- Denúncia instruída com documentos ou justificação; notificação para defesa preliminar por escrito em 15 dias; residência desconhecida ou fora da jurisdição: defensor nomeado.
+- O juiz pode rejeitar a denúncia após a resposta; recebida, citação e rito ordinário.
+- Súmula 330 do STJ: com inquérito policial, a defesa preliminar é desnecessária. Ausência gera nulidade relativa, com prejuízo. Não se aplica ao ex-servidor (STJ).
+- Crimes funcionais militares: Justiça Militar e CPPM.
+- Crimes de responsabilidade políticos (Lei 1.079/1950): impeachment. Prefeitos (DL 201/1967): crimes do art. 1º no TJ (Súmulas 702 e 703 do STF, 164 do STJ); infrações do art. 4º na Câmara.
+
+# Bateria de questões
+
+:::cp me
+O procedimento especial dos crimes de responsabilidade dos funcionários públicos, previsto no CPP, aplica-se aos crimes
+a) militares próprios.
+b) praticados por particulares contra a Administração.
+c) funcionais afiançáveis.
+d) hediondos praticados por servidores.
+e) de menor potencial ofensivo, exclusivamente.
+= C | Art. 514 do CPP.
+:::
+
+:::cp me
+Nos crimes funcionais, a denúncia ou queixa será instruída com
+a) documentos ou justificação que façam presumir a existência do delito, ou com declaração fundamentada da impossibilidade de apresentá-los.
+b) sentença condenatória cível.
+c) confissão do servidor.
+d) parecer do Tribunal de Contas, obrigatoriamente.
+e) autorização do chefe da repartição.
+= A | Art. 513 do CPP.
+:::
+
+:::cp me
+Se não for conhecida a residência do acusado, ou se ele estiver fora da jurisdição do juiz, a resposta preliminar será apresentada
+a) pela própria vítima.
+b) dispensada.
+c) por defensor nomeado.
+d) pelo MP.
+e) pelo chefe da repartição.
+= C | Art. 514, parágrafo único, do CPP.
+:::
+
+:::cp me
+Convencido pela resposta preliminar de que inexiste o crime ou de que a ação é improcedente, o juiz
+a) suspenderá o processo.
+b) rejeitará a denúncia ou queixa em despacho fundamentado.
+c) absolverá sumariamente após a instrução.
+d) remeterá os autos ao tribunal.
+e) arquivará o inquérito de ofício.
+= B | Art. 516 do CPP.
+:::
+
+:::cp me
+Recebida a denúncia nos crimes funcionais, o processo seguirá o procedimento
+a) do júri.
+b) da Lei de Drogas.
+c) dos crimes contra a honra.
+d) comum ordinário.
+e) sumaríssimo.
+= D | Art. 517 do CPP.
+:::
+
+:::cp me
+Segundo a jurisprudência atual, a ausência da defesa preliminar do art. 514 do CPP gera
+a) nulidade absoluta, sempre.
+b) inexistência do processo.
+c) extinção da punibilidade.
+d) absolvição automática.
+e) nulidade relativa, que exige demonstração de prejuízo.
+= E | Jurisprudência do STF e do STJ.
+:::
+
+:::cp me
+Segundo o STJ, a defesa preliminar do art. 514 do CPP não se aplica ao
+a) ex-servidor que já deixou o cargo quando do oferecimento da denúncia.
+b) servidor em exercício.
+c) servidor efetivo.
+d) servidor comissionado em exercício.
+e) servidor estável.
+= A | Jurisprudência do STJ.
+:::
+
+:::cp me
+Os crimes de prefeito previstos no art. 1º do Decreto-Lei 201/1967 são julgados pelo
+a) Câmara Municipal.
+b) juiz de primeiro grau.
+c) Senado Federal.
+d) Assembleia Legislativa.
+e) Tribunal de Justiça.
+= E | Art. 29, X, da CF.
+:::
+
+:::cp me
+Segundo a Súmula 703 do STF, a extinção do mandato do prefeito
+a) transfere o processo para a Câmara.
+b) impede a ação penal.
+c) obriga o arquivamento.
+d) não impede a instauração de processo pela prática dos crimes do art. 1º do Decreto-Lei 201/1967.
+e) extingue a punibilidade.
+= D | Súmula 703 do STF.
+:::
+
+:::cp me
+As infrações político-administrativas dos prefeitos, previstas no art. 4º do Decreto-Lei 201/1967, são julgadas pela
+a) juiz criminal de primeiro grau.
+b) Tribunal de Contas.
+c) Câmara Municipal, com sanção de cassação do mandato.
+d) Justiça Federal.
+e) Justiça Militar.
+= C | Art. 4º do Decreto-Lei 201/1967.
+:::

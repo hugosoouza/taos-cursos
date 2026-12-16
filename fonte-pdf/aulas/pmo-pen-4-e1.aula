@@ -1,0 +1,270 @@
+---
+id: pmo-pen-4-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Ilicitude, culpabilidade e erro
+etapa: 1
+total: 4
+titulo: Ilicitude e excludentes
+tempo: 90
+objetivos: Dominar os requisitos do estado de necessidade e da legítima defesa ; Aplicar a legítima defesa do agente de segurança pública (art. 25, parágrafo único) ; Entender o estrito cumprimento do dever legal e os limites do uso da força pelo policial ; Conhecer o exercício regular de direito, o consentimento do ofendido e o excesso punível
+---
+# Introdução
+
+Se há um tema que o oficial da PM precisa dominar por completo, é este. As **excludentes de ilicitude** definem quando o uso da força, inclusive da força letal, é **lícito**. Uma ocorrência com troca de tiros, uma prisão com resistência, um refém sob ameaça: em todas elas, a legalidade da sua ação depende dos requisitos que você vai estudar agora.
+
+A prova cobra a literalidade dos arts. 23 a 25 do CP e a sua aplicação em casos concretos, muitas vezes envolvendo policiais. E o Pacote Anticrime incluiu no art. 25 uma regra específica sobre o **agente de segurança pública** que age para proteger refém.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Art. 23: **estado de necessidade**, **legítima defesa**, **estrito cumprimento do dever legal** e **exercício regular de direito**. Em todas, o **excesso** doloso ou culposo é punível.
+- Estado de necessidade: **perigo atual**; não pode alegar quem tinha **dever legal de enfrentar o perigo**.
+- Legítima defesa: **injusta agressão**, **atual ou iminente**, **meios necessários** usados **moderadamente**.
+- Art. 25, parágrafo único: agente de segurança pública que repele agressão ou risco de agressão a **vítima mantida refém**.
+- O **estrito cumprimento do dever legal** não autoriza o policial a **matar**: a morte em confronto se justifica pela **legítima defesa**.
+:::
+
+# Ilicitude: noções gerais
+
+**Ilicitude** (ou antijuridicidade) é a **contrariedade** entre o fato típico e o ordenamento jurídico. Pela teoria **indiciária** (ratio cognoscendi), adotada pela doutrina majoritária, o fato típico é **presumidamente ilícito**: a ilicitude só cai se estiver presente uma **causa de justificação**.
+
+:::doc Código Penal, art. 23
+Art. 23 - Não há crime quando o agente pratica o fato:
+I - em estado de necessidade;
+II - em legítima defesa;
+III - em estrito cumprimento de dever legal ou no exercício regular de direito.
+Parágrafo único - O agente, em qualquer das hipóteses deste artigo, responderá pelo excesso doloso ou culposo.
+:::
+
+:::atencao
+As excludentes exigem também o **elemento subjetivo**: o agente precisa saber que está agindo diante da situação justificante (por exemplo, saber que está se defendendo). Quem mata o desafeto por vingança e só depois descobre que ele estava prestes a matá-lo não age em legítima defesa.
+:::
+
+# Estado de necessidade
+
+:::doc Código Penal, art. 24
+Art. 24 - Considera-se em estado de necessidade quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir-se.
+§ 1º - Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo.
+§ 2º - Embora seja razoável exigir-se o sacrifício do direito ameaçado, a pena poderá ser reduzida de um a dois terços.
+:::
+
+| Requisito | Observação |
+|---|---|
+| **Perigo atual** | a lei não fala em "iminente", mas a doutrina admite o perigo iminente |
+| Perigo **não provocado dolosamente** pelo agente | quem provoca o incêndio de propósito não pode alegar estado de necessidade para fugir dele à custa de outro |
+| **Inevitabilidade** | não havia outro modo de evitar o perigo |
+| Direito **próprio ou alheio** | admite o estado de necessidade de terceiro |
+| **Razoabilidade do sacrifício** | o bem sacrificado não pode valer mais que o bem salvo |
+| **Ausência de dever legal de enfrentar o perigo** | o **policial** e o **bombeiro** não podem fugir do perigo inerente à função à custa de terceiros |
+
+:::pegadinha Teoria unitária no CP, diferenciadora no CPM
+O **Código Penal** adotou a teoria **unitária**: todo estado de necessidade exclui a **ilicitude**; se o bem sacrificado valia mais, a pena só é **reduzida** (§ 2º). O **Código Penal Militar** adotou a teoria **diferenciadora**: há um estado de necessidade **justificante** (exclui a ilicitude) e um **exculpante** (exclui a culpabilidade). Vai aparecer de novo em Penal Militar.
+:::
+
+:::exemplo Na prática
+Um bombeiro militar não pode empurrar uma vítima para trás numa escada estreita para fugir primeiro de um prédio em chamas: ele tem o **dever legal** de enfrentar aquele perigo. Mas o dever não é absoluto: ninguém é obrigado a uma morte certa. Se o risco ultrapassa o que é inerente à atividade, a doutrina admite o estado de necessidade.
+:::
+
+# Legítima defesa
+
+:::doc Código Penal, art. 25
+Art. 25 - Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem.
+Parágrafo único. Observados os requisitos previstos no caput deste artigo, considera-se também em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.
+:::
+
+| Requisito | Observação |
+|---|---|
+| **Injusta agressão** | conduta **humana** contrária ao direito; ataque de animal gera estado de necessidade (salvo se o animal for usado como instrumento por alguém) |
+| **Atual ou iminente** | não cabe contra agressão **passada** (vingança) nem **futura** e remota |
+| Direito **próprio ou de terceiro** | qualquer bem jurídico: vida, integridade, patrimônio, liberdade |
+| **Meios necessários** | o meio menos lesivo **disponível** e eficaz naquele momento |
+| **Moderação** | uso do meio até cessar a agressão; continuar depois disso é **excesso** |
+
+| Espécie | Conceito |
+|---|---|
+| **Real** | todos os requisitos existem de fato |
+| **Putativa** | o agente **imagina** estar sendo agredido (descriminante putativa, art. 20, § 1º) |
+| **Sucessiva** | defesa contra o **excesso** de quem estava, antes, em legítima defesa |
+| **Recíproca** | legítima defesa real contra legítima defesa real é **impossível**: uma das agressões tem de ser injusta |
+
+:::juris Legítima defesa da honra
+O STF declarou **inconstitucional** o uso da tese da "legítima defesa da honra" em casos de feminicídio, por violar a dignidade da pessoa humana, a proteção à vida e a igualdade de gênero. A tese não pode ser invocada pela defesa, pela acusação nem pelo juiz, sob pena de nulidade (ADPF 779).
+:::
+
+## O agente de segurança pública e o refém
+
+O parágrafo único do art. 25, incluído pelo Pacote Anticrime (Lei nº 13.964/2019), deixa claro que o **agente de segurança pública** que repele **agressão ou risco de agressão** a **vítima mantida refém** durante a prática de crimes age em **legítima defesa de terceiro**. A regra **não cria** uma excludente nova nem dispensa os requisitos: o próprio texto diz "observados os requisitos previstos no caput". Mas explicita que o **risco de agressão** ao refém já autoriza a reação.
+
+:::exemplo Na prática
+Durante um roubo a uma farmácia, o assaltante mantém uma funcionária como refém, com a arma encostada na cabeça dela, e ameaça matá-la. Esgotada a negociação, o atirador de elite efetua um disparo que neutraliza o criminoso. A ação está amparada pela **legítima defesa de terceiro** (art. 25, parágrafo único): havia **risco atual** de agressão à refém, e o meio era o necessário. Se, ao contrário, o criminoso já tivesse se rendido e largado a arma, o disparo seria **excesso** e o policial responderia por ele.
+:::
+
+:::cp me
+Segundo o Código Penal, o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes
+a) responde pelo resultado com pena reduzida.
+b) age em estado de necessidade exculpante.
+c) está isento de pena em qualquer hipótese.
+d) age em estrito cumprimento do dever legal, independentemente de requisitos.
+e) age em legítima defesa, observados os requisitos do caput do art. 25.
+= E | Art. 25, parágrafo único, incluído pela Lei nº 13.964/2019.
+:::
+
+# Estrito cumprimento do dever legal
+
+Age em **estrito cumprimento do dever legal** o agente que pratica um fato típico **porque a lei o obriga**, dentro dos limites dessa obrigação. É a excludente típica do **funcionário público**: o policial que **prende** em flagrante (art. 301 do CPP), o oficial de justiça que **penhora** bens, o policial que **ingressa** em domicílio com mandado.
+
+| Limite do uso da força | Fonte |
+|---|---|
+| A força só pode ser usada quando **indispensável**, em caso de **resistência** ou **tentativa de fuga** do preso | art. **284** do CPP |
+| Havendo resistência, os executores podem usar os **meios necessários** para defender-se ou vencer a resistência | art. **292** do CPP |
+| **Algemas**: só em caso de resistência, fundado receio de fuga ou perigo à integridade física, com justificativa **por escrito** | **Súmula Vinculante 11** |
+| **Não é legítimo** o uso de arma de fogo contra pessoa em **fuga** que esteja **desarmada** ou que não represente risco imediato, nem contra **veículo** que desrespeite bloqueio policial, salvo risco imediato | **Lei nº 13.060/2014** (instrumentos de menor potencial ofensivo) |
+
+:::pegadinha O dever legal não autoriza matar
+Não existe dever legal de **matar** no Brasil em tempo de paz. Por isso, quando o policial mata alguém em confronto, a justificação é a **legítima defesa** (própria ou de terceiro), e não o estrito cumprimento do dever legal. A prova costuma trocar as duas excludentes.
+:::
+
+:::cp me
+Policial militar, durante perseguição, atira e mata suspeito que fugia a pé, desarmado, sem representar risco imediato a ninguém. Nesse caso,
+a) há exercício regular de direito.
+b) há estado de necessidade.
+c) a conduta está amparada pelo estrito cumprimento do dever legal.
+d) a conduta não está amparada por excludente, pois não havia agressão injusta e o uso de arma contra pessoa desarmada em fuga não é legítimo.
+e) há legítima defesa putativa, necessariamente.
+= D | Lei nº 13.060/2014 e limites do art. 284 do CPP.
+:::
+
+# Exercício regular de direito e consentimento do ofendido
+
+O **exercício regular de direito** abrange condutas que o ordenamento **autoriza**, desde que exercidas nos limites legais e sem abuso.
+
+| Exemplo | Observação |
+|---|---|
+| **Prisão em flagrante por qualquer do povo** | o art. 301 do CPP **faculta** ao cidadão prender quem esteja em flagrante (para o policial, é **dever**) |
+| **Lesões em esportes** violentos (boxe, MMA) | dentro das regras do esporte |
+| **Intervenção médica** com consentimento | cirurgia, por exemplo |
+| **Ofendículos** (cerca elétrica, cacos de vidro no muro) | para parte da doutrina, exercício regular de direito no momento da instalação; quando acionados, legítima defesa preordenada |
+
+O **consentimento do ofendido** é causa **supralegal** de exclusão da ilicitude, quando o bem for **disponível**, o ofendido for **capaz** e o consentimento for **anterior ou concomitante** ao fato. Não vale para a **vida**.
+
+# Excesso punível
+
+Em **qualquer** das excludentes, o agente responde pelo **excesso doloso** (consciente) ou **culposo** (por descuido na avaliação da situação) (art. 23, parágrafo único). Se o excesso decorre de **erro inevitável** ou de perturbação exculpável, a doutrina fala em **excesso exculpante**, que pode afastar a culpabilidade.
+
+# Resumo em pontos-chave
+
+- Ilicitude: contrariedade ao direito; fato típico é indiciariamente ilícito. Excludentes exigem elemento subjetivo.
+- Art. 23: estado de necessidade, legítima defesa, estrito cumprimento do dever legal e exercício regular de direito; excesso doloso ou culposo punível.
+- Estado de necessidade: perigo atual, não provocado pela vontade, inevitável, direito próprio ou alheio, sacrifício não razoável. Dever legal de enfrentar o perigo afasta (policial, bombeiro). Bem de maior valor sacrificado: redução de 1/3 a 2/3. CP: teoria unitária; CPM: diferenciadora.
+- Legítima defesa: injusta agressão humana, atual ou iminente, direito próprio ou de terceiro, meios necessários, moderação. Real, putativa, sucessiva; recíproca real impossível. Legítima defesa da honra inconstitucional (ADPF 779).
+- Art. 25, parágrafo único: agente de segurança pública que repele agressão ou risco de agressão a refém, observados os requisitos.
+- Estrito cumprimento: dever imposto por lei; limites dos arts. 284 e 292 do CPP, SV 11 e Lei nº 13.060/2014. Não autoriza matar.
+- Exercício regular de direito: flagrante por particular, esportes, intervenção médica, ofendículos. Consentimento do ofendido: supralegal, bem disponível.
+
+# Bateria de questões
+
+:::cp me
+Não é causa de exclusão da ilicitude prevista no art. 23 do Código Penal
+a) o estado de necessidade.
+b) a legítima defesa.
+c) a coação moral irresistível.
+d) o estrito cumprimento do dever legal.
+e) o exercício regular de direito.
+= C | A coação moral irresistível exclui a culpabilidade (art. 22).
+:::
+
+:::cp me
+Não pode alegar estado de necessidade quem
+a) tinha o dever legal de enfrentar o perigo.
+b) não provocou o perigo.
+c) sacrificou bem de menor valor.
+d) agiu diante de perigo atual.
+e) agiu para salvar direito de terceiro.
+= A | Art. 24, § 1º, do CP.
+:::
+
+:::cp me
+Quanto ao estado de necessidade, o Código Penal adotou a teoria
+a) diferenciadora.
+b) unitária.
+c) da equivalência.
+d) da imputação objetiva.
+e) finalista.
+= B | Se o bem sacrificado valia mais, a pena pode ser reduzida (art. 24, § 2º).
+:::
+
+:::cp me
+Pessoa atacada por um cão bravo, que fugiu do quintal sem que o dono o incitasse, mata o animal para se proteger. Ela age em
+a) exercício regular de direito.
+b) estrito cumprimento do dever legal.
+c) legítima defesa putativa.
+d) legítima defesa.
+e) estado de necessidade.
+= E | Ataque espontâneo de animal não é agressão humana.
+:::
+
+:::cp me
+São requisitos da legítima defesa, entre outros,
+a) consentimento do ofendido.
+b) agressão passada e meios proporcionais.
+c) perigo atual não provocado pelo agente.
+d) injusta agressão, atual ou iminente, e uso moderado dos meios necessários.
+e) dever legal de agir.
+= D | Art. 25 do CP.
+:::
+
+:::cp me
+A, agredido injustamente por B, defende-se e, depois de dominá-lo, continua a golpeá-lo. B, então, reage ao excesso de A. B age em legítima defesa
+a) sucessiva.
+b) putativa.
+c) preordenada.
+d) subjetiva.
+e) recíproca.
+= A | É a defesa contra o excesso.
+:::
+
+:::cp me
+Segundo o STF, a tese da legítima defesa da honra em crimes de feminicídio
+a) é causa de diminuição de pena.
+b) é válida no Tribunal do Júri, por força da plenitude de defesa.
+c) é inconstitucional e não pode ser invocada.
+d) é válida apenas se o réu for primário.
+e) só pode ser invocada pela acusação.
+= C | ADPF 779.
+:::
+
+:::cp me
+O policial que efetua a prisão em flagrante de um criminoso, usando apenas a força indispensável para vencer sua resistência, age em
+a) legítima defesa.
+b) estrito cumprimento do dever legal.
+c) exercício regular de direito.
+d) estado de necessidade.
+e) obediência hierárquica.
+= B | Para o policial, prender em flagrante é dever (art. 301 do CPP).
+:::
+
+:::cp me
+O cidadão comum que prende em flagrante um ladrão, sem excessos, age em
+a) coação moral.
+b) estrito cumprimento do dever legal.
+c) exercício regular de direito.
+d) legítima defesa, necessariamente.
+e) estado de necessidade.
+= C | Para qualquer do povo, a prisão em flagrante é faculdade.
+:::
+
+:::cp me
+Segundo o Código Penal, nas excludentes de ilicitude, o agente
+a) responde apenas pelo excesso culposo.
+b) responde pelo crime com pena reduzida, em qualquer caso.
+c) nunca responde por excesso.
+d) responde pelo excesso doloso ou culposo.
+e) responde apenas pelo excesso doloso.
+= D | Art. 23, parágrafo único.
+:::

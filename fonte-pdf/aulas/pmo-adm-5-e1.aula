@@ -1,0 +1,300 @@
+---
+id: pmo-adm-5-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Serviços públicos
+etapa: 1
+total: 3
+titulo: Serviço público
+tempo: 90
+objetivos: Conceituar serviço público e identificar seus elementos ; Aplicar os princípios do serviço adequado, em especial a continuidade e suas exceções ; Classificar os serviços públicos (gerais e individuais, delegáveis e indelegáveis) ; Distinguir as formas de prestação: centralizada, descentralizada e desconcentrada
+---
+# Introdução
+
+Água na torneira, ônibus no ponto, luz no poste, coleta de lixo na porta de casa. Tudo isso chega ao cidadão porque o Estado assumiu o dever de garantir essas atividades, prestando-as diretamente ou por meio de empresas que recebem a delegação. Essas atividades são **serviços públicos**.
+
+E a segurança pública? Ela é um dever do Estado, mas tem uma particularidade: o policiamento é prestado a toda a coletividade, ao mesmo tempo, sem que se possa medir quanto cada pessoa usou, e envolve poder de polícia, que é indelegável. Por isso a segurança pública é o exemplo clássico de serviço **geral** (*uti universi*) e **indelegável**. Guarde essa ideia, porque ela volta várias vezes nesta aula.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Conceito:** atividade material, de titularidade estatal, prestada direta ou indiretamente, sob regime de direito público, para satisfazer necessidades coletivas.
+- **Serviço adequado (Lei nº 8.987/1995, art. 6º, § 1º):** regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas.
+- **Interrupção que não é descontinuidade:** emergência, ou aviso prévio por razões técnicas ou inadimplemento.
+- **Classificação** *uti universi* x *uti singuli* e a forma de remuneração (imposto, taxa ou tarifa).
+:::
+
+# Conceito e elementos
+
+Não existe uma definição legal única. A doutrina costuma reunir três elementos:
+
+- **subjetivo**: o serviço é de **titularidade do Estado**, que pode prestá-lo diretamente ou delegar sua execução, mas nunca a titularidade;
+- **material**: é uma **atividade de oferecimento de utilidade ou comodidade** fruível pelos administrados, que atende a necessidades coletivas;
+- **formal**: é prestado sob **regime jurídico de direito público**, total ou parcialmente.
+
+A Constituição dá a base da prestação:
+
+:::doc Constituição Federal, art. 175
+Art. 175. Incumbe ao Poder Público, na forma da lei, diretamente ou sob regime de concessão ou permissão, sempre através de licitação, a prestação de serviços públicos.
+Parágrafo único. A lei disporá sobre:
+I - o regime das empresas concessionárias e permissionárias de serviços públicos, o caráter especial de seu contrato e de sua prorrogação, bem como as condições de caducidade, fiscalização e rescisão da concessão ou permissão;
+II - os direitos dos usuários;
+III - política tarifária;
+IV - a obrigação de manter serviço adequado.
+:::
+
+:::pegadinha Delega-se a execução, não a titularidade
+Na concessão e na permissão, o Estado transfere ao particular apenas a **execução** do serviço. A **titularidade** continua com o poder concedente, que por isso pode fiscalizar, intervir, alterar as regras e retomar o serviço.
+:::
+
+Não confunda serviço público com **atividade econômica em sentido estrito** (art. 173 da CF), que o Estado só explora por imperativo de segurança nacional ou relevante interesse coletivo, em regime de mercado. E também não confunda com os **serviços de relevância pública** que o particular presta por direito próprio, como saúde e educação privadas: o hospital particular não depende de concessão, apenas de autorização e fiscalização.
+
+:::cp me
+Segundo o art. 175 da Constituição Federal, a prestação de serviços públicos incumbe ao Poder Público, na forma da lei,
+a) exclusivamente de forma direta, vedada a delegação.
+b) diretamente ou sob regime de concessão ou permissão, sempre através de licitação.
+c) diretamente ou por autorização, dispensada a licitação.
+d) apenas por meio de empresas estatais.
+e) sob regime de concessão, sem necessidade de licitação quando houver interesse público.
+= B | É a letra do art. 175, caput, da CF. Concessão e permissão de serviço público sempre exigem licitação.
+:::
+
+# Princípios: o serviço adequado
+
+A Lei nº 8.987/1995 lista as condições de um serviço adequado. Embora seja a lei das concessões, a doutrina aplica esses princípios a todo serviço público.
+
+:::doc Lei nº 8.987/1995, art. 6º
+Art. 6º Toda concessão ou permissão pressupõe a prestação de serviço adequado ao pleno atendimento dos usuários, conforme estabelecido nesta Lei, nas normas pertinentes e no respectivo contrato.
+§ 1º Serviço adequado é o que satisfaz as condições de regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia na sua prestação e modicidade das tarifas.
+§ 2º A atualidade compreende a modernidade das técnicas, do equipamento e das instalações e a sua conservação, bem como a melhoria e expansão do serviço.
+§ 3º Não se caracteriza como descontinuidade do serviço a sua interrupção em situação de emergência ou após prévio aviso, quando:
+I - motivada por razões de ordem técnica ou de segurança das instalações; e,
+II - por inadimplemento do usuário, considerado o interesse da coletividade.
+§ 4º A interrupção do serviço na hipótese prevista no inciso II do § 3º deste artigo não poderá iniciar-se na sexta-feira, no sábado ou no domingo, nem em feriado ou no dia anterior a feriado.
+:::
+
+:::macete Os oito requisitos: "RE-CO-E-SE-A-GE-CO-MO"
+**Re**gularidade, **co**ntinuidade, **e**ficiência, **se**gurança, **a**tualidade, **ge**neralidade, **co**rtesia e **mo**dicidade das tarifas.
+:::
+
+Os que mais caem:
+
+- **Continuidade**: o serviço não pode parar. Daí decorrem limites à greve nos serviços essenciais e a restrição à **exceção do contrato não cumprido** contra a Administração, que você viu na aula de contratos.
+- **Generalidade** (ou universalidade): o serviço deve ser prestado a todos que estejam na mesma situação, sem discriminação.
+- **Modicidade das tarifas**: o preço deve ser acessível. Para ajudar, a lei permite **receitas alternativas** (publicidade em ônibus, por exemplo) que reduzam a tarifa (art. 11).
+- **Atualidade**: modernidade de técnicas e equipamentos, conservação e expansão do serviço.
+
+## O corte por inadimplência
+
+O § 3º permite interromper o serviço por **inadimplemento do usuário**, com **aviso prévio** e considerado o interesse da coletividade. O § 4º, incluído em 2020, proíbe que o corte **comece** na sexta-feira, no sábado, no domingo, em feriado ou na véspera de feriado.
+
+A jurisprudência do STJ acrescenta limites: o corte deve se referir a **débito atual** (não a dívidas antigas, que devem ser cobradas pelos meios ordinários), e há cuidado especial com unidades que prestam serviços essenciais à coletividade, como hospitais e escolas públicas.
+
+:::exemplo No dia a dia do policial
+Numa ocorrência de "furto de energia" em que a concessionária já tinha cortado o fornecimento por falta de pagamento, você saberá que o corte com aviso prévio, por débito atual, é lícito. Já o corte iniciado numa sexta-feira à tarde, sem aviso, viola a lei. Conhecer esses limites ajuda a orientar o cidadão e a registrar corretamente a ocorrência.
+:::
+
+:::cp me
+Segundo a Lei nº 8.987/1995, não se caracteriza como descontinuidade do serviço público a sua interrupção
+a) somente por decisão judicial.
+b) em razão de greve dos empregados da concessionária.
+c) a qualquer tempo, por conveniência da concessionária.
+d) em situação de emergência ou, após prévio aviso, por razões de ordem técnica ou de segurança das instalações ou por inadimplemento do usuário, considerado o interesse da coletividade.
+e) por inadimplemento do usuário, sem necessidade de aviso.
+= D | É o art. 6º, § 3º. Por inadimplemento, o corte exige aviso prévio e não pode começar em sexta-feira, fim de semana, feriado ou véspera de feriado (§ 4º).
+:::
+
+:::cp me
+A exigência de que o serviço público seja prestado a todos os usuários que se encontrem na mesma situação, sem discriminação, corresponde ao princípio da
+a) modicidade.
+b) atualidade.
+c) generalidade.
+d) cortesia.
+e) segurança.
+= C | A generalidade (ou universalidade) impõe a prestação indistinta a todos. A modicidade se refere ao valor das tarifas, e a atualidade à modernidade e expansão do serviço.
+:::
+
+# Direitos dos usuários
+
+A Lei nº 8.987/1995 (art. 7º) prevê, sem prejuízo do Código de Defesa do Consumidor, o direito de receber serviço adequado, de obter informações e de escolher livremente o prestador, quando houver mais de um. Os usuários também têm **deveres**: levar ao conhecimento do poder público e da concessionária as irregularidades de que tenham conhecimento e contribuir para a conservação dos bens públicos utilizados na prestação.
+
+A **Lei nº 13.460/2017**, o Código de Defesa dos Usuários de Serviços Públicos, vale para toda a Administração e garante, entre outros pontos, atendimento por ordem de chegada com prioridades legais, informação clara, ouvidorias e a **Carta de Serviços ao Usuário**, documento em que cada órgão informa os serviços que presta, os requisitos e os prazos.
+
+# Classificação dos serviços públicos
+
+## Quanto aos destinatários
+
+- **Gerais** (*uti universi*): prestados à coletividade como um todo, sem usuários determinados nem possibilidade de medir o uso individual. Exemplos: **segurança pública**, iluminação pública, defesa nacional, limpeza de ruas. São custeados por **impostos** (e, no caso da iluminação, por contribuição própria).
+- **Individuais** (*uti singuli*): têm usuários determinados e uso mensurável. Exemplos: água e esgoto, energia domiciliar, telefone, transporte coletivo. Podem ser remunerados por **taxa** (se compulsórios e prestados pelo Estado) ou por **tarifa** (preço público, cobrada pelo concessionário).
+
+:::juris Súmulas vinculantes sobre taxas
+**SV 19:** a taxa cobrada exclusivamente em razão dos serviços públicos de coleta, remoção e tratamento ou destinação de lixo ou resíduos provenientes de imóveis não viola o art. 145, II, da Constituição Federal.
+**SV 41:** o serviço de iluminação pública não pode ser remunerado mediante taxa.
+:::
+
+A lógica das duas súmulas é a classificação: a coleta de lixo domiciliar é divisível (cada imóvel gera o seu lixo) e admite taxa; a iluminação pública é geral, indivisível, e não admite taxa. Para custeá-la, a Constituição criou a contribuição de iluminação pública (art. 149-A).
+
+## Quanto à essencialidade e à delegabilidade
+
+- **Serviços próprios do Estado** (ou indelegáveis): ligados ao poder de império, só podem ser prestados pelo próprio Estado. Exemplos: **segurança pública**, defesa nacional, justiça, fiscalização.
+- **Serviços delegáveis**: o Estado pode prestar diretamente ou delegar a particulares, como transporte coletivo, energia e telecomunicações.
+
+## Quanto ao objeto
+
+- **Administrativos**: atendem a necessidades internas da Administração ou preparam outros serviços (imprensa oficial, por exemplo).
+- **Comerciais ou industriais**: produzem renda para quem os presta, remunerados por tarifa (energia, transporte).
+- **Sociais**: atendem a necessidades sociais essenciais e podem ser prestados também pelo particular por direito próprio (saúde, educação, assistência).
+
+:::cp me
+O policiamento ostensivo realizado pela Polícia Militar é classificado pela doutrina como serviço público
+a) industrial, remunerado por preço público.
+b) delegável a empresas privadas de vigilância, mediante concessão.
+c) individual e remunerado por taxa de segurança cobrada de cada morador.
+d) individual (*uti singuli*), remunerado por tarifa.
+e) geral (*uti universi*) e indelegável, custeado pela receita de impostos.
+= E | A segurança pública é prestada à coletividade, sem usuário determinado nem uso mensurável, e envolve poder de polícia, sendo indelegável. O STF já afastou taxas de segurança pública, por se tratar de serviço geral custeado por impostos.
+:::
+
+# Formas de prestação
+
+O Estado pode prestar o serviço de várias formas. Esses termos você já viu na aula de organização administrativa, e aqui eles aparecem aplicados.
+
+- **Centralizada**: prestada pela própria pessoa política (União, Estado, Município), por seus órgãos. Exemplo: o policiamento feito pela PMERJ, órgão do Estado do Rio de Janeiro.
+- **Desconcentrada**: distribuição interna de competências entre órgãos da mesma pessoa, com hierarquia. Exemplo: a divisão do policiamento entre batalhões e companhias.
+- **Descentralizada**: o serviço é atribuído a **outra pessoa**. Pode ser:
+  - **por outorga** (ou por serviços, técnica ou funcional): a **lei** cria ou autoriza uma entidade da Administração indireta e lhe transfere a **titularidade** e a execução, como uma autarquia de trânsito;
+  - **por delegação** (ou por colaboração): **contrato** ou **ato** transfere apenas a **execução** a um particular, por prazo determinado ou de forma precária. É o caso da **concessão**, da **permissão** e da **autorização** de serviço público.
+
+:::pegadinha Outorga x delegação
+**Outorga** é por **lei**, para entidade da Administração indireta, e transfere a titularidade (segundo a doutrina majoritária). **Delegação** é por **contrato ou ato**, para particular, e transfere só a execução. A banca costuma trocar "lei" por "contrato" para tornar a alternativa errada.
+:::
+
+:::cp me
+A transferência, por contrato, da execução de um serviço público a uma empresa privada, que o presta por sua conta e risco e por prazo determinado, mantida a titularidade com o Estado, caracteriza
+a) descentralização por delegação, na modalidade concessão.
+b) centralização.
+c) privatização da titularidade do serviço.
+d) desconcentração.
+e) descentralização por outorga.
+= A | Na delegação, o Estado transfere só a execução, por contrato (concessão) ou ato (permissão e autorização). A outorga é feita por lei a entidades da Administração indireta.
+:::
+
+# Resumo em pontos-chave
+
+- Serviço público: atividade de titularidade estatal, de oferecimento de utilidades, sob regime de direito público, prestada direta ou indiretamente.
+- CF, art. 175: prestação direta ou por concessão ou permissão, sempre com licitação.
+- Na delegação transfere-se a execução; a titularidade fica com o Estado.
+- Serviço adequado: regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas.
+- Não é descontinuidade: emergência, ou aviso prévio por razões técnicas ou de segurança ou por inadimplemento (corte não pode começar em sexta, fim de semana, feriado ou véspera).
+- Lei nº 13.460/2017: Código de Defesa dos Usuários de Serviços Públicos, Carta de Serviços e ouvidorias.
+- *Uti universi* (gerais, indivisíveis, impostos; segurança pública, iluminação) x *uti singuli* (individuais, divisíveis, taxa ou tarifa; água, energia).
+- SV 19 (taxa de lixo domiciliar válida) e SV 41 (iluminação pública não por taxa).
+- Segurança pública: serviço geral e indelegável.
+- Prestação centralizada, desconcentrada (entre órgãos) ou descentralizada: outorga (lei, indireta) ou delegação (contrato ou ato, particular).
+
+# Bateria de questões
+
+:::cp me
+São condições do serviço adequado, segundo a Lei nº 8.987/1995,
+a) imperatividade, autoexecutoriedade e tipicidade.
+b) lucratividade, exclusividade e gratuidade.
+c) regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas.
+d) sigilo, hierarquia e precariedade.
+e) discricionariedade, onerosidade e seletividade.
+= C | É o art. 6º, § 1º. A alternativa com imperatividade e autoexecutoriedade traz atributos do ato administrativo.
+:::
+
+:::cp me
+O princípio da atualidade do serviço público compreende
+a) o tratamento igualitário dos usuários.
+b) a cortesia no atendimento.
+c) a cobrança de tarifas atualizadas pela inflação.
+d) a modernidade das técnicas, do equipamento e das instalações e a sua conservação, bem como a melhoria e expansão do serviço.
+e) a prestação ininterrupta do serviço.
+= D | É a definição do art. 6º, § 2º, da Lei nº 8.987/1995.
+:::
+
+:::cp me
+A interrupção do fornecimento de energia elétrica por inadimplemento do usuário, segundo a Lei nº 8.987/1995,
+a) é admitida após prévio aviso, considerado o interesse da coletividade, e não pode iniciar-se na sexta-feira, no sábado, no domingo, em feriado ou no dia anterior a feriado.
+b) pode ocorrer sem aviso prévio, a qualquer dia.
+c) depende de autorização judicial.
+d) só pode ocorrer após dois anos de inadimplência.
+e) é sempre proibida, por se tratar de serviço essencial.
+= A | É o art. 6º, §§ 3º, II, e 4º.
+:::
+
+:::cp me
+Segundo a jurisprudência do STF consolidada em súmula vinculante, o serviço de iluminação pública
+a) pode ser remunerado por taxa cobrada de cada imóvel.
+b) não pode ser remunerado mediante taxa.
+c) deve ser remunerado por tarifa paga pelo pedestre.
+d) é serviço individual (*uti singuli*).
+e) é gratuito e não admite qualquer forma de custeio específico.
+= B | É a Súmula Vinculante 41. O serviço é geral e indivisível; a Constituição prevê contribuição específica para custeá-lo (art. 149-A).
+:::
+
+:::cp me
+A taxa cobrada exclusivamente em razão dos serviços de coleta, remoção e tratamento de lixo proveniente de imóveis
+a) só pode ser cobrada pela União.
+b) deve ser substituída por tarifa paga à concessionária.
+c) é inconstitucional se o serviço for prestado por empresa privada.
+d) é inconstitucional, por se tratar de serviço geral.
+e) não viola a Constituição, conforme a Súmula Vinculante 19.
+= E | A coleta de lixo domiciliar é serviço específico e divisível, o que admite a taxa (SV 19).
+:::
+
+:::cp me
+A criação, por lei, de uma autarquia estadual com a atribuição de prestar determinado serviço público caracteriza
+a) permissão de serviço público.
+b) desconcentração.
+c) descentralização por delegação.
+d) descentralização por outorga.
+e) concessão de serviço público.
+= D | A outorga é feita por lei a entidade da Administração indireta. A desconcentração ocorre dentro da mesma pessoa jurídica.
+:::
+
+:::cp me
+Sobre a titularidade e a execução do serviço público delegado por concessão, é correto afirmar que
+a) o concessionário pode alterar livremente as regras do serviço.
+b) a titularidade e a execução são transferidas ao concessionário.
+c) apenas a execução é transferida, permanecendo a titularidade com o poder concedente.
+d) a titularidade passa ao concessionário, e a execução permanece com o Estado.
+e) o poder concedente perde o direito de fiscalizar o serviço.
+= C | Na delegação, o Estado transfere só a execução, e por isso mantém poderes de fiscalização, intervenção e retomada.
+:::
+
+:::cp me
+O Código de Defesa dos Usuários de Serviços Públicos (Lei nº 13.460/2017) prevê, entre outras medidas,
+a) a divulgação da Carta de Serviços ao Usuário, com informações sobre os serviços prestados, requisitos e prazos.
+b) a substituição do Código de Defesa do Consumidor.
+c) a obrigatoriedade de cobrança de tarifa por todos os serviços.
+d) a delegação de todos os serviços a particulares.
+e) a extinção das ouvidorias públicas.
+= A | A Carta de Serviços ao Usuário é instrumento central da Lei nº 13.460/2017, ao lado das ouvidorias.
+:::
+
+:::cp me
+São exemplos de serviços públicos individuais (*uti singuli*):
+a) policiamento ostensivo e diplomacia.
+b) pavimentação de vias e defesa civil.
+c) segurança pública e defesa nacional.
+d) iluminação pública e limpeza de ruas.
+e) fornecimento domiciliar de água e de energia elétrica.
+= E | Água e energia domiciliar têm usuário determinado e consumo mensurável. As demais alternativas trazem serviços gerais.
+:::
+
+:::cp me
+O princípio da continuidade do serviço público
+a) impede qualquer interrupção, inclusive por razões técnicas.
+b) fundamenta restrições à greve em serviços essenciais e à oposição da exceção do contrato não cumprido contra a Administração.
+c) só se aplica aos serviços prestados por concessionárias.
+d) autoriza a cobrança de tarifas elevadas.
+e) dispensa a manutenção dos equipamentos.
+= B | A continuidade justifica limites à greve e à exceção do contrato não cumprido, mas admite interrupções nas hipóteses do art. 6º, § 3º, da Lei nº 8.987/1995.
+:::

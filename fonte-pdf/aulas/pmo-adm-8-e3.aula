@@ -1,0 +1,284 @@
+---
+id: pmo-adm-8-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Bens públicos e intervenção na propriedade
+etapa: 3
+total: 4
+titulo: Limitações administrativas e função social da propriedade
+tempo: 90
+objetivos: Distinguir intervenção supressiva e restritiva na propriedade ; Comparar limitação administrativa, servidão, requisição, ocupação temporária e tombamento ; Saber quando cada modalidade gera indenização ; Aplicar a função social da propriedade urbana e rural e os instrumentos do Estatuto da Cidade
+---
+# Introdução
+
+Na aula anterior você viu a desapropriação, em que o proprietário perde o bem. Mas a maior parte das intervenções do Estado na propriedade não tira o bem de ninguém: ela apenas **restringe** o seu uso. A lei que limita a altura dos prédios na orla, a passagem de uma linha de transmissão por uma fazenda, o uso de um ginásio particular durante uma enchente, o casarão tombado no Centro do Rio: todos são exemplos de **intervenção restritiva**.
+
+Por trás de todas elas está a ideia de **função social da propriedade** (arts. 5º, XXIII, e 170, III, da Constituição). A propriedade é garantida, mas não é absoluta.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Limitação administrativa**: geral, abstrata, gratuita (em regra), obrigação de não fazer.
+- **Servidão**: direito real sobre bem **determinado**; indeniza se houver prejuízo.
+- **Requisição**: iminente perigo público; **indenização ulterior, se houver dano** (art. 5º, XXV).
+- **Ocupação temporária**: terreno não edificado vizinho à obra (art. 36 do DL nº 3.365/1941).
+- **Tombamento**: proteção do patrimônio cultural; em regra, sem indenização.
+- Solo urbano não edificado: **parcelamento ou edificação compulsórios → IPTU progressivo → desapropriação com títulos**.
+:::
+
+# Formas de intervenção
+
+| Tipo | Efeito | Exemplos |
+|---|---|---|
+| **Supressiva** | transfere a propriedade ao Estado | desapropriação |
+| **Restritiva** | mantém a propriedade com o particular, mas restringe o uso | limitação administrativa, servidão, requisição, ocupação temporária, tombamento |
+
+O fundamento das intervenções restritivas é o **poder de polícia** e a **supremacia do interesse público**, sempre com proporcionalidade.
+
+# Limitação administrativa
+
+Limitação administrativa é uma imposição **geral e abstrata**, dirigida a proprietários indeterminados, que condiciona o uso da propriedade ao interesse coletivo. Exemplos: recuo obrigatório de construções, gabarito máximo de prédios, proibição de construir em área de proteção ambiental, normas de segurança contra incêndio.
+
+- Decorre de **lei** ou de ato normativo nela baseado.
+- Atinge **todos** os que estão na mesma situação.
+- Em regra gera **obrigação de não fazer** (pode haver obrigação de fazer, como instalar extintores).
+- **Não gera indenização**, porque não há sacrifício especial de um proprietário. A exceção é quando a limitação, na prática, **esvazia** totalmente o conteúdo econômico do bem: aí a jurisprudência admite indenização, como se fosse desapropriação indireta.
+
+:::pegadinha Prazo da ação
+O art. 10, parágrafo único, do Decreto-Lei nº 3.365/1941 fixa em **5 anos** o prazo para ação de indenização por restrições decorrentes de atos do Poder Público. Não confunda com o prazo de 10 anos que o STJ aplica à desapropriação indireta com apossamento.
+:::
+
+# Servidão administrativa
+
+Servidão administrativa é **direito real público** que autoriza o Poder Público a usar a propriedade **determinada** de alguém para executar obras e serviços de interesse coletivo. Exemplos: passagem de linhas de transmissão de energia, aquedutos, gasodutos, placas com nome de rua fixadas em prédios.
+
+- Recai sobre **imóvel determinado** (diferente da limitação, que é geral).
+- Instituída por **acordo** ou por **sentença judicial**, após declaração de utilidade pública, aplicando-se no que couber o procedimento da desapropriação (art. 40 do DL nº 3.365/1941). Também pode decorrer diretamente de lei.
+- É, em regra, **permanente**.
+- **Indeniza-se se houver prejuízo** efetivo. Se a servidão não causar dano, não há o que indenizar.
+- Deve ser **registrada** no registro de imóveis quando instituída por acordo ou sentença.
+
+| | Limitação administrativa | Servidão administrativa |
+|---|---|---|
+| Alcance | geral, proprietários indeterminados | bem determinado |
+| Natureza | restrição ao direito de propriedade | direito real do Poder Público |
+| Obrigação do dono | não fazer (em regra) | suportar (deixar fazer) |
+| Indenização | em regra não | se houver prejuízo |
+
+:::cp me
+A concessionária de energia elétrica, autorizada pelo poder concedente, precisa fazer passar uma linha de transmissão sobre uma fazenda específica, sem retirar a propriedade do dono. O instituto adequado é a
+a) desapropriação por zona.
+b) ocupação temporária de terreno edificado.
+c) limitação administrativa, sempre gratuita.
+d) servidão administrativa, com indenização se houver prejuízo ao proprietário.
+e) requisição administrativa, por iminente perigo público.
+= D | A servidão administrativa recai sobre imóvel determinado, para obra ou serviço de interesse coletivo, e gera indenização na medida do prejuízo efetivamente causado.
+:::
+
+# Requisição administrativa
+
+:::doc Constituição Federal, art. 5º, XXV
+XXV - no caso de iminente perigo público, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano;
+:::
+
+A requisição permite usar **bens móveis, imóveis ou serviços** particulares em situação de **perigo público iminente** (enchente, epidemia, incêndio, calamidade). É ato **unilateral, autoexecutório** e **transitório**. A indenização é **posterior** e **condicionada** à existência de dano.
+
+Legislar sobre requisições civis e militares, em caso de iminente perigo e em tempo de guerra, é competência **privativa da União** (art. 22, III). Executar a requisição, porém, cabe a qualquer ente.
+
+:::exemplo Na prática
+Durante as chuvas que atingiram a Região Serrana, o comando da área precisou de um ginásio particular para abrigar desalojados e de retroescavadeiras de uma empreiteira para abrir acesso a bairros isolados. A autoridade competente pode **requisitar** esses bens, usá-los enquanto durar o perigo e, depois, indenizar os danos que eventualmente tiverem sofrido.
+:::
+
+:::juris Requisição de bens de outros entes
+Na ADI 3.454, o STF entendeu que a requisição administrativa não pode recair sobre bens e serviços de **outros entes federativos**, fora das hipóteses de **estado de defesa e estado de sítio**, em respeito à autonomia federativa. A requisição é, em regra, instrumento contra o **particular**.
+:::
+
+# Ocupação temporária
+
+É a utilização **transitória** de imóvel particular, em regra **não edificado**, como apoio à execução de obras ou serviços públicos. O exemplo clássico está no Decreto-Lei nº 3.365/1941:
+
+:::doc Decreto-Lei nº 3.365/1941, art. 36
+Art. 36. É permitida a ocupação temporária, que será indenizada, afinal, por ação própria, de terrenos não edificados, vizinhos às obras e necessários à sua realização.
+O expropriante prestará caução, quando exigida.
+:::
+
+Usa-se, por exemplo, o terreno vazio ao lado de uma obra para guardar máquinas e materiais. Também é ocupação temporária o uso de escolas particulares como locais de votação, ou a ocupação para pesquisa arqueológica.
+
+| | Requisição | Ocupação temporária |
+|---|---|---|
+| Pressuposto | **perigo público iminente** | necessidade de obra ou serviço, sem urgência de perigo |
+| Objeto | móveis, imóveis e serviços | imóveis (em regra terreno não edificado) |
+| Indenização | ulterior, se houver dano | em regra devida ao final (art. 36), por ação própria |
+
+# Tombamento
+
+Tombamento é a intervenção destinada a proteger o **patrimônio histórico, artístico e cultural** (art. 216, § 1º, da Constituição). A norma geral é o **Decreto-Lei nº 25/1937**. O bem continua com o dono, mas fica sujeito a um regime especial de conservação.
+
+Classificações frequentes:
+
+- **Quanto à manifestação de vontade**: **voluntário** (o proprietário pede ou concorda) ou **compulsório** (contra a vontade do dono, após processo com notificação e direito de impugnação).
+- **Quanto à eficácia**: **provisório** (a partir da notificação, já produz os efeitos do definitivo, salvo o registro) ou **definitivo** (após o término do processo e a inscrição no Livro do Tombo).
+- **Quanto aos destinatários**: **individual** (um bem) ou **geral** (todos os bens de um bairro ou cidade histórica).
+
+Efeitos principais:
+
+- O proprietário **não pode destruir, demolir ou mutilar** o bem, nem repará-lo, pintá-lo ou restaurá-lo sem autorização do órgão de proteção.
+- Tem o dever de **conservar**; se não tiver recursos, deve comunicar ao órgão, que pode executar as obras.
+- Os **vizinhos** não podem fazer construção que impeça ou reduza a **visibilidade** do bem tombado, nem colocar anúncios ou cartazes, sem autorização.
+- Em regra, **não há indenização**, salvo se o tombamento esvaziar o valor econômico do bem.
+
+:::atencao
+O antigo direito de preferência do Poder Público na alienação de bens tombados (art. 22 do DL nº 25/1937) foi **revogado** pelo Código de Processo Civil de 2015. Questões antigas ainda trazem essa regra; hoje ela não vale mais.
+:::
+
+Qualquer ente pode tombar (a competência material para proteger o patrimônio cultural é **comum**, art. 23, III), e bens públicos também podem ser tombados.
+
+:::cp me
+O Estado tombou, de forma compulsória, um casarão do século XIX no Centro do Rio. Segundo o regime do Decreto-Lei nº 25/1937, o proprietário
+a) mantém a propriedade, mas não pode destruir, demolir ou mutilar o bem, nem restaurá-lo sem autorização do órgão competente.
+b) tem direito automático a indenização pelo valor de mercado.
+c) fica proibido de vender o imóvel.
+d) perde a propriedade, que passa ao Estado.
+e) pode demolir o imóvel, desde que indenize o Estado.
+= A | O tombamento não transfere a propriedade nem impede a venda, mas impõe restrições de conservação. Em regra não gera indenização, salvo esvaziamento econômico do bem.
+:::
+
+# Função social da propriedade
+
+## Propriedade urbana
+
+:::doc Constituição Federal, art. 182, §§ 1º, 2º e 4º
+§ 1º O plano diretor, aprovado pela Câmara Municipal, obrigatório para cidades com mais de vinte mil habitantes, é o instrumento básico da política de desenvolvimento e de expansão urbana.
+§ 2º A propriedade urbana cumpre sua função social quando atende às exigências fundamentais de ordenação da cidade expressas no plano diretor.
+§ 4º É facultado ao Poder Público municipal, mediante lei específica para área incluída no plano diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, subutilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente, de:
+I - parcelamento ou edificação compulsórios;
+II - imposto sobre a propriedade predial e territorial urbana progressivo no tempo;
+III - desapropriação com pagamento mediante títulos da dívida pública de emissão previamente aprovada pelo Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais e sucessivas, assegurados o valor real da indenização e os juros legais.
+:::
+
+A palavra-chave é **sucessivamente**: o Município não pode pular etapas. O **Estatuto da Cidade** (Lei nº 10.257/2001) detalha cada uma:
+
+| Etapa | Regra do Estatuto da Cidade |
+|---|---|
+| **Parcelamento ou edificação compulsórios** (art. 5º) | o proprietário é notificado; tem no mínimo **1 ano** para protocolar o projeto e **2 anos** da aprovação para iniciar as obras |
+| **IPTU progressivo no tempo** (art. 7º) | por **5 anos** consecutivos; a alíquota não pode passar do **dobro** da do ano anterior, com máximo de **15%**; vedadas isenção e anistia |
+| **Desapropriação-sanção** (art. 8º) | após 5 anos de IPTU progressivo; títulos resgatáveis em até **10 anos**, juros legais de **6% ao ano**; o Município deve dar adequado aproveitamento ao imóvel em até **5 anos** |
+
+Na desapropriação-sanção, o valor real da indenização considera a base de cálculo do IPTU, descontada a valorização trazida por obras públicas, e **não inclui** expectativas de ganho, lucros cessantes nem juros compensatórios.
+
+## Propriedade rural
+
+A propriedade rural cumpre a função social quando atende, **simultaneamente**, aos requisitos do art. 186: aproveitamento **racional e adequado**; utilização adequada dos recursos naturais e preservação do **meio ambiente**; observância das normas que regulam as **relações de trabalho**; e exploração que favoreça o **bem-estar** dos proprietários e trabalhadores. Descumprida a função social, cabe a desapropriação para reforma agrária pela União (art. 184), vista na aula anterior.
+
+# Resumo em pontos-chave
+
+- Intervenção **supressiva** (desapropriação) x **restritiva** (as demais).
+- Limitação administrativa: geral, abstrata, em regra gratuita; indeniza só se esvaziar o bem.
+- Servidão: direito real sobre bem determinado; acordo, sentença ou lei; indeniza se houver prejuízo.
+- Requisição: perigo público iminente; móveis, imóveis e serviços; indenização ulterior se houver dano; legislar é da União.
+- Ocupação temporária: terreno não edificado vizinho à obra; indenização ao final.
+- Tombamento: DL nº 25/1937; voluntário ou compulsório, provisório ou definitivo, individual ou geral; sem indenização em regra; preferência na venda foi revogada.
+- Urbana: plano diretor obrigatório acima de **20 mil habitantes**; parcelamento ou edificação → IPTU progressivo (5 anos, até 15%) → desapropriação com títulos (10 anos, juros de 6%).
+- Rural: aproveitamento racional, meio ambiente, relações de trabalho e bem-estar, simultaneamente.
+
+# Bateria de questões
+
+:::cp me
+A lei municipal que fixa altura máxima para edificações em determinada área da cidade, aplicável a todos os imóveis ali situados, caracteriza
+a) ocupação temporária.
+b) servidão administrativa.
+c) limitação administrativa.
+d) requisição administrativa.
+e) tombamento.
+= C | É imposição geral e abstrata, dirigida a proprietários indeterminados, típica da limitação administrativa.
+:::
+:::cp me
+A respeito da servidão administrativa, é correto afirmar que
+a) é sempre transitória e dispensa registro.
+b) depende de perigo público iminente.
+c) transfere a propriedade ao Poder Público.
+d) incide sobre proprietários indeterminados, de forma geral.
+e) constitui direito real público sobre imóvel determinado, gerando indenização se houver prejuízo efetivo.
+= E | A servidão é direito real do Poder Público sobre bem determinado, em regra permanente, com indenização na medida do prejuízo.
+:::
+:::cp me
+Durante grave inundação, a Defesa Civil, com apoio da Polícia Militar, utilizou caminhões de uma transportadora para retirar moradores de área de risco. Esse uso
+a) depende de prévia indenização em dinheiro.
+b) configura requisição administrativa, com indenização ulterior se houver dano.
+c) configura servidão administrativa permanente.
+d) depende de autorização judicial prévia.
+e) é vedado, pois bens móveis não podem ser requisitados.
+= B | O art. 5º, XXV, da Constituição autoriza o uso de propriedade particular em iminente perigo público, com indenização posterior e condicionada ao dano. A requisição alcança móveis, imóveis e serviços.
+:::
+:::cp me
+Compete privativamente à União legislar sobre
+a) requisições civis e militares, em caso de iminente perigo e em tempo de guerra.
+b) limitações administrativas urbanísticas locais.
+c) plano diretor dos Municípios.
+d) proteção do patrimônio cultural, com exclusão dos Estados.
+e) tombamento de bens de valor histórico municipal.
+= A | É o art. 22, III, da Constituição. Proteger o patrimônio cultural é competência comum, e o plano diretor é aprovado pela Câmara Municipal.
+:::
+:::cp me
+O Município, para executar obra de drenagem, utilizou por seis meses um terreno vazio vizinho à obra para guardar máquinas e materiais. Trata-se de
+a) tombamento provisório.
+b) requisição por perigo público.
+c) desapropriação indireta.
+d) ocupação temporária, indenizável ao final por ação própria.
+e) limitação administrativa gratuita.
+= D | O art. 36 do Decreto-Lei nº 3.365/1941 prevê a ocupação temporária de terrenos não edificados vizinhos às obras, indenizada ao final.
+:::
+:::cp me
+Considere as afirmações sobre o tombamento.
+I. Pode ser voluntário ou compulsório.
+II. O tombamento provisório já produz efeitos semelhantes aos do definitivo, a partir da notificação do proprietário.
+III. Em regra, gera direito a indenização pelo valor integral do bem.
+Está correto o que se afirma em
+a) II e III, apenas.
+b) I, II e III.
+c) I, apenas.
+d) III, apenas.
+e) I e II, apenas.
+= E | O tombamento admite as formas voluntária e compulsória, e o provisório já produz efeitos a partir da notificação. Em regra, não gera indenização.
+:::
+:::cp me
+O proprietário de um terreno vizinho a um prédio tombado pretende construir edifício que reduzirá a visibilidade do bem protegido. Segundo o Decreto-Lei nº 25/1937, ele
+a) deve indenizar previamente o proprietário do bem tombado.
+b) pode construir livremente, pois o tombamento só atinge o bem tombado.
+c) depende de autorização do órgão de proteção do patrimônio.
+d) só precisa de licença municipal comum.
+e) tem direito de exigir a desapropriação do bem tombado.
+= C | O tombamento produz efeitos sobre a vizinhança: não se pode construir o que impeça ou reduza a visibilidade do bem sem autorização do órgão competente.
+:::
+:::cp me
+Segundo a Constituição, o plano diretor é obrigatório para cidades com mais de
+a) dez mil habitantes.
+b) vinte mil habitantes.
+c) cinquenta mil habitantes.
+d) cem mil habitantes.
+e) quinhentos mil habitantes.
+= B | É o art. 182, § 1º, da Constituição.
+:::
+:::cp me
+O proprietário de um terreno urbano não edificado, incluído no plano diretor, foi notificado e não promoveu o adequado aproveitamento. Segundo a Constituição e o Estatuto da Cidade, a sequência de sanções é
+a) desapropriação em dinheiro, prévia e justa.
+b) desapropriação imediata com títulos, depois IPTU progressivo.
+c) parcelamento ou edificação compulsórios, IPTU progressivo no tempo e desapropriação com pagamento em títulos da dívida pública.
+d) multa diária, confisco e leilão.
+e) IPTU progressivo por 10 anos, sem possibilidade de desapropriação.
+= C | O art. 182, § 4º, exige a aplicação sucessiva dessas medidas, detalhadas nos arts. 5º a 8º do Estatuto da Cidade.
+:::
+:::cp me
+A propriedade rural cumpre sua função social quando atende, simultaneamente, entre outros requisitos, ao
+a) tamanho mínimo de quatro módulos fiscais.
+b) registro no cadastro ambiental, apenas.
+c) uso exclusivo para pecuária.
+d) aproveitamento racional e adequado e à observância das disposições que regulam as relações de trabalho.
+e) pagamento em dia do ITR, apenas.
+= D | O art. 186 exige aproveitamento racional, preservação ambiental, respeito às relações de trabalho e bem-estar de proprietários e trabalhadores, simultaneamente.
+:::

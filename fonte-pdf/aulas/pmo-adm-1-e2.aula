@@ -1,0 +1,453 @@
+---
+id: pmo-adm-1-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Fundamentos e organização administrativa
+etapa: 2
+total: 4
+titulo: Administração Pública: conceito, estrutura, poderes e deveres do administrador
+tempo: 90
+objetivos: Distinguir Estado, Governo e Administração e os sentidos subjetivo e objetivo de Administração Pública ; Explicar a teoria do órgão e classificar os órgãos públicos ; Aplicar as regras de delegação e avocação da Lei nº 9.784/1999 ; Identificar os deveres do administrador e as formas de abuso de poder (excesso, desvio e omissão)
+---
+# Introdução
+
+Na aula anterior você estudou os princípios que guiam toda a Administração. Agora a pergunta é outra: o que é, afinal, essa Administração Pública, como ela se organiza por dentro e o que se espera de quem a comanda. São noções de base, e por isso mesmo aparecem nas provas como armadilha de vocabulário. A banca troca "órgão" por "entidade", "desconcentração" por "descentralização", "excesso de poder" por "desvio de finalidade", e quem estudou só por alto escolhe a alternativa errada com convicção.
+
+Para o futuro oficial, o assunto tem também um valor prático. Você vai comandar uma fração de um órgão público, vai receber delegações, vai delegar atribuições aos seus subordinados e vai responder pelo uso que fizer do poder que a lei lhe confere. Entender a estrutura em que você trabalha é parte do ofício.
+
+A aula segue o mesmo caminho da anterior: situação do dia a dia, explicação em linguagem simples, texto da lei e questões no estilo Cesgranrio ao longo do texto. O gabarito comentado de todas as questões está no fim, para você resolver antes de conferir.
+
+:::macete Como o assunto costuma ser cobrado
+- **Conceitos trocados.** Sentido subjetivo (quem) contra sentido objetivo (o quê); órgão (sem personalidade) contra entidade (com personalidade).
+- **Teoria do órgão.** A banca oferece as teorias do mandato e da representação como se fossem as adotadas no Brasil.
+- **Delegação.** O art. 13 da Lei nº 9.784/1999 (o que não pode ser delegado) é cobrado quase literalmente.
+- **Abuso de poder.** Excesso de poder (fora da competência) contra desvio de finalidade (fim diferente do previsto em lei).
+:::
+
+# Estado, Governo e Administração
+
+Pense na sua corporação no dia de uma grande operação. Alguém decidiu, lá em cima, qual é a política de segurança do Estado para aquele ano: priorizar o policiamento em determinada região, criar um programa novo, mudar a forma de patrulhamento. Essa é uma decisão política. Depois, alguém precisa executar a decisão: distribuir o efetivo, programar as escalas, abastecer as viaturas. Essa é uma atividade administrativa. As duas coisas acontecem dentro do Estado, mas não são a mesma coisa.
+
+O **Estado** é a pessoa jurídica de direito público que reúne povo, território e governo soberano. No Brasil, a organização político-administrativa compreende a União, os Estados, o Distrito Federal e os Municípios, todos autônomos (art. 18 da Constituição). Cada um deles é uma pessoa política, com capacidade de legislar e de se auto-organizar.
+
+O **Governo** é a atividade de comando, de fixação das grandes diretrizes e políticas públicas. É exercida principalmente pelos agentes políticos, como o Presidente, os governadores, os prefeitos e seus secretários, e pelo Parlamento, quando aprova as leis que definem essas políticas.
+
+A **Administração Pública** é o aparelho que executa essas decisões, de forma concreta, contínua e subordinada à lei. A doutrina costuma dizer que o Governo atua com independência política e a Administração atua com neutralidade e hierarquia, sempre dentro dos limites legais. O Governo decide o que fazer; a Administração faz.
+
+## Funções do Estado
+
+A Constituição divide o poder estatal entre o Legislativo, o Executivo e o Judiciário, "independentes e harmônicos entre si" (art. 2º). Cada Poder tem uma função típica: legislar, administrar e julgar. Mas nenhum deles exerce só a própria função. O Judiciário também administra quando faz um concurso para servidores ou compra computadores; o Legislativo administra quando organiza o próprio quadro de pessoal.
+
+Por isso a função administrativa não é exclusiva do Executivo. Ela é a função **típica** do Executivo e a função **atípica** dos outros dois Poderes. A Lei nº 9.784/1999 reconhece isso ao mandar aplicar suas regras aos órgãos do Legislativo e do Judiciário da União "quando no desempenho de função administrativa" (art. 1º, § 1º).
+
+:::pegadinha Administração não é só o Executivo
+Alternativa que diga que "a Administração Pública, em sentido subjetivo, compreende apenas os órgãos do Poder Executivo" está errada. Os órgãos administrativos do Legislativo e do Judiciário também integram a Administração quando exercem função administrativa.
+:::
+
+:::cp me
+Quando um Tribunal de Justiça realiza licitação para adquirir equipamentos de informática destinados às suas varas, ele exerce função
+a) política, por se tratar de decisão de governo.
+b) administrativa típica, por se tratar de órgão do Poder Judiciário.
+c) jurisdicional típica.
+d) legislativa atípica.
+e) administrativa atípica.
+= E | Licitar para comprar equipamentos é atividade administrativa. Para o Judiciário, cuja função típica é julgar, administrar é função atípica. Não há aí função jurisdicional, legislativa ou política, e chamá-la de administrativa típica erra porque a típica do Judiciário é a jurisdição.
+:::
+
+# Sentidos da expressão Administração Pública
+
+A mesma expressão "Administração Pública" é usada em dois sentidos diferentes, e a banca adora perguntar qual deles está em jogo. A doutrina costuma grafar com iniciais maiúsculas um sentido e com minúsculas o outro, mas isso não é regra rígida nas provas.
+
+## Sentido subjetivo, formal ou orgânico
+
+No sentido **subjetivo**, Administração Pública é o conjunto de **pessoas, órgãos e agentes** que exercem a função administrativa. A pergunta que esse sentido responde é "quem administra?". Entram aqui as pessoas jurídicas políticas (União, Estados, DF e Municípios), as entidades da Administração indireta (autarquias, fundações, empresas públicas e sociedades de economia mista), os órgãos públicos e os agentes que neles trabalham. A PMERJ, como órgão do Estado do Rio de Janeiro, integra a Administração Pública em sentido subjetivo.
+
+## Sentido objetivo, material ou funcional
+
+No sentido **objetivo**, administração pública é a própria **atividade** administrativa. A pergunta é "o que se faz?". A doutrina costuma apontar quatro grandes atividades:
+
+1. **Serviço público:** prestações oferecidas à coletividade, como transporte, saneamento e saúde.
+2. **Polícia administrativa:** restrições e condicionamentos impostos ao exercício de direitos individuais em favor do interesse coletivo, como a fiscalização de trânsito, de eventos e de estabelecimentos.
+3. **Fomento:** incentivo à iniciativa privada de interesse público, por meio de subvenções, financiamentos e benefícios fiscais.
+4. **Intervenção:** atuação do Estado no domínio econômico ou sobre a propriedade, como a regulação de mercados e a desapropriação.
+
+Atenção a um detalhe que costuma derrubar o candidato da área policial. A polícia administrativa, que é atividade de Administração em sentido objetivo, não se confunde com a polícia judiciária. A primeira age principalmente de forma preventiva sobre bens, direitos e atividades; a segunda auxilia a persecução penal, apurando infrações. Você vai aprofundar essa diferença quando estudar o poder de polícia.
+
+| Sentido | Pergunta | Conteúdo | Exemplo |
+|---|---|---|---|
+| Subjetivo (formal, orgânico) | Quem administra? | Pessoas, órgãos e agentes | PMERJ, autarquias, servidores |
+| Objetivo (material, funcional) | O que é feito? | Atividade administrativa | Policiamento, fiscalização, fomento |
+
+:::cp me
+A expressão "Administração Pública" pode ser tomada em sentido subjetivo ou em sentido objetivo. Em sentido objetivo, ela corresponde
+a) às atividades exercidas pelo Estado, como o serviço público, a polícia administrativa, o fomento e a intervenção.
+b) aos órgãos do Poder Executivo, exclusivamente.
+c) ao conjunto de decisões políticas fixadas pelo Governo.
+d) ao conjunto de pessoas jurídicas que integram a Administração indireta.
+e) aos agentes públicos investidos em cargos efetivos.
+= A | Em sentido objetivo (material ou funcional), Administração Pública é a atividade: serviço público, polícia administrativa, fomento e intervenção. Pessoas, órgãos e agentes compõem o sentido subjetivo, e a fixação de políticas é função de Governo.
+:::
+
+# Estrutura: pessoas, órgãos e agentes
+
+Imagine que um soldado em patrulha aplica uma notificação de trânsito numa via estadual. Quem está agindo? Não é o soldado como pessoa física, que naquele momento poderia até estar de folga em outro lugar se não estivesse de serviço. Também não é o batalhão, que não tem CPF nem CNPJ próprio para ser processado. Juridicamente, quem age é o Estado do Rio de Janeiro, por meio de um de seus órgãos e de um de seus agentes. Entender essa cadeia é entender a estrutura da Administração.
+
+## Entidades e órgãos
+
+A Lei nº 9.784/1999 traz definições curtas que a banca reproduz com frequência.
+
+:::doc Lei nº 9.784/1999, art. 1º, § 2º
+§ 2º Para os fins desta Lei, consideram-se:
+I - órgão - a unidade de atuação integrante da estrutura da Administração direta e da estrutura da Administração indireta;
+II - entidade - a unidade de atuação dotada de personalidade jurídica;
+III - autoridade - o servidor ou agente público dotado de poder de decisão.
+:::
+
+A diferença central é a **personalidade jurídica**. A entidade tem personalidade própria: pode ser titular de direitos e obrigações, contratar em nome próprio, ser processada. O órgão não tem: ele é uma parte da pessoa jurídica a que pertence, um centro de competências sem existência jurídica separada. O Ministério da Justiça é órgão da União; o INSS é entidade (uma autarquia). A Polícia Militar do Estado do Rio de Janeiro é órgão do Estado; quem responde, por exemplo, por um dano causado por uma viatura é o Estado do Rio de Janeiro.
+
+Repare também que o inciso I deixa claro que existem órgãos tanto na Administração direta quanto na indireta. Uma autarquia, que é entidade, pode ter seus próprios órgãos internos, como diretorias e superintendências.
+
+## A teoria do órgão
+
+Durante muito tempo se discutiu como explicar que a vontade de uma pessoa física (o agente) seja considerada vontade de uma pessoa jurídica (o Estado). Três teorias tentaram responder.
+
+A **teoria do mandato** dizia que o agente seria um mandatário do Estado, como um procurador. Ela não se sustenta porque o Estado, sem vontade própria, não poderia outorgar o mandato a ninguém. A **teoria da representação** equiparava o agente a um tutor ou curador do Estado, como se este fosse incapaz, o que também não faz sentido para uma pessoa que é soberana. A teoria adotada no Brasil é a **teoria do órgão**, desenvolvida na Alemanha por Otto Gierke, também chamada de **teoria da imputação volitiva**: a vontade do agente, manifestada no exercício da função, é imputada diretamente à pessoa jurídica a que ele pertence, porque o agente atua como parte dela.
+
+Dessa teoria saem consequências práticas importantes. Os atos do agente são atribuídos ao Estado, e por isso é o Estado quem responde perante terceiros (você verá na aula de responsabilidade civil que o art. 37, § 6º, da Constituição segue essa lógica). E mesmo o ato praticado por alguém cuja investidura tinha um defeito, o chamado agente de fato, pode ser considerado válido perante terceiros de boa-fé, em nome da segurança jurídica e da aparência de legitimidade.
+
+:::juris Órgão não tem personalidade, mas pode ter capacidade processual
+Em regra, o órgão não pode ir a juízo, porque não tem personalidade jurídica; quem demanda e é demandada é a pessoa jurídica. A jurisprudência, porém, admite que órgãos independentes e autônomos defendam em juízo suas prerrogativas institucionais. O STJ sintetizou isso na Súmula 525: "A Câmara de Vereadores não possui personalidade jurídica, apenas personalidade judiciária, somente podendo demandar em juízo para defender os seus direitos institucionais."
+:::
+
+## Criação de órgãos
+
+Órgão público é criado e extinto por **lei**. A Constituição coloca entre as atribuições do Congresso, com sanção do Presidente, dispor sobre a "criação e extinção de Ministérios e órgãos da administração pública" (art. 48, XI), e reserva ao Presidente a iniciativa dessas leis no âmbito federal (art. 61, § 1º, II, *e*). Por simetria, a mesma regra vale para os Estados, com iniciativa do Governador.
+
+O decreto, sozinho, não cria órgão. O que o chefe do Executivo pode fazer por decreto é dispor sobre a organização e o funcionamento da administração, desde que não haja aumento de despesa nem criação ou extinção de órgãos públicos (art. 84, VI, *a*). Reorganizar atribuições internas, sim; criar um órgão novo, não.
+
+:::cp me
+Considerando a teoria adotada no Direito brasileiro para explicar a atuação dos agentes públicos, é correto afirmar que
+a) os atos praticados por agente de fato são sempre nulos, mesmo perante terceiros de boa-fé.
+b) o agente público atua como mandatário do Estado, que lhe outorga poderes por meio de procuração.
+c) o agente público é representante legal do Estado, tal como o tutor representa o incapaz.
+d) a vontade do agente, manifestada no exercício da função, é imputada à pessoa jurídica a que ele pertence.
+e) os órgãos públicos têm personalidade jurídica própria e respondem pelos atos de seus agentes.
+= D | O Brasil adota a teoria do órgão (imputação volitiva): a vontade do agente é atribuída à pessoa jurídica. As teorias do mandato e da representação foram afastadas, órgão não tem personalidade e o ato do agente de fato pode ser mantido perante terceiros de boa-fé.
+:::
+
+:::cp me
+Segundo a Lei nº 9.784/1999, a unidade de atuação dotada de personalidade jurídica denomina-se
+a) autoridade.
+b) entidade.
+c) repartição.
+d) departamento.
+e) órgão.
+= B | É a definição do art. 1º, § 2º, II, da Lei nº 9.784/1999. Órgão é a unidade de atuação sem personalidade, e autoridade é o agente com poder de decisão.
+:::
+
+# Classificação dos órgãos públicos
+
+Os órgãos podem ser classificados por vários critérios. Três deles aparecem com frequência em provas, e a classificação mais tradicional vem de Hely Lopes Meirelles.
+
+## Quanto à posição estatal
+
+1. **Independentes:** estão no topo de cada Poder, previstos diretamente na Constituição, e não se subordinam hierarquicamente a nenhum outro. Exemplos: Presidência da República, governadorias, Câmara dos Deputados, Senado, tribunais, Ministério Público e Tribunais de Contas.
+2. **Autônomos:** situam-se logo abaixo dos independentes, com ampla autonomia administrativa, financeira e técnica, e participam da formulação de políticas. Exemplos: Ministérios e Secretarias de Estado.
+3. **Superiores:** têm poder de direção e controle sobre assuntos de sua competência, mas sem autonomia financeira ou administrativa. Exemplos: gabinetes, coordenadorias, departamentos e, numa corporação militar, os grandes comandos e diretorias.
+4. **Subalternos:** são órgãos de mera execução, com reduzido poder de decisão. Exemplos: seções de expediente, portarias, almoxarifados.
+
+## Quanto à estrutura
+
+O órgão **simples** (ou unitário) é aquele que não tem outros órgãos dentro de si. O órgão **composto** reúne outros órgãos menores na sua estrutura. Uma Secretaria de Estado que tem várias subsecretarias e departamentos é órgão composto; uma seção sem subdivisões é órgão simples.
+
+## Quanto à atuação funcional
+
+O órgão **singular** (ou unipessoal) decide pela vontade de um único agente, seu titular, como a Presidência da República. O órgão **colegiado** (ou pluripessoal) decide pela manifestação conjunta de seus membros, como um conselho ou uma comissão de promoção de oficiais que delibera por votação.
+
+:::exemplo Na corporação
+Pense numa Comissão de Promoções de Oficiais. Ela é órgão (não tem personalidade própria; pertence ao Estado), é colegiada (decide por votação dos membros) e, quanto à posição, costuma ser classificada como órgão superior, porque decide sobre matérias de sua competência sem autonomia financeira. Classificar um órgão real com os três critérios é um ótimo treino para a prova.
+:::
+
+:::cp me
+Quanto à posição estatal, os órgãos situados no ápice da pirâmide governamental, originários da Constituição e sem qualquer subordinação hierárquica, como as Casas Legislativas e os Tribunais, são classificados como órgãos
+a) autônomos.
+b) superiores.
+c) independentes.
+d) subalternos.
+e) compostos.
+= C | Órgãos independentes estão no topo de cada Poder, são previstos na Constituição e não se subordinam a nenhum outro. Ministérios e secretarias são autônomos; gabinetes e departamentos, superiores; seções de execução, subalternos. Composto é critério de estrutura, não de posição.
+:::
+
+# Desconcentração e descentralização
+
+Esta é a dupla de palavras mais trocada em todo o Direito Administrativo, e vale a pena acertá-la logo, embora a próxima etapa do plano trate da Administração direta e indireta em detalhe.
+
+**Desconcentração** é a distribuição interna de competências **dentro da mesma pessoa jurídica**. Quando o Estado divide a Polícia Militar em comandos de área, batalhões e companhias, ele desconcentra: continua sendo uma só pessoa (o Estado), agora com muitos órgãos. Entre esses órgãos existe **hierarquia**.
+
+**Descentralização** é a transferência de atividade para **outra pessoa**, física ou jurídica. Quando o Estado cria uma autarquia para cuidar do trânsito ou concede uma rodovia a uma empresa privada, ele descentraliza. Entre a pessoa que criou e a entidade criada não há hierarquia, mas **controle** (também chamado de tutela ou supervisão), nos limites da lei.
+
+| | Desconcentração | Descentralização |
+|---|---|---|
+| Pessoas envolvidas | Uma só | Duas ou mais |
+| Resultado | Novos órgãos | Atividade em outra pessoa |
+| Relação | Hierarquia | Controle (tutela), sem hierarquia |
+| Exemplo | Criação de batalhões na PM | Criação de autarquia |
+
+:::macete Para não trocar
+Des**con**centração: a competência fica **con**tida na mesma pessoa. Des**cen**tralização: a atividade sai do **cen**tro e vai para outra pessoa.
+:::
+
+# Competência: delegação e avocação
+
+Competência é o conjunto de atribuições que a lei confere a um órgão ou agente. Ela é **irrenunciável**: o titular não pode abrir mão dela, e essa é uma aplicação direta da indisponibilidade do interesse público que você viu na aula anterior. Mas a lei permite que ela seja temporariamente deslocada, para cima ou para baixo.
+
+:::doc Lei nº 9.784/1999, arts. 11 a 15
+Art. 11. A competência é irrenunciável e se exerce pelos órgãos administrativos a que foi atribuída como própria, salvo os casos de delegação e avocação legalmente admitidos.
+Art. 12. Um órgão administrativo e seu titular poderão, se não houver impedimento legal, delegar parte da sua competência a outros órgãos ou titulares, ainda que estes não lhe sejam hierarquicamente subordinados, quando for conveniente, em razão de circunstâncias de índole técnica, social, econômica, jurídica ou territorial.
+Art. 13. Não podem ser objeto de delegação:
+I - a edição de atos de caráter normativo;
+II - a decisão de recursos administrativos;
+III - as matérias de competência exclusiva do órgão ou autoridade.
+Art. 14. O ato de delegação e sua revogação deverão ser publicados no meio oficial.
+§ 2º O ato de delegação é revogável a qualquer tempo pela autoridade delegante.
+§ 3º As decisões adotadas por delegação devem mencionar explicitamente esta qualidade e considerar-se-ão editadas pelo delegado.
+Art. 15. Será permitida, em caráter excepcional e por motivos relevantes devidamente justificados, a avocação temporária de competência atribuída a órgão hierarquicamente inferior.
+:::
+
+## Delegação
+
+Na **delegação**, o titular transfere a outro o exercício de **parte** da sua competência. Quatro detalhes do texto rendem questão. A delegação é de parte, nunca do todo. Ela pode ser feita a quem **não é subordinado** hierarquicamente ao delegante, o que surpreende muita gente. É revogável a qualquer tempo. E a decisão tomada por delegação se considera **editada pelo delegado**, o que tem efeito prático: se couber mandado de segurança contra essa decisão, a autoridade coatora é o delegado. O STF tem súmula nesse sentido: "Praticado o ato por autoridade, no exercício de competência delegada, contra ela cabe o mandado de segurança ou a medida judicial" (Súmula 510).
+
+O art. 13 é o ponto mais cobrado. Guarde as três vedações com a sigla **NoRE**: atos **No**rmativos, decisão de **R**ecursos e matérias **E**xclusivas.
+
+## Avocação
+
+Na **avocação**, o movimento é inverso: o superior chama para si uma competência que a lei atribuiu a um subordinado. Por isso ela exige **hierarquia**, ao contrário da delegação. E a lei a trata como medida **excepcional**, **temporária** e dependente de **motivos relevantes devidamente justificados**. Um comandante que passa a decidir pessoalmente, de forma permanente e sem justificativa, tudo o que a lei atribui aos comandantes de companhia não está avocando, está esvaziando a competência dos subordinados.
+
+:::pegadinha Delegação sem hierarquia, avocação com hierarquia
+A banca inverte: diz que a delegação "só pode ser feita a subordinado" ou que a avocação "pode alcançar órgão de mesma hierarquia". As duas afirmações estão erradas. A delegação dispensa subordinação (art. 12); a avocação pressupõe órgão hierarquicamente inferior (art. 15).
+:::
+
+:::cp me
+Nos termos da Lei nº 9.784/1999, pode ser objeto de delegação de competência
+a) a totalidade da competência do órgão, desde que por prazo determinado.
+b) a edição de atos de caráter normativo.
+c) a decisão de recursos administrativos.
+d) as matérias de competência exclusiva do órgão.
+e) parte da competência do órgão, ainda que a órgão não subordinado hierarquicamente, se não houver impedimento legal.
+= E | O art. 12 permite delegar parte da competência, ainda que a órgão não subordinado, se não houver impedimento legal. O art. 13 proíbe delegar atos normativos, decisão de recursos e matérias exclusivas, e nunca se delega a totalidade da competência.
+:::
+
+:::cp me
+A respeito da avocação de competência, conforme a Lei nº 9.784/1999, assinale a alternativa correta.
+a) Pode ser feita em relação a órgão de mesma hierarquia, por razões de conveniência.
+b) É permitida em caráter excepcional e temporário, por motivos relevantes devidamente justificados, em relação a órgão hierarquicamente inferior.
+c) Dispensa justificativa, por ser decorrência natural do poder hierárquico.
+d) É vedada no âmbito da Administração federal.
+e) É permitida em caráter permanente, a critério da autoridade superior.
+= B | É o texto do art. 15: a avocação é excepcional, temporária, depende de motivos relevantes devidamente justificados e só alcança órgão hierarquicamente inferior. Não pode ser permanente, nem entre órgãos de mesma hierarquia, nem sem justificativa.
+:::
+
+# Poderes e deveres do administrador público
+
+Quem assume o comando de uma unidade recebe poderes que um particular não tem: pode dar ordens, fiscalizar, punir disciplinarmente, aplicar sanções a terceiros. Esses poderes não são um privilégio pessoal. Existem para que o administrador cumpra a finalidade pública, e por isso vêm acompanhados de deveres.
+
+## O poder-dever de agir
+
+No Direito privado, quem tem um poder pode escolher não usá-lo: o credor pode perdoar a dívida, o proprietário pode deixar o terreno sem uso. No Direito Administrativo, o poder é um **poder-dever**. Se a lei confere ao agente a competência para agir diante de uma situação, ele é obrigado a agir. Alguns autores invertem a expressão e falam em **dever-poder**, para frisar que o dever vem primeiro e o poder é só o instrumento para cumpri-lo.
+
+A consequência é que a **omissão** do agente, quando ele deveria agir, é ilícita. Ela pode gerar responsabilidade disciplinar, civil e até penal, e pode ser corrigida pelo Judiciário, por exemplo por meio de mandado de segurança contra a autoridade omissa.
+
+## Os deveres clássicos
+
+A doutrina tradicional, a partir de Hely Lopes Meirelles, aponta três deveres do administrador, além do poder-dever de agir.
+
+O **dever de eficiência** exige que a atividade seja feita com presteza, perfeição e rendimento funcional. Ganhou força constitucional com a EC nº 19/1998, que incluiu a eficiência entre os princípios do art. 37.
+
+O **dever de probidade** exige honestidade e lealdade com a instituição. Ligado à moralidade administrativa, tem como sanção mais grave os efeitos da improbidade previstos no art. 37, § 4º, da Constituição e na Lei nº 8.429/1992.
+
+O **dever de prestar contas** decorre de uma ideia simples: quem administra bens alheios precisa demonstrar como os usou. A Constituição o estende a qualquer pessoa que lide com recursos públicos.
+
+:::doc CF/88, art. 70, parágrafo único
+Parágrafo único. Prestará contas qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais a União responda, ou que, em nome desta, assuma obrigações de natureza pecuniária. (Redação dada pela Emenda Constitucional nº 19, de 1998)
+:::
+
+Note o alcance: pessoa física ou jurídica, **pública ou privada**. Uma organização da sociedade civil que recebe recursos públicos por meio de parceria também presta contas. Para o oficial, o dever aparece de forma concreta na gestão do material carga da unidade, do combustível, do armamento e dos recursos de suprimento de fundos.
+
+:::cp me
+Segundo a doutrina administrativista, o poder conferido ao administrador público
+a) só gera dever de agir quando houver ordem expressa de superior hierárquico.
+b) não pode ser controlado pelo Poder Judiciário em caso de omissão.
+c) é uma faculdade, cujo exercício fica a seu exclusivo critério.
+d) constitui um poder-dever, de modo que, havendo competência e situação que exija atuação, a omissão é ilícita.
+e) pode ser renunciado, desde que por ato motivado e publicado.
+= D | O poder do administrador é poder-dever: havendo competência e situação que exija atuação, ele é obrigado a agir. A omissão é ilícita e pode ser controlada pelo Judiciário, e a competência é irrenunciável.
+:::
+
+# Uso e abuso do poder
+
+Usar o poder é normal e necessário. O problema começa quando o agente o usa fora dos limites da lei. A doutrina chama isso de **abuso de poder**, gênero que se divide em duas espécies, e acrescenta uma terceira forma de ilegalidade, a omissão.
+
+## Excesso de poder
+
+Há **excesso de poder** quando o agente vai **além da sua competência**. Ele age dentro de uma finalidade pública, mas faz mais do que a lei lhe permite ou invade a atribuição de outro. O vício está no elemento **competência** do ato. Exemplo: um oficial de dia aplica, por conta própria, uma punição disciplinar que o regulamento reserva ao comandante da unidade. Ou um agente, numa abordagem legítima, emprega força muito além do necessário para conter a pessoa.
+
+## Desvio de poder ou de finalidade
+
+Há **desvio de poder**, também chamado de **desvio de finalidade**, quando o agente age **dentro da sua competência**, mas busca um fim diferente daquele previsto em lei. O vício está no elemento **finalidade** do ato. Exemplo: o comandante, que tem competência para movimentar seu efetivo, transfere um policial para uma unidade distante apenas para se vingar de uma crítica. A transferência é, em tese, ato da competência dele, mas o fim real é pessoal.
+
+## Omissão
+
+A **omissão** ocorre quando o agente, tendo o dever de agir, simplesmente não age ou demora de forma injustificada. É a outra face do poder-dever de agir. Uma autoridade que deixa um requerimento parado por anos sem decidir comete ilegalidade por omissão.
+
+| Forma | O que acontece | Elemento viciado |
+|---|---|---|
+| Excesso de poder | Age além da competência | Competência |
+| Desvio de finalidade | Age na competência, com fim diverso | Finalidade |
+| Omissão | Deixa de agir quando devia | Dever de agir |
+
+Na esfera penal, condutas abusivas de agentes públicos podem configurar crime da Lei nº 13.869/2019 (Lei de Abuso de Autoridade), que você estudará em Direito Penal. Não confunda os planos: o abuso de poder estudado aqui é categoria do Direito Administrativo e gera a invalidade do ato e responsabilidade disciplinar; o crime de abuso de autoridade exige os elementos próprios do tipo penal, inclusive a finalidade específica prevista naquela lei.
+
+:::cp me
+Um comandante de unidade, competente para movimentar o efetivo sob sua responsabilidade, determinou a transferência de um subordinado para localidade distante com o único propósito de puni-lo por ter feito críticas internas à sua gestão. Essa conduta configura
+a) desvio de finalidade, pois o ato, embora de sua competência, visou a fim diverso do previsto em lei.
+b) omissão, pois o comandante deixou de instaurar processo disciplinar.
+c) exercício regular do poder hierárquico, insuscetível de controle.
+d) delegação irregular de competência.
+e) excesso de poder, pois o comandante agiu fora de sua competência.
+= A | O comandante tinha competência para movimentar o efetivo, mas usou o ato para fim pessoal (punir crítica), o que é desvio de finalidade. Não houve excesso, porque não agiu fora da competência, e o ato não escapa do controle por ser hierárquico.
+:::
+
+# Resumo em pontos-chave
+
+- Estado é a pessoa jurídica soberana; Governo fixa as políticas (função política); Administração executa, de forma neutra, contínua e subordinada à lei.
+- A função administrativa é típica do Executivo e atípica do Legislativo e do Judiciário.
+- Sentido subjetivo (formal, orgânico): quem administra (pessoas, órgãos e agentes). Sentido objetivo (material, funcional): a atividade (serviço público, polícia administrativa, fomento e intervenção).
+- Lei nº 9.784/1999: órgão é unidade de atuação sem personalidade; entidade é unidade com personalidade jurídica; autoridade é o agente com poder de decisão.
+- O Brasil adota a teoria do órgão (imputação volitiva, de Otto Gierke). Mandato e representação foram afastadas.
+- Órgão não tem personalidade jurídica, mas órgãos independentes e autônomos podem ter capacidade processual para defender prerrogativas (Súmula 525 do STJ).
+- Órgão se cria e se extingue por lei. Decreto só organiza o funcionamento, sem aumento de despesa nem criação ou extinção de órgãos (art. 84, VI, *a*).
+- Quanto à posição: independentes, autônomos, superiores e subalternos. Quanto à estrutura: simples e compostos. Quanto à atuação: singulares e colegiados.
+- Desconcentração: dentro da mesma pessoa, com hierarquia. Descentralização: para outra pessoa, com controle e sem hierarquia.
+- Competência é irrenunciável. Delegação de parte da competência, mesmo a não subordinado, revogável a qualquer tempo, e a decisão se considera do delegado.
+- Não se delegam atos normativos, decisão de recursos e matérias exclusivas (NoRE).
+- Avocação: excepcional, temporária, justificada e só em relação a órgão inferior.
+- Poder-dever de agir; deveres de eficiência, probidade e prestação de contas (art. 70, parágrafo único).
+- Abuso de poder: excesso (fora da competência) e desvio de finalidade (fim diverso). A omissão indevida também é ilegal.
+
+# Bateria de questões
+
+:::cp me
+Acerca dos conceitos de Estado, Governo e Administração Pública, assinale a alternativa correta.
+a) A Administração Pública exerce atividade política, com ampla discricionariedade para fixar as diretrizes do Estado.
+b) O Governo fixa as políticas públicas, enquanto a Administração as executa de forma subordinada à lei.
+c) A função administrativa é exclusiva do Poder Executivo.
+d) A organização político-administrativa da República compreende apenas a União e os Estados.
+e) Governo e Administração Pública são expressões sinônimas.
+= B | O Governo fixa as diretrizes políticas e a Administração as executa, de forma neutra e subordinada à lei. As expressões não são sinônimas, a função administrativa também é exercida por Legislativo e Judiciário, e o art. 18 inclui União, Estados, DF e Municípios.
+:::
+
+:::cp me
+A respeito dos órgãos públicos, é correto afirmar que
+a) podem ser criados por decreto do chefe do Poder Executivo, independentemente de lei.
+b) nunca podem figurar em juízo.
+c) possuem personalidade jurídica própria e patrimônio separado da pessoa jurídica a que pertencem.
+d) existem apenas na Administração direta.
+e) são centros de competência sem personalidade jurídica, integrantes da estrutura de uma pessoa jurídica.
+= E | Órgão é centro de competência sem personalidade, parte de uma pessoa jurídica. Existe também na Administração indireta (art. 1º, § 2º, I, da Lei nº 9.784/1999), é criado por lei e pode, excepcionalmente, ter capacidade processual para defender prerrogativas (Súmula 525 do STJ).
+:::
+
+:::cp me
+A criação, pelo Estado, de novos batalhões de polícia militar, com redistribuição de competências entre unidades da mesma corporação, é exemplo de
+a) avocação de competência.
+b) descentralização por serviços.
+c) descentralização por colaboração.
+d) desconcentração.
+e) delegação a particular.
+= D | Distribuir competências entre unidades da mesma pessoa jurídica (o Estado) é desconcentração. Descentralização exigiria outra pessoa, e avocação é o superior chamar para si a competência do subordinado.
+:::
+
+:::cp me
+Um secretário de Estado editou ato delegando a um subsecretário a competência para decidir os recursos administrativos interpostos contra decisões da própria secretaria. À luz da Lei nº 9.784/1999, esse ato é
+a) inválido, pois a decisão de recursos administrativos não pode ser objeto de delegação.
+b) inválido, pois a delegação só pode ser feita a órgão não subordinado.
+c) válido, pois o subsecretário é hierarquicamente subordinado ao secretário.
+d) válido, pois a delegação pode recair sobre qualquer matéria.
+e) válido, desde que publicado no meio oficial.
+= A | O art. 13, II, da Lei nº 9.784/1999 proíbe delegar a decisão de recursos administrativos. A publicação e a subordinação não salvam o ato, e a delegação pode ser feita a subordinado ou não.
+:::
+
+:::cp me
+Quanto à atuação funcional, o órgão cujas decisões resultam da manifestação conjunta e majoritária de seus membros é classificado como
+a) simples.
+b) composto.
+c) colegiado.
+d) subalterno.
+e) singular.
+= C | Órgão colegiado (pluripessoal) decide pela manifestação conjunta dos membros. Singular decide por um titular; simples e composto se referem à estrutura; subalterno, à posição.
+:::
+
+:::cp me
+A respeito das decisões tomadas por delegação, conforme a Lei nº 9.784/1999, assinale a alternativa correta.
+a) Dispensam publicação, pois o ato de delegação já foi publicado.
+b) Tornam irrevogável a delegação até o fim do prazo nela fixado.
+c) Não podem ser objeto de recurso administrativo.
+d) Consideram-se editadas pela autoridade delegante.
+e) Devem mencionar explicitamente essa qualidade e consideram-se editadas pelo delegado.
+= E | Pelo art. 14, § 3º, as decisões por delegação devem mencionar essa qualidade e se consideram editadas pelo delegado (por isso, segundo a Súmula 510 do STF, o mandado de segurança é contra ele). A delegação é revogável a qualquer tempo e as decisões continuam sujeitas a recurso.
+:::
+
+:::cp me
+Um oficial, no exercício de suas funções, aplicou a um subordinado sanção disciplinar cuja aplicação o regulamento atribui exclusivamente ao comandante da unidade. A conduta configura
+a) avocação regular.
+b) poder discricionário legítimo.
+c) desvio de finalidade.
+d) excesso de poder.
+e) omissão administrativa.
+= D | O oficial agiu além da sua competência, que o regulamento reserva ao comandante: é excesso de poder, vício no elemento competência. Não há indicação de fim diverso, o que caracterizaria desvio de finalidade.
+:::
+
+:::cp me
+Nos termos do art. 70, parágrafo único, da Constituição Federal, está obrigado a prestar contas
+a) apenas a pessoa jurídica de direito público.
+b) qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos.
+c) somente o chefe do Poder Executivo.
+d) apenas as entidades da Administração indireta.
+e) apenas o agente público ocupante de cargo efetivo.
+= B | O parágrafo único do art. 70 alcança qualquer pessoa física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos.
+:::
+
+:::cp me
+A teoria que explica a atuação do Estado por meio de seus agentes, segundo a qual a vontade manifestada pelo agente é atribuída diretamente à pessoa jurídica, é a teoria
+a) da dupla personalidade.
+b) da delegação.
+c) do mandato.
+d) da representação.
+e) do órgão.
+= E | A teoria do órgão, ou da imputação volitiva, atribui à pessoa jurídica a vontade manifestada pelo agente no exercício da função. As teorias do mandato e da representação foram superadas.
+:::
+
+:::cp me
+Sobre desconcentração e descentralização administrativas, assinale a alternativa correta.
+a) Na desconcentração há distribuição interna de competências dentro de uma mesma pessoa jurídica.
+b) A descentralização só pode ser feita a pessoas jurídicas de direito público.
+c) A desconcentração elimina a hierarquia entre os órgãos criados.
+d) Na descentralização há relação hierárquica entre a pessoa política e a entidade criada.
+e) A desconcentração pressupõe a existência de duas pessoas jurídicas distintas.
+= A | Desconcentração é distribuição interna de competências na mesma pessoa jurídica, com hierarquia entre os órgãos. Na descentralização há outra pessoa e controle, sem hierarquia, e ela pode ser feita a pessoas de direito privado, como empresas estatais e concessionárias.
+:::
+
+:::cp me
+Um cidadão protocolou requerimento perante órgão estadual e, passados vários anos, não obteve qualquer decisão, sem justificativa da Administração. Essa situação caracteriza
+a) delegação tácita de competência.
+b) exercício regular da discricionariedade administrativa.
+c) omissão ilícita, por violação ao poder-dever de agir.
+d) excesso de poder.
+e) desvio de finalidade.
+= C | A demora injustificada em decidir viola o poder-dever de agir e configura omissão ilícita. Não há excesso nem desvio, porque o problema é justamente a falta de atuação.
+:::

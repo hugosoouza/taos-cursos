@@ -1,0 +1,231 @@
+---
+id: pmo-ppen-2-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Investigação criminal
+etapa: 3
+total: 4
+titulo: Acordo de não persecução penal
+tempo: 90
+objetivos: Conhecer os requisitos e as condições do acordo de não persecução penal ; Identificar as hipóteses em que o acordo não é cabível ; Entender a homologação judicial, o descumprimento e os efeitos do acordo ; Aplicar a jurisprudência sobre natureza do acordo e retroatividade
+---
+# Introdução
+
+O **acordo de não persecução penal** (ANPP) é um negócio jurídico entre o **Ministério Público** e o **investigado**, assistido por seu defensor. Em vez de oferecer denúncia, o MP propõe condições, como reparar o dano e prestar serviços à comunidade, e, se o investigado cumprir tudo, a punibilidade é extinta, sem processo e sem condenação.
+
+Criado por resolução do Conselho Nacional do MP e depois incorporado ao CPP pelo **Pacote Anticrime** (art. 28-A), o ANPP é hoje um dos institutos mais usados da justiça criminal. Ele mitiga o princípio da **obrigatoriedade** e desafoga o Judiciário em crimes de média gravidade cometidos sem violência.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Requisitos: **não ser caso de arquivamento**; **confissão formal e circunstanciada**; crime **sem violência ou grave ameaça**; pena **mínima inferior a 4 anos**.
+- Não cabe se couber **transação penal**, se o investigado for **reincidente** ou criminoso habitual, se tiver sido beneficiado nos **5 anos** anteriores, e na **violência doméstica** ou contra a **mulher**.
+- **Homologado** em audiência pelo juiz; executado no **juízo da execução penal**.
+- Cumprido: **extinção da punibilidade**; não gera **reincidência** nem maus antecedentes.
+:::
+
+# Requisitos e condições
+
+:::doc Código de Processo Penal, art. 28-A, caput
+Art. 28-A. Não sendo caso de arquivamento e tendo o investigado confessado formal e circunstancialmente a prática de infração penal sem violência ou grave ameaça e com pena mínima inferior a 4 (quatro) anos, o Ministério Público poderá propor acordo de não persecução penal, desde que necessário e suficiente para reprovação e prevenção do crime, mediante as seguintes condições ajustadas cumulativa e alternativamente:
+:::
+
+| Condições (incisos I a V) | |
+|---|---|
+| **I** | **reparar o dano** ou restituir a coisa à vítima, exceto na impossibilidade de fazê-lo |
+| **II** | **renunciar voluntariamente** a bens e direitos indicados pelo MP como instrumentos, produto ou proveito do crime |
+| **III** | **prestar serviço à comunidade** por período correspondente à pena mínima cominada, **diminuída de 1/3 a 2/3** |
+| **IV** | pagar **prestação pecuniária** a entidade pública ou de interesse social |
+| **V** | cumprir, por prazo determinado, **outra condição** indicada pelo MP, proporcional e compatível com a infração |
+
+Para aferir a pena mínima, consideram-se as **causas de aumento e de diminuição** aplicáveis ao caso (§ 1º). Por isso, o STJ admite o ANPP no **tráfico privilegiado**, cuja pena mínima, com a redução máxima, fica abaixo de 4 anos.
+
+:::exemplo Na prática
+Um homem é preso pela PM portando ilegalmente um revólver de uso permitido (art. 14 do Estatuto, pena de 2 a 4 anos). O crime não tem violência contra a pessoa e a pena mínima é de 2 anos. Se ele for primário, não tiver sido beneficiado nos últimos 5 anos e **confessar formalmente** o crime, o MP pode propor ANPP com perda da arma, prestação de serviços e prestação pecuniária. Cumprido o acordo, não haverá processo nem condenação.
+:::
+
+:::cp me
+É requisito para o acordo de não persecução penal que a infração penal tenha
+a) natureza hedionda.
+b) pena máxima inferior a 4 anos.
+c) pena mínima inferior a 4 anos e tenha sido praticada sem violência ou grave ameaça.
+d) pena máxima inferior a 2 anos.
+e) sido praticada com violência leve.
+= C | Art. 28-A, caput, do CPP.
+:::
+
+# Hipóteses de não cabimento
+
+| Vedação (art. 28-A, § 2º) | |
+|---|---|
+| **I** | se for cabível **transação penal** de competência dos Juizados Especiais Criminais |
+| **II** | se o investigado for **reincidente** ou se houver elementos probatórios que indiquem conduta criminal **habitual, reiterada ou profissional**, exceto se **insignificantes** as infrações penais pretéritas |
+| **III** | ter sido o agente beneficiado, nos **5 anos** anteriores ao cometimento da infração, em **acordo de não persecução**, **transação penal** ou **suspensão condicional do processo** |
+| **IV** | nos crimes praticados no âmbito de **violência doméstica ou familiar**, ou contra a **mulher por razões da condição de sexo feminino**, em favor do agressor |
+
+:::pegadinha Violência na conduta, não no resultado
+A vedação do caput se refere à violência ou grave ameaça na **conduta**. Por isso, a jurisprudência admite o ANPP em crimes **culposos** com resultado violento, como o **homicídio culposo de trânsito**, desde que presentes os demais requisitos.
+:::
+
+# Formalização, homologação e execução
+
+| Etapa | Regra |
+|---|---|
+| **Formalização** (§ 3º) | **por escrito**, assinado pelo MP, pelo investigado e por seu **defensor** |
+| **Homologação** (§ 4º) | em **audiência**, na qual o juiz verifica a **voluntariedade**, por meio da oitiva do investigado na presença do defensor, e a **legalidade** |
+| **Condições inadequadas** (§ 5º) | o juiz devolve os autos ao MP para que **reformule** a proposta, com concordância do investigado e seu defensor |
+| **Recusa de homologação** (§§ 7º e 8º) | o juiz pode recusar se a proposta não atender aos requisitos; o MP então analisa a necessidade de complementar as investigações ou oferece denúncia |
+| **Execução** (§ 6º) | homologado o acordo, o MP o executa perante o **juízo de execução penal** |
+| **Vítima** (§ 9º) | é **intimada** da homologação e do eventual descumprimento |
+
+# Descumprimento, efeitos e recusa do MP
+
+| Situação | Consequência |
+|---|---|
+| **Descumprimento** (§ 10) | o MP comunica ao juízo para **rescisão** do acordo e posterior **oferecimento de denúncia** |
+| **Descumprimento e suspensão do processo** (§ 11) | o descumprimento pode ser usado pelo MP como justificativa para não oferecer a **suspensão condicional do processo** |
+| **Antecedentes** (§ 12) | a celebração e o cumprimento **não constarão de certidão de antecedentes**, salvo para impedir novo acordo em 5 anos |
+| **Cumprimento integral** (§ 13) | o juízo competente decreta a **extinção da punibilidade** |
+| **Recusa do MP em propor** (§ 14) | o investigado pode requerer a **remessa dos autos a órgão superior** do MP, na forma do art. 28 |
+
+:::juris Jurisprudência sobre o ANPP
+- O ANPP **não é direito subjetivo** do investigado: é um poder-dever do MP, que deve **fundamentar** a recusa (STF e STJ). O juiz não pode impor o acordo.
+- O STF decidiu que o ANPP pode ser celebrado em **processos em curso** quando a Lei 13.964/2019 entrou em vigor, mesmo sem confissão até então, desde que **não haja trânsito em julgado** (HC 185.913).
+:::
+
+:::cp me
+Cumprido integralmente o acordo de não persecução penal, o juízo competente
+a) condenará o investigado à pena mínima.
+b) decretará a extinção da punibilidade.
+c) determinará o arquivamento com ressalva de reabertura.
+d) suspenderá o processo por 2 anos.
+e) registrará o fato como antecedente.
+= B | Art. 28-A, § 13, do CPP.
+:::
+
+:::cp me
+Se o Ministério Público se recusar a propor o acordo de não persecução penal, o investigado
+a) deve ser absolvido.
+b) pode propor o acordo diretamente ao juiz.
+c) não tem nenhuma providência a tomar.
+d) pode exigir que o juiz o imponha.
+e) pode requerer a remessa dos autos a órgão superior do MP.
+= E | Art. 28-A, § 14, do CPP.
+:::
+
+# Resumo em pontos-chave
+
+- ANPP: negócio entre MP e investigado com defensor; mitiga a obrigatoriedade.
+- Requisitos: não ser caso de arquivamento; confissão formal e circunstanciada; sem violência ou grave ameaça na conduta; pena mínima < 4 anos (com aumentos e diminuições); necessário e suficiente.
+- Condições: reparar o dano; renunciar a bens; serviços à comunidade (pena mínima reduzida de 1/3 a 2/3); prestação pecuniária; outra condição.
+- Não cabe: transação cabível; reincidente ou criminoso habitual (salvo infrações insignificantes); benefício nos 5 anos anteriores; violência doméstica ou contra a mulher.
+- Por escrito; homologação em audiência (voluntariedade e legalidade); juiz pode devolver ou recusar; execução no juízo da execução penal; vítima intimada.
+- Descumprimento: rescisão e denúncia; pode afastar a suspensão do processo. Cumprimento: extinção da punibilidade, sem antecedentes. Recusa do MP: remessa ao órgão superior.
+- Não é direito subjetivo; cabe em processos em curso sem trânsito em julgado (HC 185.913).
+
+# Bateria de questões
+
+:::cp me
+O acordo de não persecução penal pressupõe que o investigado
+a) seja reincidente.
+b) tenha mais de 21 anos.
+c) seja absolvido sumariamente.
+d) tenha confessado formal e circunstancialmente a prática da infração.
+e) tenha sido preso em flagrante.
+= D | Art. 28-A, caput, do CPP.
+:::
+
+:::cp me
+Na aferição da pena mínima para o acordo de não persecução penal,
+a) são consideradas as causas de aumento e diminuição aplicáveis ao caso concreto.
+b) considera-se apenas a pena máxima.
+c) considera-se a pena aplicada na sentença.
+d) considera-se apenas a reincidência.
+e) desconsideram-se as causas de aumento e diminuição.
+= A | Art. 28-A, § 1º, do CPP.
+:::
+
+:::cp me
+Entre as condições do acordo de não persecução penal, está a prestação de serviço à comunidade por período correspondente à pena mínima cominada,
+a) sem alteração.
+b) multiplicada por dois.
+c) reduzida pela metade, sempre.
+d) aumentada de 1/3.
+e) diminuída de 1/3 a 2/3.
+= E | Art. 28-A, III, do CPP.
+:::
+
+:::cp me
+Não cabe acordo de não persecução penal quando
+a) o investigado confessou.
+b) a pena mínima é de 1 ano.
+c) o crime é de furto simples cometido por primário.
+d) o investigado foi beneficiado por transação penal nos 5 anos anteriores à infração.
+e) o crime não tem violência.
+= D | Art. 28-A, § 2º, III, do CPP.
+:::
+
+:::cp me
+O acordo de não persecução penal deve ser formalizado
+a) por termo lavrado pelo delegado.
+b) verbalmente, na delegacia.
+c) por escrito, assinado pelo MP, pelo investigado e por seu defensor.
+d) apenas pelo juiz.
+e) pela vítima e pelo investigado.
+= C | Art. 28-A, § 3º, do CPP.
+:::
+
+:::cp me
+Na audiência de homologação do acordo de não persecução penal, o juiz verifica
+a) a voluntariedade, por meio da oitiva do investigado na presença do defensor, e a legalidade.
+b) a conveniência para a vítima, exclusivamente.
+c) apenas a pena aplicável.
+d) os antecedentes do MP.
+e) a culpa do investigado.
+= A | Art. 28-A, § 4º, do CPP.
+:::
+
+:::cp me
+Homologado o acordo de não persecução penal, sua execução ocorrerá perante
+a) o juiz das garantias.
+b) o juízo de execução penal.
+c) a delegacia.
+d) o Tribunal de Justiça.
+e) o Juizado Especial Cível.
+= B | Art. 28-A, § 6º, do CPP.
+:::
+
+:::cp me
+Descumprida qualquer das condições do acordo, o Ministério Público
+a) prorrogará automaticamente o acordo.
+b) pedirá a prisão preventiva, obrigatoriamente.
+c) deverá arquivar o inquérito.
+d) comunicará ao juízo para rescisão e posterior oferecimento de denúncia.
+e) aplicará diretamente a pena.
+= D | Art. 28-A, § 10, do CPP.
+:::
+
+:::cp me
+A celebração e o cumprimento do acordo de não persecução penal
+a) constarão de certidão de antecedentes para todos os fins.
+b) não constarão de certidão de antecedentes, salvo para impedir novo benefício no prazo legal.
+c) geram reincidência.
+d) geram maus antecedentes.
+e) impedem o exercício de cargo público.
+= B | Art. 28-A, § 12, do CPP.
+:::
+
+:::cp me
+Segundo a jurisprudência dos tribunais superiores, o acordo de não persecução penal
+a) só pode ser proposto após a sentença.
+b) é direito subjetivo do investigado.
+c) não é direito subjetivo do investigado, mas a recusa do MP deve ser fundamentada.
+d) pode ser imposto pelo juiz.
+e) depende da concordância da vítima.
+= C | Jurisprudência do STF e do STJ.
+:::
