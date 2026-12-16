@@ -90,5 +90,21 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "adm-4": [
+  {
+   "n": "Aula em PDF · Licitação: conceito, princípios, modalidades e procedimento",
+   "f": "pmo-adm-4-e1.pdf",
+   "a": [
+    1
+   ]
+  },
+  {
+   "n": "Aula em PDF · Dispensa e inexigibilidade",
+   "f": "pmo-adm-4-e2.pdf",
+   "a": [
+    2
+   ]
+  }
  ]
 };
