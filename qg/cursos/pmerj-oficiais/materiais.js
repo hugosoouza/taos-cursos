@@ -1138,5 +1138,14 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "ppen-7": [
+  {
+   "n": "Aula em PDF · Cautelares reais e pessoais: visão geral",
+   "f": "pmo-ppen-7-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
