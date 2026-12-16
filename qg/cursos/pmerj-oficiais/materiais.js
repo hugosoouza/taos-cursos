@@ -1026,6 +1026,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Ação privada subsidiária da pública e regras de cada espécie",
+   "f": "pmo-ppen-3-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
