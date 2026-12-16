@@ -52,6 +52,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Sanções, LRF e acesso à informação",
+   "f": "pmo-adm-10-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ],
  "adm-2": [
