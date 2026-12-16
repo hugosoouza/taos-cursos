@@ -846,6 +846,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Outros crimes do Código Penal",
+   "f": "pmo-pen-8-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
