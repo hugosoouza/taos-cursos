@@ -704,5 +704,14 @@ window.TATICO_PDF = {
     3
    ]
   }
+ ],
+ "pen-4": [
+  {
+   "n": "Aula em PDF · Ilicitude e excludentes",
+   "f": "pmo-pen-4-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
