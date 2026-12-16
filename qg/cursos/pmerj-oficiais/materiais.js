@@ -726,6 +726,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Ilicitude, culpabilidade e erro",
+   "f": "pmo-pen-4-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
