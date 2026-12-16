@@ -615,6 +615,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "dpm-1": [
+  {
+   "n": "Aula em PDF · Aplicação e especificidades da lei penal militar",
+   "f": "pmo-dpm-1-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "pen-1": [
   {
    "n": "Aula em PDF · Conceito, fontes e princípios do Direito Penal",
