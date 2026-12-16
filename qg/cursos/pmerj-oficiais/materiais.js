@@ -772,6 +772,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Efeitos da condenação e reabilitação",
+   "f": "pmo-pen-6-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };

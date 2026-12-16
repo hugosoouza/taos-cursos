@@ -1,0 +1,257 @@
+---
+id: pmo-pen-6-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e punibilidade
+etapa: 3
+total: 6
+titulo: Efeitos da condenação e reabilitação
+tempo: 90
+objetivos: Distinguir os efeitos genéricos (art. 91) e os específicos (art. 92) da condenação ; Saber quando a condenação leva à perda do cargo público ; Conhecer o confisco alargado do art. 91-A ; Dominar prazo, requisitos e alcance da reabilitação (arts. 93 a 95)
+---
+# Introdução
+
+A sentença condenatória não produz apenas a pena. Ela gera **efeitos secundários**, alguns penais (reincidência, impedimento de benefícios) e outros **extrapenais**, como a obrigação de indenizar a vítima, a perda de bens e a perda do cargo público.
+
+Para quem vai ser oficial, esse tema tem um peso especial: a condenação criminal pode custar o **cargo**, e a Constituição dá regras próprias para a perda do **posto** e da **patente**. Ao mesmo tempo, o sistema prevê a **reabilitação**, que permite ao condenado que cumpriu a pena voltar a ter seus registros protegidos por sigilo.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Art. 91** (genéricos): **automáticos**, não precisam ser declarados na sentença.
+- **Art. 92** (específicos): **não automáticos**, precisam ser **motivadamente declarados** (com exceção nos crimes contra a mulher por razões da condição do sexo feminino).
+- **Perda do cargo**: pena **igual ou superior a 1 ano** em crime com **abuso de poder ou violação de dever**; pena **superior a 4 anos** nos demais casos.
+- **Reabilitação**: pedida **2 anos** após a extinção ou o fim da execução da pena; não devolve o cargo perdido.
+:::
+
+# Efeitos genéricos (art. 91)
+
+:::doc Código Penal, art. 91, caput
+Art. 91 - São efeitos da condenação:
+I - tornar certa a obrigação de indenizar o dano causado pelo crime;
+II - a perda em favor da União, ressalvado o direito do lesado ou de terceiro de boa-fé:
+a) dos instrumentos do crime, desde que consistam em coisas cujo fabrico, alienação, uso, porte ou detenção constitua fato ilícito;
+b) do produto do crime ou de qualquer bem ou valor que constitua proveito auferido pelo agente com a prática do fato criminoso.
+:::
+
+| Efeito | Explicação |
+|---|---|
+| **Tornar certa a obrigação de indenizar** | a sentença penal condenatória é **título executivo judicial** no cível; o juiz já fixa um **valor mínimo** de reparação (art. 387, IV, do CPP) |
+| **Perda dos instrumentos** | só daqueles cuja posse, uso ou fabrico **já é ilícito** (arma de uso restrito sem registro, por exemplo); o carro usado no crime, em regra, não se perde por este inciso |
+| **Perda do produto e do proveito** | o que o agente obteve com o crime e o que comprou com ele |
+| **Perda por equivalente** (§ 1º) | se o produto ou proveito não for encontrado ou estiver no exterior, perdem-se **bens ou valores equivalentes** |
+
+:::exemplo Na prática
+Em uma operação contra o tráfico, a PM apreende um fuzil sem registro, dinheiro e uma moto comprada com os lucros da venda de drogas. Com a condenação, o fuzil (instrumento de posse ilícita), o dinheiro (produto) e a moto (proveito) podem ser perdidos. A legislação de drogas tem, ainda, regras próprias sobre bens usados no tráfico, que você verá na legislação especial.
+:::
+
+## Confisco alargado (art. 91-A)
+
+O **Pacote Anticrime** (Lei 13.964/2019) criou o **confisco alargado**. Nos crimes com **pena máxima superior a 6 anos**, pode ser decretada a perda, como produto ou proveito do crime, dos bens correspondentes à **diferença** entre o **patrimônio do condenado** e aquele **compatível com seu rendimento lícito**.
+
+| Ponto | Regra |
+|---|---|
+| Crimes alcançados | pena máxima **superior a 6 anos** |
+| O que se perde | a diferença entre o patrimônio e o rendimento lícito |
+| Pedido | deve ser feito **expressamente pelo MP** na denúncia, com indicação da diferença apurada |
+| Defesa | o condenado pode demonstrar a **inexistência da incompatibilidade** ou a procedência lícita do patrimônio |
+
+:::cp me
+Condenado por roubo, o réu teve apreendida uma motocicleta comprada com o dinheiro obtido nos crimes. Como efeito da condenação, a motocicleta
+a) só pode ser perdida se o réu for reincidente.
+b) depende de ação de improbidade para ser perdida.
+c) deve ser leiloada e o valor entregue ao réu.
+d) deve ser devolvida, pois não foi instrumento do crime.
+e) pode ser perdida em favor da União, por constituir proveito do crime.
+= E | Art. 91, II, b, do CP.
+:::
+
+# Efeitos específicos (art. 92)
+
+:::doc Código Penal, art. 92, I
+Art. 92 - São também efeitos da condenação:
+I - a perda de cargo, função pública ou mandato eletivo:
+a) quando aplicada pena privativa de liberdade por tempo igual ou superior a um ano, nos crimes praticados com abuso de poder ou violação de dever para com a Administração Pública;
+b) quando for aplicada pena privativa de liberdade por tempo superior a 4 (quatro) anos nos demais casos.
+:::
+
+| Inciso | Efeito | Requisito |
+|---|---|---|
+| **I, a** | perda do cargo, função ou mandato | pena **≥ 1 ano** + crime com **abuso de poder** ou **violação de dever** para com a Administração |
+| **I, b** | perda do cargo, função ou mandato | pena **> 4 anos**, em **qualquer** crime |
+| **II** | **incapacidade** para o exercício do **poder familiar**, da tutela ou da curatela | crimes **dolosos** sujeitos a **reclusão** cometidos contra outro titular do mesmo poder familiar, filho ou outro descendente, tutelado ou curatelado, ou contra a mulher por razões da condição do sexo feminino |
+| **III** | **inabilitação para dirigir** veículo | veículo usado como **meio** para a prática de **crime doloso** |
+
+:::atencao
+Os efeitos do art. 92 **não são automáticos**: o juiz precisa **declará-los motivadamente** na sentença. A Lei 14.994/2024 (pacote contra o feminicídio) abriu uma exceção: quando o crime é praticado **contra a mulher por razões da condição do sexo feminino**, esses efeitos passam a ser **automáticos**, e o condenado fica impedido de ser nomeado, designado ou diplomado para cargo, função ou mandato até o cumprimento da pena.
+:::
+
+:::pegadinha Perda do cargo não é o mesmo que pena de interdição
+A **perda do cargo** (art. 92, I) é **efeito** da condenação e é **definitiva**. A **proibição do exercício** de cargo, função ou atividade pública (art. 47, I) é **pena restritiva de direitos** (interdição temporária), que dura o tempo da pena substituída.
+:::
+
+## O caso dos militares estaduais
+
+Para os policiais militares, a Constituição tem regra própria. Cabe ao **tribunal competente** decidir sobre a **perda do posto e da patente dos oficiais** e da **graduação das praças** (art. 125, § 4º, da CF). Assim, a condenação criminal de um oficial da PM não lhe retira o posto automaticamente pela sentença do juiz de primeiro grau: a questão passa pelo tribunal.
+
+:::juris Súmula 673 do STF
+O art. 125, § 4º, da Constituição **não impede a perda da graduação** de militar mediante **procedimento administrativo**. A praça pode, portanto, ser excluída pela via disciplinar, independentemente do processo criminal.
+:::
+
+:::cp me
+Um servidor público foi condenado a 2 anos de reclusão por crime praticado com violação de dever para com a Administração Pública. Quanto à perda do cargo,
+a) é possível, desde que motivadamente declarada na sentença.
+b) só seria possível com pena superior a 4 anos.
+c) é vedada, pois a pena é inferior a 4 anos.
+d) depende de nova ação civil.
+e) é automática, independentemente de declaração na sentença.
+= A | Art. 92, I, a, e § 1º, do CP.
+:::
+
+# Reabilitação
+
+A **reabilitação** é uma declaração judicial de que o condenado cumpriu a pena e se recuperou. Ela assegura o **sigilo** dos registros sobre o processo e a condenação.
+
+:::doc Código Penal, art. 93
+Art. 93 - A reabilitação alcança quaisquer penas aplicadas em sentença definitiva, assegurando ao condenado o sigilo dos registros sobre o seu processo e condenação.
+Parágrafo único - A reabilitação poderá, também, atingir os efeitos da condenação, previstos no art. 92 deste Código, vedada reintegração na situação anterior, nos casos dos incisos I e II do mesmo artigo.
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Prazo** | **2 anos** do dia em que for **extinta** a pena ou **terminar sua execução**, computando-se o período de prova do sursis e do livramento condicional, se não revogados (art. 94) |
+| **Requisitos** | **domicílio no País** nesse prazo; **bom comportamento** público e privado demonstrado; **ressarcimento do dano** ou demonstração da impossibilidade de fazê-lo (ou renúncia da vítima, ou novação da dívida) |
+| **Novo pedido** | se negado, pode ser renovado a qualquer tempo, com novos elementos |
+| **Revogação** (art. 95) | de ofício ou a requerimento do MP, se o reabilitado for condenado, como **reincidente**, por decisão definitiva, a pena que **não seja de multa** |
+| **Alcance** | **não volta** ao cargo perdido nem recupera o poder familiar perdido (vedada a reintegração); recupera, por exemplo, a habilitação para dirigir |
+
+:::pegadinha Reabilitação não apaga a reincidência
+A reabilitação garante o **sigilo** dos registros, mas **não** afasta a reincidência. O que afasta a reincidência é o **período depurador** de 5 anos (art. 64, I). Os registros continuam acessíveis ao juiz criminal, mediante requisição.
+:::
+
+:::cp me
+Quanto à reabilitação criminal, é correto afirmar que
+a) é automática e independe de pedido.
+b) afasta a reincidência.
+c) pode ser requerida logo após o trânsito em julgado da condenação.
+d) pode ser requerida decorridos 2 anos do dia em que for extinta a pena ou terminar sua execução.
+e) restitui o cargo público perdido por efeito da condenação.
+= D | Art. 94 do CP.
+:::
+
+# Resumo em pontos-chave
+
+- Art. 91 (automáticos): obrigação de indenizar; perda dos instrumentos ilícitos e do produto e proveito do crime; perda por equivalente.
+- Art. 91-A: confisco alargado; pena máxima superior a 6 anos; diferença entre patrimônio e rendimento lícito; pedido expresso do MP.
+- Art. 92 (motivadamente declarados): perda do cargo com pena ≥ 1 ano em crime com abuso de poder ou violação de dever, ou > 4 anos nos demais; incapacidade para o poder familiar; inabilitação para dirigir.
+- Crimes contra a mulher por razões da condição do sexo feminino: efeitos automáticos (Lei 14.994/2024).
+- Perda do cargo (efeito, definitiva) ≠ proibição do exercício (pena restritiva, temporária).
+- Militares estaduais: perda do posto, da patente e da graduação decidida pelo tribunal competente (art. 125, § 4º, CF); Súmula 673 do STF admite exclusão de praça por via administrativa.
+- Reabilitação: sigilo dos registros; 2 anos após extinção ou fim da execução; domicílio no País, bom comportamento e reparação do dano; não reintegra no cargo; não afasta a reincidência; revogada por nova condenação como reincidente a pena não de multa.
+
+# Bateria de questões
+
+:::cp me
+É efeito genérico e automático da condenação
+a) a perda do cargo público.
+b) tornar certa a obrigação de indenizar o dano causado pelo crime.
+c) a inabilitação para dirigir veículo.
+d) a incapacidade para o exercício do poder familiar.
+e) a cassação do mandato eletivo.
+= B | Art. 91, I, do CP.
+:::
+
+:::cp me
+São perdidos em favor da União, como efeito da condenação, os instrumentos do crime
+a) somente se o réu for reincidente.
+b) de qualquer natureza.
+c) desde que consistam em coisas cujo fabrico, alienação, uso, porte ou detenção constitua fato ilícito.
+d) apenas quando pertencentes a terceiros.
+e) somente nos crimes hediondos.
+= C | Art. 91, II, a.
+:::
+
+:::cp me
+Não sendo encontrado o produto do crime, o Código Penal permite
+a) a conversão da pena em multa.
+b) a extinção da punibilidade.
+c) apenas a prisão civil do condenado.
+d) a decretação da perda de bens ou valores equivalentes.
+e) o aumento da pena.
+= D | Art. 91, § 1º.
+:::
+
+:::cp me
+O confisco alargado, introduzido pelo Pacote Anticrime, aplica-se às infrações penais com pena máxima
+a) superior a 6 anos.
+b) superior a 8 anos.
+c) superior a 12 anos.
+d) superior a 2 anos.
+e) superior a 4 anos.
+= A | Art. 91-A do CP.
+:::
+
+:::cp me
+Fora dos crimes praticados com abuso de poder ou violação de dever, a perda do cargo público exige pena privativa de liberdade
+a) superior a 2 anos.
+b) superior a 4 anos.
+c) superior a 8 anos.
+d) de qualquer quantidade.
+e) igual ou superior a 1 ano.
+= B | Art. 92, I, b.
+:::
+
+:::cp me
+Em regra, os efeitos específicos previstos no art. 92 do Código Penal
+a) são penas acessórias.
+b) são automáticos.
+c) devem ser motivadamente declarados na sentença.
+d) dependem de ação civil própria.
+e) só se aplicam a crimes hediondos.
+= C | Art. 92, § 1º, salvo crimes contra a mulher por razões da condição do sexo feminino.
+:::
+
+:::cp me
+A inabilitação para dirigir veículo, como efeito da condenação, ocorre quando o veículo for utilizado como meio para a prática de
+a) crime culposo de trânsito.
+b) contravenção penal.
+c) crime contra o patrimônio apenas.
+d) qualquer crime.
+e) crime doloso.
+= E | Art. 92, III.
+:::
+
+:::cp me
+Segundo a Constituição, a perda do posto e da patente dos oficiais da Polícia Militar
+a) é decidida pelo tribunal competente.
+b) é decidida pelo Comandante-Geral.
+c) depende de referendo da Assembleia Legislativa.
+d) é vedada.
+e) é efeito automático de qualquer condenação.
+= A | Art. 125, § 4º, da CF.
+:::
+
+:::cp me
+A reabilitação criminal
+a) restitui o cargo perdido.
+b) independe de bom comportamento.
+c) só alcança a pena de multa.
+d) assegura ao condenado o sigilo dos registros sobre seu processo e condenação.
+e) apaga a condenação para fins de reincidência.
+= D | Art. 93 do CP.
+:::
+
+:::cp me
+A reabilitação será revogada se o reabilitado for condenado, como reincidente, por decisão definitiva, a pena
+a) de qualquer natureza, inclusive advertência.
+b) de multa.
+c) que não seja de multa.
+d) superior a 4 anos.
+e) restritiva de direitos apenas.
+= C | Art. 95 do CP.
+:::
