@@ -1220,6 +1220,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Habeas corpus, mandado de segurança criminal e revisão criminal",
+   "f": "pmo-ppen-9-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
