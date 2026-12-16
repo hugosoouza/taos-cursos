@@ -779,6 +779,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Pessoa com deficiência: inclusão social, evolução do movimento no Brasil e desafios",
+   "f": "pmo-dh-6-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "dpm-1": [
