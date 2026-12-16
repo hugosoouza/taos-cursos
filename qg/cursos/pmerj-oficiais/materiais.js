@@ -323,5 +323,28 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "const-2": [
+  {
+   "n": "Aula em PDF · Poder constituinte: reforma, revisão, limitações e emendas",
+   "f": "pmo-const-2-e1.pdf",
+   "a": [
+    1
+   ]
+  },
+  {
+   "n": "Aula em PDF · Estado Democrático de Direito e princípio republicano",
+   "f": "pmo-const-2-e2.pdf",
+   "a": [
+    2
+   ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Poder constituinte e Estado Democrático",
+   "f": "pmo-const-2-ex.pdf",
+   "a": [
+    3
+   ]
+  }
  ]
 };
