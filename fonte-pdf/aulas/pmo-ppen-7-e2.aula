@@ -1,0 +1,241 @@
+---
+id: pmo-ppen-7-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Prisão e medidas cautelares
+etapa: 2
+total: 5
+titulo: Prisão em flagrante e audiência de custódia
+tempo: 90
+objetivos: Identificar as espécies de flagrante e os flagrantes válidos e inválidos ; Conhecer o procedimento de lavratura do auto e as comunicações obrigatórias ; Saber quando não se impõe prisão em flagrante e quem tem imunidade ; Dominar a audiência de custódia e as decisões possíveis do juiz
+---
+# Introdução
+
+A **prisão em flagrante** é a mais comum na atividade policial e, para o policial militar, é um **dever**: as autoridades policiais e seus agentes **deverão** prender quem quer que seja encontrado em flagrante delito. Por isso, conhecer as hipóteses de flagrante, os flagrantes inválidos e as situações em que a prisão não deve ser imposta é indispensável.
+
+O flagrante, porém, é uma prisão **precária**: em até **24 horas**, o preso deve ser apresentado ao juiz na **audiência de custódia**, que decidirá se ele continua preso ou não.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Flagrante **próprio** (está cometendo ou acaba de cometer), **impróprio** (perseguido logo após) e **presumido** (encontrado logo depois com objetos).
+- **Preparado** é crime impossível (Súmula 145 do STF); **esperado** é válido; **forjado** é crime.
+- **Crime permanente**: flagrante enquanto durar a permanência.
+- **Custódia** em **24 horas**: relaxar, converter em preventiva ou conceder liberdade provisória.
+:::
+
+# Quem prende e espécies de flagrante
+
+:::doc Código de Processo Penal, art. 301
+Art. 301. Qualquer do povo poderá e as autoridades policiais e seus agentes deverão prender quem quer que seja encontrado em flagrante delito.
+:::
+
+| Espécie (art. 302) | Hipótese |
+|---|---|
+| **Próprio** (I e II) | quem **está cometendo** a infração ou **acaba de cometê-la** |
+| **Impróprio** ou quase-flagrante (III) | quem é **perseguido, logo após**, pela autoridade, pelo ofendido ou por qualquer pessoa, em situação que faça presumir ser autor da infração |
+| **Presumido** ou ficto (IV) | quem é **encontrado, logo depois**, com instrumentos, armas, objetos ou papéis que façam presumir ser ele autor da infração |
+| **Crime permanente** (art. 303) | entende-se o agente em flagrante **enquanto não cessar a permanência**, como no tráfico (guardar droga) ou no sequestro |
+
+| Flagrante quanto à legalidade | Validade |
+|---|---|
+| **Preparado** ou provocado | o agente é **induzido** a praticar o crime e há providências que tornam a consumação impossível: **inválido** (Súmula 145 do STF) |
+| **Esperado** | a polícia, sabendo do crime, apenas **aguarda** sua prática, sem induzir: **válido** |
+| **Prorrogado** ou diferido | a polícia **retarda** a intervenção para colher mais provas (ação controlada da Lei 12.850/2013, com comunicação ao juiz; na Lei de Drogas, com autorização judicial): **válido** |
+| **Forjado** | provas plantadas para incriminar inocente: **ilegal**, e o agente comete crime |
+
+:::exemplo Na prática
+Uma guarnição persegue, sem perder de vista, dois homens que acabaram de roubar uma motocicleta. Eles são alcançados duas horas depois, escondidos em um terreno. Há flagrante **impróprio**: o que importa é que a perseguição tenha começado **logo após** o crime e seja **contínua**, ainda que dure horas. Se, porém, os policiais perdessem o rastro e só encontrassem os autores no dia seguinte, em casa, sem os objetos, não haveria flagrante.
+:::
+
+:::cp me
+Considera-se em flagrante delito quem é perseguido, logo após, pela autoridade, pelo ofendido ou por qualquer pessoa, em situação que faça presumir ser autor da infração. Trata-se de flagrante
+a) impróprio.
+b) presumido.
+c) preparado.
+d) esperado.
+e) próprio.
+= A | Art. 302, III, do CPP.
+:::
+
+# Lavratura do auto e comunicações
+
+| Etapa | Regra |
+|---|---|
+| **Condutor** (art. 304) | é ouvido primeiro; a autoridade colhe sua assinatura e entrega cópia do termo e **recibo de entrega do preso** |
+| **Testemunhas** | depois do condutor, ouvem-se as testemunhas e, por fim, o interrogatório do acusado; a falta de testemunhas da infração **não impede** o auto, mas ele será assinado por pelo menos **duas pessoas** que tenham testemunhado a **apresentação** do preso (§ 2º) |
+| **Filhos** (§ 4º) | deve constar a informação sobre a existência de **filhos**, idades, eventual deficiência e o responsável por seus cuidados |
+| **Comunicação imediata** (art. 306) | ao **juiz**, ao **MP** e à **família** do preso ou à pessoa por ele indicada |
+| **Em 24 horas** (art. 306, § 1º) | remessa do auto ao juiz e, se o preso não informar advogado, cópia integral à **Defensoria Pública** |
+| **Nota de culpa** (art. 306, § 2º) | entregue ao preso em **24 horas**, com o motivo da prisão, o nome do condutor e os das testemunhas |
+
+# Quando não se impõe o flagrante
+
+| Situação | Regra |
+|---|---|
+| **Infração de menor potencial ofensivo** | lavra-se **termo circunstanciado**; se o autor for encaminhado ao Juizado ou assumir o **compromisso** de comparecer, **não se impõe prisão em flagrante** nem se exige fiança (art. 69, parágrafo único, da Lei 9.099/1995) |
+| **Porte de droga para consumo** (art. 28 da Lei 11.343/2006) | **não se imporá prisão em flagrante** (art. 48, § 2º) |
+| **Trânsito** | ao condutor que prestar **pronto e integral socorro** à vítima não se impõe prisão em flagrante nem fiança (art. 301 do CTB) |
+| **Apresentação espontânea** | quem se apresenta espontaneamente à autoridade não está em situação de flagrante |
+
+| Autoridade | Regra sobre flagrante |
+|---|---|
+| **Presidente da República** | nas infrações comuns, não está sujeito a prisão enquanto não sobrevier **sentença condenatória** (art. 86, § 3º, da CF) |
+| **Parlamentares** (federais e estaduais) | só em flagrante de crime **inafiançável**, com remessa dos autos à Casa em 24 horas (art. 53, § 2º) |
+| **Magistrados e membros do MP** | só em flagrante de crime **inafiançável**, com comunicação imediata ao tribunal ou ao Procurador-Geral |
+| **Advogado** (Lei 8.906/1994) | por motivo ligado ao exercício da profissão, só em flagrante de crime **inafiançável**, com presença de representante da **OAB** |
+| **Diplomatas** | imunidade conforme a Convenção de Viena |
+
+:::cp me
+Ao autor de infração de menor potencial ofensivo que, após a lavratura do termo circunstanciado, assumir o compromisso de comparecer ao Juizado,
+a) será imposta prisão em flagrante, relaxada pelo juiz.
+b) será aplicada multa imediata.
+c) será imposta prisão em flagrante com fiança.
+d) não se imporá prisão em flagrante, nem se exigirá fiança.
+e) será imposta prisão temporária.
+= D | Art. 69, parágrafo único, da Lei 9.099/1995.
+:::
+
+# Audiência de custódia
+
+:::doc Código de Processo Penal, art. 310, caput (síntese)
+Após receber o auto de prisão em flagrante, no prazo máximo de até **24 horas** após a realização da prisão, o juiz deverá promover **audiência de custódia** com a presença do acusado, seu advogado constituído ou membro da Defensoria Pública e o membro do Ministério Público, e, nessa audiência, deverá, fundamentadamente: I - **relaxar** a prisão ilegal; ou II - **converter** a prisão em flagrante em **preventiva**, quando presentes os requisitos do art. 312 e se revelarem inadequadas ou insuficientes as medidas cautelares diversas da prisão; ou III - conceder **liberdade provisória**, com ou sem fiança.
+:::
+
+| Regra | Conteúdo |
+|---|---|
+| **Excludente de ilicitude** (§ 1º) | se o juiz verificar que o agente praticou o fato em estado de necessidade, legítima defesa ou estrito cumprimento do dever legal, poderá conceder **liberdade provisória** mediante termo de comparecimento |
+| **Reincidente, organização armada, milícia, arma de uso restrito** (§ 2º) | o texto manda **denegar** a liberdade provisória; a jurisprudência, porém, exige que a necessidade da prisão seja demonstrada **no caso concreto** |
+| **Prazo descumprido** (§§ 3º e 4º) | a autoridade que der causa à não realização responde; segundo o STF, o atraso **não gera relaxamento automático**, devendo o juiz avaliar a legalidade da prisão |
+| **Finalidade** | verificar a **legalidade** da prisão, a necessidade da custódia e eventuais **maus-tratos** ou tortura |
+| **Lei Antifacção** (Lei 15.358/2026) | a audiência de custódia passou a ser realizada **preferencialmente por videoconferência**, mantido o prazo de **24 horas** e a participação do MP e da defesa |
+
+:::pegadinha Conversão depende de pedido
+O juiz não converte o flagrante em preventiva **de ofício**: é preciso requerimento do MP ou representação da autoridade policial (STF e STJ). E a conversão exige, além dos requisitos do art. 312, a demonstração de que as **cautelares diversas** do art. 319 são **insuficientes**.
+:::
+
+:::cp me
+Na audiência de custódia, o juiz poderá converter a prisão em flagrante em preventiva quando presentes os requisitos do art. 312 do CPP e
+a) a vítima concordar.
+b) o crime for de menor potencial ofensivo.
+c) a decisão for tomada de ofício, sem pedido.
+d) o réu for reincidente, bastando isso.
+e) se revelarem inadequadas ou insuficientes as medidas cautelares diversas da prisão, havendo requerimento do MP ou representação da autoridade policial.
+= E | Art. 310, II, do CPP e jurisprudência do STF e do STJ.
+:::
+
+# Resumo em pontos-chave
+
+- Qualquer do povo pode e os policiais devem prender em flagrante (art. 301).
+- Próprio (cometendo ou acaba de cometer), impróprio (perseguido logo após), presumido (encontrado logo depois com objetos); permanente enquanto durar.
+- Preparado: crime impossível (Súmula 145); esperado e prorrogado: válidos; forjado: ilegal.
+- Auto: condutor, testemunhas (ou duas da apresentação), interrogatório, informação sobre filhos. Comunicação imediata ao juiz, MP e família; em 24h, auto ao juiz e cópia à Defensoria; nota de culpa em 24h.
+- Sem flagrante: menor potencial com compromisso; usuário de droga; socorro no trânsito; apresentação espontânea. Imunidades: Presidente, parlamentares, magistrados, MP, advogados.
+- Custódia em 24h, preferencialmente por videoconferência (Lei 15.358/2026): relaxar, converter (com pedido e cautelares insuficientes) ou liberdade provisória; excludente leva a liberdade com termo de comparecimento.
+
+# Bateria de questões
+
+:::cp me
+Segundo o CPP, diante de alguém em flagrante delito, os agentes da autoridade policial
+a) poderão prendê-lo, se quiserem.
+b) deverão prendê-lo.
+c) só podem prendê-lo com ordem judicial.
+d) devem apenas registrar a ocorrência.
+e) devem aguardar a chegada do delegado.
+= B | Art. 301 do CPP.
+:::
+
+:::cp me
+Encontrado o agente, logo depois do crime, com a arma e os objetos que façam presumir ser ele o autor da infração, há flagrante
+a) forjado.
+b) próprio.
+c) presumido ou ficto.
+d) impróprio.
+e) preparado.
+= C | Art. 302, IV, do CPP.
+:::
+
+:::cp me
+Nas infrações permanentes, entende-se o agente em flagrante delito
+a) somente durante o dia.
+b) apenas se houver mandado.
+c) apenas no momento da consumação.
+d) enquanto não cessar a permanência.
+e) até 24 horas após o início da conduta.
+= D | Art. 303 do CPP.
+:::
+
+:::cp me
+Segundo a Súmula 145 do STF, não há crime quando
+a) a vítima perdoa o autor.
+b) a polícia aguarda a prática do delito.
+c) a preparação do flagrante pela polícia torna impossível a sua consumação.
+d) a prisão é feita por particular.
+e) o crime é permanente.
+= C | Súmula 145 do STF.
+:::
+
+:::cp me
+A falta de testemunhas da infração
+a) impede a lavratura do auto de prisão em flagrante.
+b) não impede o auto, mas, nesse caso, com o condutor, deverão assiná-lo pelo menos duas pessoas que hajam testemunhado a apresentação do preso.
+c) gera o relaxamento da prisão.
+d) obriga a soltura imediata.
+e) transforma o flagrante em temporária.
+= B | Art. 304, § 2º, do CPP.
+:::
+
+:::cp me
+A nota de culpa deve ser entregue ao preso no prazo de
+a) 24 horas.
+b) 72 horas.
+c) 5 dias.
+d) 10 dias.
+e) 48 horas.
+= A | Art. 306, § 2º, do CPP.
+:::
+
+:::cp me
+Não se imporá prisão em flagrante a quem for surpreendido com droga
+a) em grande quantidade.
+b) em estabelecimento prisional.
+c) para revenda a menores.
+d) para venda em pequena quantidade.
+e) para consumo pessoal.
+= E | Art. 48, § 2º, da Lei 11.343/2006.
+:::
+
+:::cp me
+Na audiência de custódia, verificando o juiz que o agente praticou o fato em legítima defesa, poderá
+a) converter o flagrante em preventiva.
+b) conceder liberdade provisória, mediante termo de comparecimento obrigatório a todos os atos processuais.
+c) condenar o agente.
+d) arquivar o inquérito de ofício.
+e) decretar a prisão temporária.
+= B | Art. 310, § 1º, do CPP.
+:::
+
+:::cp me
+Segundo o STF, a não realização da audiência de custódia no prazo de 24 horas
+a) gera nulidade absoluta do processo.
+b) é irrelevante e não gera responsabilidade.
+c) obriga a conversão em preventiva.
+d) gera o relaxamento automático da prisão.
+e) não gera, por si só, a ilegalidade automática da prisão, cabendo ao juiz avaliar o caso.
+= E | Julgamento das ADIs sobre o Pacote Anticrime.
+:::
+
+:::cp me
+Após a Lei 15.358/2026, a audiência de custódia passou a ser realizada
+a) preferencialmente por videoconferência, mantido o prazo de 24 horas.
+b) em até 72 horas.
+c) sem a presença do MP.
+d) apenas nos crimes hediondos.
+e) obrigatoriamente de forma presencial.
+= A | Alteração do art. 310 do CPP pela Lei 15.358/2026.
+:::

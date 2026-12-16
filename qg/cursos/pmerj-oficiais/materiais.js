@@ -1146,6 +1146,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Prisão em flagrante e audiência de custódia",
+   "f": "pmo-ppen-7-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
