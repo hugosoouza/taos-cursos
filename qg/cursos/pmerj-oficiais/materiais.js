@@ -882,6 +882,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "disc-6": [
+  {
+   "n": "Aula em PDF · 4 questões em 3 horas, como no dia da prova",
+   "f": "pmo-disc-6-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "dpm-1": [
   {
    "n": "Aula em PDF · Aplicação e especificidades da lei penal militar",
