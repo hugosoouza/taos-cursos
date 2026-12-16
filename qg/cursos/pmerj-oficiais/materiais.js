@@ -241,6 +241,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Controle da Administração",
+   "f": "pmo-adm-9-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };

@@ -1,0 +1,281 @@
+---
+id: pmo-adm-9-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Responsabilidade do Estado e controle
+etapa: 2
+total: 4
+titulo: Controle da Administração
+tempo: 90
+objetivos: Classificar as formas de controle da Administração ; Aplicar o controle administrativo: autotutela, recursos e supervisão ; Conhecer o controle legislativo e as competências dos Tribunais de Contas ; Delimitar o controle judicial e o controle externo da atividade policial pelo Ministério Público
+---
+# Introdução
+
+Quem controla quem controla? Toda atividade administrativa, inclusive a da Polícia Militar, está sujeita a várias camadas de fiscalização: a própria corporação revê seus atos, a Assembleia Legislativa e o Tribunal de Contas do Estado fiscalizam a gestão, o Judiciário anula atos ilegais e o Ministério Público exerce o **controle externo da atividade policial**.
+
+Nesta aula você vai organizar essas camadas e aprender o que cada uma pode e não pode fazer. É um tema muito cobrado pela Cesgranrio, sobretudo nas competências do Tribunal de Contas.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Autotutela**: a Administração anula atos ilegais e revoga inconvenientes (Súmula 473 do STF).
+- **Tutela** (supervisão) sobre entidades da administração indireta **não é hierarquia**: só nos limites da lei.
+- Tribunal de Contas **susta atos**; **contratos** são sustados pelo **Legislativo** (se este não agir em 90 dias, o TC decide).
+- Decisões do TC que imputem débito ou multa têm **eficácia de título executivo**.
+- Judiciário controla **legalidade** (inclusive razoabilidade e motivos), **não o mérito**.
+:::
+
+# Classificações
+
+| Critério | Espécies |
+|---|---|
+| **Órgão que controla** | administrativo, legislativo, judicial |
+| **Posição do controlador** | **interno** (dentro do mesmo Poder ou entidade) ou **externo** (de um Poder sobre outro) |
+| **Momento** | **prévio** (preventivo), **concomitante** ou **posterior** (corretivo) |
+| **Aspecto controlado** | **legalidade** ou **mérito** (conveniência e oportunidade) |
+| **Iniciativa** | **de ofício** ou **por provocação** |
+
+O controle de **mérito** só pode ser feito pela própria Administração (e, em casos previstos na Constituição, pelo Legislativo). O Judiciário faz controle de **legalidade**.
+
+:::exemplo Na prática
+A Corregedoria da PMERJ revê uma punição aplicada por um comandante de batalhão: é controle **interno**, **administrativo** e **posterior**. O Tribunal de Contas do Estado examina um contrato de compra de coletes: controle **externo** e **legislativo** (o TC auxilia o Legislativo). Um juiz anula a exclusão de um soldado por falta de defesa: controle **externo**, **judicial** e de **legalidade**.
+:::
+
+# Controle administrativo
+
+É o que a própria Administração exerce sobre seus atos e agentes. Fundamenta-se em dois institutos.
+
+**Autotutela.** A Administração pode **anular** seus atos ilegais e **revogar** os inconvenientes ou inoportunos, sem precisar do Judiciário.
+
+:::doc Súmula 473 do STF
+A administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos; ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial.
+:::
+
+Lembre o limite temporal: o direito de anular atos com efeitos favoráveis ao destinatário decai em **5 anos**, salvo má-fé (art. 54 da Lei nº 9.784/1999). E, quando a anulação atinge interesses de terceiros, deve haver **contraditório** prévio.
+
+**Tutela ou supervisão.** É o controle da administração direta sobre as entidades da **indireta** (autarquias, fundações, estatais). Não há hierarquia entre elas: a tutela só se exerce **nos limites da lei** (controle finalístico). Na União, chama-se **supervisão ministerial**.
+
+## Instrumentos
+
+- **Direito de petição** (art. 5º, XXXIV, *a*): qualquer pessoa pode peticionar aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso, **independentemente de taxa**.
+- **Pedido de reconsideração**: dirigido à mesma autoridade que praticou o ato.
+- **Recurso hierárquico próprio**: à autoridade superior, dentro do mesmo órgão ou entidade.
+- **Recurso hierárquico impróprio**: a autoridade de **outra pessoa jurídica** (por exemplo, da autarquia ao ministério); só cabe se a **lei** previr.
+- **Representação**: denúncia de irregularidade a autoridade competente.
+- **Reclamação**: impugnação de ato que afeta direito do reclamante.
+
+:::pegadinha Depósito prévio
+A exigência de depósito ou arrolamento prévio de bens como condição para recorrer administrativamente é **inconstitucional** (Súmula Vinculante 21). O recurso administrativo não pode ser condicionado a pagamento.
+:::
+
+:::cp me
+Uma autarquia estadual é vinculada à Secretaria de Estado competente. Sobre o controle exercido pela Secretaria sobre a autarquia, é correto afirmar que
+a) permite à Secretaria revogar qualquer ato da autarquia, a qualquer tempo.
+b) depende sempre de autorização judicial.
+c) é hierárquico e ilimitado.
+d) é finalístico, exercido nos limites da lei, pois não há hierarquia entre a administração direta e a indireta.
+e) inexiste, pois a autarquia tem autonomia absoluta.
+= D | A tutela ou supervisão é controle finalístico, sem hierarquia, nos limites que a lei estabelecer. O recurso hierárquico impróprio, por exemplo, só cabe se a lei o previr.
+:::
+
+# Controle legislativo
+
+O Poder Legislativo exerce controle **político** e controle **financeiro**.
+
+**Controle político** (exemplos no plano federal, com simetria nos Estados):
+
+- sustar os atos normativos do Executivo que **exorbitem do poder regulamentar** ou dos limites de delegação legislativa (art. 49, V);
+- fiscalizar e controlar, diretamente ou por qualquer de suas Casas, os atos do Executivo, incluídos os da administração indireta (art. 49, X);
+- convocar Ministros (ou Secretários, no Estado) para prestar informações, com crime de responsabilidade se houver ausência sem justificação (art. 50);
+- criar **Comissões Parlamentares de Inquérito**: requerimento de **um terço** dos membros, para apuração de **fato determinado** e por **prazo certo**, com poderes de investigação próprios das autoridades judiciais; as conclusões, se for o caso, são encaminhadas ao Ministério Público (art. 58, § 3º).
+
+**Controle financeiro**: fiscalização contábil, financeira, orçamentária, operacional e patrimonial, quanto à **legalidade, legitimidade e economicidade**, exercida pelo Legislativo com o **auxílio do Tribunal de Contas** (art. 70 e 71). Presta contas qualquer pessoa, física ou jurídica, pública ou privada, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos (art. 70, parágrafo único).
+
+# Tribunais de Contas
+
+O Tribunal de Contas é **órgão autônomo** que auxilia o Legislativo, mas **não é subordinado** a ele. As normas do TCU se aplicam, no que couber, aos Tribunais de Contas dos Estados, que têm **sete conselheiros** (art. 75).
+
+| Competência (art. 71) | O que significa |
+|---|---|
+| **I** | apreciar as contas do chefe do Executivo, emitindo **parecer prévio** (quem **julga** é o Legislativo) |
+| **II** | **julgar** as contas dos administradores e demais responsáveis por recursos públicos |
+| **III** | apreciar, para **registro**, a legalidade das admissões de pessoal (exceto cargos em comissão) e das aposentadorias, reformas e pensões |
+| **IV** | realizar inspeções e auditorias |
+| **VIII** | aplicar **sanções** (como multa) em caso de ilegalidade de despesa |
+| **IX** | assinar prazo para que o órgão corrija a ilegalidade |
+| **X** | **sustar** a execução do **ato** impugnado, se não atendido |
+
+:::doc Constituição Federal, art. 71, §§ 1º a 3º
+§ 1º No caso de contrato, o ato de sustação será adotado diretamente pelo Congresso Nacional, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis.
+§ 2º Se o Congresso Nacional ou o Poder Executivo, no prazo de noventa dias, não efetivar as medidas previstas no parágrafo anterior, o Tribunal decidirá a respeito.
+§ 3º As decisões do Tribunal de que resulte imputação de débito ou multa terão eficácia de título executivo.
+:::
+
+Note que o TC **não executa** as próprias decisões: o título é cobrado pelo ente beneficiado (por sua advocacia pública).
+
+:::juris Teses importantes sobre Tribunais de Contas
+**Súmula Vinculante 3**: nos processos perante o TCU, asseguram-se o contraditório e a ampla defesa quando da decisão puder resultar anulação ou revogação de ato que beneficie o interessado, **excetuada** a apreciação da legalidade do ato de **concessão inicial** de aposentadoria, reforma e pensão.
+**Tema 445**: em atenção à segurança jurídica e à confiança legítima, os Tribunais de Contas estão sujeitos ao prazo de **5 anos** para o julgamento da legalidade do ato de concessão inicial de aposentadoria, reforma ou pensão, contados da chegada do processo à Corte.
+**Tema 899**: é **prescritível** a pretensão de ressarcimento ao erário fundada em decisão de Tribunal de Contas.
+:::
+
+Também cabe ao controle interno de cada Poder apoiar o controle externo, e os responsáveis pelo controle interno que souberem de irregularidade e não a comunicarem ao TC respondem solidariamente. **Qualquer cidadão, partido, associação ou sindicato** pode denunciar irregularidades ao Tribunal de Contas (art. 74, §§ 1º e 2º).
+
+:::cp me
+O Tribunal de Contas do Estado constatou ilegalidade em contrato de aquisição de equipamentos firmado pela Secretaria de Polícia Militar. Segundo o modelo da Constituição Federal, aplicado por simetria,
+a) o próprio Tribunal susta imediatamente o contrato.
+b) a sustação do contrato cabe diretamente ao Poder Legislativo; se este ou o Executivo não adotarem as medidas em 90 dias, o Tribunal decidirá a respeito.
+c) o contrato só pode ser sustado pelo Poder Judiciário.
+d) a sustação cabe ao Ministério Público de Contas.
+e) o Tribunal deve apenas emitir parecer, sem qualquer consequência.
+= B | É o art. 71, §§ 1º e 2º. O Tribunal susta diretamente atos (inciso X); contratos, em princípio, cabem ao Legislativo.
+:::
+
+# Controle judicial
+
+O Judiciário controla a Administração por provocação, com base no princípio da **inafastabilidade da jurisdição** (art. 5º, XXXV). O Brasil adota o sistema de **jurisdição una**: não há contencioso administrativo com coisa julgada.
+
+O controle judicial é de **legalidade** em sentido amplo. O juiz pode examinar competência, forma, finalidade (**desvio de poder**), **motivos** (teoria dos motivos determinantes) e a **razoabilidade e proporcionalidade** do ato, inclusive do ato discricionário. O que o juiz **não pode** é substituir a escolha legítima do administrador pela sua: o **mérito** não é controlado.
+
+Instrumentos frequentes: **mandado de segurança**, **ação popular** (qualquer cidadão, para anular ato lesivo ao patrimônio público, à moralidade, ao meio ambiente e ao patrimônio histórico, isento de custas salvo má-fé), **ação civil pública**, **habeas data**, **mandado de injunção** e **ação de improbidade**.
+
+:::exemplo Na prática
+Um soldado é punido com prisão disciplinar de 30 dias por chegar 5 minutos atrasado uma única vez. O juiz pode anular a punição por **desproporcionalidade**, sem invadir o mérito, porque a escolha da sanção extrapolou os limites da razoabilidade. Mas o juiz não pode, por exemplo, decidir que o batalhão deveria ser instalado em outro bairro, porque isso é mérito administrativo.
+:::
+
+:::atencao
+Lembre o art. 142, § 2º, da Constituição: não cabe **habeas corpus** em relação a **punições disciplinares militares**. O STF interpreta que essa vedação alcança o **mérito** da punição; o HC é admitido para examinar a **legalidade** (hierarquia, poder disciplinar, ato ligado à função, pena prevista em lei).
+:::
+
+# Controle externo da atividade policial
+
+:::doc Constituição Federal, art. 129, VII
+Art. 129. São funções institucionais do Ministério Público:
+VII - exercer o controle externo da atividade policial, na forma da lei complementar mencionada no artigo anterior;
+:::
+
+O Ministério Público fiscaliza a atividade policial, inclusive a da Polícia Militar. Na prática, o controle externo inclui acesso a estabelecimentos policiais e prisionais, a documentos relativos à atividade-fim, comunicação imediata de prisões, requisição de providências para sanar omissões e a possibilidade de instaurar procedimentos investigatórios. Esse controle **não é hierárquico**: o MP não comanda a polícia nem aplica punição disciplinar; ele fiscaliza a legalidade e a eficiência da atividade e provoca as providências cabíveis.
+
+:::cp me
+Sobre o controle externo da atividade policial, é correto afirmar que
+a) é exercido pelo Poder Judiciário, de ofício.
+b) alcança apenas a polícia civil.
+c) cabe exclusivamente às Corregedorias das corporações.
+d) é exercido pelo Tribunal de Contas, com poder de punir disciplinarmente o policial.
+e) é função institucional do Ministério Público, que não exerce hierarquia sobre as polícias.
+= E | É o art. 129, VII, da Constituição. O MP fiscaliza todas as polícias, sem hierarquia e sem poder disciplinar sobre os policiais.
+:::
+
+# Resumo em pontos-chave
+
+- Controle administrativo, legislativo e judicial; interno ou externo; prévio, concomitante ou posterior; legalidade ou mérito.
+- Autotutela (Súmula 473): anular ilegais e revogar inconvenientes; anulação de ato favorável decai em 5 anos, salvo má-fé.
+- Tutela sobre a indireta: finalística, nos limites da lei, sem hierarquia. Recurso hierárquico impróprio só com previsão legal.
+- Depósito prévio para recurso administrativo: inconstitucional (SV 21).
+- CPI: 1/3, fato determinado, prazo certo, poderes de investigação judicial.
+- TC: parecer prévio nas contas do chefe do Executivo; julga as contas dos demais; registra admissões e aposentadorias; susta **atos**; contratos são sustados pelo Legislativo (90 dias); decisões de débito e multa são título executivo.
+- SV 3, Tema 445 (5 anos para julgar aposentadoria) e Tema 899 (ressarcimento prescritível).
+- Judiciário: legalidade, inclusive motivos e proporcionalidade, nunca o mérito. Jurisdição una.
+- MP: controle externo da atividade policial (art. 129, VII), sem hierarquia.
+
+# Bateria de questões
+
+:::cp me
+O controle exercido pela Corregedoria Interna da Polícia Militar sobre os atos dos comandantes de batalhão é classificado como
+a) externo e administrativo.
+b) externo e judicial.
+c) interno e administrativo.
+d) externo e legislativo.
+e) interno e legislativo.
+= C | É exercido dentro da própria estrutura administrativa sobre seus órgãos e agentes.
+:::
+:::cp me
+Segundo a Súmula 473 do STF, a Administração pode
+a) anular seus atos ilegais e revogar os inconvenientes ou inoportunos, respeitados os direitos adquiridos e ressalvada a apreciação judicial.
+b) revogar atos ilegais e anular atos inconvenientes.
+c) anular atos somente com autorização judicial.
+d) revogar atos vinculados a qualquer tempo.
+e) anular atos ilegais apenas por provocação do interessado.
+= A | A anulação recai sobre atos ilegais e a revogação sobre atos válidos, mas inconvenientes ou inoportunos.
+:::
+:::cp me
+A exigência de depósito prévio de dinheiro ou arrolamento de bens como requisito de admissibilidade de recurso administrativo é
+a) válida, se prevista em decreto.
+b) inconstitucional, segundo súmula vinculante do STF.
+c) válida apenas para recursos contra multas.
+d) obrigatória em todos os processos administrativos.
+e) válida, se o valor não exceder 30% da multa.
+= B | É o teor da Súmula Vinculante 21.
+:::
+:::cp me
+Sobre as Comissões Parlamentares de Inquérito, a Constituição Federal estabelece que
+a) não podem encaminhar suas conclusões ao Ministério Público.
+b) são criadas por maioria absoluta, para apuração de qualquer fato, por prazo indeterminado.
+c) são criadas mediante requerimento de um terço dos membros, para apuração de fato determinado e por prazo certo, com poderes de investigação próprios das autoridades judiciais.
+d) podem condenar os investigados e aplicar penas.
+e) dependem de autorização do Poder Judiciário.
+= C | É o art. 58, § 3º, da Constituição. A CPI investiga; a responsabilização é promovida pelo Ministério Público.
+:::
+:::cp me
+Quanto às contas anuais do Governador do Estado, o Tribunal de Contas do Estado
+a) emite parecer prévio, cabendo o julgamento à Assembleia Legislativa.
+b) não tem qualquer atribuição.
+c) julga as contas e aplica a sanção de perda do mandato.
+d) emite parecer vinculante, que o Legislativo deve seguir.
+e) julga as contas, cabendo recurso à Assembleia Legislativa.
+= A | Pelo modelo do art. 71, I, aplicado por simetria, o Tribunal emite parecer prévio e o Legislativo julga.
+:::
+:::cp me
+As decisões do Tribunal de Contas de que resulte imputação de débito ou multa
+a) são meramente opinativas.
+b) só podem ser cobradas após aprovação legislativa.
+c) dependem de homologação judicial para produzir efeitos.
+d) têm eficácia de título executivo.
+e) são executadas pelo próprio Tribunal de Contas.
+= D | É o art. 71, § 3º, da Constituição. A cobrança é promovida pelo ente beneficiado, não pelo Tribunal.
+:::
+:::cp me
+Na apreciação da legalidade do ato de concessão inicial de aposentadoria, reforma ou pensão, segundo o STF,
+a) o Tribunal de Contas não tem competência para apreciar reformas de militares.
+b) o ato só se torna válido após decisão judicial.
+c) o prazo para o julgamento é de dez anos, contados da publicação da aposentadoria.
+d) o Tribunal de Contas deve sempre assegurar contraditório prévio, sem limite de prazo.
+e) o contraditório é dispensado na apreciação inicial, mas o Tribunal tem prazo de cinco anos, contados da chegada do processo, para julgar a legalidade do ato.
+= E | A Súmula Vinculante 3 excetua a concessão inicial do contraditório, e o Tema 445 fixou o prazo de cinco anos.
+:::
+:::cp me
+Em relação ao controle judicial dos atos administrativos discricionários, é correto afirmar que o Poder Judiciário
+a) pode anulá-lo por ilegalidade, inclusive por desvio de finalidade, inexistência dos motivos ou desproporcionalidade, sem invadir o mérito.
+b) pode revogá-lo por inconveniência.
+c) só pode examiná-lo mediante provocação do Tribunal de Contas.
+d) pode substituir o administrador na escolha da solução mais conveniente.
+e) não pode examinar ato discricionário em nenhum aspecto.
+= A | O Judiciário controla a legalidade em sentido amplo, inclusive motivos, finalidade e proporcionalidade, mas não pode revogar nem substituir o juízo de mérito.
+:::
+:::cp me
+Um cidadão pretende anular ato lesivo ao patrimônio histórico praticado por órgão estadual. O instrumento constitucional adequado, que o isenta de custas e ônus da sucumbência, salvo comprovada má-fé, é
+a) o habeas data.
+b) a ação popular.
+c) o mandado de injunção.
+d) a reclamação constitucional.
+e) o habeas corpus.
+= B | O art. 5º, LXXIII, legitima qualquer cidadão a propor ação popular para anular ato lesivo ao patrimônio público, à moralidade, ao meio ambiente e ao patrimônio histórico e cultural.
+:::
+:::cp me
+Considere as afirmações sobre controle da Administração.
+I. O recurso hierárquico impróprio, dirigido a autoridade de outra pessoa jurídica, só é cabível se houver previsão legal.
+II. Qualquer cidadão é parte legítima para denunciar irregularidades ao Tribunal de Contas.
+III. O Ministério Público exerce controle hierárquico sobre a Polícia Militar.
+Está correto o que se afirma em
+a) II e III, apenas.
+b) I, II e III.
+c) I, apenas.
+d) III, apenas.
+e) I e II, apenas.
+= E | As afirmações I e II estão corretas (a II reproduz o art. 74, § 2º). O controle externo da atividade policial pelo Ministério Público não é hierárquico.
+:::
