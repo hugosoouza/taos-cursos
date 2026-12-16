@@ -629,6 +629,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Fundamentos e sistemas de proteção",
+   "f": "pmo-dh-1-ex.pdf",
+   "a": [
+    3
+   ]
   }
  ],
  "dpm-1": [
