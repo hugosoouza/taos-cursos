@@ -225,6 +225,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Bens públicos e intervenção na propriedade",
+   "f": "pmo-adm-8-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
