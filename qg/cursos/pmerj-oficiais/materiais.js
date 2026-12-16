@@ -675,6 +675,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Escravidão, pobreza, racismo e violência",
+   "f": "pmo-dh-3-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "dpm-1": [
