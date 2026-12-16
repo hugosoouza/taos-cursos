@@ -996,6 +996,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Processo penal no ECA, na Lei do Crime Organizado e no Pacote Anticrime",
+   "f": "pmo-ppen-10-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "ppen-2": [
