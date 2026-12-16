@@ -546,6 +546,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Segurança pública (art. 144)",
+   "f": "pmo-const-8-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
