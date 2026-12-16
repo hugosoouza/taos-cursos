@@ -1003,6 +1003,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Acordo de não persecução penal",
+   "f": "pmo-ppen-2-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
