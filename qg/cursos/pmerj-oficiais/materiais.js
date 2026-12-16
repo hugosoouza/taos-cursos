@@ -873,6 +873,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Correção pelo espelho e reescrita",
+   "f": "pmo-disc-5-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "dpm-1": [
