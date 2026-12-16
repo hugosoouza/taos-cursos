@@ -638,6 +638,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "dh-2": [
+  {
+   "n": "Aula em PDF · Concentração de renda: dimensões sociais, espaciais e políticas",
+   "f": "pmo-dh-2-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "dpm-1": [
   {
    "n": "Aula em PDF · Aplicação e especificidades da lei penal militar",
