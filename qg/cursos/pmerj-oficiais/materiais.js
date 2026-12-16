@@ -218,6 +218,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Limitações administrativas e função social da propriedade",
+   "f": "pmo-adm-8-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
