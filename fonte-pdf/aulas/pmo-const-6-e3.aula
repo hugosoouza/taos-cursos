@@ -1,0 +1,251 @@
+---
+id: pmo-const-6-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Constitucional
+materia_curta: Direito Constitucional
+assunto: Organização do Estado
+etapa: 3
+total: 5
+titulo: Intervenção nos Estados e Municípios
+tempo: 90
+objetivos: Memorizar as hipóteses de intervenção federal (art. 34) e estadual (art. 35) ; Distinguir intervenção espontânea, provocada por solicitação e provocada por requisição ; Conhecer o procedimento, o controle político e a dispensa do controle ; Analisar a intervenção federal na segurança pública do Rio de Janeiro em 2018
+---
+# Introdução
+
+Em fevereiro de 2018, o Presidente da República decretou intervenção federal no Estado do Rio de Janeiro, limitada à área de segurança pública. Durante dez meses, o comando da PMERJ, da Polícia Civil, do Corpo de Bombeiros e do sistema prisional passou a um interventor, general do Exército, nomeado pelo Presidente e subordinado diretamente a ele. Foi a primeira intervenção federal decretada desde a Constituição de 1988.
+
+A intervenção é a exceção à regra da autonomia dos entes federativos. Nesta aula você vai estudar quando ela é possível, quem a decreta, como é controlada e quais são as hipóteses de intervenção dos Estados nos seus Municípios.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- A regra é a **não intervenção**: as hipóteses dos arts. 34 e 35 são **taxativas**.
+- A União intervém nos **Estados e no DF**; os Estados intervêm nos **seus Municípios**. A União **não** intervém em Municípios, salvo os localizados em **Território Federal**.
+- Decretada sempre pelo **chefe do Executivo** (Presidente ou Governador).
+- Controle político: decreto submetido ao **Congresso** (ou à Assembleia) em **24 horas**, **dispensado** quando se trata de execução de lei, ordem ou decisão judicial e de princípios sensíveis, se a suspensão do ato bastar.
+:::
+
+# Intervenção federal: hipóteses (art. 34)
+
+:::doc Constituição Federal, art. 34
+Art. 34. A União não intervirá nos Estados nem no Distrito Federal, exceto para:
+I - manter a integridade nacional;
+II - repelir invasão estrangeira ou de uma unidade da Federação em outra;
+III - pôr termo a grave comprometimento da ordem pública;
+IV - garantir o livre exercício de qualquer dos Poderes nas unidades da Federação;
+V - reorganizar as finanças da unidade da Federação que:
+a) suspender o pagamento da dívida fundada por mais de dois anos consecutivos, salvo motivo de força maior;
+b) deixar de entregar aos Municípios receitas tributárias fixadas nesta Constituição, dentro dos prazos estabelecidos em lei;
+VI - prover a execução de lei federal, ordem ou decisão judicial;
+VII - assegurar a observância dos seguintes princípios constitucionais:
+a) forma republicana, sistema representativo e regime democrático;
+b) direitos da pessoa humana;
+c) autonomia municipal;
+d) prestação de contas da administração pública, direta e indireta.
+e) aplicação do mínimo exigido da receita resultante de impostos estaduais, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde.
+:::
+
+Os incisos do art. 34, VII, são os **princípios constitucionais sensíveis**: a sua violação autoriza a intervenção.
+
+# Espécies e procedimento (art. 36)
+
+A intervenção sempre é **decretada pelo Presidente da República** (art. 84, X). O que muda é se ele age por iniciativa própria ou se depende de provocação.
+
+| Espécie | Hipóteses | Como se inicia | O Presidente é obrigado? |
+|---|---|---|---|
+| **Espontânea** (de ofício) | I, II, III e V | o Presidente decide sozinho | não (discricionária) |
+| **Provocada por solicitação** | IV, quando a coação recai sobre o **Legislativo ou o Executivo** estadual | **solicitação** do Poder coacto ou impedido | não (discricionária) |
+| **Provocada por requisição** | IV, quando a coação recai sobre o **Judiciário** | **requisição do STF** | sim (vinculada) |
+| **Provocada por requisição** | VI, desobediência a **ordem ou decisão judicial** | requisição do **STF, do STJ ou do TSE** | sim |
+| **Provocada por representação** (ADI interventiva) | VII (princípios sensíveis) e VI (recusa à execução de **lei federal**) | **provimento, pelo STF, de representação do Procurador-Geral da República** | sim |
+
+:::pegadinha Solicitação x requisição
+**Solicita** quem não pode obrigar: o Legislativo ou o Executivo estadual coacto. **Requisita** quem pode obrigar: o Judiciário (STF, STJ ou TSE). Diante da solicitação, o Presidente avalia; diante da requisição, ele deve decretar.
+:::
+
+:::cp me
+A intervenção federal para garantir o livre exercício do Poder Judiciário estadual, coacto ou impedido, depende de
+a) requisição do Supremo Tribunal Federal.
+b) representação do Procurador-Geral da República.
+c) autorização prévia do Senado Federal.
+d) aprovação de plebiscito.
+e) solicitação do Tribunal de Justiça ao Presidente da República.
+= A | É o art. 36, I, parte final. Para o Legislativo e o Executivo, há solicitação.
+:::
+
+## O decreto e o controle político
+
+:::doc Constituição Federal, art. 36, §§ 1º a 4º
+§ 1º O decreto de intervenção, que especificará a amplitude, o prazo e as condições de execução e que, se couber, nomeará o interventor, será submetido à apreciação do Congresso Nacional ou da Assembléia Legislativa do Estado, no prazo de vinte e quatro horas.
+§ 2º Se não estiver funcionando o Congresso Nacional ou a Assembléia Legislativa, far-se-á convocação extraordinária, no mesmo prazo de vinte e quatro horas.
+§ 3º Nos casos do art. 34, VI e VII, ou do art. 35, IV, dispensada a apreciação pelo Congresso Nacional ou pela Assembléia Legislativa, o decreto limitar-se-á a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da normalidade.
+§ 4º Cessados os motivos da intervenção, as autoridades afastadas de seus cargos a estes voltarão, salvo impedimento legal.
+:::
+
+Pontos importantes:
+
+- O decreto deve fixar **amplitude, prazo e condições**. O **interventor** é nomeado **se couber**: em alguns casos basta suspender um ato.
+- O controle político é **posterior**: o Congresso **aprova ou rejeita** o decreto já em vigor (art. 49, IV). Rejeitado, a intervenção deve cessar, sob pena de crime de responsabilidade.
+- Antes de decretar, o Presidente ouve o **Conselho da República** (art. 90, I) e o **Conselho de Defesa Nacional** (art. 91, § 1º, II). Os pareceres são **opinativos**, não vinculantes.
+- Durante a intervenção federal, a Constituição **não pode ser emendada** (art. 60, § 1º).
+- O interventor é considerado **servidor federal**; seus atos estão sujeitos ao controle do Judiciário, e a União responde pelos danos causados.
+
+:::exemplo Na prática
+O Decreto nº 9.288/2018 decretou intervenção federal no Rio de Janeiro com fundamento no art. 34, III (**grave comprometimento da ordem pública**). A amplitude foi **limitada à área de segurança pública**, e o prazo foi até 31 de dezembro de 2018. O interventor, um general do Exército, assumiu o controle operacional dos órgãos de segurança do Estado, que ficaram subordinados a ele, e o Governador manteve as demais funções. O decreto foi aprovado pelo Congresso. Enquanto durou a intervenção, nenhuma PEC pôde ser votada.
+:::
+
+:::cp me
+Sobre o decreto de intervenção federal, é correto afirmar que
+a) deve ser previamente autorizado pelo Congresso Nacional.
+b) será submetido à apreciação do Congresso Nacional no prazo de 24 horas, salvo nos casos em que a apreciação é dispensada.
+c) exige sempre a nomeação de interventor.
+d) é editado pelo Presidente do Senado.
+e) não precisa fixar prazo.
+= B | O controle é posterior; o interventor é nomeado se couber.
+:::
+
+# Intervenção estadual nos Municípios (art. 35)
+
+:::doc Constituição Federal, art. 35
+Art. 35. O Estado não intervirá em seus Municípios, nem a União nos Municípios localizados em Território Federal, exceto quando:
+I - deixar de ser paga, sem motivo de força maior, por dois anos consecutivos, a dívida fundada;
+II - não forem prestadas contas devidas, na forma da lei;
+III - não tiver sido aplicado o mínimo exigido da receita municipal na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde;
+IV - o Tribunal de Justiça der provimento a representação para assegurar a observância de princípios indicados na Constituição Estadual, ou para prover a execução de lei, de ordem ou de decisão judicial.
+:::
+
+A intervenção estadual é decretada pelo **Governador** e submetida à **Assembleia Legislativa** em 24 horas, salvo na hipótese do inciso IV, em que o controle é dispensado se a suspensão do ato bastar.
+
+:::juris Recurso contra intervenção em Município (Súmula 637 do STF)
+"Não cabe recurso extraordinário contra acórdão de Tribunal de Justiça que defere pedido de intervenção estadual em Município." O STF entende que a decisão tem natureza político-administrativa.
+:::
+
+:::pegadinha União e Municípios
+A União **não** intervém diretamente em Município localizado em Estado. Se um Município do RJ deixar de prestar contas, quem pode intervir é o **Estado do Rio de Janeiro**. A União só intervém em Municípios situados em **Territórios Federais**, que hoje não existem.
+:::
+
+:::cp me
+Município do Estado do Rio de Janeiro deixa de pagar, sem motivo de força maior, por dois anos consecutivos, a dívida fundada. Poderá ocorrer intervenção
+a) do Tribunal de Justiça diretamente.
+b) da Câmara Municipal.
+c) do Tribunal de Contas.
+d) federal, decretada pelo Presidente da República.
+e) estadual, decretada pelo Governador do Estado.
+= E | É o art. 35, I. A União só intervém em Municípios de Territórios.
+:::
+
+# Resumo em pontos-chave
+
+- Regra: não intervenção; hipóteses taxativas. União intervém em Estados e DF; Estados, em seus Municípios; União só em Municípios de Territórios.
+- Art. 34: integridade nacional; invasão; grave comprometimento da ordem pública; livre exercício dos Poderes; finanças (dívida fundada por 2 anos; repasse aos Municípios); execução de lei federal, ordem ou decisão judicial; princípios sensíveis (república, sistema representativo, democracia; direitos da pessoa humana; autonomia municipal; prestação de contas; mínimos em ensino e saúde).
+- Espontânea: I, II, III, V. Solicitação: Legislativo ou Executivo coacto. Requisição: STF (Judiciário coacto); STF, STJ ou TSE (decisão judicial). Representação do PGR ao STF: princípios sensíveis e recusa a lei federal.
+- Decreto do Presidente: amplitude, prazo, condições, interventor se couber; Congresso em 24 horas; dispensado nos casos VI e VII se suspender o ato bastar. Conselhos da República e de Defesa opinam.
+- Durante a intervenção, não se emenda a Constituição.
+- Art. 35: dívida fundada por 2 anos; contas não prestadas; mínimos de ensino e saúde; provimento do TJ. Súmula 637.
+- RJ 2018: Decreto nº 9.288, art. 34, III, limitada à segurança pública.
+
+# Bateria de questões
+
+:::cp me
+Constitui hipótese de intervenção federal espontânea, que o Presidente pode decretar de ofício,
+a) a coação ao Poder Judiciário estadual.
+b) a desobediência a ordem do STJ.
+c) pôr termo a grave comprometimento da ordem pública.
+d) a violação dos direitos da pessoa humana.
+e) a recusa à execução de lei federal.
+= C | As demais dependem de requisição ou representação.
+:::
+
+:::cp me
+São princípios constitucionais sensíveis, cuja violação autoriza intervenção federal,
+a) a separação dos Poderes e o voto obrigatório.
+b) a independência nacional e a não intervenção.
+c) a soberania e a cidadania.
+d) a forma republicana, o sistema representativo e o regime democrático, os direitos da pessoa humana e a autonomia municipal.
+e) a livre iniciativa e a propriedade privada.
+= D | São os do art. 34, VII.
+:::
+
+:::cp me
+A intervenção federal para assegurar a observância dos princípios constitucionais sensíveis depende de
+a) provimento, pelo STF, de representação do Procurador-Geral da República.
+b) requisição do STJ.
+c) autorização do Senado.
+d) decisão do Conselho da República.
+e) solicitação da Assembleia Legislativa.
+= A | É a representação interventiva, ou ADI interventiva.
+:::
+
+:::cp me
+No caso de desobediência a ordem ou decisão judicial, a intervenção federal dependerá de requisição
+a) apenas do STF.
+b) do STF, do STJ ou do TSE.
+c) do Tribunal de Justiça.
+d) do Conselho Nacional de Justiça.
+e) do Procurador-Geral da República.
+= B | É o art. 36, II.
+:::
+
+:::cp me
+O decreto de intervenção federal será submetido à apreciação do Congresso Nacional no prazo de
+a) 5 dias.
+b) 10 dias.
+c) 12 horas.
+d) 24 horas.
+e) 48 horas.
+= D | Se o Congresso não estiver funcionando, será convocado extraordinariamente no mesmo prazo.
+:::
+
+:::cp me
+A apreciação do decreto de intervenção pelo Congresso Nacional é dispensada
+a) nunca.
+b) em todos os casos de intervenção espontânea.
+c) nos casos de execução de lei federal, ordem ou decisão judicial e de violação de princípios sensíveis, quando o decreto se limitar a suspender o ato impugnado e isso bastar.
+d) quando o Presidente consultar o Conselho da República.
+e) quando houver grave comprometimento da ordem pública.
+= C | É o art. 36, § 3º.
+:::
+
+:::cp me
+Os pareceres do Conselho da República e do Conselho de Defesa Nacional sobre a intervenção federal são
+a) dispensáveis em qualquer caso.
+b) decisórios, por maioria.
+c) sigilosos e vinculantes.
+d) vinculantes.
+e) opinativos.
+= E | O Presidente ouve os Conselhos, mas não fica vinculado.
+:::
+
+:::cp me
+Durante a vigência de intervenção federal em um Estado,
+a) a Constituição pode ser emendada normalmente.
+b) a Constituição não pode ser emendada.
+c) apenas emendas sobre segurança pública podem ser votadas.
+d) o Congresso fica em recesso.
+e) as eleições são suspensas.
+= B | É a limitação circunstancial do art. 60, § 1º.
+:::
+
+:::cp me
+A intervenção federal no Estado do Rio de Janeiro em 2018 teve como fundamento
+a) pôr termo a grave comprometimento da ordem pública, com amplitude limitada à área de segurança pública.
+b) reorganizar as finanças do Estado.
+c) repelir invasão estrangeira.
+d) a violação dos direitos da pessoa humana, por representação do PGR.
+e) a recusa à execução de lei federal.
+= A | Foi decretada de ofício pelo Presidente, com base no art. 34, III.
+:::
+
+:::cp me
+Segundo a Súmula 637 do STF, contra acórdão de Tribunal de Justiça que defere pedido de intervenção estadual em Município
+a) cabe mandado de segurança no STF.
+b) cabe ação rescisória.
+c) cabe recurso extraordinário.
+d) não cabe recurso extraordinário.
+e) cabe recurso especial ao STJ.
+= D | A decisão tem natureza político-administrativa.
+:::

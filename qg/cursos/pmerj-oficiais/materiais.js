@@ -479,6 +479,20 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Intervenção nos Estados e Municípios",
+   "f": "pmo-const-6-e3.pdf",
+   "a": [
+    3
+   ]
+  },
+  {
+   "n": "Aula em PDF · Administração Pública e servidores na Constituição",
+   "f": "pmo-const-6-e4.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
