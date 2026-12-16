@@ -645,6 +645,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Suspensão condicional, livramento condicional, efeitos da condenação e medidas de segurança",
+   "f": "pmo-dpm-2-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "pen-1": [
