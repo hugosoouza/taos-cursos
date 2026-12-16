@@ -638,6 +638,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "dpm-2": [
+  {
+   "n": "Aula em PDF · Penas, aplicação da pena e penas acessórias",
+   "f": "pmo-dpm-2-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "pen-1": [
   {
    "n": "Aula em PDF · Conceito, fontes e princípios do Direito Penal",
