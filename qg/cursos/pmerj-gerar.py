@@ -38,12 +38,12 @@ CONSTITUCIONAL = ("const", "Direito Constitucional", 3, [
     ("Teoria da Constituição", ["Natureza, conceito e objeto; Constituição: conceito, teorias e elementos", "Interpretação constitucional: teorias e métodos", "Normas constitucionais: natureza, eficácia e aplicabilidade"]),
     ("Poder constituinte e Estado Democrático", ["Poder constituinte: reforma, revisão, limitações e emendas", "Estado Democrático de Direito e princípio republicano"]),
     ("Controle de constitucionalidade", ["Conceito e sistemas de controle", "Sistema brasileiro de controle", "ADI, ADC e ADPF", "Súmula vinculante (Lei nº 11.417/2006)"]),
-    ("Direitos e garantias fundamentais", ["Teoria dos direitos fundamentais: história, natureza, eficácia e classificação", "Direitos e deveres individuais e coletivos (art. 5º)", "Direitos sociais e dos trabalhadores", "Nacionalidade", "Direitos políticos, plebiscito, referendo, inelegibilidades e partidos"]),
+    ("Direitos e garantias fundamentais", ["Teoria dos direitos fundamentais: história, natureza, eficácia e classificação", "Direitos e deveres individuais e coletivos (art. 5º)", "Direitos sociais e dos trabalhadores", "Nacionalidade", "Cidadania, direitos políticos e partidos políticos", "Plebiscito e referendo; perda, suspensão e reaquisição dos direitos políticos; inelegibilidades"]),
     ("Ações constitucionais", ["Habeas corpus e habeas data (Lei nº 9.507/1997)", "Mandado de segurança (Lei nº 12.016/2009) e mandado de injunção (Lei nº 13.300/2016)", "Ação popular (Lei nº 4.717/1965), ação civil pública e acesso à informação"]),
     ("Organização do Estado", ["Organização político-administrativa", "Repartição de competências", "Intervenção nos Estados e Municípios", "Administração Pública e servidores na Constituição"]),
     ("Organização dos Poderes", ["Poder Legislativo", "Poder Executivo", "Poder Judiciário e garantias da magistratura", "Ministério Público e funções essenciais à Justiça"]),
     ("Defesa do Estado e segurança pública", ["Defesa do Estado e das instituições democráticas", "Segurança pública (art. 144)"]),
-    ("Ordem social", ["Seguridade social", "Educação, cultura, desporto, ciência e comunicação social", "Meio ambiente; família, criança, adolescente, jovem e idoso"]),
+    ("Ordem social", ["Base e objetivos da ordem social; seguridade social", "Educação, cultura, desporto, ciência, tecnologia, inovação e comunicação social", "Meio ambiente e direito ambiental; família, criança, adolescente, jovem e idoso"]),
     ("Constituição do RJ e pessoa com deficiência", ["Constituição do Estado do Rio de Janeiro", "Convenção Internacional sobre os Direitos das Pessoas com Deficiência"]),
 ])
 
@@ -58,20 +58,20 @@ PENAL = ("pen", "Direito Penal", 3, [
     ("Outros crimes do Código Penal", ["Crimes contra a dignidade sexual e contra a família", "Crimes contra a incolumidade, a paz e a fé pública", "Crimes contra o Estado Democrático de Direito"]),
     ("Crimes contra a Administração", ["Crimes contra a Administração Pública", "Crimes contra a Administração da Justiça"]),
     ("Legislação penal especial I", ["Racismo (Lei nº 7.716/1989), tortura (Lei nº 9.455/1997) e crimes hediondos (Lei nº 8.072/1990)", "Drogas (Lei nº 11.343/2006) e Estatuto do Desarmamento (Lei nº 10.826/2003)", "Abuso de autoridade (Lei nº 13.869/2019) e organizações criminosas (Lei nº 12.850/2013)", "Lavagem de dinheiro (Lei nº 9.613/1998)"]),
-    ("Legislação penal especial II", ["Crimes no ECA, no Estatuto da Pessoa Idosa e no Estatuto da Pessoa com Deficiência", "Maria da Penha (Lei nº 11.340/2006) e Lei Henry Borel (Lei nº 14.344/2022)", "Crimes de trânsito, ambientais (Lei nº 9.605/1998) e contra o consumidor (Lei nº 8.078/1990)", "Pacote Anticrime, Pacto de São José e jurisprudência dos tribunais superiores"]),
+    ("Legislação penal especial II", ["Crimes no ECA, no Estatuto da Pessoa Idosa e no Estatuto da Pessoa com Deficiência", "Maria da Penha (Lei nº 11.340/2006) e Lei Henry Borel (Lei nº 14.344/2022)", "Crimes de trânsito (Lei nº 9.503/1997), ambientais (Lei nº 9.605/1998) e contra o consumidor (Lei nº 8.078/1990)", "Disposições penais do Pacote Anticrime e Pacto de São José (Decreto nº 678/1992)", "Disposições constitucionais aplicáveis ao Direito Penal e jurisprudência dos tribunais superiores"]),
 ])
 
 PROCESSO_PENAL = ("ppen", "Direito Processual Penal", 3, [
-    ("Fundamentos do processo penal", ["Princípios e sistemas processuais penais", "Lei processual no tempo, no espaço e em relação às pessoas; interpretação"]),
+    ("Fundamentos do processo penal", ["Princípios e sistemas processuais penais", "Lei processual no tempo, no espaço e em relação às pessoas", "Disposições preliminares do CPP; aplicação e interpretação da lei processual"]),
     ("Investigação criminal", ["Inquérito policial", "Arquivamento e desarquivamento", "Acordo de não persecução penal"]),
     ("Ação penal", ["Ação penal pública e privada", "Ação privada subsidiária da pública e regras de cada espécie"]),
     ("Competência e incidentes", ["Competência", "Conexão e continência", "Questões prejudiciais, exceções e incidentes de falsidade e de sanidade mental", "Medidas assecuratórias (Decreto-Lei nº 3.240/1941)"]),
-    ("Provas", ["Teoria geral e admissibilidade da prova", "Meios de prova e provas em espécie", "Meios de obtenção de prova e interceptação telefônica (Lei nº 9.296/1996)"]),
+    ("Provas", ["Teoria geral e admissibilidade da prova", "Meios de prova, provas em espécie, provas inominadas e atípicas", "Meios de obtenção de prova e interceptação telefônica (Lei nº 9.296/1996)"]),
     ("Sujeitos e atos processuais", ["Juiz, Ministério Público, acusado, defensor, assistentes e auxiliares", "Citação, notificação e intimação", "Sentença"]),
-    ("Prisão e medidas cautelares", ["Prisão em flagrante e audiência de custódia", "Prisão preventiva e prisão temporária", "Liberdade provisória, fiança, prisão domiciliar e cautelares diversas"]),
+    ("Prisão e medidas cautelares", ["Cautelares reais e pessoais: visão geral", "Prisão em flagrante e audiência de custódia", "Prisão preventiva e prisão temporária", "Liberdade provisória, fiança, prisão domiciliar e cautelares diversas"]),
     ("Procedimentos", ["Procedimento comum: ordinário, sumário e sumaríssimo", "Juizados Especiais Criminais (Lei nº 9.099/1995)", "Procedimentos da Lei Maria da Penha e da Lei Henry Borel", "Crimes de responsabilidade dos funcionários públicos"]),
     ("Recursos e ações autônomas", ["Teoria geral dos recursos e recursos em espécie", "Habeas corpus, mandado de segurança criminal e revisão criminal", "Nulidades"]),
-    ("Execução penal e leis especiais", ["Execução penal", "Processo penal no ECA, na Lei do Crime Organizado e no Pacote Anticrime"]),
+    ("Execução penal e leis especiais", ["Execução penal", "Processo penal no ECA, na Lei do Crime Organizado e no Pacote Anticrime", "Disposições constitucionais aplicáveis ao processo penal e jurisprudência dos tribunais superiores"]),
 ])
 
 PENAL_MILITAR = ("dpm", "Direito Penal Militar", 2, [
@@ -83,9 +83,10 @@ PENAL_MILITAR = ("dpm", "Direito Penal Militar", 2, [
 DIREITOS_HUMANOS = ("dh", "Direitos Humanos", 2, [
     ("Fundamentos e sistemas de proteção", ["Legislação e convenções internacionais de direitos humanos", "Fundamentos constitucionais dos direitos humanos"]),
     ("Desigualdades e grupos vulneráveis", ["Concentração de renda: dimensões sociais, espaciais e políticas", "População em situação de rua", "Interseccionalidade: raça, gênero, idade, deficiência e população LGBTQIA+"]),
-    ("Igualdade racial", ["Racismo estrutural, escravidão, pobreza e violência", "Movimento negro, antirracismo e políticas afirmativas", "Dados da desigualdade racial: renda, saúde, educação e violência"]),
-    ("Segurança pública e direitos humanos", ["Letalidade policial e ADPF 635", "Caso Favela Nova Brasília na Corte Interamericana", "Violência contra a mulher"]),
-    ("Povos e grupos protegidos", ["Indígenas e quilombolas: diversidade, terras e demarcação", "Pessoa idosa: Política Nacional e Estatuto", "Pessoa com deficiência: LBI e Convenção"]),
+    ("Igualdade racial", ["Desigualdade racial e racismo estrutural e histórico", "Escravidão, pobreza, racismo e violência", "História do movimento negro e do antirracismo no Brasil", "Políticas de promoção da igualdade racial e políticas afirmativas", "Dados da desigualdade racial: renda, saúde, educação e violência"]),
+    ("Segurança pública e direitos humanos", ["Letalidade policial e ADPF 635", "Caso Favela Nova Brasília na Corte Interamericana", "Violência contra a mulher: física, sexual, psicológica, patrimonial e moral"]),
+    ("Povos indígenas e quilombolas", ["Direitos dos indígenas e quilombolas; população e legislação indígena", "Diversidade, valores culturais, tradições, usos e costumes dos povos indígenas", "Terras indígenas: tensões fundiárias, regime jurídico e processo de demarcação"]),
+    ("Pessoa idosa e pessoa com deficiência", ["Pessoa idosa: inclusão social, Política Nacional do Idoso e Estatuto", "Pessoa com deficiência: inclusão social, evolução do movimento no Brasil e desafios", "Lei Brasileira de Inclusão e Convenção sobre os Direitos da Pessoa com Deficiência com seu Protocolo Facultativo"]),
 ])
 
 # Treino da 2ª etapa. Aqui cada etapa já é prática, então não há etapa extra de exercícios (False).
@@ -99,6 +100,48 @@ DISCURSIVA = ("disc", "Prova Discursiva", 2, [
 ])
 
 MATERIAS = [ADMINISTRATIVO, CONSTITUCIONAL, PENAL, PROCESSO_PENAL, PENAL_MILITAR, DIREITOS_HUMANOS, DISCURSIVA]
+
+# Conferência com o edital verticalizado (pmerj-edital.json, 218 tópicos do Anexo II):
+# cada assunto do plano lista os códigos dos tópicos do edital que ele cobre.
+# O gerador para com erro se algum tópico ficar de fora.
+COBERTURA = {
+    "adm-1": "1.1-1.3", "adm-2": "1.4-1.10", "adm-3": "1.11-1.13", "adm-4": "1.14-1.15", "adm-5": "1.16-1.17",
+    "adm-6": "1.18-1.22 1.25", "adm-7": "1.23-1.24", "adm-8": "1.26-1.31", "adm-9": "1.32-1.35", "adm-10": "1.36-1.39",
+    "const-1": "2.1-2.4", "const-2": "2.5-2.6", "const-3": "2.7-2.10", "const-4": "2.11-2.13 2.15-2.18", "const-5": "2.19-2.24",
+    "const-6": "2.25-2.28", "const-7": "2.29-2.33", "const-8": "2.34-2.35", "const-9": "2.14 2.36-2.38", "const-10": "2.39-2.40",
+    "pen-1": "3.1-3.7", "pen-2": "3.8-3.11", "pen-3": "3.12-3.14", "pen-4": "3.15-3.17", "pen-5": "3.18 3.21",
+    "pen-6": "3.19-3.20 3.22-3.25", "pen-7": "3.26-3.28", "pen-8": "3.29-3.33 3.36", "pen-9": "3.34-3.35",
+    "pen-10": "3.37 3.39 3.43 3.45 3.47 3.49 3.50 3.52", "pen-11": "3.38 3.40-3.42 3.44 3.46 3.48 3.51 3.53-3.56",
+    "ppen-1": "4.1-4.4", "ppen-2": "4.5-4.7", "ppen-3": "4.8", "ppen-4": "4.9-4.13", "ppen-5": "4.14-4.16 4.37",
+    "ppen-6": "4.18 4.22-4.23", "ppen-7": "4.17 4.19-4.21", "ppen-8": "4.24-4.28", "ppen-9": "4.29-4.34", "ppen-10": "4.35-4.36 4.38-4.41",
+    "dpm-1": "5.1-5.4", "dpm-2": "5.5-5.12", "dpm-3": "5.13-5.19",
+    "dh-1": "6.1-6.3", "dh-2": "6.4-6.7", "dh-3": "6.8-6.12", "dh-4": "6.13-6.15", "dh-5": "6.16-6.19", "dh-6": "6.20-6.23",
+}
+
+
+def conferir_edital(disc):
+    caminho = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pmerj-edital.json")
+    edital = json.load(open(caminho, encoding="utf-8"))
+    codigos = [t["codigo"] for x in edital["disciplinas"] for b in x["blocos"] for t in b["topicos"]]
+    def expandir(txt):
+        out = []
+        for parte in txt.split():
+            if "-" in parte:
+                a, b = parte.split("-"); m, i = a.split("."); _, j = b.split(".")
+                out += ["%s.%d" % (m, k) for k in range(int(i), int(j) + 1)]
+            else:
+                out.append(parte)
+        return out
+    unidades = {u["id"] for d in disc for u in d["u"]}
+    coberto = set()
+    for uid, txt in COBERTURA.items():
+        assert uid in unidades, "assunto inexistente na cobertura: " + uid
+        coberto.update(expandir(txt))
+    faltando = [c for c in codigos if c not in coberto]
+    sobrando = sorted(coberto - set(codigos))
+    assert not faltando, "tópicos do edital fora do plano: %s" % faltando
+    assert not sobrando, "códigos que não existem no edital: %s" % sobrando
+    print("edital: %d de %d tópicos cobertos" % (len(set(codigos) & coberto), len(codigos)))
 
 
 def gerar():
@@ -117,6 +160,7 @@ def gerar():
         disc.append({"id": did, "nome": nome, "nomeGran": nome, "peso": peso, "q": "", "u": us})
     ids = [d["id"] for d in disc]
     assert len(ids) == len(set(ids))
+    conferir_edital(disc)
     dados = {"curso": "", "profs": ["Equipe TAOS"], "disc": disc}
     pasta = os.path.join(os.path.dirname(os.path.abspath(__file__)), CID)
     os.makedirs(pasta, exist_ok=True)

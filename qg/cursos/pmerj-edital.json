@@ -1,0 +1,1419 @@
+{
+  "concurso": "PMERJ - Oficial (QOEM)",
+  "edital": "Edital nº 001/2026 - SEPM/RJ",
+  "banca": "Fundação Cesgranrio",
+  "fonte": "Anexo II - Conteúdos Programáticos (DOERJ de 15/12/2026)",
+  "vagas": 100,
+  "provas": {
+    "objetiva": {
+      "data": "2027-02-20",
+      "questoes": 80,
+      "pontos": 80,
+      "duracao_horas": 3,
+      "minimo": "48 pontos (60%) e não zerar nenhuma disciplina"
+    },
+    "discursiva": {
+      "data": "2027-02-21",
+      "questoes": 4,
+      "pontos": 20,
+      "duracao_horas": 3,
+      "disciplinas": [
+        "direito-administrativo",
+        "direito-constitucional",
+        "direito-penal",
+        "direito-processual-penal"
+      ],
+      "minimo": "40% dos pontos em cada questão"
+    }
+  },
+  "disciplinas": [
+    {
+      "id": "direito-administrativo",
+      "ordem": 1,
+      "nome": "Direito Administrativo",
+      "questoes_objetiva": 15,
+      "peso": 1,
+      "cai_na_discursiva": true,
+      "blocos": [
+        {
+          "id": "direito-administrativo--principios-e-organizacao-da-administracao",
+          "ordem": 1,
+          "nome": "Princípios e organização da Administração",
+          "topicos": [
+            {
+              "id": "direito-administrativo-01",
+              "codigo": "1.1",
+              "titulo": "Princípios de Direito Administrativo"
+            },
+            {
+              "id": "direito-administrativo-02",
+              "codigo": "1.2",
+              "titulo": "Administração Pública: conceito, estrutura, poderes e deveres do administrador público"
+            },
+            {
+              "id": "direito-administrativo-03",
+              "codigo": "1.3",
+              "titulo": "Administração Direta e Indireta"
+            },
+            {
+              "id": "direito-administrativo-04",
+              "codigo": "1.4",
+              "titulo": "Entidades do Terceiro Setor"
+            },
+            {
+              "id": "direito-administrativo-05",
+              "codigo": "1.5",
+              "titulo": "A reforma do Estado: disciplina e efeitos"
+            },
+            {
+              "id": "direito-administrativo-06",
+              "codigo": "1.6",
+              "titulo": "Terceirização"
+            },
+            {
+              "id": "direito-administrativo-07",
+              "codigo": "1.7",
+              "titulo": "Organizações sociais e OSCIPs: Lei Federal nº 9.637/1998 e Lei Federal nº 9.790/1999"
+            },
+            {
+              "id": "direito-administrativo-08",
+              "codigo": "1.8",
+              "titulo": "Marco das parcerias com OSCs: Lei nº 13.019/2014"
+            },
+            {
+              "id": "direito-administrativo-09",
+              "codigo": "1.9",
+              "titulo": "Parcerias Público-Privadas: Lei Federal nº 11.079/2004"
+            },
+            {
+              "id": "direito-administrativo-10",
+              "codigo": "1.10",
+              "titulo": "Consórcio Público: Lei Federal nº 11.107/2005"
+            }
+          ]
+        },
+        {
+          "id": "direito-administrativo--poderes-atos-e-processo",
+          "ordem": 2,
+          "nome": "Poderes, atos e processo",
+          "topicos": [
+            {
+              "id": "direito-administrativo-11",
+              "codigo": "1.11",
+              "titulo": "Poderes administrativos"
+            },
+            {
+              "id": "direito-administrativo-12",
+              "codigo": "1.12",
+              "titulo": "Ato administrativo"
+            },
+            {
+              "id": "direito-administrativo-13",
+              "codigo": "1.13",
+              "titulo": "Processo administrativo"
+            }
+          ]
+        },
+        {
+          "id": "direito-administrativo--licitacoes-contratos-e-servicos-publicos",
+          "ordem": 3,
+          "nome": "Licitações, contratos e serviços públicos",
+          "topicos": [
+            {
+              "id": "direito-administrativo-14",
+              "codigo": "1.14",
+              "titulo": "Licitação: conceito, natureza jurídica, princípios, finalidades, tipos, modalidades, procedimento, dispensa e inexigibilidade"
+            },
+            {
+              "id": "direito-administrativo-15",
+              "codigo": "1.15",
+              "titulo": "Contratos administrativos"
+            },
+            {
+              "id": "direito-administrativo-16",
+              "codigo": "1.16",
+              "titulo": "Serviço público"
+            },
+            {
+              "id": "direito-administrativo-17",
+              "codigo": "1.17",
+              "titulo": "Concessão de obras e serviços públicos: Lei Federal nº 8.987/1995 e Lei Federal nº 9.074/1995"
+            }
+          ]
+        },
+        {
+          "id": "direito-administrativo--agentes-publicos-e-regime-militar",
+          "ordem": 4,
+          "nome": "Agentes públicos e regime militar",
+          "topicos": [
+            {
+              "id": "direito-administrativo-18",
+              "codigo": "1.18",
+              "titulo": "Agentes públicos; servidores públicos: conceito, regime jurídico, categorias, direitos e deveres"
+            },
+            {
+              "id": "direito-administrativo-19",
+              "codigo": "1.19",
+              "titulo": "Cargo, emprego e função: normas constitucionais, provimento, vacância"
+            },
+            {
+              "id": "direito-administrativo-20",
+              "codigo": "1.20",
+              "titulo": "Responsabilidades dos agentes públicos: civil, administrativa e penal"
+            },
+            {
+              "id": "direito-administrativo-21",
+              "codigo": "1.21",
+              "titulo": "Processo administrativo disciplinar"
+            },
+            {
+              "id": "direito-administrativo-22",
+              "codigo": "1.22",
+              "titulo": "Regime previdenciário do servidor público"
+            },
+            {
+              "id": "direito-administrativo-23",
+              "codigo": "1.23",
+              "titulo": "Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares (Lei nº 14.751/2023)"
+            },
+            {
+              "id": "direito-administrativo-24",
+              "codigo": "1.24",
+              "titulo": "Lei nº 443/1981: Estatuto da Polícia Militar do Estado do Rio de Janeiro"
+            },
+            {
+              "id": "direito-administrativo-25",
+              "codigo": "1.25",
+              "titulo": "Concurso público"
+            }
+          ]
+        },
+        {
+          "id": "direito-administrativo--bens-publicos-e-intervencao-na-propriedade",
+          "ordem": 5,
+          "nome": "Bens públicos e intervenção na propriedade",
+          "topicos": [
+            {
+              "id": "direito-administrativo-26",
+              "codigo": "1.26",
+              "titulo": "Bens públicos: regime jurídico e classificação; formas de utilização; concessão, permissão e autorização de uso"
+            },
+            {
+              "id": "direito-administrativo-27",
+              "codigo": "1.27",
+              "titulo": "Desafetação e alienação"
+            },
+            {
+              "id": "direito-administrativo-28",
+              "codigo": "1.28",
+              "titulo": "Desapropriação: conceito; por necessidade pública, por utilidade pública e por interesse social"
+            },
+            {
+              "id": "direito-administrativo-29",
+              "codigo": "1.29",
+              "titulo": "Indenização e desapropriação indireta"
+            },
+            {
+              "id": "direito-administrativo-30",
+              "codigo": "1.30",
+              "titulo": "Limitações administrativas"
+            },
+            {
+              "id": "direito-administrativo-31",
+              "codigo": "1.31",
+              "titulo": "Função social da propriedade"
+            }
+          ]
+        },
+        {
+          "id": "direito-administrativo--responsabilidade-controle-e-transparencia",
+          "ordem": 6,
+          "nome": "Responsabilidade, controle e transparência",
+          "topicos": [
+            {
+              "id": "direito-administrativo-32",
+              "codigo": "1.32",
+              "titulo": "Responsabilidade civil do Estado"
+            },
+            {
+              "id": "direito-administrativo-33",
+              "codigo": "1.33",
+              "titulo": "Controle da Administração"
+            },
+            {
+              "id": "direito-administrativo-34",
+              "codigo": "1.34",
+              "titulo": "Improbidade administrativa"
+            },
+            {
+              "id": "direito-administrativo-35",
+              "codigo": "1.35",
+              "titulo": "Lei Anticorrupção: Lei Federal nº 12.846/2013"
+            },
+            {
+              "id": "direito-administrativo-36",
+              "codigo": "1.36",
+              "titulo": "Infrações e sanções administrativas: conceito, finalidades, sujeitos, princípios e classificação"
+            },
+            {
+              "id": "direito-administrativo-37",
+              "codigo": "1.37",
+              "titulo": "As infrações administrativas na Lei de Responsabilidade Fiscal"
+            },
+            {
+              "id": "direito-administrativo-38",
+              "codigo": "1.38",
+              "titulo": "Direito de acesso à informação: Lei nº 12.527/2011"
+            },
+            {
+              "id": "direito-administrativo-39",
+              "codigo": "1.39",
+              "titulo": "Lei Geral de Proteção de Dados Pessoais (LGPD): Lei nº 13.709/2018"
+            }
+          ]
+        }
+      ],
+      "total_topicos": 39
+    },
+    {
+      "id": "direito-constitucional",
+      "ordem": 2,
+      "nome": "Direito Constitucional",
+      "questoes_objetiva": 15,
+      "peso": 1,
+      "cai_na_discursiva": true,
+      "blocos": [
+        {
+          "id": "direito-constitucional--teoria-da-constituicao",
+          "ordem": 1,
+          "nome": "Teoria da Constituição",
+          "topicos": [
+            {
+              "id": "direito-constitucional-01",
+              "codigo": "2.1",
+              "titulo": "Direito Constitucional: natureza, conceito e objeto"
+            },
+            {
+              "id": "direito-constitucional-02",
+              "codigo": "2.2",
+              "titulo": "Constituição: conceito, teorias e elementos"
+            },
+            {
+              "id": "direito-constitucional-03",
+              "codigo": "2.3",
+              "titulo": "Interpretação do texto constitucional: teorias e métodos"
+            },
+            {
+              "id": "direito-constitucional-04",
+              "codigo": "2.4",
+              "titulo": "Normas constitucionais: natureza, eficácia e aplicabilidade"
+            },
+            {
+              "id": "direito-constitucional-05",
+              "codigo": "2.5",
+              "titulo": "Poder Constituinte: fundamentos; reforma e revisão constitucionais; limitações; emendas à Constituição"
+            },
+            {
+              "id": "direito-constitucional-06",
+              "codigo": "2.6",
+              "titulo": "Estado Democrático de Direito: conceito; fundamentos constitucionais; princípio da República"
+            }
+          ]
+        },
+        {
+          "id": "direito-constitucional--controle-de-constitucionalidade",
+          "ordem": 2,
+          "nome": "Controle de constitucionalidade",
+          "topicos": [
+            {
+              "id": "direito-constitucional-07",
+              "codigo": "2.7",
+              "titulo": "Controle de constitucionalidade: conceito e sistemas existentes"
+            },
+            {
+              "id": "direito-constitucional-08",
+              "codigo": "2.8",
+              "titulo": "Sistema brasileiro de controle: disciplina constitucional e infraconstitucional"
+            },
+            {
+              "id": "direito-constitucional-09",
+              "codigo": "2.9",
+              "titulo": "ADC, ADI e ADPF"
+            },
+            {
+              "id": "direito-constitucional-10",
+              "codigo": "2.10",
+              "titulo": "Súmula vinculante (Lei nº 11.417/2006)"
+            }
+          ]
+        },
+        {
+          "id": "direito-constitucional--direitos-e-garantias-fundamentais",
+          "ordem": 3,
+          "nome": "Direitos e garantias fundamentais",
+          "topicos": [
+            {
+              "id": "direito-constitucional-11",
+              "codigo": "2.11",
+              "titulo": "Direitos e deveres individuais e coletivos; declaração dos direitos e sua formação histórica"
+            },
+            {
+              "id": "direito-constitucional-12",
+              "codigo": "2.12",
+              "titulo": "Natureza e eficácia das normas sobre direitos fundamentais; conceito de direitos e de garantias; classificação"
+            },
+            {
+              "id": "direito-constitucional-13",
+              "codigo": "2.13",
+              "titulo": "Direitos sociais: conceito e classificação; direitos dos trabalhadores (individuais e coletivos)"
+            },
+            {
+              "id": "direito-constitucional-14",
+              "codigo": "2.14",
+              "titulo": "Direito ambiental"
+            },
+            {
+              "id": "direito-constitucional-15",
+              "codigo": "2.15",
+              "titulo": "Nacionalidade"
+            },
+            {
+              "id": "direito-constitucional-16",
+              "codigo": "2.16",
+              "titulo": "Cidadania e direitos políticos; partidos políticos"
+            },
+            {
+              "id": "direito-constitucional-17",
+              "codigo": "2.17",
+              "titulo": "Plebiscito e referendo: conceitos e distinções"
+            },
+            {
+              "id": "direito-constitucional-18",
+              "codigo": "2.18",
+              "titulo": "Direitos políticos negativos: perda, suspensão e reaquisição; inelegibilidades"
+            }
+          ]
+        },
+        {
+          "id": "direito-constitucional--acoes-constitucionais",
+          "ordem": 4,
+          "nome": "Ações constitucionais",
+          "topicos": [
+            {
+              "id": "direito-constitucional-19",
+              "codigo": "2.19",
+              "titulo": "Mandado de Segurança (Lei nº 12.016/2009)"
+            },
+            {
+              "id": "direito-constitucional-20",
+              "codigo": "2.20",
+              "titulo": "Mandado de Injunção (Lei nº 13.300/2016)"
+            },
+            {
+              "id": "direito-constitucional-21",
+              "codigo": "2.21",
+              "titulo": "Ação Popular (Lei nº 4.717/1965)"
+            },
+            {
+              "id": "direito-constitucional-22",
+              "codigo": "2.22",
+              "titulo": "Habeas Data (Lei nº 9.507/1997) e Habeas Corpus"
+            },
+            {
+              "id": "direito-constitucional-23",
+              "codigo": "2.23",
+              "titulo": "Acesso à informação (Lei nº 12.527/2011)"
+            },
+            {
+              "id": "direito-constitucional-24",
+              "codigo": "2.24",
+              "titulo": "Ação Civil Pública"
+            }
+          ]
+        },
+        {
+          "id": "direito-constitucional--organizacao-do-estado-e-dos-poderes",
+          "ordem": 5,
+          "nome": "Organização do Estado e dos Poderes",
+          "topicos": [
+            {
+              "id": "direito-constitucional-25",
+              "codigo": "2.25",
+              "titulo": "Organização político-administrativa"
+            },
+            {
+              "id": "direito-constitucional-26",
+              "codigo": "2.26",
+              "titulo": "Divisão de competências: União, Estados, Distrito Federal e Municípios"
+            },
+            {
+              "id": "direito-constitucional-27",
+              "codigo": "2.27",
+              "titulo": "Intervenção nos Estados e Municípios: autonomia, competência interventiva, pressupostos, procedimento, limites e controle"
+            },
+            {
+              "id": "direito-constitucional-28",
+              "codigo": "2.28",
+              "titulo": "Administração Pública: disposições gerais e servidores públicos"
+            },
+            {
+              "id": "direito-constitucional-29",
+              "codigo": "2.29",
+              "titulo": "Poder Legislativo: fundamento, competências e garantias de independência"
+            },
+            {
+              "id": "direito-constitucional-30",
+              "codigo": "2.30",
+              "titulo": "Poder Executivo: forma e sistema de governo; chefia de Estado e de Governo; Presidente da República; Ministros de Estado"
+            },
+            {
+              "id": "direito-constitucional-31",
+              "codigo": "2.31",
+              "titulo": "Poder Judiciário: disposições gerais; STF; STJ; TRFs e Juízes Federais; Tribunais e Juízes dos Estados e do DF"
+            },
+            {
+              "id": "direito-constitucional-32",
+              "codigo": "2.32",
+              "titulo": "Garantias da magistratura"
+            },
+            {
+              "id": "direito-constitucional-33",
+              "codigo": "2.33",
+              "titulo": "Funções essenciais à Justiça: Ministério Público"
+            }
+          ]
+        },
+        {
+          "id": "direito-constitucional--defesa-do-estado-ordem-social-e-legislacao-estadual",
+          "ordem": 6,
+          "nome": "Defesa do Estado, ordem social e legislação estadual",
+          "topicos": [
+            {
+              "id": "direito-constitucional-34",
+              "codigo": "2.34",
+              "titulo": "Defesa do Estado e das instituições democráticas"
+            },
+            {
+              "id": "direito-constitucional-35",
+              "codigo": "2.35",
+              "titulo": "Segurança pública: organização da segurança pública"
+            },
+            {
+              "id": "direito-constitucional-36",
+              "codigo": "2.36",
+              "titulo": "Ordem social: base e objetivos; seguridade social"
+            },
+            {
+              "id": "direito-constitucional-37",
+              "codigo": "2.37",
+              "titulo": "Educação, cultura e desporto; ciência, tecnologia e inovação; comunicação social"
+            },
+            {
+              "id": "direito-constitucional-38",
+              "codigo": "2.38",
+              "titulo": "Meio ambiente; família, criança, adolescente, jovem e idoso"
+            },
+            {
+              "id": "direito-constitucional-39",
+              "codigo": "2.39",
+              "titulo": "Constituição do Estado do Rio de Janeiro"
+            },
+            {
+              "id": "direito-constitucional-40",
+              "codigo": "2.40",
+              "titulo": "Convenção Internacional sobre os Direitos das Pessoas com Deficiência"
+            }
+          ]
+        }
+      ],
+      "total_topicos": 40
+    },
+    {
+      "id": "direito-penal",
+      "ordem": 3,
+      "nome": "Direito Penal",
+      "questoes_objetiva": 15,
+      "peso": 1,
+      "cai_na_discursiva": true,
+      "blocos": [
+        {
+          "id": "direito-penal--teoria-da-lei-penal",
+          "ordem": 1,
+          "nome": "Teoria da lei penal",
+          "topicos": [
+            {
+              "id": "direito-penal-01",
+              "codigo": "3.1",
+              "titulo": "Conceito, fontes e princípios do Direito Penal"
+            },
+            {
+              "id": "direito-penal-02",
+              "codigo": "3.2",
+              "titulo": "Aplicação da lei penal; teoria da norma penal"
+            },
+            {
+              "id": "direito-penal-03",
+              "codigo": "3.3",
+              "titulo": "Lei penal: fontes, características, interpretação, integração, vigência e aplicação"
+            },
+            {
+              "id": "direito-penal-04",
+              "codigo": "3.4",
+              "titulo": "Lei penal no tempo e no espaço; territorialidade e extraterritorialidade"
+            },
+            {
+              "id": "direito-penal-05",
+              "codigo": "3.5",
+              "titulo": "Imunidade"
+            },
+            {
+              "id": "direito-penal-06",
+              "codigo": "3.6",
+              "titulo": "Analogia e irretroatividade da lei penal"
+            },
+            {
+              "id": "direito-penal-07",
+              "codigo": "3.7",
+              "titulo": "Conflito aparente de normas"
+            }
+          ]
+        },
+        {
+          "id": "direito-penal--teoria-do-crime",
+          "ordem": 2,
+          "nome": "Teoria do crime",
+          "topicos": [
+            {
+              "id": "direito-penal-08",
+              "codigo": "3.8",
+              "titulo": "Classificação das infrações penais; conceito de crime"
+            },
+            {
+              "id": "direito-penal-09",
+              "codigo": "3.9",
+              "titulo": "Fato típico e seus elementos; bem jurídico; conduta; resultado"
+            },
+            {
+              "id": "direito-penal-10",
+              "codigo": "3.10",
+              "titulo": "Relação de causalidade e imputação objetiva"
+            },
+            {
+              "id": "direito-penal-11",
+              "codigo": "3.11",
+              "titulo": "Teoria do tipo; crime doloso, culposo e preterdoloso"
+            },
+            {
+              "id": "direito-penal-12",
+              "codigo": "3.12",
+              "titulo": "Iter criminis; consumação e tentativa"
+            },
+            {
+              "id": "direito-penal-13",
+              "codigo": "3.13",
+              "titulo": "Desistência voluntária, arrependimento eficaz e arrependimento posterior"
+            },
+            {
+              "id": "direito-penal-14",
+              "codigo": "3.14",
+              "titulo": "Crime impossível"
+            },
+            {
+              "id": "direito-penal-15",
+              "codigo": "3.15",
+              "titulo": "Ilicitude e suas causas excludentes"
+            },
+            {
+              "id": "direito-penal-16",
+              "codigo": "3.16",
+              "titulo": "Culpabilidade: elementos e causas excludentes"
+            },
+            {
+              "id": "direito-penal-17",
+              "codigo": "3.17",
+              "titulo": "Erro de tipo e erro de proibição; erro na execução e resultado diverso do pretendido"
+            },
+            {
+              "id": "direito-penal-18",
+              "codigo": "3.18",
+              "titulo": "Concurso de pessoas"
+            }
+          ]
+        },
+        {
+          "id": "direito-penal--penas-e-punibilidade",
+          "ordem": 3,
+          "nome": "Penas e punibilidade",
+          "topicos": [
+            {
+              "id": "direito-penal-19",
+              "codigo": "3.19",
+              "titulo": "Penas, espécies de pena e medida de segurança"
+            },
+            {
+              "id": "direito-penal-20",
+              "codigo": "3.20",
+              "titulo": "Aplicação da pena"
+            },
+            {
+              "id": "direito-penal-21",
+              "codigo": "3.21",
+              "titulo": "Concurso de crimes"
+            },
+            {
+              "id": "direito-penal-22",
+              "codigo": "3.22",
+              "titulo": "Efeitos da condenação e reabilitação"
+            },
+            {
+              "id": "direito-penal-23",
+              "codigo": "3.23",
+              "titulo": "Ação penal"
+            },
+            {
+              "id": "direito-penal-24",
+              "codigo": "3.24",
+              "titulo": "Causas extintivas da punibilidade"
+            },
+            {
+              "id": "direito-penal-25",
+              "codigo": "3.25",
+              "titulo": "Prescrição: termos iniciais, causas suspensivas ou impeditivas e interruptivas"
+            }
+          ]
+        },
+        {
+          "id": "direito-penal--crimes-em-especie-codigo-penal",
+          "ordem": 4,
+          "nome": "Crimes em espécie (Código Penal)",
+          "topicos": [
+            {
+              "id": "direito-penal-26",
+              "codigo": "3.26",
+              "titulo": "Crimes contra a pessoa"
+            },
+            {
+              "id": "direito-penal-27",
+              "codigo": "3.27",
+              "titulo": "Crimes contra o patrimônio"
+            },
+            {
+              "id": "direito-penal-28",
+              "codigo": "3.28",
+              "titulo": "Crimes contra a propriedade imaterial"
+            },
+            {
+              "id": "direito-penal-29",
+              "codigo": "3.29",
+              "titulo": "Crimes contra a dignidade sexual"
+            },
+            {
+              "id": "direito-penal-30",
+              "codigo": "3.30",
+              "titulo": "Crimes contra a incolumidade pública"
+            },
+            {
+              "id": "direito-penal-31",
+              "codigo": "3.31",
+              "titulo": "Crimes contra a família"
+            },
+            {
+              "id": "direito-penal-32",
+              "codigo": "3.32",
+              "titulo": "Crimes contra a paz pública"
+            },
+            {
+              "id": "direito-penal-33",
+              "codigo": "3.33",
+              "titulo": "Crimes contra a fé pública"
+            },
+            {
+              "id": "direito-penal-34",
+              "codigo": "3.34",
+              "titulo": "Crimes contra a Administração Pública"
+            },
+            {
+              "id": "direito-penal-35",
+              "codigo": "3.35",
+              "titulo": "Crimes contra a administração da Justiça"
+            },
+            {
+              "id": "direito-penal-36",
+              "codigo": "3.36",
+              "titulo": "Crimes contra o Estado Democrático de Direito"
+            }
+          ]
+        },
+        {
+          "id": "direito-penal--legislacao-penal-extravagante",
+          "ordem": 5,
+          "nome": "Legislação penal extravagante",
+          "topicos": [
+            {
+              "id": "direito-penal-37",
+              "codigo": "3.37",
+              "titulo": "Crimes de preconceito de raça ou de cor (Lei nº 7.716/1989)"
+            },
+            {
+              "id": "direito-penal-38",
+              "codigo": "3.38",
+              "titulo": "Crimes previstos no ECA (Lei nº 8.069/1990)"
+            },
+            {
+              "id": "direito-penal-39",
+              "codigo": "3.39",
+              "titulo": "Crimes hediondos (Lei nº 8.072/1990)"
+            },
+            {
+              "id": "direito-penal-40",
+              "codigo": "3.40",
+              "titulo": "Crimes contra as relações de consumo (Lei nº 8.078/1990)"
+            },
+            {
+              "id": "direito-penal-41",
+              "codigo": "3.41",
+              "titulo": "Convenção Americana sobre Direitos Humanos: Pacto de São José (Decreto nº 678/1992)"
+            },
+            {
+              "id": "direito-penal-42",
+              "codigo": "3.42",
+              "titulo": "Crimes de trânsito (Lei nº 9.503/1997)"
+            },
+            {
+              "id": "direito-penal-43",
+              "codigo": "3.43",
+              "titulo": "Crimes de tortura (Lei nº 9.455/1997)"
+            },
+            {
+              "id": "direito-penal-44",
+              "codigo": "3.44",
+              "titulo": "Crimes contra o meio ambiente (Lei nº 9.605/1998)"
+            },
+            {
+              "id": "direito-penal-45",
+              "codigo": "3.45",
+              "titulo": "Lavagem de dinheiro (Lei nº 9.613/1998)"
+            },
+            {
+              "id": "direito-penal-46",
+              "codigo": "3.46",
+              "titulo": "Crimes do Estatuto da Pessoa Idosa (Lei nº 10.741/2003)"
+            },
+            {
+              "id": "direito-penal-47",
+              "codigo": "3.47",
+              "titulo": "Estatuto do Desarmamento (Lei nº 10.826/2003)"
+            },
+            {
+              "id": "direito-penal-48",
+              "codigo": "3.48",
+              "titulo": "Lei Maria da Penha (Lei nº 11.340/2006)"
+            },
+            {
+              "id": "direito-penal-49",
+              "codigo": "3.49",
+              "titulo": "Lei Antidrogas (Lei nº 11.343/2006)"
+            },
+            {
+              "id": "direito-penal-50",
+              "codigo": "3.50",
+              "titulo": "Crime organizado (Lei nº 12.850/2013)"
+            },
+            {
+              "id": "direito-penal-51",
+              "codigo": "3.51",
+              "titulo": "Crimes do Estatuto da Pessoa com Deficiência (Lei nº 13.146/2015)"
+            },
+            {
+              "id": "direito-penal-52",
+              "codigo": "3.52",
+              "titulo": "Abuso de autoridade (Lei nº 13.869/2019)"
+            },
+            {
+              "id": "direito-penal-53",
+              "codigo": "3.53",
+              "titulo": "Disposições penais do Pacote Anticrime (Lei nº 13.964/2019)"
+            },
+            {
+              "id": "direito-penal-54",
+              "codigo": "3.54",
+              "titulo": "Lei Henry Borel (Lei nº 14.344/2022)"
+            }
+          ]
+        },
+        {
+          "id": "direito-penal--constituicao-e-jurisprudencia",
+          "ordem": 6,
+          "nome": "Constituição e jurisprudência",
+          "topicos": [
+            {
+              "id": "direito-penal-55",
+              "codigo": "3.55",
+              "titulo": "Disposições constitucionais aplicáveis ao Direito Penal"
+            },
+            {
+              "id": "direito-penal-56",
+              "codigo": "3.56",
+              "titulo": "Entendimentos dos Tribunais Superiores sobre institutos de Direito Penal"
+            }
+          ]
+        }
+      ],
+      "total_topicos": 56
+    },
+    {
+      "id": "direito-processual-penal",
+      "ordem": 4,
+      "nome": "Direito Processual Penal",
+      "questoes_objetiva": 15,
+      "peso": 1,
+      "cai_na_discursiva": true,
+      "blocos": [
+        {
+          "id": "direito-processual-penal--fundamentos-e-investigacao",
+          "ordem": 1,
+          "nome": "Fundamentos e investigação",
+          "topicos": [
+            {
+              "id": "direito-processual-penal-01",
+              "codigo": "4.1",
+              "titulo": "Princípios aplicáveis ao Direito Processual Penal"
+            },
+            {
+              "id": "direito-processual-penal-02",
+              "codigo": "4.2",
+              "titulo": "Sistemas processuais penais"
+            },
+            {
+              "id": "direito-processual-penal-03",
+              "codigo": "4.3",
+              "titulo": "Aplicação da lei processual penal no tempo, no espaço e em relação às pessoas"
+            },
+            {
+              "id": "direito-processual-penal-04",
+              "codigo": "4.4",
+              "titulo": "Disposições preliminares do CPP; aplicação e interpretação da lei processual"
+            },
+            {
+              "id": "direito-processual-penal-05",
+              "codigo": "4.5",
+              "titulo": "Inquérito policial"
+            },
+            {
+              "id": "direito-processual-penal-06",
+              "codigo": "4.6",
+              "titulo": "Arquivamento e desarquivamento do inquérito policial e de peças de informação"
+            },
+            {
+              "id": "direito-processual-penal-07",
+              "codigo": "4.7",
+              "titulo": "Acordo de não persecução penal"
+            }
+          ]
+        },
+        {
+          "id": "direito-processual-penal--acao-penal-competencia-e-incidentes",
+          "ordem": 2,
+          "nome": "Ação penal, competência e incidentes",
+          "topicos": [
+            {
+              "id": "direito-processual-penal-08",
+              "codigo": "4.8",
+              "titulo": "Ação penal: pública, privada e privada subsidiária da pública; características de cada espécie"
+            },
+            {
+              "id": "direito-processual-penal-09",
+              "codigo": "4.9",
+              "titulo": "Competência"
+            },
+            {
+              "id": "direito-processual-penal-10",
+              "codigo": "4.10",
+              "titulo": "Conexão e continência"
+            },
+            {
+              "id": "direito-processual-penal-11",
+              "codigo": "4.11",
+              "titulo": "Questões e processos incidentes; questões prejudiciais; exceções"
+            },
+            {
+              "id": "direito-processual-penal-12",
+              "codigo": "4.12",
+              "titulo": "Medidas assecuratórias; Decreto-Lei nº 3.240/1941"
+            },
+            {
+              "id": "direito-processual-penal-13",
+              "codigo": "4.13",
+              "titulo": "Incidente de falsidade e incidente de sanidade mental do acusado"
+            }
+          ]
+        },
+        {
+          "id": "direito-processual-penal--provas",
+          "ordem": 3,
+          "nome": "Provas",
+          "topicos": [
+            {
+              "id": "direito-processual-penal-14",
+              "codigo": "4.14",
+              "titulo": "Teoria geral e admissibilidade da prova"
+            },
+            {
+              "id": "direito-processual-penal-15",
+              "codigo": "4.15",
+              "titulo": "Meios de prova e meios de obtenção da prova"
+            },
+            {
+              "id": "direito-processual-penal-16",
+              "codigo": "4.16",
+              "titulo": "Provas em espécie; provas inominadas e atípicas"
+            }
+          ]
+        },
+        {
+          "id": "direito-processual-penal--sujeitos-prisao-e-medidas-cautelares",
+          "ordem": 4,
+          "nome": "Sujeitos, prisão e medidas cautelares",
+          "topicos": [
+            {
+              "id": "direito-processual-penal-17",
+              "codigo": "4.17",
+              "titulo": "Cautelares reais e pessoais"
+            },
+            {
+              "id": "direito-processual-penal-18",
+              "codigo": "4.18",
+              "titulo": "Sujeitos do processo: juiz, Ministério Público, acusado, defensor, assistentes e auxiliares da Justiça"
+            },
+            {
+              "id": "direito-processual-penal-19",
+              "codigo": "4.19",
+              "titulo": "Prisão em flagrante, prisão preventiva e prisão temporária"
+            },
+            {
+              "id": "direito-processual-penal-20",
+              "codigo": "4.20",
+              "titulo": "Liberdade provisória"
+            },
+            {
+              "id": "direito-processual-penal-21",
+              "codigo": "4.21",
+              "titulo": "Medidas cautelares diversas da prisão: fiança; prisão domiciliar; audiência de custódia"
+            }
+          ]
+        },
+        {
+          "id": "direito-processual-penal--atos-processuais-sentenca-e-procedimentos",
+          "ordem": 5,
+          "nome": "Atos processuais, sentença e procedimentos",
+          "topicos": [
+            {
+              "id": "direito-processual-penal-22",
+              "codigo": "4.22",
+              "titulo": "Fatos e atos processuais: citação, notificação e intimação"
+            },
+            {
+              "id": "direito-processual-penal-23",
+              "codigo": "4.23",
+              "titulo": "Sentença"
+            },
+            {
+              "id": "direito-processual-penal-24",
+              "codigo": "4.24",
+              "titulo": "Teoria geral do procedimento; procedimento comum ordinário, sumário e sumaríssimo"
+            },
+            {
+              "id": "direito-processual-penal-25",
+              "codigo": "4.25",
+              "titulo": "Juizados Especiais Criminais (Lei nº 9.099/1995)"
+            },
+            {
+              "id": "direito-processual-penal-26",
+              "codigo": "4.26",
+              "titulo": "Procedimento da Lei Maria da Penha (Lei nº 11.340/2006)"
+            },
+            {
+              "id": "direito-processual-penal-27",
+              "codigo": "4.27",
+              "titulo": "Procedimento da Lei Henry Borel (Lei nº 14.344/2022)"
+            },
+            {
+              "id": "direito-processual-penal-28",
+              "codigo": "4.28",
+              "titulo": "Crimes de responsabilidade dos funcionários públicos: processo e julgamento"
+            }
+          ]
+        },
+        {
+          "id": "direito-processual-penal--recursos-acoes-autonomas-e-execucao",
+          "ordem": 6,
+          "nome": "Recursos, ações autônomas e execução",
+          "topicos": [
+            {
+              "id": "direito-processual-penal-29",
+              "codigo": "4.29",
+              "titulo": "Teoria geral dos recursos: princípios básicos"
+            },
+            {
+              "id": "direito-processual-penal-30",
+              "codigo": "4.30",
+              "titulo": "Recursos em espécie"
+            },
+            {
+              "id": "direito-processual-penal-31",
+              "codigo": "4.31",
+              "titulo": "Habeas corpus"
+            },
+            {
+              "id": "direito-processual-penal-32",
+              "codigo": "4.32",
+              "titulo": "Mandado de segurança em matéria criminal"
+            },
+            {
+              "id": "direito-processual-penal-33",
+              "codigo": "4.33",
+              "titulo": "Revisão criminal"
+            },
+            {
+              "id": "direito-processual-penal-34",
+              "codigo": "4.34",
+              "titulo": "Nulidades"
+            },
+            {
+              "id": "direito-processual-penal-35",
+              "codigo": "4.35",
+              "titulo": "Execução penal"
+            }
+          ]
+        },
+        {
+          "id": "direito-processual-penal--legislacao-especial-e-jurisprudencia",
+          "ordem": 7,
+          "nome": "Legislação especial e jurisprudência",
+          "topicos": [
+            {
+              "id": "direito-processual-penal-36",
+              "codigo": "4.36",
+              "titulo": "Disposições processuais do ECA (Lei nº 8.069/1990)"
+            },
+            {
+              "id": "direito-processual-penal-37",
+              "codigo": "4.37",
+              "titulo": "Lei da Interceptação Telefônica (Lei nº 9.296/1996)"
+            },
+            {
+              "id": "direito-processual-penal-38",
+              "codigo": "4.38",
+              "titulo": "Lei do Crime Organizado (Lei nº 12.850/2013)"
+            },
+            {
+              "id": "direito-processual-penal-39",
+              "codigo": "4.39",
+              "titulo": "Pacote Anticrime (Lei nº 13.964/2019)"
+            },
+            {
+              "id": "direito-processual-penal-40",
+              "codigo": "4.40",
+              "titulo": "Disposições constitucionais aplicáveis ao Processo Penal"
+            },
+            {
+              "id": "direito-processual-penal-41",
+              "codigo": "4.41",
+              "titulo": "Entendimento dos Tribunais Superiores sobre institutos de Processo Penal"
+            }
+          ]
+        }
+      ],
+      "total_topicos": 41
+    },
+    {
+      "id": "direito-penal-militar",
+      "ordem": 5,
+      "nome": "Direito Penal Militar",
+      "questoes_objetiva": 10,
+      "peso": 1,
+      "cai_na_discursiva": false,
+      "blocos": [
+        {
+          "id": "direito-penal-militar--parte-geral",
+          "ordem": 1,
+          "nome": "Parte geral",
+          "topicos": [
+            {
+              "id": "direito-penal-militar-01",
+              "codigo": "5.1",
+              "titulo": "Aplicação e especificidades da lei penal militar"
+            },
+            {
+              "id": "direito-penal-militar-02",
+              "codigo": "5.2",
+              "titulo": "Crime"
+            },
+            {
+              "id": "direito-penal-militar-03",
+              "codigo": "5.3",
+              "titulo": "Imputabilidade penal"
+            },
+            {
+              "id": "direito-penal-militar-04",
+              "codigo": "5.4",
+              "titulo": "Concurso de agentes"
+            },
+            {
+              "id": "direito-penal-militar-05",
+              "codigo": "5.5",
+              "titulo": "Penas e aplicação da pena"
+            },
+            {
+              "id": "direito-penal-militar-06",
+              "codigo": "5.6",
+              "titulo": "Suspensão condicional da pena"
+            },
+            {
+              "id": "direito-penal-militar-07",
+              "codigo": "5.7",
+              "titulo": "Livramento condicional"
+            },
+            {
+              "id": "direito-penal-militar-08",
+              "codigo": "5.8",
+              "titulo": "Penas acessórias"
+            },
+            {
+              "id": "direito-penal-militar-09",
+              "codigo": "5.9",
+              "titulo": "Efeitos da condenação"
+            },
+            {
+              "id": "direito-penal-militar-10",
+              "codigo": "5.10",
+              "titulo": "Medidas de segurança"
+            },
+            {
+              "id": "direito-penal-militar-11",
+              "codigo": "5.11",
+              "titulo": "Ação penal"
+            },
+            {
+              "id": "direito-penal-militar-12",
+              "codigo": "5.12",
+              "titulo": "Extinção da punibilidade"
+            }
+          ]
+        },
+        {
+          "id": "direito-penal-militar--parte-especial",
+          "ordem": 2,
+          "nome": "Parte especial",
+          "topicos": [
+            {
+              "id": "direito-penal-militar-13",
+              "codigo": "5.13",
+              "titulo": "Crimes militares em tempo de paz"
+            },
+            {
+              "id": "direito-penal-militar-14",
+              "codigo": "5.14",
+              "titulo": "Crimes propriamente militares"
+            },
+            {
+              "id": "direito-penal-militar-15",
+              "codigo": "5.15",
+              "titulo": "Crimes impropriamente militares"
+            },
+            {
+              "id": "direito-penal-militar-16",
+              "codigo": "5.16",
+              "titulo": "Crimes contra a pessoa"
+            },
+            {
+              "id": "direito-penal-militar-17",
+              "codigo": "5.17",
+              "titulo": "Crimes contra o patrimônio"
+            },
+            {
+              "id": "direito-penal-militar-18",
+              "codigo": "5.18",
+              "titulo": "Crimes contra a administração militar"
+            },
+            {
+              "id": "direito-penal-militar-19",
+              "codigo": "5.19",
+              "titulo": "Crimes em tempo de guerra"
+            }
+          ]
+        }
+      ],
+      "total_topicos": 19
+    },
+    {
+      "id": "direitos-humanos",
+      "ordem": 6,
+      "nome": "Direitos Humanos",
+      "questoes_objetiva": 10,
+      "peso": 1,
+      "cai_na_discursiva": false,
+      "blocos": [
+        {
+          "id": "direitos-humanos--fundamentos-e-sistemas-de-protecao",
+          "ordem": 1,
+          "nome": "Fundamentos e sistemas de proteção",
+          "topicos": [
+            {
+              "id": "direitos-humanos-01",
+              "codigo": "6.1",
+              "titulo": "Legislação de proteção de direitos humanos"
+            },
+            {
+              "id": "direitos-humanos-02",
+              "codigo": "6.2",
+              "titulo": "Convenções internacionais sobre direitos humanos"
+            },
+            {
+              "id": "direitos-humanos-03",
+              "codigo": "6.3",
+              "titulo": "Fundamentos de Direito Constitucional positivo referentes aos Direitos Humanos"
+            }
+          ]
+        },
+        {
+          "id": "direitos-humanos--desigualdade-e-grupos-vulneraveis",
+          "ordem": 2,
+          "nome": "Desigualdade e grupos vulneráveis",
+          "topicos": [
+            {
+              "id": "direitos-humanos-04",
+              "codigo": "6.4",
+              "titulo": "Direitos humanos e desigualdade: dimensões sociais, espaciais e políticas da concentração de renda"
+            },
+            {
+              "id": "direitos-humanos-05",
+              "codigo": "6.5",
+              "titulo": "População em situação de rua"
+            },
+            {
+              "id": "direitos-humanos-06",
+              "codigo": "6.6",
+              "titulo": "Interseccionalidade: raça, gênero, idade, pessoas com deficiência"
+            },
+            {
+              "id": "direitos-humanos-07",
+              "codigo": "6.7",
+              "titulo": "Direitos da população LGBTQIA+"
+            }
+          ]
+        },
+        {
+          "id": "direitos-humanos--igualdade-racial",
+          "ordem": 3,
+          "nome": "Igualdade racial",
+          "topicos": [
+            {
+              "id": "direitos-humanos-08",
+              "codigo": "6.8",
+              "titulo": "Desigualdade racial; racismo estrutural e histórico"
+            },
+            {
+              "id": "direitos-humanos-09",
+              "codigo": "6.9",
+              "titulo": "Escravidão, pobreza e desigualdade racial; racismo e violência"
+            },
+            {
+              "id": "direitos-humanos-10",
+              "codigo": "6.10",
+              "titulo": "História do movimento negro e do antirracismo no Brasil"
+            },
+            {
+              "id": "direitos-humanos-11",
+              "codigo": "6.11",
+              "titulo": "Políticas de promoção da igualdade racial, de combate ao racismo e políticas afirmativas"
+            },
+            {
+              "id": "direitos-humanos-12",
+              "codigo": "6.12",
+              "titulo": "Dados da desigualdade racial: renda, saúde, educação, violência"
+            }
+          ]
+        },
+        {
+          "id": "direitos-humanos--seguranca-publica-e-violencia",
+          "ordem": 4,
+          "nome": "Segurança pública e violência",
+          "topicos": [
+            {
+              "id": "direitos-humanos-13",
+              "codigo": "6.13",
+              "titulo": "Letalidade policial e ADPF 635"
+            },
+            {
+              "id": "direitos-humanos-14",
+              "codigo": "6.14",
+              "titulo": "Sentença da Corte Interamericana de Direitos Humanos no Caso Nova Brasília"
+            },
+            {
+              "id": "direitos-humanos-15",
+              "codigo": "6.15",
+              "titulo": "Violência contra a mulher: física, sexual, psicológica, patrimonial e moral"
+            }
+          ]
+        },
+        {
+          "id": "direitos-humanos--povos-indigenas-e-quilombolas",
+          "ordem": 5,
+          "nome": "Povos indígenas e quilombolas",
+          "topicos": [
+            {
+              "id": "direitos-humanos-16",
+              "codigo": "6.16",
+              "titulo": "Direitos dos indígenas e quilombolas; população e legislação indígena"
+            },
+            {
+              "id": "direitos-humanos-17",
+              "codigo": "6.17",
+              "titulo": "Diversidade, valores culturais, tradições, usos e costumes dos povos indígenas"
+            },
+            {
+              "id": "direitos-humanos-18",
+              "codigo": "6.18",
+              "titulo": "Terras indígenas e tensões fundiárias; regime jurídico das terras tradicionalmente ocupadas"
+            },
+            {
+              "id": "direitos-humanos-19",
+              "codigo": "6.19",
+              "titulo": "Processo de demarcação das terras indígenas"
+            }
+          ]
+        },
+        {
+          "id": "direitos-humanos--pessoa-idosa-e-pessoa-com-deficiencia",
+          "ordem": 6,
+          "nome": "Pessoa idosa e pessoa com deficiência",
+          "topicos": [
+            {
+              "id": "direitos-humanos-20",
+              "codigo": "6.20",
+              "titulo": "Direitos da pessoa idosa; inclusão social; Política Nacional do Idoso; Estatuto da Pessoa Idosa"
+            },
+            {
+              "id": "direitos-humanos-21",
+              "codigo": "6.21",
+              "titulo": "Direitos da pessoa com deficiência; inclusão social; evolução do movimento no Brasil; desafios"
+            },
+            {
+              "id": "direitos-humanos-22",
+              "codigo": "6.22",
+              "titulo": "Legislação da pessoa com deficiência; Lei Brasileira de Inclusão (Lei nº 13.146/2015)"
+            },
+            {
+              "id": "direitos-humanos-23",
+              "codigo": "6.23",
+              "titulo": "Convenção sobre os Direitos da Pessoa com Deficiência e seu Protocolo Facultativo"
+            }
+          ]
+        }
+      ],
+      "total_topicos": 23
+    }
+  ],
+  "total_topicos": 218
+}
