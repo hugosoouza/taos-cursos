@@ -501,5 +501,14 @@ window.TATICO_PDF = {
     5
    ]
   }
+ ],
+ "const-7": [
+  {
+   "n": "Aula em PDF · Poder Legislativo",
+   "f": "pmo-const-7-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
