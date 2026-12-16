@@ -1,0 +1,276 @@
+---
+id: pmo-const-7-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Constitucional
+materia_curta: Direito Constitucional
+assunto: Organização dos Poderes
+etapa: 2
+total: 5
+titulo: Poder Executivo
+tempo: 90
+objetivos: Conhecer as regras de eleição, posse, substituição e sucessão do Presidente ; Identificar as atribuições do Presidente e as que podem ser delegadas ; Dominar os crimes de responsabilidade e o processo contra o Presidente ; Distinguir as prerrogativas do Presidente das do Governador e conhecer os Conselhos da República e de Defesa Nacional
+---
+# Introdução
+
+O Governador do Rio de Janeiro é o chefe da Polícia Militar do Estado: a Constituição subordina a ele as polícias militares e civis. No plano federal, o Presidente da República é o comandante supremo das Forças Armadas e é ele quem decreta o estado de defesa, o estado de sítio e a intervenção federal. Conhecer o Poder Executivo é conhecer a cadeia de comando a que o oficial da PM está sujeito.
+
+Nesta aula você vai estudar o Poder Executivo federal: eleição, posse, substituição e sucessão do Presidente, suas atribuições, os crimes de responsabilidade e as prerrogativas no processo, além dos Conselhos da República e de Defesa Nacional. Ao longo do texto, você verá também o que muda para os Governadores.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Presidencialismo: o Presidente é **chefe de Estado e de Governo**.
+- Linha de substituição: **Vice**, **Presidente da Câmara**, **Presidente do Senado**, **Presidente do STF**. Só o Vice **sucede**; os demais apenas **substituem**.
+- Vacância dos dois cargos: eleição **direta em 90 dias**; nos **dois últimos anos** do mandato, eleição **indireta** pelo Congresso em **30 dias**.
+- Delegáveis (a Ministros, PGR ou AGU): **decretos autônomos**, **indulto e comutação de penas** e **provimento** de cargos federais.
+- Presidente: só é preso após **sentença condenatória** em crime comum e não responde, durante o mandato, por atos **estranhos** às funções. Essas prerrogativas **não** se estendem aos Governadores.
+:::
+
+# Eleição, posse e mandato
+
+| Ponto | Regra |
+|---|---|
+| Eleição | simultânea do Presidente e do Vice; **primeiro domingo de outubro** (1º turno) e **último domingo de outubro** (2º turno), no ano anterior ao fim do mandato |
+| Maioria | é eleito quem obtiver a **maioria absoluta** de votos, **não computados os brancos e nulos**; se ninguém a alcançar, há segundo turno entre os **dois mais votados** |
+| Desistência ou morte antes do 2º turno | convoca-se, entre os remanescentes, o de **maior votação** |
+| Mandato | **4 anos**, com **início em 5 de janeiro** do ano seguinte ao da eleição (redação da EC nº 111/2021) |
+| Posse | em sessão do **Congresso Nacional**, com compromisso de manter, defender e cumprir a Constituição |
+| Não comparecimento | se, decorridos **10 dias** da data fixada para a posse, o Presidente ou o Vice não tiver assumido, salvo força maior, o cargo será declarado **vago** |
+| Ausência do país | por mais de **15 dias**, depende de **licença do Congresso**, sob pena de perda do cargo |
+
+# Substituição e sucessão
+
+**Substituição** é temporária (impedimento, como férias ou doença). **Sucessão** é definitiva (vacância, como morte, renúncia ou cassação). O **Vice-Presidente** substitui o Presidente nos impedimentos e lhe **sucede** na vaga (art. 79).
+
+Em caso de impedimento ou vacância de **ambos**, são chamados **sucessivamente** ao exercício da Presidência (art. 80):
+
+1. o **Presidente da Câmara dos Deputados**;
+2. o **Presidente do Senado Federal**;
+3. o **Presidente do Supremo Tribunal Federal**.
+
+Eles apenas **exercem** a Presidência temporariamente; nunca sucedem.
+
+:::doc Constituição Federal, art. 81
+Art. 81. Vagando os cargos de Presidente e Vice-Presidente da República, far-se-á eleição noventa dias depois de aberta a última vaga.
+§ 1º Ocorrendo a vacância nos últimos dois anos do período presidencial, a eleição para ambos os cargos será feita trinta dias depois da última vaga, pelo Congresso Nacional, na forma da lei.
+§ 2º Em qualquer dos casos, os eleitos deverão completar o período de seus antecessores.
+:::
+
+:::pegadinha Eleição indireta e mandato-tampão
+A única hipótese de eleição **indireta** para Presidente na Constituição de 1988 é a do art. 81, § 1º: dupla vacância nos **dois últimos anos**. E os eleitos, direta ou indiretamente, só completam o período dos antecessores (**mandato-tampão**). Para Governadores e Prefeitos, o STF admite que a Constituição Estadual e a Lei Orgânica disciplinem a dupla vacância de forma diferente, desde que observados os princípios constitucionais.
+:::
+
+:::cp me
+Vagando os cargos de Presidente e Vice-Presidente no terceiro ano do mandato,
+a) convoca-se plebiscito.
+b) assume definitivamente o Presidente da Câmara dos Deputados.
+c) far-se-á eleição pelo Congresso Nacional trinta dias depois da última vaga, e os eleitos completarão o período dos antecessores.
+d) far-se-á eleição direta noventa dias depois da última vaga, para novo mandato de quatro anos.
+e) assume o Presidente do STF até o fim do mandato.
+= C | A vacância ocorreu nos dois últimos anos do período (art. 81, § 1º).
+:::
+
+# Atribuições do Presidente (art. 84)
+
+Entre as atribuições privativas do Presidente, as mais relevantes para a sua prova:
+
+- nomear e exonerar os **Ministros de Estado**;
+- iniciar o processo legislativo, **sancionar, promulgar e fazer publicar** as leis, expedir **decretos e regulamentos** para sua fiel execução e **vetar** projetos;
+- dispor, mediante **decreto**, sobre a **organização e o funcionamento da administração federal**, quando não implicar aumento de despesa nem criação ou extinção de órgãos, e sobre a **extinção de funções ou cargos públicos, quando vagos** (VI, o chamado **decreto autônomo**);
+- celebrar tratados, sujeitos a referendo do Congresso;
+- decretar o **estado de defesa** e o **estado de sítio** (IX) e a **intervenção federal** (X);
+- **conceder indulto e comutar penas** (XII);
+- exercer o **comando supremo das Forças Armadas**, nomear os Comandantes da Marinha, do Exército e da Aeronáutica, promover seus oficiais-generais e nomeá-los para os cargos que lhes são privativos (XIII);
+- declarar **guerra** e celebrar a **paz**, autorizado ou referendado pelo Congresso;
+- **prover e extinguir os cargos públicos federais**, na forma da lei (XXV).
+
+:::doc Constituição Federal, art. 84, parágrafo único
+Parágrafo único. O Presidente da República poderá delegar as atribuições mencionadas nos incisos VI, XII e XXV, primeira parte, aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União, que observarão os limites traçados nas respectivas delegações.
+:::
+
+:::macete Delegáveis
+**Decreto autônomo** (VI), **indulto** e comutação (XII) e **prover** cargos (XXV, primeira parte). Delegáveis a **Ministros, PGR e AGU**. **Extinguir** cargos ocupados não é delegável (só a parte de "prover").
+:::
+
+:::cp me
+O Presidente da República pode delegar aos Ministros de Estado, ao PGR ou ao AGU a atribuição de
+a) conceder indulto e comutar penas.
+b) vetar projetos de lei.
+c) nomear os Ministros do STF.
+d) decretar a intervenção federal.
+e) decretar o estado de sítio.
+= A | É o art. 84, XII, mencionado no parágrafo único.
+:::
+
+# Responsabilidade do Presidente
+
+## Crimes de responsabilidade (art. 85)
+
+São crimes de responsabilidade os atos do Presidente que atentem contra a Constituição e, especialmente, contra: a **existência da União**; o livre exercício dos **Poderes** e do Ministério Público; o exercício dos **direitos políticos, individuais e sociais**; a **segurança interna** do país; a **probidade na administração**; a **lei orçamentária**; e o **cumprimento das leis e das decisões judiciais**. Esses crimes são definidos em **lei especial** (Lei nº 1.079/1950), de competência da União (SV 46).
+
+## Processo (art. 86)
+
+| | Crimes comuns | Crimes de responsabilidade |
+|---|---|---|
+| Admissão da acusação | **Câmara**, por **2/3** | **Câmara**, por **2/3** |
+| Julgamento | **STF** | **Senado Federal**, presidido pelo Presidente do STF |
+| Suspensão das funções | **recebida a denúncia** ou queixa-crime pelo STF | **instaurado o processo** pelo Senado |
+| Prazo | se o julgamento não terminar em **180 dias**, cessa o afastamento, sem prejuízo do prosseguimento do processo | igual |
+
+## Prerrogativas do Presidente
+
+:::doc Constituição Federal, art. 86, §§ 3º e 4º
+§ 3º Enquanto não sobrevier sentença condenatória, nas infrações comuns, o Presidente da República não estará sujeito a prisão.
+§ 4º O Presidente da República, na vigência de seu mandato, não pode ser responsabilizado por atos estranhos ao exercício de suas funções.
+:::
+
+O § 4º cria uma **imunidade temporária**: durante o mandato, o Presidente não responde **criminalmente** por atos estranhos às funções (anteriores ao mandato ou sem relação com ele). Terminado o mandato, pode ser processado. A imunidade **não** alcança as esferas civil, administrativa, fiscal e tributária.
+
+:::atencao
+Essas duas prerrogativas são **exclusivas do Presidente** e **não podem ser estendidas aos Governadores** pelas Constituições estaduais. O STF também declarou inconstitucionais normas estaduais que exigiam **autorização da Assembleia Legislativa** para processar o Governador por **crime comum** (ADI 5.540). O Governador é julgado pelo **STJ** nos crimes comuns (art. 105, I, a), e o STJ decide sobre o eventual afastamento.
+:::
+
+:::cp me
+Segundo a Constituição, nas infrações penais comuns, o Presidente da República
+a) é julgado pelo Senado.
+b) é julgado pelo STJ.
+c) pode ser preso preventivamente por ordem do STF.
+d) não estará sujeito a prisão enquanto não sobrevier sentença condenatória.
+e) pode ser preso em flagrante de qualquer crime.
+= D | É o art. 86, § 3º; o julgamento cabe ao STF.
+:::
+
+# Ministros de Estado
+
+Os Ministros são escolhidos entre brasileiros **maiores de 21 anos** e no exercício dos direitos políticos (art. 87). Compete a eles **referendar** os atos e decretos do Presidente relativos à sua área, expedir instruções para a execução das leis e apresentar relatório anual. Nos crimes comuns e de responsabilidade, são julgados pelo **STF**, salvo nos crimes de responsabilidade **conexos** com os do Presidente, julgados pelo **Senado**. O cargo de **Ministro da Defesa** é privativo de brasileiro **nato**.
+
+# Conselho da República e Conselho de Defesa Nacional
+
+| | Conselho da República (arts. 89 e 90) | Conselho de Defesa Nacional (art. 91) |
+|---|---|---|
+| Natureza | órgão **superior de consulta** do Presidente | órgão de **consulta** do Presidente nos assuntos de **soberania nacional e defesa do Estado Democrático** |
+| Composição | Vice, Presidentes da Câmara e do Senado, **líderes da maioria e da minoria** nas Casas, Ministro da Justiça e **seis cidadãos brasileiros natos**, com mais de 35 anos (2 nomeados pelo Presidente, 2 eleitos pelo Senado e 2 pela Câmara, com mandato de 3 anos, vedada a recondução) | Vice, Presidentes da Câmara e do Senado, **Ministros da Justiça, da Defesa, das Relações Exteriores e do Planejamento** e **Comandantes da Marinha, do Exército e da Aeronáutica** |
+| Pronuncia-se sobre | **intervenção federal, estado de defesa e estado de sítio**; questões relevantes para a estabilidade das instituições | **declaração de guerra e celebração da paz**; **estado de defesa, estado de sítio e intervenção federal**; uso de áreas indispensáveis à segurança do território, especialmente na **faixa de fronteira** |
+
+Os pareceres dos dois Conselhos são **opinativos**: não vinculam o Presidente.
+
+# Resumo em pontos-chave
+
+- Presidente: chefe de Estado e de Governo; eleição por maioria absoluta dos votos válidos, com 2º turno; mandato de 4 anos a partir de 5 de janeiro; posse no Congresso; 10 dias para assumir; ausência acima de 15 dias depende de licença.
+- Vice substitui e sucede. Depois: Presidentes da Câmara, do Senado e do STF (só substituem).
+- Dupla vacância: eleição direta em 90 dias; nos dois últimos anos, indireta pelo Congresso em 30 dias; mandato-tampão.
+- Delegáveis a Ministros, PGR e AGU: decreto autônomo (VI), indulto e comutação (XII), provimento de cargos (XXV, 1ª parte).
+- Crimes de responsabilidade: art. 85, Lei nº 1.079/1950, SV 46.
+- Câmara admite por 2/3. Comum: STF (suspensão com o recebimento da denúncia). Responsabilidade: Senado (suspensão com a instauração). 180 dias.
+- Presidente: sem prisão antes de sentença condenatória; sem responsabilização penal, no mandato, por atos estranhos às funções. Não extensível a Governadores; sem licença da Assembleia para processar Governador (STJ).
+- Conselhos da República e de Defesa Nacional: consultivos; opinam sobre intervenção, defesa e sítio.
+
+# Bateria de questões
+
+:::cp me
+No sistema presidencialista brasileiro, o Presidente da República
+a) é apenas chefe de Estado.
+b) é chefe de Estado e chefe de Governo.
+c) é apenas chefe de Governo.
+d) divide a chefia de Governo com o Primeiro-Ministro.
+e) pode ser destituído por moção de desconfiança.
+= B | É característica do presidencialismo.
+:::
+
+:::cp me
+Na hipótese de impedimento do Presidente e do Vice-Presidente, será chamado em primeiro lugar ao exercício da Presidência
+a) o Presidente do STF.
+b) o Ministro da Justiça.
+c) o Procurador-Geral da República.
+d) o Presidente do Senado Federal.
+e) o Presidente da Câmara dos Deputados.
+= E | Em seguida vêm o Presidente do Senado e o do STF.
+:::
+
+:::cp me
+O Presidente da República, sem licença do Congresso Nacional, não poderá ausentar-se do País por período superior a
+a) dez dias.
+b) quinze dias.
+c) trinta dias.
+d) sessenta dias.
+e) cinco dias.
+= B | É o art. 83, sob pena de perda do cargo.
+:::
+
+:::cp me
+O Presidente da República pode, mediante decreto, dispor sobre
+a) criação de cargos públicos.
+b) aumento de remuneração de servidores.
+c) matéria penal.
+d) criação de órgãos públicos.
+e) organização e funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos.
+= E | É o decreto autônomo do art. 84, VI, a.
+:::
+
+:::cp me
+Considere as afirmações sobre o processo contra o Presidente da República.
+I. A admissão da acusação depende de dois terços da Câmara dos Deputados.
+II. Nos crimes de responsabilidade, o julgamento cabe ao STF.
+III. Se o julgamento não for concluído em 180 dias, cessa o afastamento do Presidente.
+Está correto o que se afirma em
+a) I e III, apenas.
+b) II e III, apenas.
+c) I, II e III.
+d) I, apenas.
+e) II, apenas.
+= A | Nos crimes de responsabilidade, o julgamento cabe ao Senado.
+:::
+
+:::cp me
+São crimes de responsabilidade do Presidente os atos que atentem contra a Constituição e, especialmente, contra
+a) os interesses dos partidos de oposição.
+b) a política de preços.
+c) a política monetária.
+d) o cumprimento das leis e das decisões judiciais.
+e) a ordem tributária municipal.
+= D | É o art. 85, VII.
+:::
+
+:::cp me
+As prerrogativas do Presidente de não ser preso antes de sentença condenatória nas infrações comuns e de não ser responsabilizado, durante o mandato, por atos estranhos às funções
+a) foram revogadas pela EC nº 35/2001.
+b) podem ser estendidas aos Governadores pelas Constituições estaduais.
+c) são exclusivas do Presidente da República, segundo o STF.
+d) aplicam-se também aos Prefeitos.
+e) aplicam-se aos Ministros de Estado.
+= C | O STF não admite a extensão aos chefes do Executivo estadual.
+:::
+
+:::cp me
+O Governador do Estado, nos crimes comuns, é processado e julgado
+a) pelo STF.
+b) pela Assembleia Legislativa.
+c) pelo juiz de primeiro grau.
+d) pelo Tribunal de Justiça, mediante autorização da Assembleia Legislativa.
+e) pelo Superior Tribunal de Justiça, sem necessidade de autorização da Assembleia Legislativa.
+= E | É o art. 105, I, a; o STF afastou a exigência de licença prévia (ADI 5.540).
+:::
+
+:::cp me
+Integram o Conselho da República, entre outros,
+a) os Governadores dos Estados.
+b) o Procurador-Geral da República.
+c) os Comandantes da Marinha, do Exército e da Aeronáutica.
+d) os líderes da maioria e da minoria na Câmara e no Senado e seis cidadãos brasileiros natos.
+e) os Ministros do STF.
+= D | Os Comandantes das Forças integram o Conselho de Defesa Nacional.
+:::
+
+:::cp me
+Compete ao Conselho de Defesa Nacional
+a) julgar crimes militares.
+b) opinar nas hipóteses de declaração de guerra e de celebração da paz e sobre a decretação do estado de defesa, do estado de sítio e da intervenção federal.
+c) nomear os comandantes das Forças Armadas.
+d) autorizar o estado de sítio.
+e) aprovar o orçamento da defesa.
+= B | É o art. 91, § 1º, I e II.
+:::
