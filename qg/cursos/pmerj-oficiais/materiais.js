@@ -839,6 +839,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Crimes contra o Estado Democrático de Direito",
+   "f": "pmo-pen-8-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
