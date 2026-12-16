@@ -629,6 +629,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Parte geral do Código Penal Militar",
+   "f": "pmo-dpm-1-ex.pdf",
+   "a": [
+    3
+   ]
   }
  ],
  "pen-1": [
