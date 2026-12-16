@@ -832,6 +832,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Crimes contra a incolumidade, a paz e a fé pública",
+   "f": "pmo-pen-8-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
