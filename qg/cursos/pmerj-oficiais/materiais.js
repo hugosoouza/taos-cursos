@@ -673,6 +673,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Lavagem de dinheiro",
+   "f": "pmo-pen-10-e4.pdf",
+   "a": [
+    4
+   ]
   }
  ],
  "pen-2": [
