@@ -375,6 +375,13 @@ window.TATICO_PDF = {
    "a": [
     4
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Controle de constitucionalidade",
+   "f": "pmo-const-3-ex.pdf",
+   "a": [
+    5
+   ]
   }
  ]
 };
