@@ -60,5 +60,14 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "adm-3": [
+  {
+   "n": "Aula em PDF · Poderes administrativos",
+   "f": "pmo-adm-3-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };

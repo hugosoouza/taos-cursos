@@ -1,0 +1,361 @@
+---
+id: pmo-adm-3-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Poderes, atos e processo administrativo
+etapa: 1
+total: 4
+titulo: Poderes administrativos
+tempo: 90
+objetivos: Diferenciar poder vinculado e discricionário e os limites do mérito administrativo ; Distinguir poder hierárquico de poder disciplinar ; Reconhecer os limites do poder regulamentar e o controle pelo Congresso ; Dominar o poder de polícia: conceito do CTN, atributos, ciclo, delegação e diferença para a polícia judiciária
+---
+# Introdução
+
+Esta é, talvez, a aula de Direito Administrativo mais ligada ao seu futuro dia a dia. O policial militar exerce poder de polícia o tempo todo, e o oficial, além disso, exerce poder hierárquico e disciplinar sobre a tropa. A banca sabe disso e costuma usar situações da área de segurança para cobrar o assunto.
+
+Os poderes administrativos são as prerrogativas que a lei dá à Administração para cumprir suas finalidades. Lembre o que você viu na primeira etapa do plano: são poderes-deveres, instrumentais, que só existem para atender ao interesse público e só podem ser usados dentro da lei. A doutrina tradicional apresenta seis: vinculado, discricionário, hierárquico, disciplinar, regulamentar e de polícia. Há autores que tratam vinculação e discricionariedade não como poderes, mas como formas de exercer os demais. A banca aceita as duas abordagens; o importante é entender o conteúdo.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Hierárquico x disciplinar:** dar ordens e rever atos (hierárquico) contra apurar e punir faltas de quem tem vínculo especial (disciplinar).
+- **Poder de polícia x poder disciplinar:** a multa ao comerciante é polícia; a punição ao servidor é disciplinar.
+- **Atributos do poder de polícia:** discricionariedade, autoexecutoriedade e coercibilidade (e quando não há autoexecutoriedade).
+- **Delegação do poder de polícia:** a tese do STF sobre estatais e a das guardas municipais.
+:::
+
+# Poder vinculado e poder discricionário
+
+Compare duas situações. Na primeira, um candidato aprovado em todas as etapas de um concurso pede a sua nomeação dentro do número de vagas e do prazo de validade. Na segunda, o comandante de uma unidade precisa decidir em que bairros concentrar o policiamento no fim de semana. Na primeira, a lei já decidiu quase tudo; na segunda, deixou uma margem para o administrador escolher.
+
+No **poder vinculado**, a lei estabelece todos os elementos do ato, sem deixar margem de escolha. Presentes os requisitos legais, o agente é obrigado a praticar o ato daquela forma. A concessão de aposentadoria compulsória por idade e a licença para construir quando o projeto cumpre todas as normas são exemplos clássicos.
+
+No **poder discricionário**, a lei deixa ao administrador uma margem de liberdade para escolher, entre opções igualmente válidas, a que melhor atende ao interesse público, segundo critérios de **conveniência e oportunidade**. Esse juízo de conveniência e oportunidade é o chamado **mérito administrativo**.
+
+Três observações evitam erros de prova:
+
+1. **Discricionariedade não é arbitrariedade.** A liberdade existe dentro dos limites da lei. Agir fora deles é arbitrariedade, e o ato é ilegal.
+2. **Mesmo no ato discricionário, alguns elementos são vinculados.** A doutrina majoritária ensina que competência, finalidade e forma são sempre vinculados; a margem de escolha fica, em regra, no motivo e no objeto. Você verá isso em detalhe na próxima etapa.
+3. **O Judiciário controla a legalidade, não o mérito.** O juiz não pode substituir a escolha do administrador pela sua. Mas pode anular o ato discricionário quando houver ilegalidade, inclusive por violação à razoabilidade e à proporcionalidade, por desvio de finalidade ou por motivo inexistente (teoria dos motivos determinantes).
+
+:::cp me
+A respeito do poder discricionário, assinale a alternativa correta.
+a) Confere ao administrador margem de escolha, dentro da lei, segundo critérios de conveniência e oportunidade, cujo mérito não pode ser substituído pelo juízo do Poder Judiciário.
+b) Impede qualquer controle judicial sobre o ato praticado.
+c) Torna discricionários todos os elementos do ato, inclusive a competência e a finalidade.
+d) É sinônimo de arbitrariedade administrativa.
+e) Permite ao administrador agir fora dos limites da lei, quando houver interesse público relevante.
+= A | A discricionariedade é liberdade de escolha nos limites da lei, baseada em conveniência e oportunidade (mérito). O Judiciário não substitui esse juízo, mas controla a legalidade, inclusive a razoabilidade e a finalidade. Competência e finalidade são sempre vinculadas.
+:::
+
+# Poder hierárquico
+
+Toda organização militar se apoia em hierarquia, e a Constituição diz expressamente que as polícias militares são "instituições organizadas com base na hierarquia e disciplina" (art. 42). Mas o poder hierárquico não é exclusivo das corporações militares: ele existe em toda a Administração, sempre que houver órgãos e agentes escalonados.
+
+O **poder hierárquico** é o que a Administração tem para **distribuir e escalonar funções** entre seus órgãos e agentes, estabelecendo relações de subordinação. Dele decorrem várias faculdades do superior:
+
+- **dar ordens** aos subordinados, que devem cumpri-las, salvo se manifestamente ilegais;
+- **fiscalizar** a atuação dos subordinados;
+- **rever** os atos dos subordinados, de ofício ou por recurso, para anulá-los ou revogá-los;
+- **delegar** e **avocar** competências, nos limites da lei (você viu as regras da Lei nº 9.784/1999 na etapa de estrutura da Administração);
+- **resolver conflitos de competência** entre subordinados.
+
+Dois limites são importantes. Primeiro, **não há hierarquia entre a pessoa política e as entidades da Administração indireta**: ali existe controle finalístico, como você estudou. Segundo, **não há hierarquia no exercício das funções típicas** do Legislativo e do Judiciário: um desembargador não pode mandar o juiz decidir um processo de certa forma. A hierarquia, nesses Poderes, existe apenas nas suas funções administrativas.
+
+O recurso dirigido a uma autoridade dentro da mesma pessoa jurídica, como o de um servidor contra a decisão do chefe para o superior deste, é chamado de **recurso hierárquico próprio**. Já o recurso dirigido a autoridade de outra pessoa jurídica, como o de um particular contra decisão de autarquia, endereçado ao Ministério supervisor, chama-se **recurso hierárquico impróprio** e só cabe quando a lei expressamente o prevê, justamente porque não há hierarquia entre as duas pessoas.
+
+:::cp me
+Constitui manifestação típica do poder hierárquico
+a) a edição de decreto para dar fiel execução à lei.
+b) a revisão, pelo superior, de ato praticado por subordinado, e a avocação temporária de competência.
+c) a aplicação de sanção a empresa contratada por inexecução contratual.
+d) a desapropriação de imóvel para construção de batalhão.
+e) a aplicação de multa a estabelecimento comercial por descumprimento de norma sanitária.
+= B | Rever atos de subordinados e avocar competências são faculdades decorrentes da hierarquia. A multa sanitária é poder de polícia, o decreto é poder regulamentar e a sanção à contratada decorre do vínculo contratual (há quem a enquadre no poder disciplinar em sentido amplo).
+:::
+
+# Poder disciplinar
+
+Um policial falta ao serviço sem justificativa. Um servidor usa a viatura para fins particulares. Uma empresa contratada descumpre o contrato. Em todos esses casos, alguém que tem um **vínculo especial** com a Administração cometeu uma infração, e a Administração tem o poder de apurá-la e puni-la. Esse é o poder disciplinar.
+
+O **poder disciplinar** é a prerrogativa de **apurar infrações e aplicar penalidades** aos servidores públicos e às demais pessoas sujeitas à **disciplina administrativa**, por manterem com a Administração um vínculo jurídico específico: servidores, alunos de escola pública, contratados.
+
+Duas distinções resolvem a maioria das questões:
+
+- **Disciplinar x hierárquico.** O poder disciplinar se relaciona com a hierarquia quando atinge servidores, mas não depende dela: ele alcança também particulares com vínculo especial, como a empresa contratada ou o aluno de escola pública, que não são subordinados hierárquicos de ninguém.
+- **Disciplinar x poder de polícia.** O poder disciplinar alcança quem tem **vínculo especial** com a Administração. O poder de polícia alcança **qualquer pessoa**, pelo vínculo geral que todos têm com o Estado. A multa de trânsito aplicada a um motorista comum é poder de polícia; a punição a um policial que dirigiu a viatura de forma imprudente é poder disciplinar.
+
+Quanto à discricionariedade, a doutrina costuma dizer que o poder disciplinar é **discricionário quanto à escolha e à gradação da pena**, dentro dos limites da lei, mas **vinculado quanto ao dever de apurar**: a autoridade que tem ciência de irregularidade é obrigada a promover a apuração. E a aplicação de qualquer sanção exige **processo** com contraditório e ampla defesa (art. 5º, LV, da Constituição).
+
+:::juris Disciplina militar e controle judicial
+A Constituição veda o *habeas corpus* em relação a punições disciplinares militares (art. 142, § 2º, aplicado aos militares estaduais pelo art. 42, § 1º). O STF interpreta essa vedação de forma restrita: ela impede a análise do mérito da punição, mas não impede que o Judiciário examine os pressupostos de legalidade, como a competência da autoridade, a existência de previsão legal da pena e o respeito ao devido processo.
+:::
+
+:::cp me
+O diretor de uma escola estadual aplicou suspensão a um aluno que agrediu um colega, após procedimento em que lhe foi assegurada a defesa. A sanção decorre do poder
+a) regulamentar, pois aplica o regimento escolar.
+b) discricionário puro, insuscetível de controle.
+c) de polícia, pois limita a liberdade do aluno em favor da coletividade.
+d) hierárquico, pois o aluno é subordinado ao diretor.
+e) disciplinar, pois o aluno mantém vínculo especial com a Administração.
+= E | O aluno de escola pública tem vínculo especial com a Administração e está sujeito à disciplina interna. Não é subordinado hierárquico do diretor, e o poder de polícia atinge pessoas com vínculo geral.
+:::
+
+# Poder regulamentar
+
+Uma lei estadual cria um programa de bonificação para policiais e diz que os critérios de cálculo "serão definidos em regulamento". O governador, então, edita um decreto detalhando como a bonificação será apurada. Esse é o exercício do poder regulamentar.
+
+O **poder regulamentar** (ou normativo) é a prerrogativa do chefe do Executivo de editar **decretos e regulamentos para a fiel execução das leis** (art. 84, IV, da Constituição). Os atos normativos de outras autoridades (portarias, instruções, resoluções) também são manifestações do poder normativo, em sentido amplo.
+
+## Regulamento executivo e decreto autônomo
+
+O **regulamento executivo** é a regra no Brasil. Ele detalha a lei, explica como ela será cumprida, mas **não pode inovar**: não cria direitos nem obrigações que a lei não previu. Se o fizer, extrapola o poder regulamentar.
+
+O **decreto autônomo** é a exceção. Desde a EC nº 32/2001, o art. 84, VI, permite ao Presidente dispor, mediante decreto, sobre a organização e o funcionamento da administração federal, quando não implicar aumento de despesa nem criação ou extinção de órgãos públicos, e sobre a extinção de funções ou cargos públicos, quando vagos. Nessas matérias, o decreto retira seu fundamento diretamente da Constituição, sem lei intermediária. A competência do inciso VI pode ser delegada aos Ministros, ao Procurador-Geral da República e ao Advogado-Geral da União (art. 84, parágrafo único).
+
+## Controle do poder regulamentar
+
+Quando o decreto vai além da lei, o Congresso Nacional pode **sustar** o ato. É competência exclusiva do Congresso "sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa" (art. 49, V). O mecanismo é o decreto legislativo. Nos Estados, a Assembleia Legislativa tem competência equivalente.
+
+:::pegadinha Sustar não é revogar
+O Congresso **susta** o ato normativo que exorbita; não o revoga nem o anula. E isso só vale para atos **normativos** do Executivo que **exorbitem** do poder regulamentar. Alternativa que diga que o Congresso pode revogar qualquer decreto por discordar do conteúdo está errada.
+:::
+
+:::cp me
+Decreto do Governador, a pretexto de regulamentar lei estadual, criou obrigação para os particulares não prevista na lei. Nessa situação,
+a) o Legislativo pode revogar o decreto por razões de conveniência.
+b) o decreto é válido, pois o poder regulamentar permite inovar na ordem jurídica.
+c) o decreto exorbitou do poder regulamentar, podendo ser sustado pela Assembleia Legislativa, por simetria com o art. 49, V, da Constituição.
+d) somente o Poder Judiciário pode retirar o decreto do ordenamento, por revogação.
+e) o decreto é válido, por se tratar de decreto autônomo.
+= C | O regulamento executivo não pode inovar. Ao criar obrigação nova, o decreto exorbitou, e o Legislativo pode sustá-lo (art. 49, V, aplicado aos Estados por simetria). O decreto autônomo do art. 84, VI, só trata de organização administrativa e cargos vagos.
+:::
+
+# Poder de polícia
+
+Este é o poder mais importante da aula para quem vai ser policial. Mas atenção desde já: o poder de polícia é muito mais amplo que a atividade policial. Ele está presente na vigilância sanitária que fecha um restaurante, no fiscal de posturas que embarga uma obra, no órgão ambiental que multa uma empresa, no agente de trânsito, no Corpo de Bombeiros que exige alvará de segurança contra incêndio. E, claro, na Polícia Militar, quando ela organiza o trânsito num evento, dispersa uma aglomeração perigosa ou fiscaliza o cumprimento de normas de ordem pública.
+
+## Conceito
+
+O conceito legal mais citado está no Código Tributário Nacional, porque o exercício do poder de polícia é fato gerador de taxa (art. 145, II, da Constituição).
+
+:::doc Código Tributário Nacional, art. 78
+Art. 78. Considera-se poder de polícia atividade da administração pública que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de interesse público concernente à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder Público, à tranquilidade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.
+Parágrafo único. Considera-se regular o exercício do poder de polícia quando desempenhado pelo órgão competente nos limites da lei aplicável, com observância do processo legal e, tratando-se de atividade que a lei tenha como discricionária, sem abuso ou desvio de poder.
+:::
+
+Em palavras simples: poder de polícia é a atividade do Estado que **condiciona e restringe o uso de bens, o exercício de direitos e as atividades particulares** em favor do interesse coletivo. Ele não retira o direito do particular; define como e em que limites ele pode ser exercido.
+
+## Polícia administrativa e polícia judiciária
+
+A distinção é cobrada em praticamente toda prova de carreira policial.
+
+A **polícia administrativa** incide sobre **bens, direitos e atividades**, rege-se pelo Direito Administrativo, tem caráter predominantemente **preventivo** (mas também repressivo, quando aplica sanções administrativas) e é exercida por diversos órgãos da Administração. A **polícia judiciária** incide sobre **pessoas**, rege-se pelo Direito Processual Penal, tem caráter **repressivo** em relação ao ilícito penal e auxilia o Judiciário na persecução penal, por meio da investigação. Ela é exercida pelas polícias civis e pela Polícia Federal (art. 144, §§ 1º, IV, e 4º, da Constituição).
+
+E a Polícia Militar? A Constituição atribui a ela "a polícia ostensiva e a preservação da ordem pública" (art. 144, § 5º). É, essencialmente, polícia administrativa de segurança, de caráter preventivo. Quando o policial militar prende alguém em flagrante, ele age na esfera penal, mas sua função institucional típica é preventiva e ostensiva.
+
+| | Polícia administrativa | Polícia judiciária |
+|---|---|---|
+| Incide sobre | Bens, direitos e atividades | Pessoas |
+| Ilícito | Administrativo | Penal |
+| Caráter | Predominantemente preventivo | Repressivo (investigação) |
+| Regime | Direito Administrativo | Direito Processual Penal |
+| Quem exerce | Diversos órgãos da Administração (inclusive a PM) | Polícias civis e Polícia Federal |
+
+## Ciclo de polícia
+
+A doutrina, com adesão do STJ e do STF, divide o exercício do poder de polícia em quatro fases:
+
+1. **Ordem de polícia:** a norma que estabelece a limitação (a lei e, nos seus limites, o regulamento). Exemplo: a lei que fixa o limite de velocidade.
+2. **Consentimento de polícia:** a anuência prévia da Administração para o exercício de certas atividades, por **licença** (ato vinculado, como a carteira de habilitação) ou **autorização** (ato discricionário e precário, como o porte de arma para particular).
+3. **Fiscalização de polícia:** a verificação do cumprimento das normas, como a instalação de um radar ou uma blitz.
+4. **Sanção de polícia:** a aplicação da penalidade ao infrator, como a multa.
+
+Nem todo ciclo tem as quatro fases. A ordem e a fiscalização sempre existem; o consentimento só aparece quando a atividade depende de licença ou autorização; e a sanção, só quando há infração.
+
+## Atributos
+
+A doutrina aponta três atributos do poder de polícia.
+
+A **discricionariedade** existe na maior parte dos casos: a Administração escolhe o momento e a forma da fiscalização e, dentro da lei, a sanção. Mas há atos de polícia vinculados, como a licença, que deve ser concedida a quem preenche os requisitos.
+
+A **autoexecutoriedade** permite à Administração executar suas decisões diretamente, sem precisar de autorização judicial prévia. A interdição de um estabelecimento que vende alimentos estragados e a apreensão de mercadoria irregular são exemplos. Ela existe quando a lei a prevê ou em situação de urgência. Atenção: a **multa** não é autoexecutória. A Administração aplica a multa, mas, se o infrator não pagar, precisa cobrá-la por execução fiscal no Judiciário.
+
+A **coercibilidade** significa que as medidas de polícia são impostas ao particular independentemente da concordância dele, inclusive com o uso proporcional da força, se necessário.
+
+## Delegação do poder de polícia
+
+O poder de polícia pode ser delegado? A resposta passou por mudanças e hoje tem três partes.
+
+A **particulares** (pessoas privadas fora da Administração), em regra, **não**. Admite-se apenas que executem atos **materiais** de apoio, como operar equipamentos de fiscalização eletrônica, sem poder de decisão.
+
+A **pessoas jurídicas de direito privado da Administração indireta**, o STF passou a admitir, com condições.
+
+:::juris STF, Tema 532 da repercussão geral (RE 633.782)
+É constitucional a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de direito privado integrantes da Administração Pública indireta de capital social majoritariamente público que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial.
+:::
+
+No julgamento, o STF admitiu a delegação das fases de consentimento, fiscalização e **sanção**, mas não da **ordem de polícia**, que é normativa e depende de lei. O caso concreto envolvia uma sociedade de economia mista municipal que aplicava multas de trânsito.
+
+Às **guardas municipais**, o STF reconheceu competência para a polícia de trânsito.
+
+:::juris STF, Tema 472 da repercussão geral (RE 658.570)
+É constitucional a atribuição às guardas municipais do exercício de poder de polícia de trânsito, inclusive para imposição de sanções administrativas legalmente previstas.
+:::
+
+## Prescrição
+
+No âmbito federal, a Lei nº 9.873/1999 fixa em **cinco anos** o prazo para a ação punitiva da Administração no exercício do poder de polícia, contados da prática do ato ou, na infração permanente ou continuada, do dia em que tiver cessado (art. 1º). O procedimento paralisado por mais de **três anos**, pendente de julgamento ou despacho, sofre a chamada prescrição intercorrente (§ 1º).
+
+:::cp me
+A Vigilância Sanitária, durante fiscalização, interditou de imediato restaurante que armazenava alimentos deteriorados, sem prévia autorização judicial. A medida é manifestação do atributo do poder de polícia denominado
+a) hierarquia.
+b) tipicidade penal.
+c) presunção de veracidade absoluta.
+d) autoexecutoriedade.
+e) imperatividade tributária.
+= D | A possibilidade de executar a medida diretamente, sem ordem judicial, é a autoexecutoriedade, presente quando a lei a prevê ou em situação de urgência, como a de risco à saúde pública.
+:::
+
+:::cp me
+Sobre a distinção entre polícia administrativa e polícia judiciária, assinale a alternativa correta.
+a) A polícia administrativa incide sobre pessoas e é regida pelo Direito Processual Penal.
+b) A polícia judiciária tem caráter predominantemente preventivo e incide sobre bens e atividades.
+c) A polícia administrativa incide sobre bens, direitos e atividades e tem caráter predominantemente preventivo; a polícia judiciária incide sobre pessoas e auxilia a persecução penal.
+d) A polícia administrativa é exercida exclusivamente pelas polícias militares.
+e) Não há distinção jurídica entre as duas.
+= C | A polícia administrativa, regida pelo Direito Administrativo, recai sobre bens, direitos e atividades, com caráter preventivo predominante, e é exercida por vários órgãos. A polícia judiciária recai sobre pessoas, auxilia a persecução penal e cabe às polícias civis e à Polícia Federal.
+:::
+
+:::cp me
+Segundo a tese fixada pelo STF no Tema 532 da repercussão geral, o poder de polícia pode ser delegado, por meio de lei, a
+a) qualquer empresa privada contratada por licitação.
+b) pessoas jurídicas de direito privado da Administração indireta, de capital majoritariamente público, que prestem exclusivamente serviço público próprio do Estado em regime não concorrencial.
+c) organizações sociais qualificadas pelo Executivo.
+d) sociedades de economia mista que explorem atividade econômica em concorrência com o mercado.
+e) concessionárias de serviço público, inclusive para editar normas de polícia.
+= B | A delegação admitida exige lei e entidade da indireta de direito privado, com capital majoritariamente público, prestadora exclusiva de serviço público próprio do Estado e em regime não concorrencial. A fase normativa (ordem de polícia) não é delegável.
+:::
+
+# Resumo em pontos-chave
+
+- Poder vinculado: a lei define todos os elementos, sem margem de escolha. Poder discricionário: margem de escolha dentro da lei, por conveniência e oportunidade (mérito).
+- O Judiciário controla a legalidade do ato discricionário (inclusive razoabilidade, finalidade e motivos), mas não substitui o mérito.
+- Poder hierárquico: dar ordens, fiscalizar, rever, delegar, avocar e resolver conflitos de competência. Não há hierarquia entre ente e entidade da indireta, nem nas funções típicas do Legislativo e do Judiciário.
+- Recurso hierárquico impróprio (para outra pessoa jurídica) só cabe com previsão legal.
+- Poder disciplinar: apurar e punir servidores e particulares com vínculo especial (contratados, alunos). Discricionário na gradação da pena, vinculado no dever de apurar, sempre com processo e ampla defesa.
+- Poder regulamentar: decretos para fiel execução da lei (art. 84, IV), sem inovar. Decreto autônomo apenas no art. 84, VI (organização sem aumento de despesa e extinção de cargos vagos), delegável a Ministros, PGR e AGU.
+- O Congresso susta atos normativos do Executivo que exorbitem do poder regulamentar (art. 49, V).
+- Poder de polícia (CTN, art. 78): limita e disciplina direitos, interesses e liberdades em favor do interesse público. Alcança todos, pelo vínculo geral.
+- Polícia administrativa (bens, direitos, atividades; preventiva; vários órgãos, inclusive a PM) x polícia judiciária (pessoas; persecução penal; polícias civis e PF).
+- Ciclo de polícia: ordem, consentimento (licença vinculada; autorização discricionária), fiscalização e sanção.
+- Atributos: discricionariedade (regra), autoexecutoriedade (quando a lei prevê ou há urgência; a multa não é autoexecutória) e coercibilidade.
+- Delegação: não a particulares (só atos materiais); sim a estatais de direito privado nas condições do Tema 532, exceto a ordem de polícia; guardas municipais podem exercer polícia de trânsito (Tema 472).
+- Prescrição da ação punitiva federal: 5 anos (Lei nº 9.873/1999); intercorrente após 3 anos de paralisação.
+
+# Bateria de questões
+
+:::cp me
+O policial militar que, durante o policiamento ostensivo de um grande evento, determina o fechamento temporário de uma via para garantir a segurança das pessoas exerce
+a) poder de polícia administrativa.
+b) polícia judiciária.
+c) poder regulamentar.
+d) poder disciplinar.
+e) poder hierárquico.
+= A | Restringir o uso de bem público e a liberdade de locomoção em favor da segurança coletiva é poder de polícia administrativa, de caráter preventivo, que se relaciona com a função de polícia ostensiva da PM.
+:::
+
+:::cp me
+A respeito do poder disciplinar, é correto afirmar que
+a) confunde-se com o poder de polícia.
+b) alcança qualquer particular, independentemente de vínculo com a Administração.
+c) só pode ser exercido sobre servidores públicos estatutários.
+d) alcança servidores e particulares que mantêm vínculo especial com a Administração, como empresas contratadas, e exige processo com ampla defesa.
+e) dispensa processo quando a falta for leve.
+= D | O poder disciplinar se exerce sobre quem tem vínculo especial (servidores, contratados, alunos de escola pública) e sempre exige contraditório e ampla defesa. O poder de polícia alcança todos, pelo vínculo geral.
+:::
+
+:::cp me
+A respeito do poder regulamentar, assinale a alternativa correta.
+a) O decreto autônomo pode criar órgãos públicos, desde que sem aumento de despesa.
+b) A competência para editar decreto autônomo é indelegável.
+c) O Congresso Nacional pode revogar decretos do Presidente por razões de conveniência.
+d) O regulamento executivo pode criar obrigações não previstas em lei, desde que de interesse público.
+e) É competência exclusiva do Congresso Nacional sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar.
+= E | É o art. 49, V, da Constituição. O regulamento não inova, o decreto autônomo não cria nem extingue órgãos, a competência do art. 84, VI, pode ser delegada (parágrafo único) e o Congresso susta, não revoga.
+:::
+
+:::cp me
+No ciclo de polícia, a expedição de carteira nacional de habilitação ao candidato aprovado em todos os exames corresponde à fase de
+a) consentimento de polícia, por meio de autorização, ato precário.
+b) ordem de polícia, por meio de ato discricionário.
+c) consentimento de polícia, por meio de licença, ato vinculado.
+d) fiscalização de polícia.
+e) sanção de polícia.
+= C | A anuência para o exercício da atividade é o consentimento. Como o candidato que preenche os requisitos tem direito à habilitação, trata-se de licença, ato vinculado. A autorização é discricionária e precária.
+:::
+
+:::cp me
+Sobre os atributos do poder de polícia, assinale a alternativa correta.
+a) A licença é ato discricionário e precário.
+b) Todos os atos de polícia são discricionários.
+c) A cobrança de multa de polícia não paga é feita diretamente pela Administração, sem necessidade de execução judicial.
+d) A autoexecutoriedade permite à Administração executar suas decisões sem prévia autorização judicial, quando a lei a prevê ou em situação de urgência.
+e) A coercibilidade depende da concordância do particular.
+= D | A autoexecutoriedade existe por previsão legal ou urgência. Há atos de polícia vinculados (como a licença), a multa não paga é cobrada por execução fiscal e a coercibilidade independe da concordância do particular.
+:::
+
+:::cp me
+Um servidor interpôs recurso contra decisão de seu chefe imediato, dirigido à autoridade superior do mesmo órgão. Já um particular recorreu de decisão de uma autarquia ao Ministério supervisor, com base em previsão legal. Os recursos são, respectivamente,
+a) hierárquico impróprio e hierárquico próprio.
+b) hierárquico próprio e hierárquico impróprio.
+c) ambos hierárquicos próprios.
+d) ambos hierárquicos impróprios.
+e) pedido de reconsideração e revisão.
+= B | Recurso dentro da mesma pessoa jurídica é hierárquico próprio. Recurso para autoridade de outra pessoa jurídica, sem hierarquia entre elas, é hierárquico impróprio e depende de previsão legal.
+:::
+
+:::cp me
+Segundo a jurisprudência do STF, as guardas municipais
+a) podem exercer poder de polícia de trânsito, inclusive impondo sanções administrativas legalmente previstas.
+b) podem lavrar autos de infração apenas sob supervisão da Polícia Militar.
+c) exercem polícia judiciária nos crimes de trânsito.
+d) só podem fiscalizar trânsito em vias estaduais.
+e) não podem exercer qualquer atividade de fiscalização de trânsito.
+= A | No Tema 472 (RE 658.570), o STF reconheceu a constitucionalidade da atribuição de poder de polícia de trânsito às guardas municipais, inclusive com imposição de sanções administrativas.
+:::
+
+:::cp me
+Considere as afirmativas sobre poder hierárquico: (I) dele decorre a possibilidade de o superior rever atos dos subordinados; (II) existe hierarquia entre o Estado e as autarquias por ele criadas; (III) não há hierarquia no exercício da função jurisdicional entre juízes de instâncias diferentes. Está correto o que se afirma em
+a) II e III, apenas.
+b) I, II e III.
+c) I, apenas.
+d) II, apenas.
+e) I e III, apenas.
+= E | A revisão de atos decorre da hierarquia (I correta). Entre o ente e a autarquia há controle finalístico, não hierarquia (II errada). E não há hierarquia na função jurisdicional típica (III correta).
+:::
+
+:::cp me
+Nos termos da Lei nº 9.873/1999, prescreve em cinco anos a ação punitiva da Administração Pública Federal no exercício do poder de polícia, contados
+a) da data da prática do ato ou, no caso de infração permanente ou continuada, do dia em que tiver cessado.
+b) da data da instauração do processo administrativo.
+c) do trânsito em julgado de eventual ação penal.
+d) da data do primeiro recurso administrativo.
+e) da data em que a Administração tomou ciência da infração, em qualquer caso.
+= A | É a regra do art. 1º da Lei nº 9.873/1999. O § 1º acrescenta a prescrição intercorrente para o procedimento paralisado por mais de três anos.
+:::
+
+:::cp me
+A respeito das punições disciplinares militares e do controle judicial, é correto afirmar que
+a) o Judiciário não pode examinar sequer a legalidade da punição disciplinar militar.
+b) a vedação constitucional ao *habeas corpus* nas punições disciplinares militares não impede o exame de seus pressupostos de legalidade.
+c) as punições disciplinares militares dispensam o contraditório e a ampla defesa.
+d) somente o Superior Tribunal Militar pode controlar punições de militares estaduais.
+e) cabe *habeas corpus* para discutir o mérito da punição disciplinar militar.
+= B | O STF entende que a vedação do art. 142, § 2º, alcança o mérito da punição, mas não impede o exame de legalidade (competência, previsão legal, devido processo). O contraditório e a ampla defesa são garantidos a todos os acusados em processo administrativo.
+:::
