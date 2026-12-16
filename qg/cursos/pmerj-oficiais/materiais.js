@@ -989,6 +989,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "ppen-10": [
+  {
+   "n": "Aula em PDF · Execução penal",
+   "f": "pmo-ppen-10-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "ppen-2": [
   {
    "n": "Aula em PDF · Inquérito policial",
