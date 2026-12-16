@@ -696,6 +696,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Maria da Penha e Lei Henry Borel",
+   "f": "pmo-pen-11-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "pen-2": [
