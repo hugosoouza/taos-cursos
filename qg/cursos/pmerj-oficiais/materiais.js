@@ -862,6 +862,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Crimes contra a Administração da Justiça",
+   "f": "pmo-pen-9-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
