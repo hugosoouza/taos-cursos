@@ -1,0 +1,294 @@
+---
+id: pmo-adm-2-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Terceiro setor e parcerias
+etapa: 3
+total: 4
+titulo: Parcerias público-privadas e consórcios públicos
+tempo: 90
+objetivos: Distinguir concessão patrocinada, concessão administrativa e concessão comum ; Memorizar as vedações e os prazos das PPPs (Lei nº 11.079/2004) ; Explicar como se forma um consórcio público e qual a sua natureza jurídica ; Diferenciar protocolo de intenções, contrato de rateio e contrato de programa
+---
+# Introdução
+
+Esta etapa fecha a parte teórica do assunto com duas leis que a Cesgranrio adora cobrar por números: a Lei nº 11.079/2004, das parcerias público-privadas, e a Lei nº 11.107/2005, dos consórcios públicos. Valor mínimo, prazo mínimo e máximo, modalidade de licitação, nome de cada contrato. São perguntas de memória, e por isso mesmo são pontos que você não pode perder.
+
+As duas leis têm algo em comum: são formas de o poder público somar forças. Na PPP, o Estado se associa a um parceiro privado para viabilizar investimentos grandes, que a tarifa sozinha não pagaria. No consórcio público, entes federativos se associam entre si para prestar serviços em conjunto, como um aterro sanitário regional ou um hospital que atende vários municípios.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Números para não errar
+**PPP:** valor mínimo de **R$ 10 milhões**; prazo de **5 a 35 anos**, incluída a prorrogação; prestação de serviço por no mínimo **5 anos**; licitação por **concorrência ou diálogo competitivo**; obrigatória a **sociedade de propósito específico**.
+**Consórcio:** **protocolo de intenções** ratificado por **lei**; recursos só por **contrato de rateio**; obrigações entre entes por **contrato de programa**.
+:::
+
+# Parcerias público-privadas: conceito e modalidades
+
+Pense numa rodovia estadual de pouco movimento que precisa ser duplicada e mantida por décadas. Se o Estado a conceder a uma empresa privada para ser paga só com pedágio, nenhuma empresa vai se interessar: o fluxo de veículos não paga o investimento. A solução é o Estado complementar a tarifa com um pagamento próprio. Ou pense num complexo de presídios a ser construído e mantido por anos: não há tarifa a cobrar dos presos, e o único que pode pagar é o próprio Estado. Nos dois casos, a concessão comum não funciona. A PPP foi criada para esse tipo de situação.
+
+:::doc Lei nº 11.079/2004, art. 2º, caput e §§ 1º a 3º
+Art. 2º Parceria público-privada é o contrato administrativo de concessão, na modalidade patrocinada ou administrativa.
+§ 1º Concessão patrocinada é a concessão de serviços públicos ou de obras públicas de que trata a Lei nº 8.987, de 13 de fevereiro de 1995, quando envolver, adicionalmente à tarifa cobrada dos usuários contraprestação pecuniária do parceiro público ao parceiro privado.
+§ 2º Concessão administrativa é o contrato de prestação de serviços de que a Administração Pública seja a usuária direta ou indireta, ainda que envolva execução de obra ou fornecimento e instalação de bens.
+§ 3º Não constitui parceria público-privada a concessão comum, assim entendida a concessão de serviços públicos ou de obras públicas de que trata a Lei nº 8.987, de 13 de fevereiro de 1995, quando não envolver contraprestação pecuniária do parceiro público ao parceiro privado.
+:::
+
+Note três ideias. A primeira: PPP é uma espécie de **contrato administrativo de concessão**, com duas modalidades, e nada mais. A segunda: a marca da PPP é a **contraprestação pecuniária do parceiro público**. Sem ela, o contrato é uma concessão comum, regida pela Lei nº 8.987/1995. A terceira: as duas modalidades se distinguem por quem paga.
+
+Na **concessão patrocinada**, o parceiro privado é remunerado por **tarifa dos usuários mais a contraprestação do Estado**. É o caso da rodovia com pedágio e complemento estatal.
+
+Na **concessão administrativa**, não há tarifa cobrada de usuários: a **Administração é a usuária**, direta ou indireta, e paga sozinha. É o caso do complexo prisional, de um hospital ou de escolas construídas e mantidas pelo parceiro privado.
+
+| | Concessão comum | Concessão patrocinada | Concessão administrativa |
+|---|---|---|---|
+| Lei | 8.987/1995 | 11.079/2004 | 11.079/2004 |
+| Remuneração | Tarifa dos usuários | Tarifa + contraprestação pública | Só contraprestação pública |
+| É PPP? | Não | Sim | Sim |
+
+:::cp me
+Contrato de prestação de serviços de que a Administração Pública seja a usuária direta ou indireta, ainda que envolva a execução de obra ou o fornecimento e a instalação de bens, é, segundo a Lei nº 11.079/2004, a
+a) autorização de serviço público.
+b) concessão comum.
+c) concessão patrocinada.
+d) concessão administrativa.
+e) permissão de serviço público.
+= D | É a definição do art. 2º, § 2º. Na concessão patrocinada há tarifa dos usuários mais contraprestação pública; na concessão comum, só tarifa, sem contraprestação, e ela não é PPP.
+:::
+
+# Vedações, prazos e garantias
+
+O legislador quis evitar que a PPP fosse usada para contratos pequenos, curtos ou que, na verdade, fossem simples obras ou terceirização de mão de obra. Por isso o § 4º do art. 2º traz três vedações, campeãs de prova.
+
+:::doc Lei nº 11.079/2004, art. 2º, § 4º
+§ 4º É vedada a celebração de contrato de parceria público-privada:
+I - cujo valor do contrato seja inferior a R$ 10.000.000,00 (dez milhões de reais); (Redação dada pela Lei nº 13.529, de 2017)
+II - cujo período de prestação do serviço seja inferior a 5 (cinco) anos; ou
+III - que tenha como objeto único o fornecimento de mão-de-obra, o fornecimento e instalação de equipamentos ou a execução de obra pública.
+:::
+
+O valor mínimo já foi de R$ 20 milhões, na redação original. Desde 2017 é de **R$ 10 milhões**. A banca às vezes usa o número antigo para testar se você está atualizado.
+
+O inciso III merece atenção. A PPP pode envolver obra e fornecimento de equipamentos, mas esses não podem ser o **objeto único**. A ideia é que o parceiro privado construa e, depois, preste o serviço por longo prazo, assumindo o risco de que a coisa funcione.
+
+O **prazo de vigência** do contrato também é regulado: deve ser compatível com a amortização dos investimentos, **não inferior a 5 nem superior a 35 anos, incluindo eventual prorrogação** (art. 5º, I). Repare que os 35 anos já contam a prorrogação: não é possível prorrogar além disso.
+
+## Outras regras cobradas
+
+- **Contraprestação só depois do serviço:** a contraprestação da Administração deve ser precedida da disponibilização do serviço (art. 7º). O Estado não paga antes de a coisa funcionar, embora possa pagar por parcela fruível do serviço.
+- **Repartição de riscos:** o contrato deve repartir objetivamente os riscos entre as partes, inclusive os de caso fortuito, força maior, fato do príncipe e álea econômica extraordinária. Essa é uma diferença importante em relação à concessão comum, em que o risco do negócio é, em regra, do concessionário.
+- **Garantias:** o parceiro público pode oferecer garantias ao parceiro privado, como vinculação de receitas, fundos especiais e seguro-garantia, para dar segurança a contratos tão longos.
+- **Sociedade de propósito específico (SPE):** antes de assinar o contrato, o vencedor deve constituir uma sociedade com a única finalidade de implantar e gerir o objeto da parceria (art. 9º). A transferência do controle dessa sociedade depende de autorização da Administração. E a Administração não pode ser titular da maioria do capital votante da SPE.
+- **Licitação:** a contratação é precedida de licitação na modalidade **concorrência ou diálogo competitivo** (art. 10, com a redação dada pela Lei nº 14.133/2021).
+
+## Limites: o que não se delega
+
+Entre as diretrizes do art. 4º da Lei nº 11.079/2004 está a "indelegabilidade das funções de regulação, jurisdicional, do exercício do poder de polícia e de outras atividades exclusivas do Estado" (inciso III). Numa PPP de unidade prisional, por exemplo, o parceiro privado pode construir, manter, fornecer alimentação, lavanderia, assistência médica e educacional. Mas as atividades que envolvem poder de polícia e disciplina sobre os presos continuam sendo do Estado. A mesma lógica vale para qualquer parceria na área de segurança: o parceiro privado pode, por exemplo, fornecer e manter um sistema de videomonitoramento; a decisão de abordar, prender ou multar é sempre do agente público.
+
+:::pegadinha Os números que a banca troca
+Valor mínimo de **R$ 10 milhões** (não 20). Prestação mínima de **5 anos**. Vigência de **5 a 35 anos**, **com** prorrogação. Alternativa que permita PPP de R$ 8 milhões, de 4 anos ou de 40 anos com prorrogação está errada.
+:::
+
+:::cp me
+Considerando a Lei nº 11.079/2004, seria válida a celebração de contrato de parceria público-privada
+a) no valor de R$ 50 milhões, com prazo de vigência de 30 anos, envolvendo construção e posterior prestação de serviços.
+b) com prazo de vigência de 30 anos, prorrogável por mais 10 anos.
+c) no valor de R$ 8 milhões, com prazo de 10 anos.
+d) com prazo de vigência de 4 anos, por ser contrato de prestação de serviços.
+e) cujo objeto único seja a execução de obra pública de grande porte.
+= A | O contrato respeita o valor mínimo de R$ 10 milhões, o prazo entre 5 e 35 anos e envolve prestação de serviços, não apenas obra. As demais alternativas violam o valor mínimo, o prazo mínimo, a vedação de objeto único ou o limite de 35 anos incluída a prorrogação.
+:::
+
+:::cp me
+A respeito das parcerias público-privadas, assinale a alternativa correta.
+a) O exercício do poder de polícia pode ser delegado ao parceiro privado.
+b) Os riscos do contrato são integralmente assumidos pelo parceiro privado.
+c) A contraprestação da Administração pode ser paga integralmente antes da disponibilização do serviço.
+d) É dispensável a constituição de sociedade de propósito específico quando o vencedor for empresa de grande porte.
+e) A contratação será precedida de licitação na modalidade concorrência ou diálogo competitivo.
+= E | O art. 10 prevê concorrência ou diálogo competitivo. A contraprestação depende da disponibilização do serviço (art. 7º), a SPE é obrigatória (art. 9º), o poder de polícia é indelegável (art. 4º, III) e os riscos são repartidos entre as partes.
+:::
+
+# Consórcios públicos
+
+Imagine cinco municípios pequenos do interior do Rio de Janeiro. Nenhum deles tem dinheiro para construir e manter sozinho um aterro sanitário que cumpra as normas ambientais, nem um hospital regional. Juntos, conseguem. O instrumento jurídico para essa união é o consórcio público.
+
+A base constitucional está no art. 241, que manda os entes disciplinarem por lei "os consórcios públicos e os convênios de cooperação entre os entes federados, autorizando a gestão associada de serviços públicos". A lei geral é a Lei nº 11.107/2005.
+
+## Natureza jurídica
+
+O consórcio público é uma **pessoa jurídica** formada exclusivamente por **entes da Federação**. Ele pode assumir duas formas.
+
+:::doc Lei nº 11.107/2005, art. 6º
+Art. 6º O consórcio público adquirirá personalidade jurídica:
+I - de direito público, no caso de constituir associação pública, mediante a vigência das leis de ratificação do protocolo de intenções;
+II - de direito privado, mediante o atendimento dos requisitos da legislação civil.
+§ 1º O consórcio público com personalidade jurídica de direito público integra a administração indireta de todos os entes da Federação consorciados.
+:::
+
+A **associação pública** é pessoa de direito público, de natureza autárquica, e **integra a Administração indireta de todos os entes consorciados**. Por isso a doutrina a chama de autarquia interfederativa ou multifederativa. O Código Civil, aliás, inclui expressamente "as associações públicas" entre as pessoas jurídicas de direito público interno, ao lado das autarquias.
+
+O consórcio de **direito privado** adquire personalidade com o registro, como as demais pessoas privadas. Mesmo assim, deve observar normas de direito público quanto a licitação, contratos, prestação de contas e admissão de pessoal, que será regido pela CLT. A lei não diz expressamente que ele integra a Administração indireta, e a doutrina diverge; para a prova, guarde o que a lei afirma sobre a associação pública.
+
+Há ainda uma regra de participação da União: ela **só participa** de consórcios em que também façam parte **todos os Estados** em cujos territórios estejam situados os Municípios consorciados (art. 1º, § 2º). A União não pode, portanto, formar um consórcio só com municípios, saltando o Estado.
+
+## Os três documentos do consórcio
+
+A formação e o funcionamento do consórcio passam por três documentos com nomes parecidos, e a banca adora trocá-los.
+
+1. **Protocolo de intenções:** é o documento inicial, assinado pelos chefes do Executivo, com as cláusulas essenciais do futuro consórcio (denominação, finalidade, prazo, sede, entes participantes, forma de eleição do representante legal etc.). Ele precisa ser **ratificado por lei** de cada ente. O contrato de consórcio público é celebrado com essa ratificação (art. 5º). Se a ratificação vier depois de dois anos da assinatura, dependerá de homologação da assembleia geral.
+2. **Contrato de rateio:** é o instrumento pelo qual os entes consorciados **entregam recursos financeiros** ao consórcio. É o único meio admitido (art. 8º: os entes "somente entregarão recursos ao consórcio público mediante contrato de rateio"). É formalizado a cada exercício financeiro, com prazo limitado ao das dotações orçamentárias.
+3. **Contrato de programa:** regula as **obrigações que um ente assume para com outro ente ou para com o consórcio** na gestão associada, quando houver prestação de serviços públicos ou transferência de encargos, serviços, pessoal ou bens (art. 13). É condição de validade dessas obrigações.
+
+| Documento | Para que serve | Detalhe que cai |
+|---|---|---|
+| Protocolo de intenções | Criar o consórcio | Ratificado por lei de cada ente |
+| Contrato de rateio | Repassar recursos ao consórcio | Único meio; anual |
+| Contrato de programa | Regular obrigações na gestão associada | Condição de validade das obrigações |
+
+:::macete Protocolo, rateio, programa
+**P**rotocolo **P**rimeiro (cria). **R**ateio = **R**ecursos (dinheiro). **Pro**grama = **Pr**estação de serviços e obrigações.
+:::
+
+Por fim, o consórcio pode firmar convênios, receber auxílios e subvenções, promover desapropriações e instituir servidões (se autorizado e mediante declaração de utilidade pública pelo ente), e ser **contratado pela Administração dos entes consorciados com dispensa de licitação** (art. 2º, § 1º, III).
+
+:::cp me
+O consórcio público constituído como associação pública
+a) adquire personalidade com o registro de seus atos constitutivos em cartório.
+b) tem personalidade jurídica de direito público e integra a Administração indireta de todos os entes da Federação consorciados.
+c) integra apenas a Administração indireta do ente que liderou sua criação.
+d) pode ser formado por entes federativos e empresas privadas.
+e) é pessoa jurídica de direito privado e não integra a Administração Pública.
+= B | O art. 6º, I e § 1º, da Lei nº 11.107/2005 atribui à associação pública personalidade de direito público, adquirida com a vigência das leis de ratificação, e afirma que ela integra a Administração indireta de todos os consorciados. O consórcio é formado só por entes da Federação.
+:::
+
+:::cp me
+Os entes consorciados somente entregarão recursos financeiros ao consórcio público mediante
+a) protocolo de intenções.
+b) contrato de programa.
+c) contrato de rateio.
+d) termo de parceria.
+e) convênio de cooperação.
+= C | É a regra do art. 8º da Lei nº 11.107/2005. O protocolo de intenções cria o consórcio e o contrato de programa regula as obrigações na gestão associada de serviços.
+:::
+
+# Resumo em pontos-chave
+
+- PPP é contrato administrativo de concessão nas modalidades patrocinada (tarifa + contraprestação pública) ou administrativa (Administração usuária, só contraprestação pública).
+- Concessão comum (Lei nº 8.987/1995), sem contraprestação do parceiro público, não é PPP.
+- Vedações: valor inferior a R$ 10 milhões, prestação de serviço inferior a 5 anos, objeto único de mão de obra, equipamentos ou obra.
+- Vigência de 5 a 35 anos, incluída a prorrogação.
+- Contraprestação só após a disponibilização do serviço; riscos repartidos; garantias do parceiro público; SPE obrigatória antes do contrato (a Administração não pode deter a maioria do capital votante).
+- Licitação por concorrência ou diálogo competitivo.
+- Indelegáveis: regulação, função jurisdicional, poder de polícia e outras atividades exclusivas do Estado.
+- Consórcio público (art. 241 da CF; Lei nº 11.107/2005): pessoa jurídica formada só por entes da Federação.
+- Associação pública: direito público, personalidade com a vigência das leis de ratificação, integra a Administração indireta de todos os consorciados. Consórcio de direito privado: personalidade pelo registro, segue normas públicas de licitação, contratos, contas e pessoal (CLT).
+- A União só participa se todos os Estados dos Municípios consorciados também participarem.
+- Protocolo de intenções (ratificado por lei) cria; contrato de rateio repassa recursos; contrato de programa regula obrigações na gestão associada.
+- O consórcio pode ser contratado pelos entes consorciados com dispensa de licitação.
+
+# Bateria de questões
+
+:::cp me
+A concessão de serviço público que envolve, adicionalmente à tarifa cobrada dos usuários, contraprestação pecuniária do parceiro público ao parceiro privado denomina-se
+a) concessão patrocinada.
+b) permissão onerosa.
+c) concessão de uso.
+d) concessão comum.
+e) concessão administrativa.
+= A | É a definição de concessão patrocinada (art. 2º, § 1º, da Lei nº 11.079/2004). Na administrativa não há tarifa dos usuários; na comum não há contraprestação pública.
+:::
+
+:::cp me
+De acordo com a Lei nº 11.079/2004, o prazo de vigência do contrato de parceria público-privada deve ser
+a) de no máximo 35 anos, prorrogável por igual período.
+b) livremente fixado pela Administração.
+c) de no mínimo 2 e no máximo 20 anos.
+d) não inferior a 5 nem superior a 35 anos, incluindo eventual prorrogação.
+e) não inferior a 5 anos, sem limite máximo.
+= D | O art. 5º, I, fixa vigência compatível com a amortização dos investimentos, não inferior a 5 nem superior a 35 anos, incluindo eventual prorrogação.
+:::
+
+:::cp me
+É vedada a celebração de contrato de parceria público-privada
+a) em que haja repartição objetiva de riscos entre as partes.
+b) em que o parceiro público ofereça garantias ao parceiro privado.
+c) cujo valor seja superior a R$ 10 milhões.
+d) que envolva a execução de obra seguida de prestação de serviços.
+e) cujo período de prestação do serviço seja inferior a 5 anos.
+= E | O art. 2º, § 4º, II, veda PPP com prestação de serviço inferior a 5 anos. A vedação de valor é para contratos inferiores a R$ 10 milhões; obra seguida de serviço, repartição de riscos e garantias são características próprias da PPP.
+:::
+
+:::cp me
+Antes da celebração do contrato de parceria público-privada, deverá ser constituída
+a) associação pública entre o parceiro privado e o ente contratante.
+b) autarquia de regime especial.
+c) sociedade de propósito específico, incumbida de implantar e gerir o objeto da parceria.
+d) organização social para fiscalizar o contrato.
+e) empresa pública com capital do parceiro privado.
+= C | O art. 9º da Lei nº 11.079/2004 exige a constituição de sociedade de propósito específico antes da assinatura, e a transferência de seu controle depende de autorização da Administração.
+:::
+
+:::cp me
+Três municípios de um mesmo Estado pretendem formar consórcio público com a União, sem a participação do respectivo Estado. Segundo a Lei nº 11.107/2005, esse consórcio
+a) é válido, pois a participação do Estado é facultativa.
+b) é inválido, pois a União somente participa de consórcios em que também façam parte todos os Estados em cujos territórios estejam situados os Municípios consorciados.
+c) é válido, desde que constituído como pessoa de direito privado.
+d) é inválido, pois a União não pode participar de consórcios públicos.
+e) é válido, desde que autorizado pelo Senado Federal.
+= B | O art. 1º, § 2º, impede a participação da União em consórcio com Municípios sem que os respectivos Estados também integrem o consórcio.
+:::
+
+:::cp me
+O documento que deve ser ratificado por lei de cada ente para que seja celebrado o contrato de consórcio público é o
+a) contrato de rateio.
+b) contrato de programa.
+c) protocolo de intenções.
+d) termo de parceria.
+e) estatuto da associação pública.
+= C | O art. 5º da Lei nº 11.107/2005 dispõe que o contrato de consórcio público é celebrado com a ratificação, mediante lei, do protocolo de intenções.
+:::
+
+:::cp me
+Na gestão associada de serviços públicos, as obrigações que um ente da Federação constituir para com outro ente ou para com consórcio público, quando houver prestação de serviços ou transferência de encargos, pessoal ou bens, devem ser reguladas por
+a) contrato de programa.
+b) protocolo de intenções.
+c) convênio administrativo.
+d) termo de colaboração.
+e) contrato de rateio.
+= A | O art. 13 da Lei nº 11.107/2005 exige o contrato de programa como condição de validade dessas obrigações.
+:::
+
+:::cp me
+O consórcio público com personalidade jurídica de direito privado
+a) pode ter como integrantes empresas privadas.
+b) está dispensado de licitar e de realizar processo seletivo para admitir pessoal.
+c) integra, por expressa disposição legal, a Administração indireta de todos os consorciados.
+d) observará normas de direito público quanto a licitação, celebração de contratos, prestação de contas e admissão de pessoal, que será regido pela CLT.
+e) adquire personalidade com a vigência das leis de ratificação do protocolo de intenções.
+= D | É o que prevê o art. 6º, § 2º, da Lei nº 11.107/2005. A personalidade do consórcio de direito privado vem do registro civil, e a lei só afirma expressamente a integração à indireta em relação à associação pública.
+:::
+
+:::cp me
+Segundo a Lei nº 11.079/2004, constitui diretriz na contratação de parcerias público-privadas
+a) a assunção integral dos riscos pela Administração Pública.
+b) a dispensa de responsabilidade fiscal na celebração dos contratos.
+c) o pagamento antecipado da contraprestação pública.
+d) a delegação do poder de polícia ao parceiro privado, quando conveniente.
+e) a indelegabilidade das funções de regulação, jurisdicional, do exercício do poder de polícia e de outras atividades exclusivas do Estado.
+= E | O art. 4º, III, consagra a indelegabilidade dessas funções. A lei também exige responsabilidade fiscal, repartição de riscos e contraprestação vinculada à disponibilização do serviço.
+:::
+
+:::cp me
+A respeito da distinção entre concessão comum e parceria público-privada, assinale a alternativa correta.
+a) A concessão comum envolve contraprestação pecuniária obrigatória do poder público.
+b) Não constitui parceria público-privada a concessão comum, quando não envolver contraprestação pecuniária do parceiro público ao parceiro privado.
+c) A concessão administrativa é remunerada exclusivamente por tarifas pagas pelos usuários.
+d) A concessão patrocinada dispensa licitação.
+e) Toda concessão de serviço público é parceria público-privada.
+= B | É o texto do art. 2º, § 3º. A presença da contraprestação pública é o que distingue a PPP da concessão comum.
+:::

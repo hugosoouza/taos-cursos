@@ -45,6 +45,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Parcerias público-privadas e consórcios públicos",
+   "f": "pmo-adm-2-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
