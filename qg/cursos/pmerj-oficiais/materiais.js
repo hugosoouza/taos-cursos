@@ -1212,5 +1212,14 @@ window.TATICO_PDF = {
     5
    ]
   }
+ ],
+ "ppen-9": [
+  {
+   "n": "Aula em PDF · Teoria geral dos recursos e recursos em espécie",
+   "f": "pmo-ppen-9-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };

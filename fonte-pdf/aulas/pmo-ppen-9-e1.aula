@@ -1,0 +1,246 @@
+---
+id: pmo-ppen-9-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Recursos e ações autônomas
+etapa: 1
+total: 4
+titulo: Teoria geral dos recursos e recursos em espécie
+tempo: 90
+objetivos: Conhecer os princípios, pressupostos e efeitos dos recursos ; Aplicar a proibição da reformatio in pejus e o efeito extensivo ; Distinguir as hipóteses de recurso em sentido estrito e de apelação ; Conhecer os demais recursos e seus prazos
+---
+# Introdução
+
+**Recurso** é o meio voluntário de impugnar uma decisão judicial, dentro do mesmo processo, buscando sua reforma, invalidação, esclarecimento ou integração. Ele concretiza o **duplo grau de jurisdição** e permite corrigir erros e uniformizar a jurisprudência.
+
+O tema é cobrado com foco em **prazos** e no **cabimento**: saber se contra determinada decisão cabe recurso em sentido estrito ou apelação é questão quase certa em prova.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **RESE**: **5 dias** para interpor, **2 dias** para razões. **Apelação**: **5 dias** para interpor, **8 dias** para razões.
+- **Pronúncia**: RESE. **Impronúncia** e **absolvição sumária**: apelação (art. 416).
+- **Fungibilidade**: um recurso pelo outro, salvo **má-fé** (art. 579).
+- **Reformatio in pejus**: recurso **só da defesa** não pode piorar a situação do réu (art. 617).
+:::
+
+# Princípios e pressupostos
+
+| Princípio | Conteúdo |
+|---|---|
+| **Voluntariedade** (art. 574) | os recursos são voluntários; exceção: **recurso de ofício** (reexame necessário), por exemplo, da sentença que **concede habeas corpus** |
+| **Taxatividade** | só existem os recursos previstos em lei |
+| **Fungibilidade** (art. 579) | salvo **má-fé**, a parte não é prejudicada pela interposição de um recurso por outro; o juiz manda processá-lo pelo rito correto |
+| **Unirrecorribilidade** | em regra, cabe um único recurso contra cada decisão |
+| **Indisponibilidade para o MP** (art. 576) | o MP **não pode desistir** do recurso que haja interposto |
+| **Proibição da reformatio in pejus** (art. 617) | no recurso **exclusivo da defesa**, o tribunal não pode agravar a pena; também vale a proibição **indireta**: anulada a sentença por recurso só da defesa, a nova decisão não pode ser pior que a anterior |
+
+| Pressupostos | Conteúdo |
+|---|---|
+| **Objetivos** | **cabimento** (previsão legal), **adequação** (recurso certo), **tempestividade** (no prazo), **regularidade formal** e inexistência de fatos impeditivos ou extintivos (renúncia, desistência) |
+| **Subjetivos** | **legitimidade** (MP, querelante, réu, procurador ou defensor, art. 577) e **interesse** em recorrer (sucumbência) |
+
+| Efeito | Conteúdo |
+|---|---|
+| **Devolutivo** | transfere ao tribunal o conhecimento da matéria impugnada |
+| **Suspensivo** | impede a eficácia da decisão enquanto pendente o recurso; a apelação de sentença **absolutória** não impede que o réu seja posto em liberdade (art. 596) |
+| **Regressivo** (iterativo) | permite ao **próprio juiz** rever sua decisão (**juízo de retratação**), como no RESE |
+| **Extensivo** (art. 580) | no concurso de agentes, a decisão do recurso de um dos réus, se fundada em motivos que **não sejam de caráter exclusivamente pessoal**, aproveita aos outros |
+
+:::juris Súmulas sobre teoria dos recursos
+- **Súmula 160 do STF**: é nula a decisão do tribunal que acolhe, contra o réu, **nulidade não arguida** no recurso da acusação, ressalvados os casos de recurso de ofício.
+- **Súmula 705 do STF**: a **renúncia** do réu ao direito de apelação, manifestada **sem assistência do defensor**, não impede o conhecimento da apelação por este interposta.
+- **Súmula 713 do STF**: o efeito devolutivo da apelação contra decisões do **júri** é **adstrito aos fundamentos** da sua interposição.
+:::
+
+:::cp me
+Salvo a hipótese de má-fé, a parte não será prejudicada pela interposição de um recurso por outro. Trata-se do princípio da
+a) unirrecorribilidade.
+b) voluntariedade.
+c) dialeticidade.
+d) taxatividade.
+e) fungibilidade.
+= E | Art. 579 do CPP.
+:::
+
+# Recurso em sentido estrito (RESE)
+
+| Hipóteses principais (art. 581) | |
+|---|---|
+| **I** | decisão que **não receber** a denúncia ou a queixa |
+| **II** | que concluir pela **incompetência** do juízo |
+| **III** | que julgar procedentes as **exceções**, salvo a de suspeição |
+| **IV** | que **pronunciar** o réu |
+| **V** | que conceder, negar, arbitrar, cassar ou julgar inidônea a **fiança**, **indeferir** requerimento de prisão preventiva ou **revogá-la**, conceder **liberdade provisória** ou **relaxar** a prisão em flagrante |
+| **VIII** | que decretar a **prescrição** ou julgar, por outro modo, **extinta a punibilidade** |
+| **XV** | que **denegar a apelação** ou a julgar deserta |
+| **XVI** | que ordenar a **suspensão do processo** por questão prejudicial |
+| **XVIII** | que decidir o **incidente de falsidade** |
+| **XXV** | que **recusar homologação** à proposta de **acordo de não persecução penal** |
+
+| Regra | Conteúdo |
+|---|---|
+| **Prazo** (art. 586) | **5 dias** para interpor; **2 dias** para as razões (art. 588) |
+| **Juízo de retratação** (art. 589) | com as razões e contrarrazões, o juiz, em **2 dias**, reforma ou mantém a decisão |
+| **Efeito suspensivo** (art. 584) | em regra **não** tem; tem nas hipóteses de perda da fiança, de denegação da apelação e na pronúncia (suspende apenas o julgamento) |
+
+:::pegadinha Pronúncia é RESE, impronúncia é apelação
+Desde 2008, contra a **impronúncia** e a **absolvição sumária** no júri cabe **apelação** (art. 416 do CPP). Contra a **pronúncia** continua cabendo **RESE** (art. 581, IV). E contra a decisão que **recebe** a denúncia não há recurso previsto: a defesa usa o **habeas corpus**.
+:::
+
+:::cp me
+Contra a decisão que impronuncia o réu, no procedimento do júri, cabe
+a) carta testemunhável.
+b) embargos infringentes.
+c) recurso em sentido estrito.
+d) apelação.
+e) agravo em execução.
+= D | Art. 416 do CPP.
+:::
+
+# Apelação e demais recursos
+
+| Apelação (art. 593) | |
+|---|---|
+| **I** | sentenças definitivas de **condenação ou absolvição** proferidas por juiz singular |
+| **II** | decisões **definitivas ou com força de definitivas**, quando não couber RESE |
+| **III** (júri) | a) **nulidade** posterior à pronúncia; b) sentença do juiz-presidente **contrária à lei** ou à decisão dos jurados; c) **erro ou injustiça** na aplicação da pena ou da medida de segurança; d) decisão dos jurados **manifestamente contrária à prova** dos autos, que só autoriza **um** novo julgamento pelo mesmo motivo (§ 3º) |
+| **Prazos** | **5 dias** para interpor (art. 593) e **8 dias** para razões (art. 600); no **JECrim**, **10 dias** com razões; o **assistente** não habilitado tem **15 dias**, contados do fim do prazo do MP (art. 598) |
+
+| Recurso | Cabimento e prazo |
+|---|---|
+| **Embargos de declaração** (arts. 382 e 619) | ambiguidade, obscuridade, contradição ou omissão; **2 dias** (5 dias no JECrim) |
+| **Embargos infringentes e de nulidade** (art. 609, parágrafo único) | decisão de **segunda instância não unânime** e **desfavorável ao réu**, em apelação, RESE ou agravo em execução; **10 dias**, restritos à matéria da divergência; só a **defesa** pode opor |
+| **Carta testemunhável** (art. 639) | contra a decisão que **denegar** o recurso ou obstar seu seguimento; **48 horas** |
+| **Agravo em execução** (art. 197 da LEP) | contra decisões do juiz da **execução penal**; prazo de **5 dias** (Súmula 700 do STF) |
+| **Recurso extraordinário e especial** | para o STF e o STJ, em **15 dias**, contra decisões de única ou última instância, sem efeito suspensivo em regra |
+
+:::exemplo Na prática
+Um policial militar é absolvido pelo júri da acusação de homicídio em confronto, com base na legítima defesa. O MP apela alegando que a decisão foi **manifestamente contrária à prova** dos autos (art. 593, III, d). Se o tribunal concordar, determina **novo júri**, mas não pode condenar diretamente, por causa da **soberania dos veredictos**. E, se o segundo júri também absolver, não cabe nova apelação pelo **mesmo motivo**.
+:::
+
+:::cp me
+Os embargos infringentes e de nulidade são cabíveis contra decisão de segunda instância
+a) não unânime e desfavorável ao réu.
+b) proferida pelo júri.
+c) de primeiro grau.
+d) não unânime e favorável ao réu.
+e) unânime, favorável ao réu.
+= A | Art. 609, parágrafo único, do CPP.
+:::
+
+# Resumo em pontos-chave
+
+- Princípios: voluntariedade (recurso de ofício como exceção), taxatividade, fungibilidade (salvo má-fé), unirrecorribilidade, MP não desiste, proibição da reformatio in pejus direta e indireta.
+- Pressupostos objetivos (cabimento, adequação, tempestividade, regularidade) e subjetivos (legitimidade e interesse). Efeitos: devolutivo, suspensivo, regressivo, extensivo.
+- Súmulas 160, 705 e 713 do STF.
+- RESE (art. 581): rejeição da denúncia, incompetência, exceções, pronúncia, fiança e prisão, extinção da punibilidade, denegação da apelação, suspensão por prejudicial, falsidade, recusa do ANPP; 5 dias e 2 para razões; retratação em 2 dias.
+- Apelação: sentenças definitivas; júri nas hipóteses do art. 593, III (manifestamente contrária à prova: uma vez); 5 dias e 8 para razões; JECrim 10; assistente 15. Impronúncia e absolvição sumária: apelação.
+- Embargos de declaração (2 dias), infringentes (10 dias, só defesa), carta testemunhável (48h), agravo em execução (5 dias), RE e REsp (15 dias).
+
+# Bateria de questões
+
+:::cp me
+O Ministério Público, interposto o recurso,
+a) poderá desistir dele a qualquer tempo.
+b) não poderá desistir do recurso.
+c) só pode desistir com autorização do juiz.
+d) pode desistir se o réu concordar.
+e) pode desistir até as contrarrazões.
+= B | Art. 576 do CPP.
+:::
+
+:::cp me
+No caso de concurso de agentes, a decisão do recurso interposto por um dos réus, se fundada em motivos que não sejam de caráter exclusivamente pessoal,
+a) depende de recurso de todos.
+b) só beneficia o recorrente.
+c) aproveitará aos outros.
+d) prejudica os demais.
+e) é nula.
+= C | Art. 580 do CPP.
+:::
+
+:::cp me
+Segundo a Súmula 160 do STF, é nula a decisão do tribunal que acolhe, contra o réu, nulidade não arguida no recurso da acusação,
+a) salvo se o réu for reincidente.
+b) salvo no júri.
+c) em qualquer hipótese, sem ressalvas.
+d) ressalvados os casos de recurso de ofício.
+e) salvo nos crimes hediondos.
+= D | Súmula 160 do STF.
+:::
+
+:::cp me
+Cabe recurso em sentido estrito da decisão que
+a) condenar o réu.
+b) não receber a denúncia ou a queixa.
+c) absolver sumariamente o réu no júri.
+d) impronunciar o réu.
+e) receber a denúncia.
+= B | Art. 581, I, do CPP.
+:::
+
+:::cp me
+O prazo para interposição do recurso em sentido estrito é de
+a) 5 dias.
+b) 8 dias.
+c) 10 dias.
+d) 15 dias.
+e) 2 dias.
+= A | Art. 586 do CPP.
+:::
+
+:::cp me
+Cabe recurso em sentido estrito da decisão que recusar homologação à proposta de
+a) colaboração premiada, exclusivamente.
+b) composição civil.
+c) suspensão condicional da pena.
+d) transação penal.
+e) acordo de não persecução penal.
+= E | Art. 581, XXV, do CPP.
+:::
+
+:::cp me
+O prazo para o oferecimento das razões de apelação no procedimento comum é de
+a) 15 dias.
+b) 2 dias.
+c) 8 dias.
+d) 5 dias.
+e) 10 dias.
+= C | Art. 600 do CPP.
+:::
+
+:::cp me
+Nas decisões do júri, a apelação fundada em decisão dos jurados manifestamente contrária à prova dos autos
+a) pode ser interposta quantas vezes forem necessárias.
+b) só autoriza um novo julgamento pelo mesmo motivo.
+c) permite ao tribunal condenar diretamente o réu.
+d) não é cabível.
+e) só pode ser interposta pela defesa.
+= B | Art. 593, § 3º, do CPP.
+:::
+
+:::cp me
+A carta testemunhável é cabível contra a decisão que
+a) concede habeas corpus.
+b) homologa transação penal.
+c) condena o réu.
+d) denega o recurso ou obsta o seu seguimento.
+e) recebe a denúncia.
+= D | Art. 639 do CPP.
+:::
+
+:::cp me
+Segundo a Súmula 700 do STF, o prazo para interposição de agravo contra decisão do juiz da execução penal é de
+a) 10 dias.
+b) 15 dias.
+c) 30 dias.
+d) 2 dias.
+e) 5 dias.
+= E | Súmula 700 do STF.
+:::
