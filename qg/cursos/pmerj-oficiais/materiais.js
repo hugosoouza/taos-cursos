@@ -816,6 +816,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Crimes contra a pessoa e o patrimônio",
+   "f": "pmo-pen-7-ex.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
