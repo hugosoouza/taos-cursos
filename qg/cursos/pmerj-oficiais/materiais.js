@@ -615,6 +615,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "dh-1": [
+  {
+   "n": "Aula em PDF · Legislação e convenções internacionais de direitos humanos",
+   "f": "pmo-dh-1-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "dpm-1": [
   {
    "n": "Aula em PDF · Aplicação e especificidades da lei penal militar",
