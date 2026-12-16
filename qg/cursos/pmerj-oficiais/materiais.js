@@ -734,5 +734,14 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "pen-5": [
+  {
+   "n": "Aula em PDF · Concurso de pessoas",
+   "f": "pmo-pen-5-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };

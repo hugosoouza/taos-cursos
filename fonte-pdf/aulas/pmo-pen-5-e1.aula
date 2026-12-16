@@ -1,0 +1,264 @@
+---
+id: pmo-pen-5-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Concurso de pessoas e de crimes
+etapa: 1
+total: 3
+titulo: Concurso de pessoas
+tempo: 90
+objetivos: Conhecer a teoria monista e suas exceções pluralistas ; Identificar os requisitos do concurso de pessoas ; Distinguir autoria, coautoria, autoria mediata e participação, inclusive pela teoria do domínio do fato ; Aplicar as regras de comunicabilidade das circunstâncias (art. 30) e de punibilidade da participação (art. 31)
+---
+# Introdução
+
+Muitos crimes que chegam ao conhecimento da polícia são praticados por **mais de uma pessoa**: o roubo com um que aponta a arma e outro que dirige a moto, o tráfico com o gerente e os "vapores", o furto com o olheiro. Para registrar corretamente a ocorrência e para a prova, você precisa saber **quem responde pelo quê**.
+
+O tema é o **concurso de pessoas** (arts. 29 a 31 do CP). Ele responde a perguntas como: o motorista do roubo é coautor ou partícipe? Quem mandou matar responde pelo homicídio? O comparsa que só queria furtar responde pelo latrocínio cometido pelo outro?
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Teoria monista**: todos respondem pelo **mesmo crime**, na medida de sua culpabilidade (art. 29).
+- Requisitos: **pluralidade de agentes e condutas**, **relevância causal**, **liame subjetivo** (não precisa de acordo prévio) e **identidade de infração**.
+- **Participação de menor importância**: redução de **1/6 a 1/3**. **Cooperação dolosamente distinta**: pena do crime menos grave, aumentada até **metade** se o resultado era previsível.
+- **Circunstâncias pessoais não se comunicam, salvo quando elementares** do crime (art. 30).
+- Participação só é punível se o crime chega **ao menos a ser tentado** (art. 31).
+:::
+
+# Teoria adotada
+
+:::doc Código Penal, art. 29
+Art. 29 - Quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas, na medida de sua culpabilidade.
+§ 1º - Se a participação for de menor importância, a pena pode ser diminuída de um sexto a um terço.
+§ 2º - Se algum dos concorrentes quis participar de crime menos grave, ser-lhe-á aplicada a pena deste; essa pena será aumentada até metade, na hipótese de ter sido previsível o resultado mais grave.
+:::
+
+O CP adotou a teoria **monista** (ou unitária): todos os que concorrem para o crime respondem pelo **mesmo crime**. A expressão "na medida de sua culpabilidade" permite que as penas sejam **diferentes**, conforme a participação de cada um. Por isso se fala em teoria monista **temperada**.
+
+| Exceção pluralista | Quem responde por qual crime |
+|---|---|
+| **Aborto** | a gestante que consente responde pelo art. **124**; quem provoca o aborto com o consentimento dela, pelo art. **126** |
+| **Corrupção** | o particular que oferece vantagem: **corrupção ativa** (art. 333); o funcionário que a aceita: **corrupção passiva** (art. 317) |
+| **Falso testemunho** | a testemunha que mente: art. **342**; quem dá dinheiro para ela mentir: art. **343** |
+| **Facilitação de fuga** | quem promove ou facilita a fuga de preso responde pelo art. **351**; o preso que foge sem violência não comete crime (a fuga com violência é o art. 352) |
+
+# Requisitos do concurso de pessoas
+
+| Requisito | Observação |
+|---|---|
+| **Pluralidade de agentes e de condutas** | duas ou mais pessoas, cada uma com sua conduta |
+| **Relevância causal** de cada conduta | a contribuição precisa ter influído no crime |
+| **Liame subjetivo** | **vontade de cooperar** com a conduta alheia; **não exige ajuste prévio**: basta que um adira conscientemente à conduta do outro |
+| **Identidade de infração** | todos concorrem para o mesmo crime (ressalvadas as exceções pluralistas) |
+
+:::atencao
+Sem liame subjetivo, não há concurso de pessoas. Se duas pessoas, sem saber uma da outra, atiram ao mesmo tempo na mesma vítima, há **autoria colateral**: cada uma responde pelo que causou. Se não for possível saber qual tiro matou, há **autoria incerta**, e ambas respondem por **tentativa** de homicídio.
+:::
+
+:::exemplo Na prática
+A empregada doméstica, com raiva da patroa, deixa a porta dos fundos aberta de propósito ao perceber que um ladrão rondava a casa, sem que ele saiba disso. O ladrão entra e furta. A empregada é **partícipe** do furto, porque aderiu conscientemente à conduta dele (liame subjetivo unilateral basta). O ladrão, que nada sabia, responde sozinho como autor.
+:::
+
+# Autoria e participação
+
+## Teorias sobre a autoria
+
+| Teoria | Quem é autor |
+|---|---|
+| **Restritiva** (objetivo-formal) | quem pratica o **verbo** do tipo; os demais são partícipes |
+| **Extensiva** | todos que contribuem para o resultado, sem distinção |
+| **Domínio do fato** (Welzel, Roxin) | quem tem o **controle** sobre a realização do crime: decide se, quando e como ele ocorre, ainda que não pratique o verbo |
+
+A doutrina brasileira parte da teoria **restritiva**, complementada pela teoria do **domínio do fato** para explicar o **autor intelectual**, o **autor mediato** e a **coautoria funcional**.
+
+| Figura | Conceito | Exemplo |
+|---|---|---|
+| **Autor imediato** | executa pessoalmente o verbo | quem atira |
+| **Coautor** | divide com outros a execução, com **divisão de tarefas** (domínio funcional) | no roubo, um aponta a arma e o outro recolhe os pertences |
+| **Autor intelectual** | planeja e comanda, com domínio do fato | o chefe da milícia que ordena a execução |
+| **Autor mediato** | usa **outra pessoa como instrumento**, que age sem culpabilidade ou sem dolo | quem usa inimputável, quem provoca erro de tipo em terceiro, quem coage alguém irresistivelmente |
+| **Partícipe** | **contribui** sem realizar o verbo nem ter o domínio: **induz** (cria a ideia), **instiga** (reforça a ideia existente) ou **auxilia** (ajuda material) | quem empresta a arma sabendo para que será usada |
+
+:::pegadinha Domínio do fato não é responsabilidade objetiva
+A teoria do domínio do fato **não** autoriza punir alguém só porque ocupa posição de chefia. É preciso demonstrar que a pessoa efetivamente **controlou** a realização do crime. O cargo, por si só, não prova o domínio.
+:::
+
+## Natureza da participação
+
+A participação é **acessória**: depende da conduta do autor. O CP é interpretado segundo a teoria da **acessoriedade limitada**: para punir o partícipe, basta que o autor tenha praticado fato **típico e ilícito**, ainda que ele não seja culpável.
+
+:::doc Código Penal, art. 31
+Art. 31 - O ajuste, a determinação ou instigação e o auxílio, salvo disposição expressa em contrário, não são puníveis, se o crime não chega, pelo menos, a ser tentado.
+:::
+
+:::cp me
+A, chefe de uma organização criminosa, ordena que B mate um desafeto, o que B faz. Pela teoria do domínio do fato,
+a) apenas B responde.
+b) A responde por associação criminosa, apenas.
+c) A não responde, pois não praticou o verbo matar.
+d) A é autor intelectual do homicídio, pois tinha o domínio sobre a realização do crime.
+e) A é mero partícipe de menor importância.
+= D | O autor intelectual tem o domínio do fato.
+:::
+
+# Regras especiais
+
+## Participação de menor importância e cooperação dolosamente distinta
+
+| Regra | Aplicação |
+|---|---|
+| **Menor importância** (§ 1º) | só para o **partícipe** cuja contribuição foi pequena (não se aplica ao coautor); redução de **1/6 a 1/3** |
+| **Cooperação dolosamente distinta** (§ 2º) | o concorrente quis participar de crime **menos grave**: responde pelo menos grave; se o resultado mais grave era **previsível**, a pena é aumentada **até a metade** |
+
+:::exemplo Na prática
+A e B combinam furtar uma casa que acreditam estar vazia. A fica do lado de fora vigiando. Lá dentro, B encontra o morador e o mata para garantir a subtração. B responde por **latrocínio**. A quis participar de **furto**: responde por furto, com a pena aumentada até a metade se a morte era previsível (art. 29, § 2º). Mas se A sabia que B estava armado e que o morador poderia estar em casa, a jurisprudência tende a reconhecer que A **assumiu o risco** e também responde por latrocínio.
+:::
+
+## Comunicabilidade das circunstâncias
+
+:::doc Código Penal, art. 30
+Art. 30 - Não se comunicam as circunstâncias e as condições de caráter pessoal, salvo quando elementares do crime.
+:::
+
+| Situação | Efeito |
+|---|---|
+| Circunstância **pessoal** que **não** é elementar (reincidência, motivo torpe) | **não se comunica** aos demais |
+| Circunstância **pessoal** que **é elementar** do tipo (a condição de **funcionário público** no peculato) | **comunica-se** ao coautor ou partícipe que **sabia** dela |
+| Circunstância **objetiva** (emprego de arma, meio cruel) | comunica-se a quem **sabia** dela |
+
+:::cp me
+Um particular ajuda um servidor público, sabendo dessa condição, a desviar dinheiro da repartição de que o servidor tem a posse em razão do cargo. O particular responde por
+a) favorecimento real.
+b) nenhum crime.
+c) furto.
+d) apropriação indébita.
+e) peculato, pois a condição de funcionário público é elementar do crime e se comunica a ele.
+= E | Art. 30 do CP.
+:::
+
+## Outras regras
+
+| Ponto | Regra |
+|---|---|
+| **Crime culposo** | admite **coautoria** (dois motoristas que combinam um racha), mas **não participação**, segundo a doutrina majoritária |
+| **Crime de mão própria** | em regra, não admite coautoria, mas admite **participação** (o advogado que instrui a testemunha a mentir) |
+| **Conivência** | a mera presença ou o silêncio de quem não tem dever de agir **não** é participação |
+| **Participação por omissão** | só quando o omitente tinha **dever de agir** (garantidor) |
+| **Crimes plurissubjetivos** | o concurso é **necessário** (associação criminosa, rixa) e as regras do art. 29 não se aplicam da mesma forma |
+
+# Resumo em pontos-chave
+
+- Teoria monista temperada (art. 29): mesmo crime, pena conforme a culpabilidade. Exceções pluralistas: aborto (124 x 126), corrupção (317 x 333), falso testemunho (342 x 343).
+- Requisitos: pluralidade de agentes e condutas, relevância causal, liame subjetivo (dispensa ajuste prévio) e identidade de infração. Sem liame: autoria colateral; se incerta, tentativa para todos.
+- Autoria: restritiva + domínio do fato. Coautoria funcional, autor intelectual e autor mediato. Domínio do fato não é responsabilidade pelo cargo.
+- Participação: induzir, instigar, auxiliar. Acessoriedade limitada (fato típico e ilícito). Impunível se o crime não é ao menos tentado (art. 31).
+- Menor importância: partícipe, redução de 1/6 a 1/3. Cooperação dolosamente distinta: pena do crime menos grave, aumentada até metade se previsível o mais grave.
+- Art. 30: circunstâncias pessoais não se comunicam, salvo elementares (peculato com particular ciente).
+- Culposo: coautoria sim, participação não. Mão própria: participação sim. Conivência impune.
+
+# Bateria de questões
+
+:::cp me
+Quanto ao concurso de pessoas, o Código Penal adotou, como regra, a teoria
+a) monista ou unitária.
+b) da acessoriedade extrema.
+c) extensiva pura.
+d) pluralista.
+e) dualista.
+= A | Todos respondem pelo mesmo crime, na medida de sua culpabilidade.
+:::
+
+:::cp me
+É exceção pluralista à teoria monista
+a) o latrocínio.
+b) o roubo praticado por dois agentes.
+c) a corrupção ativa e a corrupção passiva.
+d) o homicídio praticado em coautoria.
+e) o furto com participação de menor importância.
+= C | Cada um responde por crime diferente.
+:::
+
+:::cp me
+Para a configuração do concurso de pessoas, o liame subjetivo
+a) exige acordo prévio entre os agentes.
+b) dispensa ajuste prévio, bastando a adesão consciente de um à conduta do outro.
+c) é dispensável.
+d) exige que todos pratiquem o verbo do tipo.
+e) exige reunião física dos agentes.
+= B | O liame pode ser unilateral.
+:::
+
+:::cp me
+Dois atiradores, sem saber um do outro, disparam contra a mesma vítima, que morre. Não é possível saber qual disparo causou a morte. Ambos respondem por
+a) tentativa de homicídio, por se tratar de autoria incerta.
+b) homicídio culposo.
+c) nenhum crime.
+d) participação em homicídio.
+e) homicídio consumado, em coautoria.
+= A | Sem liame, não há concurso; na dúvida, aplica-se a solução mais favorável.
+:::
+
+:::cp me
+Quem se vale de um inimputável para praticar um crime é
+a) conivente.
+b) partícipe.
+c) autor mediato.
+d) coautor.
+e) autor colateral.
+= C | O inimputável é usado como instrumento.
+:::
+
+:::cp me
+Pela teoria da acessoriedade limitada, para que o partícipe seja punido, basta que o autor tenha praticado fato
+a) típico, ilícito, culpável e punível.
+b) apenas culpável.
+c) típico.
+d) típico e ilícito.
+e) típico, ilícito e culpável.
+= D | É a teoria majoritária.
+:::
+
+:::cp me
+O ajuste, a determinação ou instigação e o auxílio, salvo disposição expressa em contrário,
+a) são punidos como tentativa.
+b) são punidos com metade da pena.
+c) são contravenções.
+d) são sempre puníveis.
+e) não são puníveis se o crime não chega, pelo menos, a ser tentado.
+= E | Art. 31 do CP.
+:::
+
+:::cp me
+Se a participação for de menor importância, a pena
+a) é substituída por multa.
+b) pode ser diminuída de um sexto a um terço.
+c) pode ser diminuída de um a dois terços.
+d) é reduzida pela metade.
+e) é a mesma do autor.
+= B | Art. 29, § 1º, do CP.
+:::
+
+:::cp me
+Se um dos concorrentes quis participar de crime menos grave, e o resultado mais grave era previsível,
+a) responde pelo crime menos grave, sem aumento.
+b) responde pelos dois crimes em concurso.
+c) responde pelo crime mais grave.
+d) responde pelo crime menos grave, com a pena aumentada até metade.
+e) fica isento de pena.
+= D | Art. 29, § 2º, do CP.
+:::
+
+:::cp me
+Segundo o Código Penal, as circunstâncias e as condições de caráter pessoal
+a) comunicam-se apenas nos crimes hediondos.
+b) nunca se comunicam.
+c) comunicam-se apenas ao partícipe.
+d) sempre se comunicam.
+e) não se comunicam, salvo quando elementares do crime.
+= E | Art. 30 do CP.
+:::
