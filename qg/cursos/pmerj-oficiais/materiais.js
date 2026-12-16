@@ -958,5 +958,14 @@ window.TATICO_PDF = {
     3
    ]
   }
+ ],
+ "ppen-1": [
+  {
+   "n": "Aula em PDF · Princípios e sistemas processuais penais",
+   "f": "pmo-ppen-1-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
