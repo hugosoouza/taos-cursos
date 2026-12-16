@@ -689,6 +689,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Crimes militares",
+   "f": "pmo-dpm-3-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ],
  "pen-1": [
