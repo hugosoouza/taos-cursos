@@ -38,6 +38,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Infrações administrativas na Lei de Responsabilidade Fiscal",
+   "f": "pmo-adm-10-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "adm-2": [
