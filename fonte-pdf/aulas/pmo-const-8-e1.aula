@@ -1,0 +1,276 @@
+---
+id: pmo-const-8-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Constitucional
+materia_curta: Direito Constitucional
+assunto: Defesa do Estado e segurança pública
+etapa: 1
+total: 3
+titulo: Defesa do Estado e das instituições democráticas
+tempo: 90
+objetivos: Distinguir estado de defesa e estado de sítio quanto a hipóteses, controle, prazo e medidas ; Conhecer o papel do Congresso e dos Conselhos no sistema constitucional de crises ; Dominar o art. 142: Forças Armadas, garantia da lei e da ordem e regras dos militares ; Resolver questões no estilo Cesgranrio sobre defesa do Estado
+---
+# Introdução
+
+O Título V da Constituição trata da **defesa do Estado e das instituições democráticas**. Ele reúne três assuntos: o **sistema constitucional de crises** (estado de defesa e estado de sítio), as **Forças Armadas** e a **segurança pública**. Nesta etapa você vai estudar os dois primeiros; o art. 144 fica para a próxima.
+
+As medidas de crise são excepcionais e temporárias. Elas permitem restringir direitos fundamentais para restaurar a normalidade, mas sempre com controle do Congresso, do Judiciário e com prazo. Para o oficial da PM, o tema importa duas vezes: a polícia militar é quem executa boa parte dessas medidas, e a corporação é força auxiliar e reserva do Exército.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Estado de defesa**: Presidente **decreta** e submete ao Congresso em **24 horas** (controle **posterior**); locais **restritos e determinados**; até **30 dias**, prorrogável **uma vez**.
+- **Estado de sítio**: Presidente **solicita autorização** ao Congresso (controle **prévio**, **maioria absoluta**); comoção grave nacional ou guerra.
+- Nos dois: ouvir o **Conselho da República** e o **Conselho de Defesa Nacional** (pareceres **não vinculantes**).
+- **Forças Armadas**: hierarquia e disciplina; autoridade suprema do **Presidente**; defesa da Pátria, garantia dos poderes constitucionais e, por iniciativa de qualquer deles, da **lei e da ordem**.
+:::
+
+# Estado de defesa
+
+:::doc Constituição Federal, art. 136, caput
+Art. 136. O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, decretar estado de defesa para preservar ou prontamente restabelecer, em locais restritos e determinados, a ordem pública ou a paz social ameaçadas por grave e iminente instabilidade institucional ou atingidas por calamidades de grandes proporções na natureza.
+:::
+
+| Ponto | Regra |
+|---|---|
+| Hipóteses | ordem pública ou paz social ameaçadas por **grave e iminente instabilidade institucional** ou atingidas por **calamidades de grandes proporções na natureza** |
+| Abrangência | **locais restritos e determinados** |
+| Prazo | até **30 dias**, prorrogável **uma vez** por igual período |
+| Controle político | decreto submetido ao **Congresso** em **24 horas**; decisão por **maioria absoluta** em **10 dias**; se rejeitado, cessa imediatamente |
+| Medidas | restrições ao direito de **reunião**, ainda que exercida no seio de associações, ao **sigilo de correspondência** e ao **sigilo de comunicação telegráfica e telefônica**; **ocupação e uso temporário** de bens e serviços públicos, na hipótese de calamidade |
+
+## Prisão no estado de defesa
+
+A Constituição cerca a prisão de garantias mesmo durante a crise (art. 136, § 3º):
+
+- a prisão por crime contra o Estado, determinada pelo **executor da medida**, será comunicada **imediatamente ao juiz competente**, que a relaxará se não for legal, facultado ao preso requerer exame de corpo de delito;
+- a comunicação deve vir acompanhada de declaração do estado físico e mental do preso;
+- a prisão não pode ser superior a **10 dias**, salvo quando autorizada pelo Judiciário;
+- é **vedada a incomunicabilidade** do preso.
+
+:::exemplo Na prática
+Imagine um estado de defesa decretado em municípios atingidos por enchentes de grandes proporções. A PMERJ pode ser empregada na execução das medidas, como o uso temporário de prédios públicos para abrigos. Se um oficial executor determinar a prisão de alguém por crime contra o Estado, deve comunicá-la ao juiz na hora, e o preso não pode ficar incomunicável.
+:::
+
+:::cp me
+O estado de defesa
+a) depende de autorização prévia do Congresso Nacional.
+b) é decretado pelo Presidente, que o submete ao Congresso em 24 horas, e abrange locais restritos e determinados.
+c) pode durar todo o tempo que perdurar a guerra.
+d) autoriza a busca e apreensão em domicílio sem ordem judicial.
+e) dispensa a oitiva do Conselho da República.
+= B | Arts. 136, caput, e 136, § 4º. O controle do Congresso é posterior.
+:::
+
+# Estado de sítio
+
+:::doc Constituição Federal, art. 137
+Art. 137. O Presidente da República pode, ouvidos o Conselho da República e o Conselho de Defesa Nacional, solicitar ao Congresso Nacional autorização para decretar o estado de sítio nos casos de:
+I - comoção grave de repercussão nacional ou ocorrência de fatos que comprovem a ineficácia de medida tomada durante o estado de defesa;
+II - declaração de estado de guerra ou resposta a agressão armada estrangeira.
+Parágrafo único. O Presidente da República, ao solicitar autorização para decretar o estado de sítio ou sua prorrogação, relatará os motivos determinantes do pedido, devendo o Congresso Nacional decidir por maioria absoluta.
+:::
+
+| | Inciso I (comoção grave) | Inciso II (guerra) |
+|---|---|---|
+| Prazo | até **30 dias**, prorrogável **cada vez** por até 30 dias | **todo o tempo** da guerra ou agressão |
+| Medidas | só as do **art. 139** | qualquer garantia constitucional pode ser suspensa, desde que prevista no decreto |
+
+:::doc Constituição Federal, art. 139
+Art. 139. Na vigência do estado de sítio decretado com fundamento no art. 137, I, só poderão ser tomadas contra as pessoas as seguintes medidas:
+I - obrigação de permanência em localidade determinada;
+II - detenção em edifício não destinado a acusados ou condenados por crimes comuns;
+III - restrições relativas à inviolabilidade da correspondência, ao sigilo das comunicações, à prestação de informações e à liberdade de imprensa, radiodifusão e televisão, na forma da lei;
+IV - suspensão da liberdade de reunião;
+V - busca e apreensão em domicílio;
+VI - intervenção nas empresas de serviços públicos;
+VII - requisição de bens.
+Parágrafo único. Não se inclui nas restrições do inciso III a difusão de pronunciamentos de parlamentares efetuados em suas Casas Legislativas, desde que liberada pela respectiva Mesa.
+:::
+
+:::pegadinha Defesa x sítio
+Busca e apreensão em domicílio e restrição à **liberdade de imprensa** só aparecem no **estado de sítio**. No estado de defesa, as restrições são menores: reunião, correspondência e comunicações. E a prorrogação também difere: no estado de defesa, **uma vez**; no sítio por comoção grave, **sucessivas vezes**, sempre por até 30 dias e com nova autorização.
+:::
+
+## Controle
+
+| Controle | Estado de defesa | Estado de sítio |
+|---|---|---|
+| **Político prévio** | não há | autorização do Congresso por **maioria absoluta** |
+| **Político concomitante** | comissão de **5** parlamentares designada pela Mesa (art. 140) | comissão de **5** parlamentares (art. 140) |
+| **Político posterior** | Presidente relata ao Congresso as medidas adotadas, ao fim da medida (art. 141, parágrafo único) | idem |
+| **Judicial** | ilegalidades podem ser levadas ao Judiciário; os executores respondem pelos ilícitos (art. 141) | idem |
+
+O Congresso permanece em funcionamento até o término das medidas coercitivas (art. 138, § 3º). Se estiver em recesso quando o estado de defesa for decretado, será convocado extraordinariamente em **5 dias**.
+
+:::cp me
+Na vigência de estado de sítio decretado por comoção grave de repercussão nacional, pode ser adotada a medida de
+a) cassação de mandatos parlamentares.
+b) dissolução do Congresso Nacional.
+c) suspensão de todos os direitos fundamentais.
+d) busca e apreensão em domicílio.
+e) pena de morte.
+= D | É o art. 139, V. As medidas do inciso I do art. 137 são apenas as do rol do art. 139.
+:::
+
+# Forças Armadas
+
+:::doc Constituição Federal, art. 142, caput
+Art. 142. As Forças Armadas, constituídas pela Marinha, pelo Exército e pela Aeronáutica, são instituições nacionais permanentes e regulares, organizadas com base na hierarquia e na disciplina, sob a autoridade suprema do Presidente da República, e destinam-se à defesa da Pátria, à garantia dos poderes constitucionais e, por iniciativa de qualquer destes, da lei e da ordem.
+:::
+
+## Garantia da lei e da ordem
+
+O emprego das Forças Armadas na **garantia da lei e da ordem (GLO)** é regulado pela **LC nº 97/1999** e depende de decisão do **Presidente da República**, por iniciativa própria ou a pedido de qualquer dos Poderes. Ele ocorre depois de esgotados os instrumentos de segurança pública do art. 144, de forma episódica, em área previamente definida e por tempo limitado.
+
+:::juris Não existe poder moderador militar
+O STF afirmou que o art. 142 **não autoriza** intervenção militar sobre os Poderes nem atribui às Forças Armadas papel de **poder moderador**. A "autoridade suprema" do Presidente é limitada pela própria Constituição, e o emprego das Forças Armadas não pode ser usado contra os outros Poderes (ADI 6.457).
+:::
+
+## Regras dos militares (art. 142, § 3º)
+
+| Regra | Conteúdo |
+|---|---|
+| Sindicalização e greve | **proibidas** ao militar |
+| Filiação partidária | vedada enquanto em **serviço ativo** |
+| Cargo civil | militar que toma posse em cargo civil **permanente** é transferido para a **reserva**, ressalvadas as acumulações admitidas pela Constituição |
+| Perda do posto | o oficial só perde o posto e a patente se julgado **indigno** ou **incompatível** com o oficialato, por decisão de tribunal militar de caráter permanente (em tempo de paz) ou de tribunal especial (em guerra) |
+| Condenação | oficial condenado a pena privativa de liberdade **superior a 2 anos**, por sentença transitada em julgado, será submetido ao julgamento de indignidade |
+
+Essas regras alcançam também os **militares dos Estados** (PM e Corpo de Bombeiros), por força do **art. 42, § 1º**, que manda aplicar a eles o art. 142, §§ 2º e 3º.
+
+:::atencao
+O art. 142, § 2º, diz que **não caberá habeas corpus** em relação a punições disciplinares militares. O STF interpreta a regra de modo restrito: o HC não serve para discutir o **mérito** da punição, mas cabe para examinar a **legalidade** (competência, cerimonial, pena prevista em lei).
+:::
+
+## Serviço militar
+
+O serviço militar é **obrigatório** nos termos da lei (art. 143). Às Forças Armadas compete atribuir serviço alternativo a quem alegar **imperativo de consciência**. As **mulheres** e os **eclesiásticos** ficam isentos do serviço militar obrigatório em tempo de paz, sujeitos a outros encargos que a lei lhes atribuir.
+
+:::cp me
+Policial militar do Estado punido com prisão disciplinar impetra habeas corpus alegando que a autoridade que o puniu não tinha competência. Segundo o STF, o habeas corpus
+a) cabe para rediscutir a conveniência da punição.
+b) só cabe para militares das Forças Armadas.
+c) deve ser impetrado no STM.
+d) não cabe em nenhuma hipótese contra punição disciplinar militar.
+e) cabe para examinar a legalidade da punição, mas não o seu mérito.
+= E | A vedação do art. 142, § 2º, alcança o mérito, não os pressupostos de legalidade.
+:::
+
+# Resumo em pontos-chave
+
+- Título V: estado de defesa, estado de sítio, Forças Armadas e segurança pública.
+- Estado de defesa: Presidente decreta, ouvidos os Conselhos; locais restritos; instabilidade institucional ou calamidade; 30 dias, prorrogável uma vez; Congresso em 24 horas, decide por maioria absoluta em 10 dias.
+- Medidas da defesa: reunião, correspondência, comunicações; ocupação de bens públicos na calamidade. Prisão comunicada ao juiz, máximo 10 dias sem autorização judicial, vedada a incomunicabilidade.
+- Estado de sítio: autorização prévia do Congresso por maioria absoluta; comoção grave nacional, ineficácia do estado de defesa, guerra ou agressão estrangeira.
+- Sítio por comoção: 30 dias, prorrogável cada vez por até 30; medidas só do art. 139 (incluem busca domiciliar e restrições à imprensa). Sítio por guerra: enquanto durar.
+- Comissão de 5 parlamentares acompanha; executores respondem por ilícitos.
+- Forças Armadas: Marinha, Exército, Aeronáutica; hierarquia e disciplina; Presidente; defesa da Pátria, poderes constitucionais, lei e ordem; sem poder moderador (ADI 6.457).
+- Militares: sem greve e sindicato; sem filiação partidária na ativa; regras valem para PM e CBM (art. 42, § 1º).
+- HC contra punição disciplinar: só para legalidade.
+
+# Bateria de questões
+
+:::cp me
+Antes de decretar o estado de defesa, o Presidente da República deve
+a) realizar plebiscito.
+b) obter autorização do Congresso Nacional.
+c) ouvir o Conselho da República e o Conselho de Defesa Nacional.
+d) obter autorização do STF.
+e) consultar os Governadores dos Estados atingidos.
+= C | É o art. 136, caput. Os pareceres não vinculam o Presidente.
+:::
+
+:::cp me
+O estado de defesa terá duração máxima de
+a) 30 dias, prorrogável uma vez por igual período.
+b) 30 dias, prorrogável sucessivamente.
+c) 60 dias, improrrogáveis.
+d) 90 dias, prorrogável uma vez.
+e) 10 dias, improrrogáveis.
+= A | É o art. 136, § 2º.
+:::
+
+:::cp me
+Na vigência do estado de defesa, a prisão por crime contra o Estado
+a) dispensa comunicação ao juiz.
+b) só pode ser determinada pelo STF.
+c) pode ser mantida por tempo indeterminado.
+d) não poderá ser superior a dez dias, salvo quando autorizada pelo Poder Judiciário.
+e) permite a incomunicabilidade do preso.
+= D | É o art. 136, § 3º, III. A incomunicabilidade é vedada.
+:::
+
+:::cp me
+O Congresso Nacional decide sobre o pedido de autorização para decretar o estado de sítio por
+a) unanimidade.
+b) maioria simples.
+c) maioria absoluta.
+d) três quintos.
+e) dois terços.
+= C | É o art. 137, parágrafo único.
+:::
+
+:::cp me
+É hipótese de decretação do estado de sítio
+a) calamidade de grandes proporções na natureza em local restrito.
+b) ineficácia de medida tomada durante o estado de defesa.
+c) greve de servidores civis.
+d) descumprimento de ordem judicial por Estado-membro.
+e) crise fiscal de Estado-membro.
+= B | É o art. 137, I. Calamidade em local restrito é caso de estado de defesa.
+:::
+
+:::cp me
+Decretado estado de sítio em razão de declaração de estado de guerra, ele poderá ser decretado
+a) por todo o tempo que perdurar a guerra ou a agressão armada estrangeira.
+b) por no máximo 90 dias.
+c) por um ano.
+d) apenas em locais restritos.
+e) por no máximo 30 dias.
+= A | É o art. 138, § 1º.
+:::
+
+:::cp me
+Não se inclui nas restrições à liberdade de imprensa durante o estado de sítio
+a) a divulgação de notícias sobre operações militares.
+b) qualquer transmissão de rádio e televisão.
+c) a publicação de opiniões políticas em jornais.
+d) a divulgação de informações por órgãos estrangeiros.
+e) a difusão de pronunciamentos de parlamentares em suas Casas, desde que liberada pela Mesa.
+= E | É o art. 139, parágrafo único.
+:::
+
+:::cp me
+As Forças Armadas destinam-se à defesa da Pátria, à garantia dos poderes constitucionais e, por iniciativa de qualquer destes,
+a) à arbitragem de conflitos entre os Poderes.
+b) da lei e da ordem.
+c) ao policiamento ostensivo nas cidades.
+d) à fiscalização eleitoral.
+e) à intervenção nos Estados.
+= B | É o art. 142, caput.
+:::
+
+:::cp me
+Aos militares, inclusive aos dos Estados, a Constituição
+a) permite a filiação partidária na ativa.
+b) assegura a sindicalização, mas proíbe a greve.
+c) permite greve apenas em tempo de paz.
+d) assegura o direito de greve, nos termos da lei.
+e) proíbe a sindicalização e a greve.
+= E | Art. 142, § 3º, IV, aplicável aos militares estaduais pelo art. 42, § 1º.
+:::
+
+:::cp me
+Ficam isentos do serviço militar obrigatório em tempo de paz
+a) os filhos de militares.
+b) os maiores de 30 anos.
+c) as mulheres e os eclesiásticos, sujeitos a outros encargos que a lei lhes atribuir.
+d) os estudantes universitários.
+e) os servidores públicos.
+= C | É o art. 143, § 2º.
+:::

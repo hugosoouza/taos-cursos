@@ -538,5 +538,14 @@ window.TATICO_PDF = {
     5
    ]
   }
+ ],
+ "const-8": [
+  {
+   "n": "Aula em PDF · Defesa do Estado e das instituições democráticas",
+   "f": "pmo-const-8-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
