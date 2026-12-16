@@ -786,6 +786,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Lei Brasileira de Inclusão e Convenção sobre os Direitos da Pessoa com Deficiência com seu Protocolo Facultativo",
+   "f": "pmo-dh-6-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ],
  "dpm-1": [
