@@ -412,6 +412,20 @@ window.TATICO_PDF = {
    "a": [
     4
    ]
+  },
+  {
+   "n": "Aula em PDF · Cidadania, direitos políticos e partidos políticos",
+   "f": "pmo-const-4-e5.pdf",
+   "a": [
+    5
+   ]
+  },
+  {
+   "n": "Aula em PDF · Plebiscito, referendo, perda e suspensão dos direitos políticos e inelegibilidades",
+   "f": "pmo-const-4-e6.pdf",
+   "a": [
+    6
+   ]
   }
  ]
 };
