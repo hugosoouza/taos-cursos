@@ -361,6 +361,20 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · ADI, ADC, ADO e ADPF",
+   "f": "pmo-const-3-e3.pdf",
+   "a": [
+    3
+   ]
+  },
+  {
+   "n": "Aula em PDF · Súmula vinculante (Lei nº 11.417/2006)",
+   "f": "pmo-const-3-e4.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
