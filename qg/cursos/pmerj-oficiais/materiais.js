@@ -622,6 +622,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Crime militar, imputabilidade e concurso de agentes",
+   "f": "pmo-dpm-1-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "pen-1": [

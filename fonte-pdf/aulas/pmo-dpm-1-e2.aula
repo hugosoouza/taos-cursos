@@ -1,0 +1,300 @@
+---
+id: pmo-dpm-1-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal Militar
+materia_curta: Penal Militar
+assunto: Parte geral do Código Penal Militar
+etapa: 2
+total: 3
+titulo: Crime militar, imputabilidade e concurso de agentes
+tempo: 90
+objetivos: Enquadrar um fato nas hipóteses do art. 9º do CPM, inclusive após a Lei 13.491/2017 ; Aplicar as regras do CPM sobre tentativa, erro, coação e obediência hierárquica ; Distinguir o estado de necessidade justificante do exculpante ; Dominar imputabilidade e concurso de agentes no CPM, com as mudanças da Lei 14.688/2023
+---
+# Introdução
+
+O **art. 9º do CPM** é o artigo mais cobrado da matéria. É ele que diz quando um fato é **crime militar** e, portanto, quando a Justiça Militar será competente. Depois de enquadrar o fato, você precisa saber se o agente responde por ele: aí entram a teoria do crime no CPM, a **imputabilidade** e o **concurso de agentes**.
+
+O CPM segue a mesma estrutura do CP (fato típico, ilícito e culpável), mas tem soluções próprias que a banca adora: a tentativa que pode receber a pena do crime consumado, o estado de necessidade em duas versões, a coação que não pode ser alegada no crime contra o dever militar e a obediência hierárquica com regra específica.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Art. 9º, I**: crimes só do CPM ou nele definidos de modo diverso, **qualquer que seja o agente**. **Art. 9º, II**: crimes do CPM **e da legislação penal** praticados por militar da ativa nas situações das alíneas.
+- **Tentativa**: redução de 1/3 a 2/3, mas o juiz pode aplicar a pena do **consumado** em caso de **excepcional gravidade** (art. 30, parágrafo único).
+- **Estado de necessidade**: **justificante** (art. 43) e **exculpante** (art. 39). Teoria **diferenciadora**.
+- **Coação moral** não pode ser invocada nos crimes com **violação do dever militar**; só a coação física (art. 40).
+:::
+
+# O crime militar do art. 9º
+
+Crime militar, no Brasil, é definido pelo critério **legal** (*ratione legis*): é crime militar o que a lei diz que é, e o art. 9º do CPM é a lei que diz.
+
+| Inciso | Quais crimes | Sujeito ativo |
+|---|---|---|
+| **I** | os crimes previstos no CPM quando **definidos de modo diverso** na lei penal comum, ou **nela não previstos** | **qualquer pessoa**, salvo disposição especial |
+| **II** | os crimes previstos no CPM **e os previstos na legislação penal**, quando praticados nas situações das alíneas *a* a *e* | **militar** em situação de atividade |
+| **III** | os crimes praticados contra as instituições militares nas situações das alíneas *a* a *d* | militar da **reserva**, **reformado** ou **civil** |
+
+## As alíneas do inciso II
+
+| Alínea | Situação |
+|---|---|
+| **a** | militar da ativa contra **militar na mesma situação** |
+| **b** | militar da ativa, em **lugar sujeito à administração militar**, contra militar da reserva, reformado ou civil |
+| **c** | militar **em serviço** ou **atuando em razão da função**, em comissão de natureza militar ou em formatura, **ainda que fora** do lugar sujeito à administração militar, contra militar da reserva, reformado ou civil |
+| **d** | militar durante **manobras ou exercício**, contra militar da reserva, reformado ou civil |
+| **e** | militar da ativa contra o **patrimônio sob a administração militar** ou contra a **ordem administrativa militar** |
+
+:::doc Lei 13.491/2017 (síntese da mudança)
+Antes de 2017, o inciso II alcançava apenas os crimes **previstos no CPM** com igual definição na lei comum. A Lei 13.491/2017 acrescentou a expressão **"e os previstos na legislação penal"**. Desde então, crimes que só existem fora do CPM, como **tortura**, **abuso de autoridade**, crimes da Lei de Drogas e do Estatuto do Desarmamento, passam a ser **crimes militares** quando praticados por militar nas situações das alíneas do inciso II. São os chamados **crimes militares por extensão**.
+:::
+
+:::exemplo Na prática
+Durante um patrulhamento, uma guarnição detém um suspeito e dois soldados o submetem a sofrimento físico para obter a localização de armas. A tortura (Lei 9.455/1997) não está no CPM, mas foi praticada por **militares em serviço** contra **civil** (art. 9º, II, *c*). Depois da Lei 13.491/2017, é **crime militar** e será julgada pela Justiça Militar estadual, pelo **juiz de direito singular**, porque a vítima é civil.
+:::
+
+:::atencao
+O § 1º do art. 9º manda ao **Tribunal do Júri** os crimes **dolosos contra a vida** cometidos por militares contra **civil**. Para os militares estaduais, essa ressalva também está no art. 125, § 4º, da CF. A Lei 14.688/2023 tentou alterar esse parágrafo, mas o trecho foi **vetado**, e a regra continua valendo. Lesão corporal seguida de morte **não** é crime doloso contra a vida: continua na Justiça Militar.
+:::
+
+## O inciso III e o militar estadual inativo
+
+O inciso III prevê crimes de militar da reserva, reformado ou **civil** contra as instituições militares, como o crime contra o patrimônio sob a administração militar ou contra militar da ativa em lugar sujeito à administração militar. Na esfera estadual, porém, o **civil** nunca é julgado pela Justiça Militar (art. 125, § 4º, da CF; Súmula 53 do STJ). Assim, para a PMERJ, o inciso III na Justiça Militar estadual só alcança o policial militar **da reserva ou reformado**.
+
+:::cp me
+Um soldado PM, em serviço de patrulhamento, pratica abuso de autoridade contra um civil, crime previsto na Lei 13.869/2019 e não no CPM. Após a Lei 13.491/2017, esse fato
+a) é crime militar por extensão, nos termos do art. 9º, II, c, do CPM.
+b) é mera transgressão disciplinar.
+c) é crime militar apenas se praticado em lugar sujeito à administração militar.
+d) é julgado pelo Tribunal do Júri.
+e) é crime comum, pois não está previsto no CPM.
+= A | A expressão "e os previstos na legislação penal" levou ao art. 9º, II, os crimes da legislação comum praticados por militar em serviço.
+:::
+
+# Teoria do crime no CPM
+
+## Tentativa, desistência e crime impossível
+
+| Instituto | Regra do CPM |
+|---|---|
+| **Tentativa** (art. 30) | iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente; pena do consumado **diminuída de 1/3 a 2/3** |
+| **Pena do consumado na tentativa** (art. 30, parágrafo único) | o juiz **pode** aplicar a pena do crime consumado em caso de **excepcional gravidade** |
+| **Desistência voluntária e arrependimento eficaz** (art. 31) | o agente só responde pelos atos já praticados |
+| **Crime impossível** (art. 32) | por ineficácia absoluta do meio ou absoluta impropriedade do objeto, nenhuma pena é aplicável |
+
+:::pegadinha Tentativa punida como consumado
+No CP comum, a tentativa **sempre** tem a pena reduzida (art. 14, parágrafo único). No CPM, há exceção: na **excepcional gravidade**, o juiz pode aplicar a pena **integral** do crime consumado. A banca troca as regras entre os dois códigos.
+:::
+
+## Erro
+
+| Espécie | Regra do CPM |
+|---|---|
+| **Erro de direito** (art. 35) | a pena pode ser **atenuada** ou substituída por outra menos grave quando o agente, salvo em crime que atente contra o **dever militar**, supõe lícito o fato por ignorância ou erro de interpretação da lei, se escusáveis |
+| **Erro de fato** (art. 36) | é **isento de pena** quem, ao praticar o crime, supõe, por erro plenamente escusável, a inexistência de circunstância de fato que o constitui ou a existência de situação de fato que tornaria a ação legítima; se o erro deriva de culpa, responde por crime culposo, se previsto |
+| **Erro sobre a pessoa** (art. 37) | responde como se tivesse praticado o crime contra a pessoa visada |
+
+## Coação e obediência hierárquica
+
+| Situação | Consequência |
+|---|---|
+| **Coação irresistível** (art. 38, *a*) | não é culpado quem comete o crime sob coação irresistível ou que lhe suprima a faculdade de agir segundo a própria vontade; responde o **autor da coação** |
+| **Obediência hierárquica** (art. 38, *b*) | não é culpado quem age em **estrita obediência a ordem direta de superior hierárquico**, em matéria de serviço; responde o **autor da ordem** |
+| **Ordem manifestamente criminosa** (art. 38, § 2º) | se a ordem tem por objeto ato **manifestamente criminoso**, ou se há **excesso** na execução, é punível **também o inferior hierárquico** |
+| **Crime contra o dever militar** (art. 40) | o agente **não pode invocar coação irresistível**, senão quando **física ou material** |
+
+:::exemplo Na prática
+Um tenente determina a um soldado que retire um detido da viatura e o agrida "para aprender". A ordem é **manifestamente criminosa**: o soldado que a cumpre responde junto com o tenente (art. 38, § 2º). Já o soldado que, cumprindo ordem legal de conduzir o detido à delegacia, transita por uma via interditada por erro da ordem recebida age em obediência hierárquica, e quem responde é o superior.
+:::
+
+# Excludentes de ilicitude e de culpabilidade
+
+| Excludente de ilicitude (art. 42) | Observação |
+|---|---|
+| **Estado de necessidade** | na modalidade **justificante** do art. 43 |
+| **Legítima defesa** | repulsa a injusta agressão, atual ou iminente, com uso moderado dos meios necessários (art. 44) |
+| **Estrito cumprimento do dever legal** | |
+| **Exercício regular de direito** | |
+| **Hipótese própria do comandante** (art. 42, parágrafo único) | não há crime quando o comandante de navio, aeronave ou praça de guerra, na iminência de perigo ou grave calamidade, compele os subalternos, por meios violentos, a executar serviços e manobras urgentes para salvar a unidade ou vidas, ou evitar o desânimo, o terror, a desordem, a rendição, a revolta ou o saque |
+
+## Estado de necessidade: as duas faces
+
+| | Justificante (art. 43) | Exculpante (art. 39) |
+|---|---|---|
+| **Natureza** | exclui a **ilicitude** | exclui a **culpabilidade** |
+| **Bem sacrificado** | o mal causado é **consideravelmente inferior** ao mal evitado | o direito alheio sacrificado pode ser **ainda superior** ao protegido |
+| **Quem se protege** | o próprio agente ou terceiro | direito próprio ou de pessoa a quem o agente está ligado por **estreitas relações de parentesco ou afeição** |
+| **Fundamento** | ponderação de bens | **inexigibilidade de conduta diversa** |
+
+:::juris Teoria diferenciadora
+O CPM adota a **teoria diferenciadora** do estado de necessidade: conforme o valor dos bens em conflito, a situação exclui a ilicitude ou a culpabilidade. O CP comum adota a **teoria unitária**: o estado de necessidade sempre exclui a ilicitude (art. 24 do CP), e quando o bem sacrificado é de valor maior apenas se reduz a pena.
+:::
+
+| Excesso | Regra |
+|---|---|
+| **Excesso culposo** (art. 45) | o agente responde pelo fato se este é punível a título de culpa |
+| **Excesso escusável** (art. 45, parágrafo único) | **não é punível** o excesso quando resulta de **escusável surpresa ou perturbação de ânimo**, em face da situação |
+| **Excesso doloso** (art. 46) | o juiz pode atenuar a pena |
+
+# Imputabilidade
+
+| Situação | Regra |
+|---|---|
+| **Inimputável** (art. 48) | quem, no momento da ação ou omissão, não possui a capacidade de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento, em virtude de doença mental, de desenvolvimento mental incompleto ou retardado |
+| **Semi-imputável** (art. 48, parágrafo único) | se a capacidade é apenas **diminuída**, a pena pode ser **reduzida de 1/3 a 2/3**, redação da Lei 14.688/2023 |
+| **Embriaguez** (art. 49) | só isenta de pena a embriaguez **completa** proveniente de **caso fortuito ou força maior**; a voluntária ou culposa não exclui a imputabilidade |
+| **Menoridade** (art. 50) | o **menor de 18 anos** é penalmente inimputável, sujeito à legislação especial |
+
+:::atencao
+A redação original do CPM equiparava a maiores, em certos casos, os menores entre 16 e 18 anos (arts. 50 a 52). Essas regras já eram incompatíveis com o art. 228 da Constituição, e a **Lei 14.688/2023** revogou os arts. 51 e 52 e reescreveu o art. 50. Hoje a regra é a mesma do CP: menor de 18 anos é inimputável.
+:::
+
+# Concurso de agentes
+
+O art. 53 adota a **teoria monista**: quem, de qualquer modo, concorre para o crime incide nas penas a este cominadas. A punibilidade de cada concorrente é **independente** da dos outros, e as condições ou circunstâncias pessoais não se comunicam, salvo quando elementares do crime.
+
+| Regra | Conteúdo |
+|---|---|
+| **Agravação** (art. 53, § 2º) | para quem **promove ou organiza** a cooperação ou dirige a atividade dos demais, coage outrem, **instiga ou determina** a cometer o crime alguém sujeito à sua autoridade, ou executa o crime mediante paga ou promessa de recompensa |
+| **Atenuação** (art. 53, § 3º) | para quem teve participação de **somenos importância** |
+| **Cabeças** (art. 53, § 4º) | na autoria coletiva necessária, reputam-se cabeças os que dirigem, provocam, instigam ou excitam a ação |
+| **Oficiais como cabeças** (art. 53, § 5º) | quando o crime é cometido por inferiores e um ou mais oficiais, estes são considerados **cabeças**, assim como os inferiores que exercem função de oficial |
+| **Casos de impunibilidade** (art. 54) | o ajuste, a determinação, a instigação e o auxílio não são puníveis se o crime não chega, pelo menos, a ser **tentado** |
+
+:::cp me
+Durante um motim, participam soldados, cabos e um segundo-tenente, que não liderou a ação. Segundo o CPM, nos crimes cometidos por inferiores e um ou mais oficiais,
+a) apenas quem efetivamente liderou é considerado cabeça.
+b) os oficiais são considerados cabeças, assim como os inferiores que exercem função de oficial.
+c) não há cabeças, pois todos respondem igualmente.
+d) os oficiais têm a pena reduzida.
+e) os inferiores são considerados cabeças por serem maioria.
+= B | Regra objetiva do art. 53, § 5º, do CPM.
+:::
+
+:::cp me
+Segundo o CPM, nos crimes em que há violação do dever militar, o agente
+a) responde com pena reduzida pela metade se coagido.
+b) pode invocar qualquer espécie de coação irresistível.
+c) não pode invocar coação irresistível, senão quando física ou material.
+d) pode invocar coação moral irresistível, desde que comprovada.
+e) está sempre isento de pena se agir por ordem de superior.
+= C | Art. 40 do CPM.
+:::
+
+# Resumo em pontos-chave
+
+- Crime militar: critério legal (art. 9º). I: crimes só do CPM ou nele definidos de modo diverso, qualquer agente. II: crimes do CPM e da legislação penal, por militar da ativa (alíneas a a e). III: reserva, reformado ou civil contra as instituições militares.
+- Lei 13.491/2017: crimes militares por extensão (tortura, abuso de autoridade, drogas, armas). Doloso contra a vida de civil: júri (§ 1º, mantido após veto na Lei 14.688/2023).
+- Civil não é julgado pela Justiça Militar estadual: inciso III, no Estado, só alcança o PM inativo.
+- Tentativa: -1/3 a 2/3, ou pena do consumado na excepcional gravidade. Crime impossível: nenhuma pena.
+- Erro de direito atenua ou substitui (não no crime contra o dever militar); erro de fato escusável isenta.
+- Coação e obediência a ordem direta em serviço excluem a culpabilidade; ordem manifestamente criminosa ou excesso: inferior também responde. Dever militar: só coação física.
+- Estado de necessidade: justificante (art. 43, mal muito inferior) e exculpante (art. 39). Teoria diferenciadora. Excesso escusável por surpresa ou perturbação de ânimo não é punido.
+- Imputabilidade: art. 48; semi-imputável -1/3 a 2/3; embriaguez só isenta se completa e fortuita; menor de 18 inimputável (arts. 51 e 52 revogados).
+- Concurso: teoria monista; agrava para quem organiza ou instiga subordinado; oficiais são cabeças; ajuste sem tentativa não é punível.
+
+# Bateria de questões
+
+:::cp me
+Segundo o art. 9º, I, do CPM, consideram-se crimes militares em tempo de paz os crimes previstos no Código quando definidos de modo diverso na lei penal comum, ou nela não previstos,
+a) apenas se praticados por oficiais.
+b) desde que praticados em tempo de guerra.
+c) desde que praticados por militar da ativa.
+d) qualquer que seja o agente, salvo disposição especial.
+e) apenas se praticados em lugar sujeito à administração militar.
+= D | O inciso I não restringe o sujeito ativo.
+:::
+
+:::cp me
+Um sargento PM, em situação de atividade e de folga, agride outro sargento da ativa durante discussão sobre a escala de serviço. Segundo a literalidade do art. 9º do CPM, o fato
+a) é crime comum, pois o agente estava de folga.
+b) é crime militar apenas se ocorreu dentro do quartel.
+c) é transgressão disciplinar, e não crime.
+d) é crime militar apenas se o agente estava fardado.
+e) é crime militar, pois praticado por militar da ativa contra militar na mesma situação.
+= E | Art. 9º, II, a. A discussão sobre a escala ainda reforça o vínculo com a atividade militar.
+:::
+
+:::cp me
+A Lei 13.491/2017 alterou o art. 9º do CPM para
+a) restringir os crimes militares aos previstos no CPM.
+b) transferir à Justiça Comum os crimes de militares contra civis.
+c) incluir no inciso II os crimes previstos na legislação penal, quando praticados nas situações das alíneas.
+d) extinguir a competência do júri para crimes de militares.
+e) permitir o julgamento de civis pela Justiça Militar estadual.
+= C | São os crimes militares por extensão.
+:::
+
+:::cp me
+Sobre a tentativa no Código Penal Militar, é correto afirmar que
+a) é punida com a pena do crime consumado diminuída de 1/3 a 2/3, podendo o juiz, em caso de excepcional gravidade, aplicar a pena do crime consumado.
+b) só é punida quando prevista expressamente no tipo.
+c) é punida com a pena do crime consumado, em qualquer caso.
+d) não é punida nos crimes propriamente militares.
+e) é punida com a pena do consumado reduzida de 1/6 a 1/2.
+= A | Art. 30, II e parágrafo único, do CPM.
+:::
+
+:::cp me
+Quanto ao estado de necessidade, o Código Penal Militar adotou a teoria
+a) unitária, considerando-o sempre excludente de ilicitude.
+b) diferenciadora, prevendo-o como excludente de ilicitude e também como excludente de culpabilidade.
+c) unitária, considerando-o sempre excludente de culpabilidade.
+d) da equivalência dos bens, sem distinção.
+e) normativa pura, considerando-o causa de diminuição de pena.
+= B | Arts. 39 e 43 do CPM.
+:::
+
+:::cp me
+Segundo o CPM, se a ordem do superior tem por objeto a prática de ato manifestamente criminoso,
+a) apenas o superior responde.
+b) apenas o inferior responde.
+c) ninguém responde, por força da hierarquia.
+d) é punível também o inferior hierárquico.
+e) o inferior tem a pena sempre extinta.
+= D | Art. 38, § 2º, do CPM.
+:::
+
+:::cp me
+Não é punível o excesso, no CPM, quando resulta de
+a) dolo eventual.
+b) desejo de vingança.
+c) ordem de superior hierárquico.
+d) embriaguez voluntária.
+e) escusável surpresa ou perturbação de ânimo, em face da situação.
+= E | Art. 45, parágrafo único, do CPM, regra sem correspondente expresso no CP.
+:::
+
+:::cp me
+Após a Lei 14.688/2023, quanto à menoridade penal, o CPM estabelece que
+a) a menoridade apenas atenua a pena.
+b) o maior de 16 anos é imputável se revelar suficiente desenvolvimento psíquico.
+c) o menor de 18 anos é imputável nos crimes propriamente militares.
+d) o menor de 18 anos é penalmente inimputável, ficando sujeito às normas da legislação especial.
+e) o menor de 21 anos é inimputável.
+= D | Art. 50 do CPM. Os arts. 51 e 52 foram revogados.
+:::
+
+:::cp me
+Um policial militar, por ter ingerido bebida alcoólica voluntariamente em uma confraternização, comete crime militar. Segundo o CPM, essa embriaguez
+a) transforma o crime em culposo.
+b) isenta de pena, se completa.
+c) não exclui a imputabilidade.
+d) reduz obrigatoriamente a pena pela metade.
+e) exclui a ilicitude.
+= C | Só a embriaguez completa proveniente de caso fortuito ou força maior isenta de pena (art. 49 do CPM).
+:::
+
+:::cp me
+Dois soldados ajustam furtar munição da reserva de armamento da unidade, mas desistem antes de qualquer ato de execução. Segundo o CPM,
+a) respondem pela pena do crime consumado, reduzida.
+b) respondem por tentativa de furto.
+c) respondem por crime de conspiração.
+d) respondem por associação criminosa.
+e) o ajuste não é punível, pois o crime não chegou a ser tentado.
+= E | Art. 54 do CPM, salvo disposição em contrário.
+:::
