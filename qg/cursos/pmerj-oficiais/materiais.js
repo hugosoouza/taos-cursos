@@ -211,6 +211,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Desapropriação",
+   "f": "pmo-adm-8-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };

@@ -1,0 +1,280 @@
+---
+id: pmo-adm-8-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Bens públicos e intervenção na propriedade
+etapa: 2
+total: 4
+titulo: Desapropriação
+tempo: 90
+objetivos: Conceituar desapropriação e distinguir suas modalidades constitucionais ; Conhecer competências, fase declaratória e fase executória (Decreto-Lei nº 3.365/1941) ; Aplicar as regras de imissão provisória, indenização, juros e prazos de caducidade ; Explicar desapropriação indireta, direito de extensão, tredestinação e retrocessão
+---
+# Introdução
+
+A desapropriação é a forma mais drástica de intervenção do Estado na propriedade: o particular **perde** o bem, que passa ao patrimônio público, mediante indenização. É uma forma de aquisição **originária** da propriedade, o que significa que o bem chega ao expropriante livre de ônus. Quaisquer direitos que recaíam sobre ele se transferem para o preço (art. 31 do Decreto-Lei nº 3.365/1941).
+
+O assunto é muito cobrado em prova objetiva e discursiva, porque tem regras numéricas (prazos, percentuais) e institutos com nomes parecidos. A lei geral é o **Decreto-Lei nº 3.365/1941**, alterado recentemente pelas Leis nº 13.867/2019 (mediação e arbitragem) e nº 14.620/2023.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Regra (art. 5º, XXIV, da CF): indenização **justa, prévia e em dinheiro**.
+- Exceções: urbanística (títulos da dívida pública, **10 anos**), reforma agrária (TDA, **20 anos**, benfeitorias úteis e necessárias em dinheiro) e confisco (**sem indenização**, art. 243).
+- Caducidade do decreto: **5 anos** (utilidade pública) e **2 anos** (interesse social).
+- Urgência: imissão provisória requerida em até **120 dias**; levantamento de até **80%** do depósito.
+- Contestação só discute **vício do processo ou preço** (art. 20).
+:::
+
+# Fundamento e modalidades
+
+:::doc Constituição Federal, art. 5º, XXIV
+XXIV - a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, ou por interesse social, mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos nesta Constituição;
+:::
+
+| Modalidade | Quem desapropria | Indenização |
+|---|---|---|
+| **Necessidade ou utilidade pública** (DL nº 3.365/1941) | todos os entes | prévia, justa, em dinheiro |
+| **Interesse social** comum (Lei nº 4.132/1962) | todos os entes | prévia, justa, em dinheiro |
+| **Urbanística sancionatória** (art. 182, § 4º, III) | **Município** | títulos da dívida pública aprovados pelo Senado, resgate em até **10 anos**, parcelas anuais, iguais e sucessivas |
+| **Reforma agrária** (art. 184) | **União** | títulos da dívida agrária (TDA), resgate em até **20 anos** a partir do segundo ano; **benfeitorias úteis e necessárias em dinheiro** |
+| **Confisco** (art. 243) | União | **sem indenização**: culturas ilegais de plantas psicotrópicas ou exploração de trabalho escravo |
+
+A desapropriação urbanística e a de reforma agrária são **sancionatórias**: punem o proprietário que descumpre a função social. Por isso a indenização não é em dinheiro. São **insuscetíveis** de desapropriação para reforma agrária a pequena e a média propriedade rural, desde que o proprietário não possua outra, e a **propriedade produtiva** (art. 185).
+
+:::atencao
+O confisco do art. 243 recai sobre propriedades rurais e urbanas onde forem localizadas culturas ilegais de plantas psicotrópicas ou exploração de **trabalho escravo** (incluído pela EC nº 81/2014). Os imóveis vão para reforma agrária e programas de habitação popular, e todo bem de valor econômico apreendido em razão do tráfico ou do trabalho escravo é confiscado e revertido a fundo especial. Em operações policiais de erradicação de plantio de maconha, essa é a base constitucional da perda da terra.
+:::
+
+# Competências
+
+| Competência | Titular |
+|---|---|
+| **Legislar** sobre desapropriação | **privativa da União** (art. 22, II, da CF) |
+| **Declarar** a utilidade pública ou o interesse social | União, Estados, DF e Municípios (e entidades a que a lei atribua, como o DNIT e a ANEEL) |
+| **Executar** (promover a desapropriação) | os entes e, com autorização em lei ou contrato, concessionários, permissionários, autorizatários, arrendatários, entidades públicas, delegatários e o contratado para obras sob empreitada global, integral ou contratação integrada (art. 3º) |
+
+A declaração é feita por **decreto** do Presidente, do Governador, do Interventor ou do Prefeito (art. 6º). O **Poder Legislativo** também pode tomar a iniciativa, cabendo ao Executivo praticar os atos de efetivação (art. 8º).
+
+Entre entes federativos, vale a **hierarquia federativa**: a União pode desapropriar bens dos Estados, do DF e dos Municípios, e os Estados podem desapropriar bens dos Municípios, mas não o contrário. É exigida **autorização legislativa**, dispensada quando houver **acordo entre os entes** fixando as responsabilidades financeiras (art. 2º, §§ 2º e 2º-A, na redação da Lei nº 14.620/2023).
+
+:::cp me
+O Município do Rio de Janeiro pretende desapropriar um imóvel pertencente ao Estado do Rio de Janeiro para construir uma escola. À luz do Decreto-Lei nº 3.365/1941, essa desapropriação
+a) depende apenas de acordo com o Estado, sem indenização.
+b) é possível apenas se o imóvel for dominical.
+c) é possível, mediante autorização da Câmara Municipal.
+d) não é possível, porque o Município não pode desapropriar bens do Estado.
+e) é possível, independentemente de qualquer autorização.
+= D | O art. 2º, § 2º, admite a desapropriação de bens estaduais pela União e de bens municipais pelos Estados. O sentido inverso, de um Município contra o Estado, não é admitido.
+:::
+
+# Fase declaratória
+
+A desapropriação tem duas fases. A **declaratória** começa com o decreto que declara o bem de utilidade pública ou de interesse social. A declaração **não transfere a propriedade**, mas produz efeitos:
+
+- autoriza as autoridades a **ingressar no imóvel** para inspeções e levantamentos, com auxílio de força policial se houver resistência, respondendo por danos causados com excesso (art. 7º);
+- fixa o **estado do bem**, para fins de indenização de benfeitorias;
+- dá início ao **prazo de caducidade**.
+
+:::doc Decreto-Lei nº 3.365/1941, art. 10, caput
+Art. 10. A desapropriação deverá efetivar-se mediante acordo ou intentar-se judicialmente, dentro de cinco anos, contados da data da expedição do respectivo decreto e findos os quais este caducará.
+Neste caso, somente decorrido um ano, poderá ser o mesmo bem objeto de nova declaração.
+:::
+
+Na desapropriação por **interesse social**, o prazo de caducidade é de **2 anos** (Lei nº 4.132/1962, art. 3º).
+
+Quanto às benfeitorias feitas **depois** da declaração, são indenizadas as **necessárias**; as **úteis**, só se autorizadas pelo expropriante; as voluptuárias, nunca (art. 26, § 1º). A Súmula 23 do STF acrescenta que a declaração não impede a licença para construir, mas o valor da obra feita depois não entra na indenização.
+
+:::cp me
+O Governador declarou de utilidade pública um imóvel para ampliação de um batalhão. Passados cinco anos e dois meses, nenhuma medida para efetivar a desapropriação foi tomada. Segundo o Decreto-Lei nº 3.365/1941,
+a) o decreto caducou, e o bem nunca mais poderá ser desapropriado.
+b) a propriedade já foi transferida ao Estado.
+c) o prazo de caducidade é de dez anos.
+d) o decreto continua válido indefinidamente.
+e) o decreto caducou, e o mesmo bem só poderá ser objeto de nova declaração depois de decorrido um ano.
+= E | O art. 10 fixa cinco anos para efetivar a desapropriação por acordo ou ação judicial. Caducado o decreto, só depois de um ano o bem pode ser objeto de nova declaração.
+:::
+
+# Fase executória
+
+## Via administrativa
+
+Depois da declaração, o Poder Público deve **notificar o proprietário** e apresentar **oferta de indenização** (art. 10-A, incluído pela Lei nº 13.867/2019). A notificação traz cópia do decreto, descrição do bem, valor da oferta e a informação de que o proprietário tem **15 dias** para aceitar ou rejeitar, valendo o **silêncio como rejeição**. Aceita a oferta e feito o pagamento, lavra-se acordo, que serve para o registro. O particular pode optar por **mediação ou arbitragem** (art. 10-B).
+
+## Via judicial
+
+Rejeitada a oferta, o expropriante ajuíza a ação de desapropriação. Dois limites importantes:
+
+:::doc Decreto-Lei nº 3.365/1941, arts. 9º e 20
+Art. 9º Ao Poder Judiciário é vedado, no processo de desapropriação, decidir se se verificam ou não os casos de utilidade pública.
+Art. 20. A contestação só poderá versar sobre vício do processo judicial ou impugnação do preço; qualquer outra questão deverá ser decidida por ação direta.
+:::
+
+Se o proprietário quiser discutir **desvio de finalidade** ou ilegalidade do decreto, terá de propor **ação autônoma**.
+
+## Imissão provisória na posse
+
+Se o expropriante **alegar urgência** e **depositar** o valor previsto em lei, o juiz o imite provisoriamente na posse, mesmo antes da citação (art. 15). A alegação de urgência **não pode ser renovada** e obriga a requerer a imissão em **120 dias improrrogáveis**; passado o prazo, não se concede mais (§§ 2º e 3º). O STF considera esse regime compatível com a Constituição (Súmula 652).
+
+O expropriado pode **levantar até 80%** do depósito, mesmo discordando do preço (art. 33, § 2º). Se ele **concordar** com a imissão, a decisão já transfere a propriedade e ele pode levantar **100%** do depósito, sem renunciar ao direito de discutir o preço (art. 34-A).
+
+:::exemplo Na prática
+O Estado precisa de um terreno para instalar uma Unidade de Polícia com urgência. Declara a utilidade pública, notifica o proprietário com a oferta e, diante da recusa, ajuíza a ação alegando urgência e depositando o valor. O juiz concede a imissão provisória, a obra começa e o proprietário saca 80% do depósito enquanto discute o valor final. Na contestação, ele **não pode** alegar que a unidade policial deveria ser construída em outro lugar: isso é mérito da utilidade pública, vedado ao juiz pelo art. 9º.
+:::
+
+## Indenização e juros
+
+A indenização deve ser **justa**: valor de mercado do bem, contemporâneo da avaliação (art. 26), com danos emergentes, lucros cessantes comprovados, correção monetária, juros e honorários. O pagamento é **prévio e em dinheiro** (art. 32), e o depósito do preço fixado em sentença é considerado pagamento prévio (art. 33). O valor que a sentença fixar acima do oferecido é pago, quando devido pela Fazenda, pelo regime de **precatórios**.
+
+| Verba | Regra |
+|---|---|
+| **Juros compensatórios** | compensam a perda antecipada da posse (imissão provisória); **6% ao ano** sobre a diferença entre **80% do preço ofertado** e o valor fixado na sentença, desde a imissão; só se houver **perda de renda comprovada**; não incidem nas desapropriações sancionatórias (art. 15-A e ADI 2.332) |
+| **Juros moratórios** | compensam o atraso no pagamento; até 6% ao ano, a partir de 1º de janeiro do exercício seguinte àquele em que o pagamento deveria ser feito (art. 15-B) |
+| **Honorários** | entre **0,5% e 5%** da diferença entre a oferta e o valor da sentença (art. 27, § 1º) |
+
+:::juris ADI 2.332
+O STF validou os juros compensatórios de **6% ao ano**, declarou inconstitucional a expressão "até" (o percentual é fixo), fixou a base de cálculo na diferença entre **80% do preço ofertado** e o valor da sentença (porque o expropriado pode sacar 80% do depósito) e confirmou que esses juros dependem de **perda de renda comprovada**.
+:::
+
+Uma vez incorporados à Fazenda Pública, os bens expropriados **não podem ser reivindicados**, ainda que haja nulidade no processo; qualquer ação procedente se resolve em **perdas e danos** (art. 35).
+
+# Institutos correlatos
+
+**Direito de extensão.** Quando a desapropriação é parcial e a parte que sobra fica **inaproveitável** ou esvaziada economicamente, o proprietário pode exigir que a desapropriação a **abranja inteira**. Deve ser pedido na via administrativa ou na contestação.
+
+**Desapropriação por zona.** A declaração pode abranger a área contígua necessária à obra e as **zonas que se valorizarem extraordinariamente** com ela, para revenda (art. 4º).
+
+**Desapropriação indireta.** É o **apossamento administrativo**: o Poder Público ocupa o bem sem o devido processo. Como o bem se incorpora ao patrimônio público e não pode ser reivindicado (art. 35), resta ao proprietário a **ação de indenização**, com os mesmos juros compensatórios (art. 15-A, § 2º). O STJ fixou prazo prescricional de **10 anos** quando o Poder Público realiza obras no local ou lhe dá destinação de utilidade pública ou interesse social (Tema 1.019).
+
+**Tredestinação.** É a mudança da destinação do bem desapropriado. Será **lícita** se mantido um interesse público (desapropriou para escola e construiu um hospital) e **ilícita** se o bem for destinado a fim privado ou não público (desvio de finalidade).
+
+**Retrocessão.** Se o bem não tiver o destino para o qual foi desapropriado, nem for usado em outra obra ou serviço público, o expropriado tem **direito de preferência** para recomprá-lo pelo preço atual (art. 519 do Código Civil). A tredestinação **lícita** não gera retrocessão.
+
+:::pegadinha Tredestinação lícita
+A banca afirma que toda mudança de destinação gera direito à retrocessão. Errado. Se o bem desapropriado para uma escola for usado para um hospital, há **tredestinação lícita**, porque continua atendendo ao interesse público. Retrocessão só cabe quando o bem não é usado em finalidade pública.
+:::
+
+:::cp me
+O Estado desapropriou um terreno para construir um batalhão de polícia, mas, diante de nova prioridade, construiu no local uma escola estadual. Nesse caso, ocorreu
+a) direito de extensão em favor do antigo proprietário.
+b) tredestinação ilícita, com direito do antigo proprietário à retrocessão.
+c) tredestinação lícita, sem direito à retrocessão, pois manteve-se a finalidade pública.
+d) desapropriação indireta, com prazo prescricional de cinco anos.
+e) nulidade da desapropriação, com devolução obrigatória do bem.
+= C | A troca de uma finalidade pública por outra caracteriza tredestinação lícita e não gera retrocessão, que pressupõe o abandono do interesse público (art. 519 do Código Civil).
+:::
+
+# Resumo em pontos-chave
+
+- Desapropriação: aquisição **originária**; ônus se sub-rogam no preço.
+- Regra: indenização justa, **prévia e em dinheiro**. Exceções: urbanística (TDP, 10 anos, Município), reforma agrária (TDA, 20 anos, União, benfeitorias úteis e necessárias em dinheiro) e confisco (art. 243, sem indenização).
+- Legislar: União, privativamente. Declarar: todos os entes, por decreto (ou iniciativa do Legislativo). Executar: entes e delegados autorizados por lei ou contrato.
+- Bens de outros entes: União sobre Estados e Municípios; Estados sobre Municípios; com autorização legislativa ou acordo.
+- Caducidade: **5 anos** (utilidade pública), nova declaração só após **1 ano**; **2 anos** (interesse social).
+- Oferta administrativa com **15 dias** para resposta; silêncio é rejeição; mediação ou arbitragem possíveis.
+- Judiciário não discute utilidade pública (art. 9º); contestação só vício processual ou preço (art. 20).
+- Urgência: imissão em **120 dias**; levantamento de **80%** (ou 100% com concordância).
+- Juros compensatórios: **6% a.a.** sobre a diferença entre 80% da oferta e o valor da sentença, com perda de renda comprovada.
+- Desapropriação indireta: só indenização; prescrição de 10 anos (STJ, Tema 1.019).
+- Tredestinação lícita não gera retrocessão.
+
+# Bateria de questões
+
+:::cp me
+Segundo a Constituição Federal, a desapropriação por descumprimento da função social da propriedade urbana, promovida pelo Município, é indenizada
+a) com títulos da dívida pública de emissão previamente aprovada pelo Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais e sucessivas.
+b) com títulos da dívida agrária resgatáveis em até vinte anos.
+c) sem qualquer indenização.
+d) com créditos tributários municipais.
+e) em dinheiro, previamente.
+= A | É a regra do art. 182, § 4º, III, da Constituição. Títulos da dívida agrária são da reforma agrária, e a ausência de indenização é própria do confisco do art. 243.
+:::
+:::cp me
+Na desapropriação para fins de reforma agrária, a Constituição determina que
+a) a competência é dos Estados.
+b) as benfeitorias úteis e necessárias serão indenizadas em dinheiro.
+c) a propriedade produtiva pode ser desapropriada livremente.
+d) a indenização é feita em títulos resgatáveis em até dez anos.
+e) a pequena propriedade rural é sempre desapropriável.
+= B | O art. 184, § 1º, manda indenizar em dinheiro as benfeitorias úteis e necessárias. A competência é da União, o prazo dos títulos é de até vinte anos e a propriedade produtiva é insuscetível (art. 185).
+:::
+:::cp me
+Em operação policial, foi encontrada plantação ilegal de maconha em propriedade rural no interior do Estado. Segundo a Constituição, essa propriedade
+a) será desapropriada mediante indenização prévia em dinheiro.
+b) não poderá ser expropriada se for produtiva.
+c) será leiloada, com o produto devolvido ao proprietário.
+d) será desapropriada para reforma agrária, com indenização em títulos.
+e) será expropriada e destinada à reforma agrária e a programas de habitação popular, sem qualquer indenização ao proprietário.
+= E | O art. 243 prevê a expropriação sem indenização das propriedades com culturas ilegais de plantas psicotrópicas ou exploração de trabalho escravo.
+:::
+:::cp me
+A competência para legislar sobre desapropriação é
+a) dos Municípios, quanto aos imóveis urbanos.
+b) suplementar dos Estados, sem limites.
+c) concorrente entre União, Estados e DF.
+d) privativa da União.
+e) comum a todos os entes.
+= D | O art. 22, II, da Constituição atribui à União a competência privativa para legislar sobre desapropriação. Declarar e executar são competências distintas, que todos os entes têm.
+:::
+:::cp me
+Na ação de desapropriação por utilidade pública, a contestação do expropriado
+a) pode discutir amplamente a conveniência da obra.
+b) só pode versar sobre vício do processo judicial ou impugnação do preço.
+c) só pode versar sobre o desvio de finalidade.
+d) é vedada, cabendo apenas recurso administrativo.
+e) pode pedir a reintegração de posse do bem.
+= B | É o art. 20 do Decreto-Lei nº 3.365/1941. Outras questões, como desvio de finalidade, exigem ação direta.
+:::
+:::cp me
+Considere as afirmações sobre a imissão provisória na posse no Decreto-Lei nº 3.365/1941.
+I. Depende de alegação de urgência e de depósito do valor previsto em lei.
+II. A alegação de urgência obriga o expropriante a requerer a imissão no prazo improrrogável de 120 dias, e não pode ser renovada.
+III. O expropriado pode levantar até 80% do depósito, ainda que discorde do preço.
+Está correto o que se afirma em
+a) I e III, apenas.
+b) II e III, apenas.
+c) I, II e III.
+d) I, apenas.
+e) II, apenas.
+= C | As três afirmações estão no art. 15, caput e §§ 2º e 3º, e no art. 33, § 2º.
+:::
+:::cp me
+Segundo o entendimento firmado pelo STF na ADI 2.332, os juros compensatórios na desapropriação
+a) são de 6% ao ano e incidem sobre a diferença entre 80% do preço ofertado e o valor fixado na sentença.
+b) incidem sobre o valor total da indenização, desde a declaração de utilidade pública.
+c) são devidos mesmo sem qualquer perda de renda do proprietário.
+d) foram extintos pela Constituição de 1988.
+e) são de 12% ao ano, conforme a antiga Súmula 618 do STF.
+= A | O STF fixou 6% ao ano, com base de cálculo na diferença entre 80% da oferta e o valor da sentença, e exigiu perda de renda comprovada.
+:::
+:::cp me
+O Poder Público ocupou um terreno particular e nele construiu uma via, sem processo de desapropriação. O proprietário
+a) perde o direito a qualquer indenização, por se tratar de obra pública.
+b) deve propor ação de usucapião.
+c) tem cinco anos para reaver o bem, contados da obra.
+d) pode reivindicar o imóvel e exigir a demolição da via.
+e) só pode pleitear indenização, em ação de desapropriação indireta.
+= E | Incorporado o bem ao patrimônio público e afetado à via, não cabe reivindicação (art. 35 do Decreto-Lei nº 3.365/1941). Resta a indenização por desapropriação indireta, com prazo de dez anos segundo o STJ.
+:::
+:::cp me
+Desapropriado parte de um terreno, a área remanescente ficou tão pequena que se tornou economicamente inaproveitável. O proprietário pode
+a) exigir tredestinação.
+b) pedir a anulação do decreto expropriatório.
+c) exigir que o Poder Público construa no remanescente.
+d) exercer o direito de extensão, pedindo que a desapropriação abranja todo o imóvel.
+e) pedir retrocessão da parte desapropriada.
+= D | O direito de extensão permite exigir que a desapropriação inclua a parte remanescente que ficou inaproveitável.
+:::
+:::cp me
+Sobre a retrocessão, é correto afirmar que
+a) aplica-se também à tredestinação lícita.
+b) ocorre sempre que o bem desapropriado recebe destinação diversa da prevista no decreto.
+c) assegura ao expropriado direito de preferência para reaver o bem, pelo preço atual, quando este não tiver o destino para o qual se desapropriou nem for utilizado em obras ou serviços públicos.
+d) é sinônimo de desapropriação indireta.
+e) garante a devolução gratuita do bem ao antigo proprietário.
+= C | É o conteúdo do art. 519 do Código Civil. A tredestinação lícita, que mantém a finalidade pública, não gera retrocessão.
+:::
