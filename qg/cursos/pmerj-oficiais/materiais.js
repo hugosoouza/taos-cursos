@@ -696,6 +696,13 @@ window.TATICO_PDF = {
    "a": [
     4
    ]
+  },
+  {
+   "n": "Aula em PDF · Dados da desigualdade racial: renda, saúde, educação e violência",
+   "f": "pmo-dh-3-e5.pdf",
+   "a": [
+    5
+   ]
   }
  ],
  "dpm-1": [
