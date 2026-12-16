@@ -1130,6 +1130,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Sujeitos e atos processuais",
+   "f": "pmo-ppen-6-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
