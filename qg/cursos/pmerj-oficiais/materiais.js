@@ -1167,6 +1167,13 @@ window.TATICO_PDF = {
    "a": [
     4
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Prisão e medidas cautelares",
+   "f": "pmo-ppen-7-ex.pdf",
+   "a": [
+    5
+   ]
   }
  ]
 };
