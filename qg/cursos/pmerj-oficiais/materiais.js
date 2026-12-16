@@ -801,5 +801,14 @@ window.TATICO_PDF = {
     6
    ]
   }
+ ],
+ "pen-7": [
+  {
+   "n": "Aula em PDF · Crimes contra a pessoa",
+   "f": "pmo-pen-7-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
