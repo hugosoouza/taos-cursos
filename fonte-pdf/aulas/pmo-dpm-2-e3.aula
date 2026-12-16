@@ -1,0 +1,248 @@
+---
+id: pmo-dpm-2-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal Militar
+materia_curta: Penal Militar
+assunto: Penas e punibilidade no CPM
+etapa: 3
+total: 4
+titulo: Ação penal e extinção da punibilidade
+tempo: 90
+objetivos: Reconhecer a ação penal pública como regra no CPM e suas exceções ; Listar as causas de extinção da punibilidade após a Lei 14.688/2023 ; Calcular os prazos de prescrição do CPM e aplicar termos iniciais, causas suspensivas e interruptivas ; Dominar as regras especiais da prescrição na deserção e na insubmissão
+---
+# Introdução
+
+No Direito Penal Militar, a **ação penal** é quase sempre **pública incondicionada**: a hierarquia e a disciplina não estão à disposição da vítima. Por isso, institutos como a representação, a queixa, a decadência e a perempção praticamente não aparecem no CPM.
+
+Já a **extinção da punibilidade** tem muitos pontos em comum com o CP, mas também regras próprias que a banca adora, como a prescrição da **deserção**, que só extingue a punibilidade quando o desertor atinge certa idade. A Lei 14.688/2023 também mexeu aqui: incluiu a **graça** e o **perdão judicial**, retirou a reabilitação do rol e ajustou a tabela de prescrição.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Ação penal: **pública**, promovida pelo **Ministério Público** (art. 121); admite-se a **ação privada subsidiária** se o MP não agir no prazo.
+- Prescrição: **20, 16, 12, 8 e 4 anos**, como no CP; pena máxima **inferior a 1 ano**: **3 anos**; pena de **morte**: **30 anos**.
+- **Deserção**: mesmo decorrido o prazo, a prescrição só extingue a punibilidade aos **45 anos** (praça) ou **60 anos** (oficial).
+- **Insubmissão**: a prescrição começa a correr quando o insubmisso completa **30 anos**.
+:::
+
+# Ação penal no CPM
+
+| Regra | Conteúdo |
+|---|---|
+| **Titularidade** (art. 121) | a ação penal é **pública** e somente pode ser promovida por **denúncia do Ministério Público** da Justiça Militar |
+| **Ação privada subsidiária** (art. 121, parágrafo único, Lei 14.688/2023) | admitida quando a ação pública não for intentada no prazo legal, em sintonia com o art. 5º, LIX, da CF |
+| **Requisição** (art. 122) | nos crimes dos arts. 136 a 141 (crimes contra a segurança externa, como hostilidade contra país estrangeiro), a ação depende de **requisição**, que a Lei 14.688/2023 passou a atribuir ao **Comandante da Força**, no lugar do antigo Ministro militar |
+| **Indisponibilidade** | o MP não pode desistir da ação penal (art. 32 do CPPM) |
+
+:::atencao
+Na Justiça Militar **não** se aplicam os institutos da **Lei 9.099/1995**, como a transação penal e a suspensão condicional do processo (art. 90-A daquela lei, incluído pela Lei 9.839/1999). O STF já considerou essa vedação **constitucional** em relação aos militares. Por isso, mesmo crimes militares com pena baixa seguem o procedimento ordinário do CPPM.
+:::
+
+:::exemplo Na prática
+Um soldado PM ofende a honra de um sargento em frente à tropa, dentro do quartel. No CP comum, crimes contra a honra são, em regra, de ação privada. No CPM, a **injúria** e a **difamação** praticadas nessas circunstâncias são crimes militares de **ação pública incondicionada**: o sargento não precisa oferecer queixa, e o comandante deve providenciar a apuração, normalmente por IPM, para que o MP ofereça denúncia.
+:::
+
+# Causas de extinção da punibilidade
+
+| Causa (art. 123, após a Lei 14.688/2023) | Observação |
+|---|---|
+| **Morte do agente** (I) | |
+| **Anistia, graça ou indulto** (II) | a graça foi incluída expressamente pela Lei 14.688/2023 |
+| **Retroatividade de lei** que não mais considera o fato como criminoso (III) | abolitio criminis |
+| **Prescrição** (IV) | |
+| **Reabilitação** (antigo V) | **revogada** como causa de extinção da punibilidade |
+| **Ressarcimento do dano no peculato culposo** (VI) | se anterior à sentença irrecorrível, extingue a punibilidade; se posterior, reduz a pena pela metade (art. 303, § 4º) |
+| **Perdão judicial**, nos casos previstos em lei (VII) | incluído pela Lei 14.688/2023, que o previu, por exemplo, no **homicídio culposo** e na **lesão culposa** |
+
+:::pegadinha Não há decadência, perempção nem renúncia
+Como não existe ação penal privada originária no CPM, o art. 123 **não** traz a decadência, a perempção, a renúncia ao direito de queixa e o perdão do ofendido, que estão no art. 107 do CP. Alternativas que listem essas causas "no CPM" estão erradas.
+:::
+
+:::cp me
+Após a Lei 14.688/2023, figura entre as causas de extinção da punibilidade previstas no art. 123 do CPM
+a) a renúncia ao direito de representação.
+b) a decadência do direito de queixa.
+c) a reabilitação.
+d) o perdão judicial, nos casos previstos em lei.
+e) a perempção.
+= D | A Lei 14.688/2023 incluiu o perdão judicial e a graça e revogou a reabilitação como causa extintiva.
+:::
+
+# Prescrição
+
+## Prazos da prescrição da pretensão punitiva
+
+| Máximo da pena cominada (art. 125) | Prazo |
+|---|---|
+| pena de **morte** | **30 anos** |
+| superior a **12 anos** | **20 anos** |
+| superior a 8 e até 12 anos | **16 anos** |
+| superior a 4 e até 8 anos | **12 anos** |
+| superior a 2 e até 4 anos | **8 anos** |
+| igual a 1 ano ou, sendo superior, até 2 anos | **4 anos** |
+| **inferior a 1 ano** | **3 anos** (prazo aumentado pela Lei 14.688/2023) |
+
+## Termo inicial, suspensão e interrupção
+
+| Ponto | Regra do art. 125 |
+|---|---|
+| **Termo inicial** (§ 2º) | dia da **consumação**; na tentativa, dia em que cessou a atividade; nos crimes **permanentes**, dia em que cessou a permanência; nos crimes de **falsidade**, data em que o fato se tornou **conhecido** |
+| **Concurso e continuidade** (§ 3º) | a prescrição incide sobre **cada crime isoladamente** |
+| **Suspensão** (§ 4º) | enquanto não resolvida, em outro processo, questão de que dependa a existência do crime; enquanto o agente cumpre pena no estrangeiro; enquanto pendentes embargos de declaração ou recursos aos tribunais superiores, quando inadmissíveis |
+| **Interrupção** (§ 5º) | pela **instauração do processo**; pela **sentença ou acórdão condenatórios recorríveis**; pelo **início ou continuação da execução**; pela **reincidência** |
+| **Comunicabilidade** (§ 6º) | a interrupção produz efeitos para **todos os autores** do crime e se estende aos crimes conexos do mesmo processo |
+| **Prescrição pela pena aplicada** (§ 1º) | havendo sentença com recurso só do réu, a prescrição passa a ser regulada pela **pena imposta** |
+
+## Regras especiais
+
+| Regra | Conteúdo |
+|---|---|
+| **Prescrição da execução** (art. 126) | regulada pela pena imposta, com aumento de **1/3** se o condenado é **reincidente** |
+| **Redução de prazos** (art. 129) | os prazos são reduzidos **pela metade** quando o agente era, ao tempo do crime, **menor de 21 anos** ou **maior de 70 anos** |
+| **Penas acessórias** (art. 130) | a execução das penas acessórias é **imprescritível** |
+| **Insubmissão** (art. 131) | a prescrição começa a correr do dia em que o insubmisso atinge **30 anos** de idade |
+| **Deserção** (art. 132) | embora decorrido o prazo da prescrição, esta só extingue a punibilidade quando o desertor atinge **45 anos**, se **praça**, ou **60 anos**, se **oficial** |
+| **Declaração de ofício** (art. 133) | a prescrição, embora não alegada, deve ser declarada de ofício |
+
+:::juris Deserção é crime permanente
+O STM e o STF tratam a deserção como **crime permanente**: a consumação se prolonga enquanto o militar permanece ausente. Por isso, a prescrição só começa a correr quando cessa a permanência, com a **apresentação voluntária** ou a **captura** do desertor. A regra do art. 132 acrescenta mais uma trava: mesmo depois do prazo, a punibilidade só se extingue aos 45 ou 60 anos.
+:::
+
+:::exemplo Na prática
+Um soldado PM de 24 anos deserta e é capturado três anos depois. Ao ser reincluído e processado, o tempo de ausência não conta para a prescrição, porque o crime é permanente. Se ele desertar de novo e nunca mais for encontrado, a prescrição até pode correr depois de cessada a permanência, mas a punibilidade só se extingue quando ele completar **45 anos**.
+:::
+
+:::cp me
+Um subtenente PM, com 40 anos, desertou e nunca foi capturado. Considerando apenas as regras especiais do CPM, a prescrição somente extinguirá a punibilidade quando ele atingir a idade de
+a) 45 anos.
+b) 30 anos.
+c) 50 anos.
+d) 60 anos.
+e) 70 anos.
+= A | Art. 132 do CPM: 45 anos para a praça e 60 para o oficial. O subtenente é praça.
+:::
+
+:::cp me
+Dois policiais militares respondem, no mesmo processo, por crime militar praticado em coautoria. A sentença condenatória recorrível proferida contra eles, quanto à prescrição,
+a) faz a prescrição recomeçar pela metade do prazo.
+b) interrompe o prazo apenas para o réu que recorreu.
+c) não interrompe a prescrição, pois ainda cabe recurso.
+d) suspende a prescrição até o trânsito em julgado.
+e) interrompe a prescrição, e a interrupção produz efeitos para todos os autores do crime.
+= E | Art. 125, §§ 5º, II, e 6º, do CPM.
+:::
+
+# Resumo em pontos-chave
+
+- Ação penal: pública, por denúncia do MP (art. 121); ação privada subsidiária admitida (Lei 14.688/2023). Arts. 136 a 141: requisição. MP não desiste da ação. Lei 9.099 não se aplica (art. 90-A).
+- Extinção (art. 123): morte; anistia, graça ou indulto; abolitio; prescrição; ressarcimento no peculato culposo; perdão judicial. Reabilitação revogada. Sem decadência, perempção ou renúncia.
+- Prescrição: 30 (morte), 20, 16, 12, 8, 4 e 3 anos (máximo inferior a 1 ano). Cada crime isoladamente no concurso.
+- Termo inicial: consumação; tentativa; permanente; falsidade (conhecimento do fato). Interrupção: instauração do processo, condenação recorrível, execução, reincidência; vale para todos os autores.
+- Execução: pela pena imposta, +1/3 se reincidente. Menor de 21 ou maior de 70: prazos pela metade. Penas acessórias: imprescritíveis. Declaração de ofício.
+- Insubmissão: prescrição corre a partir dos 30 anos. Deserção: crime permanente; punibilidade só se extingue aos 45 (praça) ou 60 anos (oficial).
+
+# Bateria de questões
+
+:::cp me
+Segundo o Código Penal Militar, a ação penal
+a) pode ser promovida pelo comandante da unidade.
+b) é pública condicionada à representação da vítima.
+c) é pública e somente pode ser promovida por denúncia do Ministério Público, admitida a ação privada subsidiária se a pública não for intentada no prazo legal.
+d) é privada nos crimes contra a honra.
+e) depende sempre de representação do comandante.
+= C | Art. 121 do CPM, com a redação da Lei 14.688/2023.
+:::
+
+:::cp me
+Sobre a aplicação da Lei 9.099/1995 na Justiça Militar, é correto afirmar que
+a) a transação penal é cabível nos crimes de menor potencial ofensivo.
+b) as disposições daquela lei não se aplicam no âmbito da Justiça Militar.
+c) a suspensão condicional do processo é obrigatória.
+d) aplica-se somente aos oficiais.
+e) aplica-se somente em tempo de guerra.
+= B | Art. 90-A da Lei 9.099/1995.
+:::
+
+:::cp me
+É causa de extinção da punibilidade prevista no CPM, com efeito semelhante ao do Código Penal comum,
+a) a perempção.
+b) a reabilitação.
+c) a reparação do dano no peculato culposo, se anterior à sentença irrecorrível.
+d) a decadência do direito de queixa.
+e) o perdão do ofendido.
+= C | Arts. 123, VI, e 303, § 4º, do CPM.
+:::
+
+:::cp me
+Segundo o CPM, a prescrição da pretensão punitiva de crime cuja pena máxima seja superior a 4 e não exceda 8 anos ocorre em
+a) 4 anos.
+b) 8 anos.
+c) 16 anos.
+d) 12 anos.
+e) 20 anos.
+= D | Art. 125, IV, do CPM.
+:::
+
+:::cp me
+Após a Lei 14.688/2023, a prescrição de crime militar cuja pena máxima seja inferior a 1 ano ocorre em
+a) 3 anos.
+b) 1 ano.
+c) 4 anos.
+d) 6 meses.
+e) 2 anos.
+= A | Art. 125, VII, do CPM, em sintonia com o art. 109, VI, do CP.
+:::
+
+:::cp me
+Nos crimes de falsidade, segundo o CPM, a prescrição começa a correr
+a) do trânsito em julgado.
+b) do dia da consumação.
+c) da instauração do IPM.
+d) do recebimento da denúncia.
+e) da data em que o fato se tornou conhecido.
+= E | Art. 125, § 2º, d, do CPM. No CP comum, a regra especial vale para a falsificação ou alteração de assentamento do registro civil.
+:::
+
+:::cp me
+Interrompe o curso da prescrição, segundo o CPM,
+a) a sentença absolutória.
+b) a instauração do processo.
+c) a citação por edital, exclusivamente.
+d) a instauração do inquérito policial militar.
+e) a prisão disciplinar do acusado.
+= B | Art. 125, § 5º, I, do CPM.
+:::
+
+:::cp me
+Os prazos de prescrição, no CPM, são reduzidos de metade quando o criminoso era, ao tempo do crime,
+a) menor de 18 anos.
+b) primário.
+c) oficial.
+d) maior de 60 anos.
+e) menor de 21 anos ou maior de 70 anos.
+= E | Art. 129 do CPM.
+:::
+
+:::cp me
+No crime de insubmissão, a prescrição começa a correr
+a) do dia da captura.
+b) do dia em que o insubmisso atinge 30 anos de idade.
+c) do dia da consumação.
+d) da data da convocação.
+e) do dia em que o insubmisso atinge 45 anos.
+= B | Art. 131 do CPM.
+:::
+
+:::cp me
+Segundo o CPM, a execução das penas acessórias
+a) é imprescritível.
+b) prescreve em 2 anos.
+c) prescreve em 20 anos.
+d) prescreve em 4 anos.
+e) prescreve junto com a pena principal.
+= A | Art. 130 do CPM.
+:::

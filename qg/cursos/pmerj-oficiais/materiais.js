@@ -652,6 +652,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Ação penal e extinção da punibilidade",
+   "f": "pmo-dpm-2-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ],
  "pen-1": [
