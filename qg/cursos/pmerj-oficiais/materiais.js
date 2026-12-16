@@ -668,6 +668,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "dh-3": [
+  {
+   "n": "Aula em PDF · Desigualdade racial e racismo estrutural e histórico",
+   "f": "pmo-dh-3-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "dpm-1": [
   {
    "n": "Aula em PDF · Aplicação e especificidades da lei penal militar",
