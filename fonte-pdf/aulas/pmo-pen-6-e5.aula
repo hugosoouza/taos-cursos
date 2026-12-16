@@ -1,0 +1,259 @@
+---
+id: pmo-pen-6-e5
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e punibilidade
+etapa: 5
+total: 6
+titulo: Prescrição
+tempo: 90
+objetivos: Calcular prazos prescricionais pela tabela do art. 109 ; Distinguir prescrição da pretensão punitiva (abstrata, retroativa e intercorrente) e da pretensão executória ; Conhecer o termo inicial, as causas de suspensão e de interrupção ; Identificar os crimes imprescritíveis e as súmulas mais cobradas
+---
+# Introdução
+
+O Estado não pode manter alguém sob a ameaça de punição para sempre. A **prescrição** é a perda do direito de punir (ou de executar a pena) pelo **decurso do tempo**. Ela é a causa de extinção da punibilidade mais cobrada em provas, porque exige cálculo e conhecimento de muitas regras.
+
+Para o policial, a prescrição mostra a importância de um trabalho rápido e bem documentado. Investigações que se arrastam, intimações que não acontecem e procedimentos parados podem fazer o crime prescrever antes que o autor seja julgado.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Tabela do art. 109: **3, 4, 8, 12, 16, 20** anos.
+- **Metade** do prazo para quem tinha **menos de 21 anos** no **crime** ou **mais de 70** na **sentença** (art. 115).
+- **Reincidência** aumenta em **1/3** só a prescrição **executória** (Súmula 220 do STJ).
+- **Retroativa** não pode ter termo inicial **anterior à denúncia ou queixa**.
+- **Prescrição virtual** (em perspectiva) é **inadmissível** (Súmula 438 do STJ).
+:::
+
+# A tabela do art. 109
+
+| Pena máxima (ou pena aplicada) | Prazo prescricional |
+|---|---|
+| inferior a **1 ano** | **3 anos** |
+| de **1** a **2 anos** | **4 anos** |
+| mais de **2** até **4 anos** | **8 anos** |
+| mais de **4** até **8 anos** | **12 anos** |
+| mais de **8** até **12 anos** | **16 anos** |
+| mais de **12 anos** | **20 anos** |
+
+As penas **restritivas de direitos** prescrevem nos mesmos prazos das privativas de liberdade (art. 109, parágrafo único). A **multa** prescreve em **2 anos** quando for a única cominada ou aplicada, e no mesmo prazo da pena privativa quando for alternativa ou cumulativa (art. 114).
+
+:::doc Código Penal, art. 115
+Art. 115 - São reduzidos de metade os prazos de prescrição quando o criminoso era, ao tempo do crime, menor de 21 (vinte e um) anos, ou, na data da sentença, maior de 70 (setenta) anos.
+:::
+
+:::exemplo Na prática
+Um jovem de 19 anos é flagrado pela PM praticando furto simples (pena de 1 a 4 anos). Pela pena máxima de 4 anos, a prescrição seria de 8 anos. Como ele tinha menos de 21 anos na data do fato, o prazo cai pela metade: **4 anos**. Se a investigação e o processo demorarem mais do que isso entre os marcos interruptivos, o Estado perde o direito de punir.
+:::
+
+# Espécies de prescrição
+
+| Espécie | Base de cálculo | Quando ocorre |
+|---|---|---|
+| **PPP abstrata** | **pena máxima** cominada | antes do trânsito em julgado; a pena ainda não foi fixada |
+| **PPP retroativa** | **pena aplicada** na sentença, com trânsito para a acusação | conta-se **para trás**, entre o recebimento da denúncia e a sentença; **não** pode alcançar período **anterior** à denúncia ou queixa (art. 110, § 1º) |
+| **PPP intercorrente** (superveniente) | **pena aplicada**, com trânsito para a acusação | conta-se **para frente**, da sentença condenatória até o trânsito em julgado |
+| **PPE** (executória) | **pena aplicada**, **aumentada de 1/3** se o condenado for **reincidente** | depois do trânsito em julgado; o Estado perde o direito de **executar** a pena |
+
+:::atencao
+A prescrição da pretensão **punitiva** apaga **todos** os efeitos da condenação, como se o processo não tivesse existido. A prescrição da pretensão **executória** só impede o cumprimento da **pena**: os efeitos secundários, como a reincidência e a obrigação de indenizar, permanecem.
+:::
+
+:::juris Súmulas sobre o cálculo
+- **Súmula 220 do STJ**: a reincidência **não influi** no prazo da prescrição da pretensão **punitiva**.
+- **Súmula 438 do STJ**: é inadmissível a extinção da punibilidade pela prescrição da pretensão punitiva com fundamento em **pena hipotética**, independentemente da existência ou sorte do processo penal (a chamada prescrição **virtual**).
+- **Súmula 497 do STF**: no **crime continuado**, a prescrição regula-se pela pena imposta, **não se computando o acréscimo** da continuação.
+- **Art. 119 do CP**: no **concurso de crimes**, a prescrição incide sobre a pena de **cada um, isoladamente**.
+:::
+
+:::cp me
+Um réu reincidente foi condenado, com trânsito em julgado, a 3 anos de reclusão. Para calcular a prescrição da pretensão executória,
+a) usa-se o prazo de 8 anos, sem aumento.
+b) usa-se o prazo de 8 anos, aumentado de 1/3.
+c) usa-se a pena máxima cominada ao crime.
+d) a reincidência reduz o prazo pela metade.
+e) a pena não prescreve.
+= B | Art. 110, caput, do CP: pena de 3 anos, prazo de 8 anos, aumentado de um terço pela reincidência.
+:::
+
+# Termo inicial
+
+| Situação | A prescrição começa a correr (art. 111) |
+|---|---|
+| Regra | do dia em que o crime se **consumou** |
+| **Tentativa** | do dia em que **cessou a atividade** criminosa |
+| Crimes **permanentes** | do dia em que **cessou a permanência** |
+| **Bigamia** e falsificação ou alteração de **assentamento do registro civil** | da data em que o fato se tornou **conhecido** |
+| Crimes contra a **dignidade sexual** ou que envolvam **violência contra criança e adolescente** | da data em que a vítima completar **18 anos**, salvo se a ação penal já tiver sido proposta |
+
+Na prescrição **executória**, o termo inicial é o **trânsito em julgado** da condenação. O STF entendeu que esse marco deve ser o trânsito em julgado para **ambas as partes** (e não só para a acusação, como diz a letra do art. 112, I), com modulação para casos recentes.
+
+# Suspensão e interrupção
+
+Na **suspensão**, o prazo **para** e depois **continua** de onde parou. Na **interrupção**, o prazo **zera** e recomeça do início.
+
+| Causas impeditivas ou suspensivas (art. 116) | Causas interruptivas (art. 117) |
+|---|---|
+| enquanto não resolvida, em outro processo, **questão** de que dependa o reconhecimento do crime | **recebimento** da denúncia ou da queixa |
+| enquanto o agente cumpre **pena no exterior** | **pronúncia** |
+| na pendência de **embargos de declaração** ou de **recursos aos tribunais superiores**, quando **inadmissíveis** | **decisão confirmatória** da pronúncia |
+| enquanto não cumprido ou não rescindido o **acordo de não persecução penal** | **publicação** da sentença ou acórdão **condenatórios recorríveis** |
+| depois do trânsito em julgado, enquanto o condenado está **preso por outro motivo** | **início ou continuação do cumprimento** da pena |
+| | **reincidência** |
+
+:::juris Súmula 191 do STJ
+A **pronúncia** é causa interruptiva da prescrição, **ainda que o Tribunal do Júri venha a desclassificar** o crime.
+:::
+
+:::pegadinha Oferecimento não interrompe
+O que interrompe a prescrição é o **recebimento** da denúncia pelo juiz, **não** o seu oferecimento pelo MP. Também não interrompem a prescrição a instauração do inquérito nem o indiciamento.
+:::
+
+:::cp me
+Interrompe o curso da prescrição
+a) o indiciamento do investigado.
+b) a prisão em flagrante.
+c) a instauração do inquérito policial.
+d) o oferecimento da denúncia.
+e) o recebimento da denúncia.
+= E | Art. 117, I, do CP.
+:::
+
+# Crimes imprescritíveis
+
+A Constituição prevê apenas **dois** crimes imprescritíveis:
+
+| Crime | Fundamento |
+|---|---|
+| **Racismo** | art. 5º, XLII (também inafiançável) |
+| **Ação de grupos armados**, civis ou militares, contra a ordem constitucional e o Estado Democrático | art. 5º, XLIV (também inafiançável) |
+
+O STF entendeu que a **injúria racial** é espécie de racismo e, portanto, imprescritível; a Lei 14.532/2023 transferiu essa conduta para a Lei 7.716/1989. Atenção: crimes **hediondos**, **tortura** e **tráfico** são **inafiançáveis**, mas **prescrevem** normalmente.
+
+:::cp me
+Segundo a Constituição Federal, é imprescritível o crime de
+a) racismo.
+b) terrorismo.
+c) homicídio qualificado.
+d) tortura.
+e) tráfico ilícito de entorpecentes.
+= A | Art. 5º, XLII, da CF.
+:::
+
+# Resumo em pontos-chave
+
+- Tabela: < 1 ano, 3; 1 a 2, 4; > 2 a 4, 8; > 4 a 8, 12; > 8 a 12, 16; > 12, 20. Restritivas: mesmos prazos. Multa isolada: 2 anos.
+- Metade: menor de 21 no crime ou maior de 70 na sentença (art. 115).
+- PPP abstrata (pena máxima), retroativa e intercorrente (pena aplicada). Retroativa não alcança período anterior à denúncia ou queixa.
+- PPE: pena aplicada, mais 1/3 se reincidente; mantém os efeitos secundários. Súmula 220: reincidência não influi na PPP.
+- Súmulas 438 (sem prescrição virtual), 497 do STF (continuado sem o acréscimo), art. 119 (cada crime isolado).
+- Termo inicial: consumação; tentativa, cessação da atividade; permanente, cessação da permanência; bigamia e registro civil, conhecimento; crimes sexuais e violência contra criança, 18 anos da vítima.
+- Suspensão (para e continua): questão prejudicial, pena no exterior, recursos inadmissíveis, ANPP, preso por outro motivo. Interrupção (zera): recebimento da denúncia, pronúncia, confirmação da pronúncia, sentença ou acórdão condenatórios, início da pena, reincidência. Súmula 191.
+- Imprescritíveis: racismo (inclui injúria racial) e ação de grupos armados contra a ordem constitucional.
+
+# Bateria de questões
+
+:::cp me
+Pela tabela do art. 109 do Código Penal, crime cuja pena máxima é de 4 anos prescreve em
+a) 16 anos.
+b) 20 anos.
+c) 4 anos.
+d) 8 anos.
+e) 12 anos.
+= D | Mais de 2 até 4 anos: prescrição em 8 anos.
+:::
+
+:::cp me
+Crime com pena máxima superior a 12 anos prescreve em
+a) 12 anos.
+b) 16 anos.
+c) 20 anos.
+d) 24 anos.
+e) nunca prescreve.
+= C | Art. 109, I.
+:::
+
+:::cp me
+Os prazos de prescrição são reduzidos de metade quando o agente era, ao tempo do crime,
+a) primário.
+b) servidor público.
+c) menor de 18 anos.
+d) menor de 21 anos.
+e) maior de 60 anos.
+= D | Art. 115. Também na hipótese de maior de 70 anos na data da sentença.
+:::
+
+:::cp me
+Segundo o STJ, a reincidência
+a) não interrompe a prescrição.
+b) aumenta em 1/3 o prazo da prescrição da pretensão punitiva.
+c) não influi no prazo da prescrição da pretensão punitiva.
+d) reduz pela metade o prazo prescricional.
+e) torna o crime imprescritível.
+= C | Súmula 220 do STJ.
+:::
+
+:::cp me
+A prescrição retroativa, após a Lei 12.234/2010,
+a) foi extinta.
+b) só se aplica a crimes hediondos.
+c) se baseia na pena máxima cominada.
+d) pode ter como termo inicial a data do fato.
+e) não pode ter por termo inicial data anterior à da denúncia ou da queixa.
+= E | Art. 110, § 1º, do CP.
+:::
+
+:::cp me
+Segundo o STJ, a prescrição em perspectiva, baseada em pena hipotética,
+a) é admitida para evitar processos inúteis.
+b) é inadmissível.
+c) depende de requerimento do MP.
+d) só se aplica a contravenções.
+e) é obrigatória quando a pena mínima for baixa.
+= B | Súmula 438 do STJ.
+:::
+
+:::cp me
+Nos crimes permanentes, a prescrição começa a correr
+a) do dia em que cessou a permanência.
+b) do dia em que o fato se tornou conhecido.
+c) da instauração do inquérito.
+d) do recebimento da denúncia.
+e) do dia do início da conduta.
+= A | Art. 111, III.
+:::
+
+:::cp me
+Nos crimes contra a dignidade sexual de crianças e adolescentes, a prescrição, em regra, começa a correr
+a) da data do registro da ocorrência.
+b) da data do recebimento da denúncia.
+c) da data do fato.
+d) da data em que a vítima completar 18 anos, salvo se a ação penal já tiver sido proposta.
+e) da data em que a vítima completar 21 anos.
+= D | Art. 111, V.
+:::
+
+:::cp me
+No crime continuado, a prescrição regula-se pela pena imposta na sentença,
+a) multiplicada pelo número de crimes.
+b) somada às penas dos demais crimes.
+c) aumentada de metade.
+d) incluído o acréscimo da continuação.
+e) não se computando o acréscimo decorrente da continuação.
+= E | Súmula 497 do STF.
+:::
+
+:::cp me
+Segundo o STJ, a pronúncia interrompe a prescrição
+a) nunca.
+b) somente se o Júri condenar pelo crime da pronúncia.
+c) ainda que o Tribunal do Júri venha a desclassificar o crime.
+d) somente nos crimes hediondos.
+e) apenas se confirmada pelo Tribunal.
+= C | Súmula 191 do STJ.
+:::

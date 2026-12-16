@@ -786,6 +786,13 @@ window.TATICO_PDF = {
    "a": [
     4
    ]
+  },
+  {
+   "n": "Aula em PDF · Prescrição",
+   "f": "pmo-pen-6-e5.pdf",
+   "a": [
+    5
+   ]
   }
  ]
 };
