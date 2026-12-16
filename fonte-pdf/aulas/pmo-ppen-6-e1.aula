@@ -1,0 +1,232 @@
+---
+id: pmo-ppen-6-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Sujeitos e atos processuais
+etapa: 1
+total: 4
+titulo: Juiz, Ministério Público, acusado, defensor, assistentes e auxiliares
+tempo: 90
+objetivos: Identificar os sujeitos principais e secundários do processo penal ; Conhecer os deveres do juiz e as regras de impedimento, suspeição e incompatibilidade ; Entender a indispensabilidade da defesa técnica e as súmulas sobre o defensor ; Dominar os poderes e os limites do assistente de acusação
+---
+# Introdução
+
+O processo penal é uma relação entre **sujeitos**. Os **principais** são o **juiz**, o **acusador** (Ministério Público ou querelante) e o **acusado**, sem os quais não há processo. Os **secundários** participam de forma eventual, como o **assistente de acusação**, e há ainda os **auxiliares** da justiça, como peritos, intérpretes e serventuários.
+
+O CPP trata desses sujeitos nos arts. 251 a 281. As bancas cobram principalmente as regras sobre a **defesa técnica** e o **assistente de acusação**, além de súmulas do STF que aparecem com frequência.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Nenhum acusado**, ainda que ausente ou foragido, será processado ou julgado **sem defensor** (art. 261).
+- **Súmula 523 do STF**: **falta** de defesa é nulidade **absoluta**; **deficiência** só anula se houver **prejuízo**.
+- **Súmula 234 do STJ**: o promotor que atuou na investigação **pode** oferecer a denúncia.
+- **Assistente**: só na ação **pública**; admitido até o **trânsito em julgado**; recebe a causa no estado em que se acha.
+:::
+
+# O juiz
+
+| Regra | Conteúdo |
+|---|---|
+| **Deveres** (art. 251) | prover à **regularidade** do processo e manter a **ordem** nos atos, podendo requisitar a força pública |
+| **Impedimento** (art. 252) | situações **objetivas** ligadas ao **processo**: atuação anterior no caso como defensor, MP, autoridade policial, perito ou testemunha; julgamento em outra instância; interesse próprio ou de parente |
+| **Incompatibilidade** (art. 253) | nos **juízos coletivos**, não podem servir no mesmo processo juízes que sejam **parentes** entre si, até o terceiro grau |
+| **Suspeição** (art. 254) | situações **subjetivas** ligadas às **partes**: amizade íntima, inimizade capital, aconselhamento, ser credor ou devedor, tutor ou curador da parte |
+| **Fim do parentesco por afinidade** (art. 255) | cessa o impedimento ou a suspeição com a dissolução do casamento, salvo se houver descendentes |
+| **Suspeição provocada** (art. 256) | não pode ser declarada nem reconhecida quando a parte **injuriar** o juiz ou **de propósito** der motivo para criá-la |
+
+# O Ministério Público
+
+:::doc Código de Processo Penal, art. 257
+Art. 257. Ao Ministério Público cabe: I - promover, privativamente, a ação penal pública, na forma estabelecida neste Código; e II - fiscalizar a execução da lei.
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Impedimentos e suspeições** (art. 258) | os membros do MP não funcionarão nos processos em que o juiz ou qualquer das partes for seu cônjuge ou parente, e a eles se estendem, no que couber, as regras de impedimento e suspeição dos juízes |
+| **Atuação na investigação** | a participação do membro do MP na fase investigatória **não** acarreta seu impedimento ou suspeição para o oferecimento da denúncia (**Súmula 234 do STJ**) |
+| **Poder investigatório** | o STF reconhece que o MP pode **investigar diretamente**, respeitados os direitos dos investigados e com controle judicial (Tema 184) |
+| **Imparcialidade** | o MP é parte, mas atua com **impessoalidade** e pode pedir a absolvição ou recorrer em favor do réu |
+
+:::cp me
+Segundo a Súmula 234 do STJ, a participação de membro do Ministério Público na fase investigatória criminal
+a) gera nulidade absoluta do processo.
+b) exige autorização do Procurador-Geral.
+c) só é permitida nos crimes militares.
+d) acarreta seu impedimento para oferecer a denúncia.
+e) não acarreta o seu impedimento ou suspeição para o oferecimento da denúncia.
+= E | Súmula 234 do STJ.
+:::
+
+# O acusado e o defensor
+
+| Ponto | Regra |
+|---|---|
+| **Identificação** (art. 259) | a impossibilidade de identificar o acusado com seu verdadeiro nome **não retarda** a ação penal, quando certa a identidade física |
+| **Condução coercitiva** (art. 260) | o STF declarou **incompatível com a Constituição** a condução coercitiva de investigados ou réus para **interrogatório** (ADPFs 395 e 444) |
+| **Defesa técnica** (art. 261) | **indispensável**: nenhum acusado, ainda que ausente ou foragido, será processado ou julgado sem defensor; a defesa feita por defensor público ou dativo deve ser exercida por **manifestação fundamentada** |
+| **Defensor dativo** (art. 263) | se o acusado não tiver defensor, o juiz nomeia um, ressalvado o direito de o acusado, a todo tempo, nomear outro de sua confiança; se não for pobre, paga os honorários |
+| **Abandono** (art. 265) | o defensor não pode abandonar o processo sem motivo imperioso, **comunicado previamente** ao juiz, sob pena de **multa** |
+| **Autodefesa** | direito de **presença** e de **audiência** (ser ouvido no interrogatório), que o réu pode exercer ou não |
+
+:::juris Súmulas do STF sobre a defesa
+- **Súmula 523**: no processo penal, a **falta** da defesa constitui nulidade **absoluta**, mas a sua **deficiência** só o anulará se houver **prova de prejuízo** para o réu.
+- **Súmula 707**: constitui nulidade a falta de intimação do denunciado para oferecer contrarrazões ao recurso interposto da **rejeição da denúncia**, não a suprindo a nomeação de defensor dativo.
+- **Súmula 708**: é nulo o julgamento da apelação se, após a manifestação nos autos da **renúncia do único defensor**, o réu não foi previamente intimado para constituir outro.
+:::
+
+:::exemplo Na prática
+Um homem preso pela PM por roubo foge após a audiência de custódia e não é encontrado. O processo pode continuar? Se ele foi **citado pessoalmente** e depois fugiu, o processo segue à sua revelia, mas sempre com **defensor**, constituído ou nomeado pelo juiz (art. 261). Sem defensor, qualquer ato seria nulo. A revelia não autoriza o julgamento sem defesa técnica.
+:::
+
+# O assistente de acusação
+
+| Ponto | Regra |
+|---|---|
+| **Quem pode** (art. 268) | o **ofendido** ou seu representante legal e, na falta, o **cônjuge, ascendente, descendente ou irmão** |
+| **Em qual ação** | somente na ação penal **pública** |
+| **Momento** (art. 269) | admitido enquanto **não passar em julgado** a sentença, e recebe a causa **no estado em que se achar** |
+| **Vedação** (art. 270) | o **corréu** no mesmo processo não pode intervir como assistente do MP |
+| **Poderes** (art. 271) | propor meios de prova, requerer perguntas às testemunhas, participar do debate oral e **arrazoar os recursos** interpostos pelo MP ou por ele próprio |
+| **Admissão** (arts. 272 e 273) | o **MP** é ouvido previamente; do despacho que admitir ou não o assistente **não cabe recurso**, devendo constar dos autos o pedido e a decisão |
+| **Recurso supletivo** | o assistente pode **apelar** se o MP não o fizer (art. 598) e interpor **RESE** contra a impronúncia e a extinção da punibilidade (art. 584, § 1º); o prazo começa a correr **imediatamente após** o fim do prazo do MP (**Súmula 448 do STF**) |
+
+:::pegadinha Assistente quer mais do que reparação
+Por muito tempo se disse que o assistente só teria interesse em obter título para a **indenização**. Hoje, o STF e o STJ reconhecem que ele busca também a **justa aplicação da pena**, podendo recorrer, inclusive, para **aumentá-la**. Mas ele não tem legitimidade para atuar na fase de **inquérito**, apenas no processo.
+:::
+
+:::cp me
+Sobre o assistente de acusação, é correto afirmar que
+a) será admitido enquanto não passar em julgado a sentença e receberá a causa no estado em que se achar.
+b) pode ser corréu no mesmo processo.
+c) só pode ser admitido antes do recebimento da denúncia.
+d) do despacho que o admite cabe recurso em sentido estrito.
+e) pode intervir na ação penal privada.
+= A | Arts. 268 e 269 do CPP.
+:::
+
+# Auxiliares da justiça
+
+| Auxiliar | Regra |
+|---|---|
+| **Serventuários e funcionários** (art. 274) | sujeitos, no que couber, às prescrições sobre suspeição dos juízes |
+| **Peritos** (arts. 275 a 281) | sujeitos à **disciplina judiciária**; o perito nomeado pela autoridade é obrigado a aceitar o encargo, salvo escusa atendível |
+| **Não podem ser peritos** (art. 279) | os que estiverem sujeitos à interdição de direito; os que tiverem prestado depoimento no processo ou opinado anteriormente sobre o objeto da perícia; os **analfabetos** e os **menores de 21 anos** |
+| **Intérpretes** (art. 281) | equiparados aos peritos para todos os efeitos |
+
+# Resumo em pontos-chave
+
+- Sujeitos principais: juiz, acusador e acusado. Secundários: assistente. Auxiliares: peritos, intérpretes, serventuários.
+- Juiz: regularidade e ordem; impedimento (objetivo), suspeição (subjetiva), incompatibilidade (parentes no colegiado). Suspeição provocada de propósito não é reconhecida.
+- MP: ação pública privativa e fiscal da lei; impedimentos dos juízes no que couber; Súmula 234 do STJ; pode investigar (Tema 184).
+- Acusado: identidade física basta; condução coercitiva para interrogatório incompatível com a CF.
+- Defesa técnica indispensável (art. 261); dativo por manifestação fundamentada; abandono gera multa. Súmulas 523, 707 e 708 do STF.
+- Assistente: ofendido ou CADI; só ação pública; até o trânsito; não pode ser corréu; poderes do art. 271; sem recurso contra admissão; recurso supletivo (Súmula 448 do STF).
+- Peritos: disciplina judiciária; não podem ser analfabetos, menores de 21 ou quem já depôs.
+
+# Bateria de questões
+
+:::cp me
+Nos juízos coletivos, não poderão servir no mesmo processo os juízes que forem entre si parentes até o terceiro grau. Essa hipótese é chamada de
+a) litispendência.
+b) suspeição.
+c) incompatibilidade.
+d) impedimento por atuação anterior.
+e) exceção de incompetência.
+= C | Art. 253 do CPP.
+:::
+
+:::cp me
+A suspeição do juiz não poderá ser declarada nem reconhecida quando
+a) houver parentesco com a vítima.
+b) o juiz tiver aconselhado a parte.
+c) o juiz for amigo do réu.
+d) a parte injuriar o juiz ou de propósito der motivo para criá-la.
+e) o juiz for credor da parte.
+= D | Art. 256 do CPP.
+:::
+
+:::cp me
+Segundo o CPP, cabe ao Ministério Público
+a) julgar os crimes de menor potencial ofensivo.
+b) promover, privativamente, a ação penal pública e fiscalizar a execução da lei.
+c) presidir o inquérito policial.
+d) defender o acusado sem advogado.
+e) homologar a prisão em flagrante.
+= B | Art. 257 do CPP.
+:::
+
+:::cp me
+Segundo o STF, a condução coercitiva de réu ou investigado para interrogatório
+a) é incompatível com a Constituição.
+b) só pode ser determinada pelo delegado.
+c) é obrigatória nos crimes hediondos.
+d) depende de concordância do MP.
+e) é compatível com a Constituição.
+= A | ADPFs 395 e 444.
+:::
+
+:::cp me
+Nenhum acusado será processado ou julgado sem defensor,
+a) salvo nos crimes de menor potencial ofensivo.
+b) salvo se for advogado.
+c) salvo se confessar.
+d) salvo se for revel.
+e) ainda que ausente ou foragido.
+= E | Art. 261 do CPP.
+:::
+
+:::cp me
+Segundo a Súmula 523 do STF, a deficiência da defesa
+a) gera sempre nulidade absoluta.
+b) só anulará o processo se houver prova de prejuízo para o réu.
+c) nunca gera nulidade.
+d) só pode ser alegada pelo MP.
+e) gera nulidade apenas no júri.
+= B | Súmula 523 do STF.
+:::
+
+:::cp me
+É nulo o julgamento da apelação se, após a renúncia do único defensor, o réu
+a) não comparecer à sessão.
+b) for revel.
+c) estiver preso.
+d) não foi previamente intimado para constituir outro.
+e) tiver confessado.
+= D | Súmula 708 do STF.
+:::
+
+:::cp me
+Pode intervir como assistente do Ministério Público, na falta do ofendido,
+a) o amigo íntimo da vítima.
+b) qualquer pessoa do povo.
+c) o cônjuge, ascendente, descendente ou irmão do ofendido.
+d) o corréu.
+e) a autoridade policial.
+= C | Art. 268 do CPP.
+:::
+
+:::cp me
+Do despacho que admitir ou não o assistente de acusação
+a) cabe apelação.
+b) cabe agravo de instrumento.
+c) cabe correição parcial, obrigatoriamente.
+d) cabe recurso em sentido estrito.
+e) não caberá recurso, devendo constar dos autos o pedido e a decisão.
+= E | Art. 273 do CPP.
+:::
+
+:::cp me
+Não poderão ser peritos, entre outros,
+a) os maiores de 60 anos.
+b) os servidores públicos.
+c) os analfabetos e os menores de 21 anos.
+d) os policiais civis.
+e) os médicos.
+= C | Art. 279 do CPP.
+:::

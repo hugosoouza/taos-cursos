@@ -1108,5 +1108,14 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "ppen-6": [
+  {
+   "n": "Aula em PDF · Juiz, Ministério Público, acusado, defensor, assistentes e auxiliares",
+   "f": "pmo-ppen-6-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
