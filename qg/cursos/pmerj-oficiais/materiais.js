@@ -749,6 +749,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Diversidade, valores culturais, tradições, usos e costumes dos povos indígenas",
+   "f": "pmo-dh-5-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "dpm-1": [
