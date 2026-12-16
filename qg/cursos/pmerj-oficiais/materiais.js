@@ -172,6 +172,13 @@ window.TATICO_PDF = {
    "a": [
     4
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Agentes públicos",
+   "f": "pmo-adm-6-ex.pdf",
+   "a": [
+    5
+   ]
   }
  ]
 };
