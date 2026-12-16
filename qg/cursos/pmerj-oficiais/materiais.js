@@ -622,6 +622,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Fundamentos constitucionais dos direitos humanos",
+   "f": "pmo-dh-1-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "dpm-1": [
