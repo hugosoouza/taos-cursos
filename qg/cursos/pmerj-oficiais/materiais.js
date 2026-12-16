@@ -195,6 +195,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Legislação da Polícia Militar",
+   "f": "pmo-adm-7-ex.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
