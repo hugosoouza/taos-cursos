@@ -331,6 +331,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Convenção Internacional sobre os Direitos das Pessoas com Deficiência",
+   "f": "pmo-const-10-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "const-2": [
