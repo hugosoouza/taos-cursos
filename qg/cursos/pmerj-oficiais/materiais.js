@@ -576,6 +576,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Meio ambiente e direito ambiental; família, criança, adolescente, jovem e idoso",
+   "f": "pmo-const-9-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
