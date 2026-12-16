@@ -793,6 +793,13 @@ window.TATICO_PDF = {
    "a": [
     5
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Penas e punibilidade",
+   "f": "pmo-pen-6-ex.pdf",
+   "a": [
+    6
+   ]
   }
  ]
 };
