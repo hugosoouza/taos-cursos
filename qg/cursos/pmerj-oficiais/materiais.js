@@ -523,6 +523,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Ministério Público e funções essenciais à Justiça",
+   "f": "pmo-const-7-e4.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
