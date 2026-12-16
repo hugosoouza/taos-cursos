@@ -1070,6 +1070,13 @@ window.TATICO_PDF = {
    "a": [
     4
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Competência e incidentes",
+   "f": "pmo-ppen-4-ex.pdf",
+   "a": [
+    5
+   ]
   }
  ]
 };
