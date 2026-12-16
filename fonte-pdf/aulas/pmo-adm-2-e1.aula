@@ -1,0 +1,320 @@
+---
+id: pmo-adm-2-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Terceiro setor e parcerias
+etapa: 1
+total: 4
+titulo: Terceiro setor, reforma do Estado e terceirização
+tempo: 90
+objetivos: Explicar os modelos de Administração (patrimonialista, burocrático e gerencial) e o Plano Diretor de 1995 ; Identificar as entidades do terceiro setor e o regime dos serviços sociais autônomos ; Distinguir terceirização lícita de atividades que não podem ser transferidas, como o poder de polícia ; Aplicar as regras de responsabilidade da Administração por encargos trabalhistas na terceirização
+---
+# Introdução
+
+Esta aula abre um assunto que muita gente estuda com preguiça e depois se arrepende: as parcerias do Estado com particulares. O tema mistura história (a reforma do Estado dos anos 1990), conceitos (terceiro setor, publicização) e legislação recente (Lei nº 14.133/2021 e as decisões do STF sobre terceirização). Para a Cesgranrio, ele rende questões de conceito e de jurisprudência, e para a discursiva é uma fonte de casos práticos: "pode a Administração terceirizar a fiscalização?", "o Estado paga o salário atrasado do vigilante terceirizado?".
+
+Começamos pela ideia que explica todo o resto: o Estado brasileiro decidiu, a partir de 1995, que não precisava fazer tudo sozinho. Parte das atividades poderia ser feita em parceria com entidades privadas sem fins lucrativos, e parte poderia ser contratada no mercado. É a origem do terceiro setor moderno e da terceirização em larga escala.
+
+As questões ao longo do texto ficam sem resposta; o gabarito comentado de todas está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Setores do Plano Diretor:** a banca pergunta em qual setor está cada atividade (núcleo estratégico, atividades exclusivas, serviços não exclusivos, produção para o mercado).
+- **Terceiro setor fora da Administração:** OS, OSCIP, OSC e Sistema S são pessoas privadas e não integram a Administração indireta.
+- **Sistema S sem concurso:** o STF dispensou o concurso público, mas manteve o controle do Tribunal de Contas.
+- **Terceirização:** é lícita inclusive na atividade-fim (no setor privado), mas a Administração não terceiriza poder de polícia e só responde pelos encargos trabalhistas se ficar comprovada falha na fiscalização.
+:::
+
+# Modelos de Administração Pública
+
+A história da Administração brasileira costuma ser contada em três modelos. Eles não se substituíram de forma limpa: traços dos três convivem até hoje. Mas cada um tem uma marca que a banca cobra.
+
+## Patrimonialista
+
+No modelo **patrimonialista**, típico das monarquias absolutas e presente no Brasil Colônia e no Império, não há separação clara entre o patrimônio do governante e o patrimônio público. Os cargos são distribuídos como favores pessoais, a corrupção e o nepotismo são parte do sistema e não há carreira profissional. Pense num chefe que trata a repartição como extensão da própria casa.
+
+## Burocrático
+
+O modelo **burocrático** surge como reação ao patrimonialismo. Inspirado nas ideias de Max Weber, aposta na impessoalidade, na hierarquia, na profissionalização do servidor (concurso e carreira) e no controle rígido dos procedimentos. No Brasil, ganhou força a partir de 1936, com a criação do Conselho Federal do Serviço Público Civil, e de 1938, com o DASP. Seu ponto forte é combater o favoritismo. Seu ponto fraco é o apego excessivo ao procedimento: o controle prévio de cada passo torna o Estado lento e autorreferido, mais preocupado com o processo do que com o cidadão.
+
+## Gerencial
+
+O modelo **gerencial** não abandona as conquistas da burocracia (impessoalidade, concurso, carreira), mas muda o foco do controle: em vez de controlar cada procedimento antes, o Estado fixa **metas**, dá mais **autonomia** ao gestor e controla os **resultados** depois. O cidadão passa a ser visto como destinatário do serviço. No Brasil, o marco é o **Plano Diretor da Reforma do Aparelho do Estado**, de 1995, elaborado pelo então Ministério da Administração Federal e Reforma do Estado (MARE), e a **Emenda Constitucional nº 19/1998**, que incluiu a eficiência no art. 37 e criou instrumentos como o contrato de gestão do § 8º do mesmo artigo.
+
+| Modelo | Marca principal | Controle |
+|---|---|---|
+| Patrimonialista | Confusão entre público e privado | Praticamente inexistente |
+| Burocrático | Impessoalidade, hierarquia, procedimento | Prévio, sobre os processos |
+| Gerencial | Eficiência, metas, autonomia | Posterior, sobre os resultados |
+
+:::cp me
+O modelo de Administração Pública que, sem abandonar a profissionalização do serviço público, desloca o foco do controle dos procedimentos para os resultados, com fixação de metas e ampliação da autonomia dos gestores, é o modelo
+a) corporativo.
+b) patrimonialista.
+c) burocrático weberiano.
+d) gerencial.
+e) colonial.
+= D | O modelo gerencial, marcado no Brasil pelo Plano Diretor de 1995 e pela EC 19/1998, troca o controle prévio de procedimentos pelo controle de resultados, com metas e autonomia. O burocrático foca no procedimento; o patrimonialista confunde público e privado.
+:::
+
+# O Plano Diretor de 1995 e os quatro setores do Estado
+
+O Plano Diretor dividiu as atividades do Estado em quatro setores e propôs, para cada um, uma forma diferente de organização. Essa divisão é a chave para entender por que existem organizações sociais, agências e terceirização.
+
+1. **Núcleo estratégico:** onde se definem as leis e as políticas públicas e se cobra o seu cumprimento. Corresponde à cúpula dos Poderes e ao Ministério Público. Deve permanecer no Estado, com servidores de carreira.
+2. **Atividades exclusivas:** serviços que só o Estado pode prestar, porque envolvem o seu poder de império: regulamentar, fiscalizar, fomentar, arrecadar tributos, exercer a **segurança pública**. Também ficam no Estado, organizadas preferencialmente em autarquias e agências.
+3. **Serviços não exclusivos:** atividades que o Estado presta, mas que também podem ser prestadas por particulares, como educação, saúde, cultura e pesquisa científica. Para elas, o Plano propôs a **publicização**: a transferência da execução para entidades públicas não estatais, as **organizações sociais**, financiadas e controladas pelo Estado.
+4. **Produção de bens e serviços para o mercado:** atividades econômicas exercidas pelo Estado por meio de empresas. Para elas, o Plano propôs a **privatização**.
+
+Note dois detalhes. O primeiro: a segurança pública está entre as **atividades exclusivas**, e por isso não pode ser transferida a entidades privadas. Essa ideia vai reaparecer quando você estudar os limites da terceirização. O segundo: "publicização" não é o mesmo que privatização. Na publicização, a atividade social continua sendo pública, só que executada por uma entidade privada sem fins lucrativos sob controle estatal; na privatização, a atividade econômica passa ao mercado.
+
+:::cp me
+No modelo do Plano Diretor da Reforma do Aparelho do Estado de 1995, as atividades de saúde, educação, cultura e pesquisa científica foram classificadas como
+a) serviços não exclusivos, para os quais se propôs a publicização por meio de organizações sociais.
+b) produção de bens e serviços para o mercado, sujeita à privatização.
+c) atividades de polícia administrativa, insuscetíveis de parceria.
+d) núcleo estratégico, a ser mantido com servidores estatutários.
+e) atividades exclusivas de Estado, por envolverem poder de império.
+= A | Saúde, educação, cultura e pesquisa são serviços que o Estado presta, mas que não lhe são exclusivos. Para eles, o Plano propôs a publicização, com execução por organizações sociais. Privatização era a proposta para a produção para o mercado.
+:::
+
+# O terceiro setor
+
+A expressão vem de uma divisão simples. O **primeiro setor** é o Estado, que persegue fins públicos com recursos públicos. O **segundo setor** é o mercado, formado por empresas que perseguem o lucro. O **terceiro setor** reúne as **pessoas jurídicas privadas, sem fins lucrativos, que desempenham atividades de interesse social**, em colaboração com o Estado e muitas vezes com apoio financeiro dele.
+
+A doutrina também chama essas entidades de **paraestatais** ou **entes de cooperação**, porque atuam ao lado do Estado. Dois pontos são essenciais para a prova:
+
+- elas são **pessoas jurídicas de direito privado**;
+- elas **não integram a Administração Pública**, nem direta nem indireta.
+
+Por receberem recursos públicos, porém, sujeitam-se a um regime parcialmente público: prestam contas ao Tribunal de Contas, devem observar os princípios da Administração na aplicação desses recursos e seus dirigentes podem responder por improbidade.
+
+As principais espécies, que você estudará em detalhe na próxima etapa, são:
+
+- **Serviços sociais autônomos** (o "Sistema S": SESI, SENAI, SESC, SENAC, SEST, SENAT, SEBRAE e outros);
+- **Organizações sociais (OS)**, qualificadas pela Lei nº 9.637/1998, que firmam **contrato de gestão**;
+- **Organizações da sociedade civil de interesse público (OSCIP)**, qualificadas pela Lei nº 9.790/1999, que firmam **termo de parceria**;
+- **Organizações da sociedade civil (OSC)**, que celebram termos de colaboração, termos de fomento e acordos de cooperação pela Lei nº 13.019/2014 (o Marco Regulatório das Organizações da Sociedade Civil);
+- **Fundações de apoio** a universidades e instituições de pesquisa.
+
+:::pegadinha Paraestatal não é estatal
+Apesar do nome, entidade paraestatal não faz parte do Estado. Alternativa que inclua o SESI, uma OS ou uma OSCIP na Administração indireta está errada. A Administração indireta tem rol fechado: autarquias, fundações públicas, empresas públicas e sociedades de economia mista.
+:::
+
+# Serviços sociais autônomos: o Sistema S
+
+Os serviços sociais autônomos são entidades privadas, sem fins lucrativos, criadas mediante **autorização legal**, para prestar assistência ou ensino a certas categorias profissionais ou setores econômicos. O SENAI forma trabalhadores para a indústria; o SESC oferece lazer e cultura aos comerciários; o SEST e o SENAT atendem os trabalhadores do transporte.
+
+A marca dessas entidades é a forma de financiamento. Elas são mantidas, principalmente, por **contribuições parafiscais** cobradas das empresas do setor sobre a folha de salários (art. 240 da Constituição). Como essas contribuições são tributos, o dinheiro que recebem é público, e daí vem o controle do Tribunal de Contas.
+
+O STF enfrentou a pergunta mais cobrada sobre o tema: o Sistema S precisa fazer concurso público para contratar empregados? A resposta foi **não**.
+
+:::juris STF, Tema 569 da repercussão geral (RE 789.874)
+O Tribunal fixou que os serviços sociais autônomos do Sistema S, vinculados a entidades patronais de grau superior e patrocinados basicamente por recursos recolhidos do próprio setor produtivo beneficiado, têm natureza de pessoa jurídica de direito privado e não integram a Administração Pública, embora colaborem com ela. Sujeitam-se, formalmente, apenas ao controle finalístico, pelo Tribunal de Contas, da aplicação dos recursos recebidos e, por isso, não estão submetidos à exigência de concurso público do art. 37, II, da Constituição.
+:::
+
+O raciocínio do STF serve para várias questões. Como não integram a Administração, essas entidades não seguem o art. 37, II (concurso), nem a lei geral de licitações. Devem, porém, adotar procedimentos próprios, objetivos e impessoais, para contratar pessoal e fazer compras, porque gerem recursos públicos.
+
+:::cp me
+Sobre os serviços sociais autônomos (Sistema S), à luz da jurisprudência do STF, é correto afirmar que
+a) não se sujeitam a nenhuma forma de controle externo, por serem entidades privadas.
+b) são empresas públicas mantidas por contribuições parafiscais.
+c) integram a Administração indireta como espécie de autarquia.
+d) devem realizar concurso público para a contratação de seus empregados.
+e) são pessoas jurídicas de direito privado que não integram a Administração Pública, mas estão sujeitas ao controle finalístico do Tribunal de Contas quanto aos recursos recebidos.
+= E | É a síntese do Tema 569 (RE 789.874). O Sistema S é privado, não integra a Administração e não precisa fazer concurso, mas, por receber contribuições parafiscais, é controlado pelo Tribunal de Contas quanto à aplicação desses recursos.
+:::
+
+# Terceirização
+
+Pense na limpeza do quartel, na manutenção das viaturas numa oficina contratada, no serviço de copa e no apoio de informática. Em muitos órgãos públicos, essas tarefas são feitas por empregados de empresas privadas contratadas pela Administração. Isso é **terceirização**: a contratação de uma empresa para executar determinada atividade, com seus próprios empregados.
+
+## A terceirização no setor privado
+
+Por muitos anos, a Justiça do Trabalho só admitia a terceirização das **atividades-meio** (limpeza, vigilância, conservação), considerando ilícita a das **atividades-fim**. Esse cenário mudou com a Lei nº 13.429/2017 e a Lei nº 13.467/2017 (a Reforma Trabalhista), que alteraram a Lei nº 6.019/1974 para admitir a transferência da execução de "quaisquer de suas atividades, inclusive sua atividade principal" (art. 4º-A).
+
+O STF confirmou a mudança e foi além, alcançando inclusive o período anterior às leis.
+
+:::juris STF, Tema 725 da repercussão geral (RE 958.252) e ADPF 324
+É lícita a terceirização ou qualquer outra forma de divisão do trabalho entre pessoas jurídicas distintas, independentemente do objeto social das empresas envolvidas, mantida a responsabilidade subsidiária da empresa contratante.
+:::
+
+## A terceirização na Administração Pública
+
+Na Administração, a lógica é diferente, por causa de dois limites constitucionais. O primeiro é o **concurso público** (art. 37, II): a terceirização não pode servir para preencher, sem concurso, funções que correspondem a cargos efetivos do quadro. O segundo é a natureza de certas atividades: as que envolvem **poder de império**, como o poder de polícia, não podem ser delegadas a particulares.
+
+No âmbito federal, o Decreto nº 9.507/2018 organizou essas vedações.
+
+:::doc Decreto nº 9.507/2018, art. 3º, caput
+Art. 3º Não serão objeto de execução indireta na administração pública federal direta, autárquica e fundacional, os serviços:
+I - que envolvam a tomada de decisão ou posicionamento institucional nas áreas de planejamento, coordenação, supervisão e controle;
+II - que sejam considerados estratégicos para o órgão ou a entidade, cuja terceirização possa colocar em risco o controle de processos e de conhecimentos e tecnologias;
+III - que estejam relacionados ao poder de polícia, de regulação, de outorga de serviços públicos e de aplicação de sanção; e
+IV - que sejam inerentes às categorias funcionais abrangidas pelo plano de cargos do órgão ou da entidade, exceto disposição legal em contrário ou quando se tratar de cargo extinto, total ou parcialmente, no âmbito do quadro geral de pessoal.
+:::
+
+O decreto é federal, mas expressa limites que decorrem da própria Constituição e que os Estados também observam. Para a sua carreira, a regra prática é clara: o policiamento, a fiscalização e a aplicação de sanções são atividades do policial, servidor público, e não podem ser entregues a uma empresa contratada. Já atividades **auxiliares, instrumentais ou acessórias**, como manutenção de equipamentos, limpeza e apoio administrativo, podem ser terceirizadas, desde que a decisão continue com o agente público (art. 3º, § 1º, do mesmo decreto).
+
+:::atencao Delegar atos materiais
+A doutrina e o STJ admitem que particulares executem **atos materiais** preparatórios ou posteriores ao poder de polícia, como operar um radar de velocidade ou fazer a remoção de um veículo, desde que a decisão (aplicar a multa, determinar a remoção) seja do agente público. O que não se delega é o poder de decidir e sancionar. Você verá isso em detalhe na aula de poderes administrativos.
+:::
+
+## Quem paga a conta: responsabilidade por encargos trabalhistas
+
+Suponha que a empresa de vigilância contratada pelo Estado vai à falência e deixa de pagar salários e FGTS dos vigilantes. Os trabalhadores podem cobrar do Estado? Essa é a questão que mais aparece em prova sobre terceirização na Administração.
+
+A regra geral, hoje no art. 121 da Lei nº 14.133/2021, é que **somente o contratado** responde pelos encargos trabalhistas, previdenciários, fiscais e comerciais, e a sua inadimplência **não transfere** à Administração a responsabilidade pelo pagamento. Mas há uma exceção importante.
+
+:::doc Lei nº 14.133/2021, art. 121, § 2º
+§ 2º Exclusivamente nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, a Administração responderá solidariamente pelos encargos previdenciários e subsidiariamente pelos encargos trabalhistas se comprovada falha na fiscalização do cumprimento das obrigações do contratado.
+:::
+
+Leia de novo a ordem dos advérbios, porque a banca troca: **solidária** pelos encargos **previdenciários**, **subsidiária** pelos **trabalhistas**, e só nos contratos de mão de obra com dedicação exclusiva. E a responsabilidade trabalhista depende de **falha na fiscalização** comprovada.
+
+O STF trabalha na mesma linha. No Tema 246 (RE 760.931), afirmou que o inadimplemento dos encargos trabalhistas pela contratada **não transfere automaticamente** ao poder público a responsabilidade pelo pagamento. E, no Tema 1.118, completou que a responsabilização exige prova concreta de comportamento negligente da Administração na fiscalização do contrato, a cargo de quem a alega, não bastando a simples inversão do ônus da prova.
+
+| Situação | Responsabilidade da Administração |
+|---|---|
+| Contrato comum (sem dedicação exclusiva de mão de obra) | Nenhuma: só o contratado responde |
+| Mão de obra exclusiva, encargos previdenciários, com falha de fiscalização | Solidária |
+| Mão de obra exclusiva, encargos trabalhistas, com falha de fiscalização | Subsidiária |
+| Fiscalização adequada comprovada | Nenhuma |
+
+:::cp me
+O Estado contratou empresa para prestar serviços contínuos de limpeza, com regime de dedicação exclusiva de mão de obra. A empresa deixou de pagar salários e contribuições previdenciárias de seus empregados, e ficou comprovado que a Administração não fiscalizou o cumprimento dessas obrigações. Nos termos da Lei nº 14.133/2021, a Administração responde
+a) solidariamente pelos encargos trabalhistas e subsidiariamente pelos previdenciários.
+b) solidariamente pelos encargos previdenciários e subsidiariamente pelos trabalhistas.
+c) solidariamente por todos os encargos, independentemente de falha na fiscalização.
+d) apenas pelos encargos fiscais e comerciais.
+e) por nenhum encargo, pois só o contratado é responsável.
+= B | O art. 121, § 2º, prevê, nos serviços contínuos com dedicação exclusiva de mão de obra e com falha comprovada na fiscalização, responsabilidade solidária pelos encargos previdenciários e subsidiária pelos trabalhistas. Sem falha de fiscalização, vale a regra do caput: só o contratado responde.
+:::
+
+:::cp me
+Determinado Estado pretende contratar empresa privada para realizar, com seus próprios empregados, a fiscalização de estabelecimentos e a aplicação de multas por descumprimento de normas sanitárias. À luz dos limites constitucionais à terceirização na Administração, essa contratação é
+a) válida, pois o STF admite a terceirização de qualquer atividade, inclusive a atividade-fim.
+b) válida, desde que precedida de licitação.
+c) inválida, pois atividades que envolvem poder de polícia e aplicação de sanção não podem ser executadas por particulares contratados.
+d) válida, desde que a empresa seja sem fins lucrativos.
+e) inválida apenas se a empresa não tiver capital social mínimo.
+= C | A tese do Tema 725 trata da terceirização entre pessoas jurídicas privadas. Na Administração, atividades de poder de polícia e de aplicação de sanções envolvem poder de império e não podem ser transferidas a particulares, como explicita o art. 3º, III, do Decreto nº 9.507/2018. Atos materiais acessórios podem ser terceirizados, mas a decisão e a sanção, não.
+:::
+
+# Resumo em pontos-chave
+
+- Patrimonialismo: confusão entre público e privado. Burocracia (Weber, DASP): impessoalidade e controle de procedimentos. Gerencialismo (Plano Diretor de 1995, EC 19/1998): eficiência, metas, autonomia e controle de resultados.
+- Plano Diretor: núcleo estratégico; atividades exclusivas (inclui segurança pública, fiscalização, tributação); serviços não exclusivos (saúde, educação, cultura, pesquisa: publicização por OS); produção para o mercado (privatização).
+- Publicização não é privatização: a atividade social continua pública, executada por entidade privada sem fins lucrativos sob controle estatal.
+- Terceiro setor: pessoas jurídicas privadas, sem fins lucrativos, de interesse social. Não integram a Administração direta nem a indireta, mas prestam contas dos recursos públicos que recebem.
+- Espécies: Sistema S, OS (contrato de gestão, Lei nº 9.637/1998), OSCIP (termo de parceria, Lei nº 9.790/1999), OSC (Lei nº 13.019/2014) e fundações de apoio.
+- Sistema S: financiado por contribuições parafiscais; não faz concurso público (Tema 569), mas é controlado pelo Tribunal de Contas.
+- Terceirização no setor privado: lícita em qualquer atividade, inclusive a principal, com responsabilidade subsidiária da contratante (Tema 725; Lei nº 6.019/1974, art. 4º-A).
+- Na Administração: não se terceiriza poder de polícia, regulação, aplicação de sanção, decisões estratégicas nem funções de cargos do quadro (Decreto nº 9.507/2018, art. 3º). Atividades auxiliares e atos materiais podem ser terceirizados.
+- Lei nº 14.133/2021, art. 121: em regra, só o contratado responde pelos encargos. Na mão de obra com dedicação exclusiva e com falha comprovada de fiscalização: solidária pelos previdenciários e subsidiária pelos trabalhistas.
+- STF: não há transferência automática dos encargos trabalhistas ao poder público (Tema 246), e a culpa na fiscalização deve ser provada (Tema 1.118).
+
+# Bateria de questões
+
+:::cp me
+A respeito das entidades do terceiro setor, assinale a alternativa correta.
+a) Têm finalidade lucrativa, desde que reinvistam parte dos lucros em atividades sociais.
+b) Integram a Administração indireta, ao lado das autarquias e fundações públicas.
+c) São pessoas jurídicas de direito público, criadas por lei.
+d) São pessoas jurídicas de direito privado, sem fins lucrativos, que não integram a Administração Pública, mas colaboram com o Estado em atividades de interesse social.
+e) Não se sujeitam a qualquer controle quanto aos recursos públicos que recebem.
+= D | O terceiro setor é formado por pessoas privadas, sem fins lucrativos, que atuam em colaboração com o Estado sem integrar a Administração. Os recursos públicos recebidos ficam sujeitos a prestação de contas e controle.
+:::
+
+:::cp me
+Segundo o Plano Diretor da Reforma do Aparelho do Estado (1995), as atividades de segurança pública, fiscalização e arrecadação de tributos pertencem ao setor de
+a) publicização.
+b) terceiro setor.
+c) serviços não exclusivos.
+d) produção de bens e serviços para o mercado.
+e) atividades exclusivas de Estado.
+= E | Segurança pública, fiscalização e tributação envolvem poder de império e foram classificadas como atividades exclusivas, que devem permanecer no Estado. Publicização é a estratégia proposta para os serviços não exclusivos.
+:::
+
+:::cp me
+O modelo de Administração Pública caracterizado pela confusão entre o patrimônio público e o privado do governante, pela distribuição de cargos como favores e pela ausência de carreira profissional é o
+a) burocrático.
+b) patrimonialista.
+c) societal.
+d) weberiano.
+e) gerencial.
+= B | Essa é a descrição do patrimonialismo. O modelo burocrático, também chamado weberiano, surgiu justamente para combater esses vícios com impessoalidade e profissionalização.
+:::
+
+:::cp me
+Com relação à terceirização, conforme a jurisprudência do STF firmada no Tema 725, é correto afirmar que
+a) é lícita a terceirização ou qualquer outra forma de divisão do trabalho entre pessoas jurídicas distintas, independentemente do objeto social, mantida a responsabilidade subsidiária da contratante.
+b) a contratante não tem qualquer responsabilidade pelas obrigações trabalhistas da prestadora.
+c) a contratante responde solidariamente por todas as obrigações trabalhistas.
+d) a terceirização só é lícita se autorizada por convenção coletiva.
+e) é ilícita a terceirização da atividade-fim das empresas privadas.
+= A | É a tese do Tema 725. A licitude alcança inclusive a atividade principal, e a contratante mantém responsabilidade subsidiária, não solidária.
+:::
+
+:::cp me
+O inadimplemento dos encargos trabalhistas pela empresa contratada pela Administração Pública
+a) obriga a Administração a rescindir todos os contratos com a empresa, sem responsabilidade.
+b) transfere automaticamente ao poder público a responsabilidade pelo pagamento.
+c) gera responsabilidade solidária da Administração em qualquer contrato.
+d) não transfere automaticamente a responsabilidade ao poder público, que só responde se comprovada a falha na fiscalização, nos contratos com dedicação exclusiva de mão de obra.
+e) gera responsabilidade da Administração apenas quando houver dolo do gestor.
+= D | O STF (Tema 246) e o art. 121 da Lei nº 14.133/2021 afastam a transferência automática. A responsabilidade (subsidiária, quanto aos encargos trabalhistas) depende de falha comprovada na fiscalização, nos contratos de serviços contínuos com dedicação exclusiva de mão de obra.
+:::
+
+:::cp me
+A respeito da publicização prevista no Plano Diretor de 1995, assinale a alternativa correta.
+a) É sinônimo de terceirização de atividades-meio.
+b) Consiste na venda de empresas estatais à iniciativa privada.
+c) Consiste na transferência da execução de serviços não exclusivos a entidades públicas não estatais, como as organizações sociais, sob controle e financiamento do Estado.
+d) Aplica-se às atividades exclusivas de Estado, como a segurança pública.
+e) Consiste na criação de autarquias para prestação de serviços de saúde.
+= C | Publicização é a estratégia do Plano Diretor para os serviços não exclusivos: transferir a execução a entidades privadas sem fins lucrativos (organizações sociais), mantendo financiamento e controle estatal. Venda de estatais é privatização.
+:::
+
+:::cp me
+Considerando os limites à execução indireta na Administração Pública, pode ser objeto de terceirização
+a) a tomada de decisões estratégicas de planejamento do órgão.
+b) o serviço de manutenção predial e de limpeza das instalações do órgão.
+c) o exercício do poder de polícia em sua fase decisória.
+d) as atribuições inerentes aos cargos efetivos do quadro do órgão, ainda não extintos.
+e) a aplicação de multas por infrações administrativas.
+= B | Manutenção e limpeza são atividades auxiliares, típicas de execução indireta. As demais alternativas descrevem hipóteses vedadas pelo art. 3º do Decreto nº 9.507/2018: aplicação de sanção, decisão estratégica, poder de polícia e funções de cargos do quadro.
+:::
+
+:::cp me
+Os serviços sociais autônomos são mantidos, principalmente, por
+a) lucros obtidos com a exploração de atividade econômica.
+b) taxas cobradas pelo exercício do poder de polícia.
+c) doações exclusivamente privadas, sem natureza tributária.
+d) receitas de impostos repassadas pelo Tesouro, mediante dotação orçamentária.
+e) contribuições parafiscais incidentes sobre a folha de salários das empresas do setor beneficiado.
+= E | O Sistema S é financiado basicamente por contribuições parafiscais sobre a folha de salários (art. 240 da Constituição), recolhidas do próprio setor produtivo beneficiado. Por serem tributos, esses recursos se sujeitam ao controle do Tribunal de Contas.
+:::
+
+:::cp me
+A Emenda Constitucional nº 19/1998, marco jurídico da reforma gerencial do Estado brasileiro,
+a) incluiu o princípio da eficiência no art. 37 e previu o contrato que amplia a autonomia de órgãos e entidades mediante metas de desempenho.
+b) criou as organizações sociais como espécie de autarquia.
+c) transferiu a segurança pública para entidades do terceiro setor.
+d) proibiu a terceirização na Administração Pública.
+e) extinguiu o concurso público para cargos efetivos.
+= A | A EC 19/1998 incluiu a eficiência no caput do art. 37 e o contrato de gestão do § 8º, que amplia a autonomia mediante metas. O concurso foi mantido, as OS são privadas e foram disciplinadas por lei, e a segurança pública continua atividade exclusiva de Estado.
+:::
+
+:::cp me
+Na contratação de serviços contínuos com regime de dedicação exclusiva de mão de obra, para assegurar o cumprimento das obrigações trabalhistas pelo contratado, a Lei nº 14.133/2021 permite que a Administração, mediante previsão em edital ou contrato,
+a) efetue o pagamento antecipado de todo o contrato.
+b) assuma diretamente a contratação dos empregados da empresa.
+c) exija garantia com cobertura para verbas rescisórias e condicione o pagamento à comprovação de quitação das obrigações trabalhistas.
+d) dispense a fiscalização do contrato, transferindo-a ao sindicato.
+e) responda solidariamente por todos os encargos, sem condição.
+= C | O art. 121, § 3º, permite, entre outras medidas, exigir caução, fiança bancária ou seguro-garantia com cobertura para verbas rescisórias e condicionar o pagamento à comprovação de quitação das obrigações trabalhistas vencidas.
+:::

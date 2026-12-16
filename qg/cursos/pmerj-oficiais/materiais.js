@@ -30,5 +30,14 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "adm-2": [
+  {
+   "n": "Aula em PDF · Terceiro setor, reforma do Estado e terceirização",
+   "f": "pmo-adm-2-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
