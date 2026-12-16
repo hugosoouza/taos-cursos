@@ -682,6 +682,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · História do movimento negro e do antirracismo no Brasil",
+   "f": "pmo-dh-3-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ],
  "dpm-1": [
