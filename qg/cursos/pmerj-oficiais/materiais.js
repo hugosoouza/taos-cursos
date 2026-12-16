@@ -75,6 +75,20 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Processo administrativo",
+   "f": "pmo-adm-3-e3.pdf",
+   "a": [
+    3
+   ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Poderes, atos e processo administrativo",
+   "f": "pmo-adm-3-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
