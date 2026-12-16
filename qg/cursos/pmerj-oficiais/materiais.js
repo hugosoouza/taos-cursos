@@ -818,6 +818,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "disc-2": [
+  {
+   "n": "Aula em PDF · Treino: 1 questão em 30 linhas",
+   "f": "pmo-disc-2-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "dpm-1": [
   {
    "n": "Aula em PDF · Aplicação e especificidades da lei penal militar",
