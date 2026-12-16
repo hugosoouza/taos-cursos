@@ -383,5 +383,21 @@ window.TATICO_PDF = {
     5
    ]
   }
+ ],
+ "const-4": [
+  {
+   "n": "Aula em PDF · Teoria dos direitos fundamentais",
+   "f": "pmo-const-4-e1.pdf",
+   "a": [
+    1
+   ]
+  },
+  {
+   "n": "Aula em PDF · Direitos e deveres individuais e coletivos (art. 5º)",
+   "f": "pmo-const-4-e2.pdf",
+   "a": [
+    2
+   ]
+  }
  ]
 };
