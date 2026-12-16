@@ -712,6 +712,15 @@ window.TATICO_PDF = {
    ]
   }
  ],
+ "dh-4": [
+  {
+   "n": "Aula em PDF · Letalidade policial e ADPF 635",
+   "f": "pmo-dh-4-e1.pdf",
+   "a": [
+    1
+   ]
+  }
+ ],
  "dpm-1": [
   {
    "n": "Aula em PDF · Aplicação e especificidades da lei penal militar",
