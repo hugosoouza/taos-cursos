@@ -1234,6 +1234,13 @@ window.TATICO_PDF = {
    "a": [
     3
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Recursos e ações autônomas",
+   "f": "pmo-ppen-9-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
