@@ -889,6 +889,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Correção do simulado e pontos a reforçar",
+   "f": "pmo-disc-6-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ],
  "dpm-1": [
