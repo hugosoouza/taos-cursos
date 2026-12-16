@@ -809,6 +809,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Crimes contra o patrimônio e a propriedade imaterial",
+   "f": "pmo-pen-7-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
