@@ -1,0 +1,254 @@
+---
+id: pmo-pen-4-e2
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Ilicitude, culpabilidade e erro
+etapa: 2
+total: 4
+titulo: Culpabilidade e excludentes
+tempo: 90
+objetivos: Conhecer a teoria normativa pura e os elementos da culpabilidade ; Dominar as regras da inimputabilidade por doença mental, menoridade e embriaguez ; Aplicar a coação moral irresistível e a obediência hierárquica ; Distinguir causas de isenção e de redução de pena
+---
+# Introdução
+
+Um fato pode ser típico e ilícito e, mesmo assim, o agente não receber pena. Isso acontece quando falta a **culpabilidade**, o juízo de **reprovação** pessoal sobre quem praticou o fato. Não se reprova o doente mental que não entendia o que fazia, o adolescente, quem agiu sob ameaça irresistível ou o subordinado que cumpriu uma ordem que parecia legal.
+
+Para o oficial, dois pontos desta aula merecem atenção especial: a **obediência hierárquica**, que trata de ordens de superiores, e a **embriaguez**, presente em muitas ocorrências de rua. Ambos são campeões de cobrança.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Elementos da culpabilidade (teoria normativa pura): **imputabilidade**, **potencial consciência da ilicitude** e **exigibilidade de conduta diversa**.
+- Doença mental: critério **biopsicológico** (art. 26). Menoridade: critério **biológico** (art. 27).
+- **Emoção e paixão não excluem** a imputabilidade. **Embriaguez voluntária ou culposa também não**.
+- Só a embriaguez **completa** por **caso fortuito ou força maior** isenta de pena (art. 28, § 1º).
+- Coação moral irresistível e obediência a ordem **não manifestamente ilegal**: só é punível o **autor da coação ou da ordem** (art. 22).
+:::
+
+# Culpabilidade
+
+O CP adota a teoria **normativa pura**, ligada ao finalismo: dolo e culpa saíram da culpabilidade e foram para a conduta. A culpabilidade ficou com elementos puramente **normativos**.
+
+| Elemento | Pergunta | Excludentes |
+|---|---|---|
+| **Imputabilidade** | o agente tinha capacidade de entender e de se determinar? | doença mental (art. 26), menoridade (art. 27), embriaguez completa acidental (art. 28, § 1º) |
+| **Potencial consciência da ilicitude** | ele podia saber que o fato era proibido? | **erro de proibição inevitável** (art. 21), estudado na próxima etapa |
+| **Exigibilidade de conduta diversa** | era possível exigir que agisse de outro modo? | **coação moral irresistível** e **obediência hierárquica** (art. 22) |
+
+:::atencao
+As excludentes de culpabilidade são chamadas de **dirimentes** ou **causas de isenção de pena**. O CP usa a expressão "**é isento de pena**", enquanto nas excludentes de ilicitude usa "**não há crime**". Essa diferença de redação ajuda a resolver muitas questões.
+:::
+
+# Imputabilidade
+
+## Doença mental
+
+:::doc Código Penal, art. 26
+Art. 26 - É isento de pena o agente que, por doença mental ou desenvolvimento mental incompleto ou retardado, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
+Parágrafo único - A pena pode ser reduzida de um a dois terços, se o agente, em virtude de perturbação de saúde mental ou por desenvolvimento mental incompleto ou retardado não era inteiramente capaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
+:::
+
+| | Inimputável (caput) | Semi-imputável (parágrafo único) |
+|---|---|---|
+| Capacidade | **inteiramente incapaz** de entender ou de se determinar | **não inteiramente capaz** |
+| Consequência | **isento de pena**; recebe **medida de segurança** (sentença de **absolvição imprópria**) | **condenado**, com pena **reduzida de 1/3 a 2/3**, ou pena **substituída** por medida de segurança, se necessitar de tratamento (art. 98) |
+
+O critério é **biopsicológico**: não basta a doença (aspecto biológico); é preciso que ela tenha retirado a capacidade de entender ou de se determinar **no momento do fato** (aspecto psicológico).
+
+## Menoridade
+
+:::doc Código Penal, art. 27
+Art. 27 - Os menores de 18 (dezoito) anos são penalmente inimputáveis, ficando sujeitos às normas estabelecidas na legislação especial.
+:::
+
+Aqui o critério é **puramente biológico**: basta a idade, sem perguntar se o adolescente entendia o que fazia. A regra também está no **art. 228 da CF**. A **emancipação** civil não altera a inimputabilidade penal.
+
+## Emoção, paixão e embriaguez
+
+:::doc Código Penal, art. 28
+Art. 28 - Não excluem a imputabilidade penal:
+I - a emoção ou a paixão;
+II - a embriaguez, voluntária ou culposa, pelo álcool ou substância de efeitos análogos.
+§ 1º - É isento de pena o agente que, por embriaguez completa, proveniente de caso fortuito ou força maior, era, ao tempo da ação ou da omissão, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
+§ 2º - A pena pode ser reduzida de um a dois terços, se o agente, por embriaguez, proveniente de caso fortuito ou força maior, não possuía, ao tempo da ação ou da omissão, a plena capacidade de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
+:::
+
+| Espécie de embriaguez | Efeito |
+|---|---|
+| **Voluntária** (quis se embriagar) ou **culposa** (bebeu demais por descuido) | **não exclui** a imputabilidade (teoria da **actio libera in causa**) |
+| **Preordenada** (embriagou-se para tomar coragem e cometer o crime) | **agravante** (art. 61, II, l) |
+| **Acidental completa** (caso fortuito ou força maior) | **isenção de pena** (§ 1º) |
+| **Acidental incompleta** | **redução** de 1/3 a 2/3 (§ 2º) |
+| **Patológica** (alcoolismo crônico como doença) | aplica-se o **art. 26** |
+
+:::exemplo Na prática
+Numa ocorrência de agressão num bar, o autor está visivelmente embriagado e diz que "não lembra de nada". Isso **não afasta** o crime: a embriaguez foi voluntária, e ele responde normalmente. Seria diferente se alguém tivesse colocado, sem ele saber, uma substância na bebida dele (caso fortuito), deixando-o completamente fora de si: aí haveria **isenção de pena**. O policial deve registrar com cuidado as circunstâncias, porque elas serão decisivas no processo.
+:::
+
+:::cp me
+Segundo o Código Penal, exclui a imputabilidade penal
+a) a emoção violenta.
+b) a paixão.
+c) a embriaguez voluntária completa.
+d) a embriaguez completa proveniente de caso fortuito ou força maior que torna o agente inteiramente incapaz de entender o caráter ilícito do fato.
+e) a embriaguez culposa.
+= D | Art. 28, § 1º, do CP.
+:::
+
+# Exigibilidade de conduta diversa
+
+:::doc Código Penal, art. 22
+Art. 22 - Se o fato é cometido sob coação irresistível ou em estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico, só é punível o autor da coação ou da ordem.
+:::
+
+## Coação moral irresistível
+
+A coação do art. 22 é a **moral** (grave ameaça). A coação **física** irresistível exclui a própria **conduta**, como você viu na teoria do fato típico.
+
+| Coação | Efeito para o coagido | Efeito para o coator |
+|---|---|---|
+| **Irresistível** | **isento de pena** (exclui a culpabilidade) | responde pelo crime, com **agravante** (art. 62, II), e ainda pelo crime de **tortura**, se for o caso (Lei nº 9.455/1997, art. 1º, I, b) |
+| **Resistível** | responde pelo crime, com **atenuante** (art. 65, III, c) | responde pelo crime, com agravante |
+
+## Obediência hierárquica
+
+| Requisito | Observação |
+|---|---|
+| **Relação de direito público** | entre superior e subordinado na **administração pública**; não vale para relações privadas (patrão e empregado, pai e filho) |
+| **Ordem não manifestamente ilegal** | o subordinado não tinha como perceber, com facilidade, a ilegalidade |
+| **Estrito cumprimento** da ordem | se o subordinado vai além da ordem, responde pelo excesso |
+
+| Ordem | Subordinado | Superior |
+|---|---|---|
+| **Não manifestamente ilegal** | **isento de pena** | responde pelo crime |
+| **Manifestamente ilegal** | **responde** pelo crime, com **atenuante** (art. 65, III, c) | responde, com **agravante** (art. 62, III) |
+
+:::pegadinha Ordem manifestamente ilegal não se cumpre
+Ordem de superior para **torturar** um preso, **forjar** um flagrante ou **executar** um suspeito rendido é **manifestamente ilegal**. Quem a cumpre não está protegido pelo art. 22 e responde pelo crime junto com quem deu a ordem. Hierarquia e disciplina não obrigam ninguém a cometer crime evidente. No Código Penal Militar, a obediência hierárquica tem regra própria, que você estudará em Penal Militar.
+:::
+
+:::cp me
+Soldado, cumprindo ordem expressa de seu superior, agride um preso algemado e rendido para obter confissão. Nesse caso,
+a) apenas o superior responde, pois deu a ordem.
+b) ambos respondem, pois a ordem era manifestamente ilegal, cabendo ao soldado uma atenuante.
+c) o soldado age em estrito cumprimento do dever legal.
+d) nenhum dos dois responde.
+e) o soldado é isento de pena, por obediência hierárquica.
+= B | Art. 22, a contrario sensu, e art. 65, III, c, do CP.
+:::
+
+# Resumo em pontos-chave
+
+- Culpabilidade (teoria normativa pura): imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa. Excludentes: "é isento de pena".
+- Doença mental: critério biopsicológico. Inimputável: isento, medida de segurança (absolvição imprópria). Semi-imputável: pena reduzida de 1/3 a 2/3 ou substituída por medida de segurança.
+- Menores de 18: critério biológico (art. 27 do CP e art. 228 da CF); emancipação não altera.
+- Emoção e paixão não excluem. Embriaguez voluntária ou culposa não exclui (actio libera in causa). Preordenada agrava. Acidental completa isenta; incompleta reduz. Patológica: art. 26.
+- Coação moral irresistível: coagido isento, coator responde (agravante e, se for o caso, tortura). Resistível: atenuante.
+- Obediência hierárquica: relação de direito público, ordem não manifestamente ilegal, estrito cumprimento; só o superior responde. Ordem manifestamente ilegal: os dois respondem (atenuante para o subordinado).
+
+# Bateria de questões
+
+:::cp me
+São elementos da culpabilidade, segundo a teoria normativa pura,
+a) conduta, resultado e nexo causal.
+b) tipicidade, ilicitude e punibilidade.
+c) dolo normativo e imputabilidade.
+d) dolo, culpa e imputabilidade.
+e) imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa.
+= E | Dolo e culpa estão na conduta.
+:::
+
+:::cp me
+Quanto à inimputabilidade por doença mental, o Código Penal adotou o critério
+a) biológico.
+b) psicológico.
+c) biopsicológico.
+d) etário.
+e) sociológico.
+= C | Exige a doença e a incapacidade no momento do fato.
+:::
+
+:::cp me
+O agente inimputável por doença mental que pratica fato típico e ilícito recebe
+a) absolvição imprópria, com aplicação de medida de segurança.
+b) absolvição própria, sem qualquer medida.
+c) pena integral.
+d) condenação com sursis.
+e) pena reduzida.
+= A | Art. 26, caput, e art. 96 e seguintes do CP.
+:::
+
+:::cp me
+Ao semi-imputável, o Código Penal prevê
+a) isenção de pena.
+b) redução da pena de um a dois terços ou sua substituição por medida de segurança, se necessitar de tratamento.
+c) pena aumentada.
+d) apenas medida de segurança.
+e) perdão judicial.
+= B | Art. 26, parágrafo único, e art. 98 do CP.
+:::
+
+:::cp me
+Quanto à menoridade penal, o critério adotado é o
+a) da emancipação civil.
+b) do discernimento.
+c) biopsicológico.
+d) biológico, bastando a idade inferior a 18 anos.
+e) psicológico.
+= D | Art. 27 do CP e art. 228 da CF.
+:::
+
+:::cp me
+O agente que se embriaga voluntariamente para ganhar coragem e cometer um homicídio
+a) responde pelo crime com a agravante da embriaguez preordenada.
+b) é semi-imputável.
+c) responde por crime culposo.
+d) é isento de pena.
+e) tem a pena reduzida.
+= A | Art. 61, II, l, do CP.
+:::
+
+:::cp me
+Segundo o Código Penal, a emoção ou a paixão
+a) excluem a ilicitude.
+b) excluem a imputabilidade.
+c) não excluem a imputabilidade penal.
+d) reduzem obrigatoriamente a pena de um terço.
+e) caracterizam semi-imputabilidade.
+= C | Art. 28, I. Podem, porém, funcionar como privilégio ou atenuante em alguns casos.
+:::
+
+:::cp me
+Se o fato é cometido sob coação moral irresistível,
+a) o coagido responde com atenuante.
+b) nenhum dos dois responde.
+c) o coagido responde por crime culposo.
+d) o coagido e o coator respondem pelo crime.
+e) só é punível o autor da coação.
+= E | Art. 22 do CP.
+:::
+
+:::cp me
+Para o reconhecimento da obediência hierárquica como excludente de culpabilidade, exige-se, entre outros requisitos,
+a) que a ordem seja manifestamente ilegal.
+b) relação de subordinação de direito privado.
+c) ordem não manifestamente ilegal de superior hierárquico, em relação de direito público.
+d) ordem escrita.
+e) que o subordinado seja militar.
+= C | Relações privadas não se enquadram.
+:::
+
+:::cp me
+O empregado que, a mando do patrão, pratica um crime
+a) age em estrito cumprimento do dever legal.
+b) age em exercício regular de direito.
+c) é isento de pena por obediência hierárquica.
+d) não pode alegar obediência hierárquica, que exige relação de direito público.
+e) responde com redução obrigatória de pena.
+= D | Pode, conforme o caso, alegar coação moral, mas não obediência hierárquica.
+:::

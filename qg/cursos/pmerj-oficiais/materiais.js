@@ -712,6 +712,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Culpabilidade e excludentes",
+   "f": "pmo-pen-4-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
