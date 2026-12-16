@@ -188,6 +188,13 @@ window.TATICO_PDF = {
    "a": [
     1
    ]
+  },
+  {
+   "n": "Aula em PDF · Estatuto dos Policiais Militares do RJ (Lei nº 443/1981)",
+   "f": "pmo-adm-7-e2.pdf",
+   "a": [
+    2
+   ]
   }
  ]
 };
