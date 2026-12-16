@@ -293,5 +293,35 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "const-1": [
+  {
+   "n": "Aula em PDF · Direito Constitucional e Constituição: conceito, teorias e elementos",
+   "f": "pmo-const-1-e1.pdf",
+   "a": [
+    1
+   ]
+  },
+  {
+   "n": "Aula em PDF · Interpretação constitucional: teorias e métodos",
+   "f": "pmo-const-1-e2.pdf",
+   "a": [
+    2
+   ]
+  },
+  {
+   "n": "Aula em PDF · Normas constitucionais: natureza, eficácia e aplicabilidade",
+   "f": "pmo-const-1-e3.pdf",
+   "a": [
+    3
+   ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Teoria da Constituição",
+   "f": "pmo-const-1-ex.pdf",
+   "a": [
+    4
+   ]
+  }
  ]
 };
