@@ -65,7 +65,7 @@ function diffD(a,b){return Math.round((new Date(b+'T12:00:00')-new Date(a+'T12:0
 function segunda(s){return addD(s,-((dow(s)+6)%7))}
 
 /* ---------- Estado ---------- */
-function padrao(){return{v:2,nome:'',prova:'',bloco:90,vel:1,horas:[2,3,3,3,3,3,4],pesos:{},aulas:{},top:{},q:[],sim:[],cards:[],at:{},mats:{},notas:{},missao:{},rv:{},corte:70}}
+function padrao(){return{v:2,nome:'',prova:CURSO.prova||'',bloco:90,vel:1,horas:[2,3,3,3,3,3,4],pesos:{},aulas:{},top:{},q:[],sim:[],cards:[],at:{},mats:{},notas:{},missao:{},rv:{},corte:70}}
 let S=padrao();
 const chaveLocal=()=>'taos-qg-'+CURSO.id+(USER?'-'+USER.id:'');
 function lerLocal(k){try{const r=localStorage.getItem(k);if(r)return JSON.parse(r)}catch(e){}return null}
@@ -257,7 +257,7 @@ function renderSide(rota){
   const falta=S.prova?diffD(hoje(),S.prova):null;
   document.getElementById('side').innerHTML=`
    <div class="brand brand-logo">${LOGO}<small>${ESTUDO?(CURSO.lema||CURSO.sigla):'Missão: '+CURSO.cargo+' '+CURSO.sigla}</small></div>
-   <div class="user"><div class="avatar">${esc(ini)}</div><div style="min-width:0"><b>${esc(nome)}</b><small>${patente(statsQ().c).f[1]} · Pré-edital</small><small>${falta!==null?(falta>=0?`Prova em ${falta} dia${falta===1?'':'s'}`:'Prova realizada'):'Defina a data da prova'}</small></div></div>
+   <div class="user"><div class="avatar">${esc(ini)}</div><div style="min-width:0"><b>${esc(nome)}</b><small>${patente(statsQ().c).f[1]} · ${esc(CURSO.fase||'Pré-edital')}</small><small>${falta!==null?(falta>=0?`Prova em ${falta} dia${falta===1?'':'s'}`:'Prova realizada'):'Defina a data da prova'}</small></div></div>
    <div class="nav-t">Estudos</div>
    <nav class="nav">${NAV.map(([r,t,i])=>{let b='';if(r==='revisoes'&&nRev)b=`<span class="badge">${nRev}</span>`;if(r==='flashcards'&&nFc)b=`<span class="badge">${nFc}</span>`;return`<a href="#/${r}" class="${r===rota?'on':''}">${svg(i)}${t}${b}</a>`}).join('')}</nav>
    <div class="side-foot">${sb&&USER?`<div class="sync ${syncEstado}" id="sync"><i></i><span></span></div><a class="trocar" href="./">Trocar de curso</a><button data-a="sair">Sair da conta</button>`:'<a class="trocar" href="./">Trocar de curso</a><div>Modo demonstração: seus dados ficam salvos neste navegador.</div>'}</div>`;

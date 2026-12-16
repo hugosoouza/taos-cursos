@@ -99,7 +99,27 @@
   window.TAOS_CURSOS['seedf-analista'] = seedf('seedf-analista', 'SEEDF Analista', 'Analista', 'Analista · Apoio Administrativo', '#8a6a2e', '138,106,46');
   window.TAOS_CURSOS['seedf-monitor'] = seedf('seedf-monitor', 'SEEDF Monitor', 'Monitor', 'Analista · Monitor em Gestão Educacional', '#a8553f', '168,85,63');
 
-  window.TAOS_ORDEM = ['pmdf', 'pmgo', 'pcto', 'pcmg', 'enem', 'seedf-pedagogia', 'seedf-analista', 'seedf-monitor'];
+  /* PMERJ Oficiais: edital nº 001/2026 publicado (Cesgranrio). Plano próprio, gerado por cursos/pmerj-gerar.py.
+     "prova" já vem preenchida para o aluno (ele pode mudar em Configurações). */
+  // Postos do oficialato por questões certas: [mínimo, nome, nível da insígnia]
+  var OFI = [[0,'Candidato',0],[300,'Cadete 1º ano',1],[1000,'Cadete 2º ano',2],[2500,'Cadete 3º ano',3],[5000,'Aspirante a Oficial',4],[9000,'2º Tenente',5],[15000,'1º Tenente',6],[25000,'Capitão',7],[40000,'Major',8]];
+  window.TAOS_CURSOS['pmerj-oficiais'] = {
+    id: 'pmerj-oficiais', divisao: 'militar', marca: 'MILITAR', sigla: 'PMERJ', titulo: 'PMERJ Oficiais', nome: 'Polícia Militar do Rio de Janeiro · Oficiais', uf: 'RJ',
+    rotulo: 'Polícia Militar · RJ · CFO', cargo: 'Oficial', apelido: 'Futuro oficial da PMERJ', carreira: 'Militar', pronto: true, base: 'cursos/pmerj-oficiais/',
+    lema: 'Missão: oficialato da PMERJ',
+    fonte: 'propria', prova: '2027-02-20', fase: 'Edital publicado',
+    credito: 'Plano organizado pela equipe TAOS com base no Edital nº 001/2026 da PMERJ (Cesgranrio): 80 questões objetivas em 20/02/2027 e 4 questões discursivas em 21/02/2027. Os materiais de cada etapa serão liberados aos poucos.',
+    questoes: { titulo: 'Provas anteriores da Cesgranrio', nome: 'Abrir o site da Cesgranrio', texto: 'A banca é a Cesgranrio. Resolva provas anteriores dela nas matérias de Direito e registre o resultado aqui. Para passar: 48 acertos de 80 e nenhuma matéria zerada.', url: 'https://www.cesgranrio.org.br/' },
+    patentes: OFI,
+    rotuloPatente: 'Seu posto',
+    tema: { bg:'#080b14', surface:'#101626', surface2:'#0c111e', ink:'#e9ecf4', muted:'#8f98ad', line:'#1e2638', line2:'#273149',
+      side:'#05070e', side2:'#131a2c', 'side-ink':'#cdd3e1', 'side-muted':'#717b92',
+      acc:'#e3b341', 'acc-ink':'#14100a', 'acc-soft':'#2a2311', gold:'#6fa3ff', 'gold-soft':'#121d33', 'gold-line':'#2a4677',
+      hero:'#0d1220', hero2:'#141b2e', 'hero-ink':'#f1f3f9', 'hero-muted':'#9aa3b8', sh:'5,7,14', 'acc-rgb':'227,179,65' },
+    camo: ['#0d1220','#131a2c','#1a2338','#080b14']
+  };
+
+  window.TAOS_ORDEM = ['pmdf', 'pmerj-oficiais', 'pmgo', 'pcto', 'pcmg', 'enem', 'seedf-pedagogia', 'seedf-analista', 'seedf-monitor'];
 
   /* DIVISÕES DA ÁREA DO ALUNO
      Cada curso pertence a uma divisão (campo "divisao"). O aluno só vê as divisões
