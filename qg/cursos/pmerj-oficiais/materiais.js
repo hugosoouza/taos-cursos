@@ -493,6 +493,13 @@ window.TATICO_PDF = {
    "a": [
     4
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Organização do Estado",
+   "f": "pmo-const-6-ex.pdf",
+   "a": [
+    5
+   ]
   }
  ]
 };
