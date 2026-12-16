@@ -1,0 +1,249 @@
+---
+id: pmo-ppen-2-e1
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Investigação criminal
+etapa: 1
+total: 4
+titulo: Inquérito policial
+tempo: 90
+objetivos: Conhecer a natureza, as características e o valor probatório do inquérito policial ; Dominar as formas de instauração conforme a espécie de ação penal ; Saber as diligências do art. 6º do CPP e os prazos de conclusão ; Aplicar o art. 14-A do CPP aos policiais investigados por uso da força letal
+---
+# Introdução
+
+O inquérito policial é o procedimento em que a polícia judiciária reúne elementos sobre a **autoria** e a **materialidade** de uma infração penal, para que o titular da ação penal decida se acusa ou não. No Rio de Janeiro, ele é presidido pelo **delegado de Polícia Civil** (ou pela Polícia Federal, nos crimes federais).
+
+A PM não preside o inquérito comum, mas participa dele de forma decisiva: a **preservação do local**, a **prisão em flagrante**, a **apreensão** de objetos e o **depoimento** dos policiais são, muitas vezes, os principais elementos da investigação. Além disso, os próprios policiais militares podem ser **investigados**, e o CPP tem regra específica para esse caso.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Características: **administrativo**, **inquisitivo**, **escrito**, **sigiloso**, **dispensável**, **indisponível** e **oficioso**.
+- A autoridade policial **não pode arquivar** o inquérito (art. 17).
+- Prazos do CPP: **10 dias** (preso) e **30 dias** (solto).
+- O juiz **não pode** condenar com base **exclusivamente** nos elementos do inquérito (art. 155), salvo provas cautelares, não repetíveis e antecipadas.
+:::
+
+# Natureza e características
+
+| Característica | Significado |
+|---|---|
+| **Administrativo** | é procedimento, não processo; seus vícios **não anulam** a ação penal |
+| **Inquisitivo** | não há contraditório e ampla defesa plenos; a autoridade conduz as diligências |
+| **Escrito** | todas as peças são reduzidas a escrito (art. 9º) |
+| **Sigiloso** | a autoridade assegura o sigilo necessário à elucidação do fato (art. 20); o sigilo **não alcança o advogado** quanto aos elementos já documentados (**SV 14**) |
+| **Dispensável** | o MP pode oferecer denúncia sem inquérito, se tiver elementos de outra fonte (art. 39, § 5º) |
+| **Indisponível** | a autoridade policial **não pode mandar arquivar** os autos (art. 17) |
+| **Oficioso e oficial** | na ação pública incondicionada, deve ser instaurado **de ofício**, por órgão oficial |
+| **Discricionário** | a autoridade escolhe as diligências conforme o caso |
+
+:::juris Súmula Vinculante 14
+É direito do defensor, no interesse do representado, ter **acesso amplo aos elementos de prova que, já documentados** em procedimento investigatório realizado por órgão com competência de polícia judiciária, digam respeito ao exercício do direito de defesa. Diligências **em andamento** (como uma interceptação em curso) podem permanecer em sigilo.
+:::
+
+:::doc Código de Processo Penal, art. 155, caput
+Art. 155. O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.
+:::
+
+:::cp me
+A autoridade policial, ao concluir que não há indícios suficientes de autoria,
+a) pode destruir os autos.
+b) pode mandar arquivar o inquérito.
+c) não pode mandar arquivar os autos do inquérito.
+d) deve absolver o investigado.
+e) deve encaminhar o caso à Corregedoria.
+= C | Art. 17 do CPP.
+:::
+
+# Instauração
+
+| Espécie de ação penal | Como se instaura o inquérito (art. 5º) |
+|---|---|
+| **Pública incondicionada** | **de ofício**, por **portaria** da autoridade policial; mediante **requisição** do MP; mediante **requerimento** do ofendido ou de seu representante; pelo **auto de prisão em flagrante** |
+| **Pública condicionada** | depende de **representação** do ofendido ou de **requisição** do Ministro da Justiça (§ 4º) |
+| **Privada** | depende de **requerimento** de quem tenha qualidade para propor a queixa (§ 5º) |
+
+| Ponto | Regra |
+|---|---|
+| **Indeferimento do requerimento** do ofendido | cabe **recurso** ao **chefe de Polícia** (art. 5º, § 2º) |
+| **Delatio criminis** | qualquer pessoa do povo que tiver conhecimento de infração de ação pública pode comunicá-la à autoridade (art. 5º, § 3º) |
+| **Denúncia anônima** | não autoriza, **sozinha**, a instauração do inquérito nem medidas invasivas; a polícia deve fazer **diligências preliminares** para verificar a veracidade das informações (STF e STJ) |
+
+# Diligências (arts. 6º e 7º)
+
+Logo que tiver conhecimento da infração, a autoridade policial deverá, entre outras providências:
+
+| Diligência | |
+|---|---|
+| dirigir-se ao **local**, providenciando para que **não se alterem o estado e a conservação das coisas** até a chegada dos peritos | apreender os **objetos** relacionados ao fato, após liberados pelos peritos |
+| colher todas as **provas** | **ouvir o ofendido** e o **indiciado** |
+| proceder a **reconhecimento** de pessoas e coisas e a **acareações** | determinar o **exame de corpo de delito** e outras perícias |
+| ordenar a **identificação** do indiciado e juntar sua folha de antecedentes | averiguar a **vida pregressa** do indiciado |
+| colher informações sobre a existência de **filhos**, suas idades e o responsável por eles | proceder à **reprodução simulada** dos fatos, desde que não contrarie a moralidade ou a ordem pública (art. 7º) |
+
+:::exemplo Na prática
+Uma guarnição chega primeiro ao local de um homicídio. Sua tarefa é socorrer a vítima, se possível, prender o autor em flagrante e **isolar o local**, impedindo que curiosos ou mesmo outros policiais mexam em cápsulas, armas ou no corpo. A alteração do local pode tornar a perícia imprestável e, se feita para mudar a versão dos fatos, configura **fraude processual**. Preservar a cena é o que permite à autoridade cumprir o art. 6º, I, do CPP.
+:::
+
+# Prazos, indiciamento e conclusão
+
+| Situação | Prazo para concluir |
+|---|---|
+| CPP, investigado **preso** | **10 dias**, contados da prisão |
+| CPP, investigado **solto** | **30 dias**, prorrogáveis pelo juiz a pedido da autoridade (art. 10, § 3º) |
+| Juiz das garantias, investigado preso | prorrogação **uma única vez**, por até **15 dias** (art. 3º-B, § 2º) |
+| Justiça Federal | 15 dias (preso), prorrogáveis por mais 15 |
+| Lei de Drogas | 30 dias (preso) e 90 dias (solto), que podem ser **duplicados** |
+
+| Ponto | Regra |
+|---|---|
+| **Indiciamento** | ato **privativo do delegado**, fundamentado, mediante análise técnico-jurídica do fato, que indicará autoria, materialidade e circunstâncias (Lei 12.830/2013, art. 2º, § 6º) |
+| **Relatório** | ao final, a autoridade faz **minucioso relatório** e envia os autos ao juiz competente ou ao MP (art. 10, § 1º) |
+| **Incomunicabilidade** do preso (art. 21) | **não foi recepcionada** pela Constituição |
+| **Investigação pelo MP** | o STF reconheceu que o MP pode promover investigações criminais por autoridade própria, respeitados os direitos do investigado (RE 593.727) |
+
+# Policial investigado pelo uso da força letal (art. 14-A)
+
+:::doc Código de Processo Penal, art. 14-A, caput e § 1º
+Art. 14-A. Nos casos em que servidores vinculados às instituições dispostas no art. 144 da Constituição Federal figurarem como investigados em inquéritos policiais, inquéritos policiais militares e demais procedimentos extrajudiciais, cujo objeto for a investigação de fatos relacionados ao uso da força letal praticados no exercício profissional, de forma consumada ou tentada, incluindo as situações dispostas no art. 23 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), o indiciado poderá constituir defensor.
+§ 1º Para os casos previstos no caput deste artigo, o investigado deverá ser citado da instauração do procedimento investigatório, podendo constituir defensor no prazo de até 48 (quarenta e oito) horas a contar do recebimento da citação.
+:::
+
+Se o prazo terminar sem que o policial indique defensor, a autoridade deve **intimar a instituição** a que ele estava vinculado à época dos fatos para que indique um defensor, também em **48 horas** (§ 2º). A regra vale para os integrantes das **Forças Armadas** em operações de garantia da lei e da ordem.
+
+:::cp me
+Um policial militar é investigado por homicídio decorrente de confronto ocorrido em serviço. Segundo o art. 14-A do CPP,
+a) a investigação deve ser suspensa até a nomeação de defensor público.
+b) o inquérito só pode ser instaurado com autorização do comandante.
+c) ele é automaticamente afastado do serviço.
+d) ele não tem direito a defensor na fase de investigação.
+e) ele deve ser citado da instauração do procedimento, podendo constituir defensor em até 48 horas.
+= E | Art. 14-A, § 1º, do CPP.
+:::
+
+:::cp me
+O prazo para conclusão do inquérito policial, no CPP, estando o investigado preso em flagrante, é de
+a) 30 dias.
+b) 90 dias.
+c) 5 dias.
+d) 10 dias, contados da prisão.
+e) 15 dias.
+= D | Art. 10 do CPP.
+:::
+
+# Resumo em pontos-chave
+
+- Inquérito: administrativo, inquisitivo, escrito, sigiloso (SV 14 garante ao advogado os elementos já documentados), dispensável, indisponível (delegado não arquiva), oficioso, discricionário. Vícios não anulam a ação.
+- Art. 155: condenação não pode se basear exclusivamente no inquérito, salvo provas cautelares, não repetíveis e antecipadas.
+- Instauração: de ofício, requisição do MP, requerimento do ofendido (recurso ao chefe de Polícia), flagrante; condicionada exige representação ou requisição; privada exige requerimento. Denúncia anônima exige diligências preliminares.
+- Diligências do art. 6º: preservar o local, apreender objetos, ouvir ofendido e indiciado, reconhecimento, corpo de delito, identificação, vida pregressa, filhos; reprodução simulada (art. 7º).
+- Prazos: 10 (preso) e 30 (solto); prorrogação única de 15 dias com preso (juiz das garantias); federal 15 + 15; drogas 30 e 90, duplicáveis.
+- Indiciamento privativo e fundamentado do delegado. Incomunicabilidade não recepcionada. MP pode investigar.
+- Art. 14-A: policial investigado por uso da força letal é citado e pode constituir defensor em 48 h; se não o fizer, a instituição indica em 48 h.
+
+# Bateria de questões
+
+:::cp me
+O inquérito policial é procedimento
+a) judicial e contraditório.
+b) administrativo e inquisitivo.
+c) obrigatório para toda ação penal.
+d) público em todas as fases.
+e) presidido pelo Ministério Público.
+= B | Natureza do inquérito.
+:::
+
+:::cp me
+Segundo a Súmula Vinculante 14, o defensor tem direito de acesso
+a) aos elementos de prova já documentados no procedimento investigatório.
+b) apenas ao relatório final.
+c) somente após a denúncia.
+d) apenas com autorização do delegado.
+e) a todas as diligências, inclusive as em andamento.
+= A | Súmula Vinculante 14.
+:::
+
+:::cp me
+O inquérito policial é dispensável porque
+a) o delegado pode arquivá-lo.
+b) o juiz pode condenar sem provas.
+c) o MP pode oferecer denúncia com base em elementos obtidos de outras fontes.
+d) a vítima pode julgar o caso.
+e) a polícia pode aplicar a pena.
+= C | Art. 39, § 5º, e art. 46, § 1º, do CPP.
+:::
+
+:::cp me
+Nos crimes de ação penal pública condicionada à representação, o inquérito policial
+a) não pode ser iniciado sem a representação.
+b) depende de requisição do juiz.
+c) depende de queixa-crime.
+d) é dispensado.
+e) pode ser instaurado de ofício, sempre.
+= A | Art. 5º, § 4º, do CPP.
+:::
+
+:::cp me
+Do despacho que indeferir o requerimento de abertura de inquérito, caberá recurso
+a) ao Ministério Público, exclusivamente.
+b) ao Secretário de Segurança, em qualquer caso.
+c) ao juiz.
+d) ao chefe de Polícia.
+e) ao Tribunal de Justiça.
+= D | Art. 5º, § 2º, do CPP.
+:::
+
+:::cp me
+Segundo a jurisprudência, a denúncia anônima
+a) autoriza, por si só, a instauração de inquérito e a interceptação telefônica.
+b) não autoriza, sozinha, a instauração de inquérito, devendo ser precedida de diligências preliminares.
+c) é sempre ilícita.
+d) dispensa investigação.
+e) só vale se confirmada pelo juiz.
+= B | Entendimento do STF e do STJ.
+:::
+
+:::cp me
+A reprodução simulada dos fatos pode ser feita pela autoridade policial
+a) somente com autorização do juiz.
+b) apenas com a presença do MP.
+c) somente com a participação obrigatória do investigado.
+d) em qualquer caso.
+e) desde que não contrarie a moralidade ou a ordem pública.
+= E | Art. 7º do CPP.
+:::
+
+:::cp me
+O indiciamento, segundo a Lei 12.830/2013, é ato
+a) automático, com a instauração do inquérito.
+b) do juiz.
+c) privativo do delegado de polícia, dar-se-á por ato fundamentado.
+d) do Ministério Público.
+e) do policial militar que fez a prisão.
+= C | Art. 2º, § 6º, da Lei 12.830/2013.
+:::
+
+:::cp me
+A incomunicabilidade do indiciado, prevista no art. 21 do CPP,
+a) pode durar 30 dias.
+b) é decretada pelo delegado.
+c) continua plenamente válida.
+d) não foi recepcionada pela Constituição de 1988.
+e) só vale para crimes hediondos.
+= D | Art. 136, § 3º, IV, da CF, que veda a incomunicabilidade até no estado de defesa.
+:::
+
+:::cp me
+Segundo o STF, o Ministério Público
+a) só pode investigar crimes eleitorais.
+b) só pode investigar com autorização do delegado.
+c) substitui a polícia em todas as investigações.
+d) não pode investigar diretamente.
+e) pode promover, por autoridade própria, investigações de natureza penal, respeitados os direitos e garantias do investigado.
+= E | RE 593.727.
+:::

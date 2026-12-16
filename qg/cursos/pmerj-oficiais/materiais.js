@@ -988,5 +988,14 @@ window.TATICO_PDF = {
     4
    ]
   }
+ ],
+ "ppen-2": [
+  {
+   "n": "Aula em PDF · Inquérito policial",
+   "f": "pmo-ppen-2-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
