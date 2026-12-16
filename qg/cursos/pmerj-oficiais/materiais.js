@@ -749,6 +749,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Concurso de pessoas e de crimes",
+   "f": "pmo-pen-5-ex.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
