@@ -1041,5 +1041,14 @@ window.TATICO_PDF = {
     3
    ]
   }
+ ],
+ "ppen-4": [
+  {
+   "n": "Aula em PDF · Competência",
+   "f": "pmo-ppen-4-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
