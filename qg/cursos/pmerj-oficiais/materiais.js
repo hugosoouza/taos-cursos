@@ -696,6 +696,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Iter criminis",
+   "f": "pmo-pen-3-ex.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
