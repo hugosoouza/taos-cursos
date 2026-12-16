@@ -1123,6 +1123,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Sentença",
+   "f": "pmo-ppen-6-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };

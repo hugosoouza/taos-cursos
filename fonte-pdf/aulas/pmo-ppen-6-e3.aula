@@ -1,0 +1,242 @@
+---
+id: pmo-ppen-6-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Processual Penal
+materia_curta: Processo Penal
+assunto: Sujeitos e atos processuais
+etapa: 3
+total: 4
+titulo: Sentença
+tempo: 90
+objetivos: Classificar as decisões judiciais e conhecer os requisitos da sentença ; Distinguir emendatio libelli e mutatio libelli ; Aplicar as hipóteses de absolvição do art. 386 e seus efeitos civis ; Conhecer o conteúdo da sentença condenatória e as súmulas sobre o tema
+---
+# Introdução
+
+A **sentença** é a decisão que resolve o mérito da causa: condena ou absolve o réu. É o momento em que todo o trabalho da investigação e da instrução, inclusive o do policial que atendeu a ocorrência, é avaliado pelo juiz.
+
+O tema tem dois pontos que as bancas adoram: a diferença entre **emendatio** e **mutatio libelli**, ligadas ao princípio da **correlação** entre acusação e sentença, e as **hipóteses de absolvição** do art. 386, cada uma com efeitos diferentes sobre a ação civil.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Emendatio** (art. 383): o **fato** é o mesmo, muda só a **classificação**; o juiz faz sem aditamento.
+- **Mutatio** (art. 384): surge **fato novo** (elemento ou circunstância não descritos): o MP precisa **aditar** a denúncia.
+- **Súmula 453 do STF**: não há mutatio em **segunda instância**.
+- Absolvição por **inexistência do fato** ou **negativa de autoria** provadas impede a ação civil; por **falta de provas**, não.
+:::
+
+# Classificação e requisitos
+
+| Decisão | Conceito |
+|---|---|
+| **Despacho** | impulsiona o processo, sem conteúdo decisório |
+| **Interlocutória simples** | resolve questão incidente sem encerrar o processo ou fase, como o recebimento da denúncia |
+| **Interlocutória mista** | encerra uma fase ou o processo sem julgar o mérito, como a pronúncia ou a rejeição da denúncia |
+| **Sentença definitiva** | julga o mérito: **condenatória**, **absolutória própria** ou **absolutória imprópria** (absolve e aplica **medida de segurança** ao inimputável) |
+| **Terminativa de mérito** | julga o mérito sem condenar nem absolver, como a que declara **extinta a punibilidade** |
+
+| Requisito (art. 381) | Conteúdo |
+|---|---|
+| **Relatório** | nomes das partes e exposição sucinta da acusação e da defesa; **dispensado no JECrim** (art. 81, § 3º, da Lei 9.099/1995) |
+| **Fundamentação** | indicação dos motivos de fato e de direito (art. 93, IX, da CF) |
+| **Dispositivo** | indicação dos artigos de lei aplicados e a decisão |
+| **Autenticação** | data e assinatura do juiz |
+
+Dos pontos obscuros, ambíguos, contraditórios ou omissos da sentença cabem **embargos de declaração** no prazo de **2 dias** (art. 382).
+
+# Emendatio e mutatio libelli
+
+O réu se defende dos **fatos** narrados na denúncia, e não da classificação jurídica dada pelo MP. Por isso, o juiz pode corrigir a classificação, mas não pode condenar por fato que não foi descrito.
+
+| | Emendatio libelli (art. 383) | Mutatio libelli (art. 384) |
+|---|---|---|
+| **O que muda** | só a **definição jurídica**; os fatos são os mesmos | surge prova de **elemento ou circunstância** da infração **não contida** na acusação |
+| **Procedimento** | o juiz aplica diretamente, **ainda que a pena seja mais grave** | o **MP adita** a denúncia em **5 dias**; a defesa se manifesta em **5 dias**; cada parte pode arrolar até **3 testemunhas** |
+| **Se o MP não aditar** | não se aplica | aplica-se o art. 28 (remessa ao órgão revisor do MP) |
+| **Limite do juiz** | | fica **adstrito** aos termos do aditamento |
+| **Em 2º grau** | **cabível** | **não** cabe (**Súmula 453 do STF**) |
+| **Consequências** | se couber **suspensão condicional do processo**, o juiz procede conforme a lei; se a nova classificação for de outra competência, remete os autos | idem (art. 384, § 3º) |
+
+:::exemplo Na prática
+O MP denuncia um homem por **furto** de um celular. Na audiência, o policial que o prendeu conta que ele **ameaçou a vítima com uma faca** para levar o aparelho. A grave ameaça não estava na denúncia: é **elemento novo**. Para condenar por **roubo**, o juiz depende do **aditamento** do MP (mutatio). Se, ao contrário, a denúncia já descrevia a ameaça com a faca e só classificou errado como furto, o juiz pode condenar por roubo diretamente (emendatio).
+:::
+
+:::cp me
+O juiz, sem modificar a descrição do fato contida na denúncia, atribui-lhe definição jurídica diversa, ainda que tenha de aplicar pena mais grave. Trata-se de
+a) emendatio libelli.
+b) aditamento obrigatório.
+c) nulidade absoluta.
+d) reformatio in pejus.
+e) mutatio libelli.
+= A | Art. 383 do CPP.
+:::
+
+:::juris Súmulas sobre correlação
+- **Súmula 453 do STF**: não se aplicam à segunda instância o art. 384 e parágrafo único do CPP, que possibilitam dar nova definição jurídica ao fato delituoso, em virtude de circunstância elementar não contida, explícita ou implicitamente, na denúncia ou queixa.
+- **Súmula 337 do STJ**: é cabível a **suspensão condicional do processo** na desclassificação do crime e na procedência parcial da pretensão punitiva.
+:::
+
+:::cp me
+Segundo a Súmula 453 do STF, a mutatio libelli
+a) só se aplica no júri.
+b) é vedada no primeiro grau.
+c) pode ser aplicada pelo tribunal no julgamento da apelação.
+d) não se aplica à segunda instância.
+e) dispensa aditamento do MP.
+= D | Súmula 453 do STF.
+:::
+
+# Sentença absolutória
+
+| Fundamento (art. 386) | Impede ação civil? |
+|---|---|
+| I - estar provada a **inexistência do fato** | **sim** |
+| II - não haver prova da existência do fato | não |
+| III - não constituir o fato infração penal | não |
+| IV - estar provado que o réu **não concorreu** para a infração | **sim** |
+| V - não existir prova de ter o réu concorrido para a infração | não |
+| VI - existirem **excludentes** de ilicitude ou de culpabilidade, ou houver fundada dúvida sobre sua existência | as **excludentes de ilicitude reconhecidas** fazem coisa julgada no cível (art. 65), salvo quando o prejudicado é terceiro inocente |
+| VII - não existir prova suficiente para a condenação | não |
+
+:::pegadinha Absolvição e ação civil contra o policial
+Um policial absolvido por **legítima defesa** reconhecida no juízo criminal não pode ser condenado a indenizar o agressor no cível, porque a excludente faz **coisa julgada** (art. 65 do CPP). Mas, se ele atingiu por erro um **terceiro inocente** (aberratio ictus), esse terceiro ainda pode buscar indenização. E a absolvição por **falta de provas** (incisos II, V e VII) não impede a ação civil.
+:::
+
+Na sentença absolutória, o juiz manda pôr o réu em **liberdade**, ordena a **cessação** das medidas cautelares e aplica medida de segurança, se cabível (art. 386, parágrafo único).
+
+# Sentença condenatória
+
+| Conteúdo (art. 387) | Regra |
+|---|---|
+| **Circunstâncias** | menciona as agravantes e atenuantes e as circunstâncias do art. 59 do CP |
+| **Pena** | aplica a pena de acordo com as conclusões e fixa o **regime** inicial |
+| **Reparação** (IV) | fixa **valor mínimo** para reparação dos danos causados pela infração; o STJ exige **pedido expresso** e oportunidade de **contraditório** |
+| **Prisão** (§ 1º) | decide, **fundamentadamente**, sobre a manutenção ou imposição de prisão preventiva ou outra cautelar |
+| **Detração** (§ 2º) | o tempo de prisão provisória é computado para fixar o **regime** inicial |
+
+Nos crimes de ação **pública**, o juiz pode condenar ainda que o MP tenha pedido a **absolvição**, e reconhecer **agravantes** não alegadas (art. 385). A sentença é publicada em mão do escrivão (art. 389) e o réu **preso** é intimado **pessoalmente** (art. 392, I).
+
+:::cp me
+Um policial militar é absolvido no processo criminal porque o juiz reconheceu que ele agiu em legítima defesa ao atingir o agressor. Segundo o CPP, essa sentença
+a) não produz efeito algum no cível.
+b) faz coisa julgada no cível em relação ao agressor.
+c) obriga o Estado a indenizar o agressor.
+d) só vale se confirmada pelo tribunal.
+e) impede a ação civil de qualquer terceiro, inclusive inocente.
+= B | Art. 65 do CPP.
+:::
+
+# Resumo em pontos-chave
+
+- Decisões: despacho, interlocutória simples e mista, definitiva (condenatória, absolutória própria e imprópria), terminativa de mérito.
+- Requisitos: relatório (dispensado no JECrim), fundamentação, dispositivo, data e assinatura. Embargos de declaração em 2 dias.
+- Emendatio: mesmo fato, nova classificação, sem aditamento, inclusive em 2º grau. Mutatio: fato novo, aditamento do MP em 5 dias, defesa em 5 dias, até 3 testemunhas, juiz adstrito; não cabe em 2º grau (Súmula 453 do STF). Súmula 337 do STJ.
+- Absolvição (art. 386): I e IV impedem ação civil; excludentes de ilicitude reconhecidas fazem coisa julgada no cível (art. 65); falta de provas não impede.
+- Condenação (art. 387): circunstâncias, pena e regime, valor mínimo de reparação (com pedido e contraditório), decisão fundamentada sobre prisão, detração para o regime.
+- Art. 385: condenação mesmo com pedido de absolvição do MP na ação pública.
+
+# Bateria de questões
+
+:::cp me
+A sentença que absolve o réu inimputável e lhe aplica medida de segurança é chamada de
+a) terminativa.
+b) interlocutória mista.
+c) condenatória imprópria.
+d) absolutória própria.
+e) absolutória imprópria.
+= E | Art. 386, parágrafo único, III, do CPP.
+:::
+
+:::cp me
+No Juizado Especial Criminal, a sentença
+a) é proferida pelo conciliador.
+b) exige relatório detalhado.
+c) dispensa o relatório.
+d) dispensa a fundamentação.
+e) dispensa o dispositivo.
+= C | Art. 81, § 3º, da Lei 9.099/1995.
+:::
+
+:::cp me
+O prazo para a oposição de embargos de declaração contra a sentença, no CPP, é de
+a) 2 dias.
+b) 10 dias.
+c) 15 dias.
+d) 24 horas.
+e) 5 dias.
+= A | Art. 382 do CPP.
+:::
+
+:::cp me
+Na mutatio libelli, encerrada a instrução, o Ministério Público deverá aditar a denúncia no prazo de
+a) 10 dias.
+b) 15 dias.
+c) 30 dias.
+d) 2 dias.
+e) 5 dias.
+= E | Art. 384, caput, do CPP.
+:::
+
+:::cp me
+Na mutatio libelli, se o Ministério Público não aditar a denúncia, o juiz
+a) aditará a denúncia de ofício.
+b) anulará o processo.
+c) condenará pelo fato novo mesmo assim.
+d) aplicará o art. 28 do CPP.
+e) absolverá o réu.
+= D | Art. 384, § 1º, do CPP.
+:::
+
+:::cp me
+Segundo a Súmula 337 do STJ, é cabível a suspensão condicional do processo
+a) apenas antes do recebimento da denúncia.
+b) na desclassificação do crime e na procedência parcial da pretensão punitiva.
+c) somente nos crimes de ação privada.
+d) após o trânsito em julgado.
+e) apenas no júri.
+= B | Súmula 337 do STJ.
+:::
+
+:::cp me
+A absolvição fundada em estar provada a inexistência do fato
+a) só tem efeitos penais.
+b) não impede a ação civil de reparação.
+c) impede a propositura da ação civil.
+d) depende de confirmação no cível.
+e) gera responsabilidade da vítima.
+= C | Arts. 386, I, e 66 do CPP.
+:::
+
+:::cp me
+Faz coisa julgada no cível a sentença penal que reconhecer ter sido o ato praticado
+a) por agente com prova insuficiente de autoria.
+b) em circunstância atípica.
+c) após a prescrição.
+d) sem provas suficientes.
+e) em legítima defesa.
+= E | Art. 65 do CPP.
+:::
+
+:::cp me
+Na sentença condenatória, o juiz fixará valor mínimo para reparação dos danos causados pela infração. Segundo o STJ, essa fixação exige
+a) pedido expresso e oportunidade de contraditório.
+b) perícia contábil obrigatória.
+c) concordância do réu.
+d) ação civil prévia.
+e) apenas a condenação.
+= A | Art. 387, IV, do CPP e jurisprudência do STJ.
+:::
+
+:::cp me
+O tempo de prisão provisória cumprido pelo réu será computado, na sentença condenatória, para fins de
+a) aumento da pena.
+b) determinação do regime inicial de cumprimento da pena.
+c) cálculo da multa.
+d) reincidência.
+e) prescrição da pretensão executória, apenas.
+= B | Art. 387, § 2º, do CPP.
+:::
