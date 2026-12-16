@@ -561,5 +561,14 @@ window.TATICO_PDF = {
     3
    ]
   }
+ ],
+ "const-9": [
+  {
+   "n": "Aula em PDF · Base e objetivos da ordem social; seguridade social",
+   "f": "pmo-const-9-e1.pdf",
+   "a": [
+    1
+   ]
+  }
  ]
 };
