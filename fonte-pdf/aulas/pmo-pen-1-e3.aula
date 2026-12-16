@@ -1,0 +1,278 @@
+---
+id: pmo-pen-1-e3
+tema: militar
+banca: Cesgranrio
+curso: PMERJ Oficiais
+cargo: Concurso CFO · Edital nº 001/2026
+rodape: PMERJ Oficiais · Cesgranrio
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Fundamentos e aplicação da lei penal
+etapa: 3
+total: 5
+titulo: Lei penal no tempo e no espaço; extraterritorialidade e imunidades
+tempo: 90
+objetivos: Aplicar as teorias do tempo (atividade) e do lugar (ubiquidade) do crime ; Dominar a territorialidade e o conceito de território por extensão ; Distinguir extraterritorialidade incondicionada e condicionada ; Conhecer as imunidades diplomáticas e parlamentares
+---
+# Introdução
+
+Quando um crime acontece, duas perguntas aparecem logo: **quando** ele foi praticado e **onde**. Das respostas dependem a lei aplicável, a idade penal do agente, o início da prescrição e até se a lei brasileira alcança o fato.
+
+Para o policial, o tema também tem um lado prático muito concreto: as **imunidades**. Saber o que fazer quando o condutor de um carro com placa diplomática comete uma infração, ou quando um deputado é flagrado num crime, evita erros graves numa ocorrência.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Tempo do crime**: teoria da **atividade** (momento da **ação ou omissão**, art. 4º). Macete **LUTA**: **L**ugar = **U**biquidade; **T**empo = **A**tividade.
+- **Lugar do crime**: teoria da **ubiquidade** (ação **ou** resultado, art. 6º).
+- Crime **permanente** ou **continuado**: aplica-se a lei mais grave se sua vigência é anterior à cessação (Súmula 711 do STF).
+- **Extraterritorialidade incondicionada**: crimes contra a vida ou a liberdade do **Presidente**, contra o patrimônio e a fé pública dos entes, contra a administração por quem está a seu serviço e **genocídio**.
+- Imunidade diplomática alcança o **agente diplomático e a família**; a do **cônsul** é só para atos de ofício.
+:::
+
+# Lei penal no tempo
+
+:::doc Código Penal, art. 4º
+Art. 4º - Considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado.
+:::
+
+O CP adotou a teoria da **atividade**. Ela é importante para a **imputabilidade**: quem atira em alguém um dia antes de completar 18 anos é inimputável, ainda que a vítima morra depois do aniversário. O agente responde pelo ato infracional, segundo o ECA.
+
+:::juris Súmula 711 do STF
+A lei penal mais grave aplica-se ao crime **continuado** ou ao crime **permanente**, se a sua vigência é anterior à cessação da continuidade ou da permanência.
+:::
+
+:::exemplo Na prática
+Num caso de **extorsão mediante sequestro**, a vítima ficou em cativeiro por dois meses. No meio desse período, entrou em vigor lei que aumentou a pena. Como o sequestro é crime **permanente**, e a permanência continuava quando a lei nova começou a valer, aplica-se a lei mais grave. Não há retroatividade: o crime ainda estava sendo praticado.
+:::
+
+:::atencao
+A teoria da atividade define o **tempo do crime**, mas a **prescrição** tem regra própria: em regra, começa a correr do dia em que o crime se **consumou** (art. 111, I, do CP). Não confunda os dois institutos.
+:::
+
+## Contagem de prazos penais
+
+O dia do começo **inclui-se** no cômputo do prazo, e os dias, meses e anos se contam pelo **calendário comum** (art. 10 do CP). Desprezam-se nas penas as **frações de dia** e, na pena de multa, as frações de real (art. 11).
+
+# Lei penal no espaço
+
+:::doc Código Penal, art. 6º
+Art. 6º - Considera-se praticado o crime no lugar em que ocorreu a ação ou omissão, no todo ou em parte, bem como onde se produziu ou deveria produzir-se o resultado.
+:::
+
+A teoria da **ubiquidade** (ou mista) resolve os **crimes à distância**, que começam num país e terminam em outro. Se qualquer parte da conduta ou do resultado ocorreu no Brasil, a lei brasileira se aplica.
+
+:::pegadinha Lugar do crime x foro competente
+O art. 6º do CP trata de **crimes à distância**, entre países. Para definir o juízo competente **dentro do Brasil**, o CPP adota, como regra, o lugar em que se **consumou** a infração (art. 70 do CPP). São regras diferentes para problemas diferentes.
+:::
+
+## Territorialidade
+
+A lei brasileira aplica-se ao crime cometido **no território nacional**, **sem prejuízo de convenções, tratados e regras de direito internacional** (art. 5º do CP). É a territorialidade **temperada**.
+
+| Território por extensão | Regra |
+|---|---|
+| Embarcações e aeronaves brasileiras **públicas** ou **a serviço do governo** | território brasileiro **onde quer que se encontrem** |
+| Embarcações e aeronaves brasileiras **mercantes ou privadas** | território brasileiro quando em **alto-mar** ou no espaço aéreo correspondente |
+| Embarcações e aeronaves **estrangeiras privadas** | aplica-se a lei brasileira aos crimes cometidos a bordo quando em **pouso** no território nacional ou em **voo** no espaço aéreo brasileiro, ou em **porto** ou **mar territorial** do Brasil |
+
+:::atencao
+A **embaixada** estrangeira no Brasil **não** é território estrangeiro. Ela é **inviolável**, mas continua sendo território brasileiro. O que impede a atuação da polícia ali é a **inviolabilidade** da missão diplomática, não a extraterritorialidade.
+:::
+
+:::cp me
+Considera-se praticado o crime, quanto ao tempo e quanto ao lugar, segundo o Código Penal, respectivamente,
+a) no momento do resultado e no lugar da ação.
+b) no momento da ação ou omissão e no lugar da ação ou omissão ou do resultado.
+c) no momento da ação e no lugar do resultado, exclusivamente.
+d) no momento do resultado e no lugar do resultado.
+e) no momento da consumação e no lugar do domicílio do réu.
+= B | Arts. 4º (atividade) e 6º (ubiquidade).
+:::
+
+# Extraterritorialidade
+
+Em algumas situações, a lei brasileira alcança crimes cometidos **fora do Brasil** (art. 7º do CP).
+
+| Espécie | Crimes | Condições |
+|---|---|---|
+| **Incondicionada** (inciso I) | contra a **vida ou a liberdade do Presidente da República**; contra o **patrimônio ou a fé pública** da União, do DF, de Estado, de Território, de Município, de empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público; contra a **administração pública**, por quem está a seu serviço; **genocídio**, quando o agente for brasileiro ou domiciliado no Brasil | nenhuma: o agente é punido segundo a lei brasileira **ainda que absolvido ou condenado no estrangeiro** |
+| **Condicionada** (inciso II) | que, por **tratado** ou convenção, o Brasil se obrigou a reprimir; praticados por **brasileiro**; praticados em aeronaves ou embarcações brasileiras **mercantes ou privadas**, em território estrangeiro, e aí **não sejam julgados** | todas as condições do § 2º |
+| **Hipercondicionada** (§ 3º) | crime cometido por **estrangeiro** contra **brasileiro** fora do Brasil | condições do § 2º, mais: não ter sido pedida ou ter sido negada a **extradição** e haver **requisição do Ministro da Justiça** |
+
+## Condições do art. 7º, § 2º
+
+- **entrar** o agente no território nacional;
+- ser o fato **punível também** no país em que foi praticado;
+- estar o crime incluído entre aqueles pelos quais a lei brasileira autoriza a **extradição**;
+- não ter sido o agente **absolvido** no estrangeiro ou não ter aí **cumprido a pena**;
+- não ter sido o agente **perdoado** no estrangeiro ou, por outro motivo, não estar **extinta a punibilidade**, segundo a lei mais favorável.
+
+:::doc Código Penal, art. 8º
+Art. 8º - A pena cumprida no estrangeiro atenua a pena imposta no Brasil pelo mesmo crime, quando diversas, ou nela é computada, quando idênticas.
+:::
+
+:::cp me
+Um servidor público brasileiro, a serviço de órgão federal em outro país, comete peculato contra a administração pública. Nesse caso, a lei brasileira
+a) só se aplica se o agente entrar no território nacional.
+b) só se aplica com requisição do Ministro da Justiça.
+c) só se aplica se o fato for punível no país onde ocorreu.
+d) não se aplica, pois o crime ocorreu no exterior.
+e) aplica-se incondicionalmente, ainda que o agente seja absolvido ou condenado no estrangeiro.
+= E | Art. 7º, I, c, e § 1º, do CP.
+:::
+
+# Imunidades
+
+## Imunidades diplomáticas
+
+Decorrem da **Convenção de Viena sobre Relações Diplomáticas** (1961). O **agente diplomático** goza de **imunidade de jurisdição penal** do Estado acreditado: responde pelo crime perante a **lei do seu país**. A imunidade alcança os **membros da família** que com ele vivam e não pode ser **renunciada** pelo próprio diplomata: só o **Estado acreditante** pode renunciar a ela.
+
+| | Agente diplomático | Cônsul |
+|---|---|---|
+| Fonte | Convenção de Viena de **1961** | Convenção de Viena de **1963** |
+| Alcance | imunidade **ampla** de jurisdição penal | imunidade **funcional**: só por **atos praticados no exercício das funções** |
+| Prisão | **não** pode ser preso | pode ser preso em caso de **crime grave** e por decisão judicial |
+
+:::exemplo Na prática
+Numa blitz, o condutor de um veículo com placa do corpo diplomático apresenta sinais de embriaguez. Confirmada a condição de agente diplomático, ele **não pode ser preso nem conduzido** contra a vontade. A guarnição registra a ocorrência, adota as providências para a segurança no trânsito (como impedir que ele siga dirigindo) e comunica o fato às autoridades competentes, para que o Itamaraty trate com a missão diplomática.
+:::
+
+## Imunidades parlamentares
+
+| Espécie | Conteúdo |
+|---|---|
+| **Material** (inviolabilidade) | Deputados e Senadores são invioláveis, civil e penalmente, por suas **opiniões, palavras e votos** (art. 53); exige ligação com o mandato |
+| **Formal** (prisão) | desde a expedição do diploma, só podem ser presos em **flagrante de crime inafiançável**; os autos vão à Casa em **24 horas** |
+| **Formal** (processo) | o STF dá ciência à Casa, que pode **sustar** o andamento da ação por crime ocorrido **após a diplomação** |
+| **Deputados estaduais** | as mesmas regras (art. 27, § 1º, da CF) |
+| **Vereadores** | **só imunidade material**, por opiniões, palavras e votos no exercício do mandato e **na circunscrição do Município** (art. 29, VIII); não têm imunidade formal |
+
+:::pegadinha Vereador pode ser preso
+O vereador **não** tem imunidade formal. Se ele praticar um crime comum, pode ser preso em flagrante como qualquer pessoa, mesmo que o crime seja afiançável. A proteção que ele tem é só pela fala e pelos votos, dentro do Município.
+:::
+
+:::cp me
+Durante patrulhamento, policiais flagram um vereador do Município praticando crime afiançável. Nesse caso,
+a) o vereador pode ser preso em flagrante, pois tem apenas imunidade material.
+b) a prisão depende de autorização da Câmara Municipal.
+c) os autos devem ser remetidos à Câmara em 24 horas para deliberar sobre a prisão.
+d) a prisão só é possível por ordem do Tribunal de Justiça.
+e) o vereador não pode ser preso, por ter imunidade formal.
+= A | A imunidade do vereador limita-se a opiniões, palavras e votos (art. 29, VIII, da CF).
+:::
+
+# Resumo em pontos-chave
+
+- Tempo do crime: atividade (art. 4º). Imputabilidade aferida na conduta. Prescrição começa, em regra, na consumação.
+- Súmula 711: crime permanente ou continuado, aplica-se a lei mais grave vigente antes da cessação.
+- Prazo penal: inclui o dia do começo; desprezam-se frações de dia.
+- Lugar do crime: ubiquidade (art. 6º), para crimes à distância. Foro interno: consumação (art. 70 do CPP).
+- Territorialidade temperada; navios e aeronaves públicos são território brasileiro onde estiverem; privados, em alto-mar. Estrangeiros privados no Brasil: lei brasileira. Embaixada não é território estrangeiro.
+- Extraterritorialidade incondicionada: Presidente, patrimônio e fé pública dos entes, administração por servidor, genocídio por brasileiro ou domiciliado.
+- Condicionada: tratado, brasileiro, aeronave ou navio privado não julgado; condições do § 2º. Estrangeiro contra brasileiro: mais requisição do Ministro da Justiça e ausência de extradição.
+- Pena cumprida no exterior: atenua (diversas) ou é computada (idênticas).
+- Diplomata e família: imunidade ampla; irrenunciável pelo agente. Cônsul: atos de ofício.
+- Parlamentares federais e estaduais: imunidade material e formal. Vereadores: só material, no Município.
+
+# Bateria de questões
+
+:::cp me
+Adolescente, faltando dois dias para completar 18 anos, efetua disparos contra a vítima, que morre uma semana depois. Pela teoria adotada pelo Código Penal quanto ao tempo do crime,
+a) o juiz escolhe a teoria mais adequada.
+b) o agente responde pelo homicídio como imputável, pois a morte ocorreu após os 18 anos.
+c) o agente é inimputável, pois se considera praticado o crime no momento da ação.
+d) o agente responde por tentativa.
+e) aplica-se a teoria do resultado.
+= C | Art. 4º do CP: teoria da atividade.
+:::
+
+:::cp me
+Segundo a Súmula 711 do STF, a lei penal mais grave aplica-se ao crime continuado ou ao crime permanente
+a) somente após o trânsito em julgado.
+b) apenas aos crimes hediondos.
+c) em nenhuma hipótese, por força da irretroatividade.
+d) se a sua vigência é anterior à cessação da continuidade ou da permanência.
+e) apenas se o réu for reincidente.
+= D | Não há retroatividade, pois o crime ainda estava sendo praticado.
+:::
+
+:::cp me
+Na contagem dos prazos penais,
+a) inclui-se o dia do começo.
+b) contam-se apenas os dias úteis.
+c) aplicam-se as regras do CPC.
+d) o prazo se prorroga para o primeiro dia útil, sempre.
+e) exclui-se o dia do começo.
+= A | Art. 10 do CP.
+:::
+
+:::cp me
+Quanto ao lugar do crime, o Código Penal adotou a teoria
+a) do resultado.
+b) da ubiquidade.
+c) da nacionalidade.
+d) da defesa.
+e) da atividade.
+= B | Art. 6º do CP.
+:::
+
+:::cp me
+Crime praticado a bordo de embarcação brasileira de propriedade privada, em alto-mar,
+a) é julgado pela lei do país mais próximo.
+b) depende de requisição do Ministro da Justiça.
+c) só é alcançado se o agente for brasileiro.
+d) não é alcançado pela lei brasileira.
+e) é alcançado pela lei brasileira, por se tratar de território nacional por extensão.
+= E | Art. 5º, § 1º, do CP.
+:::
+
+:::cp me
+Crime cometido no interior de embaixada estrangeira situada em Brasília
+a) é crime cometido em alto-mar.
+b) é crime cometido em território estrangeiro.
+c) é cometido em território brasileiro, embora a missão diplomática seja inviolável.
+d) não é crime.
+e) é julgado pela Corte Internacional de Justiça.
+= C | A embaixada não é extensão do território estrangeiro.
+:::
+
+:::cp me
+Está sujeito à lei brasileira, ainda que absolvido ou condenado no estrangeiro, o crime cometido fora do Brasil
+a) a bordo de aeronave privada brasileira em território estrangeiro.
+b) que o Brasil se obrigou a reprimir por tratado.
+c) por brasileiro contra a vida de qualquer pessoa.
+d) contra a vida ou a liberdade do Presidente da República.
+e) por estrangeiro contra brasileiro.
+= D | Art. 7º, I, a, e § 1º: extraterritorialidade incondicionada.
+:::
+
+:::cp me
+Para a aplicação da lei brasileira ao crime cometido por estrangeiro contra brasileiro fora do Brasil, exige-se, além das condições gerais,
+a) condenação prévia no estrangeiro.
+b) apenas a entrada do agente no território nacional.
+c) que não tenha sido pedida ou tenha sido negada a extradição e que haja requisição do Ministro da Justiça.
+d) autorização do STF.
+e) representação do Itamaraty.
+= C | Art. 7º, § 3º, do CP.
+:::
+
+:::cp me
+A pena cumprida no estrangeiro, quando idêntica à imposta no Brasil pelo mesmo crime,
+a) é computada na pena imposta no Brasil.
+b) impede a condenação no Brasil.
+c) dobra a pena imposta no Brasil.
+d) apenas atenua a pena.
+e) é desconsiderada.
+= A | Art. 8º do CP. Quando diversas, atenua.
+:::
+
+:::cp me
+Sobre as imunidades, é correto afirmar que
+a) a imunidade diplomática não alcança os familiares.
+b) o vereador tem imunidade formal e só pode ser preso em flagrante de crime inafiançável.
+c) o agente diplomático pode renunciar pessoalmente à sua imunidade.
+d) a imunidade do cônsul é funcional, limitada aos atos praticados no exercício de suas funções.
+e) os deputados estaduais não têm imunidades.
+= D | Convenção de Viena sobre Relações Consulares (1963).
+:::

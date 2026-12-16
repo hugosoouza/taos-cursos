@@ -629,6 +629,13 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Lei penal no tempo e no espaço; extraterritorialidade e imunidades",
+   "f": "pmo-pen-1-e3.pdf",
+   "a": [
+    3
+   ]
   }
  ]
 };
