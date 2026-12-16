@@ -449,6 +449,20 @@ window.TATICO_PDF = {
    "a": [
     2
    ]
+  },
+  {
+   "n": "Aula em PDF · Ação popular (Lei nº 4.717/1965), ação civil pública e acesso à informação",
+   "f": "pmo-const-5-e3.pdf",
+   "a": [
+    3
+   ]
+  },
+  {
+   "n": "Aula em PDF · Exercícios: Ações constitucionais",
+   "f": "pmo-const-5-ex.pdf",
+   "a": [
+    4
+   ]
   }
  ]
 };
