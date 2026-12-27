@@ -1,0 +1,217 @@
+---
+id: pmd-mat-2-a16
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 16
+total: 17
+rotulo: Aula
+titulo: Probabilidade condicional
+tempo: 60
+objetivos: Reduzir o espaço amostral ; Ler tabelas de dupla entrada ; Aplicar a fórmula da condicional ; Resolver problemas de causa
+cobre: 2684-2:16
+---
+# Introdução
+
+Alguém tira uma carta e **espia**: *"É figura."* A chance de ser rei acabou de mudar. Antes, 4 em 52. Agora, 4 em **12**. A carta é a mesma. O que mudou foi a **informação**, e informação, em probabilidade, é o que mais vale.
+
+A **probabilidade condicional** calcula a chance de um evento **sabendo-se** que outro ocorreu. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Palavras de alerta: ***sabendo-se que*, *dado que*, *se for*, *entre os que*.**
+- **Descarte** quem não atende à informação. O que sobra é o **novo total**.
+- **P(A | B) = P(A e B) ÷ P(B).**
+- P(A | B) **não** é igual a P(B | A).
+:::
+
+# O novo total
+
+:::exemplo O dado e a dica
+Lança-se um dado. **Sabendo-se que saiu par**, qual é a chance de ser 6?
+
+O total deixa de ser 6 e passa a ser {2, 4, 6}. **P = 1/3.**
+:::
+
+:::exemplo Dois dados
+**Sabendo-se que a soma foi 8**, qual é a chance de ter saído um 6? Pares de soma 8: (2, 6), (3, 5), (4, 4), (5, 3), (6, 2). São **5**, e em **2** há um 6. **P = 2/5.**
+:::
+
+:::cp me
+Retira-se uma carta de um baralho de 52 e informa-se que ela é de copas. A probabilidade de ser uma figura é
+a) 3/52.
+b) 1/13.
+c) 3/26.
+d) 3/13.
+e) 1/4.
+= D | O novo total são as 13 cartas de copas, das quais 3 são figuras.
+:::
+
+:::cp ce
+Lançado um dado, e sabendo-se que saiu número maior que 2, a probabilidade de ter saído número par é de 1/2.
+= C | Certo. Restam 3, 4, 5 e 6. Desses quatro, são pares o 4 e o 6.
+:::
+
+# Tabelas
+
+A tabela facilita a condicional, porque basta **escolher a linha ou a coluna certa**.
+
+| | Nível superior | Nível médio | Total |
+|---|---|---|---|
+| **Homens** | 12 | 18 | **30** |
+| **Mulheres** | 13 | 7 | **20** |
+| **Total** | **25** | **25** | **50** |
+
+- **Sorteada uma pessoa**, ser mulher: 20/50 = **40%**.
+- **Sorteada uma pessoa com nível superior**, ser mulher: 13/25 = **52%**.
+- **Sorteada uma mulher**, ter nível superior: 13/20 = **65%**.
+- **Ser mulher e ter nível superior:** 13/50 = **26%**.
+
+
+:::pegadinha Três perguntas, o mesmo 13
+O numerador é igual nas três últimas. O que muda é **quem vai embaixo**. *Entre as mulheres* tem total 20. *Entre os de nível superior*, 25. *Entre todos*, 50.
+:::
+
+:::cp ce
+Pela tabela, sorteado um homem, a probabilidade de ele ter nível médio é de 60%.
+= C | Certo. O total passa a ser 30 homens, e 18 têm nível médio: 18/30 = 0,6.
+:::
+
+:::cp me
+Pela tabela, sorteada uma pessoa de nível médio, a probabilidade de ser homem é
+a) 28%.
+b) 36%.
+c) 50%.
+d) 60%.
+e) 72%.
+= E | O total é a coluna de nível médio, 25 pessoas, das quais 18 são homens: 18/25 = 0,72.
+:::
+
+# A fórmula
+
+:::doc Condicional
+**P(A | B) = P(A ∩ B) ÷ P(B)**, com P(B) diferente de zero.
+:::
+
+:::exemplo Só com porcentagens
+**40%** dos moradores têm carro, e **10%** têm carro e moto. **Entre os que têm carro**, a chance de ter moto é 10 ÷ 40 = **25%**.
+:::
+
+A mesma fórmula, escrita de outro jeito, dá a regra geral do *e*: **P(A ∩ B) = P(B) × P(A | B)**. É o que se fez nas retiradas sem reposição: a segunda fração era condicional.
+
+Se **P(A | B) = P(A)**, saber de B não mudou nada: A e B são **independentes**.
+
+:::cp ce
+Se P(A) = 0,5, P(B) = 0,4 e P(A e B) = 0,1, então P(A | B) = 0,25.
+= C | Certo. 0,1 ÷ 0,4 = 0,25. Como é diferente de P(A), os eventos não são independentes.
+:::
+
+# De trás para a frente
+
+Quando se conhece o **resultado** e se pergunta pela **causa**, faça uma tabela com um número redondo de casos.
+
+:::exemplo Duas máquinas
+A máquina **A** faz **60%** das peças, com **2%** de defeito. A **B** faz **40%**, com **5%** de defeito. Sorteada uma peça **defeituosa**, qual é a chance de ter vindo de B?
+
+Em **1.000** peças: A faz 600, com 12 defeituosas. B faz 400, com 20 defeituosas. Total de defeituosas: **32**. **P = 20/32 = 62,5%.**
+:::
+
+
+B faz **menos** peças, mas responde pela **maior parte** dos defeitos. A chance de uma peça qualquer ter defeito é 32/1.000 = **3,2%**.
+
+:::exemplo O exame e a doença rara
+Uma doença atinge **1%** das pessoas. O exame acusa **90%** dos doentes e dá alarme falso em **9%** dos sadios. Quem recebe resultado **positivo** está doente com que chance?
+
+Em **1.000**: 10 doentes, 9 com positivo. 990 sadios, cerca de 89 com positivo. Dos 98 positivos, só 9 estão doentes: pouco mais de **9%**.
+:::
+
+O resultado surpreende porque os sadios são muitos. P(positivo | doente) é 90%, e P(doente | positivo), cerca de 9%.
+
+
+:::cp me
+Uma urna A tem 3 bolas azuis e 1 verde; a urna B, 1 azul e 3 verdes. Escolhe-se uma urna ao acaso e, dela, uma bola, que sai azul. A probabilidade de ter vindo de A é
+a) 3/4.
+b) 2/3.
+c) 1/2.
+d) 3/8.
+e) 1/4.
+= A | Azul por A: 1/2 × 3/4 = 3/8. Azul por B: 1/2 × 1/4 = 1/8. Das azuis, 3 em cada 4 vêm de A.
+:::
+
+# Resumo em pontos-chave
+
+- Sabendo-se que: descarte o que não atende.
+- O novo total é o grupo da informação.
+- Na tabela, escolha a linha ou a coluna.
+- Fórmula: interseção sobre a condição.
+- Inverter a condição muda o resultado.
+- Causa a partir do resultado: monte 1.000 casos.
+- Informação que não altera a chance: independência.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Lançam-se dois dados e sabe-se que a soma é 7. A probabilidade de um deles ter mostrado o 3 é
+a) 2/5.
+b) 1/3.
+c) 11/36.
+d) 1/6.
+e) 1/18.
+= B | São seis pares de soma 7, e o 3 aparece em (3, 4) e (4, 3): 2/6.
+:::
+
+:::cp ce
+Um casal tem dois filhos, com chances iguais de menino e de menina. Sabendo-se que ao menos um é menino, a probabilidade de os dois serem meninos é de 1/3.
+= C | Certo. Dos quatro casos, sai o de duas meninas. Restam três, e em um os dois são meninos.
+:::
+
+:::cp me
+Em uma cidade, 30% das pessoas leem o jornal A, e 12% leem os jornais A e B. Entre os leitores de A, a porcentagem que lê B é
+a) 3,6%.
+b) 12%.
+c) 18%.
+d) 40%.
+e) 42%.
+= D | 12 ÷ 30 = 0,4. O novo total são os leitores de A.
+:::
+
+:::cp ce
+P(A | B) e P(B | A) são sempre iguais.
+= E | Errado. O numerador é o mesmo, mas uma divide por P(B), e a outra, por P(A).
+:::
+
+:::cp me
+De 80 candidatos, 50 estudaram pela apostila, dos quais 30 foram aprovados. Dos outros 30, 6 foram aprovados. Sorteado um aprovado, a probabilidade de ter estudado pela apostila é
+a) 3/8.
+b) 9/20.
+c) 3/5.
+d) 5/8.
+e) 5/6.
+= E | Os aprovados são 36, e 30 estudaram pela apostila: 30/36 = 5/6. O valor 3/5 é o de aprovados entre os que estudaram por ela.
+:::
+
+:::cp ce
+Com os dados da questão anterior, a probabilidade de aprovação entre os que não usaram a apostila é de 20%.
+= C | Certo. São 6 aprovados em 30 candidatos: 6/30 = 0,2.
+:::
+
+:::cp me
+Duas linhas de produção fazem, cada uma, metade das peças. A primeira tem 1% de defeito, e a segunda, 3%. A probabilidade de uma peça defeituosa ter vindo da segunda é
+a) 75%.
+b) 60%.
+c) 50%.
+d) 25%.
+e) 3%.
+= A | Em 200 peças, 100 de cada linha, há 1 defeituosa da primeira e 3 da segunda: 3/4.
+:::
+
+:::cp ce
+Se A e B são independentes, com P(B) diferente de zero, então P(A | B) = P(A).
+= C | Certo. Saber que B ocorreu não altera a chance de A. É a própria ideia de independência.
+:::

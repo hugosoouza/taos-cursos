@@ -1,0 +1,202 @@
+---
+id: pmd-mat-2-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 5
+total: 17
+rotulo: Aula
+titulo: Análise combinatória: permutações com condições
+tempo: 60
+objetivos: Contar grupos que ficam juntos ; Contar elementos separados ; Lidar com ordem fixa entre alguns ; Alternar dois tipos
+cobre: 2684-2:5
+---
+# Introdução
+
+Na foto de família, a tia e a sogra **não podem ficar juntas**. Os gêmeos **só saem se ficarem juntos**. E o avô exige a cadeira do meio. O fotógrafo não sabe, mas está resolvendo uma permutação com restrições.
+
+Todos continuam na foto, e por isso ainda é **permutação**. O que muda é a condição. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Juntos:** trate como um **bloco** e multiplique pela ordem **dentro** do bloco.
+- **Dois separados:** total **menos** juntos.
+- **Três ou mais separados:** use os **espaços** entre os outros.
+- **Ordem fixa** entre *k* pessoas: divida por **k!**.
+:::
+
+# Juntos: o bloco
+
+:::exemplo Os gêmeos na foto
+**6 pessoas** em fila, com Gil e Ivo **juntos**.
+
+**1.** Gil e Ivo viram um bloco. Agora são 5 peças: 5! = 120. **2.** Dentro do bloco, eles trocam de lugar: 2! = 2. **Total: 240.**
+:::
+
+Se o enunciado disser *"juntos **e nessa ordem**"*, não há troca interna: **120**.
+
+:::exemplo Vogais juntas
+Anagramas de **PATRULHE**, forma do verbo *patrulhar*, com 8 letras diferentes e 3 vogais: A, U, E.
+
+O bloco das vogais e mais 5 consoantes são 6 peças: 6! = 720. Dentro: 3! = 6. Total: **4.320**.
+:::
+
+
+:::cp me
+Sete livros diferentes, 3 de Direito e 4 de História, serão postos em uma prateleira, com os de Direito juntos. O número de maneiras é
+a) 120.
+b) 144.
+c) 288.
+d) 720.
+e) 5.040.
+= D | O bloco e mais 4 livros são 5 peças: 5! = 120. Dentro do bloco, 3! = 6. O produto é 720.
+:::
+
+:::cp me
+Com os mesmos 7 livros, exigindo que cada matéria fique junta, o número de maneiras é
+a) 24.
+b) 144.
+c) 288.
+d) 720.
+e) 1.440.
+= C | São dois blocos: 2! = 2. Dentro deles, 3! = 6 e 4! = 24. O produto é 288.
+:::
+
+# Separados
+
+**Dois separados:** o jeito curto é tirar do total os casos em que estão juntos.
+
+:::exemplo A tia e a sogra
+6 pessoas em fila: 720. Com as duas juntas: 240. **Separadas:** 720 − 240 = **480**.
+:::
+
+**Três ou mais, todos separados entre si:** o contrário de *"todos juntos"* não é *"nenhum ao lado do outro"*. Use os **espaços**.
+
+:::exemplo Três que não se sentam lado a lado
+4 mulheres e 3 homens em fila, sem dois homens vizinhos.
+
+**1.** Organize as mulheres: 4! = 24. **2.** Elas deixam **5 espaços**: _ M _ M _ M _ M _. **3.** Os homens ocupam 3 desses 5 espaços, em ordem: 5 × 4 × 3 = 60. **Total: 24 × 60 = 1.440.**
+:::
+
+:::pegadinha Todos juntos e nenhum junto
+Com três pessoas, o total menos *"as três juntas"* ainda deixa casos com **duas** juntas. Subtrair só serve quando são duas.
+:::
+
+:::cp ce
+Cinco pessoas formam fila de 72 maneiras em que Ana e Beto não ficam lado a lado.
+= C | Certo. O total é 120. Juntos: 4! × 2 = 48. Separados: 120 − 48 = 72.
+:::
+
+# Alternados
+
+:::exemplo Um homem, uma mulher
+**4 homens e 4 mulheres**, alternados: começa por homem ou por mulher, **2** maneiras. Homens: 4!. Mulheres: 4!. Total: 2 × 24 × 24 = **1.152**.
+
+**4 homens e 3 mulheres**, alternados: só dá certo com homem nas pontas. 4! × 3! = **144**.
+:::
+
+
+:::cp ce
+Três meninas e três meninos podem formar fila alternada de 36 maneiras.
+= E | Errado. São 3! × 3! = 36 para cada começo, e há dois começos: 72.
+:::
+
+# Ordem fixa entre alguns
+
+:::exemplo Lia antes de Rui
+Em quantas filas de 5 pessoas **Lia está antes de Rui**, não necessariamente ao lado? Em metade delas: 120 ÷ 2 = **60**. Para cada fila com Lia antes há uma, trocando os dois, com Rui antes.
+:::
+
+Com **três** pessoas em ordem determinada, divide-se por 3! = 6. Se a exigência é a fila **por altura**, a de alturas todas diferentes só tem **1** maneira crescente.
+
+:::cp me
+O número de anagramas da palavra CORTE em que as vogais aparecem em ordem alfabética é
+a) 120.
+b) 60.
+c) 48.
+d) 24.
+e) 12.
+= B | São 5! = 120 anagramas. Em metade deles o E vem antes do O: 60.
+:::
+
+# Resumo em pontos-chave
+
+- Juntos: bloco, vezes a ordem interna.
+- Juntos nessa ordem: bloco sem troca interna.
+- Dois separados: total menos juntos.
+- Vários separados: organize os outros e ocupe os espaços.
+- Alternados em número igual: dois começos possíveis.
+- Ordem fixa entre k elementos: divida por k!.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O número de anagramas da palavra LIVROS em que as vogais ficam juntas é
+a) 48.
+b) 120.
+c) 240.
+d) 480.
+e) 720.
+= C | O bloco IO e mais 4 consoantes são 5 peças: 120. Dentro do bloco, 2 ordens: 240.
+:::
+
+:::cp ce
+No mesmo caso, os anagramas em que as vogais não ficam juntas são 480.
+= C | Certo. São duas vogais. Do total, 720, tiram-se os 240 em que elas estão juntas.
+:::
+
+:::cp me
+Oito atletas, entre eles Ana, Bia e Caio, vão se apresentar em ordem. Ana deve vir antes de Bia, e Bia, antes de Caio, não necessariamente em sequência imediata. O número de ordens é
+a) 720.
+b) 5.040.
+c) 13.440.
+d) 40.320.
+e) 6.720.
+= E | Das 3! = 6 ordens entre os três, só uma serve: 40.320 ÷ 6 = 6.720.
+:::
+
+:::cp ce
+Cinco viaturas, duas delas azuis e diferentes entre si, podem ser estacionadas em fila, com as azuis lado a lado, de 48 maneiras.
+= C | Certo. O bloco e mais três viaturas são quatro peças: 24. Dentro do bloco, duas ordens: 48.
+:::
+
+:::cp me
+Três homens e quatro mulheres formam fila sem que dois homens fiquem lado a lado e sem que duas mulheres fiquem lado a lado. O número de filas é
+a) 144.
+b) 24.
+c) 72.
+d) 288.
+e) 1.440.
+= A | A fila é alternada, com mulher nas duas pontas: 4! × 3! = 24 × 6 = 144.
+:::
+
+:::cp me
+Seis pessoas, entre elas um casal, sentam em seis cadeiras em fila. O casal senta junto, com a esposa à esquerda do marido. O número de maneiras é
+a) 48.
+b) 120.
+c) 240.
+d) 480.
+e) 720.
+= B | O bloco tem ordem determinada e não troca: 5 peças, 5! = 120.
+:::
+
+:::cp ce
+Para contar as filas em que três pessoas não ficam as três juntas, basta tirar do total as filas em que elas formam um bloco.
+= C | Certo. "Não ficam as três juntas" é a negação de "ficam as três juntas". A conta seria outra se se pedisse que nenhuma ficasse ao lado de outra.
+:::
+
+:::cp me
+Dos anagramas de cinco letras da palavra PODER, os que não começam por P são
+a) 24.
+b) 72.
+c) 96.
+d) 100.
+e) 120.
+= C | Os que começam por P são 24. O restante é 120 − 24 = 96.
+:::

@@ -1,0 +1,211 @@
+---
+id: pmd-mat-2-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 9
+total: 17
+rotulo: Aula
+titulo: Análise combinatória: aplicações e revisão
+tempo: 60
+objetivos: Aplicar combinações à geometria ; Contar jogos de campeonato ; Resolver combinação com repetição ; Escolher a técnica pelo enunciado
+cobre: 2684-2:9
+---
+# Introdução
+
+Última aula de contagem. A boa notícia é que não há fórmula nova que não caiba em um guardanapo. A dificuldade, a esta altura, é **reconhecer o tipo**: o enunciado não avisa se é arranjo, combinação ou permutação, e o candidato fica como quem recebe uma caixa de ferramentas e nenhuma etiqueta.
+
+Aqui estão as aplicações que faltavam e um **roteiro** para decidir. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Segmentos, jogos, apertos de mão:** C(n, 2).
+- **Diagonais:** n × (n − 3) ÷ 2.
+- **Triângulos com vértices em pontos dados:** C(n, 3), menos os alinhados.
+- **Distribuir iguais entre diferentes:** bolinhas e barras.
+:::
+
+# O roteiro de decisão
+
+| Pergunta | Se sim | Se não |
+|---|---|---|
+| **1.** Usa **todos** os elementos? | permutação | vá à 2 |
+| **2.** Trocar a ordem **muda** o resultado? | arranjo, ou contagem direta | vá à 3 |
+| **3.** Pode **repetir** elemento? | combinação com repetição | combinação simples |
+
+E, na permutação: há **iguais**? Divida pelas repetições. É **em roda**? (n − 1)!.
+
+:::cp ce
+O número de maneiras de colocar 5 fotos diferentes em 5 molduras diferentes, uma em cada, é um problema de permutação.
+= C | Certo. Usam-se todas as fotos e todas as molduras, e a posição importa: 5! = 120.
+:::
+
+# Geometria
+
+:::exemplo Pontos em uma circunferência
+**8 pontos** em uma circunferência. Três deles **nunca** estão alinhados.
+
+- **Segmentos:** C(8, 2) = **28**.
+- **Triângulos:** C(8, 3) = **56**.
+- **Quadriláteros convexos:** C(8, 4) = **70**.
+:::
+
+**Diagonais de um polígono de n lados:** todos os segmentos entre vértices, menos os lados: C(n, 2) − n = **n × (n − 3) ÷ 2**. O octógono tem 8 × 5 ÷ 2 = **20**.
+
+
+:::exemplo Pontos alinhados
+**4 pontos** em uma reta e **5** em outra, paralela. Quantos triângulos têm vértices nesses pontos?
+
+**Total:** C(9, 3) = 84. **Alinhados:** C(4, 3) + C(5, 3) = 4 + 10 = 14. **Resposta: 70.**
+:::
+
+
+:::cp me
+Em um polígono convexo de 10 lados, o número de diagonais é
+a) 20.
+b) 35.
+c) 45.
+d) 70.
+e) 90.
+= B | 10 × 7 ÷ 2 = 35. O valor 45 inclui os 10 lados.
+:::
+
+# Campeonatos
+
+| Formato | Conta | Com 10 times |
+|---|---|---|
+| **turno único**, todos contra todos | C(n, 2) | **45** |
+| **turno e returno** | n × (n − 1) | **90** |
+| **mata-mata** em jogo único | n − 1 | **9** |
+
+No mata-mata, cada jogo **elimina um**. Para sobrar o campeão entre 16, são **15** jogos. Não é preciso desenhar a chave.
+
+:::cp ce
+Um torneio de mata-mata com 32 participantes, em jogos únicos e sem disputa de terceiro lugar, tem 31 jogos.
+= C | Certo. Cada jogo elimina um participante, e 31 têm de sair.
+:::
+
+# Combinação com repetição
+
+*"De quantas maneiras se compram **6 sorvetes**, com **4 sabores** disponíveis?"* Os sorvetes do mesmo sabor são iguais, e a ordem não importa. É o problema das **bolinhas e barras**.
+
+6 bolinhas são os sorvetes, e **3 barras** separam os 4 sabores: ●●|●||●●● quer dizer 2 do primeiro, 1 do segundo, nenhum do terceiro e 3 do quarto. Contam-se os anagramas de 6 bolinhas e 3 barras: 9! ÷ (6! × 3!) = **84**.
+
+:::doc Fórmula
+Distribuir **p** objetos iguais em **n** tipos: **C(n + p − 1, p)**.
+:::
+
+Serve também para **x + y + z + w = 6**, com inteiros não negativos: as mesmas **84** soluções.
+
+:::exemplo Ao menos um de cada
+Se for preciso levar **ao menos um** de cada sabor, reserve 4 e distribua os 2 que sobram: C(4 + 2 − 1, 2) = C(5, 2) = **10**.
+:::
+
+
+:::cp me
+Uma padaria tem 3 tipos de pão. O número de maneiras de comprar 5 pães, sem importar a ordem, é
+a) 10.
+b) 15.
+c) 21.
+d) 125.
+e) 243.
+= C | São 5 bolinhas e 2 barras: C(7, 2) = 21.
+:::
+
+:::cp ce
+A equação x + y = 7 tem 8 soluções em números inteiros não negativos.
+= C | Certo. O x vai de 0 a 7, e o y fica determinado. Pela fórmula, C(8, 7) = 8.
+:::
+
+# Um mesmo grupo, cinco perguntas
+
+:::exemplo Seis policiais
+- **Fila com todos:** 6! = **720**.
+- **Roda com todos:** 5! = **120**.
+- **Comandante e motorista:** 6 × 5 = **30**.
+- **Dupla:** C(6, 2) = **15**.
+- **Três prêmios diferentes, podendo repetir o premiado:** 6³ = **216**.
+:::
+
+# Resumo em pontos-chave
+
+- Todos: permutação. Alguns com ordem: arranjo. Alguns sem ordem: combinação.
+- Segmentos e jogos em turno único: C(n, 2).
+- Diagonais: n vezes (n menos 3), dividido por 2.
+- Triângulos: C(n, 3) menos os trios alinhados.
+- Mata-mata: participantes menos 1.
+- Iguais em tipos diferentes: bolinhas e barras.
+- Ao menos um de cada: reserve antes e distribua o resto.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Sobre uma circunferência marcam-se 7 pontos. O número de triângulos com vértices nesses pontos é
+a) 14.
+b) 21.
+c) 35.
+d) 42.
+e) 210.
+= C | Não há três pontos alinhados: C(7, 3) = 35.
+:::
+
+:::cp ce
+Um polígono convexo com 14 diagonais tem 7 lados.
+= C | Certo. 7 × 4 ÷ 2 = 14, pela fórmula n × (n − 3) ÷ 2.
+:::
+
+:::cp me
+Um torneio em turno único teve 78 jogos, com todos contra todos. O número de times é
+a) 39.
+b) 26.
+c) 14.
+d) 13.
+e) 12.
+= D | n × (n − 1) = 156 = 13 × 12. São 13 times.
+:::
+
+:::cp me
+Dez balas iguais serão distribuídas entre 3 crianças, cada uma com ao menos uma bala. O número de distribuições é
+a) 30.
+b) 36.
+c) 45.
+d) 66.
+e) 120.
+= B | Reservadas 3 balas, sobram 7 para 3 crianças: C(9, 2) = 36. Sem a exigência, seriam C(12, 2) = 66.
+:::
+
+:::cp ce
+Escolher 2 sabores diferentes para uma pizza, entre 12, sem importar o lado, pode ser feito de 66 maneiras.
+= C | Certo. A ordem não importa, e os sabores são diferentes: 12 × 11 ÷ 2 = 66.
+:::
+
+:::cp me
+Uma chave de mata-mata tem 64 inscritos. O campeão terá disputado
+a) 6 jogos.
+b) 7 jogos.
+c) 8 jogos.
+d) 32 jogos.
+e) 63 jogos.
+= A | A cada rodada o número cai pela metade: 64, 32, 16, 8, 4, 2, 1. São 6 rodadas. O torneio todo é que tem 63 jogos.
+:::
+
+:::cp ce
+Três livros iguais e dois cadernos iguais podem ser postos em fila de 120 maneiras visualmente diferentes.
+= E | Errado. Há elementos iguais: 120 ÷ (3! × 2!) = 10.
+:::
+
+:::cp me
+De um grupo de 10 pessoas, 4 serão escolhidas para 4 funções diferentes. O número de escolhas é
+a) 24.
+b) 40.
+c) 210.
+d) 5.040.
+e) 10.000.
+= D | Funções diferentes, sem repetir pessoa: 10 × 9 × 8 × 7 = 5.040.
+:::

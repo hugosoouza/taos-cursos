@@ -1,0 +1,205 @@
+---
+id: pmd-mat-2-a17
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 17
+total: 17
+rotulo: Aula
+titulo: Probabilidade: tentativas repetidas e revisão
+tempo: 60
+objetivos: Aplicar a distribuição binomial ; Escolher a regra pelo enunciado ; Resolver probabilidade geométrica ; Revisar todo o assunto
+cobre: 2684-2:17
+---
+# Introdução
+
+Qual é a chance de quem chuta uma prova de 10 itens de certo ou errado acertar **exatamente metade**? Quase todos dizem *"50%, ora"*. São menos de **25%**. A distância entre as duas respostas é o assunto desta aula.
+
+Aqui entram as **tentativas repetidas** e, depois, uma revisão com o mapa de todas as regras. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Exatamente k em n:** número de **ordens** × chance de **uma** ordem.
+- **Número de ordens:** C(n, k).
+- Os expoentes somam **n**, e as chances de acerto e erro somam **1**.
+- **Ao menos um** continua sendo 1 − nenhum.
+:::
+
+# Tentativas repetidas
+
+:::doc Distribuição binomial
+Em **n** tentativas independentes, com chance **p** de sucesso em cada uma:
+
+**P(exatamente k sucessos) = C(n, k) × pᵏ × (1 − p)ⁿ⁻ᵏ**
+:::
+
+:::exemplo Dois 6 em quatro dados
+**Uma ordem:** 6, 6, não, não: 1/6 × 1/6 × 5/6 × 5/6 = 25/1.296. **Ordens:** C(4, 2) = 6. **P** = 150/1.296 = **25/216**, cerca de 11,6%.
+:::
+
+
+:::exemplo Os dez itens no chute
+**Exatamente 5** acertos: C(10, 5) × (1/2)¹⁰ = 252/1.024 = **24,6%**.
+:::
+
+
+:::cp me
+Um atirador acerta 80% dos tiros. Em 3 tiros independentes, a probabilidade de acertar exatamente 2 é
+a) 12,8%.
+b) 38,4%.
+c) 51,2%.
+d) 64%.
+e) 66,7%.
+= B | Uma ordem: 0,8 × 0,8 × 0,2 = 0,128. São três ordens: 0,384.
+:::
+
+:::cp ce
+Em 5 lançamentos de uma moeda honesta, a probabilidade de sair exatamente uma cara é de 5/32.
+= C | Certo. São cinco ordens, cada uma com chance (1/2)⁵ = 1/32.
+:::
+
+## Ao menos k
+
+:::exemplo Ao menos 2 acertos em 3
+**Exatamente 2:** 0,384. **Exatamente 3:** 0,8³ = 0,512. **Soma:** **0,896**, ou 89,6%.
+:::
+
+
+Com muitas tentativas, veja qual lado tem **menos casos**. *Ao menos 2 em 10* é 1 − P(0) − P(1): duas contas, em vez de nove.
+
+:::cp ce
+Uma família com 4 filhos, com chances iguais de menino e menina, tem dois de cada sexo com probabilidade de 3/8.
+= C | Certo. C(4, 2) = 6 ordens em 16 possíveis: 6/16 = 3/8.
+:::
+
+# Probabilidade geométrica
+
+Quando o total não se conta, **mede-se**: tempo, comprimento, área.
+
+:::exemplo O semáforo
+Um semáforo fica 30 segundos verde, 5 amarelo e 25 vermelho. Quem chega ao acaso encontra **verde** com chance 30/60 = **1/2**, e **vermelho**, 25/60 = **5/12**.
+:::
+
+:::exemplo O alvo
+Alvo circular de raio 10 cm com centro de raio 2 cm. Um tiro ao acaso no alvo atinge o centro com chance π · 2² ÷ (π · 10²) = 4/100 = **4%**.
+:::
+
+O raio do centro é **um quinto** do raio do alvo, mas a chance não é 20%. A área varia com o **quadrado**.
+
+:::cp me
+Um ônibus passa a cada 20 minutos, pontualmente. Quem chega ao ponto em um momento qualquer espera mais de 15 minutos com probabilidade de
+a) 5%.
+b) 15%.
+c) 25%.
+d) 50%.
+e) 75%.
+= C | Esperar mais de 15 é chegar nos 5 primeiros minutos após a saída de um ônibus: 5 ÷ 20.
+:::
+
+# O mapa das regras
+
+| O enunciado diz | Faça |
+|---|---|
+| *sortear um* | favoráveis ÷ possíveis |
+| *A ou B* | soma, menos a interseção |
+| *A e B*, com reposição | multiplique as mesmas frações |
+| *A e B*, sem reposição | multiplique frações que diminuem |
+| *pelo menos um* | 1 − nenhum |
+| *exatamente k em n* | ordens × chance de uma ordem |
+| *sabendo-se que* | troque o total |
+| *vários de uma vez* | combinação ÷ combinação |
+
+# Quanto se espera ganhar
+
+O **valor esperado** é a média, a longo prazo: cada resultado vezes a sua chance, somados.
+
+:::exemplo A barraca da quermesse
+Paga-se R$ 5 para lançar um dado. Quem tira 6 ganha R$ 18. Valor esperado do prêmio: 18 × 1/6 = **R$ 3**. A cada jogada, perdem-se em média **R$ 2**. A barraca agradece a preferência.
+:::
+
+:::cp ce
+Em 600 lançamentos de um dado comum, espera-se que o 4 apareça cerca de 100 vezes.
+= C | Certo. 600 × 1/6 = 100. É uma média, e não uma garantia.
+:::
+
+# Resumo em pontos-chave
+
+- Exatamente k em n: C(n, k) vezes a chance de uma ordem.
+- Ao menos k: some os casos ou tire os contrários.
+- Tempo, comprimento e área também dão probabilidade.
+- Em áreas, a razão entre os raios vai ao quadrado.
+- Valor esperado: soma de cada valor vezes a chance.
+- Leia a palavra-chave e escolha a regra.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Uma prova tem 4 questões com 5 alternativas. Quem chuta todas acerta exatamente uma com probabilidade de
+a) 64/625.
+b) 1/5.
+c) 256/625.
+d) 369/625.
+e) 4/5.
+= C | Uma ordem: 1/5 × (4/5)³ = 64/625. São quatro ordens: 256/625, cerca de 41%.
+:::
+
+:::cp ce
+Em 3 lançamentos de um dado, a probabilidade de sair número par exatamente duas vezes é de 3/8.
+= C | Certo. Par tem chance 1/2. São três ordens, cada uma com 1/8.
+:::
+
+:::cp me
+De um baralho de 52 cartas retira-se uma, com reposição, três vezes. A probabilidade de sair copas exatamente uma vez é
+a) 1/4.
+b) 3/4.
+c) 9/64.
+d) 37/64.
+e) 27/64.
+= E | Uma ordem: 1/4 × 3/4 × 3/4 = 9/64. São três ordens: 27/64.
+:::
+
+:::cp ce
+Se 10% das peças têm defeito, a probabilidade de não haver nenhuma defeituosa em 2 peças sorteadas de um lote muito grande é de 81%.
+= C | Certo. Em lote muito grande, trata-se como independente: 0,9 × 0,9 = 0,81.
+:::
+
+:::cp me
+Um ponto é escolhido ao acaso em um quadrado de lado 4 cm. A probabilidade de estar em um quadrado menor, de lado 2 cm, desenhado dentro dele, é
+a) 1/4.
+b) 1/2.
+c) 1/3.
+d) 1/8.
+e) 1/16.
+= A | As áreas são 4 e 16: 4/16 = 1/4. A razão entre os lados, 1/2, vai ao quadrado.
+:::
+
+:::cp me
+Em um grupo de 6 homens e 4 mulheres, sorteiam-se 2 pessoas para uma tarefa. A probabilidade de ser um homem e uma mulher é
+a) 6/25.
+b) 4/15.
+c) 12/25.
+d) 1/2.
+e) 8/15.
+= E | Favoráveis, 6 × 4 = 24. Possíveis, C(10, 2) = 45. A fração é 24/45 = 8/15.
+:::
+
+:::cp ce
+Se um jogo custa R$ 2 e paga R$ 10 com probabilidade de 1/5, o ganho médio do jogador, a longo prazo, é nulo.
+= C | Certo. O prêmio esperado é 10 × 1/5 = 2, igual ao preço.
+:::
+
+:::cp me
+Um sistema tem 3 sensores independentes, cada um com 90% de chance de funcionar, e opera se ao menos 2 funcionarem. A probabilidade de operar é
+a) 24,3%.
+b) 72,9%.
+c) 81%.
+d) 97,2%.
+e) 99,9%.
+= D | Exatamente dois: 3 × 0,9 × 0,9 × 0,1 = 0,243. Os três: 0,729. A soma é 0,972.
+:::

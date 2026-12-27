@@ -1,0 +1,223 @@
+---
+id: pmd-mat-2-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 6
+total: 17
+rotulo: Aula
+titulo: Análise combinatória: repetição, círculo e caminhos
+tempo: 60
+objetivos: Contar anagramas com letras repetidas ; Aplicar condições a palavras com repetição ; Usar a permutação circular ; Contar caminhos em uma malha
+cobre: 2684-2:6
+---
+# Introdução
+
+Troque de lugar as duas letras **A** da palavra **CASA**. Leia de novo: *CASA*. Nada mudou, e a fórmula da permutação simples contou os dois casos como diferentes. A correção é **dividir** pelas trocas que não aparecem.
+
+Além da repetição, a aula trata da **mesa redonda**, em que girar todos não muda nada, e dos **caminhos** em um quarteirão quadriculado. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Letras repetidas:** n! dividido pelo fatorial de **cada** repetição.
+- **Mesa redonda:** (n − 1)!.
+- **Caminhos na malha:** anagramas de D e C, direita e cima.
+- **Conte as letras** antes de começar, uma a uma.
+:::
+
+# Permutação com repetição
+
+:::doc Fórmula
+**P = n! ÷ (a! × b! × c! ...)**, em que *a*, *b* e *c* são as quantidades de cada elemento repetido.
+:::
+
+| Palavra | Letras | Repetições | Anagramas |
+|---|---|---|---|
+| **CASA** | 4 | A: 2 | 24 ÷ 2 = **12** |
+| **POLICIA** | 7 | I: 2 | 5.040 ÷ 2 = **2.520** |
+| **SOLDADO** | 7 | O: 2, D: 2 | 5.040 ÷ 4 = **1.260** |
+| **BANANA** | 6 | A: 3, N: 2 | 720 ÷ 12 = **60** |
+| **ARARA** | 5 | A: 3, R: 2 | 120 ÷ 12 = **10** |
+
+
+:::cp me
+O número de anagramas da palavra TATICA, sem considerar acento, é
+a) 90.
+b) 120.
+c) 180.
+d) 360.
+e) 720.
+= C | São 6 letras, com T duas vezes e A duas vezes: 720 ÷ (2 × 2) = 180.
+:::
+
+## Com condições
+
+Fixe ou agrupe **primeiro**; depois, recalcule as repetições com o que **sobrou**.
+
+:::exemplo SOLDADO
+- **Começam com S:** sobram O, L, D, A, D, O, 6 letras com dois O e dois D: 720 ÷ 4 = **180**.
+- **Começam com O:** sobram S, L, D, A, D, O, com só **um** O e dois D: 720 ÷ 2 = **360**.
+- **Os dois O juntos:** bloco OO e mais 5 letras, 6 peças com dois D: 720 ÷ 2 = **360**. O bloco não troca por dentro, porque as letras são iguais.
+:::
+
+:::pegadinha A letra fixada sai da conta
+Ao fixar um **O** no começo, o outro O deixa de ser repetido. Dividir ainda por 2! por causa dele é erro.
+:::
+
+:::cp ce
+Os anagramas da palavra CASA que começam por A são 6.
+= C | Certo. Sobram C, S e A, todas diferentes: 3! = 6.
+:::
+
+:::cp me
+O número de anagramas da palavra BANANA que começam por B é
+a) 6.
+b) 10.
+c) 20.
+d) 60.
+e) 120.
+= B | Sobram 3 letras A e 2 letras N: 120 ÷ (6 × 2) = 10.
+:::
+
+# Filas de objetos iguais
+
+A mesma conta serve para objetos **indistinguíveis**.
+
+:::exemplo Bandeirinhas e moedas
+- 3 bandeiras azuis e 2 brancas em um mastro: 5! ÷ (3! × 2!) = **10** sinais.
+- Resultados de 6 lançamentos de moeda com exatamente 4 caras: 6! ÷ (4! × 2!) = **15**.
+:::
+
+
+# Permutação circular
+
+Em volta de uma mesa, **girar todo mundo** uma cadeira não cria situação nova: os vizinhos são os mesmos.
+
+:::fig Cinco pessoas em volta da mesa. Se todas avançarem uma cadeira, a disposição é a mesma.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" style="width:62mm;font-family:Inter,sans-serif"><circle cx="130" cy="110" r="58" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="130.0" cy="32.0" r="15" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><text x="130.0" y="36.0" font-size="11" fill="#0b2a5b" text-anchor="middle" font-weight="600">Ana</text><circle cx="204.18240827102198" cy="85.8966744387541" r="15" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><text x="204.18240827102198" y="89.8966744387541" font-size="11" fill="#0b2a5b" text-anchor="middle" font-weight="600">Bia</text><circle cx="175.84724967881291" cy="173.1033255612459" r="15" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><text x="175.84724967881291" y="177.1033255612459" font-size="11" fill="#0b2a5b" text-anchor="middle" font-weight="600">Ivo</text><circle cx="84.15275032118711" cy="173.1033255612459" r="15" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><text x="84.15275032118711" y="177.1033255612459" font-size="11" fill="#0b2a5b" text-anchor="middle" font-weight="600">Léo</text><circle cx="55.817591728978016" cy="85.8966744387541" r="15" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><text x="55.817591728978016" y="89.8966744387541" font-size="11" fill="#0b2a5b" text-anchor="middle" font-weight="600">Rui</text></svg>
+:::
+
+:::doc Fórmula
+**PC = (n − 1)!**, porque se fixa uma pessoa e se permutam as outras.
+:::
+
+- 5 pessoas: 4! = **24**.
+- 6 pessoas com **duas juntas:** o bloco e mais 4 são 5 peças em roda: 4! = 24, vezes 2 = **48**.
+- 6 pessoas com **duas separadas:** 120 − 48 = **72**.
+
+:::cp ce
+Sete pessoas podem sentar em volta de uma mesa circular de 720 maneiras diferentes, se só importa a posição relativa entre elas.
+= C | Certo. Fixa-se uma e permutam-se as outras seis: 6! = 720.
+:::
+
+:::cp me
+Quatro casais sentam em uma mesa redonda, cada casal junto. O número de disposições é
+a) 24.
+b) 48.
+c) 96.
+d) 384.
+e) 5.040.
+= C | Quatro blocos em roda: 3! = 6. Cada casal troca de lugar: 2⁴ = 16. O produto é 96.
+:::
+
+# Caminhos na malha
+
+De A a B, andando só para a **direita** e para **cima**.
+
+:::fig Um caminho de A a B: 5 passos para a direita e 3 para cima, em alguma ordem.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 142" style="width:55mm;font-family:Inter,sans-serif"><line x1="30" y1="20" x2="30" y2="122" stroke="#5b9bff" stroke-width="1.6" /><line x1="64" y1="20" x2="64" y2="122" stroke="#5b9bff" stroke-width="1.6" /><line x1="98" y1="20" x2="98" y2="122" stroke="#5b9bff" stroke-width="1.6" /><line x1="132" y1="20" x2="132" y2="122" stroke="#5b9bff" stroke-width="1.6" /><line x1="166" y1="20" x2="166" y2="122" stroke="#5b9bff" stroke-width="1.6" /><line x1="200" y1="20" x2="200" y2="122" stroke="#5b9bff" stroke-width="1.6" /><line x1="30" y1="20" x2="200" y2="20" stroke="#5b9bff" stroke-width="1.6" /><line x1="30" y1="54" x2="200" y2="54" stroke="#5b9bff" stroke-width="1.6" /><line x1="30" y1="88" x2="200" y2="88" stroke="#5b9bff" stroke-width="1.6" /><line x1="30" y1="122" x2="200" y2="122" stroke="#5b9bff" stroke-width="1.6" /><line x1="30" y1="122" x2="98" y2="122" stroke="#b4412f" stroke-width="3.4" /><line x1="98" y1="122" x2="98" y2="88" stroke="#b4412f" stroke-width="3.4" /><line x1="98" y1="88" x2="132" y2="88" stroke="#b4412f" stroke-width="3.4" /><line x1="132" y1="88" x2="132" y2="20" stroke="#b4412f" stroke-width="3.4" /><line x1="132" y1="20" x2="200" y2="20" stroke="#b4412f" stroke-width="3.4" /><text x="18" y="128" font-size="14" fill="#0b2a5b" text-anchor="middle" font-weight="600">A</text><text x="213" y="26" font-size="14" fill="#0b2a5b" text-anchor="middle" font-weight="600">B</text></svg>
+:::
+
+Todo caminho tem **5 D** e **3 C**. O caminho desenhado é D D C D C C D D. Contar caminhos é contar **anagramas**: 8! ÷ (5! × 3!) = **56**.
+
+:::exemplo Passando por um ponto
+Se for preciso passar pelo ponto P, que está a 2 D e 1 C de A: de A a P, 3! ÷ (2! × 1!) = 3. De P a B faltam 3 D e 2 C: 5! ÷ (3! × 2!) = 10. Total: 3 × 10 = **30**.
+:::
+
+
+:::cp ce
+Em uma malha com 3 quarteirões na horizontal e 2 na vertical, há 10 caminhos mínimos entre os cantos opostos.
+= C | Certo. São 5 passos, com 3 iguais de um tipo e 2 do outro: 120 ÷ (6 × 2) = 10.
+:::
+
+# Resumo em pontos-chave
+
+- Repetição: divida pelo fatorial de cada letra repetida.
+- Letra fixada sai da contagem das repetições.
+- Bloco de letras iguais não troca por dentro.
+- Mesa redonda: (n menos 1)!.
+- Juntos na roda: bloco conta como uma pessoa.
+- Caminhos na malha: anagramas dos passos.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O número de anagramas da palavra ESSES é
+a) 10.
+b) 20.
+c) 30.
+d) 60.
+e) 120.
+= A | São 5 letras, com três S e dois E: 120 ÷ (6 × 2) = 10.
+:::
+
+:::cp ce
+A palavra CARRO tem 60 anagramas.
+= C | Certo. São cinco letras, com o R duas vezes: 120 ÷ 2 = 60.
+:::
+
+:::cp me
+O número de anagramas da palavra CARRO em que os dois R ficam juntos é
+a) 60.
+b) 48.
+c) 36.
+d) 24.
+e) 12.
+= D | O bloco RR e mais 3 letras são 4 peças: 4! = 24. Não há troca interna, porque as letras são iguais.
+:::
+
+:::cp me
+Cinco amigos, entre eles Gil e Rui, sentam em uma mesa redonda. O número de maneiras em que Gil e Rui ficam lado a lado é
+a) 6.
+b) 12.
+c) 24.
+d) 48.
+e) 60.
+= B | O bloco e mais 3 são 4 peças em roda: 3! = 6. Dentro do bloco, 2 ordens: 12.
+:::
+
+:::cp ce
+Em 5 lançamentos de uma moeda, há 10 sequências com exatamente 2 coroas.
+= C | Certo. São os anagramas de duas coroas e três caras: 120 ÷ (2 × 6) = 10.
+:::
+
+:::cp me
+Um entregador vai do canto inferior esquerdo ao canto superior direito de uma malha de 4 quarteirões por 4, sempre para a direita ou para cima. O número de trajetos é
+a) 16.
+b) 24.
+c) 56.
+d) 70.
+e) 256.
+= D | São 8 passos, 4 de cada tipo: 40.320 ÷ (24 × 24) = 70.
+:::
+
+:::cp ce
+Seis pessoas sentam em fila e em roda de um mesmo número de maneiras.
+= E | Errado. Em fila são 6! = 720. Em roda, 5! = 120.
+:::
+
+:::cp me
+Nove viaturas, 4 iguais do modelo A, 3 iguais do modelo B e 2 iguais do modelo C, serão enfileiradas. O número de filas visualmente diferentes é
+a) 288.
+b) 630.
+c) 2.520.
+d) 15.120.
+e) 1.260.
+= E | 9! ÷ (4! × 3! × 2!) = 362.880 ÷ 288 = 1.260.
+:::

@@ -1,0 +1,222 @@
+---
+id: pmd-mat-2-a08
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 8
+total: 17
+rotulo: Aula
+titulo: Análise combinatória: combinações com condições
+tempo: 60
+objetivos: Formar comissões com dois tipos de pessoas ; Resolver "ao menos", "no máximo" e "exatamente" ; Incluir ou excluir alguém determinado ; Evitar a escolha em duas rodadas
+cobre: 2684-2:8
+---
+# Introdução
+
+*"A comissão terá ao menos uma mulher, no máximo dois sargentos, e o Rui não aceita trabalhar com a Lia."* Escolher pessoas é fácil. Difícil é atender às condições, dentro e fora da prova.
+
+Aqui as combinações ganham **restrições**. A leitura decide o caminho: ***exatamente***, ***ao menos***, ***no máximo***. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Exatamente:** escolha em cada grupo e **multiplique**.
+- **Ao menos um:** **total − nenhum**.
+- **Ao menos dois**, **no máximo**: some os casos ou tire os que não servem.
+- **Fulano participa:** já ocupa uma vaga. **Não participa:** sai da lista.
+:::
+
+# Exatamente
+
+:::exemplo Dois e dois
+De **6 homens e 4 mulheres**, equipes com **2 homens e 2 mulheres**: C(6, 2) × C(4, 2) = 15 × 6 = **90**.
+:::
+
+Some o primeiro número de cada C, e deve dar o total de pessoas. Some o segundo, e deve dar o tamanho da equipe: 6 + 4 = 10 e 2 + 2 = 4. É uma boa conferência.
+
+
+:::cp me
+Uma patrulha terá 1 sargento, escolhido entre 5, e 3 soldados, escolhidos entre 8. O número de patrulhas é
+a) 56.
+b) 61.
+c) 280.
+d) 715.
+e) 1.680.
+= C | 5 × C(8, 3) = 5 × 56 = 280.
+:::
+
+# Ao menos um
+
+:::exemplo Ao menos uma mulher
+De **5 homens e 4 mulheres**, comissões de **3** com ao menos uma mulher.
+
+**Total:** C(9, 3) = 84. **Nenhuma mulher:** C(5, 3) = 10. **Resposta:** 84 − 10 = **74**.
+:::
+
+Pelos casos, também se chega: 1 mulher, 4 × 10 = 40; 2 mulheres, 6 × 5 = 30; 3 mulheres, 4. A soma é **74**.
+
+
+:::pegadinha A garantia que conta em dobro
+Ideia tentadora: *"garanto uma mulher, 4 opções, e escolho os outros 2 entre os 8 restantes, C(8, 2) = 28; total 112"*. **Errado.** A comissão {Ana, Bia, Rui} foi contada duas vezes: com Ana garantida e com Bia garantida. **Não escolha o mesmo tipo em duas rodadas.**
+:::
+
+:::cp ce
+De 6 homens e 3 mulheres, há 64 comissões de 3 pessoas com ao menos uma mulher.
+= C | Certo. O total é C(9, 3) = 84. Só de homens, C(6, 3) = 20. A diferença é 64.
+:::
+
+:::cp me
+De uma caixa com 7 lâmpadas boas e 3 queimadas, o número de escolhas de 3 lâmpadas com ao menos uma queimada é
+a) 35.
+b) 63.
+c) 84.
+d) 85.
+e) 120.
+= D | O total é C(10, 3) = 120. Só boas, C(7, 3) = 35. A diferença é 85.
+:::
+
+# Ao menos dois, no máximo
+
+| Expressão | Em uma comissão de 4 | Contrário |
+|---|---|---|
+| **ao menos 1** | 1, 2, 3 ou 4 | nenhuma |
+| **ao menos 2** | 2, 3 ou 4 | 0 ou 1 |
+| **no máximo 1** | 0 ou 1 | 2, 3 ou 4 |
+| **no máximo 3** | 0, 1, 2 ou 3 | as 4 |
+
+:::exemplo No máximo uma mulher
+De **5 homens e 4 mulheres**, comissões de 4 com **no máximo 1** mulher.
+
+**Nenhuma:** C(5, 4) = 5. **Uma:** 4 × C(5, 3) = 4 × 10 = 40. Total: **45**.
+
+**Ao menos duas** seriam 126 − 45 = **81**, porque C(9, 4) = 126.
+:::
+
+
+:::cp ce
+O contrário de "ao menos dois sargentos" é "nenhum sargento".
+= E | Errado. O contrário é "no máximo um": nenhum ou um só.
+:::
+
+# Com e sem alguém
+
+:::exemplo Rui e Lia
+De **10 pessoas**, entre elas Rui e Lia, equipes de 4.
+
+- **Com Rui:** ele ocupa uma vaga. Faltam 3, de 9: C(9, 3) = **84**.
+- **Sem Rui:** 4 de 9: C(9, 4) = **126**.
+- **Com os dois:** 2 de 8: **28**.
+- **Sem os dois:** 4 de 8: **70**.
+- **Exatamente um deles:** 2 × C(8, 3) = 2 × 56 = **112**.
+- **Não juntos:** total menos os dois: 210 − 28 = **182**.
+:::
+
+A soma fecha: 28 + 70 + 112 = 210, que é C(10, 4).
+
+
+:::cp me
+De 8 atletas serão convocados 5, e um deles, o capitão, já está garantido. O número de convocações é
+a) 21.
+b) 35.
+c) 56.
+d) 70.
+e) 280.
+= B | Faltam 4 vagas para 7 atletas: C(7, 4) = 35.
+:::
+
+# Dividir em grupos
+
+:::exemplo Grupos com nome e sem nome
+**8 pessoas em um grupo de 4 para a manhã e outro para a tarde:** C(8, 4) × C(4, 4) = **70**.
+
+**8 pessoas em dois grupos de 4, sem nome:** a troca dos grupos não muda nada. 70 ÷ 2! = **35**.
+:::
+
+Se os grupos têm **tamanhos diferentes**, não há troca a descontar: 7 pessoas em um grupo de 4 e outro de 3 são C(7, 4) = **35** maneiras.
+
+:::cp ce
+Seis pessoas podem ser separadas em três duplas, sem nome nem ordem entre elas, de 15 maneiras.
+= C | Certo. São 15 × 6 × 1 = 90 com as duplas em ordem, divididas por 3! = 6.
+:::
+
+# Resumo em pontos-chave
+
+- Exatamente: combine em cada grupo e multiplique.
+- Ao menos um: total menos nenhum.
+- Contrário de ao menos dois: zero ou um.
+- Não escolha o mesmo tipo em duas rodadas.
+- Pessoa garantida: diminui uma vaga e um nome.
+- Pessoa excluída: diminui só um nome.
+- Grupos iguais sem nome: divida pelo fatorial do número de grupos.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+De 7 praças e 3 oficiais, o número de comissões de 4 pessoas com exatamente 1 oficial é
+a) 35.
+b) 63.
+c) 105.
+d) 175.
+e) 210.
+= C | 3 × C(7, 3) = 3 × 35 = 105.
+:::
+
+:::cp ce
+De 5 médicos e 5 enfermeiros, há 100 equipes com 2 médicos e 2 enfermeiros.
+= C | Certo. C(5, 2) × C(5, 2) = 10 × 10 = 100.
+:::
+
+:::cp me
+De 6 homens e 5 mulheres, o número de comissões de 3 pessoas com homens e mulheres é
+a) 30.
+b) 75.
+c) 145.
+d) 165.
+e) 135.
+= E | O total é C(11, 3) = 165. Saem as só de homens, 20, e as só de mulheres, 10. Restam 135.
+:::
+
+:::cp me
+De 9 pessoas, entre elas Ana e Beto, o número de equipes de 3 em que os dois não estão juntos é
+a) 35.
+b) 49.
+c) 70.
+d) 77.
+e) 84.
+= D | O total é 84. Com os dois, falta 1 vaga para 7 pessoas: 7. A diferença é 77.
+:::
+
+:::cp ce
+Um aluno deve responder 5 de 7 questões, sendo obrigatória a primeira. Ele pode escolher de 15 maneiras.
+= C | Certo. Faltam 4 questões, de 6: C(6, 4) = 15.
+:::
+
+:::cp me
+Um baralho tem 13 cartas de cada naipe. O número de maneiras de receber 2 cartas de copas e 1 de espadas é
+a) 2.028.
+b) 1.014.
+c) 338.
+d) 169.
+e) 156.
+= B | C(13, 2) × 13 = 78 × 13 = 1.014.
+:::
+
+:::cp ce
+Doze pessoas serão divididas em um grupo de 5 e outro de 7. O número de divisões é C(12, 5), sem necessidade de dividir por 2.
+= C | Certo. Os tamanhos são diferentes, e escolhido o grupo de 5 fica definido o de 7.
+:::
+
+:::cp me
+De 4 sargentos e 6 soldados, o número de equipes de 5 pessoas com no máximo 1 sargento é
+a) 66.
+b) 6.
+c) 60.
+d) 120.
+e) 186.
+= A | Nenhum sargento: C(6, 5) = 6. Um sargento: 4 × C(6, 4) = 60. A soma é 66.
+:::

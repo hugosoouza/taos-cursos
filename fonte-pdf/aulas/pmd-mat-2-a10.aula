@@ -1,0 +1,198 @@
+---
+id: pmd-mat-2-a10
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 10
+total: 17
+rotulo: Aula
+titulo: Probabilidade: conceito e cálculo direto
+tempo: 60
+objetivos: Montar o espaço amostral ; Calcular favoráveis sobre possíveis ; Passar de fração a porcentagem ; Evitar a falsa meia chance
+cobre: 2684-2:10
+---
+# Introdução
+
+*"Ou chove ou não chove: 50%."* Se fosse assim, quem joga na loteria também teria 50% de chance: ou ganha, ou não ganha. Haver **duas** possibilidades não quer dizer que elas tenham **a mesma** chance. A meteorologia agradece a distinção.
+
+A probabilidade mede a chance com um número de **0 a 1**. Nesta aula, o cálculo direto: contar o que interessa e dividir pelo total. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **P = favoráveis ÷ possíveis**, se todos os casos têm a **mesma chance**.
+- O **total** é o de baixo. Errar o total é o erro mais comum.
+- **0** é impossível, e **1**, ou 100%, é certo.
+- Nunca dá **mais que 1**. Deu 1,2? Refaça.
+:::
+
+# Os termos
+
+| Termo | O que é | No lançamento de um dado |
+|---|---|---|
+| **experimento aleatório** | não se sabe antes o resultado | lançar o dado |
+| **espaço amostral** | todos os resultados possíveis | {1, 2, 3, 4, 5, 6} |
+| **evento** | os resultados que interessam | sair par: {2, 4, 6} |
+| **evento certo** | ocorre sempre | sair número menor que 7 |
+| **evento impossível** | não ocorre | sair 8 |
+
+:::doc Definição clássica
+**P(A) = número de casos favoráveis ÷ número de casos possíveis**, com todos os casos **igualmente prováveis**.
+:::
+
+:::exemplo Um dado
+- **Sair 5:** 1/6.
+- **Sair par:** 3/6 = **1/2**.
+- **Sair maior que 4:** {5, 6}, 2/6 = **1/3**.
+- **Sair primo:** {2, 3, 5}, **1/2**. O 1 não é primo.
+:::
+
+:::cp me
+Em uma urna há 4 bolas pretas e 6 brancas, iguais no tamanho e no peso. A probabilidade de retirar uma bola preta é
+a) 25%.
+b) 30%.
+c) 40%.
+d) 60%.
+e) 67%.
+= C | São 4 em 10. O erro comum é dividir 4 por 6, que são as brancas, e não o total.
+:::
+
+# Fração, decimal e porcentagem
+
+As três formas dizem o mesmo: 1/4 = 0,25 = 25%.
+
+| Fração | 1/2 | 1/3 | 1/4 | 1/5 | 1/8 | 1/10 | 3/4 | 2/5 |
+|---|---|---|---|---|---|---|---|---|
+| **%** | 50 | 33,3 | 25 | 20 | 12,5 | 10 | 75 | 40 |
+
+Para passar a porcentagem, multiplique por 100: 7/20 = 0,35 = **35%**.
+
+:::cp ce
+Em uma turma com 12 homens e 18 mulheres, a probabilidade de sortear um homem é de 40%.
+= C | Certo. O total é 30, e 12 ÷ 30 = 0,4. Dividir 12 por 18 seria comparar os grupos entre si.
+:::
+
+# O espaço amostral bem contado
+
+:::exemplo Dois filhos
+Um casal tem dois filhos, com chance igual de menino e de menina em cada nascimento. Qual é a chance de ser **um menino e uma menina**?
+
+Quem lista *dois meninos, duas meninas, um de cada* responde 1/3, e erra: esses três casos **não têm a mesma chance**. Em ordem de nascimento: HH, HM, MH, MM. Dois em quatro: **1/2**.
+:::
+
+:::pegadinha Moedas e dados são distintos
+Duas moedas têm **4** resultados: (C, C), (C, K), (K, C) e (K, K). *Uma cara e uma coroa* ocorre de **duas** maneiras, mesmo que as moedas sejam iguais aos seus olhos.
+:::
+
+:::cp ce
+No lançamento de duas moedas honestas, a probabilidade de sair uma cara e uma coroa é 1/3.
+= E | Errado. São quatro resultados igualmente prováveis, e dois servem: 1/2.
+:::
+
+# Escolhas entre números
+
+Conte os que servem com cuidado nos **múltiplos**, **pares** e **extremos**.
+
+:::exemplo Bilhetes de 1 a 50
+- **Múltiplo de 7:** 7, 14, ..., 49. São 7: 7/50 = **14%**.
+- **Terminado em 3:** 3, 13, 23, 33, 43. São 5: **10%**.
+- **Maior que 40:** 41 a 50, 10 números: **20%**.
+- **Quadrado perfeito:** 1, 4, 9, 16, 25, 36, 49. São 7: **14%**.
+:::
+
+:::cp me
+Sorteia-se um número inteiro de 1 a 30. A probabilidade de ser múltiplo de 4 é
+a) 1/30.
+b) 2/15.
+c) 7/30.
+d) 1/4.
+e) 4/15.
+= C | Os múltiplos são 4, 8, 12, 16, 20, 24 e 28: sete em trinta.
+:::
+
+## Achar o total ou a quantidade
+
+:::exemplo Quantas bolas azuis
+Uma urna tem 6 bolas vermelhas e algumas azuis. A chance de tirar vermelha é 3/8. Se 6 bolas são 3/8 do total, o total é 6 ÷ 3 × 8 = **16**, e as azuis são **10**.
+:::
+
+:::cp ce
+Se uma urna tem 20 bolas e a probabilidade de retirar uma verde é de 15%, há 3 bolas verdes.
+= C | Certo. 15% de 20 é igual a 3 bolas verdes na urna.
+:::
+
+# Resumo em pontos-chave
+
+- Probabilidade é favoráveis sobre possíveis.
+- Só vale para casos com a mesma chance.
+- Fica entre 0 e 1.
+- O denominador é o total, não o outro grupo.
+- Duas moedas: quatro resultados.
+- Fração vezes 100 dá a porcentagem.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Em um grupo de 40 pessoas, 25 usam óculos. A probabilidade de sortear alguém que não usa é
+a) 15%.
+b) 25%.
+c) 60%.
+d) 62,5%.
+e) 37,5%.
+= E | Não usam 40 − 25 = 15 pessoas. 15 ÷ 40 = 0,375. O valor 62,5% é o de quem usa.
+:::
+
+:::cp ce
+A probabilidade de um evento pode ser igual a 1,25, se ele for muito provável.
+= E | Errado. A probabilidade fica entre 0 e 1. O evento certo tem probabilidade 1.
+:::
+
+:::cp me
+Sorteada uma letra da palavra POLICIAL, a probabilidade de ser vogal é
+a) 1/2.
+b) 3/8.
+c) 5/8.
+d) 1/4.
+e) 3/4.
+= A | São 8 letras, com as vogais O, I, I e A: 4 em 8.
+:::
+
+:::cp ce
+Ao lançar um dado comum, sair número menor que 3 e sair número maior que 4 têm a mesma probabilidade.
+= C | Certo. Servem {1, 2} no primeiro caso e {5, 6} no segundo: 1/3 em cada.
+:::
+
+:::cp me
+Uma rifa tem 200 números, de 1 a 200, e Lia comprou todos os que terminam em 5. A probabilidade de ela ganhar o único prêmio é
+a) 5%.
+b) 10%.
+c) 15%.
+d) 20%.
+e) 25%.
+= B | Terminam em 5 vinte números: 5, 15, ..., 195. 20 ÷ 200 = 0,1.
+:::
+
+:::cp me
+Uma caixa tem 5 canetas azuis e 3 pretas. Quantas pretas é preciso acrescentar para que a probabilidade de retirar uma azul passe a ser 1/3?
+a) 2.
+b) 4.
+c) 10.
+d) 7.
+e) 15.
+= D | Com 5 azuis valendo 1/3, o total é 15. As pretas têm de ser 10, e já há 3: faltam 7.
+:::
+
+:::cp ce
+Se um evento só pode dar certo ou errado, a probabilidade de dar certo é necessariamente de 50%.
+= E | Errado. Duas possibilidades não têm, por isso, a mesma chance. Acertar no chute uma questão de cinco alternativas tem chance de 20%.
+:::
+
+:::cp ce
+Em um dado comum, a probabilidade de sair divisor de 6 é 2/3.
+= C | Certo. São divisores 1, 2, 3 e 6: quatro resultados em seis.
+:::

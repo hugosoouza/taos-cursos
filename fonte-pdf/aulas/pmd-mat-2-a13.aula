@@ -1,0 +1,199 @@
+---
+id: pmd-mat-2-a13
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 13
+total: 17
+rotulo: Aula
+titulo: Probabilidade: união de eventos
+tempo: 60
+objetivos: Aplicar a regra do "ou" ; Reconhecer eventos mutuamente exclusivos ; Usar o diagrama de Venn com probabilidades ; Resolver problemas com três eventos
+cobre: 2684-2:13
+---
+# Introdução
+
+Na reunião do condomínio, 12 moradores falam mal do síndico e 9 falam mal da garagem. Isso não quer dizer 21 pessoas: há quem reclame **das duas coisas**, e esses não podem ser contados duas vezes, por mais que falem por dois.
+
+É a regra do ***ou***: some as chances e **desconte** o que se repetiu. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **P(A ou B) = P(A) + P(B) − P(A e B).**
+- **Não ocorrem juntos?** Basta somar.
+- ***Nem* A *nem* B** = 1 − P(A ou B).
+- O *ou* da prova inclui o caso **dos dois**, salvo se o texto disser *só um deles*.
+:::
+
+# A regra do ou
+
+:::doc União
+**P(A ∪ B) = P(A) + P(B) − P(A ∩ B)**
+:::
+
+:::exemplo Rei ou copas
+De um baralho de 52 cartas: reis, 4; copas, 13; rei de copas, **1**, que está nos dois grupos.
+
+P = 4/52 + 13/52 − 1/52 = 16/52 = **4/13**.
+:::
+
+:::exemplo Múltiplo de 3 ou de 5
+De 1 a 20: múltiplos de 3, 6 números; de 5, 4; dos dois, só o **15**. P = (6 + 4 − 1)/20 = **9/20**.
+:::
+
+
+:::cp me
+Sorteado um número de 1 a 30, a probabilidade de ser múltiplo de 2 ou de 5 é
+a) 1/10.
+b) 1/2.
+c) 8/15.
+d) 3/5.
+e) 7/10.
+= D | São 15 pares, 6 múltiplos de 5 e 3 múltiplos de 10, contados duas vezes: 15 + 6 − 3 = 18 em 30.
+:::
+
+# Eventos mutuamente exclusivos
+
+São os que **não podem ocorrer juntos**. A interseção é vazia, e a fórmula vira uma soma simples.
+
+| Eventos | Exclusivos? |
+|---|---|
+| sair 2 ou sair 5 em um dado | sim |
+| sair rei ou sair dama em uma carta | sim |
+| sair rei ou sair espadas | **não**, há o rei de espadas |
+| ser homem ou usar óculos | **não**, há homens de óculos |
+
+:::cp ce
+Ao retirar uma carta de um baralho de 52, a probabilidade de sair um ás ou um rei é de 2/13.
+= C | Certo. Os eventos se excluem: 4/52 + 4/52 = 8/52 = 2/13.
+:::
+
+:::pegadinha Exclusivo não é independente
+**Exclusivos:** se um ocorre, o outro **não pode** ocorrer. **Independentes:** a ocorrência de um **não altera** a chance do outro. São ideias quase opostas. Dois eventos exclusivos, com chance maior que zero, **não** são independentes.
+:::
+
+# Com o diagrama de Venn
+
+:::fig De um grupo, 50% falam inglês, 35% falam espanhol, e 20% falam os dois idiomas.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170" style="width:77mm;font-family:Inter,sans-serif"><rect x="4" y="4" width="312" height="162" fill="none" stroke="#9fbbe3" rx="6"/><circle cx="125" cy="92" r="58" fill="#dfe9f8" fill-opacity="0.8" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="195" cy="92" r="58" fill="#c9daf5" fill-opacity="0.6" stroke="#0b2a5b" stroke-width="1.6"/><text x="100" y="28" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Inglês</text><text x="220" y="28" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Espanhol</text><text x="98" y="97" font-size="14" fill="#0b2a5b" text-anchor="middle" font-weight="600">30%</text><text x="160" y="97" font-size="14" fill="#0b2a5b" text-anchor="middle" font-weight="600">20%</text><text x="222" y="97" font-size="14" fill="#0b2a5b" text-anchor="middle" font-weight="600">15%</text><text x="296" y="156" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">35%</text></svg>
+:::
+
+Comece pelo **meio**: 20%. **Só inglês:** 50 − 20 = 30%. **Só espanhol:** 35 − 20 = 15%.
+
+- **Inglês ou espanhol:** 30 + 20 + 15 = **65%**.
+- **Nenhum dos dois:** 100 − 65 = **35%**.
+- **Exatamente um:** 30 + 15 = **45%**.
+
+:::cp me
+Em uma empresa, 60% dos funcionários usam ônibus, 30% usam metrô, e 10% usam os dois. A probabilidade de um funcionário sorteado não usar nenhum dos dois é
+a) 0%.
+b) 10%.
+c) 20%.
+d) 30%.
+e) 80%.
+= C | Usam ao menos um: 60 + 30 − 10 = 80%. O restante é 20%.
+:::
+
+:::cp ce
+No mesmo caso, a probabilidade de o funcionário usar exatamente um dos dois transportes é de 70%.
+= C | Certo. Só ônibus, 50%. Só metrô, 20%. A soma é 70%.
+:::
+
+# Achar a interseção
+
+:::exemplo Quem faz as duas coisas
+**70%** gostam de futebol, **50%** de vôlei, e **90%** de ao menos um. Os dois: 70 + 50 − 90 = **30%**.
+:::
+
+Se a soma de dois percentuais **passa de 100%**, a interseção é **obrigatória**: com 70% e 50%, ao menos **20%** gostam dos dois.
+
+:::cp ce
+Se 80% dos candidatos acertaram a questão 1 e 45% acertaram a questão 2, ao menos 25% acertaram as duas.
+= C | Certo. 80 + 45 = 125, que passa de 100 em 25. O excesso só pode ser de quem está nos dois grupos.
+:::
+
+# Três eventos
+
+**P(A ∪ B ∪ C)** = soma das três − soma das interseções duas a duas + a interseção das três.
+
+:::exemplo Múltiplos de 2, 3 ou 5 até 30
+**Um a um:** 15 + 10 + 6 = 31. **Dois a dois:** de 6, 5; de 10, 3; de 15, 2: 10. **Os três:** de 30, 1. Total: 31 − 10 + 1 = **22**. P = 22/30 = **11/15**.
+:::
+
+
+# Resumo em pontos-chave
+
+- Ou: some e desconte a interseção.
+- Exclusivos: não há o que descontar.
+- Nem um nem outro: 1 menos a união.
+- Exatamente um: some os dois lados sem o meio.
+- Interseção: soma das partes menos a união.
+- Soma acima de 100%: o excesso é interseção mínima.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+De uma turma de 40 alunos, 22 jogam futebol, 15 jogam vôlei, e 8 jogam os dois. A probabilidade de um aluno sorteado jogar ao menos um dos esportes é
+a) 92,5%.
+b) 72,5%.
+c) 52,5%.
+d) 27,5%.
+e) 20%.
+= B | 22 + 15 − 8 = 29 alunos. 29 ÷ 40 = 0,725. O valor 92,5% não desconta os oito repetidos.
+:::
+
+:::cp ce
+Ao lançar um dado, a probabilidade de sair número par ou maior que 3 é de 2/3.
+= C | Certo. Servem 2, 4, 5 e 6: quatro em seis. O 4 e o 6 atendem às duas condições e contam uma vez.
+:::
+
+:::cp me
+Se P(A) = 0,5, P(B) = 0,4 e P(A ou B) = 0,7, então P(A e B) é
+a) 0,1.
+b) 0,2.
+c) 0,3.
+d) 0,6.
+e) 0,9.
+= B | 0,5 + 0,4 − 0,7 = 0,2. É a parte contada duas vezes.
+:::
+
+:::cp ce
+Se A e B são mutuamente exclusivos, com P(A) = 0,3 e P(B) = 0,5, então P(A ou B) = 0,65.
+= E | Errado. Sem interseção, basta somar: 0,8. O valor 0,65 seria o de eventos independentes.
+:::
+
+:::cp me
+De um baralho de 52 cartas, a probabilidade de retirar uma carta vermelha ou uma figura é
+a) 3/13.
+b) 1/2.
+c) 8/13.
+d) 9/13.
+e) 19/26.
+= C | Vermelhas, 26; figuras, 12; figuras vermelhas, 6: 26 + 12 − 6 = 32 em 52.
+:::
+
+:::cp me
+Em um grupo, 55% têm curso de primeiros socorros, 40% têm curso de direção, e 25% não têm nenhum. A porcentagem dos que têm os dois é
+a) 5%.
+b) 15%.
+c) 25%.
+d) 30%.
+e) 20%.
+= E | Têm ao menos um: 75%. Então, 55 + 40 − 75 = 20%.
+:::
+
+:::cp ce
+Com os dados da questão anterior, 35% têm só o curso de primeiros socorros.
+= C | Certo. São 55% com o curso, dos quais 20% têm os dois: sobram 35%.
+:::
+
+:::cp ce
+Sorteado um número de 1 a 100, a probabilidade de não ser múltiplo de 10 nem de 25 é de 88%.
+= C | Certo. Múltiplos de 10, 10; de 25, 4; de ambos, 50 e 100: 10 + 4 − 2 = 12. O complementar é 88.
+:::
