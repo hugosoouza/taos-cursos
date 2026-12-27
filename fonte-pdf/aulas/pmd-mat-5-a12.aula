@@ -1,0 +1,217 @@
+---
+id: pmd-mat-5-a12
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 12
+total: 24
+rotulo: Aula
+titulo: Polígonos: ângulos internos e externos
+tempo: 60
+objetivos: Calcular a soma dos ângulos internos ; Usar a soma dos ângulos externos ; Achar o ângulo de polígonos regulares ; Resolver problemas de encaixe
+cobre: 2684-5:12
+---
+# Introdução
+
+A abelha constrói favos hexagonais, sem sobrar espaço e sem ter feito cursinho. Se tentasse o **pentágono**, ficariam frestas, e o mel iria parar no chão. A explicação está nos **ângulos**: três ângulos de 120° fecham exatamente uma volta.
+
+Nesta aula, as somas dos ângulos internos e externos e o que se tira delas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Soma dos internos:** (n − 2) × **180°**.
+- **Soma dos externos:** sempre **360°**.
+- **Regular:** externo = 360° ÷ n. Interno = 180° − externo.
+- Para achar **n**, comece pelo ângulo **externo**: n = 360° ÷ externo.
+:::
+
+# A soma dos internos
+
+As diagonais de um vértice dividem o polígono em **n − 2** triângulos, e cada um vale 180°.
+
+:::doc Soma dos ângulos internos
+**S = (n − 2) × 180°**
+:::
+
+| n | 3 | 4 | 5 | 6 | 8 | 10 | 12 |
+|---|---|---|---|---|---|---|---|
+| **Soma** | 180° | 360° | 540° | 720° | 1.080° | 1.440° | 1.800° |
+| **Cada um, se regular** | 60° | 90° | 108° | 120° | 135° | 144° | 150° |
+
+A soma vale para **qualquer** polígono convexo. A divisão por **n**, só para os de ângulos iguais.
+
+:::exemplo O ângulo que falta
+Um pentágono tem ângulos de **100°, 110°, 120° e 90°**. O quinto: 540 − 420 = **120°**.
+:::
+
+:::cp me
+A soma dos ângulos internos de um polígono convexo é 1.260°. O número de lados é
+a) 7.
+b) 8.
+c) 9.
+d) 10.
+e) 11.
+= C | 1.260 ÷ 180 = 7, e n − 2 = 7. Logo, n = 9. O valor 7 é o número de triângulos.
+:::
+
+:::cp ce
+Se um polígono convexo ganha um lado, a soma dos seus ângulos internos aumenta 180°.
+= C | Certo. Cada lado a mais acrescenta um triângulo à divisão.
+:::
+
+# Os externos
+
+:::fig O ângulo externo se forma entre um lado e o prolongamento do lado vizinho.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 200" style="width:70mm;font-family:Inter,sans-serif"><polygon points="78.3,173.2 46.3,74.8 130.0,14.0 213.7,74.8 181.7,173.2" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><line x1="181.72510220173766" y1="173.19349550499535" x2="264.4852657245179" y2="173.19349550499535" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="5 3"/><circle cx="78.3" cy="173.2" r="2.6" fill="#0b2a5b"/><circle cx="46.3" cy="74.8" r="2.6" fill="#0b2a5b"/><circle cx="130.0" cy="14.0" r="2.6" fill="#0b2a5b"/><circle cx="213.7" cy="74.8" r="2.6" fill="#0b2a5b"/><circle cx="181.7" cy="173.2" r="2.6" fill="#0b2a5b"/><text x="215.72510220173766" y="163.19349550499535" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">e</text><text x="161.72510220173766" y="163.19349550499535" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">i</text></svg>
+:::
+
+:::doc Externo
+O ângulo externo e o interno do mesmo vértice somam **180°**. A soma de todos os externos, um por vértice, é **360°**, qualquer que seja o polígono convexo.
+:::
+
+A ideia: quem caminha pelo contorno e volta ao início deu **uma volta completa** sobre si mesmo.
+
+:::exemplo Do externo ao número de lados
+Um polígono regular tem ângulo externo de **24°**. n = 360 ÷ 24 = **15** lados.
+:::
+
+:::exemplo Do interno ao número de lados
+Ângulo interno de **156°**. Externo: 180 − 156 = 24°. De novo, **15** lados.
+:::
+
+:::pegadinha Dividir 360 pelo interno
+360 ÷ 156 não dá número inteiro e não significa nada. Passe **antes** pelo externo.
+:::
+
+:::cp me
+Um polígono regular tem ângulos internos de 162°. O número dos seus lados é
+a) 10.
+b) 12.
+c) 16.
+d) 18.
+e) 20.
+= E | O externo é 18°, e 360 ÷ 18 = 20. O valor 18 é a medida do ângulo externo.
+:::
+
+:::cp ce
+A soma dos ângulos externos de um decágono convexo é o dobro da de um pentágono convexo.
+= E | Errado. As duas somas são iguais a 360°. Ela não depende do número de lados.
+:::
+
+:::cp ce
+Em um polígono regular, quanto maior o número de lados, maior é cada ângulo externo.
+= E | Errado. Os externos dividem 360° entre eles. Com mais lados, cada um fica menor, e o interno, maior.
+:::
+
+# Encaixes
+
+Para cobrir o piso sem frestas, os ângulos em volta de um ponto têm de somar **360°**.
+
+| Peça regular | Ângulo | Quantas em um ponto |
+|---|---|---|
+| **Triângulo** | 60° | 6 |
+| **Quadrado** | 90° | 4 |
+| **Pentágono** | 108° | não encaixa: 360 ÷ 108 = 3,33... |
+| **Hexágono** | 120° | 3 |
+
+:::exemplo Peças misturadas
+Em um ponto do piso, encontram-se **dois octógonos** regulares e uma terceira peça regular. 360 − 2 × 135 = 90°. A peça é um **quadrado**.
+:::
+
+:::cp me
+Em volta de um ponto, sem frestas nem sobreposição, encontram-se um quadrado, um hexágono regular e uma terceira peça, também regular. Ela tem
+a) 12 lados.
+b) 10 lados.
+c) 8 lados.
+d) 6 lados.
+e) 5 lados.
+= A | Falta 360 − 90 − 120 = 150°. O externo é 30°, e 360 ÷ 30 = 12.
+:::
+
+# Quando interno e externo se comparam
+
+:::exemplo O interno é o quíntuplo
+i = 5e, e i + e = 180. Então 6e = 180, e = 30°. n = **12** lados.
+:::
+
+:::cp ce
+O polígono regular em que o ângulo interno é igual ao externo é o quadrado.
+= C | Certo. Cada um tem de medir 90°, e 360 ÷ 90 = 4 lados.
+:::
+
+# Resumo em pontos-chave
+
+- Soma dos internos: (n − 2) · 180°.
+- Soma dos externos: 360°, sempre.
+- Interno e externo do mesmo vértice: 180°.
+- Regular: externo 360°/n.
+- Do interno, passe ao externo, e dele a n.
+- Encaixe: os ângulos em um ponto somam 360°.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Cada ângulo interno de um eneágono regular mede
+a) 40°.
+b) 120°.
+c) 135°.
+d) 140°.
+e) 144°.
+= D | O externo é 360 ÷ 9 = 40°. O interno, 180 − 40 = 140°.
+:::
+
+:::cp ce
+A soma dos ângulos internos de um heptágono convexo é de 900°.
+= C | Certo. (7 − 2) × 180 = 900 graus, cinco triângulos.
+:::
+
+:::cp me
+Em um polígono regular, o ângulo interno mede o triplo do externo. O número de diagonais desse polígono é
+a) 27.
+b) 20.
+c) 14.
+d) 9.
+e) 8.
+= B | 4e = 180, e e = 45°. São 8 lados, e 8 × 5 ÷ 2 = 20 diagonais. O valor 8 é o número de lados.
+:::
+
+:::cp ce
+Existe polígono regular com ângulo externo de 50°.
+= E | Errado. 360 ÷ 50 = 7,2. O número de lados tem de ser inteiro.
+:::
+
+:::cp me
+Os ângulos internos de um quadrilátero são proporcionais a 2, 3, 3 e 4. O maior deles mede
+a) 60°.
+b) 90°.
+c) 100°.
+d) 120°.
+e) 150°.
+= D | 12k = 360, e k = 30. O maior é 4 × 30 = 120.
+:::
+
+:::cp ce
+Um polígono convexo pode ter quatro ângulos internos agudos.
+= E | Errado. Cada agudo tem externo maior que 90°. Quatro deles passariam de 360°, a soma de todos.
+:::
+
+:::cp me
+Um robô anda 5 metros, gira 30° para a direita e repete o processo até voltar ao ponto de partida, na mesma posição. Ele percorre
+a) 30 metros.
+b) 50 metros.
+c) 60 metros.
+d) 72 metros.
+e) 150 metros.
+= C | O giro é o ângulo externo: 360 ÷ 30 = 12 lados, e 12 × 5 = 60.
+:::
+
+:::cp ce
+Dois polígonos regulares com o mesmo número de lados têm os mesmos ângulos internos, ainda que de tamanhos diferentes.
+= C | Certo. O ângulo depende só do número de lados. O tamanho não entra na conta.
+:::

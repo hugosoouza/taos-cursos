@@ -1,0 +1,203 @@
+---
+id: pmd-mat-5-a16
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 16
+total: 24
+rotulo: Aula
+titulo: Triângulos: áreas e problemas resolvidos
+tempo: 60
+objetivos: Calcular a área pelas várias fórmulas ; Escolher a base e a altura certas ; Comparar áreas de triângulos ; Resolver problemas com Pitágoras e área
+cobre: 2684-5:16
+---
+# Introdução
+
+O corretor anuncia um terreno triangular como *"aconchegante"*. O candidato, mais frio, multiplica a base pela altura e divide por **dois**. A divisão por dois costuma ser esquecida nas duas profissões, sempre a favor de alguém.
+
+A aula é de prática: cinco maneiras de achar a **área** do triângulo e quando usar cada uma. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Base e altura:** b × h ÷ 2.
+- **Retângulo:** produto dos **catetos** ÷ 2.
+- **Equilátero:** ℓ²√3/4.
+- **Três lados:** Heron, √(p(p − a)(p − b)(p − c)).
+- **Dois lados e o ângulo entre eles:** a × b × sen ÷ 2.
+:::
+
+# Base vezes altura
+
+:::fig A altura h é perpendicular à base b. Não se confunde com os lados a e c.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305.0 178.0" style="width:73mm;font-family:Inter,sans-serif"><polygon points="40.0,150.0 260.0,150.0 100.0,40.0" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><text x="157.0" y="169.5" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">b</text><text x="195.8" y="92.8" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">a</text><text x="53.7" y="94.3" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">c</text><line x1="100.0" y1="40.0" x2="100.0" y2="150.0" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="5 3"/><text x="108.0" y="99.0" font-size="13" fill="#b4412f" text-anchor="start" font-weight="600">h</text></svg>
+:::
+
+:::doc Área
+**A = b × h ÷ 2**. Qualquer lado serve de base, desde que a altura seja a **perpendicular** a ele.
+:::
+
+:::exemplo Isósceles
+Lados **10, 10 e 12 cm**. A altura cai no **meio** da base: 10² − 6² = 64, e h = **8**. Área: 12 × 8 ÷ 2 = **48 cm²**.
+:::
+
+:::pegadinha O lado que se passa por altura
+Dado um triângulo de lados 10, 10 e 12, quem faz 12 × 10 ÷ 2 = 60 usou o lado como se fosse a altura. Só no **retângulo** um lado serve de altura do outro.
+:::
+
+:::cp me
+Um triângulo isósceles tem lados de 13 cm, 13 cm e 10 cm. A sua área é de
+a) 30 cm².
+b) 60 cm².
+c) 65 cm².
+d) 120 cm².
+e) 130 cm².
+= B | Altura: √(169 − 25) = 12. Área: 10 × 12 ÷ 2 = 60. O valor 65 usa o lado 13 como altura.
+:::
+
+:::cp ce
+Um triângulo de base 8 cm e altura 5 cm tem área de 40 cm².
+= E | Errado. 8 × 5 ÷ 2 = 20. Quarenta é a área do retângulo de mesmas medidas.
+:::
+
+# Retângulo e equilátero
+
+:::exemplo Hipotenusa e cateto
+Hipotenusa **17 cm**, cateto **8 cm**. O outro cateto: **15**. Área: 8 × 15 ÷ 2 = **60 cm²**.
+:::
+
+:::exemplo Equilátero
+Perímetro **18 cm**: lado **6**. Área: 36√3/4 = **9√3 cm²**, cerca de **15,6**.
+:::
+
+:::cp ce
+A área de um triângulo retângulo de catetos 9 cm e 12 cm é de 54 cm².
+= C | Certo. 9 × 12 ÷ 2 = 54. No retângulo, um cateto é base, e o outro, altura.
+:::
+
+:::cp me
+Um triângulo equilátero tem área de 16√3 cm². O seu perímetro é de
+a) 8 cm.
+b) 12 cm.
+c) 16 cm.
+d) 24 cm.
+e) 48 cm.
+= D | ℓ² ÷ 4 = 16, ℓ² = 64, e ℓ = 8. O perímetro é 24. O valor 8 é só o lado.
+:::
+
+# Heron e seno
+
+:::exemplo Três lados
+Lados **13, 14 e 15**. Semiperímetro **p = 21**. Área: √(21 × 8 × 7 × 6) = √7.056 = **84**.
+:::
+
+:::exemplo Dois lados e um ângulo
+Lados **10 cm** e **8 cm**, com **30°** entre eles. Área: 10 × 8 × 1/2 ÷ 2 = **20 cm²**.
+:::
+
+:::cp ce
+Entre os triângulos com dois lados de 6 cm e 10 cm, o de maior área é o que tem ângulo reto entre eles.
+= C | Certo. O seno atinge o valor máximo, 1, em 90°. A área é de 30 cm².
+:::
+
+# Comparar áreas
+
+:::macete Mesma altura
+Dois triângulos com a **mesma altura** têm áreas na razão das **bases**. A **mediana** divide o triângulo em dois de **mesma área**.
+:::
+
+:::exemplo A cerca no terreno
+Um terreno triangular de **600 m²** é dividido por uma cerca que vai de um vértice ao lado oposto e o corta na razão **1 para 2**. As partes têm **200** e **400 m²**.
+:::
+
+:::cp ce
+A mediana de um triângulo divide-o em dois triângulos de mesma área, mesmo que ele seja escaleno.
+= C | Certo. As duas bases são iguais, e a altura é a mesma. Os formatos podem ser diferentes.
+:::
+
+:::cp me
+Se a base de um triângulo aumenta 20% e a altura diminui 20%, a área
+a) não se altera.
+b) aumenta 4%.
+c) diminui 4%.
+d) diminui 2%.
+e) diminui 20%.
+= C | 1,2 × 0,8 = 0,96. A divisão por 2 não interfere na comparação.
+:::
+
+# Resumo em pontos-chave
+
+- Área: base vezes altura, sobre 2.
+- A altura é perpendicular à base.
+- Isósceles: a altura cai no meio da base.
+- Equilátero: ℓ²√3/4.
+- Três lados: Heron.
+- Dois lados e o ângulo: produto vezes seno, sobre 2.
+- Mesma altura: áreas na razão das bases.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um triângulo tem lados de 9 cm, 10 cm e 17 cm. A sua área é de
+a) 18 cm².
+b) 36 cm².
+c) 45 cm².
+d) 76,5 cm².
+e) 85 cm².
+= B | p = 18. √(18 × 9 × 8 × 1) = √1.296 = 36.
+:::
+
+:::cp ce
+Um triângulo de área 30 cm² e base 12 cm tem altura de 2,5 cm.
+= E | Errado. 12 × h ÷ 2 = 30, e h = 5 cm. O valor 2,5 esquece o divisor 2.
+:::
+
+:::cp me
+Uma bandeira triangular tem base de 1,2 m e altura de 80 cm. Para fazer 50 bandeiras, a área de tecido, sem perdas, é de
+a) 2,4 m².
+b) 12 m².
+c) 24 m².
+d) 48 m².
+e) 96 m².
+= C | Cada uma tem 1,2 × 0,8 ÷ 2 = 0,48 m². Cinquenta têm 24.
+:::
+
+:::cp ce
+Dobrando-se todos os lados de um triângulo, a área fica quatro vezes maior.
+= C | Certo. A base e a altura dobram: 2 × 2 = 4.
+:::
+
+:::cp me
+Um triângulo retângulo tem hipotenusa de 25 cm e um cateto de 7 cm. A área é de
+a) 175 cm².
+b) 168 cm².
+c) 87,5 cm².
+d) 84 cm².
+e) 42 cm².
+= D | O outro cateto é 24: 7 × 24 ÷ 2 = 84. O valor 87,5 usa a hipotenusa.
+:::
+
+:::cp ce
+Triângulos com o mesmo perímetro têm sempre a mesma área.
+= E | Errado. Os de lados 5, 5, 6 e 4, 6, 6 têm perímetro 16. O primeiro tem área 12, e o segundo, cerca de 11,3.
+:::
+
+:::cp me
+No triângulo ABC, D está sobre BC, com BD = 4 cm e DC = 6 cm. A área de ABC é 35 cm². A área de ABD é de
+a) 10 cm².
+b) 17,5 cm².
+c) 21 cm².
+d) 23,3 cm².
+e) 14 cm².
+= E | Mesma altura: 4/10 de 35 = 14. O valor 21 é o da outra parte.
+:::
+
+:::cp ce
+A área de um triângulo equilátero de lado 2 cm é de √3 cm².
+= C | Certo. 4 × √3 ÷ 4 = √3, cerca de 1,73 cm².
+:::

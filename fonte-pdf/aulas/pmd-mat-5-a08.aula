@@ -1,0 +1,197 @@
+---
+id: pmd-mat-5-a08
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 8
+total: 24
+rotulo: Aula
+titulo: Cones: tronco e problemas resolvidos
+tempo: 60
+objetivos: Usar a semelhança entre cones ; Calcular o volume do tronco de cone ; Resolver problemas de enchimento ; Comparar cone e cilindro
+cobre: 2684-5:8
+---
+# Introdução
+
+A taça está cheia até **metade da altura**. Quanto falta para encher? *"Metade"*, responde o garçom, que vai servir a menos e cobrar o mesmo. Em uma taça cônica, a metade de baixo guarda só **um oitavo** da bebida.
+
+O motivo é a **semelhança**, tema central da aula. Dela sai também o volume do **tronco**, o sólido com forma de balde. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Cone menor semelhante, com razão **k**: comprimentos **k**, áreas **k²**, volumes **k³**.
+- **Metade da altura:** 1/8 do volume, contado a partir da ponta.
+- **Tronco = cone grande − cone pequeno.**
+- Fórmula do tronco: **πh(R² + Rr + r²) ÷ 3**.
+:::
+
+# Cones semelhantes
+
+Um corte **paralelo à base** separa, no alto, um cone menor, igual ao grande em tudo, menos no tamanho.
+
+| Razão entre as alturas | Raio | Área | Volume |
+|---|---|---|---|
+| **1/2** | 1/2 | 1/4 | **1/8** |
+| **1/3** | 1/3 | 1/9 | **1/27** |
+| **2/3** | 2/3 | 4/9 | **8/27** |
+
+:::exemplo A taça
+Taça cônica de **240 mL**, com a ponta para baixo, cheia até **metade** da altura: 240 ÷ 8 = **30 mL**. Para encher, faltam **210 mL**.
+:::
+
+:::cp me
+Um reservatório cônico, com o vértice para baixo, tem capacidade de 540 litros. Com água até 1/3 da altura, contém
+a) 20 litros.
+b) 60 litros.
+c) 90 litros.
+d) 160 litros.
+e) 180 litros.
+= A | (1/3)³ = 1/27, e 540 ÷ 27 = 20. O valor 180 divide só por 3.
+:::
+
+:::cp ce
+Um recipiente cônico, com o vértice para baixo, tem líquido até metade da altura. Está, portanto, com metade da capacidade.
+= E | Errado. A razão dos volumes é (1/2)³ = 1/8. O recipiente está com 12,5% da capacidade.
+:::
+
+:::pegadinha De que lado está a ponta
+Com o cone apoiado na **base** e água até metade da altura, o que fica **vazio** é a ponta: 1/8. A água ocupa **7/8**.
+:::
+
+# O tronco
+
+:::doc Tronco de cone
+Sólido que resta quando se corta a ponta do cone por um plano paralelo à base. Tem dois raios, **R** e **r**, e altura **h**.
+
+**V = πh ÷ 3 × (R² + R·r + r²)**
+:::
+
+:::exemplo O balde pela fórmula
+Balde com raios de **6 cm** e **3 cm** e altura de **10 cm**. V = 10π ÷ 3 × (36 + 18 + 9) = 10π ÷ 3 × 63 = **210π cm³**.
+:::
+
+:::exemplo O mesmo balde pela diferença
+O raio cai de 6 para 3 em 10 cm. Prolongando, a ponta fica a mais **10 cm**. Cone grande: 36 × 20 ÷ 3 = 240π. Pequeno: 9 × 10 ÷ 3 = 30π. Diferença: **210π**.
+:::
+
+:::cp me
+Um copo em forma de tronco de cone tem raios de 4 cm e 2 cm e altura de 9 cm. O seu volume é de
+a) 60π cm³.
+b) 81π cm³.
+c) 84π cm³.
+d) 112π cm³.
+e) 252π cm³.
+= C | 9π ÷ 3 × (16 + 8 + 4) = 3 × 28 = 84. O valor 60π esquece o produto dos raios.
+:::
+
+:::atencao A média não resolve
+Usar o raio médio, 3, como se o copo fosse cilindro daria 9 × 9 = **81π**, perto, mas errado.
+:::
+
+:::cp ce
+O volume de um tronco de cone é a diferença entre os volumes de dois cones semelhantes.
+= C | Certo. É o cone inteiro menos o pequeno, retirado da ponta.
+:::
+
+# Cone com cilindro
+
+:::exemplo O silo
+Silo cilíndrico de raio **3 m** e altura **8 m**, com teto cônico de **2 m** de altura. Cilindro: 72π. Cone: 9 × 2 ÷ 3 = 6π. Total: **78π m³**.
+:::
+
+:::exemplo Quantos cones para encher
+Um cilindro de raio **5 cm** e altura **12 cm** é cheio com um copo cônico de **mesmo raio** e altura **6 cm**. Cilindro: 300π. Cone: 25 × 6 ÷ 3 = 50π. São **6** copos.
+:::
+
+:::cp me
+Um foguete de brinquedo é formado por um cilindro de raio 2 cm e altura 15 cm e um cone de mesma base e altura 6 cm. O volume total é de
+a) 60π cm³.
+b) 64π cm³.
+c) 68π cm³.
+d) 76π cm³.
+e) 84π cm³.
+= C | Cilindro: 4 × 15 = 60π. Cone: 4 × 6 ÷ 3 = 8π. O valor 84π não divide o cone por 3.
+:::
+
+:::cp ce
+Retirando-se de um cilindro de madeira um cone de mesma base e mesma altura, sobra metade da madeira.
+= E | Errado. O cone é 1/3 do cilindro. Sobram 2/3.
+:::
+
+# Resumo em pontos-chave
+
+- Corte paralelo à base: cones semelhantes.
+- Volume varia com o cubo da razão.
+- Vértice para baixo, metade da altura: 1/8.
+- Tronco: cone grande menos pequeno.
+- Fórmula: πh/3 vezes (R² + Rr + r²).
+- Sólido composto: some as partes.
+- Cone é 1/3 do cilindro de mesma base e altura.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um cone de 12 cm de altura e volume de 320 cm³ é cortado por um plano paralelo à base, a 6 cm do vértice. O volume do tronco que resta é de
+a) 40 cm³.
+b) 80 cm³.
+c) 160 cm³.
+d) 240 cm³.
+e) 280 cm³.
+= E | O cone pequeno tem 320 ÷ 8 = 40. Restam 280, isto é, 7/8 do total.
+:::
+
+:::cp ce
+Se todas as medidas de um cone são triplicadas, o volume fica 27 vezes maior.
+= C | Certo. O volume cresce com o cubo da razão: 3³ = 27.
+:::
+
+:::cp me
+Um funil cônico de raio 10 cm e altura 12 cm, cheio de água, é esvaziado em um cilindro de raio 5 cm. A altura da água no cilindro será de
+a) 4 cm.
+b) 8 cm.
+c) 12 cm.
+d) 16 cm.
+e) 48 cm.
+= D | 100 × 12 ÷ 3 = 400π. Dividido por 25π, resulta 16.
+:::
+
+:::cp ce
+Uma ampulheta tem dois cones iguais, unidos pelo vértice. No cone de baixo, com a base para baixo, a areia que chega até metade da altura, com a superfície plana, ocupa 1/8 dele.
+= E | Errado. O que está vazio é a ponta, que representa 1/8. A areia ocupa 7/8.
+:::
+
+:::cp me
+Um abajur em forma de tronco de cone tem raios de 20 cm e 10 cm e altura de 30 cm. O volume interno é de
+a) 21.000π cm³.
+b) 7.000π cm³.
+c) 6.750π cm³.
+d) 5.000π cm³.
+e) 3.000π cm³.
+= B | 30π ÷ 3 × (400 + 200 + 100) = 10 × 700 = 7.000.
+:::
+
+:::cp ce
+Um cone de raio 3 cm e altura 9 cm tem o mesmo volume que um cilindro de raio 3 cm e altura 3 cm.
+= C | Certo. Cone: 9 × 9 ÷ 3 = 27π. Cilindro: 9 × 3 = 27π.
+:::
+
+:::cp me
+Uma tenda tem parede cilíndrica de raio 4 m e altura 3 m, com teto cônico de 3 m de altura e mesmo raio. A área de lona, sem o piso, é de
+a) 20π m².
+b) 24π m².
+c) 36π m².
+d) 44π m².
+e) 60π m².
+= D | Parede: 2 × 4 × 3 = 24π. A geratriz do teto é 5: 4 × 5 = 20π. A soma é 44π.
+:::
+
+:::cp ce
+Em um cone cortado a 2/3 da altura, contados do vértice, a parte de cima tem 2/3 do volume.
+= E | Errado. A fração é (2/3)³ = 8/27, menos de um terço.
+:::

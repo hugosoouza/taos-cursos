@@ -1,0 +1,207 @@
+---
+id: pmd-mat-5-a19
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 19
+total: 24
+rotulo: Aula
+titulo: Quadriláteros: perímetros e áreas
+tempo: 60
+objetivos: Calcular a área de cada quadrilátero ; Distinguir perímetro e área ; Usar a diagonal do quadrado e do retângulo ; Trabalhar com trapézios
+cobre: 2684-5:19
+---
+# Introdução
+
+Dois terrenos com a **mesma cerca** podem ter áreas bem diferentes. Um quadrado de 10 m por 10 m e um corredor de 19 m por 1 m gastam os mesmos 40 m de arame. No primeiro dá para morar. No segundo, dá para estacionar motos em fila indiana.
+
+A aula traz as fórmulas de área dos quadriláteros e a diferença entre **contorno** e **superfície**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Retângulo e paralelogramo:** base × altura.
+- **Losango:** D × d ÷ **2**.
+- **Trapézio:** (B + b) × h ÷ **2**.
+- **Quadrado pela diagonal:** d² ÷ **2**.
+:::
+
+# Quadrado e retângulo
+
+:::fig Retângulo: base b, altura h e diagonal d, que é a hipotenusa de um triângulo retângulo.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 180" style="width:74mm;font-family:Inter,sans-serif"><polygon points="40,40 240,40 240,140 40,140" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><line x1="40" y1="140" x2="240" y2="40" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="5 3"/><text x="140" y="160" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">b</text><text x="252" y="94" font-size="13" fill="#0b2a5b" text-anchor="start" font-weight="600">h</text><text x="132" y="80" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">d</text></svg>
+:::
+
+| | Perímetro | Área | Diagonal |
+|---|---|---|---|
+| **Quadrado** | 4ℓ | ℓ² | ℓ√2 |
+| **Retângulo** | 2(b + h) | b × h | √(b² + h²) |
+
+:::exemplo Da diagonal à área
+Quadrado de diagonal **10 cm**: área 100 ÷ 2 = **50 cm²**. Não é preciso achar o lado.
+:::
+
+:::exemplo Razão entre os lados
+Um terreno retangular tem lados na razão **3 para 5** e perímetro de **160 m**. 2 × 8k = 160, e k = 10. Lados de **30** e **50 m**. Área: **1.500 m²**.
+:::
+
+:::cp me
+Um retângulo tem 15 cm de base e 17 cm de diagonal. A sua área é de
+a) 60 cm².
+b) 120 cm².
+c) 127,5 cm².
+d) 240 cm².
+e) 255 cm².
+= B | A altura é √(289 − 225) = 8, e 15 × 8 = 120. O valor 255 usa a diagonal como altura.
+:::
+
+:::cp ce
+Um quadrado de perímetro 36 m tem área de 81 m².
+= C | Certo. O lado é 9, e 9² = 81 metros quadrados.
+:::
+
+:::cp ce
+Dois retângulos de mesma área têm sempre o mesmo perímetro.
+= E | Errado. Um de 6 × 4 tem perímetro 20, e um de 12 × 2, 28. As áreas são iguais a 24.
+:::
+
+:::macete Cerca fixa, área máxima
+Entre os retângulos de **mesmo perímetro**, o de maior área é o **quadrado**.
+:::
+
+# Paralelogramo e losango
+
+:::doc Áreas
+**Paralelogramo:** base × altura. **Losango:** produto das diagonais ÷ 2.
+:::
+
+A altura do paralelogramo é a **perpendicular**, e não o lado inclinado. Cortando o triângulo de um lado e colando no outro, ele vira um **retângulo**.
+
+:::exemplo Losango por Pitágoras
+Lado **5 cm**, diagonal menor **6 cm**. Meia diagonal: 3. A outra metade: **4**. Diagonal maior: **8**. Área: 8 × 6 ÷ 2 = **24 cm²**.
+:::
+
+:::cp me
+Um paralelogramo tem lados de 12 cm e 7 cm, e a altura relativa ao lado de 12 cm mede 5 cm. A sua área é de
+a) 30 cm².
+b) 35 cm².
+c) 42 cm².
+d) 60 cm².
+e) 84 cm².
+= D | 12 × 5 = 60. O valor 84 multiplica os lados, e só valeria para o retângulo.
+:::
+
+:::cp ce
+Um losango de diagonais 10 cm e 8 cm tem área de 80 cm².
+= E | Errado. 10 × 8 ÷ 2 = 40. Oitenta é a área do retângulo que envolve o losango.
+:::
+
+# Trapézio
+
+:::fig Trapézio: bases B e b, paralelas, e altura h.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 180" style="width:74mm;font-family:Inter,sans-serif"><polygon points="95,40 205,40 270,140 30,140" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><line x1="95" y1="40" x2="95" y2="140" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="5 3"/><polygon points="95,130 105,130 105,140 95,140" fill="none" fill-opacity="1" stroke="#b4412f" stroke-width="1.6" stroke-linejoin="round"/><text x="150" y="32" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">b</text><text x="150" y="160" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">B</text><text x="105" y="95" font-size="13" fill="#b4412f" text-anchor="start" font-weight="600">h</text></svg>
+:::
+
+:::doc Área
+**A = (B + b) × h ÷ 2**, ou base média × altura.
+:::
+
+:::exemplo Trapézio isósceles
+Bases **20 cm** e **8 cm**, lados iguais de **10 cm**. A sobra da base maior: 20 − 8 = 12, **6** de cada lado. Altura: √(100 − 36) = **8**. Área: 28 × 8 ÷ 2 = **112 cm²**.
+:::
+
+:::cp me
+Um terreno em forma de trapézio retângulo tem bases de 30 m e 18 m, e o lado inclinado mede 20 m. A sua área é de
+a) 192 m².
+b) 288 m².
+c) 384 m².
+d) 480 m².
+e) 768 m².
+= C | A diferença das bases é 12, e a altura, √(400 − 144) = 16. 48 × 16 ÷ 2 = 384. O valor 480 usa o lado inclinado como altura.
+:::
+
+:::pegadinha Isósceles e retângulo não sobram igual
+No trapézio **isósceles**, a diferença das bases se divide entre os **dois** lados. No **retângulo**, fica **toda** de um lado só.
+:::
+
+:::cp ce
+Se um trapézio tem área de 60 cm² e bases de 7 cm e 5 cm, a sua altura é de 10 cm.
+= C | Certo. 12 × h ÷ 2 = 60, e h = 10 centímetros.
+:::
+
+# Resumo em pontos-chave
+
+- Perímetro é contorno; área é superfície.
+- Retângulo e paralelogramo: base vezes altura.
+- A altura é sempre perpendicular.
+- Quadrado: ℓ², ou d² ÷ 2, com d a diagonal.
+- Losango: diagonais multiplicadas, sobre 2.
+- Trapézio: soma das bases vezes altura, sobre 2.
+- Mesmo perímetro: o quadrado tem a maior área.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um losango tem lado de 13 cm e diagonal maior de 24 cm. A sua área é de
+a) 60 cm².
+b) 120 cm².
+c) 156 cm².
+d) 240 cm².
+e) 312 cm².
+= B | Meia diagonal 12, a outra metade 5, diagonal menor 10: 24 × 10 ÷ 2 = 120.
+:::
+
+:::cp ce
+Um quadrado de diagonal 6 cm tem área de 18 cm².
+= C | Certo. 6² ÷ 2 = 18, sem precisar do lado.
+:::
+
+:::cp me
+Com 60 m de cerca, a maior área retangular que se pode cercar é de
+a) 200 m².
+b) 216 m².
+c) 225 m².
+d) 400 m².
+e) 900 m².
+= C | O quadrado de lado 15 tem 225. Um de 18 × 12, com a mesma cerca, tem 216.
+:::
+
+:::cp ce
+O comprimento de um retângulo aumenta 10% e a largura diminui 10%. A área não se altera.
+= E | Errado. 1,1 × 0,9 = 0,99. A área diminui 1%.
+:::
+
+:::cp me
+Um retângulo tem perímetro de 46 cm e um lado 7 cm maior que o outro. A sua área é de
+a) 161 cm².
+b) 132 cm².
+c) 126 cm².
+d) 120 cm².
+e) 60 cm².
+= D | Os lados somam 23 e diferem em 7: 15 e 8. 15 × 8 = 120.
+:::
+
+:::cp ce
+Um trapézio de bases 9 m e 5 m e altura 4 m tem a mesma área de um retângulo de 7 m por 4 m.
+= C | Certo. A base média é 7, e as duas áreas são de 28 m².
+:::
+
+:::cp me
+Uma sala retangular de 8 m por 6 m tem uma faixa de tapete de 1 m de largura, encostada nas quatro paredes. A área do piso que fica sem tapete é de
+a) 20 m².
+b) 28 m².
+c) 35 m².
+d) 47 m².
+e) 24 m².
+= E | O centro mede 6 por 4: 24 m². O valor 35 tira 1 m de cada dimensão, e são 2.
+:::
+
+:::cp ce
+A área de um paralelogramo é igual ao produto dos seus dois lados, qualquer que seja o ângulo entre eles.
+= E | Errado. É base vezes altura. Só no retângulo a altura coincide com o lado.
+:::

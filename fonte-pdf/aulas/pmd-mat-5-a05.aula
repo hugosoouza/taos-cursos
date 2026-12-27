@@ -1,0 +1,209 @@
+---
+id: pmd-mat-5-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 5
+total: 24
+rotulo: Aula
+titulo: Cilindros: áreas e planificação
+tempo: 60
+objetivos: Abrir o cilindro e reconhecer as suas partes ; Calcular área lateral e área total ; Trabalhar com a seção meridiana ; Reconhecer o cilindro equilátero
+cobre: 2684-5:5
+---
+# Introdução
+
+Tire o rótulo de uma lata de milho com um corte reto, de cima a baixo. Estendido na mesa, ele é um **retângulo**. Com essa cena, a fórmula da área lateral deixa de ser decoreba, e ainda sobra o milho.
+
+Nesta aula, a **planificação** do cilindro, as áreas e a seção que passa pelo eixo. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Área lateral:** 2πrh, o rótulo da lata.
+- **Área total:** lateral + 2 tampas = 2πr(r + h).
+- **Seção meridiana:** retângulo de **2r por h**.
+- **Cilindro equilátero:** **h = 2r**. A seção é um **quadrado**.
+:::
+
+# O cilindro aberto
+
+:::fig Cilindro planificado: dois círculos e um retângulo. A base do retângulo é o comprimento da circunferência.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 226" style="width:77mm;font-family:Inter,sans-serif"><circle cx="150" cy="34" r="26" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="150" cy="196" r="26" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><rect x="50" y="61" width="200" height="108" fill="#dfe9f8" stroke="#0b2a5b" stroke-width="1.6"/><line x1="150" y1="34" x2="176" y2="34" stroke="#b4412f" stroke-width="1.6" /><text x="186" y="28" font-size="13" fill="#b4412f" text-anchor="start" font-weight="600">r</text><text x="150" y="120" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">2πr</text><text x="260" y="118" font-size="13" fill="#0b2a5b" text-anchor="start" font-weight="600">h</text></svg>
+:::
+
+| Parte | Forma | Área |
+|---|---|---|
+| **Lateral** | retângulo de 2πr por h | **2πrh** |
+| **Cada base** | círculo | **πr²** |
+| **Total** | tudo junto | 2πrh + 2πr² = **2πr(h + r)** |
+
+:::exemplo Uma lata
+Raio **3 cm**, altura **10 cm**. Lateral: 2π × 3 × 10 = **60π cm²**. Bases: 2 × 9π = **18π**. Total: **78π cm²**.
+:::
+
+:::cp ce
+A área lateral de um cilindro de raio 4 cm e altura 5 cm é de 40π cm².
+= C | Certo. Pela fórmula 2πrh, são 2 × π × 4 × 5 = 40π.
+:::
+
+:::cp me
+A área total de um cilindro de raio 5 cm e altura 8 cm é de
+a) 65π cm².
+b) 80π cm².
+c) 105π cm².
+d) 130π cm².
+e) 200π cm².
+= D | 2π × 5 × (8 + 5) = 130π. O valor 80π é só a lateral, e 200π é o número do volume.
+:::
+
+:::pegadinha Quantas tampas
+**Copo** ou **tambor aberto**: uma base só, 2πrh + πr². **Cano** ou **túnel**: nenhuma. **Lata fechada**: duas.
+:::
+
+:::exemplo O tanque sem tampa
+Raio **2 m**, altura **3 m**, aberto em cima, pintado **por fora**, com o fundo. Lateral: 12π. Fundo: 4π. Total: **16π m²**. Com π = 3,14: **50,24 m²**.
+:::
+
+:::cp ce
+Um cano aberto nas duas pontas, de raio 2 cm e comprimento 50 cm, tem superfície externa de 208π cm².
+= E | Errado. Cano não tem tampas: 2π × 2 × 50 = 200π. O valor 208π inclui duas bases que não existem.
+:::
+
+# O rótulo e o rolo
+
+:::exemplo Uma volta completa
+Um rolo compressor tem **1 m** de diâmetro e **2 m** de largura. Em uma volta, alisa um retângulo de π × 1 por 2: **2π m²**. Com π = 3,14, **6,28 m²**. Em 50 voltas, **314 m²**.
+:::
+
+:::cp me
+Um rolo de pintura tem 10 cm de diâmetro e 20 cm de comprimento. Com π = 3, em 5 voltas completas, sem repassar, ele cobre
+a) 600 cm².
+b) 1.500 cm².
+c) 3.000 cm².
+d) 6.000 cm².
+e) 7.500 cm².
+= C | Uma volta: 3 × 10 × 20 = 600 cm². Cinco voltas, 3.000.
+:::
+
+# A seção meridiana
+
+:::doc Seção meridiana
+Corte que passa pelo **eixo** do cilindro. É um **retângulo** de base igual ao **diâmetro** e altura **h**: área **2rh**.
+:::
+
+:::fig Seção meridiana: o retângulo obtido ao cortar o cilindro pelo eixo.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 185" style="width:70mm;font-family:Inter,sans-serif"><path d="M70 45 V155 A70 20 0 0 0 210 155 V45" fill="#dfe9f8" stroke="#0b2a5b" stroke-width="1.6"/><path d="M70 155 A70 20 0 0 1 210 155" fill="none" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><ellipse cx="140" cy="45" rx="70" ry="20" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" /><polygon points="70,45 210,45 210,155 70,155" fill="#f6d9d3" fill-opacity="0.6" stroke="#b4412f" stroke-width="1.6" stroke-linejoin="round"/><line x1="140" y1="45" x2="210" y2="45" stroke="#b4412f" stroke-width="1.8" /><circle cx="140" cy="45" r="3.2" fill="#b4412f"/><text x="174" y="39" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">r</text><text x="222" y="104" font-size="13" fill="#0b2a5b" text-anchor="start" font-weight="600">h</text><text x="140" y="108" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">2r × h</text></svg>
+:::
+
+:::exemplo Da seção à lateral
+Seção de área **30 cm²**: 2rh = 30. Lateral: π × 2rh = **30π cm²**. A lateral é sempre **π vezes** a seção meridiana.
+:::
+
+:::cp ce
+Se a seção meridiana de um cilindro tem área de 20 cm², a área lateral é de 20π cm².
+= C | Certo. A seção é 2rh, e a lateral, 2πrh. A segunda é π vezes a primeira.
+:::
+
+# O cilindro equilátero
+
+:::doc Equilátero
+Cilindro com **altura igual ao diâmetro**: h = 2r. A seção meridiana é um **quadrado**.
+:::
+
+| | Fórmula com h = 2r | Raio 3 cm |
+|---|---|---|
+| **Lateral** | 4πr² | 36π cm² |
+| **Total** | 6πr² | 54π cm² |
+| **Volume** | 2πr³ | 54π cm³ |
+
+:::cp ce
+Em um cilindro equilátero, a altura é igual ao raio.
+= E | Errado. A altura é igual ao diâmetro, isto é, ao dobro do raio.
+:::
+
+:::cp me
+A seção meridiana de um cilindro equilátero é um quadrado de 64 cm² de área. O volume do cilindro é de
+a) 32π cm³.
+b) 64π cm³.
+c) 128π cm³.
+d) 256π cm³.
+e) 512π cm³.
+= C | O lado do quadrado é 8: altura 8 e raio 4. V = 16 × 8 × π = 128π.
+:::
+
+# Resumo em pontos-chave
+
+- Lateral: 2πrh, um retângulo enrolado.
+- Total: lateral mais as bases que existirem.
+- Uma volta do rolo cobre a área lateral.
+- Seção meridiana: 2r por h.
+- Lateral é π vezes a seção meridiana.
+- Equilátero: h = 2r.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Para pintar só a parte lateral externa de um tanque cilíndrico de raio 2 m e altura 6 m, a área é de
+a) 12π m².
+b) 24π m².
+c) 28π m².
+d) 32π m².
+e) 48π m².
+= B | 2π × 2 × 6 = 24π. As bases não entram na conta.
+:::
+
+:::cp ce
+Dobrando-se o raio e mantendo-se a altura, a área lateral de um cilindro quadruplica.
+= E | Errado. Na área lateral, o raio não está ao quadrado: ela dobra. Quem quadruplica é o volume.
+:::
+
+:::cp me
+Um rótulo retangular de 31,4 cm por 12 cm envolve toda a lateral de uma lata, sem sobrepor, com a altura de 12 cm. Com π = 3,14, o raio da lata é de
+a) 2,5 cm.
+b) 5 cm.
+c) 6 cm.
+d) 10 cm.
+e) 15,7 cm.
+= B | 2πr = 31,4, e r = 31,4 ÷ 6,28 = 5. O valor 10 é o diâmetro.
+:::
+
+:::cp ce
+Um cilindro de raio 5 cm e altura 10 cm é equilátero.
+= C | Certo. O diâmetro é 10 cm, igual à altura.
+:::
+
+:::cp me
+Um copo cilíndrico, sem tampa, de raio 3 cm e altura 10 cm, tem superfície externa de
+a) 39π cm².
+b) 60π cm².
+c) 78π cm².
+d) 90π cm².
+e) 69π cm².
+= E | Lateral 60π mais uma base, 9π. O valor 78π inclui uma tampa que o copo não tem.
+:::
+
+:::cp ce
+A planificação de um cilindro reto é formada por um retângulo e dois círculos iguais.
+= C | Certo. O retângulo é a superfície lateral, e os círculos são as bases.
+:::
+
+:::cp me
+Uma chapa retangular de 40 cm por 20 cm é enrolada, unindo-se os lados de 20 cm, para formar a lateral de um cilindro. O volume desse cilindro é de
+a) 8.000/π cm³.
+b) 800/π cm³.
+c) 4.000/π cm³.
+d) 8.000π cm³.
+e) 16.000/π cm³.
+= A | A altura é 20, e 2πr = 40, com r = 20/π. V = π × 400/π² × 20 = 8.000/π.
+:::
+
+:::cp ce
+A área total de um cilindro equilátero de raio 2 cm é de 16π cm².
+= E | Errado. A altura é 4: 2π × 2 × (2 + 4) = 24π. O valor 16π é só o da lateral.
+:::

@@ -1,0 +1,227 @@
+---
+id: pmd-mat-5-a11
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 11
+total: 24
+rotulo: Aula
+titulo: Polígonos: nomes, elementos e diagonais
+tempo: 60
+objetivos: Reconhecer polígonos convexos e regulares ; Dar o nome pelo número de lados ; Calcular o número de diagonais ; Descobrir o polígono a partir das diagonais
+cobre: 2684-5:11
+---
+# Introdução
+
+A placa de **PARE** tem oito lados para ser reconhecida até de costas, coberta de lama ou de adesivo de banda. É um **octógono** regular, e é, possivelmente, o único polígono que todo motorista conhece pelo nome, embora nem todos lhe obedeçam.
+
+Esta aula apresenta os polígonos: nomes, elementos e a contagem das **diagonais**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Diagonais:** d = **n(n − 3) ÷ 2**.
+- **De um vértice** saem **n − 3** diagonais e formam-se **n − 2** triângulos.
+- **Regular** exige lados **e** ângulos iguais.
+- **Triângulo:** nenhuma diagonal. **Quadrilátero:** 2. **Pentágono:** 5. **Hexágono:** 9.
+:::
+
+# O que é um polígono
+
+:::doc Polígono
+Figura plana **fechada**, formada por **segmentos de reta** que não se cruzam. O número de lados é igual ao de vértices e ao de ângulos internos.
+:::
+
+- **Convexo:** todo segmento entre dois pontos de dentro fica inteiro dentro. Nenhum ângulo interno passa de 180°.
+- **Não convexo:** tem uma *entrada*, como a estrela ou a seta.
+- **Regular:** convexo, com todos os **lados** iguais e todos os **ângulos** iguais.
+
+| Lados | Nome | Lados | Nome |
+|---|---|---|---|
+| **3** | triângulo | **9** | eneágono |
+| **4** | quadrilátero | **10** | decágono |
+| **5** | pentágono | **11** | undecágono |
+| **6** | hexágono | **12** | dodecágono |
+| **7** | heptágono | **15** | pentadecágono |
+| **8** | octógono | **20** | icoságono |
+
+:::pegadinha Lados iguais não bastam
+O **losango** tem os quatro lados iguais e **não** é regular, porque os ângulos podem ser diferentes. O **retângulo** tem os quatro ângulos iguais e também **não** é, porque os lados podem variar. Só o **quadrado** cumpre as duas condições.
+:::
+
+:::cp ce
+Todo polígono com todos os lados iguais é regular.
+= E | Errado. Também é preciso que os ângulos sejam iguais. O losango é o contraexemplo.
+:::
+
+:::cp ce
+Um círculo não é um polígono.
+= C | Certo. Polígonos são formados por segmentos de reta, e o contorno do círculo é curvo.
+:::
+
+# As diagonais
+
+:::doc Diagonal
+Segmento que liga **dois vértices não consecutivos**. O número de diagonais de um polígono convexo de *n* lados é **n(n − 3) ÷ 2**.
+:::
+
+:::fig De um vértice do hexágono saem 3 diagonais, que o dividem em 4 triângulos.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 200" style="width:70mm;font-family:Inter,sans-serif"><polygon points="86.0,178.2 42.0,102.0 86.0,25.8 174.0,25.8 218.0,102.0 174.0,178.2" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><line x1="86.00000000000003" y1="178.2102355330306" x2="85.99999999999996" y2="25.789764466969416" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="4 3"/><line x1="86.00000000000003" y1="178.2102355330306" x2="173.99999999999994" y2="25.78976446696936" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="4 3"/><line x1="86.00000000000003" y1="178.2102355330306" x2="218.0" y2="101.99999999999997" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="4 3"/><circle cx="86.0" cy="178.2" r="2.6" fill="#0b2a5b"/><circle cx="42.0" cy="102.0" r="2.6" fill="#0b2a5b"/><circle cx="86.0" cy="25.8" r="2.6" fill="#0b2a5b"/><circle cx="174.0" cy="25.8" r="2.6" fill="#0b2a5b"/><circle cx="218.0" cy="102.0" r="2.6" fill="#0b2a5b"/><circle cx="174.0" cy="178.2" r="2.6" fill="#0b2a5b"/></svg>
+:::
+
+Por que **n − 3**? De cada vértice não sai diagonal para **ele mesmo** nem para os **dois vizinhos**. E a divisão por **2** existe porque cada diagonal foi contada nas duas pontas.
+
+:::exemplo Hexágono
+n = 6: 6 × 3 ÷ 2 = **9** diagonais. De cada vértice saem **3**.
+:::
+
+:::fig As 9 diagonais do hexágono.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 200" style="width:70mm;font-family:Inter,sans-serif"><polygon points="86.0,178.2 42.0,102.0 86.0,25.8 174.0,25.8 218.0,102.0 174.0,178.2" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><line x1="86.00000000000003" y1="178.2102355330306" x2="85.99999999999996" y2="25.789764466969416" stroke="#5b9bff" stroke-width="1" /><line x1="86.00000000000003" y1="178.2102355330306" x2="173.99999999999994" y2="25.78976446696936" stroke="#5b9bff" stroke-width="1" /><line x1="86.00000000000003" y1="178.2102355330306" x2="218.0" y2="101.99999999999997" stroke="#5b9bff" stroke-width="1" /><line x1="42.0" y1="102.00000000000001" x2="173.99999999999994" y2="25.78976446696936" stroke="#5b9bff" stroke-width="1" /><line x1="42.0" y1="102.00000000000001" x2="218.0" y2="101.99999999999997" stroke="#5b9bff" stroke-width="1" /><line x1="42.0" y1="102.00000000000001" x2="173.99999999999997" y2="178.2102355330306" stroke="#5b9bff" stroke-width="1" /><line x1="85.99999999999996" y1="25.789764466969416" x2="218.0" y2="101.99999999999997" stroke="#5b9bff" stroke-width="1" /><line x1="85.99999999999996" y1="25.789764466969416" x2="173.99999999999997" y2="178.2102355330306" stroke="#5b9bff" stroke-width="1" /><line x1="173.99999999999994" y1="25.78976446696936" x2="173.99999999999997" y2="178.2102355330306" stroke="#5b9bff" stroke-width="1" /><circle cx="86.0" cy="178.2" r="2.6" fill="#0b2a5b"/><circle cx="42.0" cy="102.0" r="2.6" fill="#0b2a5b"/><circle cx="86.0" cy="25.8" r="2.6" fill="#0b2a5b"/><circle cx="174.0" cy="25.8" r="2.6" fill="#0b2a5b"/><circle cx="218.0" cy="102.0" r="2.6" fill="#0b2a5b"/><circle cx="174.0" cy="178.2" r="2.6" fill="#0b2a5b"/></svg>
+:::
+
+| n | 3 | 4 | 5 | 6 | 7 | 8 | 10 | 12 | 20 |
+|---|---|---|---|---|---|---|---|---|---|
+| **Diagonais** | 0 | 2 | 5 | 9 | 14 | 20 | 35 | 54 | 170 |
+
+:::cp me
+O número de diagonais de um eneágono convexo é
+a) 18.
+b) 27.
+c) 36.
+d) 54.
+e) 63.
+= B | 9 × 6 ÷ 2 = 27. O valor 54 esquece a divisão por 2, e 36 conta também os lados.
+:::
+
+:::cp ce
+De cada vértice de um decágono convexo saem 8 diagonais.
+= E | Errado. Saem 10 − 3 = 7. Oito é o número de triângulos em que elas dividem o decágono.
+:::
+
+# Do número de diagonais ao polígono
+
+:::exemplo Equação
+Um polígono tem **44** diagonais. n(n − 3) = 88. Procure dois números com diferença 3 e produto 88: **11 e 8**. É o **undecágono**.
+:::
+
+:::exemplo Lados iguais a diagonais
+n(n − 3) ÷ 2 = n. Então n − 3 = 2, e n = **5**. Só o **pentágono**.
+:::
+
+:::macete Sem Bhaskara
+Dobre o número de diagonais e procure dois fatores com **diferença 3**. O maior é o número de lados.
+:::
+
+:::cp me
+Um polígono convexo tem 65 diagonais. O número dos seus lados é
+a) 10.
+b) 12.
+c) 13.
+d) 14.
+e) 15.
+= C | n(n − 3) = 130 = 13 × 10. O valor 10 é o outro fator, n − 3.
+:::
+
+:::cp ce
+O número de diagonais de um heptágono é o dobro do número dos seus lados.
+= C | Certo. São 7 × 4 ÷ 2 = 14, e 14 é o dobro de 7.
+:::
+
+# Diagonais e apertos de mão
+
+Diagonal é um problema de **contagem** com roupa de geometria. Ligar todos os vértices dois a dois dá **n(n − 1) ÷ 2** segmentos. Tirando os **n** lados, sobram as diagonais.
+
+:::exemplo A mesa redonda
+**8 pessoas** em volta de uma mesa cumprimentam todas, menos os dois vizinhos. São 8 × 5 ÷ 2 = **20** apertos de mão, o número de diagonais do octógono.
+:::
+
+:::pegadinha A diagonal que passa pelo centro
+Só há diagonais pelo **centro** em polígonos regulares de número **par** de lados, e são **n/2**. No hexágono, 3; no octógono, 4. No pentágono, **nenhuma**.
+:::
+
+:::cp me
+Em um dodecágono regular, o número de diagonais que não passam pelo centro é
+a) 6.
+b) 42.
+c) 48.
+d) 54.
+e) 60.
+= C | O total é 12 × 9 ÷ 2 = 54. Pelo centro passam 6. Restam 48.
+:::
+
+# Resumo em pontos-chave
+
+- Polígono: figura fechada, de segmentos de reta.
+- Regular: lados e ângulos iguais.
+- Diagonais: n(n − 3)/2.
+- De um vértice: n − 3 diagonais, n − 2 triângulos.
+- Para achar n: dobre e procure fatores com diferença 3.
+- Pentágono: 5 lados e 5 diagonais.
+- Pelo centro, com n par: n/2 diagonais.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O polígono convexo em que de cada vértice saem 9 diagonais tem
+a) 6 lados.
+b) 9 lados.
+c) 10 lados.
+d) 11 lados.
+e) 12 lados.
+= E | De cada vértice saem n − 3 diagonais: n − 3 = 9, e n = 12.
+:::
+
+:::cp ce
+Um pentadecágono convexo tem 90 diagonais.
+= C | Certo. 15 × 12 ÷ 2 = 90, pela fórmula das diagonais.
+:::
+
+:::cp me
+Um polígono convexo tem o número de diagonais igual ao triplo do número de lados. Ele é um
+a) eneágono.
+b) hexágono.
+c) octógono.
+d) decágono.
+e) dodecágono.
+= A | (n − 3) ÷ 2 = 3, e n = 9: são 27 diagonais e 9 lados.
+:::
+
+:::cp ce
+Todo retângulo é um polígono regular, porque tem os quatro ângulos iguais.
+= E | Errado. Faltam os lados iguais. Entre os retângulos, só o quadrado é regular.
+:::
+
+:::cp me
+As diagonais que saem de um só vértice dividem um polígono convexo em 10 triângulos. O polígono tem ao todo
+a) 9 diagonais.
+b) 35 diagonais.
+c) 44 diagonais.
+d) 54 diagonais.
+e) 108 diagonais.
+= D | n − 2 = 10, e n = 12. 12 × 9 ÷ 2 = 54. O valor 9 é o das que saem de cada vértice.
+:::
+
+:::cp ce
+Acrescentando-se um lado a um hexágono convexo, o número de diagonais aumenta em 5.
+= C | Certo. O hexágono tem 9, e o heptágono, 14. A diferença é 5.
+:::
+
+:::cp me
+Dez cidades estão dispostas como os vértices de um decágono regular, e as vizinhas já se ligam por estrada. Para ligar cada cidade diretamente a todas as outras, é preciso construir
+a) 17 estradas.
+b) 35 estradas.
+c) 45 estradas.
+d) 70 estradas.
+e) 90 estradas.
+= B | São as diagonais: 10 × 7 ÷ 2 = 35. O valor 45 inclui as dez que já existem.
+:::
+
+:::cp ce
+O triângulo é o único polígono que não tem diagonal.
+= C | Certo. Com n = 3, a fórmula dá zero. A partir de quatro lados, sempre há ao menos duas.
+:::

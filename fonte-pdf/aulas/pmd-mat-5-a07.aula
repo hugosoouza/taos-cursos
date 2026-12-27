@@ -1,0 +1,219 @@
+---
+id: pmd-mat-5-a07
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 7
+total: 24
+rotulo: Aula
+titulo: Cones: elementos, volume e áreas
+tempo: 60
+objetivos: Identificar raio, altura e geratriz ; Usar a relação entre geratriz, raio e altura ; Calcular o volume do cone ; Calcular as áreas e o ângulo da planificação
+cobre: 2684-5:7
+---
+# Introdução
+
+O cone de trânsito tem uma missão ingrata: ser visto por todos e atropelado por alguns. O sorvete na casquinha tem outra, mais nobre. Os dois terminam em **ponta**, e isso muda a conta: o cone ocupa só **um terço** do cilindro de mesma base e mesma altura.
+
+Nesta aula, os elementos, o volume e as áreas do cone reto. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Volume:** πr²h ÷ **3**. Terminou em ponta, divide por 3.
+- **Geratriz:** g² = r² + h². É a hipotenusa.
+- **Área lateral:** **πrg**. Use a geratriz, e não a altura.
+- **Área total:** πr(g + r).
+:::
+
+# Os elementos
+
+:::fig Cone reto: o raio r e a altura h são os catetos; a geratriz g é a hipotenusa.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 196" style="width:70mm;font-family:Inter,sans-serif"><path d="M60 165 L140 30 L220 165 A80 22 0 0 1 60 165" fill="#dfe9f8" stroke="#0b2a5b" stroke-width="1.6"/><path d="M60 165 A80 22 0 0 1 220 165" fill="none" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><line x1="140" y1="30" x2="140" y2="165" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="5 3"/><line x1="140" y1="165" x2="220" y2="165" stroke="#b4412f" stroke-width="1.6" /><polygon points="140,155 150,155 150,165 140,165" fill="none" fill-opacity="1" stroke="#b4412f" stroke-width="1.6" stroke-linejoin="round"/><text x="132" y="112" font-size="13" fill="#b4412f" text-anchor="end" font-weight="600">h</text><text x="180" y="160" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">r</text><text x="190" y="92" font-size="13" fill="#0b2a5b" text-anchor="start" font-weight="600">g</text></svg>
+:::
+
+:::doc Cone reto
+Sólido com **uma base circular** e um **vértice** situado bem acima do centro da base. A **altura** vai do vértice ao centro. A **geratriz** vai do vértice à circunferência da base.
+:::
+
+Girando um **triângulo retângulo** em torno de um cateto, obtém-se um cone: o cateto do eixo é a altura, o outro é o raio, e a hipotenusa, a geratriz.
+
+:::doc Relação fundamental
+**g² = r² + h²**
+:::
+
+:::exemplo Os ternos de sempre
+- r = 3, h = 4: **g = 5**.
+- r = 6, h = 8: **g = 10**.
+- r = 5, h = 12: **g = 13**.
+:::
+
+:::cp ce
+Em um cone reto, a geratriz é menor que a altura.
+= E | Errado. A geratriz é a hipotenusa do triângulo formado com o raio e a altura. É sempre a maior das três.
+:::
+
+:::cp me
+Um cone reto tem geratriz de 17 cm e raio de 8 cm. A sua altura é de
+a) 9 cm.
+b) 12 cm.
+c) 15 cm.
+d) 18,8 cm.
+e) 25 cm.
+= C | 17² − 8² = 289 − 64 = 225, e a raiz é 15.
+:::
+
+# O volume
+
+:::doc Volume do cone
+**V = π × r² × h ÷ 3**
+:::
+
+:::exemplo Direto
+Raio **6 cm**, altura **8 cm**: 36 × 8 ÷ 3 = 96. V = **96π cm³**.
+:::
+
+:::exemplo Pela geratriz
+Raio **5 cm**, geratriz **13 cm**. Primeiro, a altura: **12**. V = 25 × 12 ÷ 3 = **100π cm³**.
+:::
+
+:::pegadinha A geratriz no lugar da altura
+No volume, entra a **altura**. Na área lateral, a **geratriz**. O enunciado costuma dar uma delas e pedir a conta que usa a outra.
+:::
+
+:::cp ce
+Um cone e um cilindro têm a mesma base e a mesma altura. O volume do cone é a terça parte do volume do cilindro.
+= C | Certo. O do cilindro é πr²h, e o do cone, πr²h ÷ 3.
+:::
+
+:::cp me
+Um funil cônico tem 12 cm de diâmetro e 10 cm de altura. O seu volume é de
+a) 40π cm³.
+b) 120π cm³.
+c) 360π cm³.
+d) 480π cm³.
+e) 1.440π cm³.
+= B | O raio é 6: 36 × 10 ÷ 3 = 120. O valor 360π esquece a divisão por 3, e 480π usa o diâmetro como raio.
+:::
+
+# As áreas
+
+| Área | Fórmula | r = 3, h = 4, g = 5 |
+|---|---|---|
+| **Base** | πr² | 9π |
+| **Lateral** | **πrg** | 15π |
+| **Total** | πr(g + r) | 24π |
+
+:::exemplo O chapéu de festa
+Chapéu cônico de raio **8 cm** e altura **15 cm**, sem fundo. Geratriz: √(64 + 225) = **17**. Papel: π × 8 × 17 = **136π cm²**, cerca de **427 cm²**.
+:::
+
+:::cp me
+A área lateral de um cone reto de raio 6 cm e altura 8 cm é de
+a) 36π cm².
+b) 48π cm².
+c) 60π cm².
+d) 96π cm².
+e) 120π cm².
+= C | A geratriz é 10, e 6 × 10 = 60. O valor 48π usa a altura no lugar da geratriz.
+:::
+
+# O cone aberto
+
+:::fig Lateral do cone planificada: um setor de raio g, cujo arco é a circunferência da base.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 185" style="width:72mm;font-family:Inter,sans-serif"><path d="M140 120 L44.9 150.9 A100 100 0 1 1 235.1 150.9 Z" fill="#dfe9f8" stroke="#0b2a5b" stroke-width="1.6"/><path d="M119 127 A22 22 0 1 1 161 127" fill="none" stroke="#b4412f" stroke-width="1.6"/><text x="140" y="90" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">θ</text><text x="88" y="150" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">g</text><text x="140" y="14" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">arco = 2πr</text></svg>
+:::
+
+:::doc Ângulo do setor
+**θ = 360° × r ÷ g**
+:::
+
+:::exemplo Casquinha
+Raio **3**, geratriz **5**: 360 × 3 ÷ 5 = **216°**.
+:::
+
+:::macete Semicírculo vira cone
+Um **semicírculo** enrolado dá θ = 180°: então **g = 2r**. É o **cone equilátero**, de seção meridiana em forma de triângulo equilátero.
+:::
+
+:::cp ce
+Em um cone equilátero de raio 4 cm, a geratriz mede 8 cm.
+= C | Certo. A seção meridiana é um triângulo equilátero de lado igual ao diâmetro: g = 2r = 8.
+:::
+
+# Resumo em pontos-chave
+
+- Cone: uma base circular e um vértice.
+- Geratriz ao quadrado: raio ao quadrado mais altura ao quadrado.
+- Volume: πr²h dividido por 3.
+- Lateral: πrg. Total: πr(g + r).
+- Volume usa altura; lateral usa geratriz.
+- Setor da planificação: 360° vezes r sobre g.
+- Equilátero: g = 2r.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A área total de um cone reto de raio 5 cm e altura 12 cm é de
+a) 60π cm².
+b) 65π cm².
+c) 85π cm².
+d) 90π cm².
+e) 100π cm².
+= D | A geratriz é 13: 5 × (13 + 5) = 90. O valor 65π é só a lateral.
+:::
+
+:::cp ce
+Girando-se um triângulo retângulo de catetos 3 cm e 4 cm em torno do cateto de 4 cm, obtém-se um cone de volume 16π cm³.
+= E | Errado. O cateto do eixo é a altura: h = 4 e r = 3. V = 9 × 4 ÷ 3 = 12π. O valor 16π é o do giro em torno do outro cateto.
+:::
+
+:::cp me
+Um monte de areia tem a forma de um cone de 3 m de raio e 1,5 m de altura. Com π = 3,14, o volume é de
+a) 4,71 m³.
+b) 9,42 m³.
+c) 42,39 m³.
+d) 56,52 m³.
+e) 14,13 m³.
+= E | 3,14 × 9 × 1,5 ÷ 3 = 14,13. O valor 42,39 esquece de dividir por 3.
+:::
+
+:::cp ce
+Dobrando-se o raio de um cone e mantendo-se a altura, o volume dobra.
+= E | Errado. O raio está ao quadrado na fórmula. O volume fica quatro vezes maior.
+:::
+
+:::cp me
+Um copo de papel, cônico, tem 6 cm de diâmetro e 8 cm de altura. Com π = 3, a sua capacidade é de
+a) 24 mL.
+b) 72 mL.
+c) 144 mL.
+d) 216 mL.
+e) 288 mL.
+= B | O raio é 3: 3 × 9 × 8 ÷ 3 = 72 cm³ = 72 mL.
+:::
+
+:::cp ce
+A lateral de um cone de raio 2 cm e geratriz 8 cm, planificada, é um setor de 90°.
+= C | Certo. 360 × 2 ÷ 8 = 90 graus, um quarto de círculo.
+:::
+
+:::cp me
+Um cone tem volume de 48π cm³ e altura de 9 cm. O raio da base é de
+a) 16 cm.
+b) 8 cm.
+c) 5,3 cm.
+d) 4 cm.
+e) 2,3 cm.
+= D | r² = 48 × 3 ÷ 9 = 16, e r = 4.
+:::
+
+:::cp ce
+Se um cone e um cilindro têm a mesma base e o mesmo volume, a altura do cone é o triplo da altura do cilindro.
+= C | Certo. O cone tem o divisor 3. Para compensar, a altura tem de ser três vezes maior.
+:::

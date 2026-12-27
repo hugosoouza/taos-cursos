@@ -1,0 +1,204 @@
+---
+id: pmd-mat-5-a20
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 20
+total: 24
+rotulo: Aula
+titulo: Quadriláteros: problemas resolvidos
+tempo: 60
+objetivos: Decompor figuras em partes conhecidas ; Calcular áreas por diferença ; Resolver problemas de piso, moldura e terreno ; Montar equações com lados e áreas
+cobre: 2684-5:20
+---
+# Introdução
+
+O terreno do edital nunca é retangular. Ou tem forma de **L**, ou perdeu um canto, ou veio com uma piscina no meio que ninguém pediu. A saída é **recortar**: divida em figuras conhecidas, some, ou subtraia o que falta.
+
+Aula de prática, com os tipos de problema que juntam mais de uma figura. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Figura em L:** some dois retângulos ou subtraia o canto.
+- **Moldura e calçada:** área de fora **menos** área de dentro.
+- **Calçada de largura x em volta:** cada dimensão cresce **2x**.
+- **Caminho que corta o terreno:** junte as sobras e calcule de uma vez.
+:::
+
+# Recortar e somar
+
+:::exemplo O terreno em L
+Um retângulo de **20 m × 15 m** perdeu um canto de **8 m × 5 m**. Área: 300 − 40 = **260 m²**.
+E o perímetro? Continua **70 m**: o recorte troca dois trechos por outros dois **iguais**.
+:::
+
+:::cp ce
+Retirando-se um quadrado de 3 m de lado do canto de um terreno retangular de 12 m por 10 m, o perímetro passa a ser menor.
+= E | Errado. A área diminui, mas o perímetro continua em 44 m. Os dois lados retirados reaparecem para dentro.
+:::
+
+:::cp me
+Um galpão tem planta formada por um retângulo de 12 m × 8 m e, encostado a um dos lados de 8 m, um triângulo de altura 3 m, cuja base é todo esse lado. A área da planta é de
+a) 96 m².
+b) 100 m².
+c) 108 m².
+d) 114 m².
+e) 120 m².
+= C | 96 + 8 × 3 ÷ 2 = 96 + 12 = 108. O valor 120 esquece de dividir o triângulo por 2.
+:::
+
+# Molduras e calçadas
+
+:::exemplo A calçada da piscina
+Piscina de **10 m × 6 m**, com calçada de **1,5 m** em toda a volta. Por fora: 13 × 9 = 117. Por dentro: 60. Calçada: **57 m²**.
+:::
+
+:::pegadinha A largura entra duas vezes
+A calçada existe dos **dois** lados. 10 + 1,5 + 1,5 = **13**, e não 11,5.
+:::
+
+:::cp me
+Uma foto de 20 cm × 30 cm recebe uma moldura de 5 cm de largura em toda a volta. A área da moldura é de
+a) 275 cm².
+b) 500 cm².
+c) 600 cm².
+d) 875 cm².
+e) 1.200 cm².
+= C | Por fora, 30 × 40 = 1.200. Menos 600 da foto, sobram 600. O valor 275 soma 5 cm uma vez só.
+:::
+
+# Caminhos
+
+:::exemplo Os dois corredores
+Um jardim de **30 m × 20 m** é cortado por um caminho de **2 m** de largura no comprimento e outro, também de **2 m**, na largura. A parte verde, com os pedaços juntos: 28 × 18 = **504 m²**. Os caminhos: 600 − 504 = **96 m²**.
+Somando os caminhos: 60 + 40 − **4**. Os 4 m² do cruzamento seriam contados duas vezes.
+:::
+
+:::cp ce
+No exemplo do jardim, se cada caminho tivesse 3 m de largura, a parte verde teria 459 m².
+= C | Certo. São 27 × 17 = 459 metros quadrados.
+:::
+
+# Equações
+
+:::exemplo Lado e área
+O comprimento de um terreno tem **6 m a mais** que a largura, e a área é de **280 m²**. x(x + 6) = 280. Fatores com diferença 6: **14 e 20**. Perímetro: **68 m**.
+:::
+
+:::exemplo Aumentar os lados
+Um quadrado, com **2 m** a mais em cada lado, ganha **44 m²** de área. (x + 2)² − x² = 4x + 4 = 44, e x = **10 m**.
+:::
+
+:::cp me
+Um salão retangular tem o comprimento igual ao dobro da largura e área de 162 m². O seu perímetro é de
+a) 27 m.
+b) 36 m.
+c) 72 m.
+d) 81 m.
+e) 54 m.
+= E | 2x² = 162, e x = 9. Lados de 9 e 18, perímetro de 54. O valor 27 é o semiperímetro.
+:::
+
+:::cp ce
+Se a área de um quadrado aumenta de 100 m² para 121 m², cada lado aumentou 1 m.
+= C | Certo. O lado passou de 10 para 11 metros.
+:::
+
+# Custo e rendimento
+
+:::exemplo Quanto custa o piso
+Sala de **7,5 m × 4 m**, piso a **R$ 60** o metro quadrado, com **10%** a mais de perda. Área: 30. Com perda: 33. Custo: **R$ 1.980**.
+:::
+
+:::cp me
+Uma parede de 5 m × 3 m, com uma porta de 2 m × 0,8 m, receberá duas demãos de tinta. Cada litro cobre 8 m² por demão. O consumo é de
+a) 3,35 litros.
+b) 1,675 litro.
+c) 3,2 litros.
+d) 3,75 litros.
+e) 4,15 litros.
+= A | 15 − 1,6 = 13,4 m². Duas demãos, 26,8. 26,8 ÷ 8 = 3,35.
+:::
+
+:::cp ce
+Uma placa quadrada de 40 cm de lado cobre 0,16 m², e são necessárias 25 dessas placas para cobrir 4 m².
+= C | Certo. 0,4 × 0,4 = 0,16, e 4 ÷ 0,16 = 25.
+:::
+
+# Resumo em pontos-chave
+
+- Figura irregular: divida em partes conhecidas.
+- Canto retangular retirado: a área cai, e o perímetro não muda.
+- Moldura: área de fora menos a de dentro.
+- Largura em volta: soma-se duas vezes.
+- Caminhos cruzados: desconte o cruzamento.
+- Lados com relação dada: escreva uma equação.
+- Perda de 10%: multiplique por 1,1.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um pátio de 25 m × 16 m tem, no centro, um canteiro quadrado de 6 m de lado. A área livre é de
+a) 36 m².
+b) 364 m².
+c) 376 m².
+d) 394 m².
+e) 436 m².
+= B | 400 − 36 = 364 metros quadrados. O valor 436 soma, quando é preciso subtrair.
+:::
+
+:::cp ce
+Uma calçada de 1 m de largura em volta de um terreno quadrado de 10 m de lado, pelo lado de fora, tem 40 m² de área.
+= E | Errado. 12² − 10² = 44. Os quatro cantos, de 1 m² cada, não podem ser esquecidos.
+:::
+
+:::cp me
+Um terreno retangular de 40 m de frente foi vendido a R$ 250 o metro quadrado, por R$ 300.000. A profundidade do terreno é de
+a) 12 m.
+b) 25 m.
+c) 48 m.
+d) 30 m.
+e) 120 m.
+= D | 300.000 ÷ 250 = 1.200 m², e 1.200 ÷ 40 = 30.
+:::
+
+:::cp ce
+Dividindo-se um quadrado de 12 cm de lado em 9 quadrados iguais, cada um tem 16 cm² de área.
+= C | Certo. 144 ÷ 9 = 16. Cada quadradinho tem 4 cm de lado.
+:::
+
+:::cp me
+Três quadrados iguais, lado a lado, formam um retângulo de perímetro 64 cm. A área desse retângulo é de
+a) 64 cm².
+b) 128 cm².
+c) 192 cm².
+d) 256 cm².
+e) 768 cm².
+= C | Lados ℓ e 3ℓ: 8ℓ = 64, e ℓ = 8. Área: 3 × 64 = 192. O valor 768 conta 12 lados e não desconta os internos.
+:::
+
+:::cp ce
+Se cada lado de um terreno quadrado aumenta 5 m e a área aumenta 125 m², o lado original media 10 m.
+= C | Certo. 15² − 10² = 225 − 100 = 125 metros quadrados.
+:::
+
+:::cp me
+Uma folha retangular de 30 cm × 20 cm tem um quadrado de 4 cm de lado cortado em cada canto, e as abas são dobradas para formar uma caixa sem tampa. O volume da caixa é de
+a) 1.056 cm³.
+b) 1.664 cm³.
+c) 1.920 cm³.
+d) 2.144 cm³.
+e) 2.400 cm³.
+= A | O fundo mede 22 × 12, e a altura é 4: 22 × 12 × 4 = 1.056. O valor 1.664 tira 4 cm de cada lado, e são 8.
+:::
+
+:::cp ce
+A área de um retângulo de 8 cm por 5 cm é maior que a de um losango de diagonais 10 cm e 9 cm.
+= E | Errado. O retângulo tem 40, e o losango, 10 × 9 ÷ 2 = 45.
+:::

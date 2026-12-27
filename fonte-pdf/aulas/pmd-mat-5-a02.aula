@@ -1,0 +1,205 @@
+---
+id: pmd-mat-5-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 2
+total: 24
+rotulo: Aula
+titulo: Prismas triangulares e hexagonais
+tempo: 60
+objetivos: Calcular a área da base de cada prisma ; Achar a área lateral pelo perímetro ; Calcular volumes de prismas retos ; Trabalhar com a base hexagonal
+cobre: 2684-5:2
+---
+# Introdução
+
+A embalagem daquele chocolate suíço é um prisma **triangular**, e o lápis comum, um prisma **hexagonal**. Há uma razão prática para o lápis: o redondo rola da mesa e quebra a ponta. O hexagonal só quebra a ponta na véspera da prova.
+
+A fórmula do volume **não muda**. Muda a **área da base**, e é nela que está o trabalho. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Área lateral do prisma reto:** perímetro da base × altura.
+- **Área total:** lateral + **2** bases.
+- **Triângulo equilátero de lado ℓ:** área ℓ²√3/4.
+- **Hexágono regular:** são **6** triângulos equiláteros.
+:::
+
+# Prisma triangular
+
+:::fig Prisma reto de base triangular: catetos de 3 cm e 4 cm e altura de 10 cm.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 186" style="width:72mm;font-family:Inter,sans-serif"><polygon points="40.0,80.0 130.0,160.0 260.0,120.0 170.0,40.0" fill="#d3e0f4" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><line x1="40" y1="160" x2="170" y2="120" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><line x1="170" y1="120" x2="260" y2="120" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><line x1="170" y1="120" x2="170" y2="40" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><polygon points="40.0,160.0 130.0,160.0 40.0,80.0" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><polygon points="40,151 49,151 49,160 40,160" fill="none" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><text x="85" y="177" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">3</text><text x="32" y="124" font-size="13" fill="#0b2a5b" text-anchor="end" font-weight="600">4</text><text x="80" y="114" font-size="13" fill="#b4412f" text-anchor="start" font-weight="600">5</text><text x="204" y="156" font-size="13" fill="#0b2a5b" text-anchor="start" font-weight="600">10</text></svg>
+:::
+
+:::exemplo Base retângula
+Catetos **3 cm** e **4 cm**, altura do prisma **10 cm**.
+- **Área da base:** 3 × 4 ÷ 2 = **6 cm²**.
+- **Volume:** 6 × 10 = **60 cm³**.
+- **Lateral:** o terceiro lado é 5. Perímetro 12. 12 × 10 = **120 cm²**.
+- **Total:** 120 + 2 × 6 = **132 cm²**.
+:::
+
+:::pegadinha Duas alturas na mesma figura
+A altura do **triângulo** e a altura do **prisma** são medidas diferentes. A primeira entra na área da base. A segunda, no volume.
+:::
+
+:::cp me
+Um prisma reto tem por base um triângulo retângulo de catetos 6 cm e 8 cm. A sua altura é de 5 cm. O volume é de
+a) 70 cm³.
+b) 80 cm³.
+c) 120 cm³.
+d) 144 cm³.
+e) 240 cm³.
+= C | A base tem 6 × 8 ÷ 2 = 24 cm², e 24 × 5 = 120. O valor 240 esquece a divisão por 2.
+:::
+
+:::cp ce
+No prisma da questão anterior, a área lateral é de 120 cm².
+= C | Certo. O terceiro lado é 10. O perímetro é 24, e 24 × 5 = 120.
+:::
+
+# Base com triângulo equilátero
+
+:::doc Área do triângulo equilátero
+**A = ℓ²√3/4**, em que ℓ é o lado.
+:::
+
+:::exemplo Barraca
+Prisma triangular de base equilátera com lado **2 m** e comprimento **3 m**. Base: 4√3/4 = √3 m². Volume: **3√3 m³**, cerca de **5,2 m³**.
+:::
+
+:::cp ce
+A área de um triângulo equilátero de lado 4 cm é de 4√3 cm².
+= C | Certo. 4² × √3 ÷ 4 = 16√3 ÷ 4 = 4√3.
+:::
+
+# Prisma hexagonal
+
+:::fig Prisma hexagonal regular: a base se divide em seis triângulos equiláteros de lado ℓ.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" style="width:72mm;font-family:Inter,sans-serif"><line x1="70.0" y1="155.0" x2="109.99999999999997" y2="132.4833395016046" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><line x1="109.99999999999997" y1="132.4833395016046" x2="190.0" y2="132.4833395016046" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><line x1="190.0" y1="132.4833395016046" x2="230.0" y2="155.0" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><line x1="109.99999999999997" y1="132.4833395016046" x2="109.99999999999997" y2="22.483339501604604" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><line x1="190.0" y1="132.4833395016046" x2="190.0" y2="22.483339501604597" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><polygon points="70.0,45.0 110.0,67.5 110.0,177.5 70.0,155.0" fill="#d3e0f4" fill-opacity="0.7" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><polygon points="110.0,67.5 190.0,67.5 190.0,177.5 110.0,177.5" fill="#dfe9f8" fill-opacity="0.7" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><polygon points="190.0,67.5 230.0,45.0 230.0,155.0 190.0,177.5" fill="#d3e0f4" fill-opacity="0.7" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><polygon points="230.0,45.0 190.0,67.5 110.0,67.5 70.0,45.0 110.0,22.5 190.0,22.5" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><text x="150" y="196" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">ℓ</text><text x="238" y="104" font-size="13" fill="#0b2a5b" text-anchor="start" font-weight="600">h</text></svg>
+:::
+
+:::doc Base hexagonal regular
+**Área = 6 × ℓ²√3/4 = 3ℓ²√3/2.** Perímetro: **6ℓ**.
+:::
+
+:::exemplo Um pilar
+Lado da base **2 m**, altura **5 m**.
+- **Base:** 6 × 4√3/4 = **6√3 m²**.
+- **Volume:** 6√3 × 5 = **30√3 m³**.
+- **Lateral:** 12 × 5 = **60 m²**.
+:::
+
+:::cp me
+Um prisma hexagonal regular tem lado da base de 4 cm e altura de 10 cm. O seu volume é de
+a) 40√3 cm³.
+b) 60√3 cm³.
+c) 120√3 cm³.
+d) 240√3 cm³.
+e) 480√3 cm³.
+= D | Cada triângulo tem 16√3/4 = 4√3. Seis deles, 24√3. Multiplicado por 10, resulta 240√3.
+:::
+
+:::cp ce
+Em um prisma hexagonal regular reto, a área lateral é o perímetro da base multiplicado pela área da base.
+= E | Errado. A área lateral é o perímetro da base multiplicado pela altura do prisma.
+:::
+
+# Base em trapézio
+
+:::exemplo Piscina com fundo inclinado
+Piscina de **10 m** de comprimento e **4 m** de largura, com profundidade de **1 m** em uma ponta e **2 m** na outra.
+Vista de lado, é um **trapézio**: (1 + 2) × 10 ÷ 2 = 15 m². Esse trapézio é a base do prisma, e a largura, a sua altura: 15 × 4 = **60 m³**.
+:::
+
+:::macete Prisma deitado
+A base não precisa estar no chão. É a face que **se repete** igual, do começo ao fim.
+:::
+
+:::cp me
+Uma vala de 20 m de comprimento tem corte transversal em forma de trapézio, com 3 m de largura em cima, 1 m embaixo e 2 m de profundidade. O volume de terra retirado foi de
+a) 40 m³.
+b) 60 m³.
+c) 80 m³.
+d) 120 m³.
+e) 160 m³.
+= C | O trapézio tem (3 + 1) × 2 ÷ 2 = 4 m². Multiplicado por 20 m, resulta 80.
+:::
+
+# Resumo em pontos-chave
+
+- O volume é sempre base vezes altura.
+- Lateral do prisma reto: perímetro vezes altura.
+- Total: lateral mais duas bases.
+- Triângulo retângulo: catetos multiplicados, dividido por 2.
+- Equilátero: ℓ²√3/4.
+- Hexágono regular: seis equiláteros.
+- A base é a face que se repete.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um prisma reto tem base quadrada de lado 6 cm e altura de 10 cm. A sua área total é de
+a) 240 cm².
+b) 276 cm².
+c) 360 cm².
+d) 432 cm².
+e) 312 cm².
+= E | A lateral tem 24 × 10 = 240, e as duas bases, 72. O valor 276 conta uma base só.
+:::
+
+:::cp ce
+Um prisma triangular tem 5 faces e 9 arestas.
+= C | Certo. São 3 faces laterais e 2 bases; 3 × 3 = 9 arestas.
+:::
+
+:::cp me
+Um calço de porta é um prisma reto cuja base é um triângulo retângulo de catetos 12 cm e 5 cm. A sua largura é de 4 cm. O volume do calço é de
+a) 120 cm³.
+b) 60 cm³.
+c) 68 cm³.
+d) 156 cm³.
+e) 240 cm³.
+= A | A base tem 12 × 5 ÷ 2 = 30 cm², e 30 × 4 = 120.
+:::
+
+:::cp ce
+Dobrando-se só o lado da base de um prisma hexagonal regular, o volume dobra.
+= E | Errado. A área da base depende do quadrado do lado: fica quatro vezes maior, e o volume também.
+:::
+
+:::cp me
+Um prisma triangular reto tem volume de 90 cm³ e altura de 6 cm. A área da sua base é de
+a) 5 cm².
+b) 15 cm².
+c) 30 cm².
+d) 45 cm².
+e) 540 cm².
+= B | Base = volume ÷ altura: 90 ÷ 6 = 15.
+:::
+
+:::cp ce
+A área total de um prisma reto cuja base tem 20 cm² e perímetro de 18 cm, com altura de 10 cm, é de 200 cm².
+= E | Errado. A lateral tem 18 × 10 = 180, e as duas bases, 40. O total é 220. O valor 200 conta uma só base.
+:::
+
+:::cp me
+Um chocolate tem a forma de um prisma de base triangular equilátera, de lado 4 cm, e comprimento de 20 cm. Usando √3 = 1,7, o volume é de
+a) 68 cm³.
+b) 80 cm³.
+c) 136 cm³.
+d) 160 cm³.
+e) 272 cm³.
+= C | A base tem 4 × 1,7 = 6,8 cm², e 6,8 × 20 = 136.
+:::
+
+:::cp ce
+Um telhado em forma de prisma triangular, com triângulo de 8 m de base e 3 m de altura e comprimento de 10 m, envolve 120 m³.
+= C | Certo. O triângulo tem 8 × 3 ÷ 2 = 12 m², e 12 × 10 = 120.
+:::
