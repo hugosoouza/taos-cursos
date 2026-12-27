@@ -1,0 +1,193 @@
+---
+id: pmd-por-2-a15
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Língua Portuguesa
+materia_curta: Português
+assunto: Interpretação e coesão
+etapa: 15
+total: 19
+rotulo: Aula
+titulo: Resolução de prova (CODEVASF, 2024): texto informativo e cadeia de retomadas
+tempo: 60
+objetivos: Acompanhar um referente do início ao fim do texto ; Separar informação principal de detalhe ; Julgar itens sobre dados e relações de causa ; Reconhecer progressão temática
+cobre: 244-2:15
+---
+# Introdução
+
+Em um texto de dez linhas sobre um rio, a palavra *rio* pode aparecer uma única vez. Nas outras, ele é *o curso d'água*, *suas margens*, *ele*, *onde*, *esse gigante* ou apenas uma terminação de verbo. Quem não segue o fio lê dez assuntos em um texto que só tem um.
+
+A videoaula resolve a prova da CODEVASF de 2024. Este material trabalha com textos e itens **originais, escritos para treino**, sem reproduzir a prova. O foco é o texto **informativo**: o que ele diz, em que ordem, e como amarra uma frase na outra. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Siga o personagem:** circule o tema e ligue por setas tudo o que o retoma.
+- **Dado:** confira número, lugar e época. Um deles pode estar trocado.
+- **Sujeito oculto:** a banca pergunta quem pratica o verbo sem sujeito escrito.
+- **Causa declarada e causa suposta:** só vale a que o texto declara ou obriga a concluir.
+:::
+
+# Como o texto anda
+
+Todo texto informativo faz duas coisas ao mesmo tempo: **mantém** um assunto e **acrescenta** dados sobre ele. O que já se sabe é o **tema** da frase. O que se acrescenta é a **novidade**.
+
+| Modo de avançar | Como funciona | Exemplo |
+|---|---|---|
+| **tema constante** | o mesmo assunto recebe dados novos | *A caatinga é seca. **Ela** perde as folhas. **Esse bioma** ocupa...* |
+| **em cadeia** | a novidade de uma frase vira tema da seguinte | *A chuva enche o **açude**. **O açude** abastece a **vila**. **A vila**...* |
+| **tema dividido** | um assunto geral se abre em partes | *Há **dois períodos**. **O primeiro**... **O segundo**...* |
+
+Reconhecer o modo de avançar ajuda a prever a frase seguinte e a responder itens sobre **organização das ideias**.
+
+:::cp me
+"O posto recebeu uma ambulância. A ambulância atende três povoados. Os povoados ficam a uma hora da cidade." A progressão do trecho se dá
+a) por tema constante, pois todas as frases tratam do posto.
+b) por tema dividido em partes.
+c) por oposição entre as frases.
+d) em cadeia, pois a novidade de cada frase se torna o tema da seguinte.
+e) sem ligação entre as ideias.
+= D | Ambulância fecha a primeira frase e abre a segunda. O mesmo ocorre com povoados.
+:::
+
+# Principal e acessório
+
+Em um parágrafo informativo, uma frase **manda**. As outras explicam, exemplificam ou quantificam. É o **tópico frasal**, em geral a primeira. Para achá-lo, faça o teste do corte: retire uma frase e veja se o parágrafo perde o rumo. Se perdeu, ela era a principal.
+
+Itens de *ideia central* costumam oferecer um **detalhe verdadeiro**. Ele está no texto, e isso convence. Só que não é o centro.
+
+:::pegadinha Verdadeiro e fora de lugar
+Item: *A ideia central do texto é que o rio tem peixes.* O texto pode citar os peixes em uma linha. O detalhe é real. A classificação como ideia central é falsa, e o item está **errado**.
+:::
+
+# Primeiro texto
+
+:::doc Texto I · A água que não aparece
+Quem olha um rio cheio no fim das chuvas não vê a parte mais importante da história. Enquanto a correnteza chama a atenção, outra porção da água desce devagar pelo solo, preenche os espaços entre os grãos e se acumula em camadas subterrâneas. Esses reservatórios são os aquíferos.
+
+Eles funcionam como uma poupança. Na estação chuvosa, recebem depósito. Na seca, devolvem aos poucos o que guardaram e alimentam nascentes e rios que, sem esse reforço, poderiam desaparecer durante meses.
+
+A poupança, no entanto, depende do que acontece na superfície. Onde o solo foi coberto por asfalto e cimento, a água escorre depressa, causa enchente e não se infiltra. A mesma cidade que alaga em janeiro pode, por isso, sentir falta de água em agosto.
+:::
+
+**A cadeia do Texto I.** Siga a água subterrânea:
+
+| Expressão | Onde está | Retoma |
+|---|---|---|
+| *outra porção da água* | 1º parágrafo | parte da água da chuva |
+| *Esses reservatórios* | 1º parágrafo | *camadas subterrâneas* |
+| *Eles* | 2º parágrafo | *os aquíferos* |
+| *uma poupança* | 2º parágrafo | *os aquíferos*, por metáfora |
+| *esse reforço* | 2º parágrafo | a devolução da água guardada |
+| *A poupança* | 3º parágrafo | *os aquíferos* |
+
+:::cp ce
+No segundo parágrafo do Texto I, o pronome "Eles" retoma "os grãos".
+= E | Errado. Quem funciona como poupança, recebe e devolve água são os aquíferos, citados no fim do parágrafo anterior.
+:::
+
+:::cp ce
+A palavra "poupança", no Texto I, foi empregada em sentido figurado para explicar o papel dos aquíferos.
+= C | Certo. A comparação aproxima guardar e devolver dinheiro de guardar e devolver água. Depósito prolonga a imagem.
+:::
+
+:::cp ce
+De acordo com o Texto I, o asfalto e o cimento favorecem a recarga dos aquíferos.
+= E | Errado. O texto afirma o contrário: onde há asfalto e cimento, a água escorre depressa e não se infiltra.
+:::
+
+:::cp ce
+Infere-se do Texto I que enchente e falta de água podem ter uma causa comum.
+= C | Certo. A cobertura do solo impede a infiltração: a água sobra na chuva e falta na seca. É o sentido do último período.
+:::
+
+:::cp me
+A ideia central do Texto I é a de que
+a) as enchentes acontecem sempre em janeiro.
+b) a correnteza dos rios chama a atenção das pessoas.
+c) as nascentes desaparecem na estação chuvosa.
+d) o cimento deve ser proibido nas cidades.
+e) a água armazenada no subsolo sustenta rios na seca e depende da infiltração no solo.
+= E | Reúne os três parágrafos: o que são os aquíferos, para que servem e do que dependem. As demais trazem detalhe, inversão ou acréscimo.
+:::
+
+# Sujeito que não se vê
+
+*Na estação chuvosa, **recebem** depósito. Na seca, **devolvem** aos poucos o que **guardaram**.* São três verbos sem sujeito escrito. A terminação de plural e o contexto apontam para *eles*, os aquíferos. A isso se chama **elipse**.
+
+A banca gosta de perguntar se o sujeito é **indeterminado**. Não é: a terceira pessoa do plural só indetermina o sujeito quando **não há** termo anterior a que se ligar, como em *Roubaram meu carro*.
+
+:::cp ce
+Em "Na estação chuvosa, recebem depósito", o sujeito da forma verbal é indeterminado.
+= E | Errado. O sujeito está oculto e se recupera no período anterior: eles, os aquíferos.
+:::
+
+# Resumo em pontos-chave
+
+- Siga o tema: pronome, sinônimo, metáfora e elipse apontam para ele.
+- O texto avança por tema constante, em cadeia ou por divisão.
+- Tópico frasal é a frase que comanda o parágrafo.
+- Detalhe verdadeiro não é ideia central.
+- Sujeito oculto se recupera no texto; indeterminado, não.
+- Causa, só a que o texto declara ou obriga a concluir.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::doc Texto II · Sementes emprestadas
+Em algumas comunidades rurais, há uma casa pequena que guarda um bem difícil de repor. São as sementes crioulas, selecionadas pelas famílias a cada colheita e adaptadas ao lugar onde nasceram. O agricultor que precisa delas leva uma quantidade e, depois da safra, devolve um pouco mais do que levou. A essa casa dá-se o nome de banco de sementes.
+
+O acréscimo não é lucro. Ele garante que a reserva cresça e que haja o que emprestar se a chuva falhar para alguém. O banco, assim, guarda também um costume: o de contar com o vizinho.
+:::
+
+:::cp ce
+No Texto II, "delas", em "O agricultor que precisa delas", refere-se às sementes crioulas.
+= C | Certo. É o termo feminino plural de que o agricultor precisa. Famílias, também feminino plural, não caberia no sentido de levar uma quantidade.
+:::
+
+:::cp ce
+Segundo o Texto II, a devolução em quantidade maior serve para dar lucro a quem administra a casa.
+= E | Errado. O segundo parágrafo começa negando isso: o acréscimo não é lucro. Ele faz crescer a reserva.
+:::
+
+:::cp ce
+O pronome "Ele", no segundo parágrafo do Texto II, retoma "O acréscimo".
+= C | Certo. É o acréscimo que garante o crescimento da reserva. Lucro foi citado apenas para ser negado.
+:::
+
+:::cp ce
+O Texto II define "banco de sementes" depois de descrever o seu funcionamento.
+= C | Certo. O nome só aparece no fim do primeiro parágrafo, quando o leitor já sabe o que a casa guarda e como empresta.
+:::
+
+:::cp me
+No último período do Texto II, afirma-se que o banco guarda "também um costume" porque
+a) as sementes são guardadas do mesmo modo há séculos.
+b) o empréstimo e a devolução dependem da confiança entre vizinhos.
+c) o prédio é um patrimônio histórico.
+d) as famílias costumam plantar na mesma data.
+e) os vizinhos moram na mesma casa.
+= B | Os dois-pontos explicam: o costume de contar com o vizinho. Também soma esse valor ao das sementes.
+:::
+
+:::cp ce
+Em "adaptadas ao lugar onde nasceram", o pronome relativo "onde" poderia ser substituído por "em que", sem prejuízo da correção.
+= C | Certo. Lugar em que nasceram. Onde se refere a lugar, e em que é a sua forma equivalente.
+:::
+
+:::cp me
+O trecho "se a chuva falhar para alguém" apresenta
+a) a causa do acréscimo na devolução anterior.
+b) a consequência do crescimento da reserva.
+c) uma condição em que o empréstimo se torna necessário.
+d) a finalidade da construção da casa.
+e) uma comparação entre agricultores.
+= C | O se introduz hipótese. Se ela se cumprir, haverá o que emprestar.
+:::
+
+:::cp ce
+O Texto II é predominantemente narrativo, pois conta a história de um agricultor específico.
+= E | Errado. O agricultor representa qualquer um. O presente explica como o banco funciona: predomina a exposição.
+:::
