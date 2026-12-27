@@ -1,0 +1,247 @@
+---
+id: pmd-lodf-1-a31
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Lei Orgânica do Distrito Federal
+materia_curta: Lei Orgânica do DF
+assunto: Tributação e orçamento
+etapa: 31
+total: 39
+rotulo: Aula
+titulo: Finanças públicas e orçamento na LODF
+tempo: 60
+objetivos: Diferenciar PPA, LDO e LOA ; Memorizar os prazos de envio ; Aplicar as vedações orçamentárias ; Explicar emendas individuais e créditos adicionais
+cobre: 15962-1:31
+---
+# Introdução
+
+Orçamento público é a lista de compras de uma família de três milhões de pessoas, com a diferença de que comprar fora da lista pode dar processo. Quem quer entender por que o concurso sai em um ano e não no outro precisa conhecer essa lista.
+
+Esta aula cobre as **finanças** (arts. 143 a 146) e o **orçamento** (arts. 147 a 157). O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **PPA:** quatro anos. **LDO:** metas e prioridades. **LOA:** receita e despesa do ano.
+- **Iniciativa das três:** Poder **Executivo**.
+- **Banco do Tesouro:** **BRB**.
+- **Emendas individuais:** até **2%** da receita corrente líquida.
+:::
+
+# As finanças
+
+## O banco do Distrito Federal
+
+Toda receita do DF é recolhida ao **Banco de Brasília** (BRB), à conta do **Tesouro** (art. 144). O BRB é:
+
+- o **agente financeiro** do Tesouro distrital;
+- o banco onde ficam a **disponibilidade de caixa** e os recursos dos órgãos e entidades, salvo exceção legal;
+- quem **paga** a remuneração dos servidores, inclusive a custeada por **repasses da União** (§§ 4º e 5º).
+
+## Duodécimos
+
+:::doc Lei Orgânica do DF, art. 145 (parte)
+Os recursos financeiros correspondentes às dotações orçamentárias da **Câmara Legislativa**, do **Tribunal de Contas** e da **Defensoria Pública** do Distrito Federal são repassados em **duodécimos**, até o **dia 20** de cada mês [...].
+:::
+
+**Duodécimo** é a parte de **um doze avos** do ano: o dinheiro sai mês a mês, sem depender da boa vontade do governador.
+
+## Dívida
+
+- **Títulos** e **operações de crédito:** só com autorização **prévia** da **Câmara** (art. 146, § 3º).
+- **Posição da dívida:** o Executivo informa à Câmara até o **último dia de cada mês** (§ 4º).
+
+:::cp ce
+As dotações da Defensoria Pública do Distrito Federal são repassadas em duodécimos, até o dia vinte de cada mês.
+= C | Certo. É o art. 145, que inclui a Câmara Legislativa e o Tribunal de Contas.
+:::
+
+:::cp me
+O agente financeiro do Tesouro do Distrito Federal é
+a) o Banco de Brasília.
+b) o Banco do Brasil.
+c) a Caixa Econômica Federal.
+d) o Banco Central.
+e) o Tribunal de Contas do Distrito Federal.
+= A | É o art. 144, § 1º. O dispositivo também chama o banco de organismo de fomento das políticas públicas.
+:::
+
+# As três leis do orçamento
+
+:::doc Lei Orgânica do DF, art. 149, caput
+Leis de iniciativa do **Poder Executivo** estabelecerão: I - o **plano plurianual**; II - as **diretrizes orçamentárias**; III - os **orçamentos anuais**.
+:::
+
+| | PPA | LDO | LOA |
+|---|---|---|---|
+| **Nome** | plano plurianual | diretrizes orçamentárias | lei orçamentária anual |
+| **Horizonte** | **4 anos** | o ano seguinte | **1 ano** |
+| **Conteúdo** | diretrizes, **objetivos** e metas, por região | **metas e prioridades**; orienta a LOA | **receita** e **despesa** |
+| **Compatível com** | plano de ordenamento territorial | o **PPA** | o **PPA** e a **LDO** |
+
+:::exemplo Um batalhão novo
+O **PPA** prevê ampliar as unidades da região norte em quatro anos. A **LDO** coloca a obra entre as prioridades do ano que vem. A **LOA** reserva o dinheiro. Se a obra passa de um ano e **não** está no PPA, nem há lei que a inclua, ela **não** pode começar.
+:::
+
+## Prazos de envio e devolução
+
+| Projeto | O governador envia até | A Câmara devolve até o fim |
+|---|---|---|
+| **PPA** | **15 de setembro** do primeiro ano de mandato | da primeira **sessão legislativa** |
+| **LDO** | **7 meses e meio** antes do fim do exercício (**15 de maio**) | do **primeiro** período da sessão |
+| **LOA** | **3 meses e meio** antes do fim do exercício (**15 de setembro**) | do **segundo** período da sessão |
+
+:::macete Sete e meio, três e meio
+A **LDO** vem primeiro, com o prazo **maior** para o fim do ano: **7 e meio**. A **LOA** vem depois: **3 e meio**. Quem orienta chega antes.
+:::
+
+Se o Executivo **não** mandar a proposta da LOA no prazo, a Câmara usa como projeto a **lei vigente**, com valores corrigidos pela inflação (art. 150, § 12).
+
+:::cp ce
+O plano plurianual do Distrito Federal estabelece diretrizes, objetivos e metas para um horizonte de quatro anos.
+= C | Certo. É o art. 149, § 2º. As metas são definidas por região administrativa.
+:::
+
+:::cp me
+O projeto de lei de diretrizes orçamentárias do Distrito Federal deve ser enviado à Câmara Legislativa até
+a) três meses e meio antes do encerramento do exercício financeiro.
+b) sete meses e meio antes do encerramento do exercício financeiro.
+c) 15 de setembro do primeiro ano de mandato.
+d) trinta dias após o encerramento de cada bimestre.
+e) sessenta dias após a abertura da sessão legislativa.
+= B | É o art. 150, § 2º. A é o prazo da lei orçamentária anual, e C, o do plano plurianual.
+:::
+
+:::cp ce
+Se o governador não enviar a proposta orçamentária no prazo, o Distrito Federal fica sem orçamento até o ano seguinte.
+= E | Errado. O art. 150, § 12, manda considerar como projeto a lei orçamentária vigente, atualizada pela inflação.
+:::
+
+## O que a LOA contém
+
+São **três** orçamentos (art. 149, § 4º): **fiscal**, de **investimento** das empresas controladas e da **seguridade social**, que reúne **saúde**, **previdência** e **assistência social**.
+
+A LOA **não** trata de assunto **estranho** à receita e à despesa. É o princípio da **exclusividade**. As exceções são autorizar **crédito suplementar**, contratar **operação de crédito** e dizer como aplicar a **sobra** ou cobrir o **déficit**.
+
+:::cp ce
+A lei orçamentária anual do Distrito Federal pode criar cargos de policial, se houver receita prevista.
+= E | Errado. A lei orçamentária não pode conter dispositivo estranho à previsão da receita e à fixação da despesa (art. 149, § 11). Além disso, os cargos da PMDF são matéria de lei federal.
+:::
+
+# Emendas dos deputados
+
+## Emenda ao projeto da LOA
+
+Só é admitida se (art. 150, § 5º):
+
+- for **compatível** com o **PPA** e a **LDO**;
+- **indicar** os recursos, vindos de **anulação de despesa**;
+- **não** tirar dinheiro de **pessoal e encargos** nem do **serviço da dívida**.
+
+## Emendas individuais
+
+- **Limite:** **2%** da receita corrente líquida estimada no projeto (§ 15).
+- **Execução obrigatória** nos investimentos, no **ensino**, na **saúde**, na **infraestrutura urbana**, na **assistência social** e nas ações para **criança e adolescente**, salvo **impedimento técnico ou jurídico** (§ 16).
+- Execução **igualitária** e **impessoal**, sem importar quem é o autor (§ 18).
+
+:::exemplo Quanto dá em dinheiro
+Se a receita corrente líquida estimada for de **R$ 35 bilhões**, o teto das emendas individuais é de **R$ 700 milhões**. O valor de 35 bilhões é só para a conta.
+:::
+
+
+:::cp ce
+Uma emenda ao projeto de lei orçamentária pode retirar recursos do serviço da dívida para custear reforma de escola.
+= E | Errado. O art. 150, § 5º, II, exclui as anulações que incidam sobre dotações de pessoal, seus encargos e serviço da dívida.
+:::
+
+# O que é proibido
+
+O art. 151 tem **onze** vedações. As que rendem questão:
+
+| Proibido | Ressalva |
+|---|---|
+| **começar** programa fora da LOA | |
+| gastar **mais** que o crédito | |
+| operação de crédito **maior** que a despesa de capital | autorização por **maioria absoluta**, com fim preciso |
+| **vincular** receita de **imposto** | casos da **Constituição** |
+| crédito **suplementar** ou **especial** sem autorização e sem indicar recursos | |
+| **remanejar** recursos entre categorias ou órgãos | autorização da **Câmara** |
+| criar **fundo** | autorização da **Câmara** |
+
+## Créditos adicionais
+
+| Crédito | Serve para | Autorização |
+|---|---|---|
+| **suplementar** | **reforçar** dotação que existe | prévia, em lei; pode vir na própria LOA |
+| **especial** | despesa **sem** dotação | prévia, em lei específica |
+| **extraordinário** | despesa **imprevisível e urgente**, como na calamidade | a Câmara aprecia **depois**, em **30 dias** |
+
+:::pegadinha Extraordinário não espera
+*"A abertura de crédito extraordinário depende de autorização prévia da Câmara."* **Errado.** A urgência permite abrir **antes**, e a Câmara aprecia no prazo de **30 dias** (art. 151, § 3º).
+:::
+
+:::cp me
+Uma enchente destrói pontes no Distrito Federal, e não há dotação para a reconstrução imediata. O instrumento adequado é o crédito
+a) suplementar.
+b) especial.
+c) extraordinário.
+d) ordinário.
+e) de custeio.
+= C | O art. 151, § 3º, reserva esse crédito às despesas imprevisíveis e urgentes, como as decorrentes de calamidade pública.
+:::
+
+:::cp ce
+É vedada a vinculação da receita de impostos a órgão, fundo ou despesa, ressalvados os casos previstos na Constituição Federal.
+= C | Certo. É o art. 151, IV. Entre as ressalvas constitucionais estão os mínimos de saúde e de educação.
+:::
+
+# Transparência e pessoal
+
+- **Relatório resumido** da execução orçamentária: até o **trigésimo dia** depois de cada **bimestre** (art. 153).
+- **Acesso** da Câmara a **qualquer** informação da administração (art. 155).
+- **Aumento**, criação de cargos e contratação exigem **dotação** suficiente **e** autorização na **LDO** (art. 157, § 1º). A autorização na LDO é dispensada para **empresas públicas** e **sociedades de economia mista**.
+
+:::exemplo Por que o concurso demora
+Para nomear servidores, não basta o edital. É preciso **autorização** na LDO e **dinheiro** na LOA. Sem um dos dois, a admissão contraria o art. 157.
+:::
+
+:::cp ce
+Autarquia do Distrito Federal pode admitir servidores com base apenas em dotação orçamentária, sem autorização na lei de diretrizes orçamentárias.
+= E | Errado. O art. 157, § 1º, exige os dois requisitos. A dispensa da autorização vale só para empresas públicas e sociedades de economia mista.
+:::
+
+# Resumo em pontos-chave
+
+- **BRB:** agente financeiro do Tesouro e banco dos pagamentos.
+- **Duodécimos** até o **dia 20**: Câmara, Tribunal de Contas e Defensoria.
+- **PPA:** 4 anos, enviado até **15 de setembro** do primeiro ano.
+- **LDO:** **7 meses e meio** antes do fim do ano. **LOA:** **3 meses e meio**.
+- **Emendas individuais:** até **2%** da receita corrente líquida, com execução obrigatória nas áreas listadas.
+- Emenda **não** mexe em **pessoal** nem em **dívida**.
+- **Crédito extraordinário:** urgência; a Câmara aprecia em **30 dias**.
+- **Pessoal:** **dotação** e **autorização na LDO**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O projeto de lei do plano plurianual é de iniciativa da Câmara Legislativa.
+= E | Errado. O art. 149 dá ao Poder Executivo a iniciativa das três leis orçamentárias.
+:::
+
+:::cp me
+O relatório resumido da execução orçamentária é publicado até trinta dias após o encerramento de cada
+a) mês.
+b) trimestre.
+c) semestre.
+d) exercício.
+e) bimestre.
+= E | É o art. 153. A posição da dívida, essa sim, é enviada todo mês à Câmara (art. 146, § 4º).
+:::
+
+:::cp ce
+A contratação de operação de crédito externo pelo Distrito Federal depende de autorização prévia da Câmara Legislativa.
+= C | Certo. É o art. 146, § 3º, observadas também as normas federais.
+:::

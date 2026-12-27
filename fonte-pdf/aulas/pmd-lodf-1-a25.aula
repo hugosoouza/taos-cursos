@@ -1,0 +1,263 @@
+---
+id: pmd-lodf-1-a25
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Lei Orgânica do Distrito Federal
+materia_curta: Lei Orgânica do DF
+assunto: Poder Executivo
+etapa: 25
+total: 39
+rotulo: Aula
+titulo: Governador e Vice: eleição, posse e substituição
+tempo: 60
+objetivos: Reconhecer as condições de elegibilidade ; Aplicar as regras de turno, posse e vacância ; Ordenar a linha de substituição ; Resolver casos de ausência do governador
+cobre: 15962-1:25
+---
+# Introdução
+
+O governador do Distrito Federal acumula papéis: cuida de escola estadual, de buraco municipal e ainda é vizinho do presidente da República. Quando ele viaja, a pergunta é sempre a mesma: quem fica com a chave?
+
+Esta aula responde à pergunta e conta o caminho inteiro, da **eleição** à **vacância**. As atribuições e a responsabilidade ficam para a próxima. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Idade mínima:** **30** anos para governador e vice.
+- **Posse:** **6 de janeiro**, com tolerância de **10 dias**.
+- **Substituição:** vice, presidente da **Câmara Legislativa**, presidente do **TJDFT**.
+- **Vaga dupla:** eleição em **90 dias**; nos **dois últimos anos**, eleição pela **Câmara** em **30 dias**.
+- **Ausência:** licença se passar de **15 dias**.
+:::
+
+# Quem exerce o Poder Executivo
+
+:::doc Lei Orgânica do DF, art. 87
+O Poder Executivo é exercido pelo **Governador** do Distrito Federal, auxiliado pelos **Secretários de Estado** do Distrito Federal.
+:::
+
+O governador reúne as funções de chefe de **Estado-membro** e de **Município**. Por isso não existe **prefeito** em Brasília: a Constituição **proíbe** dividir o DF em Municípios (art. 32). Nas regiões, quem o representa é o **administrador regional**.
+
+## Condições de elegibilidade
+
+O art. 89 pede **seis**:
+
+- nacionalidade **brasileira**;
+- pleno exercício dos **direitos políticos**;
+- **domicílio eleitoral** no DF, pelo prazo fixado em lei;
+- **filiação** partidária;
+- **alistamento** eleitoral;
+- idade mínima de **30 anos**.
+
+| Cargo | Idade mínima |
+|---|---|
+| **Governador e Vice** | **30** |
+| Senador, Presidente | 35 |
+| Deputado Federal, **Distrital** ou Estadual | 21 |
+
+:::pegadinha Brasileiro nato?
+*"O governador deve ser brasileiro nato."* **Errado.** Pede-se nacionalidade **brasileira**, e o **naturalizado** serve. Cargo privativo de nato é lista da Constituição, no art. 12, § 3º, e governador **não** está nela.
+:::
+
+:::cp ce
+Brasileiro naturalizado pode ser eleito governador do Distrito Federal.
+= C | Certo. O art. 89, I, exige nacionalidade brasileira, sem restringir ao nato. O cargo não está na lista do art. 12, § 3º, da Constituição.
+:::
+
+:::cp ce
+A idade mínima para concorrer ao cargo de vice-governador do Distrito Federal é de trinta e cinco anos.
+= E | Errado. O art. 89, V, exige trinta anos para governador e vice-governador. Trinta e cinco é a idade para presidente da República e senador.
+:::
+
+# A eleição
+
+:::doc Lei Orgânica do DF, art. 88
+A eleição do governador e do vice-governador do Distrito Federal, para mandato de **4 anos**, realiza-se no **primeiro domingo de outubro**, em primeiro turno, e no **último domingo de outubro**, em segundo turno, se houver, do ano anterior ao do término do mandato de seus antecessores, e a **posse** ocorre em **6 de janeiro** do ano subsequente [...].
+:::
+
+- **Voto:** universal, **direto** e **secreto**.
+- **Chapa:** eleger o governador **importa** eleger o **vice** registrado com ele. Não há voto separado.
+- **Reeleição:** para **um único** período subsequente.
+
+## Um turno ou dois
+
+| Situação | Resultado |
+|---|---|
+| alguém passa da **metade** dos votos válidos | eleito no **primeiro** turno |
+| ninguém passa | **segundo** turno com os **dois** mais votados |
+| no segundo turno | vence quem tiver a **maioria** dos votos válidos |
+
+**Brancos e nulos não contam**. A maioria absoluta é calculada só sobre os votos **válidos**.
+
+:::exemplo Contando votos válidos
+De 1.000.000 de votos, 100.000 foram brancos ou nulos. Sobram **900.000** válidos. Quem fizer **450.001** vence no primeiro turno, mesmo sem ter metade do milhão.
+:::
+
+
+## Alguém sai antes do segundo turno
+
+Se houver **morte**, **desistência** ou **impedimento legal** de candidato antes do segundo turno, é convocado, entre os remanescentes, o de **maior votação**. Se houver **empate** no segundo lugar, qualifica-se o **mais idoso**.
+
+:::cp me
+Na eleição para governador do Distrito Federal, passaram ao segundo turno Alfa e Beta. Antes da votação, Beta desistiu. O terceiro colocado, Gama, tem a maior votação entre os que sobraram. Nesse caso,
+a) Alfa é declarado eleito, sem nova votação.
+b) faz-se nova eleição, desde o primeiro turno.
+c) o vice de Beta assume a candidatura automaticamente.
+d) a Câmara Legislativa escolhe o governador.
+e) Gama é convocado para disputar o segundo turno contra Alfa.
+= E | É o art. 90, § 2º. A convocação alcança o de maior votação entre os remanescentes, em caso de morte, desistência ou impedimento legal.
+:::
+
+:::cp ce
+Na apuração da maioria absoluta para eleger o governador, computam-se os votos em branco e excluem-se os nulos.
+= E | Errado. O art. 90 exclui os dois: não são computados os votos em branco e os nulos.
+:::
+
+# A posse
+
+:::doc Lei Orgânica do DF, art. 91
+O Governador e o Vice-Governador do Distrito Federal tomarão posse em sessão da **Câmara Legislativa**, quando prestarão o compromisso de manter, defender e cumprir a **Constituição Federal** e a **Lei Orgânica**, observar as leis e promover o bem geral do povo do Distrito Federal. Parágrafo único. Se, decorridos **dez dias** da data fixada para a posse, o Governador ou o Vice-Governador do Distrito Federal, **salvo motivo de força maior**, não tiver assumido o cargo, este será declarado **vago**.
+:::
+
+- **Onde:** na **Câmara Legislativa**, e não no Tribunal de Justiça.
+- **Declaração pública de bens:** no ato da **posse** e no **término** do mandato (art. 97).
+- **Residência:** os dois **devem** morar no DF (art. 95).
+
+:::pegadinha 1º de janeiro
+A data antiga era **1º de janeiro**. A Emenda Constitucional nº **111/2021** mudou a posse dos governadores para **6 de janeiro**, e a Lei Orgânica já foi ajustada. A posse do presidente da República é no dia **5**.
+:::
+
+:::cp ce
+Passados dez dias da data da posse sem que o governador eleito assuma, por motivo de força maior, o cargo é declarado vago.
+= E | Errado. A força maior é justamente a exceção do art. 91, parágrafo único. Sem ela, o cargo seria declarado vago.
+:::
+
+# Quem fica com a chave
+
+O **vice** tem dois papéis (art. 92):
+
+- **substitui** na **ausência** ou no **impedimento**, que são situações **temporárias**;
+- **sucede** em caso de **vaga**, que é **definitiva**.
+
+:::doc Lei Orgânica do DF, art. 93
+Em caso de impedimento do Governador e do Vice-Governador, ou de vacância dos respectivos cargos, serão **sucessivamente** chamados ao exercício da chefia do Poder Executivo o **Presidente da Câmara Legislativa** e o **Presidente do Tribunal de Justiça** do Distrito Federal e Territórios.
+:::
+
+| Ordem | Quem assume |
+|---|---|
+| **1º** | **Vice-Governador** |
+| **2º** | Presidente da **Câmara Legislativa** |
+| **3º** | Presidente do **TJDFT** |
+
+Só o **vice** fica em **definitivo**. Os outros dois exercem o cargo **até** o titular voltar ou até a nova eleição.
+
+:::cp me
+Estão impedidos, ao mesmo tempo, o governador, o vice-governador e o presidente da Câmara Legislativa. A chefia do Executivo será exercida pelo
+a) Presidente do Tribunal de Contas do Distrito Federal.
+b) Presidente do Tribunal de Justiça do Distrito Federal e Territórios.
+c) Procurador-Geral do Distrito Federal.
+d) Secretário de Estado mais antigo.
+e) Presidente do Supremo Tribunal Federal.
+= B | É a ordem do art. 93. O Tribunal de Contas e a Procuradoria-Geral não entram na linha de substituição.
+:::
+
+## Os dois cargos vagos
+
+:::doc Lei Orgânica do DF, art. 94
+Vagando os cargos de Governador e Vice-Governador do Distrito Federal, se fará eleição **noventa dias** depois de aberta a **última** vaga. § 1º Ocorrendo a vacância nos **últimos dois anos** do mandato, a eleição para ambos os cargos será feita **trinta dias** depois da última vaga, pela **Câmara Legislativa**, na forma da Lei. § 2º Em qualquer dos casos, os eleitos deverão **completar o período** de seus antecessores.
+:::
+
+| Quando vagam os dois | Prazo | Quem vota |
+|---|---|---|
+| nos **dois primeiros** anos | **90 dias** | o **povo** (eleição **direta**) |
+| nos **dois últimos** anos | **30 dias** | a **Câmara** (eleição **indireta**) |
+
+:::macete Longe do fim, o povo
+Falta **muito** mandato: vale a pena chamar o **povo**, em 90 dias. Falta **pouco**: a **Câmara** resolve, em 30.
+:::
+
+:::exemplo Mandato-tampão
+O governador renuncia no **terceiro** ano, e o vice morre dois meses depois. O prazo conta da **última** vaga, a do vice. A Câmara elege os novos titulares em **30 dias**, e eles ficam só até o fim do mandato **original**. Não ganham quatro anos novos.
+:::
+
+:::cp me
+Vagaram os cargos de governador e vice-governador no terceiro ano do mandato. A Lei Orgânica determina eleição
+a) pela Câmara Legislativa, trinta dias depois da última vaga.
+b) direta, noventa dias depois da última vaga.
+c) direta, trinta dias depois da primeira vaga.
+d) pela Câmara Legislativa, noventa dias depois da primeira vaga.
+e) pelo Congresso Nacional, em sessão conjunta.
+= A | O terceiro ano está nos últimos dois do mandato. Aplica-se o art. 94, § 1º. A eleição direta em noventa dias é a regra dos dois primeiros anos.
+:::
+
+:::cp ce
+Os eleitos para suceder governador e vice, em caso de dupla vacância, iniciam novo mandato de quatro anos.
+= E | Errado. O art. 94, § 2º, manda completar o período dos antecessores.
+:::
+
+# Viagem, férias e outros cargos
+
+## Ausência do Distrito Federal
+
+:::doc Lei Orgânica do DF, art. 96
+O Governador e o Vice-Governador **não poderão**, sem licença da **Câmara Legislativa**, ausentar-se do **Distrito Federal** por período **superior a quinze dias**, sob pena de **perda do cargo**. § 1º A licença a que se refere o caput deverá ser **justificada**. § 2º O Governador e o Vice-Governador do Distrito Federal poderão afastar-se durante **trinta dias**, a título de **férias**, em cada ano de seu mandato.
+:::
+
+- Até **15** dias: **sem** licença.
+- **16** dias ou mais: licença **justificada**.
+- **Férias:** **30 dias** por ano de mandato.
+
+## Proibições e outro cargo
+
+As proibições dos **deputados distritais**, do art. 62, valem para o governador e o vice, **no que couber** (art. 98).
+
+O governador que **assumir** outro cargo ou função na administração **perde o mandato** (art. 99). A exceção é a **posse** por **concurso público**: ele toma posse e fica afastado do cargo, conforme o art. 38 da Constituição.
+
+:::cp ce
+O governador do Distrito Federal precisa de licença da Câmara Legislativa para viajar por dez dias ao exterior.
+= E | Errado. A licença do art. 96 é exigida para ausência superior a quinze dias.
+:::
+
+:::cp ce
+O governador que se ausentar do Distrito Federal por vinte dias, sem licença da Câmara Legislativa, sujeita-se à perda do cargo.
+= C | Certo. É a consequência do art. 96, caput, para a ausência superior a quinze dias sem licença.
+:::
+
+# Resumo em pontos-chave
+
+- **Chefia:** governador, com auxílio dos **Secretários de Estado**.
+- **Elegibilidade:** brasileiro, nato ou naturalizado, com **30 anos** e filiação partidária.
+- **Eleição:** outubro, dois turnos, sem contar **brancos** e **nulos**. Vice na mesma **chapa**. **Uma** reeleição.
+- **Posse:** **6 de janeiro**, na Câmara. Passados **10 dias** sem assumir, cargo vago, salvo **força maior**.
+- **Linha:** vice, presidente da **Câmara**, presidente do **TJDFT**.
+- **Vaga dupla:** **90 dias** e voto direto; nos **dois últimos anos**, **30 dias** e voto da **Câmara**. Os eleitos **completam** o mandato.
+- **Ausência:** mais de **15 dias**, só com licença. **Férias:** 30 dias por ano.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O vice-governador substitui o governador em caso de impedimento e o sucede em caso de vaga.
+= C | Certo. É o art. 92. Substituir é temporário; suceder é definitivo.
+:::
+
+:::cp ce
+No Distrito Federal, o eleitor vota separadamente para governador e para vice-governador.
+= E | Errado. O art. 88, § 1º, diz que a eleição do governador importa a do vice registrado com ele.
+:::
+
+:::cp me
+O governador e o vice-governador do Distrito Federal tomam posse
+a) em sessão do Tribunal de Justiça, no dia 1º de janeiro.
+b) em sessão do Congresso Nacional, no dia 5 de janeiro.
+c) em sessão do Tribunal Regional Eleitoral, no dia da diplomação.
+d) em sessão da Câmara Legislativa, no dia 6 de janeiro.
+e) em sessão da Câmara Legislativa, no dia 1º de fevereiro.
+= D | São os arts. 88 e 91. No dia 1º de fevereiro começam as reuniões ordinárias da Câmara, pelo art. 65.
+:::
+
+:::cp ce
+O governador e o vice devem fazer declaração pública de bens na posse e no término do mandato.
+= C | Certo. É o art. 97. Os dois também estão na lista da declaração anual, do art. 19, § 3º.
+:::
