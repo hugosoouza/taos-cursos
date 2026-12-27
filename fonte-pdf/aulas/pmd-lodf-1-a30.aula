@@ -1,0 +1,265 @@
+---
+id: pmd-lodf-1-a30
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Lei Orgânica do Distrito Federal
+materia_curta: Lei Orgânica do DF
+assunto: Tributação e orçamento
+etapa: 30
+total: 39
+rotulo: Aula
+titulo: Tributação na LODF: tributos e limites ao poder de tributar
+tempo: 60
+objetivos: Listar os tributos do Distrito Federal ; Aplicar legalidade, anterioridade e irretroatividade ; Reconhecer as imunidades ; Diferenciar imunidade de isenção
+cobre: 15962-1:30
+---
+# Introdução
+
+Ninguém paga imposto sorrindo, mas dá para acertar questão sobre ele com alguma alegria. O Distrito Federal cobra o que o **Estado** cobra **e** o que o **Município** cobra, e a Lei Orgânica diz até onde ele pode ir.
+
+Esta aula trata dos **tributos**, dos **limites** ao poder de tributar e dos **impostos** do DF (arts. 125 a 142). As finanças e o orçamento ficam para a próxima. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Competência cumulativa:** impostos de **Estado** e de **Município**.
+- **Seis impostos:** ITCD, ICMS, IPVA, IPTU, ITBI e ISS.
+- **Anterioridade:** ano seguinte **e** noventa dias.
+- **Isenção:** lei específica e **dois terços** da Câmara.
+:::
+
+# Os tributos do Distrito Federal
+
+:::doc Lei Orgânica do DF, art. 125 (resumo dos incisos)
+Compete ao Distrito Federal instituir: I - **impostos** de sua competência; II - **taxas**, pelo exercício do **poder de polícia** ou pela utilização, efetiva ou potencial, de serviços públicos **específicos e divisíveis**; III - **contribuição de melhoria**, decorrente de **obras públicas**; IV - contribuição para o custeio do serviço de **iluminação pública**; V - contribuição **previdenciária**, cobrada de servidores, aposentados e pensionistas.
+:::
+
+| Tributo | Pergunta que ele responde |
+|---|---|
+| **Imposto** | você tem ou faz algo que revela riqueza? |
+| **Taxa** | o DF fiscalizou você ou lhe ofereceu um serviço **divisível**? |
+| **Contribuição de melhoria** | uma **obra** valorizou o seu imóvel? |
+| **Iluminação pública** | você se beneficia do serviço da cidade? |
+| **Previdenciária** | você participa do regime próprio de previdência? |
+
+:::exemplo Serviço divisível
+A **coleta de lixo domiciliar** pode ser medida imóvel por imóvel: cabe **taxa** (Súmula Vinculante 19). A **iluminação** da rua serve a todos ao mesmo tempo: não cabe taxa (Súmula Vinculante 41), e por isso existe a **contribuição** própria.
+:::
+
+## Regras dos parágrafos
+
+- Impostos: **caráter pessoal** e graduação pela **capacidade econômica**, **sempre que possível**.
+- Taxa **não** pode ter **base de cálculo** própria de imposto.
+- A contribuição de iluminação pode vir na **fatura de energia**.
+- A previdenciária **não** pode ter alíquota **menor** que a dos servidores da **União**.
+
+:::atencao Câmeras de segurança e contribuição
+Desde a Emenda Constitucional nº **132/2023**, o art. 149-A da Constituição permite usar a contribuição também em **sistemas de monitoramento** para segurança e preservação de logradouros públicos. O texto da Lei Orgânica cita só a iluminação.
+:::
+
+:::cp ce
+O Distrito Federal pode cobrar taxa pelo serviço de iluminação pública das ruas.
+= E | Errado. O serviço não é divisível, e a Súmula Vinculante 41 proíbe a taxa. O custeio vem da contribuição do art. 125, IV.
+:::
+
+:::cp me
+A contribuição de melhoria pressupõe
+a) a fiscalização de estabelecimento comercial.
+b) a compra de veículo novo.
+c) a realização de obra pública.
+d) a prestação de serviço de telefonia.
+e) a transmissão de imóvel por herança.
+= C | É o art. 125, III. A fiscalização pode gerar taxa, e a herança é fato gerador do ITCD.
+:::
+
+# Os limites ao poder de tributar
+
+O art. 128 é a **defesa** do contribuinte. Os princípios principais:
+
+| Princípio | O que proíbe |
+|---|---|
+| **Legalidade** | exigir ou **aumentar** tributo sem **lei** |
+| **Isonomia** | tratar de modo desigual quem está em situação **equivalente** |
+| **Irretroatividade** | cobrar por fatos **anteriores** à lei |
+| **Anterioridade anual** | cobrar no **mesmo exercício** da publicação da lei |
+| **Anterioridade nonagesimal** | cobrar **antes de 90 dias** da publicação |
+| **Não confisco** | usar tributo para **tomar** o patrimônio |
+| **Liberdade de tráfego** | limitar a passagem de pessoas e bens, **salvo pedágio** |
+
+## As duas anterioridades somadas
+
+A regra é esperar **as duas**: o **ano seguinte** e os **noventa dias**. Vale a data que cair **por último**.
+
+:::exemplo Lei publicada em novembro
+Uma lei aumenta a alíquota do IPVA e sai em **20 de novembro**. O ano seguinte começa em 1º de janeiro, mas os noventa dias só terminam em **18 de fevereiro**. A alíquota nova vale a partir daí, e não desde janeiro.
+:::
+
+
+**Exceções** da própria Lei Orgânica:
+
+- **Contribuição previdenciária:** dispensa a anterioridade **anual** (§ 5º). Espera só os 90 dias.
+- **Base de cálculo do IPVA e do IPTU:** dispensa os **90 dias** (§ 6º). Espera só o ano seguinte.
+
+:::pegadinha Base de cálculo não é alíquota
+A dispensa dos noventa dias vale para a **base de cálculo** do IPVA e do IPTU, isto é, o **valor** do carro ou do imóvel. Aumento de **alíquota** respeita as **duas** esperas.
+:::
+
+:::juris Súmula Vinculante 50 do STF
+Norma que só altera o **prazo de recolhimento** do tributo **não** se sujeita ao princípio da anterioridade.
+:::
+
+:::cp ce
+Lei distrital publicada em dezembro, que aumenta a alíquota do IPVA, pode ser aplicada a partir de 1º de janeiro seguinte.
+= E | Errado. Faltam os noventa dias. A dispensa do art. 128, § 6º, alcança apenas a fixação da base de cálculo do IPVA e do IPTU.
+:::
+
+:::cp ce
+O Distrito Federal pode aumentar tributo por decreto, se houver urgência.
+= E | Errado. O art. 128, I, exige lei. A legalidade não tem exceção por urgência nesse texto.
+:::
+
+:::cp me
+Uma lei tributária alcançou vendas feitas dois meses antes de sua vigência. Foi violado o princípio da
+a) capacidade contributiva.
+b) irretroatividade.
+c) anterioridade nonagesimal, e só ele.
+d) liberdade de tráfego.
+e) progressividade.
+= B | Cobrar por fatos geradores ocorridos antes da vigência é o que proíbe o art. 128, III, a.
+:::
+
+# As imunidades
+
+O DF **não pode** instituir **impostos** sobre (art. 128, VI):
+
+- patrimônio, renda ou serviços da **União**, dos **Estados** e dos **Municípios**;
+- **templos** de qualquer culto;
+- **partidos** políticos e suas fundações, **sindicatos de trabalhadores**, instituições de **educação** e **assistência social** sem fins lucrativos;
+- **livros**, jornais, periódicos e o **papel** de impressão;
+- **fonogramas** e videofonogramas musicais **brasileiros**.
+
+:::macete A palavra é imposto
+A imunidade do inciso VI protege só contra **impostos**. O templo e o quartel podem pagar **taxa**.
+:::
+
+:::atencao Sindicato de quem
+O texto fala em entidades sindicais dos **trabalhadores**. O sindicato **patronal** não está na lista.
+:::
+
+A Emenda Constitucional nº **132/2023** ampliou a proteção religiosa na Constituição: ela cobre **entidades religiosas** e **templos**, com as suas organizações **assistenciais e beneficentes**.
+
+## Imunidade e isenção
+
+| | Imunidade | Isenção |
+|---|---|---|
+| **De onde vem** | da **Constituição** | da **lei** |
+| **Pode ser revogada por lei?** | **não** | **sim** |
+| **Exemplo** | livro | produto da cesta básica isento por lei |
+
+:::doc Lei Orgânica do DF, art. 131, I
+[As isenções, anistias, remissões, benefícios e incentivos fiscais] só poderão ser concedidos ou revogados por meio de **lei específica**, aprovada por **dois terços** dos membros da Câmara Legislativa, obedecidos os limites de **prazo** e **valor**;
+:::
+
+Com **24** deputados, dois terços são **16** votos. O benefício também é **proibido** para empresa que use trabalho de **crianças e adolescentes** em desacordo com a Constituição (inciso III).
+
+
+:::cp ce
+A concessão de isenção de imposto no Distrito Federal exige lei específica aprovada por dois terços dos membros da Câmara Legislativa.
+= C | Certo. É o art. 131, I. O mesmo quórum vale para revogar o benefício.
+:::
+
+:::cp ce
+Os templos de qualquer culto são imunes a todos os tributos do Distrito Federal, inclusive às taxas.
+= E | Errado. A vedação do art. 128, VI, alcança só os impostos.
+:::
+
+# Os seis impostos
+
+O DF junta a competência do Estado e a do Município (art. 127):
+
+| Imposto | Incide sobre | Quem cobra nos Estados |
+|---|---|---|
+| **ITCD** | **herança** e **doação** | Estado |
+| **ICMS** | mercadorias, transporte entre cidades e Estados, comunicação | Estado |
+| **IPVA** | veículo | Estado |
+| **IPTU** | imóvel **urbano** | Município |
+| **ITBI** | transmissão de imóvel **entre vivos**, por ato **oneroso** | Município |
+| **ISS** | serviços definidos em lei complementar federal | Município |
+
+:::pegadinha ITBI e ITCD
+**Comprou** o apartamento: **ITBI**. **Ganhou** ou **herdou**: **ITCD**. O detalhe é a palavra **oneroso**, que quer dizer com pagamento.
+:::
+
+## O essencial de cada um
+
+- **ICMS:** **não cumulativo**; pode ser **seletivo**, conforme a essencialidade; não incide na **exportação**.
+- **IPVA:** alíquota **mínima** fixada pelo **Senado**; pode variar conforme o **tipo** e a **utilização**.
+- **IPTU:** pode ser **progressivo** no tempo e pelo **valor** do imóvel; pode variar por **localização** e **uso**.
+- **ITCD:** alíquota **máxima** fixada pelo **Senado**.
+
+:::atencao A reforma tributária
+A Emenda Constitucional nº **132/2023** criou o **imposto sobre bens e serviços**, compartilhado entre Estados, DF e Municípios. **ICMS** e **ISS** convivem com ele na transição e acabam em **2033**. A emenda também mandou o ITCD ser **progressivo** e levou o IPVA a **barcos** e **aeronaves**, com exceções.
+:::
+
+:::cp ce
+O Distrito Federal institui impostos estaduais e municipais, como o IPVA e o IPTU.
+= C | Certo. É a competência cumulativa do art. 127, que decorre da proibição de dividir o DF em Municípios.
+:::
+
+:::cp me
+Marta recebeu um apartamento em doação da avó. O imposto do Distrito Federal ligado a esse fato é o
+a) ITBI.
+b) IPTU.
+c) ISS.
+d) ICMS.
+e) ITCD.
+= E | A doação é gratuita. O ITBI exige transmissão por ato oneroso, como a compra e venda.
+:::
+
+# De onde mais vem dinheiro
+
+O art. 142 lista receitas que nascem de impostos da **União** e ficam com o DF:
+
+- **imposto de renda** retido na fonte sobre o que o DF, suas **autarquias** e **fundações** pagam;
+- **metade** do imposto territorial rural dos imóveis do DF, ou **todo**, se o DF optar por fiscalizar e cobrar;
+- a parcela dos **fundos** do art. 159 da Constituição.
+
+:::cp ce
+O imposto de renda retido na fonte sobre a remuneração paga pelo Distrito Federal a seus servidores pertence ao próprio Distrito Federal.
+= C | Certo. É o art. 142, I. O imposto é da União, mas esse produto da arrecadação fica com o DF.
+:::
+
+# Resumo em pontos-chave
+
+- **Tributos:** impostos, taxas, contribuição de melhoria, iluminação pública e previdenciária.
+- **Taxa:** poder de polícia ou serviço **específico e divisível**.
+- **Limites:** lei, isonomia, irretroatividade, ano seguinte, **90 dias**, não confisco.
+- **Exceções:** previdenciária dispensa o **ano**; base de cálculo de IPVA e IPTU dispensa os **90 dias**.
+- **Imunidade:** da Constituição, só contra **impostos**.
+- **Isenção:** lei **específica** e **dois terços** da Câmara (16 votos).
+- **Seis impostos:** ITCD, ICMS, IPVA, IPTU, ITBI, ISS.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+As taxas do Distrito Federal não podem ter base de cálculo própria de impostos.
+= C | Certo. É o art. 125, § 3º, que repete a regra do art. 145, § 2º, da Constituição.
+:::
+
+:::cp ce
+A cobrança de pedágio pela utilização de vias conservadas pelo Distrito Federal é proibida, por limitar o tráfego de pessoas.
+= E | Errado. O art. 128, V, ressalva expressamente o pedágio.
+:::
+
+:::cp me
+Assinale a opção que traz apenas impostos de competência do Distrito Federal.
+a) ISS, IPI e IPVA
+b) ITBI, imposto de renda e IPTU
+c) ICMS, imposto de importação e ITCD
+d) ISS, IPTU e ICMS
+e) IPVA, IPI e ITBI
+= D | Imposto de renda, IPI e imposto de importação são da União, pelo art. 153 da Constituição.
+:::
