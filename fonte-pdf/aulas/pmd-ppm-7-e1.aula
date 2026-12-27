@@ -1,0 +1,239 @@
+---
+id: pmd-ppm-7-e1
+tema: militar
+banca: do último edital (Instituto AOCP)
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Processual Penal Militar
+materia_curta: Processo Penal Militar
+assunto: Questões prejudiciais e incidentes
+etapa: 1
+total: 1
+titulo: Arts. 122 a 169 do CPPM e resolução de demandas repetitivas
+tempo: 75
+objetivos: Tratar corretamente a questão prejudicial ; Diferenciar as quatro exceções ; Aplicar o incidente de insanidade mental ; Conhecer o incidente de falsidade e o IRDR
+cobre: 14021-7:1-7
+---
+# Introdução
+
+Durante o processo podem surgir problemas que precisam ser resolvidos antes ou à parte do mérito: uma dúvida sobre estado civil, a suspeição do juiz, a sanidade do acusado, um documento falso. A aula organiza cada um deles.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Estado civil**: suspensão **obrigatória** se a alegação for séria e fundada. **Outras** questões: suspensão **facultativa**.
+- Exceções: **suspeição ou impedimento, incompetência, litispendência e coisa julgada**.
+- A arguição de **suspeição** vem **antes** das demais.
+- Laudo de insanidade: **45 dias**, prorrogáveis.
+- Falsidade: resposta em **48 horas**, prova em **3 dias**, decisão **irrecorrível**.
+:::
+
+# Questões prejudiciais (arts. 122 a 127)
+
+São questões de **direito material** cuja solução condiciona o julgamento do mérito.
+
+| | Estado civil das pessoas | Outras matérias |
+| Suspensão | se **séria e fundada**, o juiz **suspende** até a sentença cível definitiva | o juiz **poderá** suspender |
+| Condições | colhem-se antes as **provas inadiáveis** | já existir **ação civil**; questão de **difícil solução**; prova não limitada pela lei civil |
+| Prazo | até o trânsito em julgado no cível | **fixado pelo juiz**, prorrogável |
+
+Vencido o prazo sem decisão cível, o processo criminal **prossegue**, e o juiz decide toda a matéria. O juiz pode agir **de ofício** (art. 127).
+
+:::exemplo
+Um militar é acusado de crime que exige casamento anterior válido. Ele discute a nulidade desse casamento no juízo de família. A questão é de estado civil: séria e fundada, suspende o processo.
+:::
+
+:::cp me
+Se a questão prejudicial versar sobre estado civil e o juiz a reputar séria e fundada em lei, ele
+a) remeterá o processo ao comandante.
+b) colherá as provas inadiáveis e suspenderá o processo até a decisão definitiva do juízo cível.
+c) absolverá o acusado.
+d) prosseguirá, sem suspensão.
+e) decidirá, por conta própria, o estado civil.
+= B | Art. 123, c.
+:::
+
+# Exceções (arts. 128 a 155)
+
+| Exceção | Pontos cobrados |
+| **Suspeição ou impedimento** | **precede** as outras, salvo motivo superveniente; até **duas** testemunhas; juiz que não a aceita responde em **3 dias**; procedente, os atos são **nulos** |
+| **Incompetência** | verbal ou escrita, logo após a **qualificação** do acusado; parte contrária em **48 horas**; juiz pode declará-la **de ofício**, em qualquer fase |
+| **Litispendência** | já existe **outro processo** pelo mesmo fato; decisão de plano e **irrecorrível** |
+| **Coisa julgada** | fato já julgado **definitivamente**; a nova denúncia é **arquivada**; opera só entre as partes |
+
+**Impedimento e suspeição** têm causas diferentes:
+
+- **Impedimento** (art. 37): situações objetivas. O cônjuge ou parente até o **terceiro grau** atuou no processo; o próprio juiz atuou em outra função ou instância; ele ou parente é parte ou interessado. Atos do juiz impedido são tidos como **inexistentes**.
+- **Suspeição** (art. 38): vínculos subjetivos. **Amigo íntimo ou inimigo**, aconselhamento da parte, relação de crédito, herança, ter dado **parte oficial** do crime.
+
+Não se opõe suspeição ao **encarregado do inquérito** (art. 142), embora ele deva declará-la.
+
+:::cp me
+Nos termos do CPPM, a arguição de suspeição ou impedimento
+a) só pode ser feita após a sentença.
+b) é vedada na Justiça Militar.
+c) depende de concordância do juiz.
+d) será sempre a última a ser examinada.
+e) precederá a qualquer outra, salvo quando fundada em motivo superveniente.
+= E | Art. 129.
+:::
+
+# Insanidade mental (arts. 156 a 162)
+
+Cabe quando houver **dúvida** sobre a imputabilidade em razão de doença ou deficiência mental.
+
+- **Quem ordena ou pede**: juiz de ofício; Ministério Público, defensor, curador, cônjuge, ascendente, descendente ou irmão. Em **qualquer fase** do processo.
+- No **inquérito**, a perícia pode ser ordenada por iniciativa do **encarregado**.
+- **Laudo** em **45 dias**, prorrogáveis pelo juiz.
+- Corre em **autos apartados**, juntados ao principal só após o laudo.
+- Não suspende diligências urgentes, mas susta a prova que exija a presença do acusado.
+
+| Conclusão do laudo | Consequência |
+| **Inimputável** na data do fato | juiz, se concordar, nomeia **curador** e declara a inimputabilidade, com **medida de segurança** |
+| **Semi-imputável** | processo **prossegue** |
+| Doença **posterior** ao crime | processo fica **suspenso** até o restabelecimento |
+
+:::pegadinha
+No processo penal **comum**, a autoridade policial representa ao juiz pelo exame. No **militar**, o encarregado do inquérito **pode ordenar** a perícia (art. 156, § 2º).
+:::
+
+# Falsidade de documento (arts. 163 a 169)
+
+1. Arguida a falsidade, o juiz, se necessário à causa, **autua em apartado**.
+2. Parte contrária responde em **48 horas**.
+3. Prova em **três dias**.
+4. Reconhecida a falsidade por decisão **irrecorrível**, o documento é **desentranhado** e vai ao **Ministério Público**.
+
+A arguição por procurador exige **poderes especiais**. A verificação pode ser feita **de ofício**. A decisão **não faz coisa julgada** em futuro processo penal pela falsidade.
+
+# Incidente de resolução de demandas repetitivas
+
+O IRDR **não está no CPPM**. Vem dos arts. 976 a 987 do **Código de Processo Civil** e chegou à Justiça Militar da União por aplicação subsidiária, com previsão no regimento do STM. Exige, ao mesmo tempo:
+
+- **efetiva repetição** de processos com a mesma questão unicamente **de direito**;
+- **risco** de ofensa à isonomia e à segurança jurídica.
+
+Podem pedi-lo o **juiz ou relator**, as **partes**, o **Ministério Público** e a **Defensoria**. A tese fixada vale para os casos iguais, atuais e futuros. A desistência do processo de origem não impede o exame do mérito do incidente.
+
+:::cp me
+Se a doença mental sobrevier ao crime, o processo
+a) será julgado de imediato com absolvição.
+b) prosseguirá normalmente até a condenação.
+c) ficará suspenso até que o acusado se restabeleça, sem prejuízo das diligências urgentes.
+d) será extinto.
+e) será remetido ao juízo cível.
+= C | Art. 161.
+:::
+
+# Resumo em pontos-chave
+
+- Prejudicial de estado civil suspende; as outras podem suspender.
+- Quatro exceções, com precedência da suspeição.
+- Impedimento é objetivo, até terceiro grau.
+- Litispendência: outro processo em curso. Coisa julgada: decisão definitiva.
+- Laudo em 45 dias, autos apartados.
+- Falsidade: 48 horas, 3 dias, irrecorrível, sem coisa julgada.
+- IRDR vem do Código de Processo Civil.
+
+# Bateria de questões
+
+:::cp me
+Não é exceção prevista no art. 128 do CPPM a de
+a) suspeição ou impedimento.
+b) incompetência de juízo.
+c) litispendência.
+d) insanidade mental.
+e) coisa julgada.
+= D | A insanidade é incidente próprio, dos arts. 156 a 162.
+:::
+
+:::cp me
+O laudo pericial no incidente de insanidade mental deverá ser apresentado no prazo de
+a) 10 dias, improrrogável.
+b) 30 dias, improrrogável.
+c) 45 dias, prorrogável pelo juiz.
+d) 60 dias, prorrogável pelo Ministério Público.
+e) 90 dias, improrrogável.
+= C | Art. 157, § 1º.
+:::
+
+:::cp me
+Na fase do inquérito policial militar, a perícia de sanidade mental
+a) poderá ser ordenada por iniciativa do encarregado.
+b) só pode ser ordenada pelo STF.
+c) depende de condenação.
+d) depende de denúncia.
+e) é proibida.
+= A | Art. 156, § 2º.
+:::
+
+:::cp me
+Reconhecida a falsidade do documento, o juiz mandará
+a) mantê-lo nos autos como prova.
+b) destruí-lo.
+c) devolvê-lo à parte que o juntou.
+d) desentranhá-lo e remetê-lo, com os autos do incidente, ao Ministério Público.
+e) absolver o acusado.
+= D | Art. 163, d.
+:::
+
+:::cp me
+A verificação de insanidade mental correrá
+a) no Conselho de Disciplina.
+b) em autos apartados.
+c) perante o comandante.
+d) nos autos principais, em qualquer caso.
+e) no juízo cível.
+= B | Art. 162.
+:::
+
+:::cp me
+Quanto ao encarregado do inquérito policial militar, é correto afirmar que
+a) nunca pode declarar-se suspeito.
+b) pode ser recusado livremente pelo indiciado.
+c) não se lhe pode opor suspeição, mas ele deve declarar-se suspeito quando houver motivo legal.
+d) só se afasta por decisão do STF.
+e) é impedido se for mais antigo que o indiciado.
+= C | Art. 142.
+:::
+
+:::cp me
+É causa de suspeição do juiz
+a) ser amigo íntimo ou inimigo de qualquer das partes.
+b) ter seu cônjuge atuado como defensor.
+c) ter atuado como juiz de outra instância na questão.
+d) ser parte no processo.
+e) ter servido como testemunha no processo.
+= A | Art. 38, a. As demais são de impedimento (art. 37).
+:::
+
+:::cp me
+Alegada a incompetência do juízo, será dada vista à parte contrária pelo prazo de
+a) 3 dias.
+b) 5 dias.
+c) 10 dias.
+d) 24 horas.
+e) 48 horas.
+= E | Art. 144.
+:::
+
+:::cp me
+A decisão no incidente de falsidade
+a) extingue o processo principal.
+b) depende de confirmação do comandante.
+c) vale como condenação.
+d) impede ação penal por falsidade.
+e) não fará coisa julgada em prejuízo de ulterior processo penal.
+= E | Art. 169.
+:::
+
+:::cp me
+Reconhecendo o juiz que o fato principal já foi definitivamente julgado por sentença irrecorrível,
+a) mandará arquivar a nova denúncia.
+b) remeterá o caso ao juízo cível.
+c) suspenderá o processo por um ano.
+d) determinará novo inquérito.
+e) julgará novamente o fato.
+= A | Art. 153.
+:::

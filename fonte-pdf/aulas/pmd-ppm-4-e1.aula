@@ -1,0 +1,244 @@
+---
+id: pmd-ppm-4-e1
+tema: militar
+banca: do último edital (Instituto AOCP)
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Processual Penal Militar
+materia_curta: Processo Penal Militar
+assunto: Ação penal militar e denúncia
+etapa: 1
+total: 1
+titulo: Arts. 29 a 33 e 77 a 81 do CPPM
+tempo: 65
+objetivos: Reconhecer a natureza pública da ação ; Listar os requisitos da denúncia ; Dominar os prazos ; Identificar causas de rejeição e de requisição
+cobre: 14021-4:1-3 ; 14021-5:1-3
+---
+# Introdução
+
+No processo penal militar, o titular da ação é o **Ministério Público**. A aula reúne ação penal e denúncia, porque as provas quase sempre misturam os dois assuntos.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Regra: ação **pública incondicionada**.
+- Arts. 136 a 141 do CPM: depende de **requisição**.
+- Denúncia: **5 dias** preso, **15 dias** solto.
+- Testemunhas da denúncia: até **seis**.
+- Faltou requisito: juiz abre **3 dias** ao Ministério Público antes de rejeitar.
+:::
+
+# Ação penal militar (arts. 29 a 33)
+
+- É **pública** e só pode ser promovida por **denúncia** do Ministério Público Militar (no DF, o Ministério Público do Distrito Federal e Territórios).
+- **Obrigatoriedade**: deve ser apresentada sempre que houver **prova de fato** que, em tese, constitua crime e **indícios de autoria**.
+- **Indisponibilidade**: apresentada a denúncia, o Ministério Público **não pode desistir** da ação. Pode, porém, **opinar pela absolvição** (art. 54, parágrafo único).
+- Qualquer pessoa pode **representar** ao Ministério Público, com informações sobre crime militar e autoria.
+
+## Ação condicionada a requisição (art. 31)
+
+Nos crimes dos **arts. 136 a 141** do Código Penal Militar (contra a segurança externa do país):
+
+| Agente | Quem requisita |
+| **militar** | o Ministério a que estiver subordinado |
+| **civil**, no caso do art. 141, sem coautor militar | o **Ministério da Justiça** |
+
+## Ação privada subsidiária
+
+O CPPM não a prevê, mas a **Constituição** (art. 5º, LIX) admite ação privada nos crimes de ação pública, se esta **não for intentada no prazo legal**. A inércia é o requisito: pedido de arquivamento não a autoriza.
+
+:::cp me
+Sobre a ação penal militar, assinale a alternativa correta.
+a) Pode ser retirada pelo Ministério Público a qualquer tempo.
+b) Depende sempre de representação do ofendido.
+c) É promovida pelo comandante da unidade.
+d) É pública, e o Ministério Público não pode desistir dela depois de apresentada a denúncia.
+e) É privada, em regra.
+= D | Arts. 29 e 32.
+:::
+
+# Requisitos da denúncia (art. 77)
+
+- designação do **juiz**;
+- **nome** e qualificação do acusado, ou esclarecimentos que o identifiquem;
+- **tempo e lugar** do crime;
+- qualificação do **ofendido** e da instituição atingida, sempre que possível;
+- **exposição do fato**, com todas as circunstâncias;
+- **razões de convicção** ou presunção da delinquência;
+- **classificação** do crime;
+- **rol de testemunhas**, até **seis**, e informantes.
+
+O rol pode ser **dispensado** se houver **prova documental suficiente**. A impossibilidade de saber o nome do acusado **não retarda** o processo quando certa sua **identidade física** (art. 70).
+
+# Prazos (art. 79)
+
+| Situação | Prazo do Ministério Público | Prorrogação |
+| **Preso** | **5 dias**, do recebimento dos autos | ao **dobro** |
+| **Solto** | **15 dias** | ao **dobro**; ao **triplo**, em caso excepcional |
+
+O juiz se manifesta sobre a denúncia em **15 dias**.
+
+:::pegadinha
+O **triplo** só é possível se o acusado **não estiver preso**. Com réu preso, o máximo é o dobro: 10 dias.
+:::
+
+Encerrado o prazo sem denúncia, o membro do Ministério Público fica sujeito a responsabilidade, e o juiz provoca o **procurador-geral** para que o substituto a ofereça.
+
+:::cp me
+O prazo para o oferecimento da denúncia, estando o acusado preso, será de
+a) 5 dias.
+b) 10 dias.
+c) 15 dias.
+d) 20 dias.
+e) 30 dias.
+= A | Art. 79. Solto, são 15 dias.
+:::
+
+# Rejeição (art. 78)
+
+A denúncia **não será recebida**:
+
+- sem os **requisitos** do art. 77;
+- se o fato narrado **não constituir evidentemente** crime da competência da Justiça Militar;
+- se já **extinta a punibilidade**;
+- se manifesta a **incompetência** do juiz ou a **ilegitimidade** do acusador.
+
+| Problema | Providência |
+| Falta de **requisito** | antes de rejeitar, o juiz remete ao Ministério Público para completar em **3 dias** |
+| **Ilegitimidade** do acusador | rejeição não impede ação por acusador **legítimo** |
+| **Incompetência** | o juiz a declara e **remete** ao competente |
+
+Da decisão que **não recebe** a denúncia cabe **recurso em sentido estrito** (art. 516, d).
+
+# Extinção da punibilidade (art. 81)
+
+Pode ser reconhecida em **qualquer fase**, de **ofício** ou a requerimento, ouvido o Ministério Público. No caso de **morte**, exige-se a **certidão de óbito**.
+
+# Institutos despenalizadores
+
+| Instituto | Na Justiça Militar |
+| Lei nº 9.099/1995 (transação, suspensão do processo) | **não se aplica** (art. 90-A da própria lei) |
+| **Acordo de não persecução penal** (art. 28-A do CPP) | não está no CPPM, mas decisões do **STF e do STJ** admitem sua aplicação |
+
+:::cp me
+Constatando a ausência de requisito formal na denúncia, o juiz
+a) absolverá o acusado.
+b) remeterá os autos ao Ministério Público, para que o requisito seja preenchido em 3 dias.
+c) corrigirá a denúncia de ofício.
+d) extinguirá a punibilidade.
+e) devolverá os autos ao encarregado do inquérito.
+= B | Art. 78, § 1º.
+:::
+
+# Resumo em pontos-chave
+
+- Ação pública, obrigatória e indisponível.
+- Requisição nos arts. 136 a 141 do CPM.
+- Denúncia com até seis testemunhas.
+- 5 dias preso, 15 solto; triplo só com réu solto.
+- Falta de requisito: 3 dias para completar.
+- Morte exige certidão de óbito.
+- Lei nº 9.099/1995 não se aplica.
+
+# Bateria de questões
+
+:::cp me
+A denúncia deve ser apresentada sempre que houver
+a) sentença disciplinar.
+b) representação do ofendido, em todos os casos.
+c) prova de fato que, em tese, constitua crime e indícios de autoria.
+d) autorização do comandante.
+e) certeza da autoria e confissão.
+= C | Art. 30.
+:::
+
+:::cp me
+O rol de testemunhas da denúncia não poderá ser superior a
+a) seis.
+b) oito.
+c) três.
+d) cinco.
+e) dez.
+= A | Art. 77, h.
+:::
+
+:::cp me
+Estando o acusado solto, em caso excepcional, o prazo para a denúncia poderá ser prorrogado
+a) ao quádruplo.
+b) apenas pela metade.
+c) por prazo indeterminado.
+d) por mais um ano.
+e) ao triplo.
+= E | Art. 79, § 1º.
+:::
+
+:::cp me
+Nos crimes previstos nos arts. 136 a 141 do Código Penal Militar, quando o agente for militar, a ação penal depende de
+a) queixa do ofendido.
+b) representação da vítima.
+c) requisição do Ministério a que o agente estiver subordinado.
+d) autorização do Congresso Nacional.
+e) decisão do Conselho de Disciplina.
+= C | Art. 31.
+:::
+
+:::cp me
+A denúncia não será recebida pelo juiz se
+a) o acusado for revel.
+b) não houver confissão.
+c) o acusado for oficial.
+d) o ofendido se opuser.
+e) já estiver extinta a punibilidade.
+= E | Art. 78, c.
+:::
+
+:::cp me
+Após oferecer a denúncia, o Ministério Público conclui que não há prova contra o acusado. Ele
+a) poderá opinar pela absolvição, mas não desistir da ação.
+b) deverá retirar a denúncia.
+c) deverá arquivar o processo por conta própria.
+d) estará obrigado a pedir a condenação.
+e) poderá desistir da ação.
+= A | Arts. 32 e 54, parágrafo único.
+:::
+
+:::cp me
+A impossibilidade de identificar o acusado com seu verdadeiro nome
+a) obriga à soltura.
+b) impede a denúncia.
+c) extingue a punibilidade.
+d) não retardará o processo, quando certa sua identidade física.
+e) transfere a competência para a Justiça comum.
+= D | Art. 70.
+:::
+
+:::cp me
+No caso de morte do acusado, a extinção da punibilidade
+a) será presumida após 30 dias.
+b) só será declarada com a certidão de óbito.
+c) não poderá ser declarada.
+d) dependerá do trânsito em julgado.
+e) dependerá de reconhecimento por testemunhas.
+= B | Art. 81, parágrafo único.
+:::
+
+:::cp me
+O rol de testemunhas poderá ser dispensado na denúncia se
+a) o acusado for praça.
+b) o acusado confessar perante o comandante.
+c) o Ministério Público dispuser de prova documental suficiente.
+d) o crime for grave.
+e) o inquérito tiver sido prorrogado.
+= C | Art. 77, parágrafo único.
+:::
+
+:::cp me
+Quanto à aplicação da Lei nº 9.099/1995 aos crimes militares, é correto afirmar que
+a) aplicam-se integralmente.
+b) aplicam-se por decisão do comandante.
+c) aplicam-se somente a oficiais.
+d) aplicam-se se a pena for de reclusão.
+e) suas disposições não se aplicam no âmbito da Justiça Militar.
+= E | Art. 90-A da Lei nº 9.099/1995.
+:::
