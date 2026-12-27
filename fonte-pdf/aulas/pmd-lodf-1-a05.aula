@@ -1,0 +1,218 @@
+---
+id: pmd-lodf-1-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Lei Orgânica do Distrito Federal
+materia_curta: Lei Orgânica do DF
+assunto: Fundamentos da LODF
+etapa: 5
+total: 39
+rotulo: Aula
+titulo: Direito de petição e representação
+tempo: 60
+objetivos: Explicar o direito de petição e quem pode usá-lo ; Interpretar a expressão garantia de instância ; Diferenciar petição, representação, certidão e ação judicial ; Aplicar os prazos de certidão da Lei Orgânica
+cobre: 15962-1:5
+---
+# Introdução
+
+O cidadão chega ao balcão com um pedido escrito. O atendente pede a taxa, o comprovante da taxa, a cópia do comprovante e, de preferência, um advogado. A Lei Orgânica resolve essa cena em **uma frase**, e é essa frase que a prova desmonta e remonta.
+
+A aula cobre o art. 4º e os dispositivos que conversam com ele: certidão e representação. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Sem taxa, sem emolumento, sem garantia de instância.**
+- **Não exige advogado.**
+- **Certidão ao cidadão:** até **dez dias úteis**, sem taxa (art. 23).
+- **Certidão a qualquer interessado:** até **trinta dias** (art. 22).
+:::
+
+# O artigo 4º
+
+:::doc Lei Orgânica do DF, art. 4º
+É assegurado o exercício do direito de **petição** ou **representação**, **independentemente** de pagamento de **taxas** ou **emolumentos**, ou de **garantia de instância**.
+:::
+
+| Palavra | Sentido |
+|---|---|
+| **petição** | pedido escrito dirigido a uma autoridade, em defesa de direito ou contra ilegalidade |
+| **representação** | comunicação de um fato errado, para que a autoridade apure |
+| **taxa e emolumento** | valores cobrados pelo serviço público ou por atos de cartório e secretaria |
+| **garantia de instância** | depósito ou bem dado em garantia para poder reclamar ou recorrer |
+
+**Independentemente** quer dizer *sem precisar de*. A banca troca por *mediante*, que é o contrário.
+
+:::cp me
+Ao assegurar a petição *"independentemente de garantia de instância"*, a Lei Orgânica do DF impede que a administração
+a) recuse pedidos feitos sem fundamento legal.
+b) negue, com motivos, o que o cidadão pediu.
+c) exija depósito de dinheiro para receber ou examinar o pedido.
+d) fixe prazo para responder.
+e) registre a petição em protocolo.
+= C | Garantia de instância é o depósito exigido para que o pedido ou recurso siga adiante. O direito é de pedir e de ter resposta, e não de ganhar sempre.
+:::
+
+:::cp ce
+O exercício do direito de petição ao poder público do Distrito Federal depende do pagamento de taxa, dispensada para quem provar pobreza.
+= E | Errado. O art. 4º afasta taxas e emolumentos para todos, sem exigir prova de pobreza. A comprovação de insuficiência de recursos vale para a assistência jurídica gratuita.
+:::
+
+# O mesmo direito na Constituição
+
+:::doc Constituição Federal, art. 5º, XXXIV
+São a **todos** assegurados, independentemente do pagamento de **taxas**: a) o direito de **petição** aos Poderes Públicos em defesa de **direitos** ou contra **ilegalidade** ou **abuso de poder**; b) a obtenção de **certidões** em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse **pessoal**.
+:::
+
+A palavra **todos** resolve o *quem pode*: brasileiro, estrangeiro, pessoa física, pessoa jurídica. O pedido pode defender interesse **próprio** ou **coletivo**.
+
+O STF chegou à mesma ideia da garantia de instância em súmula:
+
+:::juris Súmula Vinculante 21 do STF
+É **inconstitucional** a exigência de **depósito ou arrolamento prévios** de dinheiro ou bens para admissibilidade de **recurso administrativo**.
+:::
+
+:::exemplo Multa e recurso
+Uma empresa recebe multa de um órgão distrital e quer recorrer dentro do próprio órgão. O regulamento exige depósito de **30%** do valor para o recurso ser aceito. A exigência é inválida: contraria o art. 4º da Lei Orgânica e a Súmula Vinculante 21.
+:::
+
+:::cp ce
+Norma distrital que exige depósito prévio de parte da multa para admitir recurso administrativo é compatível com a Lei Orgânica.
+= E | Errado. A exigência é garantia de instância, afastada pelo art. 4º. O STF também a considera inconstitucional, na Súmula Vinculante 21.
+:::
+
+:::cp ce
+O direito de petição pode ser exercido também por estrangeiro e por pessoa jurídica.
+= C | Certo. A Constituição assegura o direito a todos, e a Lei Orgânica não restringe. Não é preciso ser eleitor nem morar no DF.
+:::
+
+# Petição não é ação
+
+| | Petição | Ação judicial |
+|---|---|---|
+| **A quem se dirige** | qualquer autoridade pública | Poder Judiciário |
+| **Advogado** | **não** é necessário | em regra, é necessário |
+| **Custo** | nenhum | pode haver custas |
+| **Resultado** | decisão administrativa | decisão judicial |
+
+A autoridade não pode **ignorar** o pedido. Deve recebê-lo, examiná-lo e responder. A resposta pode ser **não**, com os motivos. Silêncio ou recusa de receber viola o direito, e a pessoa pode ir ao Judiciário, em regra por **mandado de segurança**.
+
+:::pegadinha Direito de resposta não é direito a resposta favorável
+*"A petição obriga a administração a atender ao pedido."* **Errado.** Obriga a **examinar e decidir**.
+:::
+
+:::cp me
+Um morador entregou petição a uma administração regional, denunciou a cobrança irregular de um serviço e pediu providências. O servidor recusou o documento porque não havia advogado. A recusa foi
+a) indevida, porque a petição administrativa não exige advogado.
+b) correta, porque só advogado pode peticionar.
+c) correta, porque a petição deve ser dirigida apenas ao governador.
+d) indevida, porque o servidor deveria ter cobrado a taxa e recebido o documento.
+e) correta, porque denúncia só se faz em juízo.
+= A | O próprio interessado pode apresentar o pedido, sem pagar taxa. A exigência de advogado é regra dos processos judiciais, com exceções.
+:::
+
+# Certidão: o irmão do direito de petição
+
+**Certidão** é o documento oficial que atesta o que consta nos registros. A Lei Orgânica tem **dois** dispositivos, com prazos diferentes:
+
+| | Art. 22, II | Art. 23, II |
+|---|---|---|
+| **Quem pede** | qualquer **interessado** | qualquer **cidadão** |
+| **O quê** | certidão ou cópia autenticada de atos, contratos e convênios | certidão de atos, contratos, decisões ou pareceres |
+| **Para quê** | não exige finalidade | defesa de direitos e esclarecimento de situações de interesse pessoal **ou coletivo** |
+| **Prazo máximo** | **trinta dias** | **dez dias úteis** |
+| **Taxa** | o inciso não trata | **sem** taxas ou emolumentos |
+
+A autoridade ou o servidor que **negar ou retardar** a certidão responde por isso. A exceção do art. 23 é a **comprovada impossibilidade**.
+
+:::macete Defesa tem pressa
+Quem pede certidão para **defender direito** espera menos: **dez dias úteis**, sem pagar. O prazo de **trinta dias** é o da regra geral.
+:::
+
+:::cp ce
+Certidão pedida por cidadão, para defesa dos seus direitos, deve ser fornecida em até dez dias úteis, sem cobrança de taxa.
+= C | Certo. É o art. 23, II, da Lei Orgânica. O prazo de trinta dias está no art. 22, II, que trata de certidões e cópias a qualquer interessado.
+:::
+
+:::cp me
+O servidor que retarda, sem justificativa, a entrega de certidão pedida por um cidadão
+a) age dentro da lei, porque não há prazo.
+b) pode cobrar taxa de urgência para compensar.
+c) só responde se o cidadão for servidor público.
+d) fica sujeito a responsabilização.
+e) transfere a responsabilidade ao Tribunal de Contas.
+= D | O art. 23, parágrafo único, prevê pena de responsabilidade para quem negar ou retardar, exceto em caso de comprovada impossibilidade.
+:::
+
+# Representação
+
+Na **representação**, a pessoa **leva um fato** ao conhecimento da autoridade para que ela apure. O art. 22, § 4º, III, manda a lei regular a representação contra o exercício **negligente ou abusivo** de cargo, emprego ou função pública.
+
+:::atencao A palavra tem outros sentidos
+Em **processo penal**, *representação* é a autorização da vítima para o processo em certos crimes. No **Tribunal de Contas**, é um tipo de denúncia. Aqui, no art. 4º, é o ato de levar uma irregularidade à autoridade.
+:::
+
+:::cp ce
+Comunicar à corregedoria de um órgão o abuso praticado por servidor é exemplo de representação.
+= C | Certo. A pessoa leva o fato a quem pode apurar. A Lei Orgânica trata da representação contra o exercício negligente ou abusivo de cargo no art. 22, § 4º, III.
+:::
+
+# Resumo em pontos-chave
+
+- Art. 4º: petição ou representação, sem taxa, emolumento ou garantia de instância.
+- Garantia de instância: depósito para poder pedir ou recorrer.
+- Todos podem peticionar; não é preciso advogado.
+- A autoridade deve examinar e responder, mesmo que negue.
+- Certidão para defesa de direitos: dez dias úteis, sem taxa.
+- Certidão a qualquer interessado: trinta dias.
+- Negar ou retardar sem motivo gera responsabilidade.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Sobre o direito de petição na Lei Orgânica do Distrito Federal, é correto afirmar que
+a) depende de depósito, devolvido se o pedido for aceito.
+b) não depende de pagamento de taxas ou emolumentos nem de garantia de instância.
+c) só pode ser exercido por eleitor do Distrito Federal.
+d) exige advogado inscrito na seccional do Distrito Federal.
+e) é cabível somente contra atos do Poder Legislativo.
+= B | É a letra do art. 4º. O direito vale perante qualquer autoridade pública, em qualquer dos Poderes.
+:::
+
+:::cp ce
+A administração distrital cumpre o seu dever quando recebe a petição e a arquiva sem nenhuma resposta.
+= E | Errado. O pedido precisa ser examinado e decidido. O silêncio esvazia o direito e pode ser levado ao Judiciário.
+:::
+
+:::cp ce
+A garantia de instância consiste na indicação de testemunhas para comprovar o que se alega na petição.
+= E | Errado. É a exigência de depósito ou de bem em garantia para que o pedido ou recurso prossiga. Não tem relação com prova testemunhal.
+:::
+
+:::cp me
+Uma associação de moradores pede à administração cópia autenticada de um contrato, sem dizer a finalidade. Pelo art. 22, II, da Lei Orgânica, o documento deve ser fornecido em até
+a) dez dias úteis.
+b) quarenta e oito horas.
+c) noventa dias.
+d) cento e vinte dias.
+e) trinta dias.
+= E | O art. 22, II, atende qualquer interessado. O prazo menor é o do art. 23, para a defesa de direitos e o esclarecimento de situações de interesse pessoal ou coletivo.
+:::
+
+:::cp ce
+Os atos administrativos do Distrito Federal são públicos, salvo quando a lei impuser sigilo no interesse da administração.
+= C | Certo. É o art. 22, I. A publicidade é a regra, e por isso a certidão não pode ser negada sem motivo legal.
+:::
+
+:::cp me
+O direito de petição na Constituição Federal serve para defender direitos e também para combater
+a) ilegalidade ou abuso de poder.
+b) decisões judiciais transitadas em julgado.
+c) leis em tese, com efeito para todos.
+d) cláusulas pétreas.
+e) tratados internacionais.
+= A | É o texto do art. 5º, XXXIV, *a*. Atacar lei em tese é papel da ação direta de inconstitucionalidade, com legitimados próprios.
+:::

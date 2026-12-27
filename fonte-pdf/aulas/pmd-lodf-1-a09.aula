@@ -1,0 +1,223 @@
+---
+id: pmd-lodf-1-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Lei Orgânica do Distrito Federal
+materia_curta: Lei Orgânica do DF
+assunto: Organização do DF
+etapa: 9
+total: 39
+rotulo: Aula
+titulo: Regiões Administrativas: criação, conselhos e orçamento
+tempo: 60
+objetivos: Aplicar o quórum de criação e extinção de regiões ; Diferenciar os conselhos que atuam nas regiões ; Relacionar regiões e orçamento ; Resolver casos sobre maioria absoluta
+cobre: 15962-1:9
+---
+# Introdução
+
+Todo ano alguém promete transformar o bairro em Região Administrativa, como se fosse questão de placa nova na entrada. A Lei Orgânica pede mais do que tinta: pede **lei**, e lei com **treze** deputados a favor.
+
+A aula anterior cuidou do conceito e do administrador. Esta trata do nascimento da região, dos conselhos e do dinheiro. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Criar ou extinguir:** **lei**, com **maioria absoluta**. Nunca decreto.
+- **Região nova:** **conselho tutelar** criado **automaticamente**.
+- **Conselho de Representantes Comunitários:** **consulta e fiscaliza**. Não decide.
+- **Orçamento:** **detalhado por região**, para reduzir **desigualdades**.
+:::
+
+# Criar e extinguir
+
+:::doc Lei Orgânica do DF, art. 13
+A **criação ou extinção** de Regiões Administrativas ocorrerá mediante **lei** aprovada pela **maioria absoluta** dos Deputados Distritais. Parágrafo único. Com a criação de nova região administrativa, fica criado, **automaticamente**, **conselho tutelar** para a respectiva região.
+:::
+
+São **duas** exigências: o **instrumento**, que é a lei, e o **quórum**, que é a maioria absoluta. A lei passa pela **sanção** do governador, porque o art. 58, X, põe a criação, a incorporação, a fusão e o desmembramento de regiões entre as matérias em que a Câmara decide com sanção.
+
+## As maiorias
+
+| Maioria | Como se conta | No DF, com 24 deputados |
+|---|---|---|
+| **simples** | mais votos a favor que contra, com a maioria absoluta **presente** | depende dos presentes |
+| **absoluta** | mais da metade dos **membros** | **13** votos |
+| **três quintos** | dos membros | **15** votos |
+| **dois terços** | dos membros | **16** votos |
+
+A maioria simples é a **regra geral** das votações da Câmara (art. 56). Só se usa outra quando a Lei Orgânica ou a Constituição **mandam**.
+
+:::exemplo Mesma votação, dois resultados
+Estão presentes **15** deputados. O placar é **10 a 5**. Se for uma lei comum, está **aprovada**. Se for a criação de uma região, está **rejeitada**: faltam 3 votos para os **13**.
+:::
+
+
+:::cp me
+Projeto que extingue uma Região Administrativa recebeu 12 votos favoráveis e 4 contrários, na presença de 16 dos 24 deputados distritais. O projeto foi
+a) aprovado, porque teve o triplo dos votos contrários.
+b) rejeitado, porque eram necessários 13 votos favoráveis.
+c) aprovado, porque atingiu três quartos dos presentes.
+d) rejeitado, porque a extinção depende de emenda à Lei Orgânica.
+e) rejeitado, porque a extinção é ato do governador, por decreto.
+= B | A maioria absoluta é calculada sobre os 24 membros: mais da metade são 13. A regra é igual para criar e para extinguir, pelo art. 13.
+:::
+
+:::cp ce
+A lei que cria Região Administrativa é promulgada pela Câmara Legislativa, sem passar pela sanção do governador.
+= E | Errado. O art. 58, X, inclui o tema entre as matérias que a Câmara regula com a sanção do governador. A exigência de quórum está no art. 13.
+:::
+
+:::cp ce
+A criação de Região Administrativa pode ser feita por decreto do governador, se houver urgência.
+= E | Errado. A Lei Orgânica exige lei aprovada pela maioria absoluta dos deputados distritais. Não há exceção por urgência.
+:::
+
+# Os conselhos
+
+:::doc Lei Orgânica do DF, art. 12
+Cada Região Administrativa do Distrito Federal terá um **Conselho de Representantes Comunitários**, com funções **consultivas** e **fiscalizadoras**, na forma da **lei**.
+:::
+
+- **Consultiva:** dá **opinião** quando perguntado ou por conta própria.
+- **Fiscalizadora:** **acompanha** a administração local e aponta falhas.
+- **Não tem:** função **deliberativa**, que é a de decidir com força obrigatória.
+
+O TJDFT reconheceu **omissão** na regulamentação desse conselho. A previsão continua na Lei Orgânica, e é ela que a prova cobra.
+
+## Três conselhos, três papéis
+
+| Conselho | Função | Onde está |
+|---|---|---|
+| **Representantes Comunitários** | **consultiva** e **fiscalizadora** | art. 12 |
+| **Tutelar** | zelar pelos direitos da **criança e do adolescente** | art. 13; Lei nº 8.069/1990, art. 131 |
+| **Regional de Saúde** | permanente e **deliberativo** | art. 215, § 3º |
+
+:::pegadinha Deliberativo é o da saúde
+O Conselho **Regional de Saúde** delibera. O de **Representantes Comunitários** não. A banca aproveita que os dois atuam na região e troca as funções.
+:::
+
+:::exemplo O Conselho Tutelar na ocorrência
+A guarnição encontra uma criança vítima de maus-tratos em casa. O **Conselho Tutelar** da região deve ser comunicado (Lei nº 8.069/1990, art. 13). O de Representantes Comunitários não tem papel nesse atendimento.
+:::
+
+:::cp ce
+O Conselho de Representantes Comunitários tem função deliberativa, com decisões obrigatórias para o administrador regional.
+= E | Errado. As funções são consultivas e fiscalizadoras, pelo art. 12. O conselho opina e acompanha, sem impor decisão.
+:::
+
+:::cp me
+Assinale a alternativa que associa corretamente o conselho e a sua função na Lei Orgânica do Distrito Federal.
+a) Conselho de Representantes Comunitários, órgão legislativo da região.
+b) Conselho Tutelar, órgão de fiscalização de obras.
+c) Conselho Regional de Saúde, órgão permanente e deliberativo.
+d) Conselho de Representantes Comunitários, órgão julgador de servidores.
+e) Conselho Regional de Saúde, órgão que nomeia o administrador regional.
+= C | O art. 215, § 3º, dá aos conselhos regionais de saúde caráter permanente e deliberativo. O de representantes comunitários consulta e fiscaliza.
+:::
+
+:::cp ce
+Com a criação de uma Região Administrativa, a instalação do conselho tutelar depende de nova lei que o crie.
+= E | Errado. O parágrafo único do art. 13 diz que o conselho fica criado automaticamente. Para colocá-lo em funcionamento, porém, ainda são precisos local, conselheiros e recursos.
+:::
+
+# O dinheiro das regiões
+
+As regiões não têm receita própria. A Lei Orgânica garante espaço para elas no orçamento **do DF**:
+
+- **Art. 148:** todo ano, o DF destina recursos às **Administrações Regionais**, com critério definido em **lei**, **prioritariamente** para **custeio** e **investimento** indispensáveis à sua gestão.
+- **Art. 148, parágrafo único:** para esse fim, cada região se constitui **individualmente** em **órgão**.
+- **Art. 149, § 2º:** o **plano plurianual** traz diretrizes, objetivos e metas **por região**, no horizonte de **quatro** anos.
+- **Art. 149, § 10:** o **orçamento anual** é **detalhado por região** e tem entre as suas funções a **redução das desigualdades inter-regionais**.
+
+| Termo | Exemplo |
+|---|---|
+| **custeio** | luz, limpeza, manutenção do prédio |
+| **investimento** | construir praça, comprar equipamento |
+
+:::cp me
+Segundo a Lei Orgânica, o orçamento anual do Distrito Federal deve ser detalhado por Região Administrativa e ter, entre as suas funções,
+a) a distribuição de valores idênticos a todas as regiões.
+b) a transformação das regiões em Municípios.
+c) a cobrança de impostos regionais.
+d) o financiamento de campanhas eleitorais.
+e) a redução das desigualdades entre as regiões.
+= E | É o art. 149, § 10. Reduzir desigualdades pode exigir mais recursos para quem tem menos, e não a divisão em partes iguais.
+:::
+
+:::cp ce
+Os recursos destinados às Administrações Regionais atendem, com prioridade, despesas de custeio e de investimento.
+= C | Certo. É o art. 148, *caput*. Eles se destinam às despesas indispensáveis à gestão regional, conforme critério definido em lei.
+:::
+
+# As regiões no planejamento urbano
+
+Os **Planos de Desenvolvimento Local** tratam das questões específicas das regiões e detalham o **PDOT** em cada localidade (art. 319). São feitos por **Unidades de Planejamento Territorial**, que **agrupam** regiões, para um período de **cinco anos**, e dependem de **lei complementar**.
+
+:::atencao Uma região, um plano?
+Não necessariamente. O plano é feito para a **unidade de planejamento**, que pode reunir **várias** regiões vizinhas.
+:::
+
+:::cp ce
+A Lei Orgânica exige um Plano de Desenvolvimento Local separado para cada Região Administrativa.
+= E | Errado. Os planos são feitos por Unidades de Planejamento Territorial, que agrupam regiões, pelo art. 319, § 1º. O agrupamento considera relações sociais, espaciais, econômicas, urbanísticas e ambientais.
+:::
+
+# Resumo em pontos-chave
+
+- Criar ou extinguir região: lei, maioria absoluta (13 votos), sanção do governador.
+- Maioria simples: regra geral, com maioria absoluta presente.
+- Conselho tutelar: criado automaticamente com a região.
+- Representantes Comunitários: consulta e fiscalização.
+- Conselho Regional de Saúde: permanente e deliberativo.
+- Orçamento detalhado por região, para reduzir desigualdades.
+- Planos de Desenvolvimento Local: detalham o PDOT, por cinco anos.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A lei que cria Região Administrativa deve ser aprovada por, no mínimo,
+a) treze deputados distritais.
+b) oito deputados distritais.
+c) doze deputados distritais.
+d) quinze deputados distritais.
+e) dezesseis deputados distritais.
+= A | A maioria absoluta de 24 é o primeiro número inteiro acima da metade. Quinze seria o quórum de emenda, e dezesseis, o de dois terços.
+:::
+
+:::cp ce
+Para fins de orçamento, cada Região Administrativa constitui, individualmente, um órgão.
+= C | Certo. É o parágrafo único do art. 148. A regra é orçamentária e não dá autonomia política à região.
+:::
+
+:::cp ce
+O Conselho de Representantes Comunitários pode fiscalizar a administração local.
+= C | Certo. A função fiscalizadora está no art. 12, ao lado da consultiva. Ele acompanha a gestão, sem poder de decisão obrigatória.
+:::
+
+:::cp me
+Duas Regiões Administrativas vizinhas serão unidas em uma só. Pela Lei Orgânica, a mudança
+a) depende apenas de acordo entre os administradores regionais.
+b) é feita por portaria da secretaria de Estado competente.
+c) exige plebiscito nacional.
+d) depende de lei, com participação da Câmara Legislativa.
+e) é proibida, porque as regiões são imutáveis.
+= D | O art. 58, X, cita criação, incorporação, fusão e desmembramento de regiões entre as matérias de lei.
+:::
+
+:::cp ce
+A regra geral das votações na Câmara Legislativa é a maioria de votos, presente a maioria absoluta dos membros.
+= C | Certo. É o art. 56. A maioria absoluta de votos favoráveis só é exigida quando há previsão, como no caso das Regiões Administrativas.
+:::
+
+:::cp me
+Uma Administração Regional precisa comprar equipamento para uma praça. Na classificação usada pela Lei Orgânica ao tratar dos recursos regionais, a despesa é de
+a) custeio.
+b) pessoal.
+c) investimento.
+d) dívida pública.
+e) previdência.
+= C | Custeio mantém o que já funciona, como luz e limpeza. A compra de equipamento novo aumenta o patrimônio público.
+:::
