@@ -34,7 +34,7 @@ def inline(t):
     t = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t)
     t = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<i>\1</i>', t)
     t = re.sub(r'==(.+?)==', r'<mark>\1</mark>', t)
-    return t
+    return t.replace('[[br]]', '<br>')  # quebra de linha dentro do parágrafo (endereço, modelo de documento)
 
 def _li(x):
     if '<ul>' in x:

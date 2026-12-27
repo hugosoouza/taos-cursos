@@ -1,0 +1,205 @@
+---
+id: pmd-por-3-a07
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Língua Portuguesa
+materia_curta: Português
+assunto: Correspondência oficial
+etapa: 07
+total: 09
+rotulo: Aula
+titulo: Correio eletrônico (e-mail)
+tempo: 55
+objetivos: Reconhecer os três sentidos de e-mail no Manual ; Redigir assunto, saudação, fecho e assinatura ; Conhecer o valor documental da mensagem ; Aplicar as recomendações de forma
+cobre: 244-3:7
+---
+# Introdução
+
+*De: craque_da_vila@... Assunto: oi. Texto: "bom dia segue em anexo o q vc pediu bjs".* O anexo é a escala de serviço de um batalhão inteiro. Ninguém abriu. O filtro mandou para o lixo, e o filtro, desta vez, tinha razão.
+
+O e-mail é o documento oficial que mais se escreve e o que mais se escreve mal. Por ser rápido, parece conversa. O Manual da Presidência dedica a ele um capítulo próprio, com regras de forma, de linguagem e de **validade**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Local e data** são **dispensáveis** no e-mail.
+- **Fecho:** *Atenciosamente*, por extenso. *Att.* e *Abraços*, não.
+- **Documento original:** exige certificação digital no padrão **ICP-Brasil**.
+- **Assunto** claro e específico. *Reunião*, sozinho, não serve.
+:::
+
+# Três sentidos para uma palavra
+
+| E-mail como | O que é | Regra |
+|---|---|---|
+| **gênero textual** | a mensagem escrita | pode ser **documento oficial**; pede linguagem compatível |
+| **endereço eletrônico** | *setor@orgao.gov.br* | na comunicação oficial, o endereço deve ser **oficial** |
+| **sistema de transmissão** | o meio de envio | é a principal forma de envio e recebimento de documentos na administração |
+
+:::cp ce
+O Manual trata o e-mail apenas como meio de transmissão e nega que ele possa ser documento oficial.
+= E | Errado. Além de sistema e de endereço, o e-mail é gênero textual e pode ser considerado documento oficial, como o ofício.
+:::
+
+# Quanto vale um e-mail
+
+:::doc O que diz o Manual, com base na Medida Provisória nº 2.200-2/2001
+Para que o e-mail tenha **valor documental** e seja aceito como **documento original**, é necessária **certificação digital** que ateste a identidade do remetente, segundo os parâmetros da **Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil)**.
+:::
+
+Há três complementos:
+
+- o destinatário **pode aceitar** como válido e-mail sem certificação, ou com certificação fora da ICP-Brasil;
+- se houver **questionamento**, o ato deve ser repetido, em papel assinado ou por meio eletrônico reconhecido pela ICP-Brasil;
+- salvo lei específica, o ente público não pode **impor** a aceitação de documento eletrônico fora desses parâmetros.
+
+:::cp ce
+E-mail sem certificação digital nunca pode ser aceito pelo destinatário.
+= E | Errado. O destinatário pode reconhecer a validade da mensagem. A certificação é exigida para que ela valha como documento original.
+:::
+
+# As partes da mensagem
+
+## Assunto
+
+Claro, específico e fiel a **todo** o conteúdo. Quem recebe deve saber do que se trata **antes** de abrir.
+
+| Vago | Específico |
+|---|---|
+| *Reunião* | *Reunião de 12 de maio: mudança de sala* |
+| *Urgente!!!* | *Escala de 8 de maio: confirmação até hoje, 17h* |
+| *(vazio)* | *Relatório de vistoria do galpão 2* |
+
+## Local e data
+
+**Dispensáveis** no corpo da mensagem, porque o próprio sistema registra essa informação.
+
+## Saudação inicial
+
+O texto começa por uma **saudação**. Para outra instituição, desconhecido ou particular, usa-se o vocativo dos documentos oficiais: *Senhor* ou *Senhora* + cargo, *Prezado Senhor, Prezada Senhora*.
+
+## Fecho
+
+***Atenciosamente*** é o fecho padrão. *Att., Abraços, Beijos, Saudações* não são fechos oficiais. Saudação e fecho menos formais podem ser aceitos em certas situações, mas a **linguagem** do texto continua formal.
+
+## Bloco de assinatura
+
+Nome completo, cargo, unidade, órgão e telefone. O ideal é um **padrão único** para todos os servidores.
+
+:::exemplo Mensagem inteira
+**Para:** transporte@orgao.df.gov.br (endereço fictício)[[br]]**Assunto:** Revisão da viatura 12: data de entrega
+
+Senhor Chefe da Seção de Transporte,
+
+Informo que a viatura 12 está pronta desde 9 de março. Solicito a retirada até 13 de março, das 8h às 17h, na oficina central. É necessário apresentar a ordem de serviço, em anexo.
+
+Atenciosamente,
+
+Nome Completo do Remetente[[br]]Chefe da Oficina Central[[br]]Órgão, telefone
+:::
+
+:::cp me
+Está de acordo com o Manual o e-mail que
+a) traz assunto específico, saudação, texto formal, "Atenciosamente" e bloco de assinatura.
+b) começa por "Brasília, 9 de março de 2026", obrigatório no corpo da mensagem.
+c) termina com "Att.", para poupar espaço.
+d) tem o campo assunto em branco, para despertar a curiosidade.
+e) vai em letras maiúsculas, para mostrar a importância do pedido.
+= A | Reúne as partes recomendadas. Local e data são dispensáveis, a abreviação do fecho e as maiúsculas são desaconselhadas, e o assunto deve ser claro.
+:::
+
+# Anexos
+
+- informe, no texto, **o que** está anexado;
+- pergunte antes se o anexo é mesmo necessário ou se cabe no corpo do e-mail;
+- evite arquivos **muito grandes** e o **reenvio** de anexos nas respostas;
+- prefira formatos **usuais** e seguros;
+- documento ainda em **discussão** vai em formato **editável**.
+
+# O que fazer e o que não fazer
+
+| Faça | Não faça |
+|---|---|
+| use Calibri ou Carlito, 12, preta | fundo colorido ou papel de parede |
+| revise como revisaria um ofício | *vc, pq, tb* |
+| peça confirmação de leitura, quando necessário | ícones e *emoticons* |
+| escreva em maiúsculas e minúsculas | CAIXA ALTA, que soa como grito |
+| assine com texto | imagens, inclusive o **Brasão da República**, na assinatura |
+
+:::pegadinha Brasão sim, brasão não
+No **ofício**, o brasão fica no cabeçalho. No **e-mail**, o Manual pede que se evitem imagens, inclusive o brasão e a logomarca do órgão na assinatura.
+:::
+
+:::cp ce
+O Manual recomenda incluir o Brasão da República no bloco de assinatura do e-mail, para dar caráter oficial à mensagem.
+= E | Errado. A orientação é evitar imagens, inclusive o brasão. O caráter oficial vem do endereço, da linguagem e da identificação do remetente.
+:::
+
+# Resumo em pontos-chave
+
+- E-mail é gênero, endereço e sistema.
+- Pode ser documento oficial; como original, precisa de ICP-Brasil.
+- Assunto específico; local e data dispensáveis.
+- Saudação no início; Atenciosamente no fim, por extenso.
+- Anexo sempre explicado no texto.
+- Sem abreviação de conversa, caixa alta, emoticon ou brasão.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+No corpo do e-mail oficial, são dispensáveis
+a) a saudação e o fecho.
+b) o nome e o cargo do remetente.
+c) o local e a data.
+d) as informações sobre o anexo.
+e) a linguagem formal e a revisão.
+= C | O sistema já registra data e hora de envio. Os outros elementos são recomendados pelo Manual.
+:::
+
+:::cp me
+O melhor assunto para um e-mail que informa a mudança de horário do curso de tiro é
+a) Curso.
+b) Informação importante, leia!
+c) URGENTE!!! CURSO!!!
+d) Curso de tiro: novo horário a partir de 4 de maio.
+e) Conforme conversamos.
+= D | Diz o tema e a novidade. As demais não permitem saber do que se trata antes da leitura.
+:::
+
+:::cp ce
+A certificação digital exigida para que o e-mail valha como documento original deve atestar a identidade do remetente.
+= C | Certo. É essa a função da certificação, segundo os parâmetros da ICP-Brasil.
+:::
+
+:::cp ce
+Escrever um trecho em caixa alta é o modo recomendado para destacar informação em e-mail oficial.
+= E | Errado. O uso de maiúsculas transmite agressividade e deve ser evitado. Clareza e boa organização dispensam o recurso.
+:::
+
+:::cp me
+Quanto aos anexos, é recomendável
+a) enviar sem comentário, para não alongar a mensagem.
+b) informar no texto o que está sendo enviado e avaliar se o anexo é indispensável.
+c) reenviar todos os anexos a cada resposta.
+d) preferir formatos raros, por segurança.
+e) mandar documento em discussão em formato que impeça alteração.
+= B | As demais contrariam o Manual: anexo deve ser explicado, o reenvio é evitado, e o texto em discussão vai em formato editável.
+:::
+
+:::cp ce
+O endereço pessoal do servidor é o mais adequado para a comunicação oficial por e-mail.
+= E | Errado. A comunicação oficial pede endereço eletrônico oficial, como os terminados em gov.br, que identifica o órgão.
+:::
+
+:::cp me
+A frase adequada para um e-mail oficial é
+a) Vc pode mandar o form até dia 20? Vlw!
+b) PRECISO DO FORMULÁRIO ATÉ DIA 20!
+c) Manda o formulário aí quando der ;)
+d) Rogo a V. Sa. a mercê de remeter-me o formulário.
+e) Solicito o envio do formulário preenchido até 20 de maio.
+= E | É formal, direta e completa. As demais têm abreviação, caixa alta, informalidade ou linguagem rebuscada.
+:::
