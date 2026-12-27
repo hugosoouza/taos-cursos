@@ -1,0 +1,210 @@
+---
+id: pmd-mat-1-a23
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Lógica de argumentação
+etapa: 23
+total: 32
+rotulo: Aula
+titulo: Silogismo lógico
+tempo: 60
+objetivos: Identificar os três termos do silogismo ; Aplicar as regras de validade ; Reconhecer os modelos válidos mais cobrados ; Desmontar silogismos falsos
+cobre: 2684-1:23
+---
+# Introdução
+
+*"Todo homem é mortal. Sócrates é homem. Logo, Sócrates é mortal."* Dois mil e tantos anos depois, o exemplo continua em prova, e Sócrates continua morrendo toda vez. É o **silogismo**: duas premissas, uma conclusão e três personagens.
+
+Você já resolve quase tudo com diagramas. Esta aula acrescenta as **regras**, que permitem descartar um silogismo ruim em segundos, sem desenhar. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- São **três termos**. O **médio** aparece nas duas premissas e **some** na conclusão.
+- **Duas negativas** não concluem nada. **Duas particulares** (*algum*), também não.
+- Se há premissa **negativa**, a conclusão é **negativa**.
+- Se há premissa **particular**, a conclusão é **particular**.
+:::
+
+# As peças
+
+| Peça | No exemplo | Onde aparece |
+|---|---|---|
+| **termo maior** | mortal | predicado da conclusão |
+| **termo menor** | Sócrates | sujeito da conclusão |
+| **termo médio** | homem | nas duas premissas, e **só** nelas |
+| **premissa maior** | Todo homem é mortal. | contém o termo maior |
+| **premissa menor** | Sócrates é homem. | contém o termo menor |
+
+O **termo médio** é a ponte. Se ele não liga os outros dois, a conclusão cai no rio.
+
+:::fig O termo médio, homens, está entre os outros dois.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" style="width:77mm;font-family:Inter,sans-serif"><ellipse cx="160" cy="92" rx="148" ry="80" fill="#eef4fc" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" /><ellipse cx="140" cy="100" rx="100" ry="56" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" /><ellipse cx="118" cy="108" rx="58" ry="30" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" /><text x="118" y="112" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Sócrates</text><text x="188" y="78" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Homens</text><text x="160" y="30" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Mortais</text></svg>
+:::
+
+:::cp me
+Em "Todo cabo é praça. Nenhuma praça é oficial. Logo, nenhum cabo é oficial", o termo médio é
+a) cabo.
+b) oficial.
+c) praça.
+d) nenhum.
+e) todo.
+= C | É o termo que aparece nas duas premissas e não aparece na conclusão.
+:::
+
+# As quatro letras
+
+Os antigos deram uma vogal a cada tipo de proposição:
+
+| Letra | Tipo | Frase |
+|---|---|---|
+| **A** | universal afirmativa | Todo S é P |
+| **E** | universal negativa | Nenhum S é P |
+| **I** | particular afirmativa | Algum S é P |
+| **O** | particular negativa | Algum S não é P |
+
+As letras vêm do latim **a**f**i**rmo (A, I) e n**e**g**o** (E, O). A e E valem para **todos**; I e O, para **alguns**.
+
+# As regras de validade
+
+1. **Três termos**, e só três, cada um com o **mesmo sentido**.
+2. O termo médio **não** aparece na conclusão.
+3. O termo médio deve ser tomado em **toda a sua extensão** pelo menos uma vez.
+4. De **duas negativas**, nada se conclui.
+5. De **duas particulares**, nada se conclui.
+6. A conclusão segue a **parte mais fraca**: negativa, se houver negativa; particular, se houver particular.
+7. De **duas afirmativas** não sai conclusão negativa.
+
+:::exemplo A regra 1, o termo de dois sentidos
+*"Todo banco tem assento. A Caixa é um banco. Logo, a Caixa tem assento."* A palavra *banco* mudou de sentido no caminho. Há **quatro** termos disfarçados de três. Inválido.
+:::
+
+:::exemplo A regra 3, a ponte que não liga
+*"Todo gato é animal. Todo cão é animal. Logo, todo gato é cão."* O médio é *animal*. Nas duas premissas, fala-se só de **uma parte** dos animais. A ponte não encosta nas duas margens.
+:::
+
+:::cp ce
+De "Nenhum peixe voa" e "Nenhuma pedra voa", conclui-se "Nenhuma pedra é peixe".
+= E | Errado. São duas negativas, e delas nada se conclui. A frase final é verdadeira no mundo, mas não por causa das premissas.
+:::
+
+:::cp ce
+Um silogismo com uma premissa negativa e outra afirmativa pode ter conclusão afirmativa.
+= E | Errado. A conclusão segue a parte mais fraca e tem de ser negativa.
+:::
+
+# Os modelos válidos mais cobrados
+
+| Premissas | Conclusão | Exemplo |
+|---|---|---|
+| Todo M é P. **Todo** S é M. | **Todo** S é P. | Todo militar jura. Todo cabo é militar. Todo cabo jura. |
+| **Nenhum** M é P. **Todo** S é M. | **Nenhum** S é P. | Nenhum réptil é ave. Toda cobra é réptil. Nenhuma cobra é ave. |
+| Todo M é P. **Algum** S é M. | **Algum** S é P. | Todo réu é citado. Algum médico é réu. Algum médico é citado. |
+| **Nenhum** M é P. **Algum** S é M. | **Algum** S **não** é P. | Nenhum fiscal é sócio. Algum tio é fiscal. Algum tio não é sócio. |
+
+Os nomes medievais, como **BARBARA**, **CELARENT**, **DARII** e **FERIO**, são truques de memória: as vogais dão o tipo das três proposições. *BÁrbArA*: A, A, A. *CElArEnt*: E, A, E. *DArII*: A, I, I. *FErIO*: E, I, O.
+
+:::cp me
+"Nenhum menor dirige legalmente. Algum aluno é menor." A conclusão válida é
+a) Nenhum aluno dirige legalmente.
+b) Algum aluno dirige legalmente.
+c) Todo aluno é menor.
+d) Algum aluno não dirige legalmente.
+e) Algum menor dirige legalmente.
+= D | Uma premissa é negativa e outra, particular. A conclusão segue as duas: particular negativa.
+:::
+
+# Silogismos falsos
+
+| Defeito | Exemplo |
+|---|---|
+| **inverter o todo** | Todo ladrão corre. Rui corre. Logo, Rui é ladrão. |
+| **negar o de dentro** | Todo gato mia. Rex não é gato. Logo, Rex não mia. |
+| **dois alguns** | Algum juiz é poeta. Algum poeta é rico. Logo, algum juiz é rico. |
+| **conclusão mais forte** | Todo réu mente. Algum vizinho é réu. Logo, todo vizinho mente. |
+
+:::atencao Conclusão mais fraca também vale
+De *"Todo cabo é praça"* e *"Toda praça é militar"* sai *"Todo cabo é militar"*. Também se aceita *"**Algum** cabo é militar"*, supondo-se que haja cabos. Quem pode o mais pode o menos. O contrário é que não se admite.
+:::
+
+:::cp ce
+"Todo advogado estudou Direito. Lia estudou Direito. Logo, Lia é advogada" é silogismo válido.
+= E | Errado. Inverteu-se o todo. O termo médio, estudou Direito, não foi tomado em toda a sua extensão. Lia pode ser juíza ou nem ter registro.
+:::
+
+# Resumo em pontos-chave
+
+- Três termos; o médio liga os outros e some na conclusão.
+- A: todo. E: nenhum. I: algum. O: algum não.
+- Duas negativas ou duas particulares não concluem.
+- A conclusão segue a parte mais fraca.
+- Palavra com dois sentidos cria quarto termo.
+- Todo M é P com algum S é M dá algum S é P.
+- Nenhum M é P com algum S é M dá algum S não é P.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+"Toda viatura tem rádio. Este veículo não tem rádio." Conclui-se que
+a) este veículo é viatura sem rádio.
+b) nenhum veículo é viatura.
+c) todo veículo com rádio é viatura.
+d) nada se pode concluir.
+e) este veículo não é viatura.
+= E | Quem está fora do grupo dos que têm rádio está fora do grupo das viaturas.
+:::
+
+:::cp ce
+"Todo ato tem motivo. Este despacho é um ato. Logo, este despacho tem motivo" é silogismo válido, em que "ato" é o termo médio.
+= C | Certo. Ato aparece nas duas premissas e some na conclusão. O despacho está dentro do grupo dos atos.
+:::
+
+:::cp me
+Das premissas "Algum sargento é músico" e "Algum músico é canhoto",
+a) conclui-se que algum sargento é canhoto.
+b) nada se conclui sobre sargentos canhotos.
+c) conclui-se que nenhum sargento é canhoto.
+d) conclui-se que todo canhoto é músico.
+e) conclui-se que algum sargento não é canhoto.
+= B | São duas particulares. O músico sargento e o músico canhoto podem ser pessoas diferentes.
+:::
+
+:::cp ce
+A proposição "Nenhum recurso é intempestivo" é universal negativa, representada pela letra E.
+= C | Certo. Nenhum abrange todos os recursos e nega.
+:::
+
+:::cp me
+É válido o silogismo:
+a) Nenhum réu é juiz. Todo confesso é réu. Logo, nenhum confesso é juiz.
+b) Todo réu mente. Todo político mente. Logo, todo político é réu.
+c) Todo juiz julga. Rui não é juiz. Logo, Rui não julga.
+d) Nenhum gato é cão. Nenhum pato é cão. Logo, nenhum pato é gato.
+e) Algum réu é médico. Algum médico é surdo. Logo, algum réu é surdo.
+= A | É o modelo CELARENT. Os demais, na ordem, invertem o todo, negam o de dentro, usam duas negativas e usam duas particulares.
+:::
+
+:::cp ce
+"A manga é uma fruta. Minha camisa tem manga. Logo, minha camisa tem uma fruta" é inválido, porque a palavra "manga" muda de sentido.
+= C | Certo. Há quatro termos: a fruta, a parte da roupa, a camisa e a palavra fruta como classe. A ponte se quebra.
+:::
+
+:::cp me
+"Todo perito lê laudos. Algum escritor é perito." A conclusão que extrapola as premissas é
+a) Algum escritor lê laudos.
+b) Existe escritor que lê laudos.
+c) Pelo menos um escritor lê laudos.
+d) Todo escritor lê laudos.
+e) Algum leitor de laudos é escritor.
+= D | De premissa particular não sai conclusão universal. As outras dizem a mesma coisa, de modos diferentes.
+:::
+
+:::cp ce
+Se as duas premissas são afirmativas, a conclusão válida não pode ser negativa.
+= C | Certo. É uma das regras do silogismo: duas afirmativas não geram conclusão negativa.
+:::

@@ -1,0 +1,236 @@
+---
+id: pmd-mat-1-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Estruturas lógicas
+etapa: 1
+total: 32
+rotulo: Aula
+titulo: Lógica proposicional: o que é uma proposição
+tempo: 60
+objetivos: Reconhecer uma proposição ; Descartar o que não é proposição ; Entender a sentença aberta ; Aplicar os três princípios da lógica ; Separar proposição simples de composta
+cobre: 2684-1:1
+---
+# Introdução
+
+O sargento grita: *"Sentido!"*. A tropa obedece, e ninguém responde *"verdadeiro"* nem *"falso"*. Se alguém respondesse, faria faxina até a aposentadoria. A cena resume a primeira aula de lógica: há frases que podem ser **julgadas**, e há frases que não podem. A lógica só trabalha com as primeiras.
+
+Elas se chamam **proposições**. Todo o resto do curso, tabela-verdade, negação, equivalência, argumento, é feito com elas. Por isso a aula é curta em fórmulas e longa em exemplos. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- A banca lista **quatro ou cinco frases** e pede **quantas** são proposições.
+- O teste é um só: **dá para responder verdadeiro ou falso?**
+- **Pergunta, ordem, exclamação e desejo** não são proposições.
+- **Frase com termo indefinido** (*x*, *ele*, *esta cidade*) é **sentença aberta**: também não é.
+- **Frase falsa** é proposição. Falsa, mas é.
+:::
+
+# O que é proposição
+
+**Proposição** é a frase **declarativa**, com sentido completo, que pode ser classificada como **verdadeira ou falsa**, mas nunca as duas coisas ao mesmo tempo.
+
+São três exigências:
+
+1. **Ser uma oração**, com verbo. *O portão do quartel* não diz nada sobre o portão.
+2. **Ser declarativa**: afirmar ou negar algo.
+3. **Ter um só valor lógico**: verdadeiro (**V**) ou falso (**F**).
+
+| Frase | É proposição? | Motivo |
+|---|---|---|
+| Brasília é a capital do Brasil. | sim | declara, e é V |
+| Brasília fica no litoral. | sim | declara, e é F |
+| 3 + 4 = 7 | sim | *três mais quatro é igual a sete*: declara, e é V |
+| 5 > 9 | sim | *cinco é maior que nove*: declara, e é F |
+| Todo gato gosta de água. | sim | declara, e basta um gato molhado e furioso para ser F |
+
+Frases escritas só com símbolos também servem. O sinal de igual, o de maior e o de menor funcionam como **verbos**. Já *3 + 4*, sozinho, não tem verbo: é uma expressão, e não uma proposição.
+
+:::pegadinha Falsa não é o mesmo que "não é proposição"
+A banca coloca *"O número 9 é par"* no meio da lista e espera que você a descarte por ser falsa. Não descarte. A pergunta não é se a frase está certa. A pergunta é se ela **pode ser julgada**. Foi julgada, deu falso, é proposição.
+:::
+
+:::cp ce
+A frase "O Distrito Federal é dividido em municípios" não é uma proposição, porque é falsa.
+= E | Errado. A frase é falsa, já que a Constituição veda a divisão do Distrito Federal em municípios (art. 32). Mas pode ser julgada, e por isso é proposição.
+:::
+
+# O que não é proposição
+
+| Tipo de frase | Exemplo | Por que não é |
+|---|---|---|
+| **Interrogativa** | Que horas são? | pergunta não afirma nada |
+| **Exclamativa** | Que dia bonito! | expressa emoção |
+| **Imperativa** | Apresente o documento. | dá ordem, conselho ou pedido |
+| **Optativa** | Boa sorte! Deus te ajude. | exprime desejo |
+| **Sem verbo** | O carro azul da vizinha. | falta a declaração |
+| **Sentença aberta** | x + 3 = 10 | falta saber quem é x |
+
+O **ponto de exclamação** engana. Em *"O Brasil venceu a partida!"*, há uma declaração com entusiasmo: a frase pode ser julgada, é proposição. Em *"Que partida!"*, não há o que julgar.
+
+O **ponto final** também engana. *"Não estacione aqui."* termina em ponto final e continua a ser ordem.
+
+:::cp me
+Assinale a alternativa que apresenta uma proposição.
+a) Feche a porta!
+b) Quantos policiais há no posto?
+c) x é maior que 5.
+d) Boa sorte na prova!
+e) O número 9 é par.
+= E | A frase sobre o número 9 é falsa, mas pode ser julgada. As demais são ordem, pergunta, sentença aberta e desejo.
+:::
+
+# Sentença aberta
+
+**Sentença aberta** é a frase que tem um termo **indefinido**, chamado **variável**. Sem saber quem ocupa o lugar da variável, não há como julgar.
+
+- *x + 3 = 10.* Se x for 7, é V. Se for 8, é F. Sozinha, não é nada.
+- *Ele é o comandante.* Ele quem?
+- *Esta cidade tem três milhões de habitantes.* Qual?
+
+A variável nem sempre é uma letra. **Pronomes** sem referência fazem o mesmo papel.
+
+## Como a sentença aberta vira proposição
+
+Há dois caminhos:
+
+| Caminho | Sentença aberta | Proposição |
+|---|---|---|
+| **dar valor à variável** | x + 3 = 10 | 7 + 3 = 10 (V) |
+| **usar um quantificador** | x é par | *Todo* número é par (F); *algum* número é par (V) |
+
+**Quantificadores** são *todo, algum, nenhum, existe*. Eles fecham a sentença: já não é preciso perguntar quem é x.
+
+:::exemplo Resolução comentada
+Quantas são proposições? I. "O sol é uma estrela." II. "Ela foi aprovada em 2020." III. "Existe número natural menor que 1." IV. "Estude lógica."
+
+**I** declara e é V: conta. **II** não diz quem é ela: sentença aberta. **III** tem quantificador e é V, porque o zero é natural na convenção usual das provas: conta. **IV** é conselho em forma de ordem. São **duas** proposições.
+:::
+
+:::cp ce
+A sentença "x² = 9" é aberta, mas "Existe um número inteiro x tal que x² = 9" é uma proposição verdadeira.
+= C | Certo. O quantificador existe fecha a sentença. Ela é verdadeira, porque 3 e −3 são inteiros e têm quadrado igual a 9.
+:::
+
+# Os três princípios
+
+| Princípio | O que diz | Em uma frase |
+|---|---|---|
+| **Identidade** | toda proposição é igual a si mesma | o que é verdadeiro é verdadeiro |
+| **Não contradição** | nenhuma proposição é V e F ao mesmo tempo | não pode ser as duas coisas |
+| **Terceiro excluído** | toda proposição é V ou é F | não há terceira opção |
+
+Os dois últimos se confundem na prova. A **não contradição** proíbe acumular os valores. O **terceiro excluído** proíbe ficar sem nenhum. Juntos, garantem que cada proposição tenha **exatamente um** valor.
+
+:::atencao A frase que quebra a regra
+*"Esta frase é falsa."* Se for verdadeira, é falsa, porque é isso que ela diz. Se for falsa, então é verdadeira. A frase dá voltas e nunca recebe um valor só. É um **paradoxo**, e por isso **não é proposição**.
+:::
+
+:::cp me
+Segundo o princípio do terceiro excluído,
+a) uma proposição não pode ser verdadeira e falsa ao mesmo tempo.
+b) toda proposição verdadeira é igual a si mesma.
+c) toda proposição é verdadeira ou falsa, sem outra possibilidade.
+d) toda proposição composta tem ao menos três partes.
+e) existe um valor intermediário entre o verdadeiro e o falso.
+= C | A letra A traz o princípio da não contradição, e a letra B, o da identidade. O terceiro excluído nega que exista uma terceira opção.
+:::
+
+# Proposição simples e composta
+
+**Simples**, ou **atômica**, é a que não contém outra proposição dentro dela. **Composta**, ou **molecular**, é a formada por **duas ou mais simples ligadas por conectivos**.
+
+- *Ana é soldado.* Simples.
+- *Ana é soldado **e** Beto é sargento.* Composta.
+- *Se chover, **então** a pista alaga.* Composta.
+
+Costuma-se representar as simples por letras: **P, Q, R** ou **p, q, r**.
+
+:::pegadinha O "e" que não liga proposições
+*"João e Maria são irmãos."* Há um *e*, mas a frase não se divide: ninguém é irmão sozinho. É **simples**. Já *"João e Maria são policiais"* equivale a *João é policial **e** Maria é policial*: é **composta**. O teste é separar. Se cada metade fizer sentido sozinha, com o mesmo significado, é composta.
+:::
+
+O **sujeito composto** e a **frase longa** também enganam. *"O delegado responsável pela investigação do furto ocorrido na madrugada de sábado viajou"* tem uma linha e meia e uma proposição só: *o delegado viajou*.
+
+:::cp ce
+A proposição "Carlos e Paula são primos" é composta por duas proposições simples ligadas pelo conectivo "e".
+= E | Errado. Ser primo é uma relação entre os dois. A frase não se divide em Carlos é primo e Paula é prima sem perder o sentido. É proposição simples.
+:::
+
+# Resumo em pontos-chave
+
+- Proposição: frase declarativa que pode ser julgada V ou F, com um só valor.
+- Frase falsa é proposição.
+- Pergunta, ordem, exclamação, desejo e frase sem verbo não são.
+- Sentença aberta tem termo indefinido; vira proposição com valor ou quantificador.
+- Não contradição: não pode ser as duas coisas. Terceiro excluído: tem de ser uma delas.
+- Composta tem duas ou mais simples ligadas por conectivo.
+- O e que liga nomes em uma relação (irmãos, primos, sócios) não forma composta.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Considere as frases: I. "A água ferve." II. "Qual é o seu nome?" III. "2 + 2 = 5." IV. "Que calor!" V. "Ele é o comandante." O número de proposições é
+a) 1.
+b) 2.
+c) 3.
+d) 4.
+e) 5.
+= B | A I e a III podem ser julgadas. A II é pergunta, a IV é exclamação, e a V é sentença aberta, porque não se sabe quem é ele.
+:::
+
+:::cp ce
+A frase "Mantenha a distância de segurança." é uma proposição, pois termina em ponto final.
+= E | Errado. É ordem ou recomendação. A pontuação não muda isso: não há o que julgar como verdadeiro ou falso.
+:::
+
+:::cp ce
+A expressão "15 − 8" é uma proposição simples.
+= E | Errado. Falta o verbo. Seria proposição se houvesse uma relação, como em 15 − 8 = 7.
+:::
+
+:::cp me
+A sentença "x + 2 = 9" torna-se uma proposição verdadeira quando
+a) x é substituído por 7.
+b) x é substituído por 11.
+c) x permanece sem valor.
+d) x é substituído por qualquer número.
+e) se escreve "todo x" antes dela.
+= A | Com x igual a 7, tem-se 9 = 9. Com 11, vira proposição falsa. Com todo x, também é proposição, mas falsa.
+:::
+
+:::cp ce
+A frase "Esta afirmação que você está lendo é falsa" não é proposição, porque não admite um único valor lógico.
+= C | Certo. Se fosse verdadeira, seria falsa; se fosse falsa, seria verdadeira. É um paradoxo.
+:::
+
+:::cp me
+Assinale a alternativa que apresenta uma proposição composta.
+a) O alarme do quartel tocou de madrugada.
+b) Rui e Lia são vizinhos um do outro.
+c) A equipe de plantão, cansada e com frio, saiu.
+d) O alarme tocou e a equipe saiu.
+e) O carro azul e o preto colidiram um com o outro.
+= D | São duas declarações independentes, ligadas por e. Nas letras B e E, o e une nomes em uma relação que só existe entre os dois.
+:::
+
+:::cp ce
+Uma proposição pode ser verdadeira e falsa ao mesmo tempo, desde que seja composta.
+= E | Errado. O princípio da não contradição vale para todas as proposições, simples ou compostas.
+:::
+
+:::cp me
+Considere: I. "Todo número primo é ímpar." II. "x é um número primo." III. "Existe número primo par." São proposições
+a) apenas a I.
+b) apenas a I e a III.
+c) apenas a II.
+d) apenas a II e a III.
+e) a I, a II e a III.
+= B | A I é falsa, por causa do 2, mas é proposição. A III é verdadeira, pelo mesmo motivo. A II é sentença aberta.
+:::

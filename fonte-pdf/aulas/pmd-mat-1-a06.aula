@@ -1,0 +1,213 @@
+---
+id: pmd-mat-1-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Estruturas lógicas
+etapa: 6
+total: 32
+rotulo: Aula
+titulo: Aplicações da tabela-verdade: descobrir valores
+tempo: 60
+objetivos: Partir do valor da composta para achar o das simples ; Começar pela informação certa ; Resolver cadeias de proposições ; Reconhecer quando falta informação
+cobre: 2684-1:6
+---
+# Introdução
+
+A esposa pergunta: *"Você comprou o leite **e** pagou a conta?"* A resposta foi *"não"*. Ela ainda não sabe o que faltou. Pode ter sido o leite, a conta ou os dois. Se a resposta fosse *"sim"*, saberia tudo. É assim que a banca trabalha: dá o valor da **frase inteira** e pergunta o das **partes**.
+
+Na aula anterior, saímos das letras para o resultado. Agora o caminho é o inverso: do resultado para as letras. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Informações que dão certeza:** ***e* verdadeiro**, ***ou* falso**, ***se... então* falso**.
+- **Comece por elas.** Só depois vá às outras.
+- ***Ou* verdadeiro** com uma parte falsa obriga a outra a ser verdadeira.
+- **Condicional verdadeira** com antecedente V obriga o consequente a ser V; com consequente F, obriga o antecedente a ser F.
+:::
+
+# O que dá certeza e o que não dá
+
+| Informação | O que se conclui | Certeza? |
+|---|---|---|
+| **P ∧ Q é V** | P = V e Q = V | **sim** |
+| P ∧ Q é F | ao menos uma é F | não |
+| **P ∨ Q é F** | P = F e Q = F | **sim** |
+| P ∨ Q é V | ao menos uma é V | não |
+| **P → Q é F** | P = V e Q = F | **sim** |
+| P → Q é V | não ocorre V com F | não |
+| P ↔ Q é V | valores iguais | só o vínculo |
+| P ↔ Q é F | valores diferentes | só o vínculo |
+
+As linhas com **sim** são o ponto de partida. Procure-as antes de tudo. As demais esperam a vez.
+
+:::cp me
+Sabendo que a proposição "Se Davi estudou, então passou na prova" é falsa, é verdadeira a proposição
+a) Davi não estudou e passou na prova.
+b) Davi não estudou ou passou na prova.
+c) Davi não estudou e não passou na prova.
+d) Davi estudou e passou na prova.
+e) Davi estudou e não passou na prova.
+= E | A condicional só é falsa em V → F. Então, Davi estudou (V) e passou (F). A letra B é outra forma de escrever a própria frase falsa, assunto das aulas de equivalência.
+:::
+
+# Cadeias de informações
+
+A banca dá três ou quatro proposições **verdadeiras** e pergunta o que se conclui. O roteiro:
+
+1. **Escreva em símbolos.**
+2. Ache a **certeza**: uma simples, um *e* verdadeiro ou uma negação.
+3. **Substitua** nas outras, uma de cada vez.
+4. **Confira** com a alternativa.
+
+:::exemplo Do fim para o começo
+São **verdadeiras**: I. Se Ana mente, então Beto foge. II. Se Beto foge, então Caio é preso. III. Caio **não** é preso.
+
+**III** é a certeza: *Caio é preso* = F.
+
+**II:** Beto foge → F. Para a condicional ser V, *Beto foge* tem de ser **F**.
+
+**I:** Ana mente → F. Pela mesma razão, *Ana mente* = **F**.
+
+**Conclusão:** Ana não mente, Beto não foge, Caio não é preso.
+:::
+
+:::exemplo Do começo para o fim
+São **verdadeiras**: I. Lia dirige. II. Se Lia dirige, então Rui descansa. III. Rui não descansa ou Ivo cozinha.
+
+**I:** *Lia dirige* = V. **II:** V → ? tem de ser V, então *Rui descansa* = V. **III:** *Rui não descansa* = F. O *ou* precisa de uma parte V: *Ivo cozinha* = **V**.
+:::
+
+:::cp ce
+Se são verdadeiras "Se chove, então levo capa" e "Não levo capa", então não chove.
+= C | Certo. Consequente falso em condicional verdadeira obriga o antecedente a ser falso.
+:::
+
+:::cp ce
+Se são verdadeiras "Se chove, então levo capa" e "Levo capa", então chove.
+= E | Errado. Com o consequente verdadeiro, a condicional é verdadeira de qualquer jeito. O antecedente fica sem definição: posso levar a capa por hábito.
+:::
+
+# Quando falta informação
+
+Nem sempre tudo se resolve, e a resposta certa pode ser *"não é possível determinar"*.
+
+:::exemplo Teste as duas hipóteses
+É verdadeira a proposição *Pedro joga ou Lia canta*. Sabe-se que Pedro joga. Lia canta?
+
+*Pedro joga* = V já torna o *ou* verdadeiro. Se *Lia canta* for V, V ∨ V = V. Se for F, V ∨ F = V. As duas servem. **Não dá para saber.**
+:::
+
+:::pegadinha Negar uma parte do "e" falso
+*"Não é verdade que Rui é cabo **e** Lia é soldado."* Só se sabe que **ao menos uma** é falsa. Concluir que *as duas* são falsas é o erro que a banca espera.
+:::
+
+:::cp me
+Sabe-se que "Ana é médica e Bia é juíza" é falsa e que Ana é médica. Conclui-se que
+a) Bia não é juíza.
+b) Bia é juíza.
+c) Ana não é médica.
+d) nada se pode afirmar sobre Bia.
+e) Bia é médica.
+= A | V ∧ Bia é juíza = F. Para o e ser falso com a primeira parte verdadeira, a segunda tem de ser falsa.
+:::
+
+# Descobrir valores de várias letras
+
+:::exemplo Uma fórmula, quatro valores
+A proposição **(P ∧ Q) → (R ∨ S)** é **falsa**. Quais são os valores?
+
+Condicional falsa: **P ∧ Q = V** e **R ∨ S = F**.
+
+*E* verdadeiro: **P = V, Q = V**. *Ou* falso: **R = F, S = F**.
+
+Uma informação só resolveu as quatro letras.
+:::
+
+Depois de achados, os valores servem para julgar **outras** fórmulas. Com eles: *P → S* é V → F = F; *R → Q* é F → V = V; *¬R ∧ P* é V ∧ V = V.
+
+:::cp ce
+Se (P ∨ Q) → R é falsa, então R é falsa, e P e Q são ambas verdadeiras.
+= E | Errado. R é falsa, e P ∨ Q é verdadeira. Para isso, basta uma das duas ser verdadeira. Não se garante que ambas sejam.
+:::
+
+# Resumo em pontos-chave
+
+- Dão certeza: e verdadeiro, ou falso, condicional falsa.
+- Bicondicional dá só o vínculo: iguais ou diferentes.
+- Comece pela certeza e substitua em cadeia.
+- Condicional verdadeira com consequente falso: antecedente falso.
+- Ou verdadeiro com uma parte falsa: a outra é verdadeira.
+- Se as duas hipóteses servem, não é possível determinar.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A proposição (P ∧ ¬Q) → R é falsa. Os valores de P, Q e R são, respectivamente,
+a) V, V, F.
+b) F, F, V.
+c) V, F, F.
+d) V, F, V.
+e) F, V, F.
+= C | O antecedente P ∧ ¬Q é V, e então P = V e Q = F. O consequente R é F.
+:::
+
+:::cp ce
+Se "Marta viaja ou Nilo trabalha" é falsa, então "Se Marta viaja, então Nilo trabalha" é verdadeira.
+= C | Certo. As duas partes são falsas. F → F é verdadeira.
+:::
+
+:::cp me
+São verdadeiras: "Se o réu é culpado, então deixou vestígios" e "O réu não deixou vestígios". Então,
+a) o réu é culpado.
+b) o réu não é culpado.
+c) o réu apagou os vestígios.
+d) nada se pode afirmar sobre a culpa do réu.
+e) o réu é culpado se deixou vestígios.
+= B | Condicional verdadeira com consequente falso exige antecedente falso.
+:::
+
+:::cp me
+São verdadeiras: "João joga", "Se João joga, então Pedro assiste" e "Se Pedro assiste, então Lia torce". Logo,
+a) Pedro assiste e Lia não torce.
+b) Pedro não assiste e Lia torce.
+c) Lia torce somente se João não joga.
+d) Pedro assiste e Lia torce.
+e) não se pode afirmar nada sobre Lia.
+= D | Antecedente verdadeiro obriga o consequente: João joga, então Pedro assiste, então Lia torce.
+:::
+
+:::cp ce
+Sendo verdadeira a proposição P ↔ Q, é correto concluir que P e Q são verdadeiras.
+= E | Errado. Os valores são iguais, mas podem ser ambos falsos.
+:::
+
+:::cp me
+"Ou o carro é azul, ou é preto" é verdadeira, e o carro não é azul. O carro
+a) não é preto.
+b) pode ser branco.
+c) é preto.
+d) é azul e preto.
+e) tem cor indeterminada.
+= C | Na exclusiva verdadeira, os valores são diferentes. Se a primeira é F, a segunda é V.
+:::
+
+:::cp ce
+Se P é verdadeira e P → (Q ∨ R) é verdadeira, então Q é verdadeira.
+= E | Errado. Q ∨ R é verdadeira, mas pode ser por causa de R. Sobre Q, sozinha, nada se conclui.
+:::
+
+:::cp me
+Sabe-se que "Se Eva é cabo, então Fábio é soldado" é verdadeira, que "Fábio é soldado ou Gil é sargento" é verdadeira e que Fábio não é soldado. Então,
+a) Eva é cabo e Gil é sargento.
+b) Eva não é cabo e Gil não é sargento.
+c) Eva é cabo e Gil não é sargento.
+d) Eva não é cabo e Gil é sargento.
+e) só se sabe que Eva não é cabo.
+= D | Fábio é soldado = F. Na condicional, Eva é cabo = F. No ou, Gil é sargento = V.
+:::

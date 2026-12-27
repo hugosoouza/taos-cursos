@@ -114,6 +114,9 @@ def montar(meta, texto, cps=None, grupo=None):
             while j < len(linhas) and linhas[j].strip() != ':::':
                 dentro.append(linhas[j]); j += 1
             i = j + 1
+            if tipo == 'fig':  # figura vetorial: o SVG vai direto para a página, e o título é a legenda
+                atual['html'].append('<figure class="fig">%s%s</figure>' % (''.join(dentro), '<figcaption>%s</figcaption>' % inline(tit) if tit else ''))
+                continue
             if tipo == 'cp':
                 fmt = tit.strip() or 'ce'
                 gab = [x for x in dentro if x.startswith('= ')][-1][2:]

@@ -1,0 +1,192 @@
+---
+id: pmd-mat-1-a30
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Raciocínio lógico
+etapa: 30
+total: 32
+rotulo: Aula
+titulo: Associação lógica: ordens, posições e mesas
+tempo: 60
+objetivos: Ordenar pessoas em filas e andares ; Resolver mesas circulares ; Combinar dias, pessoas e funções ; Separar o que é certo do que é apenas possível
+cobre: 2684-1:30
+---
+# Introdução
+
+Na aula anterior, cada pessoa recebia uma característica. Agora, a característica é um **lugar**: a posição na corrida, o andar do prédio, a cadeira da mesa. A novidade é que lugares têm **vizinhos**, e as dicas falam de *antes*, *depois*, *ao lado* e *em frente*. É o mesmo passatempo, com mais gente discutindo quem senta na janela.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Desenhe a **fila de casas** antes de ler a segunda dica.
+- Dica de **bloco** (*imediatamente depois*) vale mais que dica de **ordem** (*depois*).
+- ***Imediatamente* acima** é vizinho. **Acima** pode ser qualquer andar superior.
+- Em **mesa redonda**, fixe uma pessoa e preencha em volta.
+:::
+
+# Ordem simples
+
+:::exemplo Alturas
+Ana é mais alta que Beto. Caio é mais baixo que Beto. Diva é mais alta que Ana.
+
+Escreva com o sinal: Ana > Beto, Beto > Caio, Diva > Ana. Emende: **Diva > Ana > Beto > Caio**.
+:::
+
+:::pegadinha Sem ligação, sem conclusão
+Se Rui é mais velho que Lia, e Ivo é mais velho que Lia, **nada** se sabe entre Rui e Ivo. Os dois estão acima dela, e só.
+:::
+
+:::cp ce
+Se Nilo chegou antes de Otto, e Pio chegou depois de Nilo, então Otto chegou antes de Pio.
+= E | Errado. Otto e Pio chegaram depois de Nilo, mas não há dica que compare os dois.
+:::
+
+# Posições em fila
+
+:::exemplo A corrida
+Cinco pessoas chegaram sem empate. Ana chegou antes de Beto e depois de Diva. Caio chegou **imediatamente depois** de Beto. Eva não foi a primeira nem a última e chegou depois de Ana.
+
+**Ordem:** Diva, Ana, Beto. **Bloco:** Beto e Caio, colados. Fica Diva, Ana, [Beto, Caio]. **Eva** entra depois de Ana, fora do bloco e sem ser a última. Só cabe entre Ana e Beto.
+:::
+
+| 1º | 2º | 3º | 4º | 5º |
+|---|---|---|---|---|
+| Diva | Ana | Eva | Beto | Caio |
+
+# Andares
+
+O primeiro andar fica **embaixo**. Desenhe assim, para não inverter as dicas.
+
+:::exemplo O prédio
+Prédio de cinco andares, um morador em cada. Ivo mora no 3º. Nilo mora **imediatamente acima** de Lia. Rui mora abaixo de Lia. Otto mora abaixo de Rui.
+
+**Bloco Lia e Nilo:** andares 1 e 2 ou 4 e 5. Abaixo de Lia moram Rui e Otto, e por isso ela não está no 1º. **Lia no 4º, Nilo no 5º.** Rui e Otto ficam no 2º e no 1º, com **Otto no 1º**.
+:::
+
+:::cp me
+Em um prédio de cinco andares, com um morador por andar, Ivo mora no 3º, Rui mora abaixo de Lia, Nilo mora acima de Lia, e Otto e Nilo moram em andares vizinhos. Otto não mora no 1º. É necessariamente verdadeiro que
+a) Lia mora no 2º andar.
+b) Nilo mora no 5º andar.
+c) Otto mora no 5º andar.
+d) Nilo mora no 4º andar.
+e) Rui mora no 2º andar.
+= A | Otto e Nilo são vizinhos, e o 3º é de Ivo. Eles ocupam 1 e 2 ou 4 e 5. Como Nilo está acima de Lia e de Rui, é 4 e 5, sem que se saiba a ordem. Rui fica no 1º, e Lia, no 2º.
+:::
+
+# Mesa redonda
+
+Na roda não existe primeiro lugar. **Fixe uma pessoa** em qualquer cadeira. Em mesa de 6, cada cadeira tem **uma** em frente e **duas** ao lado.
+
+:::exemplo Seis em volta da mesa
+Ana senta em frente a Beto. Caio e Diva sentam ao lado de Ana. Eva não senta ao lado de Caio. Fábio ocupa a cadeira que sobra.
+
+Fixe Ana. Beto fica em frente. Caio e Diva ficam um de cada lado de Ana. As duas cadeiras restantes são vizinhas de Beto: uma ao lado de Caio e outra ao lado de Diva. Eva foge de Caio e fica **entre Beto e Diva**. Fábio fica entre Beto e Caio.
+:::
+
+Não se sabe se Caio está à **direita** ou à **esquerda** de Ana. As duas versões valem, uma espelho da outra, e nas duas Eva tem os mesmos vizinhos.
+
+:::cp ce
+No exemplo da mesa, Eva senta em frente a Caio.
+= C | Certo. Na roda, a ordem é Ana, Caio, Fábio, Beto, Eva, Diva. Três cadeiras adiante de Caio está Eva.
+:::
+
+# Pessoas, dias e funções
+
+:::exemplo A escala
+Ana, Beto, Caio e Diva trabalham em dias diferentes, de segunda a quinta, em rádio, portaria, ronda e trânsito, uma função cada.
+
+1. Beto trabalha na segunda, e Diva, na quinta. 2. Ana fica no rádio e trabalha na **véspera** de quem faz a ronda. 3. Beto não fica na portaria, e Diva não fica no trânsito.
+
+**Beto:** não é rádio, que é de Ana, nem portaria. E a ronda vem depois do dia de Ana, o que exclui a segunda. Beto é **trânsito**.
+
+**Ana na terça:** a ronda é na quarta, de **Caio**, e Diva fica na portaria. **Ana na quarta:** a ronda é na quinta, de **Diva**, e Caio fica na portaria.
+:::
+
+Há **dois** quadros possíveis. Do que vale nos dois se pode dizer que é **certo**: Beto no trânsito. Do que vale em um, que é **possível**: Caio na ronda.
+
+:::macete Certo ou possível
+A pergunta *"é correto concluir que"* pede o que ocorre em **todos** os quadros. Para derrubar uma alternativa, basta um quadro em que ela falhe.
+:::
+
+:::cp ce
+No exemplo da escala, se for acrescentado que Caio trabalha na terça, então Diva faz a ronda.
+= C | Certo. Caio na terça deixa Ana na quarta. A ronda é na quinta, com Diva.
+:::
+
+# Resumo em pontos-chave
+
+- Desenhe as casas: fila, andares ou mesa.
+- Comece pela posição fixa e pelos blocos colados.
+- Imediatamente significa vizinho.
+- Duas pessoas acima da mesma terceira não se comparam entre si.
+- Mesa redonda: fixe alguém e preencha em volta.
+- Com mais de um quadro possível, só é certo o que vale em todos.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Em uma fila de cinco pessoas, Lia é a terceira, Rui está imediatamente à frente de Lia, Ivo está atrás de Nilo, e Olga é a última. A primeira da fila é
+a) Ivo.
+b) Rui.
+c) Nilo.
+d) Olga.
+e) Lia.
+= C | Rui é o segundo, Lia, a terceira, e Olga, a quinta. Restam o primeiro e o quarto lugares. Ivo está atrás de Nilo: Nilo é o primeiro.
+:::
+
+:::cp ce
+Se Ana é mais velha que Beto, e Caio é mais novo que Beto, então Ana é a mais velha dos três.
+= C | Certo. Ana > Beto > Caio.
+:::
+
+:::cp me
+Seis pessoas sentam em uma mesa redonda com cadeiras igualmente espaçadas. Se uma delas está em frente a outra, o número de cadeiras entre as duas, de cada lado, é
+a) 1.
+b) 2.
+c) 3.
+d) 4.
+e) 5.
+= B | Fora as duas, sobram quatro cadeiras, duas de cada lado.
+:::
+
+:::cp ce
+Em uma fila, dizer que Rui está atrás de Lia equivale a dizer que Rui está imediatamente atrás de Lia.
+= E | Errado. A primeira frase admite pessoas entre os dois.
+:::
+
+:::cp me
+Quatro viaturas, P, Q, R e S, estão estacionadas lado a lado, em vagas numeradas de 1 a 4. P não está em uma ponta. Q está na vaga 4. R está imediatamente à esquerda de P, com a numeração crescendo da esquerda para a direita. S não está na vaga 1. A vaga de P é a
+a) 1.
+b) 2.
+c) 2 ou a 3, sem que se possa decidir.
+d) 3.
+e) 4.
+= B | P está na 2 ou na 3. Se fosse a 3, R estaria na 2, e S, na 1, o que foi proibido. P está na 2, R, na 1, e S, na 3.
+:::
+
+:::cp ce
+Com os dados da questão anterior, a viatura S está entre P e Q.
+= C | Certo. A ordem é R, P, S, Q.
+:::
+
+:::cp me
+Bia, Davi, Leo e Nei fizeram provas em dias consecutivos, um por dia. Bia fez a prova dois dias depois de Leo. Nei não fez no primeiro nem no último dia. Davi fez a prova depois de Bia. A ordem, do primeiro ao último, é
+a) Nei, Leo, Davi, Bia.
+b) Leo, Bia, Nei, Davi.
+c) Davi, Leo, Nei, Bia.
+d) Leo, Nei, Bia, Davi.
+e) Leo, Davi, Bia, Nei.
+= D | Leo e Bia ocupam 1 e 3 ou 2 e 4. Davi vem depois de Bia, e por isso ela não é a quarta. Leo é o 1º, Bia, a 3ª, Davi, o 4º, e Nei, o 2º.
+:::
+
+:::cp ce
+Se três quadros diferentes atendem a todas as dicas, a alternativa que descreve o que ocorre em apenas um deles é uma conclusão correta.
+= E | Errado. Ela descreve algo possível. Conclusão correta é a que vale nos três.
+:::

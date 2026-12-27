@@ -1,0 +1,214 @@
+---
+id: pmd-mat-1-a07
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Estruturas lógicas
+etapa: 7
+total: 32
+rotulo: Aula
+titulo: Aplicações da tabela-verdade: itens de prova
+tempo: 60
+objetivos: Julgar itens com proposições reais ; Dar valor a frases do cotidiano ; Usar o método da hipótese ; Comparar tabelas de duas fórmulas ; Evitar as leituras apressadas
+cobre: 2684-1:7
+---
+# Introdução
+
+*"Se eu acordar cedo, vou correr."* Quem disse isso no domingo e dormiu até o meio-dia não mentiu. É a única desculpa de sedentário com amparo na lógica: antecedente falso, condicional verdadeira.
+
+A aula é de **aplicação**. São situações parecidas com as de prova, em que a tabela-verdade está escondida em um contexto: uma ocorrência, uma escala, uma regra. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Texto curto + proposições + itens** para julgar.
+- Troque a frase pelo **valor** antes de pensar no conectivo.
+- Sem certeza para começar? **Suponha** um valor e veja se dá contradição.
+- *"Necessariamente"* pede certeza. *"Pode ser"* aceita possibilidade.
+:::
+
+# Dar valor às frases reais
+
+Quando a banca usa fatos conhecidos, o primeiro passo é julgar **cada simples**.
+
+:::exemplo Quatro proposições
+P: *A capital do Brasil é Brasília* (V). Q: *O triângulo tem quatro lados* (F).
+
+| Fórmula | Conta | Valor |
+|---|---|---|
+| P ∧ ¬Q | V ∧ V | **V** |
+| ¬P ∨ Q | F ∨ F | **F** |
+| Q → ¬P | F → F | **V** |
+| ¬Q ↔ P | V ↔ V | **V** |
+| P ⊻ ¬Q | V ⊻ V | **F** |
+:::
+
+:::cp me
+É falsa a proposição
+a) Se 9 é primo, então 7 é par.
+b) Se 7 é primo, então 9 é primo.
+c) 7 é primo ou 9 é primo.
+d) 7 é primo se, e somente se, 9 não é primo.
+e) 7 é primo e 9 não é primo.
+= B | 7 é primo (V), e 9 não é, porque 3 × 3 = 9 (F). V → F é a única condicional falsa.
+:::
+
+# Regras e promessas
+
+Uma **regra** é uma condicional. Verificar se ela foi cumprida é procurar o caso **V → F**.
+
+*"Se o condutor estiver sem cinto, então será autuado."*
+
+| Situação | Sem cinto? | Autuado? | Regra cumprida? |
+|---|---|---|---|
+| 1 | V | V | sim |
+| 2 | V | F | **não** |
+| 3 | F | V | sim: pode ter sido autuado por outro motivo |
+| 4 | F | F | sim |
+
+:::exemplo Quem precisa ser fiscalizado
+Quatro carros em uma blitz. De cada um se conhece **um** dado: (1) condutor sem cinto; (2) condutor com cinto; (3) motorista autuado; (4) motorista não autuado. Para saber se a regra foi cumprida, quais é preciso investigar?
+
+Só interessam os que **podem** esconder um V → F: o **(1)**, para ver se foi autuado, e o **(4)**, para ver se estava sem cinto. O (2) tem antecedente falso, e o (3), consequente verdadeiro: a regra está cumprida de qualquer maneira.
+:::
+
+:::cp ce
+Se a regra é "Se o visitante é menor, então entra acompanhado", um visitante adulto que entra acompanhado descumpre a regra.
+= E | Errado. Antecedente falso: a regra nada diz sobre adultos. A condicional é verdadeira.
+:::
+
+# O método da hipótese
+
+Quando nenhuma informação dá certeza, **suponha** que uma simples é V e siga a cadeia. Se aparecer **contradição**, ela é F.
+
+:::exemplo Contradição que resolve
+São **verdadeiras**: I. Se Ana vai, então Beto vai. II. Se Ana vai, então Beto não vai. III. Ana vai ou Caio vai.
+
+**Suponha** *Ana vai* = V. Por I, Beto vai. Por II, Beto não vai. **Contradição.** Logo, *Ana vai* = **F**.
+
+Por III, *Caio vai* = **V**. Sobre Beto, nada se conclui: com antecedente falso, I e II são verdadeiras de todo jeito.
+:::
+
+:::atencao Uma hipótese que funciona não prova nada
+Se você supõe *Ana vai* = V e tudo dá certo, isso mostra apenas que é **possível**. Falta testar *Ana vai* = F. Só há certeza quando **uma** das hipóteses quebra.
+:::
+
+:::cp me
+São verdadeiras: "Se o alarme toca, então a porta abre", "Se o alarme toca, então a porta não abre" e "O alarme toca ou a luz acende". Conclui-se que
+a) o alarme toca e a luz acende.
+b) o alarme não toca e a luz não acende.
+c) a porta abre e a luz acende.
+d) a porta não abre e o alarme toca.
+e) o alarme não toca e a luz acende.
+= E | Se o alarme tocasse, a porta abriria e não abriria. É impossível, e o alarme não toca. No ou verdadeiro, a outra parte é verdadeira: a luz acende. Sobre a porta, nada se sabe.
+:::
+
+# Frases com três proposições
+
+:::exemplo Escala de serviço
+*"Se Rui está de plantão e Lia está de folga, então Ivo assume o rádio."* Em um dia, Rui estava de plantão e Ivo **não** assumiu o rádio. A regra foi cumprida. Onde estava Lia?
+
+(Rui ∧ folga de Lia) → Ivo, com Ivo = F. Para a regra ser V, o antecedente tem de ser **F**. Como *Rui de plantão* = V, a outra parte é F: **Lia não estava de folga**.
+:::
+
+:::cp ce
+A regra "Se há neblina ou chuva, então o voo atrasa" foi cumprida, e o voo não atrasou. É correto concluir que não havia neblina nem chuva.
+= C | Certo. Consequente falso, antecedente falso. O ou falso exige as duas partes falsas.
+:::
+
+# Comparar duas fórmulas
+
+A banca pergunta se duas fórmulas têm a mesma tabela. Compare a **última coluna**, linha a linha. Basta **uma** linha diferente para a resposta ser *não*.
+
+| P | Q | P → Q | Q → P | ¬P → ¬Q | ¬Q → ¬P |
+|---|---|---|---|---|---|
+| V | V | V | V | V | V |
+| V | F | **F** | V | V | **F** |
+| F | V | V | **F** | **F** | V |
+| F | F | V | V | V | V |
+
+**P → Q** tem a mesma tabela de **¬Q → ¬P**. E **Q → P** tem a mesma de **¬P → ¬Q**. Os dois pares são diferentes entre si.
+
+:::cp ce
+As proposições P → Q e Q → P têm a mesma tabela-verdade.
+= E | Errado. Diferem nas linhas V F e F V. Trocar a ordem da condicional muda o significado.
+:::
+
+:::pegadinha A palavra "necessariamente"
+*"Sendo P ∨ Q verdadeira e P verdadeira, Q é **necessariamente** falsa."* **Errado**: Q pode ser V. *"Q **pode ser** falsa."* **Certo**. A fórmula é a mesma; o que muda a resposta é uma palavra do item.
+:::
+
+# Resumo em pontos-chave
+
+- Primeiro o valor de cada simples, depois o conectivo.
+- Regra é condicional; só se descumpre em V → F.
+- Sem certeza, suponha: a contradição derruba a hipótese.
+- Hipótese que funciona mostra possibilidade, e não certeza.
+- P → Q tem a tabela de ¬Q → ¬P, e não a de Q → P.
+- Necessariamente exige que não haja exceção.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A proposição "Se 2 + 2 = 5, então todo policial sabe voar" é verdadeira.
+= C | Certo. O antecedente é falso, e isso torna a condicional verdadeira.
+:::
+
+:::cp me
+A regra de um clube diz: "Se o sócio está em dia, então pode usar a piscina." Descumpre a regra a situação em que
+a) um sócio em atraso usa a piscina.
+b) um sócio em atraso não usa a piscina.
+c) um sócio em dia é impedido de usar a piscina.
+d) um sócio em dia usa a piscina.
+e) um visitante, que não é sócio, usa a piscina.
+= C | Só V → F descumpre: em dia (V) e sem poder usar a piscina (F).
+:::
+
+:::cp ce
+Sendo verdadeiras "Se P, então Q" e "Se P, então ¬Q", conclui-se que P é falsa.
+= C | Certo. Se P fosse verdadeira, Q seria verdadeira e falsa ao mesmo tempo.
+:::
+
+:::cp me
+Sabe-se que "Se treino ou nado, então durmo bem" é verdadeira e que não dormi bem. Portanto,
+a) não treinei ou não nadei, sem que se saiba qual.
+b) treinei, mas não nadei.
+c) nadei, mas não treinei.
+d) não treinei e não nadei.
+e) nada se conclui sobre treinar e nadar.
+= D | Consequente falso exige antecedente falso. O ou falso tem as duas partes falsas.
+:::
+
+:::cp ce
+Se P ∨ Q é verdadeira e P é verdadeira, então Q é necessariamente verdadeira.
+= E | Errado. Q pode ser verdadeira ou falsa: nos dois casos, o ou continua verdadeiro.
+:::
+
+:::cp me
+A regra "Se o documento está rasgado, então é recusado" vale em um balcão. Para verificar se foi cumprida, basta conferir
+a) os documentos rasgados e os documentos aceitos.
+b) os documentos rasgados e os documentos recusados.
+c) os documentos inteiros e os documentos aceitos.
+d) só os documentos recusados.
+e) só os documentos inteiros.
+= A | O descumprimento é documento rasgado e aceito. Os inteiros têm antecedente falso, e os recusados, consequente verdadeiro.
+:::
+
+:::cp ce
+Se "Ana é cabo ou Beto é cabo" e "Ana não é cabo ou Beto é cabo" são verdadeiras, então Beto é cabo.
+= C | Certo. Se Beto não fosse cabo, a primeira exigiria que Ana fosse, e a segunda, que não fosse. Contradição. Logo, Beto é cabo.
+:::
+
+:::cp me
+Com P verdadeira e R falsa, a proposição (P → Q) ∨ R tem
+a) valor verdadeiro, qualquer que seja Q.
+b) valor falso, qualquer que seja Q.
+c) o mesmo valor de ¬Q.
+d) o mesmo valor de Q.
+e) valor verdadeiro só se Q for falsa.
+= D | V → Q tem o valor de Q. Q ∨ F também tem o valor de Q.
+:::

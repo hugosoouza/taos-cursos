@@ -1,0 +1,247 @@
+---
+id: pmd-mat-1-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Estruturas lógicas
+etapa: 2
+total: 32
+rotulo: Aula
+titulo: Lógica proposicional: os cinco conectivos
+tempo: 60
+objetivos: Reconhecer os cinco conectivos e seus símbolos ; Traduzir frases para a linguagem simbólica ; Identificar conectivos disfarçados ; Usar a negação ; Respeitar a ordem de prioridade
+cobre: 2684-1:2
+---
+# Introdução
+
+A placa do restaurante diz: *"Acompanha arroz **e** feijão."* A do lado: *"Acompanha arroz **ou** batata."* A terceira: *"**Se** pedir a carne, **então** acompanha salada."* Três palavrinhas, três contas diferentes, e a discussão com o garçom depende de saber lógica.
+
+Essas palavras são os **conectivos**. Eles ligam proposições simples e formam as compostas. São só **cinco**, mais a negação. A dificuldade não está neles, e sim nos **disfarces**: *mas, quando, desde que, nem*. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Tradução:** a banca dá a frase e pede a fórmula, ou o contrário.
+- ***Mas, porém, embora*** valem ***e***.
+- ***Quando, sempre que, caso*** valem ***se***.
+- Em ***"Q, se P"***, a condição é o que vem **depois do *se***.
+- ***Nem*** é ***e não***.
+:::
+
+# O quadro dos conectivos
+
+| Nome | Símbolo | Leitura | Exemplo |
+|---|---|---|---|
+| **Conjunção** | P ∧ Q | P **e** Q | Ana é soldado e Beto é sargento. |
+| **Disjunção** (inclusiva) | P ∨ Q | P **ou** Q | Ana é soldado ou Beto é sargento. |
+| **Disjunção exclusiva** | P ⊻ Q | **ou** P, **ou** Q | Ou Ana é soldado, ou Beto é sargento. |
+| **Condicional** | P → Q | **se** P, **então** Q | Se Ana é soldado, então Beto é sargento. |
+| **Bicondicional** | P ↔ Q | P **se, e somente se,** Q | Ana é soldado se, e somente se, Beto é sargento. |
+
+A **negação**, escrita **¬P** ou **~P**, não liga duas proposições: ela **troca o valor** de uma só. Por isso alguns autores não a contam entre os conectivos, e outros a chamam de conectivo de uma proposição só.
+
+:::macete Para não trocar os símbolos
+O **∧** parece a letra **A**, de *and*, o *e* do inglês. O **∨** é a inicial de *vel*, *ou* em latim. A seta de duas pontas **↔** vai **e** volta: *se, e somente se*.
+:::
+
+# Conjunção: e
+
+Diz que **as duas coisas acontecem**. Aceita vários disfarces, porque a lógica ignora o tom da frase. *Mas* dá ideia de contraste no português, só que informa os dois fatos do mesmo jeito.
+
+| Frase | Fórmula |
+|---|---|
+| Choveu **e** a ronda ocorreu. | P ∧ Q |
+| Choveu, **mas** a ronda ocorreu. | P ∧ Q |
+| **Embora** tenha chovido, a ronda ocorreu. | P ∧ Q |
+| **Não só** choveu, **como também** ventou. | P ∧ Q |
+| **Tanto** choveu **quanto** ventou. | P ∧ Q |
+| **Não** choveu **nem** ventou. | ¬P ∧ ¬Q |
+
+:::cp me
+Sendo P: "Marcos estudou" e Q: "Marcos foi aprovado", a frase "Marcos estudou, mas não foi aprovado" é representada por
+a) P ∨ ¬Q
+b) P → ¬Q
+c) P ∧ ¬Q
+d) ¬P ∧ Q
+e) P ↔ ¬Q
+= C | O mas tem valor de conjunção: os dois fatos são informados. Marcos estudou, e Marcos não foi aprovado.
+:::
+
+# Disjunções: ou, e ou...ou
+
+O ***ou*** simples é **inclusivo**: vale uma, vale a outra, **valem as duas**. *Para entrar, apresente identidade ou habilitação.* Quem apresenta as duas entra do mesmo jeito.
+
+O ***ou... ou*** é **exclusivo**: uma **ou** outra, **nunca as duas**. *Ou o gol valeu, ou foi anulado.*
+
+| | Inclusiva: P ∨ Q | Exclusiva: P ⊻ Q |
+|---|---|---|
+| **Só P** | serve | serve |
+| **Só Q** | serve | serve |
+| **As duas** | serve | **não serve** |
+| **Nenhuma** | não serve | não serve |
+
+Também marcam a exclusiva: *P ou Q, **mas não ambos***; ***um e apenas um***; ***ora... ora***, conforme o contexto.
+
+:::atencao Confie na palavra, não na vida real
+*"Paulo está em Goiânia ou em Recife."* No mundo, ninguém está nas duas. Ainda assim, com **um só *ou***, a banca costuma tratar a frase como **P ∨ Q**. A exclusiva pede a repetição, *ou... ou*, ou um aviso expresso, como *mas não ambos*.
+:::
+
+:::cp ce
+Na lógica proposicional, "Lia canta ou dança" é falsa quando Lia canta e dança.
+= E | Errado. O ou simples é inclusivo: a frase é verdadeira quando as duas partes são verdadeiras. Só seria falsa se Lia não cantasse nem dançasse.
+:::
+
+# Condicional: se... então
+
+É a mais cobrada. Tem duas partes:
+
+- **Antecedente:** o que vem **depois do *se***. É a condição.
+- **Consequente:** o que vem **depois do *então***. É o resultado.
+
+**Todas estas frases são P → Q**, com P: *chove* e Q: *a pista alaga*:
+
+| Frase | Observação |
+|---|---|
+| **Se** chove, **então** a pista alaga. | forma padrão |
+| **Se** chove, a pista alaga. | o *então* sumiu |
+| A pista alaga, **se** chove. | ordem invertida |
+| **Quando** chove, a pista alaga. | *quando* vale *se* |
+| **Sempre que** chove, a pista alaga. | idem |
+| **Caso** chova, a pista alaga. | idem |
+| A pista alaga, **desde que** chova. | idem, com a condição no fim |
+| Chover **implica** a pista alagar. | verbo *implicar* |
+| **Toda vez que** chove, a pista alaga. | idem |
+
+:::pegadinha Somente se
+*"Chove **somente se** a pista alaga"* é P → Q, e não Q → P. O *somente se* apresenta o **consequente**. Compare: em *"A pista alaga **se** chove"*, o *se* apresenta o **antecedente**. Uma palavra a mais, e a seta se inverte.
+:::
+
+:::cp me
+Com P: "Chove" e Q: "A pista alaga", a frase "A pista alaga, se chove" é representada por
+a) P → Q
+b) Q → P
+c) P ∧ Q
+d) P ↔ Q
+e) P ∨ Q
+= A | O que segue o se é o antecedente, ainda que apareça no fim da frase.
+:::
+
+# Bicondicional: se, e somente se
+
+Junta as duas setas: **P → Q** e **Q → P**. *Receberá o diploma **se, e somente se,** concluir o curso.* Concluiu, recebe. Não concluiu, não recebe. Recebeu, então concluiu.
+
+Outras formas: ***se e só se***; ***é condição necessária e suficiente para***; *P **é equivalente a** Q*; *P **exatamente quando** Q*.
+
+# A negação e as suas formas
+
+Há mais de um modo de negar a mesma frase simples. Sendo P: *O suspeito é culpado*, são **¬P**:
+
+- O suspeito **não** é culpado.
+- **Não é verdade que** o suspeito é culpado.
+- **É falso que** o suspeito seja culpado.
+- **É mentira que** o suspeito seja culpado.
+
+**Dupla negação:** ¬(¬P) é P. *Não é verdade que o suspeito não é culpado* é o mesmo que *o suspeito é culpado*.
+
+:::atencao Até onde vai o "não é verdade que"
+*"Não é verdade que Ana dirige e Beto cozinha."* O *não* atinge **toda** a conjunção: **¬(P ∧ Q)**. Já *"Ana não dirige e Beto cozinha"* nega só a primeira: **¬P ∧ Q**. Os parênteses fazem diferença.
+:::
+
+# Ordem de prioridade
+
+Sem parênteses, resolve-se nesta ordem:
+
+1. **¬** (negação)
+2. **∧** e **∨**
+3. **→**
+4. **↔**
+
+Assim, **P ∧ Q → R** é lido como **(P ∧ Q) → R**, e **¬P ∨ Q** é **(¬P) ∨ Q**. A vírgula e o *então* da frase ajudam a pôr os parênteses.
+
+:::exemplo Tradução passo a passo
+*"Se faz sol e não venta, então a trilha abre ou o parque lota."*
+
+P: faz sol. Q: venta. R: a trilha abre. S: o parque lota.
+
+**Antes do então:** faz sol **e** não venta: P ∧ ¬Q. **Depois do então:** a trilha abre **ou** o parque lota: R ∨ S. **Tudo:** (P ∧ ¬Q) → (R ∨ S).
+:::
+
+:::cp ce
+Com P: "Faz sol" e Q: "Venta", a frase "Não é verdade que faz sol e venta" é corretamente representada por ¬P ∧ Q.
+= E | Errado. A expressão não é verdade que nega a frase inteira: ¬(P ∧ Q). A fórmula ¬P ∧ Q diria que não faz sol e que venta.
+:::
+
+# Resumo em pontos-chave
+
+- Cinco conectivos: e, ou, ou...ou, se...então, se e somente se.
+- Mas, porém e embora valem e; nem vale e não.
+- Ou simples aceita as duas; ou...ou não aceita.
+- Quando, caso e sempre que valem se.
+- Depois do se vem o antecedente; depois do somente se, o consequente.
+- Prioridade: negação, e/ou, condicional, bicondicional.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O conectivo de "Ou viajo, ou estudo" é a
+a) disjunção inclusiva.
+b) conjunção.
+c) condicional.
+d) bicondicional.
+e) disjunção exclusiva.
+= E | A repetição do ou indica que só uma das partes pode ocorrer.
+:::
+
+:::cp ce
+Na linguagem da lógica proposicional, "O réu confessou, porém negou o motivo" tem a mesma estrutura de "O réu confessou e negou o motivo".
+= C | Certo. Porém, mas e contudo informam os dois fatos e valem como conjunção.
+:::
+
+:::cp me
+A proposição "Se faz sol e não venta, então a trilha abre" tem a forma
+a) P ∧ (¬Q → R)
+b) (P ∨ ¬Q) → R
+c) P → (Q ∧ R)
+d) (P ∧ ¬Q) → R
+e) (P ∧ Q) → ¬R
+= D | Toda a expressão entre o se e o então é a condição.
+:::
+
+:::cp ce
+A frase "A viatura sai somente se há combustível", com P: "A viatura sai" e Q: "Há combustível", é representada por P → Q.
+= C | Certo. Somente se introduz o consequente. Se a viatura saiu, então há combustível.
+:::
+
+:::cp me
+Sendo P: "Davi corre" e Q: "Davi nada", a fórmula ¬P ∧ ¬Q corresponde a
+a) Davi não corre ou não nada.
+b) Davi não corre nem nada.
+c) Não é verdade que Davi corre e nada.
+d) Se Davi não corre, então não nada.
+e) Davi não corre, mas nada.
+= B | Nem é e não. A letra C corresponde a ¬(P ∧ Q), que admite que Davi faça uma das duas coisas.
+:::
+
+:::cp ce
+A expressão P ∨ Q → R, sem parênteses, deve ser lida como P ∨ (Q → R).
+= E | Errado. A disjunção tem prioridade sobre a condicional: (P ∨ Q) → R.
+:::
+
+:::cp me
+"Caso a testemunha falte, a audiência será adiada" tem a mesma estrutura lógica de
+a) Se a testemunha falta, então a audiência é adiada.
+b) A testemunha falta e a audiência é adiada.
+c) Se a audiência é adiada, então a testemunha falta.
+d) A testemunha falta ou a audiência é adiada.
+e) A testemunha falta se, e somente se, a audiência é adiada.
+= A | Caso introduz condição, como o se. A letra C inverte antecedente e consequente.
+:::
+
+:::cp ce
+Se R representa "É falso que a porta não esteja trancada", então R tem o mesmo valor lógico de "A porta está trancada".
+= C | Certo. É dupla negação: ¬(¬P) equivale a P.
+:::

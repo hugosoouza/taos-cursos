@@ -55,3 +55,7 @@ th { color: var(--acc-d); border-bottom-color: var(--acc); }
 li::marker { color: var(--acc); }
 .gab-t td:first-child { color: var(--acc-d); }
 .gab h2 { background: var(--navy); color: #fff; padding: 2.6mm 4.5mm; border-radius: 1mm; font-size: 13.5pt; }
+
+.fig { margin: 4mm 0; text-align: center; break-inside: avoid; }
+.fig svg { max-width: 100%; height: auto; }
+.fig figcaption { font: 500 8.5pt/1.4 Inter, sans-serif; color: #5a657c; margin-top: 1.5mm; }

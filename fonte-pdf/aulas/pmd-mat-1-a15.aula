@@ -1,0 +1,229 @@
+---
+id: pmd-mat-1-a15
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Lógica de argumentação
+etapa: 15
+total: 32
+rotulo: Aula
+titulo: Diagramas lógicos: todo, algum e nenhum
+tempo: 60
+objetivos: Desenhar as quatro proposições categóricas ; Ler o que o diagrama garante ; Distinguir o que é certo do que é possível ; Traduzir expressões equivalentes
+cobre: 2684-1:15
+---
+# Introdução
+
+*"Todo mundo que fuma tem isqueiro. O Rui tem isqueiro. Logo, o Rui fuma."* O Rui é escoteiro. O erro parece inofensivo na mesa do bar, mas é o mesmo que a banca espera que você cometa. O remédio é um desenho: dois círculos e trinta segundos.
+
+Os **diagramas lógicos** representam grupos por círculos. Servem para frases com ***todo, algum*** e ***nenhum***, as chamadas **proposições categóricas**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- ***Todo* A é B:** A **dentro** de B. A volta **não vale**.
+- ***Nenhum* A é B:** círculos **separados**. A volta **vale**.
+- ***Algum* A é B:** círculos que se **cruzam**. A volta **vale**.
+- **Certeza** é o que acontece em **todos** os desenhos possíveis.
+:::
+
+# Todo A é B
+
+Todos os elementos de A estão em B. O círculo A fica **dentro** do círculo B.
+
+:::fig Todo gato é animal: o círculo menor está inteiro dentro do maior.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 150" style="width:72mm;font-family:Inter,sans-serif"><ellipse cx="150" cy="78" rx="125" ry="64" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" /><ellipse cx="118" cy="88" rx="62" ry="34" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" /><text x="118" y="92" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">Gatos</text><text x="218" y="52" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">Animais</text></svg>
+:::
+
+**O que se conclui:**
+
+- Quem está em A está em B. *Mia é gato, logo é animal.*
+- Quem está **fora** de B está fora de A. *Pedra não é animal, logo não é gato.*
+
+**O que não se conclui:**
+
+- Que todo B é A. *Nem todo animal é gato.*
+- Que quem está fora de A está fora de B. *O cachorro não é gato e é animal.*
+
+**Formas equivalentes:** *qualquer A é B; cada A é B; os A são B; quem é A é B; se é A, então é B; só B é A; não há A que não seja B.*
+
+:::pegadinha Podem ser iguais
+*Todo A é B* não garante que **sobre** gente em B. Pode acontecer de os dois grupos serem **iguais**. Por isso, de *"Todo gato é animal"* não se conclui, pela lógica, que *"algum animal não é gato"*. Você sabe disso pela vida, e não pela frase.
+:::
+
+:::cp me
+Sabendo-se que todo perito é policial, é correto afirmar que
+a) quem é policial é perito.
+b) quem não é perito não é policial.
+c) algum policial não é perito.
+d) nenhum policial é perito.
+e) quem não é policial não é perito.
+= E | Quem está fora do círculo maior está fora do menor. A letra C pode até ser verdadeira na vida real, mas a frase não garante: os grupos poderiam coincidir.
+:::
+
+# Nenhum A é B
+
+Não há elemento comum. Os círculos ficam **separados**.
+
+:::fig Nenhum réptil é mamífero: os círculos não se tocam.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 130" style="width:72mm;font-family:Inter,sans-serif"><circle cx="85" cy="65" r="55" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="215" cy="65" r="55" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><text x="85" y="69" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">Répteis</text><text x="215" y="69" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">Mamíferos</text></svg>
+:::
+
+**A volta vale:** se nenhum réptil é mamífero, **nenhum mamífero é réptil**.
+
+**Formas equivalentes:** *todo A não é B; não existe A que seja B; se é A, então não é B.*
+
+:::cp ce
+Se nenhum sargento da equipe é atirador, então nenhum atirador é sargento da equipe.
+= C | Certo. Círculos separados: a relação vale nos dois sentidos.
+:::
+
+# Algum A é B
+
+Há **pelo menos um** elemento comum. Os círculos se **cruzam**, e marca-se um ponto na parte de dentro dos dois.
+
+:::fig Algum músico é policial: há pelo menos um ponto na parte comum.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" style="width:77mm;font-family:Inter,sans-serif"><circle cx="110" cy="70" r="64" fill="#dfe9f8" fill-opacity="0.8" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="210" cy="70" r="64" fill="#c9daf5" fill-opacity="0.6" stroke="#0b2a5b" stroke-width="1.6"/><text x="92" y="74" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Músicos</text><text x="228" y="74" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Policiais</text><circle cx="160" cy="70" r="3.2" fill="#b4412f"/></svg>
+:::
+
+**A volta vale:** se algum músico é policial, **algum policial é músico**. É a mesma pessoa, vista de dois lados.
+
+:::atencao Algum quer dizer pelo menos um
+Na lógica, *algum* não significa *alguns, mas não todos*. Significa **um ou mais**, e pode até ser todos. Se **todos** os músicos fossem policiais, *"algum músico é policial"* continuaria verdadeira.
+:::
+
+**Formas equivalentes:** *existe A que é B; há A que é B; pelo menos um A é B; ao menos um A é B.*
+
+:::cp ce
+De "Algum médico é professor" conclui-se que algum médico não é professor.
+= E | Errado. Algum quer dizer pelo menos um. É possível que todos os médicos sejam professores. A frase nada garante sobre quem estaria fora.
+:::
+
+# Algum A não é B
+
+Há pelo menos um elemento em A **fora** de B.
+
+:::fig Algum atleta não é fumante: há um ponto em Atletas, fora de Fumantes.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" style="width:77mm;font-family:Inter,sans-serif"><circle cx="110" cy="70" r="64" fill="#dfe9f8" fill-opacity="0.8" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="210" cy="70" r="64" fill="#c9daf5" fill-opacity="0.6" stroke="#0b2a5b" stroke-width="1.6"/><text x="92" y="60" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Atletas</text><text x="228" y="74" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Fumantes</text><circle cx="92" cy="88" r="3.2" fill="#b4412f"/></svg>
+:::
+
+**A volta não vale.** De *"algum animal não é gato"* não se tira *"algum gato não é animal"*.
+
+**Formas equivalentes:** *nem todo A é B; existe A que não é B; pelo menos um A não é B.*
+
+| Frase | Desenho | A volta vale? |
+|---|---|---|
+| **Todo** A é B | A dentro de B | **não** |
+| **Nenhum** A é B | separados | **sim** |
+| **Algum** A é B | cruzados, ponto no meio | **sim** |
+| **Algum** A **não** é B | ponto em A, fora de B | **não** |
+
+:::cp me
+Permite a troca de ordem, sem perda da verdade, a proposição
+a) Todo recruta é aluno.
+b) Nenhum recruta é sargento.
+c) Algum aluno não é recruta.
+d) Nem todo aluno é recruta.
+e) Qualquer recruta é aluno.
+= B | Só nenhum e algum afirmativo aceitam a troca. As letras A e E são do tipo todo, e as letras C e D, do tipo algum não.
+:::
+
+# Certo, possível e impossível
+
+Desenhe **todas** as posições que respeitam a frase. Depois classifique:
+
+| Classificação | Quando |
+|---|---|
+| **necessariamente verdadeira** | acontece em todos os desenhos |
+| **possível** | acontece em algum desenho |
+| **impossível** | não acontece em nenhum |
+
+:::exemplo Um dado, três perguntas
+*Todo soldado desta equipe fala inglês.*
+
+*Ivo é soldado da equipe. Logo, fala inglês.* **Necessário**: está no círculo menor, que fica dentro do maior.
+
+*Lia fala inglês e não é da equipe.* **Possível**: está no círculo maior, fora do menor.
+
+*Rui é soldado da equipe e não fala inglês.* **Impossível.**
+:::
+
+:::cp ce
+Se todo cofre desta sala é azul, é impossível haver nela um objeto azul que não seja cofre.
+= E | Errado. A frase fala dos cofres. Uma cadeira azul estaria no círculo dos azuis, fora do dos cofres. É possível.
+:::
+
+# Resumo em pontos-chave
+
+- Todo: um círculo dentro do outro; a volta não vale.
+- Quem está fora do maior está fora do menor.
+- Nenhum: separados; a volta vale.
+- Algum: cruzados; quer dizer pelo menos um; a volta vale.
+- Algum não: ponto fora; a volta não vale.
+- Só é certo o que ocorre em todos os desenhos possíveis.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Todo cão farejador é treinado. Rex é treinado. Conclui-se que
+a) Rex é cão farejador.
+b) Rex não é cão farejador.
+c) não se pode afirmar que Rex é cão farejador.
+d) todo treinado é cão farejador.
+e) nenhum cão farejador é treinado.
+= C | Rex está no círculo maior, e não se sabe se está também no menor.
+:::
+
+:::cp ce
+"Só policiais entram nesta sala" tem o mesmo diagrama de "Quem entra nesta sala é policial".
+= C | Certo. O círculo dos que entram fica dentro do círculo dos policiais.
+:::
+
+:::cp ce
+"Nem todo advogado é juiz" equivale a "Nenhum advogado é juiz".
+= E | Errado. Nem todo quer dizer que algum não é. Pode haver advogados que são juízes.
+:::
+
+:::cp me
+Nenhum A é B. Então, é correto concluir que
+a) todo B é A.
+b) algum A é B.
+c) algum B é A.
+d) todo A está fora de B.
+e) A e B têm um elemento comum.
+= D | Os círculos estão separados: cada elemento de A está fora de B.
+:::
+
+:::cp ce
+Se algum documento é falso e todo documento falso é apreendido, então algum documento é apreendido.
+= C | Certo. O documento falso que existe está dentro do grupo dos apreendidos.
+:::
+
+:::cp me
+Assinale a frase equivalente a "Todo réu tem defensor".
+a) Não há réu sem defensor.
+b) Quem tem defensor é réu.
+c) Algum réu não tem defensor.
+d) Quem não é réu não tem defensor.
+e) Nenhum réu tem defensor.
+= A | Se todos têm, não existe réu que não tenha. A letra C é a negação da frase.
+:::
+
+:::cp ce
+De "Todo A é B", conclui-se que "Algum B não é A".
+= E | Errado. Os dois grupos podem ser iguais. A frase não garante que sobre alguém em B.
+:::
+
+:::cp me
+"Alguns recrutas são canhotos." Sobre os recrutas, essa frase garante que
+a) pelo menos um é destro.
+b) a maioria é canhota.
+c) pelo menos um é canhoto.
+d) a maioria é destra.
+e) nem todos são canhotos.
+= C | A frase só garante a existência de canhotos. Sobre os demais, nada informa.
+:::

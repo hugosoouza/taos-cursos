@@ -1,0 +1,224 @@
+---
+id: pmd-mat-1-a10
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Estruturas lógicas
+etapa: 10
+total: 32
+rotulo: Aula
+titulo: Negação de proposições: simples, e, ou
+tempo: 60
+objetivos: Entender o que é negar ; Negar a conjunção e a disjunção ; Aplicar as leis de De Morgan ; Negar comparações numéricas ; Evitar trocar negação por contrário
+cobre: 2684-1:10
+---
+# Introdução
+
+O garoto jura à mãe: *"Eu fiz a lição **e** arrumei o quarto."* Para provar que ele mentiu, a mãe não precisa achar o quarto bagunçado **e** o caderno em branco. Uma das duas coisas basta. Sem saber, ela acaba de aplicar uma lei descoberta no século XIX por Augustus De Morgan, que não tinha nada a ver com o quarto.
+
+**Negar** é escrever a frase que é falsa sempre que a original é verdadeira, e verdadeira sempre que ela é falsa. Não é dizer o oposto, nem ser do contra. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Nega o *e*:** nega as duas partes e troca por ***ou***.
+- **Nega o *ou*:** nega as duas partes e troca por ***e***.
+- A **pegadinha** campeã nega as partes e **esquece de trocar** o conectivo.
+- **Maior** nega-se com **menor ou igual**.
+- A negação de *não P* é **P**.
+:::
+
+# Negar a proposição simples
+
+Basta pôr ou tirar o *não*.
+
+| Proposição | Negação |
+|---|---|
+| Ana é cabo. | Ana **não** é cabo. |
+| O portão **não** abriu. | O portão abriu. |
+| 7 + 2 = 9 | 7 + 2 **≠** 9 |
+| O réu foi condenado. | O réu **não** foi condenado. |
+
+:::pegadinha Contrário não é negação
+A negação de *"O café está quente"* **não é** *"O café está frio"*. Pode estar morno. A negação é *"O café **não** está quente"*. Do mesmo modo, *rico* e *pobre*, *alto* e *baixo*, *sempre* e *nunca* têm meio-termo. Já *vivo* e *morto*, *presente* e *ausente*, *par* e *ímpar* (nos inteiros) não têm, e aí o contrário serve.
+:::
+
+O teste é o das duas regras: **nunca as duas verdadeiras, nunca as duas falsas**. Com o café morno, *quente* e *frio* são ambas falsas. O par reprova no teste.
+
+:::cp ce
+A negação de "O processo é antigo" é "O processo é recente".
+= E | Errado. Antigo e recente são contrários com meio-termo. A negação é "O processo não é antigo".
+:::
+
+# Comparações com números
+
+| Original | Negação |
+|---|---|
+| x **>** 5 | x **≤** 5 |
+| x **<** 5 | x **≥** 5 |
+| x **≥** 5 | x **<** 5 |
+| x **≤** 5 | x **>** 5 |
+| x **=** 5 | x **≠** 5 |
+
+Em palavras: a negação de *"mais de cinco"* é *"no máximo cinco"*. A de *"pelo menos cinco"* é *"menos de cinco"*. A igualdade precisa ficar de **um** dos lados, e só de um.
+
+:::cp me
+A negação de "O carro estava a mais de 80 km/h" é
+a) O carro estava a menos de 80 km/h.
+b) O carro estava exatamente a 80 km/h.
+c) O carro estava a 80 km/h ou menos.
+d) O carro estava parado.
+e) O carro estava a pelo menos 80 km/h.
+= C | A negação de maior que 80 é menor ou igual a 80. A letra A esquece o caso de exatamente 80 km/h.
+:::
+
+# Negar o "e"
+
+**¬(P ∧ Q)** é o mesmo que **¬P ∨ ¬Q**.
+
+| P | Q | P ∧ Q | ¬(P ∧ Q) | ¬P ∨ ¬Q |
+|---|---|---|---|---|
+| V | V | V | **F** | **F** |
+| V | F | F | **V** | **V** |
+| F | V | F | **V** | **V** |
+| F | F | F | **V** | **V** |
+
+- *"O suspeito fugiu **e** a viatura quebrou."*
+- **Negação:** *"O suspeito **não** fugiu **ou** a viatura **não** quebrou."*
+
+Três cuidados: negar a **primeira**, negar a **segunda**, **trocar** o conectivo.
+
+:::atencao Mas, porém, nem
+O *mas* é um *e* disfarçado. A negação de *"Rui correu, **mas** não cansou"* é *"Rui **não** correu **ou cansou**"*. E a de *"Lia **não** canta **nem** dança"*, que é ¬P ∧ ¬Q, fica *"Lia canta **ou** dança"*.
+:::
+
+:::cp me
+A negação de "O perito chegou e a chuva parou" é
+a) O perito não chegou e a chuva não parou.
+b) O perito chegou ou a chuva parou.
+c) Se o perito chegou, então a chuva parou.
+d) O perito não chegou e a chuva parou.
+e) O perito não chegou ou a chuva não parou.
+= E | Negam-se as duas partes e troca-se o e por ou. A letra A esqueceu a troca.
+:::
+
+# Negar o "ou"
+
+**¬(P ∨ Q)** é o mesmo que **¬P ∧ ¬Q**.
+
+- *"Ana viaja **ou** Beto trabalha."*
+- **Negação:** *"Ana **não** viaja **e** Beto **não** trabalha."*
+
+Também se pode escrever com *nem*: *"Nem Ana viaja, nem Beto trabalha."*
+
+As duas regras são as **leis de De Morgan**:
+
+| Lei | Fórmula |
+|---|---|
+| **primeira** | ¬(P ∧ Q) ⇔ ¬P ∨ ¬Q |
+| **segunda** | ¬(P ∨ Q) ⇔ ¬P ∧ ¬Q |
+
+O símbolo **⇔** quer dizer *é equivalente a*.
+
+:::cp ce
+A negação de "Pedro é médico ou Lia não é juíza" é "Pedro não é médico e Lia é juíza".
+= C | Certo. Negam-se as duas partes, e o ou vira e. A negação de não é juíza é é juíza.
+:::
+
+# Negações com três partes
+
+A lei vale para quantas partes houver, desde que o conectivo seja o mesmo.
+
+- ¬(P ∧ Q ∧ R) ⇔ **¬P ∨ ¬Q ∨ ¬R**
+- ¬(P ∨ Q ∨ R) ⇔ **¬P ∧ ¬Q ∧ ¬R**
+
+Com conectivos **misturados**, comece pelo **principal** e desça.
+
+:::exemplo Negar P ∧ (Q ∨ R)
+O principal é o *e*. **¬P ∨ ¬(Q ∨ R)**. Agora, o parêntese: ¬(Q ∨ R) é ¬Q ∧ ¬R.
+
+**Resultado:** ¬P ∨ (¬Q ∧ ¬R).
+
+Em frase: *"O portão abriu, e o guarda ou o cão estava lá"* nega-se com *"O portão não abriu, ou nem o guarda nem o cão estava lá"*.
+:::
+
+:::cp ce
+A negação de P ∨ (Q ∧ R) é ¬P ∧ (¬Q ∨ ¬R).
+= C | Certo. O principal é o ou, que vira e. Dentro do parêntese, o e vira ou.
+:::
+
+# Resumo em pontos-chave
+
+- Negar é escrever a frase de valor sempre oposto.
+- Contrário com meio-termo não é negação.
+- Nega e: nega tudo e troca por ou.
+- Nega ou: nega tudo e troca por e.
+- Maior que nega-se com menor ou igual; pelo menos, com menos de.
+- Mas vale e; nem é e não.
+- Com conectivos misturados, comece pelo principal.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A negação de "Hoje é sábado ou não estou de plantão" é
+a) Hoje não é sábado ou estou de plantão.
+b) Hoje não é sábado e estou de plantão.
+c) Hoje não é sábado e não estou de plantão.
+d) Hoje é sábado e não estou de plantão.
+e) Se hoje é sábado, então estou de plantão.
+= B | Negam-se as duas partes, e a segunda perde o não. O ou vira e.
+:::
+
+:::cp ce
+Dizer que "É falso que o cofre está vazio e a porta está aberta" equivale a dizer que "O cofre não está vazio e a porta não está aberta".
+= E | Errado. A negação do e é um ou: o cofre não está vazio ou a porta não está aberta. Pode ser que só uma das partes seja falsa.
+:::
+
+:::cp ce
+A negação de "Todos os 12 meses têm pelo menos 28 dias e o ano tem 52 domingos" exige que as duas partes sejam falsas.
+= E | Errado. Para negar a conjunção, basta que uma das partes seja falsa.
+:::
+
+:::cp me
+A negação de "x é maior ou igual a 10" é
+a) x é menor que 10.
+b) x é menor ou igual a 10.
+c) x é maior que 10.
+d) x é diferente de 10.
+e) x é igual a 10.
+= A | A igualdade já está na original, e por isso não aparece na negação.
+:::
+
+:::cp ce
+A negação de "Nilo não fuma nem bebe" é "Nilo fuma ou bebe".
+= C | Certo. A original é ¬P ∧ ¬Q. A negação tira os nãos e troca e por ou.
+:::
+
+:::cp me
+Considere a proposição "A testemunha viu o carro, mas não anotou a placa". A sua negação é
+a) A testemunha não viu o carro e anotou a placa.
+b) A testemunha não viu o carro, mas anotou a placa.
+c) A testemunha viu o carro ou não anotou a placa.
+d) A testemunha não viu o carro ou anotou a placa.
+e) A testemunha não viu o carro ou não anotou a placa.
+= D | O mas vale e. Negam-se as duas partes e troca-se por ou. A segunda parte, que já tinha não, perde a negação.
+:::
+
+:::cp ce
+"O número é par" e "O número é ímpar", para números inteiros, são negações uma da outra.
+= C | Certo. Todo inteiro é par ou ímpar, e nenhum é as duas coisas. Não há meio-termo.
+:::
+
+:::cp me
+A negação de P ∧ ¬Q ∧ R é
+a) ¬P ∨ Q ∨ ¬R
+b) ¬P ∧ Q ∧ ¬R
+c) ¬P ∨ ¬Q ∨ ¬R
+d) P ∨ ¬Q ∨ R
+e) ¬P ∨ Q ∧ R
+= A | Cada parte é negada, e todos os e viram ou.
+:::

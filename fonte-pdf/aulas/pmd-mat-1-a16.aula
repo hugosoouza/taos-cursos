@@ -1,0 +1,216 @@
+---
+id: pmd-mat-1-a16
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Lógica de argumentação
+etapa: 16
+total: 32
+rotulo: Aula
+titulo: Diagramas lógicos e as negações
+tempo: 60
+objetivos: Negar todo, algum e nenhum com apoio do desenho ; Reconhecer os pares que se negam ; Entender contrárias e subcontrárias ; Evitar as falsas negações
+cobre: 2684-1:16
+---
+# Introdução
+
+*"Todos os homens são iguais"*, sentenciou a tia no almoço. Para derrubar a tese, ninguém precisa provar que **nenhum** é igual a outro. Basta apresentar **um** que seja diferente. A tia não vai concordar, mas a lógica vai.
+
+Aqui se juntam dois assuntos: os **diagramas**, da aula anterior, e a **negação**. O desenho mostra por que *algum não* nega *todo*, e por que *nenhum* não nega. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Pares que se negam:** *todo* com *algum não*; *nenhum* com *algum*.
+- **Troca o quantificador e troca o verbo.** *Todo... é* vira *algum... não é*.
+- ***Todo* e *nenhum*** podem ser **ambas falsas**.
+- ***Algum* e *algum não*** podem ser **ambas verdadeiras**.
+:::
+
+# Negar é apontar o outro desenho
+
+Uma frase e a sua negação dividem todas as situações possíveis em **dois grupos**, sem sobra e sem repetição.
+
+**Todo A é B** diz: a parte de A **fora** de B está **vazia**. Negar é dizer que ela **não está vazia**: há alguém ali. É **algum A não é B**.
+
+:::fig Negação de "todo preso foi ouvido": existe um preso fora do círculo dos ouvidos.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" style="width:77mm;font-family:Inter,sans-serif"><circle cx="110" cy="70" r="64" fill="#dfe9f8" fill-opacity="0.8" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="210" cy="70" r="64" fill="#c9daf5" fill-opacity="0.6" stroke="#0b2a5b" stroke-width="1.6"/><text x="92" y="60" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Presos</text><text x="228" y="74" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Ouvidos</text><circle cx="92" cy="88" r="3.2" fill="#b4412f"/></svg>
+:::
+
+**Nenhum A é B** diz: a parte **comum** está **vazia**. Negar é dizer que há alguém ali. É **algum A é B**.
+
+:::fig Negação de "nenhum preso foi ouvido": existe um preso dentro do círculo dos ouvidos.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" style="width:77mm;font-family:Inter,sans-serif"><circle cx="110" cy="70" r="64" fill="#dfe9f8" fill-opacity="0.8" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="210" cy="70" r="64" fill="#c9daf5" fill-opacity="0.6" stroke="#0b2a5b" stroke-width="1.6"/><text x="92" y="74" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Presos</text><text x="228" y="74" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Ouvidos</text><circle cx="160" cy="70" r="3.2" fill="#b4412f"/></svg>
+:::
+
+| Proposição | Região | Negação |
+|---|---|---|
+| **Todo** A é B | A fora de B: vazia | **Algum** A **não** é B: ocupada |
+| **Nenhum** A é B | comum: vazia | **Algum** A é B: ocupada |
+
+:::cp me
+A negação de "Todas as viaturas estão equipadas com rádio" é
+a) Nenhuma viatura está equipada com rádio.
+b) Todas as viaturas não estão equipadas com rádio.
+c) Existe viatura equipada com rádio.
+d) Só algumas viaturas estão equipadas com rádio.
+e) Existe viatura que não está equipada com rádio.
+= E | Basta haver uma viatura fora do grupo das equipadas. A letra D afirma mais do que a negação: diz que há equipadas, o que a negação não garante.
+:::
+
+# Contraditórias, contrárias e subcontrárias
+
+| Par | Podem ser ambas V? | Podem ser ambas F? | Nome |
+|---|---|---|---|
+| *Todo é* e *algum não é* | não | não | **contraditórias**: uma nega a outra |
+| *Nenhum é* e *algum é* | não | não | **contraditórias** |
+| *Todo é* e *nenhum é* | não | **sim** | **contrárias** |
+| *Algum é* e *algum não é* | **sim** | não | **subcontrárias** |
+
+Só as **contraditórias** são negação uma da outra. O quadro supõe que o grupo A **não é vazio**, como nas questões de prova.
+
+:::exemplo Quatro frases, uma turma
+Em uma turma de 30 alunos, 18 passaram.
+
+*Todo aluno passou:* **F**. *Nenhum aluno passou:* **F**. *Algum aluno passou:* **V**. *Algum aluno não passou:* **V**.
+
+As contrárias foram ambas falsas, e as subcontrárias, ambas verdadeiras. Já *todo passou* (F) e *algum não passou* (V) têm valores opostos: contraditórias.
+:::
+
+:::cp ce
+Se "Todo aluno passou" é falsa, então "Nenhum aluno passou" é verdadeira.
+= E | Errado. As duas podem ser falsas, quando alguns passaram e outros não. O que se garante é que algum aluno não passou.
+:::
+
+:::cp ce
+Se "Nenhum cofre foi aberto" é falsa, então "Algum cofre foi aberto" é verdadeira.
+= C | Certo. São contraditórias: uma é falsa exatamente quando a outra é verdadeira.
+:::
+
+# As expressões disfarçadas
+
+| Frase | O que é | Negação |
+|---|---|---|
+| **Nem todo** A é B | algum A não é B | **todo** A é B |
+| **Não existe** A que seja B | nenhum A é B | **existe** A que é B |
+| **Qualquer** A é B | todo A é B | algum A não é B |
+| **Pelo menos um** A é B | algum A é B | nenhum A é B |
+| **Só** A é B | todo B é A | algum B não é A |
+
+:::pegadinha "Nem todo" já é uma negação
+*"Nem todo dia tem sol"* é a negação de *"Todo dia tem sol"*. Se a banca pedir a negação de *"Nem todo dia tem sol"*, a resposta é a frase **sem** o *nem*: *"Todo dia tem sol"*.
+:::
+
+:::cp ce
+A negação de "Nem todos os recursos foram julgados" é "Todos os recursos foram julgados".
+= C | Certo. Nem todos é a negação de todos. Negar de novo devolve a frase original.
+:::
+
+# Quantidades na negação
+
+A ideia de *"pelo menos um"* se estende a outros números.
+
+| Original | Negação |
+|---|---|
+| **pelo menos três** presos fugiram | **no máximo dois** fugiram |
+| **no máximo cinco** cofres abriram | **pelo menos seis** abriram |
+| **exatamente dois** carros bateram | o número de carros que bateram **não foi dois** |
+| **mais de dez** pessoas entraram | **dez ou menos** entraram |
+
+:::cp me
+A negação de "No máximo quatro testemunhas compareceram" é
+a) Pelo menos quatro testemunhas compareceram.
+b) Menos de quatro testemunhas compareceram.
+c) Exatamente cinco testemunhas compareceram.
+d) Pelo menos cinco testemunhas compareceram.
+e) Nenhuma testemunha compareceu.
+= D | No máximo quatro cobre 0, 1, 2, 3 e 4. A negação cobre todo o resto: cinco ou mais.
+:::
+
+# Dois quantificadores
+
+*"Todo batalhão tem algum oficial que fala francês."* Negue da esquerda para a direita, trocando cada quantificador:
+
+*"**Algum** batalhão **não tem nenhum** oficial que fala francês."*
+
+A regra: *todo* vira *algum*, *algum* vira *nenhum*, e o verbo é negado uma só vez.
+
+:::cp ce
+A negação de "Toda rua tem algum poste apagado" é "Alguma rua não tem nenhum poste apagado".
+= C | Certo. Toda vira alguma, e tem algum vira não tem nenhum.
+:::
+
+# Resumo em pontos-chave
+
+- Todo se nega com algum não; nenhum, com algum.
+- Contraditórias: valores sempre opostos.
+- Todo e nenhum: contrárias, podem ser ambas falsas.
+- Algum e algum não: subcontrárias, podem ser ambas verdadeiras.
+- Nem todo já é negação de todo.
+- No máximo n nega-se com pelo menos n mais um.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Sabe-se que é falsa a afirmação "Todos os extintores estão vencidos". É necessariamente verdadeira a afirmação
+a) Nenhum extintor está vencido.
+b) Há extintor que não está vencido.
+c) Há extintor vencido.
+d) A maioria dos extintores não está vencida.
+e) Todos os extintores não estão vencidos.
+= B | A falsidade de todos garante apenas uma exceção.
+:::
+
+:::cp ce
+"Algum preso fugiu" e "Algum preso não fugiu" não podem ser ambas verdadeiras.
+= E | Errado. Podem: basta que uns tenham fugido e outros não. São subcontrárias.
+:::
+
+:::cp me
+A negação de "Não existe crime perfeito" é
+a) Existe crime perfeito.
+b) Todo crime é perfeito.
+c) Nenhum crime é perfeito.
+d) Existe crime imperfeito.
+e) Nem todo crime é perfeito.
+= A | Não existe equivale a nenhum. A negação é que existe pelo menos um.
+:::
+
+:::cp ce
+A negação de "Só militares usam este portão" é "Alguém que não é militar usa este portão".
+= C | Certo. A frase diz que todo usuário do portão é militar. A negação aponta um usuário que não é.
+:::
+
+:::cp ce
+"Todo homem é mortal" e "Nenhum homem é mortal" são contraditórias.
+= E | Errado. São contrárias: não podem ser ambas verdadeiras, mas poderiam ser ambas falsas. Contraditória da primeira é "Algum homem não é mortal".
+:::
+
+:::cp me
+Se é verdade que "nenhum cabo faltou", então é falso que
+a) todos os cabos compareceram.
+b) algum cabo compareceu.
+c) pelo menos um cabo faltou.
+d) não houve falta de cabo.
+e) nem todo cabo faltou.
+= C | Pelo menos um faltou é a negação da frase dada. As outras são compatíveis com ela, supondo-se que haja cabos.
+:::
+
+:::cp ce
+A negação de "Pelo menos dez pessoas foram revistadas" é "No máximo dez pessoas foram revistadas".
+= E | Errado. Com exatamente dez, as duas seriam verdadeiras. A negação é "Menos de dez", ou "No máximo nove".
+:::
+
+:::cp me
+A negação de "Em todo turno há pelo menos um médico" é
+a) Em algum turno não há médico.
+b) Em nenhum turno há médico.
+c) Em todo turno não há médico.
+d) Em algum turno há um médico.
+e) Em todo turno há no máximo um médico.
+= A | Todo turno vira algum turno, e há pelo menos um vira não há nenhum.
+:::

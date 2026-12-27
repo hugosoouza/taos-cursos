@@ -1,0 +1,216 @@
+---
+id: pmd-mat-1-a20
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Lógica de argumentação
+etapa: 20
+total: 32
+rotulo: Aula
+titulo: Argumentos com muitas premissas: dois métodos
+tempo: 60
+objetivos: Usar o método das premissas verdadeiras ; Usar o método da conclusão falsa ; Escolher o método pela cara da questão ; Resolver cadeias longas
+cobre: 2684-1:20
+---
+# Introdução
+
+Questão clássica: cinco frases enroladas sobre Ana, Beto, Caio, um cachorro e uma tia, e a pergunta *"logo..."*. O candidato respira fundo e lê tudo três vezes. Não precisa. Uma das frases é a **ponta do novelo**. Puxe essa, e o resto vem.
+
+A aula organiza os dois métodos que resolvem praticamente todas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Há uma premissa simples ou com *e*?** Comece por ela: **premissas verdadeiras**.
+- **Só há condicionais e *ou*, e a conclusão está dada?** Use a **conclusão falsa**.
+- **Todas** as premissas são consideradas **verdadeiras**, sempre.
+- Se aparecer choque no método da conclusão falsa, o argumento é **válido**.
+:::
+
+# Método das premissas verdadeiras
+
+**Roteiro:**
+
+1. Escreva V ao lado de **todas** as premissas.
+2. Comece pela **simples**; se não houver, pelo ***e***; se não houver, por um *ou* falso ou condicional falsa dada no texto.
+3. Leve o valor para as outras.
+4. Leia a conclusão.
+
+| Premissa verdadeira | O que você já sabe | O que descobre |
+|---|---|---|
+| P → Q | P = V | Q = V |
+| P → Q | Q = F | P = F |
+| P ∨ Q | P = F | Q = V |
+| P ⊻ Q | P = V | Q = F |
+| P ↔ Q | P = F | Q = F |
+| P ∧ Q | nada | P = V e Q = V |
+
+:::exemplo Cinco premissas
+1. Se Ana canta, então o cachorro late.
+2. Se o cachorro late, então a tia acorda.
+3. A tia dorme (não acorda).
+4. Ana canta ou Beto toca.
+5. Se Beto toca, então Caio dança.
+
+**3:** acorda = F. **2:** late = F. **1:** canta = F. **4:** toca = V. **5:** dança = V.
+
+**Conclusão:** Ana não canta, o cachorro não late, a tia dorme, Beto toca e Caio dança.
+:::
+
+:::cp me
+São verdadeiras: "Se o cofre abre, então o alarme toca"; "Se o alarme toca, então a polícia vem"; "A polícia não veio"; "O cofre abre ou o ladrão desiste". Logo,
+a) o ladrão não desistiu.
+b) o cofre abriu.
+c) o ladrão desistiu.
+d) o alarme tocou.
+e) a polícia veio depois.
+= C | A polícia não veio: o alarme não tocou, e o cofre não abriu. No ou, sobra: o ladrão desistiu.
+:::
+
+# Onde a cadeia para
+
+Nem toda premissa entrega a próxima. Pare quando:
+
+- o antecedente é **F**: o consequente fica **livre**;
+- o consequente é **V**: o antecedente fica **livre**;
+- o *ou* tem uma parte **V**: a outra fica **livre**.
+
+:::exemplo Uma letra que sobra
+1. Se Lia estuda, então Rui descansa. 2. Lia não estuda. 3. Se Rui descansa, então Ivo sai.
+
+**2:** estuda = F. **1:** F → ?, verdadeira de qualquer jeito. Rui está **livre**. **3:** Ivo também.
+
+A alternativa *"Rui não descansa"* **não** decorre das premissas.
+:::
+
+:::cp ce
+São verdadeiras "Se neva, então faz frio" e "Não neva". Logo, não faz frio.
+= E | Errado. Antecedente falso deixa o consequente livre. É a falácia de negar o antecedente.
+:::
+
+# Método da conclusão falsa
+
+Usa-se quando **não há** por onde começar, em geral porque a conclusão é uma **condicional** ou um *ou*.
+
+1. Suponha a conclusão **F**.
+2. Tente deixar **todas** as premissas **V**.
+3. **Conseguiu?** Argumento **inválido**. **Deu choque?** Argumento **válido**.
+
+:::exemplo Conclusão em condicional
+**Premissas:** 1. P → Q. 2. ¬R → ¬Q. **Conclusão:** P → R.
+
+**Conclusão F:** P = V, R = F.
+
+**1 = V:** com P = V, Q = V. **2:** ¬R → ¬Q é V → F = **F**. Mas deveria ser V. **Choque: válido.**
+:::
+
+:::exemplo Um argumento que não resiste
+**Premissas:** 1. P → Q. 2. R → Q. **Conclusão:** P → R.
+
+**Conclusão F:** P = V, R = F. **1:** Q = V. **2:** F → V = V. Tudo certo, sem choque.
+
+Premissas V e conclusão F são possíveis: **inválido**.
+:::
+
+:::cp ce
+É válido o argumento de premissas "P ∨ Q" e "¬Q ∨ R" e conclusão "P ∨ R".
+= C | Certo. Suponha P ∨ R falsa: P = F e R = F. Da primeira premissa, Q = V. A segunda vira F ∨ F, que é falsa. Choque.
+:::
+
+:::cp me
+O argumento de premissas "Se treino, canso" e "Se trabalho, canso", com conclusão "Se treino, trabalho",
+a) é válido, pelo encadeamento das duas premissas.
+b) é válido, porque as duas premissas têm a mesma consequência.
+c) é inválido, porque as premissas são contraditórias.
+d) é válido, desde que eu não canse.
+e) é inválido, pois posso treinar e cansar sem trabalhar.
+= E | Treino = V, trabalho = F, canso = V: premissas verdadeiras e conclusão falsa. Encadear exigiria que a segunda parte de uma fosse a primeira da outra.
+:::
+
+# Qual método escolher
+
+| A questão tem | Método |
+|---|---|
+| frase simples ou com *e* entre as premissas | **premissas verdadeiras** |
+| pergunta aberta: *conclui-se que...* | **premissas verdadeiras** |
+| conclusão dada, em *se... então* ou *ou* | **conclusão falsa** |
+| *julgue se o argumento é válido* | qualquer um; o segundo costuma ser mais rápido |
+
+:::atencao Premissa absurda continua verdadeira
+Se a questão diz *"Se o céu é verde, então Pedro é rei"*, aceite. No argumento, as premissas são **supostas** verdadeiras. Discutir com o enunciado é perder tempo e ponto.
+:::
+
+# Resumo em pontos-chave
+
+- Todas as premissas valem V.
+- Comece pela simples, depois pelo e.
+- Antecedente F, consequente V ou parte V do ou deixam a outra letra livre.
+- Letra livre não pode ser concluída.
+- Conclusão falsa com premissas verdadeiras: inválido.
+- Choque ao supor conclusão falsa: válido.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+São verdadeiras: "Marcos é cabo e Nair não é sargento"; "Se Otto é tenente, então Nair é sargento"; "Otto é tenente ou Paula é major". Logo,
+a) Otto é tenente.
+b) Paula não é major.
+c) Marcos não é cabo.
+d) Paula é major.
+e) nada se conclui sobre Paula.
+= D | O e dá Nair não é sargento. Então, Otto não é tenente. No ou, Paula é major.
+:::
+
+:::cp ce
+Das premissas "Se A, então B", "Se B, então C" e "Se C, então D", com A verdadeira, conclui-se D.
+= C | Certo. A cadeia se percorre do começo ao fim com antecedente verdadeiro.
+:::
+
+:::cp me
+São verdadeiras: "Ou Gil dirige, ou Hugo dirige"; "Se Gil dirige, então Ivo vai atrás"; "Hugo dirige". Então,
+a) Gil não dirige, e nada se conclui sobre Ivo.
+b) Gil não dirige, e Ivo não vai atrás.
+c) Gil dirige, e Ivo vai atrás.
+d) Gil não dirige, e Ivo vai atrás.
+e) Gil e Hugo dirigem.
+= A | Na exclusiva, Hugo = V obriga Gil = F. Na condicional, antecedente falso deixa o consequente livre.
+:::
+
+:::cp ce
+O argumento "P → Q; ¬P → R; logo, Q ∨ R" é válido.
+= C | Certo. Se Q e R fossem falsas, a primeira daria P = F, e a segunda, P = V. Choque.
+:::
+
+:::cp me
+Dadas as premissas verdadeiras "Se a porta range, o bebê acorda", "Se o bebê acorda, o pai canta" e "O pai cantou", é correto concluir que
+a) a porta rangeu.
+b) nada se pode afirmar sobre a porta.
+c) a porta não rangeu.
+d) o bebê acordou.
+e) o bebê não acordou.
+= B | O consequente verdadeiro deixa o antecedente livre. O pai pode cantar por gosto, o que não é problema da lógica.
+:::
+
+:::cp ce
+Se, ao supor falsa a conclusão, é possível manter verdadeiras todas as premissas, o argumento é válido.
+= E | Errado. É inválido: existe uma situação com premissas verdadeiras e conclusão falsa.
+:::
+
+:::cp me
+São verdadeiras: "Se Rute viaja, então Saulo cozinha"; "Se Saulo cozinha, então Tina não lava a louça"; "Tina lava a louça ou Ugo reclama"; "Ugo não reclama". Logo,
+a) Rute viaja e Saulo cozinha.
+b) Rute não viaja e Saulo cozinha.
+c) Tina não lava a louça.
+d) só se sabe que Tina lava a louça.
+e) Rute não viaja e Saulo não cozinha.
+= E | Ugo não reclama, então Tina lava a louça. Logo, Saulo não cozinha, e Rute não viaja.
+:::
+
+:::cp ce
+Em um argumento, a premissa que parece absurda deve ser considerada falsa.
+= E | Errado. Na análise da validade, todas as premissas são supostas verdadeiras.
+:::

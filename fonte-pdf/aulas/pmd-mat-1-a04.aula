@@ -1,0 +1,235 @@
+---
+id: pmd-mat-1-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Estruturas lógicas
+etapa: 4
+total: 32
+rotulo: Aula
+titulo: Tabela-verdade: as regras dos conectivos
+tempo: 60
+objetivos: Decorar as regras dos cinco conectivos ; Entender a condicional com antecedente falso ; Calcular o número de linhas ; Montar a parte inicial da tabela sem errar
+cobre: 2684-1:4
+---
+# Introdução
+
+O pai promete ao filho: *"Se você passar de ano, então ganha uma bicicleta."* O menino foi reprovado e ganhou a bicicleta mesmo assim, presente da avó. O pai mentiu? Não. Ele só tinha prometido algo para o caso de aprovação. Guarde essa bicicleta: ela explica a regra que mais confunde na tabela-verdade.
+
+A **tabela-verdade** mostra o valor de uma proposição composta em **todas** as situações possíveis. São cinco regras, uma por conectivo. Decoradas, o resto é aplicação. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- ***E*** só é V com **tudo V**.
+- ***Ou*** só é F com **tudo F**.
+- ***Se... então*** só é F em **V → F**. O apelido é **Vera Fischer é Falsa**.
+- ***Se, e somente se***: **iguais** dão V. ***Ou... ou***: **diferentes** dão V.
+- **Linhas:** 2ⁿ, em que *n* é o número de proposições simples **diferentes**.
+:::
+
+# A negação
+
+É a mais curta: troca o valor.
+
+| P | ¬P |
+|---|---|
+| V | F |
+| F | V |
+
+# As cinco regras em um quadro
+
+| P | Q | P ∧ Q | P ∨ Q | P ⊻ Q | P → Q | P ↔ Q |
+|---|---|---|---|---|---|---|
+| V | V | V | V | F | V | V |
+| V | F | F | V | V | F | F |
+| F | V | F | V | V | V | F |
+| F | F | F | F | F | V | V |
+
+Leia uma coluna de cada vez. Não tente decorar os vinte valores: decore **uma frase por conectivo**.
+
+| Conectivo | A frase | Pense em |
+|---|---|---|
+| **e** | V só se as duas forem V | *Pão **e** café*: sem o café, a promessa falhou. |
+| **ou** | F só se as duas forem F | *Pão **ou** café*: só falhou se não veio nada. |
+| **ou... ou** | V se forem diferentes | *Ou cara, ou coroa*: um, e só um. |
+| **se... então** | F só em V → F | cumpriu a condição e não recebeu |
+| **se, e somente se** | V se forem iguais | os dois juntos ou nenhum |
+
+:::cp me
+Se P é verdadeira e Q é falsa, é verdadeira a proposição
+a) P ∧ Q
+b) P → Q
+c) P ↔ Q
+d) ¬P ∨ Q
+e) P ∨ Q
+= E | Basta uma parte verdadeira para o ou. Em ¬P ∨ Q, as duas partes são falsas.
+:::
+
+# A condicional, com calma
+
+De volta à bicicleta. **P:** passar de ano. **Q:** ganhar a bicicleta.
+
+| Passou? | Ganhou? | O pai cumpriu a palavra? | P → Q |
+|---|---|---|---|
+| V | V | sim | V |
+| V | F | **não**: o filho passou e não recebeu | **F** |
+| F | V | sim: não prometeu nada para esse caso | V |
+| F | F | sim: idem | V |
+
+Duas consequências resolvem muita questão:
+
+- **Antecedente falso → condicional verdadeira**, seja qual for o consequente.
+- **Consequente verdadeiro → condicional verdadeira**, seja qual for o antecedente.
+
+:::pegadinha O absurdo que é verdadeiro
+*"Se 2 é ímpar, então a Lua é de queijo."* Na lógica, é **verdadeira**: F → F. A lógica não pergunta se o assunto faz sentido, nem se uma coisa causa a outra. Ela olha só para os **valores**.
+:::
+
+:::cp ce
+A proposição "Se Brasília fica na Europa, então 5 é um número primo" é verdadeira.
+= C | Certo. O antecedente é falso, e isso basta. Além disso, o consequente é verdadeiro. F → V resulta em V.
+:::
+
+:::cp ce
+A proposição "Se 3 + 1 = 4, então 10 é múltiplo de 3" é verdadeira, porque começa por uma verdade.
+= E | Errado. É V → F, justamente o único caso em que a condicional é falsa. 10 não é múltiplo de 3.
+:::
+
+# As duas disjunções e a bicondicional
+
+A diferença entre **∨** e **⊻** está **só na primeira linha**: V com V. A inclusiva aceita; a exclusiva recusa.
+
+A **exclusiva** e a **bicondicional** são **o oposto uma da outra**, linha por linha: F V V F contra V F F V. Quem decora uma ganha a outra de brinde.
+
+:::exemplo Valores prontos
+Considere P: *2 é par* (V) e Q: *7 é par* (F).
+
+**P ∧ Q:** V e F: **F**. **P ∨ Q:** V ou F: **V**. **P ⊻ Q:** diferentes: **V**. **P → Q:** V → F: **F**. **Q → P:** F → V: **V**. **P ↔ Q:** diferentes: **F**.
+:::
+
+:::cp ce
+Se P e Q são ambas falsas, então P ↔ Q é verdadeira e P ⊻ Q é falsa.
+= C | Certo. Valores iguais tornam a bicondicional verdadeira e a disjunção exclusiva falsa.
+:::
+
+# Quantas linhas tem a tabela
+
+Cada proposição simples tem dois valores. Com *n* proposições simples **diferentes**, há **2ⁿ** combinações, uma por linha.
+
+| Simples | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| **Linhas** | 2 | 4 | 8 | 16 | 32 | 64 |
+
+:::atencao Conte letras diferentes
+Em **(P ∧ Q) → (P ∨ R)** há **três** letras: P, Q e R. A letra P aparece duas vezes, mas conta uma. São 2³ = **8 linhas**. A **negação** também não cria letra nova: em (P → Q) ∨ ¬P, há só P e Q.
+:::
+
+:::cp me
+O número de linhas da tabela-verdade de (P → Q) ∨ (R ∧ ¬P) é
+a) 4.
+b) 6.
+c) 8.
+d) 12.
+e) 16.
+= C | São três proposições simples diferentes: P, Q e R. Então, 2³ = 8.
+:::
+
+# Como preencher as primeiras colunas
+
+Para não repetir nem esquecer combinação, siga o padrão:
+
+- **Última letra:** alterna de **1 em 1**: V F V F...
+- **Penúltima:** de **2 em 2**: V V F F...
+- **Antepenúltima:** de **4 em 4**.
+- E assim por diante, dobrando.
+
+Com três letras, fica assim:
+
+| Linha | P | Q | R |
+|---|---|---|---|
+| 1 | V | V | V |
+| 2 | V | V | F |
+| 3 | V | F | V |
+| 4 | V | F | F |
+| 5 | F | V | V |
+| 6 | F | V | F |
+| 7 | F | F | V |
+| 8 | F | F | F |
+
+A **primeira** letra fica sempre metade V, metade F. Se a sua tabela não começar com tudo V e terminar com tudo F, algo saiu do trilho.
+
+# Resumo em pontos-chave
+
+- E: V só com tudo V. Ou: F só com tudo F.
+- Condicional: F só em V → F.
+- Antecedente falso ou consequente verdadeiro garante condicional verdadeira.
+- Bicondicional: iguais dão V. Exclusiva: diferentes dão V.
+- Número de linhas: 2ⁿ, contando letras diferentes.
+- Preenchimento: a última letra alterna de 1 em 1, e as anteriores vão dobrando.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Uma proposição composta por 5 proposições simples distintas tem tabela-verdade com
+a) 10 linhas.
+b) 16 linhas.
+c) 25 linhas.
+d) 32 linhas.
+e) 64 linhas.
+= D | 2⁵ = 2 × 2 × 2 × 2 × 2 = 32. O erro comum é multiplicar 2 por 5, que dá 10, ou elevar 5 ao quadrado, que dá 25.
+:::
+
+:::cp ce
+O número de linhas em que P ∧ Q é falsa, em uma tabela de quatro linhas, é igual a três.
+= C | Certo. A conjunção só é verdadeira na linha V V. As outras três dão F.
+:::
+
+:::cp me
+Sabendo que "Se Ana corre, então Beto dorme" é falsa, conclui-se que
+a) Ana não corre e Beto dorme.
+b) Ana corre e Beto dorme.
+c) Ana corre e Beto não dorme.
+d) Ana não corre e Beto não dorme.
+e) nada se pode afirmar sobre os dois.
+= C | A condicional só é falsa com antecedente verdadeiro e consequente falso.
+:::
+
+:::cp ce
+Se a proposição "Lia é perita ou Caio é escrivão" é falsa, então Lia não é perita e Caio não é escrivão.
+= C | Certo. O ou só é falso com as duas partes falsas.
+:::
+
+:::cp ce
+Toda condicional cujo consequente é verdadeiro é verdadeira.
+= C | Certo. V → V e F → V resultam em V. Só o consequente falso pode criar problema.
+:::
+
+:::cp me
+São valores lógicos, na ordem V V, V F, F V, F F, da proposição P ⊻ Q:
+a) F V V F
+b) V F F V
+c) V V V F
+d) V F V V
+e) V F F F
+= A | A exclusiva é verdadeira quando os valores são diferentes. As demais sequências são, em ordem, da bicondicional, do ou, da condicional e do e.
+:::
+
+:::cp ce
+A tabela-verdade de (P ∧ Q) ∨ (¬P ∧ ¬Q) tem 16 linhas, porque a fórmula contém quatro proposições simples.
+= E | Errado. Há só duas letras diferentes, P e Q. A negação e a repetição não contam. São 4 linhas.
+:::
+
+:::cp me
+Se a proposição P ↔ Q é verdadeira e Q é falsa, então
+a) P é verdadeira.
+b) P é falsa.
+c) P pode ser verdadeira ou falsa.
+d) P ∨ Q é verdadeira.
+e) P → Q é falsa.
+= B | Na bicondicional verdadeira, os valores são iguais. Com P e Q falsas, P ∨ Q é falsa e P → Q é verdadeira.
+:::

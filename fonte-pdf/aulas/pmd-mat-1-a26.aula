@@ -1,0 +1,219 @@
+---
+id: pmd-mat-1-a26
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Raciocínio lógico
+etapa: 26
+total: 32
+rotulo: Aula
+titulo: Sequências lógicas: figuras, tabelas e padrões mistos
+tempo: 60
+objetivos: Contar elementos em sequências de figuras ; Achar a regra em tabelas de números ; Resolver padrões com palavras ; Somar os termos de uma sequência
+cobre: 2684-1:26
+---
+# Introdução
+
+A banca desenha palitos de fósforo formando quadrados e pergunta quantos palitos haverá na **figura 50**. Ninguém espera que você desenhe a figura 50, embora sempre haja quem tente na margem da prova. A ideia é achar a **regra de crescimento** e calcular.
+
+A aula fecha o assunto com figuras, tabelas, palavras e somas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Figuras:** conte as três primeiras e trate como números.
+- **Cresce sempre igual?** Total = **começo + (n − 1) · aumento**.
+- **Tabela:** teste a conta na linha; depois, na coluna.
+- **Palavras:** número de letras, vogais, ordem alfabética, inicial.
+- **Soma de PA:** (primeiro + último) · quantidade ÷ 2.
+:::
+
+# Figuras que crescem
+
+:::fig Quadrados em fila, feitos de palitos. Cada quadrado novo aproveita um lado do anterior.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 92" style="width:71mm;font-family:Inter,sans-serif"><line x1="10" y1="30" x2="44" y2="30" stroke="#2f6cc4" stroke-width="3" /><line x1="10" y1="64" x2="44" y2="64" stroke="#2f6cc4" stroke-width="3" /><line x1="10" y1="30" x2="10" y2="64" stroke="#2f6cc4" stroke-width="3" /><line x1="44" y1="30" x2="44" y2="64" stroke="#2f6cc4" stroke-width="3" /><text x="27" y="84" font-size="11" fill="#0b2a5b" text-anchor="middle" font-weight="600">Figura 1</text><line x1="78" y1="30" x2="112" y2="30" stroke="#2f6cc4" stroke-width="3" /><line x1="78" y1="64" x2="112" y2="64" stroke="#2f6cc4" stroke-width="3" /><line x1="112" y1="30" x2="146" y2="30" stroke="#2f6cc4" stroke-width="3" /><line x1="112" y1="64" x2="146" y2="64" stroke="#2f6cc4" stroke-width="3" /><line x1="78" y1="30" x2="78" y2="64" stroke="#2f6cc4" stroke-width="3" /><line x1="112" y1="30" x2="112" y2="64" stroke="#2f6cc4" stroke-width="3" /><line x1="146" y1="30" x2="146" y2="64" stroke="#2f6cc4" stroke-width="3" /><text x="112" y="84" font-size="11" fill="#0b2a5b" text-anchor="middle" font-weight="600">Figura 2</text><line x1="180" y1="30" x2="214" y2="30" stroke="#2f6cc4" stroke-width="3" /><line x1="180" y1="64" x2="214" y2="64" stroke="#2f6cc4" stroke-width="3" /><line x1="214" y1="30" x2="248" y2="30" stroke="#2f6cc4" stroke-width="3" /><line x1="214" y1="64" x2="248" y2="64" stroke="#2f6cc4" stroke-width="3" /><line x1="248" y1="30" x2="282" y2="30" stroke="#2f6cc4" stroke-width="3" /><line x1="248" y1="64" x2="282" y2="64" stroke="#2f6cc4" stroke-width="3" /><line x1="180" y1="30" x2="180" y2="64" stroke="#2f6cc4" stroke-width="3" /><line x1="214" y1="30" x2="214" y2="64" stroke="#2f6cc4" stroke-width="3" /><line x1="248" y1="30" x2="248" y2="64" stroke="#2f6cc4" stroke-width="3" /><line x1="282" y1="30" x2="282" y2="64" stroke="#2f6cc4" stroke-width="3" /><text x="231" y="84" font-size="11" fill="#0b2a5b" text-anchor="middle" font-weight="600">Figura 3</text></svg>
+:::
+
+| Figura | 1 | 2 | 3 | 4 | n |
+|---|---|---|---|---|---|
+| **Palitos** | 4 | 7 | 10 | 13 | 4 + (n − 1) · 3 |
+
+O primeiro usa 4. Cada novo acrescenta **3**. Simplificando, são **3n + 1** palitos.
+
+**Figura 50:** 3 · 50 + 1 = **151**.
+
+:::pegadinha Não multiplique a primeira figura
+Quem pensa *"são 4 palitos por quadrado, logo 50 quadrados têm 200"* conta duas vezes os lados comuns.
+:::
+
+:::cp me
+Mesas quadradas para 4 pessoas são unidas em fila, de modo que cada mesa nova acrescenta 2 lugares. O número de lugares com 12 mesas é
+a) 22.
+b) 24.
+c) 26.
+d) 28.
+e) 48.
+= C | 4 + 11 · 2 = 26.
+:::
+
+# Figuras em quadrado e em triângulo
+
+- **Quadrados de pontos:** 1, 4, 9, 16... Figura *n*: **n²** pontos.
+- **Triângulos de pontos:** 1, 3, 6, 10... Figura *n*: **n · (n + 1) ÷ 2** pontos.
+
+:::exemplo Pilha de latas
+Latas empilhadas têm 1 no alto, 2 na fileira de baixo, 3 na seguinte, até 12 na base. Total: 12 · 13 ÷ 2 = **78** latas. Alguém vai tirar a de baixo.
+:::
+
+:::cp ce
+Em uma sequência de triângulos de pontos com 1, 3, 6 e 10 pontos, a sétima figura tem 28 pontos.
+= C | Certo. 7 · 8 ÷ 2 = 28.
+:::
+
+# Somar os termos
+
+**Soma da PA:** S = (primeiro + último) · n ÷ 2.
+
+:::exemplo De 1 a 100
+(1 + 100) · 100 ÷ 2 = 101 · 50 = **5.050**. Os números das pontas somam sempre 101, e são 50 pares.
+:::
+
+:::exemplo Economia crescente
+Rui guarda R$ 5 na primeira semana, R$ 8 na segunda, R$ 11 na terceira, e assim por diante, por 20 semanas.
+
+**Última semana:** 5 + 19 · 3 = 62. **Total:** (5 + 62) · 20 ÷ 2 = 67 · 10 = **R$ 670**.
+:::
+
+:::cp me
+Uma corrida de treino começa com 2 km no primeiro dia e aumenta 1 km por dia, durante 10 dias. O total percorrido é
+a) 20 km.
+b) 55 km.
+c) 60 km.
+d) 65 km.
+e) 110 km.
+= D | Último dia: 2 + 9 = 11. Soma: (2 + 11) · 10 ÷ 2 = 65.
+:::
+
+# Tabelas e quadros
+
+Procure uma conta que funcione em **todas** as linhas.
+
+| | | |
+|---|---|---|
+| 3 | 4 | 11 |
+| 5 | 2 | 9 |
+| 6 | 7 | **?** |
+
+Teste: 3 + 4 = 7, e não 11. 3 + 2 · 4 = **11**. 5 + 2 · 2 = **9**. Então 6 + 2 · 7 = **20**.
+
+**Quadrado mágico:** linhas, colunas e diagonais têm a mesma soma.
+
+| | | |
+|---|---|---|
+| 2 | 7 | 6 |
+| 9 | 5 | 1 |
+| 4 | 3 | 8 |
+
+Todas as somas são **15**, e o centro é **15 ÷ 3 = 5**.
+
+:::cp ce
+Se, em um quadro, as linhas são (2, 5, 9), (4, 3, 11) e (6, 1, x), com a mesma regra em todas, então x = 13.
+= C | Certo. A regra é o dobro do primeiro mais o segundo: 4 + 5 = 9 e 8 + 3 = 11. Então, 12 + 1 = 13.
+:::
+
+# Padrões com palavras
+
+- **Número de letras:** *sol, casa, livro, janela, ...* São 3, 4, 5, 6 letras. A próxima tem **7**: *soldado* serve.
+- **Inicial em ordem alfabética:** *anel, bola, cama, dado, ...* A próxima começa com **E**.
+- **Vogais:** *pá, pé, vi, pó, ...* A próxima traz **u**: *nu*.
+- **Categoria:** a palavra que destoa. *Rosa, cravo, margarida, alface*: a última não é flor ornamental.
+
+:::exemplo Código de palavras
+Se **PAZ** vira **QBA**, cada letra avança uma posição, e o Z volta ao A. Então **LEI** vira **MFJ**.
+:::
+
+:::cp ce
+Se, em certo código, CABO é escrito como DBCP, então SOLDADO é escrito como TPMEBEP.
+= C | Certo. Cada letra avança uma: S→T, O→P, L→M, D→E, A→B, D→E, O→P.
+:::
+
+# Resumo em pontos-chave
+
+- Figura vira número: conte, ache o aumento, use a fórmula.
+- Crescimento constante: começo mais (n menos 1) vezes o aumento.
+- Quadrado de pontos: n². Triângulo: n(n + 1) ÷ 2.
+- Soma da PA: média das pontas vezes a quantidade.
+- Quadro: a mesma conta em todas as linhas.
+- Palavras: letras, iniciais, vogais, categoria.
+- Código: compare letra a letra.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Triângulos em fila são feitos com palitos: 3 para o primeiro e mais 2 para cada novo. Com 41 palitos, formam-se exatamente
+a) 13 triângulos.
+b) 14 triângulos.
+c) 19 triângulos.
+d) 20 triângulos.
+e) 21 triângulos.
+= D | 3 + (n − 1) · 2 = 41. Então, 2n + 1 = 41, e n = 20.
+:::
+
+:::cp ce
+A soma dos 20 primeiros números ímpares, começando em 1, é 400.
+= C | Certo. O 20º ímpar é 39. (1 + 39) · 20 ÷ 2 = 400. A soma dos n primeiros ímpares é sempre n².
+:::
+
+:::cp me
+Em um quadrado mágico 3 × 3, a soma de cada linha é 24. O número do centro é
+a) 6.
+b) 7.
+c) 8.
+d) 9.
+e) 12.
+= C | No quadrado mágico de ordem 3, o centro é a soma dividida por 3: 24 ÷ 3 = 8.
+:::
+
+:::cp ce
+Em um código, a palavra RUA é escrita SVB. No mesmo código, MAR é escrita NBS.
+= C | Certo. Cada letra avança uma posição: M→N, A→B, R→S.
+:::
+
+:::cp me
+Um auditório tem 15 lugares na primeira fila, e cada fila seguinte tem 2 a mais. Com 12 filas, o total de lugares é
+a) 180.
+b) 204.
+c) 288.
+d) 312.
+e) 444.
+= D | Última fila: 15 + 11 · 2 = 37. Soma: (15 + 37) · 12 ÷ 2 = 312.
+:::
+
+:::cp me
+Observe as linhas: (8, 2, 5), (10, 4, 7), (15, 5, ?). Mantida a regra, o número que falta é
+a) 3.
+b) 8.
+c) 10.
+d) 11.
+e) 20.
+= C | O terceiro é a média dos dois primeiros: (8 + 2) ÷ 2 = 5 e (10 + 4) ÷ 2 = 7. Então, (15 + 5) ÷ 2 = 10.
+:::
+
+:::cp ce
+Na sequência de figuras com 5, 9, 13 e 17 pontos, nenhuma figura tem 100 pontos.
+= C | Certo. O total é 4n + 1, sempre ímpar. 100 é par.
+:::
+
+:::cp me
+Em um piso, a figura n tem n² ladrilhos escuros e 4n + 4 ladrilhos claros em volta. Na figura 10, o total de ladrilhos é
+a) 100.
+b) 121.
+c) 140.
+d) 144.
+e) 154.
+= D | 10² + 4 · 10 + 4 = 100 + 44 = 144, que é 12²: um quadrado de lado n + 2.
+:::

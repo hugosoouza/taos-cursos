@@ -1,0 +1,235 @@
+---
+id: pmd-mat-1-a13
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Estruturas lógicas
+etapa: 13
+total: 32
+rotulo: Aula
+titulo: Equivalências lógicas: as demais regras
+tempo: 60
+objetivos: Usar as equivalências da bicondicional ; Conhecer as propriedades do e e do ou ; Distribuir um conectivo sobre outro ; Simplificar fórmulas ; Ler equivalências com negação
+cobre: 2684-1:13
+---
+# Introdução
+
+Na aritmética, *2 + 3* e *3 + 2* são a mesma conta, e *4 × (5 + 1)* pode virar *4 × 5 + 4 × 1*. A lógica tem propriedades parecidas, com um bônus: nela, a distributiva vale nos **dois sentidos**. O *e* se distribui no *ou*, e o *ou* se distribui no *e*. Se dinheiro fosse assim, ninguém errava conta.
+
+A aula reúne as equivalências que faltavam. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **P ↔ Q** é **(P → Q) ∧ (Q → P)**: ida e volta.
+- ***E*, *ou*, *ou... ou*** e ***se, e somente se*** podem **trocar de ordem**. ***Se... então*, não.**
+- **Distributiva:** P ∧ (Q ∨ R) ⇔ (P ∧ Q) ∨ (P ∧ R).
+- **De Morgan** também é equivalência.
+:::
+
+# A bicondicional
+
+| Forma | Fórmula |
+|---|---|
+| **ida e volta** | P ↔ Q ⇔ (P → Q) ∧ (Q → P) |
+| **iguais** | P ↔ Q ⇔ (P ∧ Q) ∨ (¬P ∧ ¬Q) |
+| **negando os dois lados** | P ↔ Q ⇔ ¬P ↔ ¬Q |
+
+*"Lia viaja se, e somente se, Rui viaja"* é o mesmo que:
+
+- *"Se Lia viaja, então Rui viaja, **e**, se Rui viaja, então Lia viaja."*
+- *"Os dois viajam **ou** nenhum viaja."*
+- *"Lia **não** viaja se, e somente se, Rui **não** viaja."*
+
+:::cp me
+"Pedro é soldado se, e somente se, Ana é cabo" equivale a
+a) Se Pedro é soldado, então Ana é cabo, sem que a volta seja obrigatória.
+b) Pedro é soldado e Ana é cabo.
+c) Se Pedro é soldado, então Ana é cabo; e, se Ana é cabo, então Pedro é soldado.
+d) Pedro é soldado ou Ana é cabo, mas não ambos.
+e) Se Pedro não é soldado, então Ana é cabo.
+= C | A bicondicional é a condicional de ida e a de volta. A letra D é a exclusiva, isto é, a negação.
+:::
+
+# Trocar a ordem: quem pode
+
+| Conectivo | Troca de ordem muda o sentido? |
+|---|---|
+| P ∧ Q e Q ∧ P | não |
+| P ∨ Q e Q ∨ P | não |
+| P ⊻ Q e Q ⊻ P | não |
+| P ↔ Q e Q ↔ P | não |
+| **P → Q e Q → P** | **sim** |
+
+*"Ana canta e Beto toca"* é o mesmo que *"Beto toca e Ana canta"*. Já *"Se é gato, então é animal"* não é *"Se é animal, então é gato"*. O cachorro protesta.
+
+:::atencao A lógica não conta a história
+No português, *"Casou-se e teve um filho"* sugere uma ordem. *"Teve um filho e casou-se"*, outra. Na lógica proposicional, o *e* **ignora o tempo**: as duas frases são equivalentes.
+:::
+
+:::cp ce
+"Rui caiu e levantou" e "Rui levantou e caiu" são logicamente equivalentes.
+= C | Certo. A conjunção aceita a troca de ordem. A sequência no tempo é informação do português, e não do conectivo.
+:::
+
+# As propriedades do e e do ou
+
+| Nome | Com ∧ | Com ∨ |
+|---|---|---|
+| **Comutativa** | P ∧ Q ⇔ Q ∧ P | P ∨ Q ⇔ Q ∨ P |
+| **Associativa** | (P ∧ Q) ∧ R ⇔ P ∧ (Q ∧ R) | (P ∨ Q) ∨ R ⇔ P ∨ (Q ∨ R) |
+| **Idempotente** | P ∧ P ⇔ P | P ∨ P ⇔ P |
+| **Absorção** | P ∧ (P ∨ Q) ⇔ P | P ∨ (P ∧ Q) ⇔ P |
+| **De Morgan** | ¬(P ∧ Q) ⇔ ¬P ∨ ¬Q | ¬(P ∨ Q) ⇔ ¬P ∧ ¬Q |
+
+**Dupla negação:** ¬(¬P) ⇔ P.
+
+A **associativa** só funciona com conectivos **iguais**. Em P ∧ Q ∨ R, a posição dos parênteses muda o resultado.
+
+# Distributiva
+
+- **P ∧ (Q ∨ R) ⇔ (P ∧ Q) ∨ (P ∧ R)**
+- **P ∨ (Q ∧ R) ⇔ (P ∨ Q) ∧ (P ∨ R)**
+
+O de fora entra e se repete; o de dentro continua no meio.
+
+:::exemplo Em frase
+*"Ivo dirige **e** Lia ou Rui vai junto."*
+
+Distribuindo: *"Ivo dirige e Lia vai junto, **ou** Ivo dirige e Rui vai junto."*
+:::
+
+:::cp ce
+A proposição "Chove, e a aula é na sala ou no ginásio" equivale a "Chove e a aula é na sala, ou chove e a aula é no ginásio".
+= C | Certo. É a distributiva: P ∧ (Q ∨ R) ⇔ (P ∧ Q) ∨ (P ∧ R).
+:::
+
+:::cp me
+A fórmula P ∨ (Q ∧ R) é equivalente a
+a) (P ∨ Q) ∧ (P ∨ R)
+b) (P ∨ Q) ∨ (P ∨ R)
+c) (P ∧ Q) ∨ (P ∧ R)
+d) (P ∨ Q) ∧ R
+e) P ∧ (Q ∨ R)
+= A | O ou de fora se repete em cada parte, e o e continua no meio.
+:::
+
+# Condicionais com duas partes
+
+| Fórmula | Equivalente |
+|---|---|
+| P → (Q ∧ R) | (P → Q) ∧ (P → R) |
+| (P ∨ Q) → R | (P → R) ∧ (Q → R) |
+| P → (Q → R) | (P ∧ Q) → R |
+
+- *"Se chove, então a rua alaga **e** o trânsito para"* é o mesmo que duas regras: *se chove, a rua alaga; se chove, o trânsito para*.
+- *"Se é sábado **ou** domingo, então não há aula"* também: *se é sábado, não há aula; se é domingo, não há aula*.
+- *"Se é militar, então, se está de serviço, usa farda"* é *"Se é militar **e** está de serviço, então usa farda"*.
+
+:::pegadinha O "ou" da primeira parte vira "e" entre as regras
+Em **(P ∨ Q) → R**, as duas regras separadas ligam-se por ***e***, e não por *ou*. *"Se é sábado ou domingo, não há aula"* promete as **duas** coisas. O *ou* estava na condição; a promessa vale para cada caso.
+:::
+
+:::cp ce
+"Se é feriado ou domingo, então o banco fecha" equivale a "Se é feriado, então o banco fecha, e, se é domingo, então o banco fecha".
+= C | Certo. É a segunda linha do quadro: (P ∨ Q) → R ⇔ (P → R) ∧ (Q → R).
+:::
+
+# Simplificar fórmulas
+
+:::exemplo ¬(¬P ∧ Q)
+De Morgan: ¬(¬P) ∨ ¬Q. Dupla negação: **P ∨ ¬Q**. Volta para condicional: **Q → P**.
+:::
+
+:::exemplo ¬(P → ¬Q)
+Negação da condicional: P ∧ ¬(¬Q). Dupla negação: **P ∧ Q**.
+:::
+
+:::exemplo ¬P → Q
+Nega a primeira, *ou*, mantém a segunda: **P ∨ Q**.
+:::
+
+:::cp me
+A proposição ¬(P ∧ ¬Q) é equivalente a
+a) P ∧ Q
+b) Q → P
+c) ¬P ∧ Q
+d) P ∨ Q
+e) P → Q
+= E | De Morgan: ¬P ∨ Q, que é a forma de ou da condicional P → Q. Faz sentido: P ∧ ¬Q é a negação dela.
+:::
+
+# Resumo em pontos-chave
+
+- Bicondicional: ida e volta, ou os dois ou nenhum.
+- Só a condicional não aceita troca de ordem.
+- Distributiva vale nos dois sentidos; o de fora se repete.
+- Se P, então Q e R: duas regras com a mesma condição.
+- Se P ou Q, então R: duas regras ligadas por e.
+- Para simplificar: De Morgan, dupla negação e forma de ou.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+"Se Ana sai, então Beto fica" e "Se Beto fica, então Ana sai" são equivalentes, porque a troca de ordem não altera o valor.
+= E | Errado. A condicional é o único dos cinco conectivos que não aceita a troca.
+:::
+
+:::cp me
+"Lia é juíza se, e somente se, passou no concurso" é equivalente a
+a) Lia não é juíza e não passou no concurso.
+b) Lia não é juíza se, e somente se, não passou no concurso.
+c) Se Lia passou no concurso, então não é juíza.
+d) Ou Lia é juíza, ou passou no concurso.
+e) Lia é juíza e passou no concurso.
+= B | Negar os dois lados mantém a bicondicional. As letras A e E trazem só um dos casos possíveis.
+:::
+
+:::cp ce
+A proposição P ∨ (P ∧ Q) é equivalente a P.
+= C | Certo. É a absorção. Se P é verdadeira, o ou é verdadeiro. Se P é falsa, as duas partes são falsas.
+:::
+
+:::cp me
+"Se o carro quebra, então Rui se atrasa e perde o voo" equivale a
+a) Se o carro quebra, então Rui se atrasa; ou, se o carro quebra, então Rui perde o voo.
+b) Se Rui se atrasa e perde o voo, então o carro quebra.
+c) O carro quebra, Rui se atrasa e perde o voo.
+d) Se o carro quebra, então Rui se atrasa; e, se o carro quebra, então Rui perde o voo.
+e) Se o carro não quebra, então Rui não se atrasa e não perde o voo.
+= D | P → (Q ∧ R) ⇔ (P → Q) ∧ (P → R). As duas consequências são garantidas, e por isso o e continua.
+:::
+
+:::cp ce
+A proposição ¬(¬P ∨ ¬Q) é equivalente a P ∧ Q.
+= C | Certo. De Morgan nega as duas partes e troca ou por e; a dupla negação completa.
+:::
+
+:::cp me
+A proposição "Se é militar, então, se está de serviço, usa farda" equivale a
+a) Se é militar ou está de serviço, então usa farda.
+b) Se é militar e está de serviço, então usa farda.
+c) Se usa farda, então é militar e está de serviço.
+d) É militar, está de serviço e usa farda.
+e) Se está de serviço, então é militar e usa farda.
+= B | P → (Q → R) ⇔ (P ∧ Q) → R. As duas condições se somam.
+:::
+
+:::cp ce
+(P ∧ Q) ∨ R e P ∧ (Q ∨ R) são equivalentes, pela propriedade associativa.
+= E | Errado. A associativa exige conectivos iguais. Com P falsa e R verdadeira, a primeira é verdadeira, e a segunda, falsa.
+:::
+
+:::cp me
+A proposição (P ∧ Q) ∨ (¬P ∧ ¬Q) é equivalente a
+a) P ↔ Q
+b) P ⊻ Q
+c) P → Q
+d) P ∨ Q
+e) P ∧ Q
+= A | As duas verdadeiras ou as duas falsas: é a bicondicional.
+:::
