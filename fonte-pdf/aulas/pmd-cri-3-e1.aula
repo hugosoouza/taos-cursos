@@ -10,6 +10,7 @@ materia_curta: Criminologia
 assunto: Estatística criminal, cifras e prognóstico
 etapa: 1
 total: 1
+rotulo: Etapa
 titulo: Estatística criminal, cifras, reincidência e exame criminológico
 tempo: 50
 objetivos: Classificar as cifras da criminalidade ; Diferenciar prognóstico clínico e estatístico ; Aplicar as regras atuais do exame criminológico
@@ -60,8 +61,8 @@ Para estimar a cifra negra, usam-se pesquisas de vitimização, que perguntam à
 Crimes praticados por pessoas de elevado poder econômico, que não chegam ao conhecimento das autoridades ou permanecem impunes, compõem a cifra
 a) cinza.
 b) amarela.
-c) rosa.
-d) verde.
+c) verde.
+d) rosa.
 e) dourada.
 = E | É a cifra ligada ao crime do colarinho-branco, expressão criada por Edwin Sutherland.
 :::
@@ -70,8 +71,8 @@ e) dourada.
 Uma vítima de abuso cometido por agente de segurança deixa de denunciá-lo por medo. O caso ilustra a cifra
 a) amarela.
 b) dourada.
-c) cinza.
-d) verde.
+c) verde.
+d) cinza.
 e) azul.
 = A | A cifra cinza é a das ocorrências registradas que terminam na delegacia.
 :::
@@ -107,11 +108,11 @@ Não confunda com o exame de personalidade, que é mais amplo e investiga a vida
 
 :::cp me
 Desde a Lei nº 14.843/2024, a progressão de regime exige
-a) autorização da vítima.
+a) apenas o cumprimento de parte da pena.
 b) boa conduta carcerária e resultado favorável do exame criminológico.
-c) exame criminológico somente nos crimes hediondos.
-d) parecer da Câmara Legislativa.
-e) apenas o cumprimento de parte da pena.
+c) autorização da vítima.
+d) exame criminológico somente nos crimes hediondos.
+e) parecer da Câmara Legislativa.
 = B | LEP, art. 112, § 1º. O tempo mínimo de pena também deve ser cumprido.
 :::
 
@@ -128,11 +129,11 @@ e) apenas o cumprimento de parte da pena.
 
 :::cp me
 A cifra negra da criminalidade corresponde
-a) aos crimes cometidos por organizações internacionais.
+a) aos crimes julgados e arquivados.
 b) ao total de crimes registrados em um ano.
-c) às ocorrências resolvidas na delegacia.
+c) aos crimes cometidos por organizações internacionais.
 d) aos crimes que não chegam ao conhecimento oficial do Estado.
-e) aos crimes julgados e arquivados.
+e) às ocorrências resolvidas na delegacia.
 = D | É a diferença entre a criminalidade real e a revelada.
 :::
 
@@ -148,60 +149,60 @@ e) 680 crimes.
 
 :::cp me
 O precursor da estatística criminal, que formulou as leis térmicas da criminalidade, foi
-a) Robert Merton.
-b) Hans von Hentig.
+a) Cesare Beccaria.
+b) Robert Merton.
 c) Adolphe Quetelet.
-d) Cesare Beccaria.
+d) Hans von Hentig.
 e) Albert Cohen.
 = C | Quetelet relacionou as estações do ano às espécies de crime.
 :::
 
 :::cp me
 A pesquisa de vitimização é útil porque
-a) permite estimar os crimes não registrados.
+a) substitui o inquérito policial.
 b) identifica o autor de cada crime.
-c) substitui o inquérito policial.
-d) fixa a pena mínima dos delitos.
-e) só considera ocorrências registradas.
-= A | Ela pergunta diretamente à população, sem depender do registro policial.
+c) fixa a pena mínima dos delitos.
+d) só considera ocorrências registradas.
+e) permite estimar os crimes não registrados.
+= E | Ela pergunta diretamente à população, sem depender do registro policial.
 :::
 
 :::cp me
 O prognóstico criminal estatístico baseia-se em
-a) opinião da vítima.
-b) confissão do acusado.
-c) entrevista individual feita por psicólogo.
-d) tabelas de predição construídas com fatores ligados à reincidência.
-e) traços físicos do condenado.
-= D | A avaliação individual por equipe técnica corresponde ao prognóstico clínico.
+a) entrevista individual feita por psicólogo.
+b) traços físicos do condenado.
+c) tabelas de predição construídas com fatores ligados à reincidência.
+d) confissão do acusado.
+e) opinião da vítima.
+= C | A avaliação individual por equipe técnica corresponde ao prognóstico clínico.
 :::
 
 :::cp me
 Crimes ambientais não comunicados às autoridades formam a cifra
 a) dourada.
-b) amarela.
-c) verde.
-d) rosa.
-e) cinza.
-= C | A cor remete ao objeto protegido.
+b) rosa.
+c) cinza.
+d) verde.
+e) amarela.
+= D | A cor remete ao objeto protegido.
 :::
 
 :::cp me
 Ocorrência de ameaça registrada na delegacia, encerrada ali mesmo porque a vítima não quis prosseguir, integra a cifra
 a) negra.
-b) amarela.
-c) verde.
-d) dourada.
-e) cinza.
-= E | O fato foi registrado, por isso não é cifra negra, mas não chegou ao processo.
+b) cinza.
+c) dourada.
+d) verde.
+e) amarela.
+= B | O fato foi registrado, por isso não é cifra negra, mas não chegou ao processo.
 :::
 
 :::cp me
 Não gera reincidência, segundo o Código Penal,
-a) a condenação definitiva anterior por crime doloso.
-b) a condenação anterior por crime militar próprio.
-c) a condenação definitiva anterior por crime patrimonial.
-d) a condenação definitiva por crime cometido no estrangeiro.
+a) a condenação anterior por crime militar próprio.
+b) a condenação definitiva anterior por crime doloso.
+c) a condenação definitiva por crime cometido no estrangeiro.
+d) a condenação definitiva anterior por crime patrimonial.
 e) a condenação anterior cuja pena foi cumprida há dois anos.
-= B | Art. 64, II, do CP. O prazo que afasta a reincidência é superior a cinco anos.
+= A | Art. 64, II, do CP. O prazo que afasta a reincidência é superior a cinco anos.
 :::

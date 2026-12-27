@@ -10,6 +10,7 @@ materia_curta: Matemática
 assunto: Raciocínio lógico
 etapa: 6
 total: 6
+rotulo: Etapa
 titulo: Verdades e mentiras, associação e casa dos pombos
 tempo: 50
 objetivos: Testar hipóteses em problemas de mentirosos ; Montar tabelas de associação ; Aplicar o princípio do pior caso
@@ -47,8 +48,8 @@ Três amigos falam, e apenas um diz a verdade. Só um deles quebrou o vidro. Ana
 a) Ana.
 b) Bia.
 c) Cris.
-d) nenhum dos três.
-e) Ana ou Cris, sem ser possível decidir.
+d) Ana ou Cris, sem ser possível decidir.
+e) nenhum dos três.
 = B | Se foi Bia: Ana mente, Bia mente e Cris diz a verdade. É uma só verdade. Se fosse Ana, ela e Bia diriam a verdade. Se fosse Cris, Bia e Cris diriam a verdade.
 :::
 
@@ -71,10 +72,10 @@ Rui ocupa sargento. Lia não é tenente, então é cabo. Sobra tenente para Eva.
 :::cp me
 Paulo, Quirino e Raul têm um carro azul, um branco e um preto. Paulo não tem o branco. O carro de Raul não é o branco nem o azul. Então,
 a) Quirino tem o preto.
-b) Raul tem o azul.
+b) Paulo tem o preto.
 c) Quirino tem o branco.
-d) Paulo tem o branco.
-e) Paulo tem o preto.
+d) Raul tem o azul.
+e) Paulo tem o branco.
 = C | Raul tem o preto. Paulo, que não tem o branco, tem o azul. Sobra o branco para Quirino.
 :::
 
@@ -152,10 +153,10 @@ e) no mesmo lugar que Ivo.
 
 :::cp me
 Em uma ilha, há pessoas que só dizem a verdade e pessoas que só mentem. A frase "Eu sou mentiroso"
-a) só pode ser dita por quem diz a verdade.
-b) prova que quem fala é mentiroso.
+a) só pode ser dita por mentirosos.
+b) só pode ser dita por quem diz a verdade.
 c) pode ser dita por ambos.
-d) só pode ser dita por mentirosos.
+d) prova que quem fala é mentiroso.
 e) não pode ser dita por nenhum deles.
 = E | O verdadeiro mentiria, e o mentiroso diria a verdade. Nenhum dos dois pode.
 :::
@@ -164,20 +165,20 @@ e) não pode ser dita por nenhum deles.
 Dois suspeitos falam. Um: "O outro mente." Dois: "O primeiro mente." Conclui-se que
 a) exatamente um deles diz a verdade.
 b) os dois mentem.
-c) o primeiro mente com certeza.
-d) os dois dizem a verdade.
+c) os dois dizem a verdade.
+d) o primeiro mente com certeza.
 e) o segundo mente com certeza.
 = A | As falas se opõem. Se um diz a verdade, o outro mente, mas não se sabe qual.
 :::
 
 :::cp me
 Rosa, Sílvia e Tânia são médica, juíza e professora, não nessa ordem. Rosa não é médica nem juíza. Sílvia não é médica. Então,
-a) Sílvia é professora.
-b) Sílvia é médica.
-c) Tânia é professora.
-d) Tânia é médica.
-e) Rosa é juíza.
-= D | Rosa é professora. Sílvia, que não é médica, é juíza. Tânia fica com médica.
+a) Sílvia é médica.
+b) Rosa é juíza.
+c) Tânia é médica.
+d) Tânia é professora.
+e) Sílvia é professora.
+= C | Rosa é professora. Sílvia, que não é médica, é juíza. Tânia fica com médica.
 :::
 
 :::cp me

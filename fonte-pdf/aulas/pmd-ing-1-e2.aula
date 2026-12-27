@@ -10,6 +10,7 @@ materia_curta: Inglês
 assunto: Língua Inglesa
 etapa: 2
 total: 7
+rotulo: Etapa
 titulo: Artigos, substantivos, caso genitivo e quantificadores
 tempo: 50
 objetivos: Escolher entre a, an e the ; Formar o plural dos substantivos ; Usar 's e os quantificadores
@@ -36,10 +37,10 @@ Em geral, não se usa the antes de nomes de pessoas, cidades e da maioria dos pa
 
 :::cp me
 Choose the correct option: "He is ___ honest man and works at ___ university."
-a) an / an
-b) a / an
+a) a / an
+b) a / a
 c) an / a
-d) a / a
+d) an / an
 e) the / an
 = C | O h de honest é mudo, então an. University começa com som de consoante, então a.
 :::
@@ -63,11 +64,11 @@ People e police pedem verbo no plural: The police are here. News parece plural, 
 
 :::cp me
 Assinale a frase correta.
-a) He gave me an information.
+a) The police is investigating the cases informations.
 b) The police are investigating the case.
-c) The police is investigating the cases informations.
-d) Two womans saw the thief.
-e) The news are bad.
+c) The news are bad.
+d) He gave me an information.
+e) Two womans saw the thief.
 = B | Police leva verbo no plural. O correto nas demais é the news is, a piece of information, two women.
 :::
 
@@ -85,8 +86,8 @@ It's é contração: It's late. Its é possessivo: The dog lost its collar.
 :::cp me
 "The soldiers' uniforms are new" means that the uniforms belong to
 a) more than one soldier.
-b) no soldier.
-c) one soldier.
+b) one soldier.
+c) no soldier.
 d) the store.
 e) the captain.
 = A | O apóstrofo depois do s indica dono no plural.
@@ -117,9 +118,9 @@ e) the captain.
 
 :::cp me
 The plural forms of thief, child and city are
-a) thiefes, children, cityes.
-b) thiefs, childs, citys.
-c) thieves, childrens, cities.
+a) thiefs, childs, citys.
+b) thieves, childrens, cities.
+c) thiefes, children, cityes.
 d) thieves, childes, cities.
 e) thieves, children, cities.
 = E | F vira ves; child é irregular; consoante mais y vira ies.
@@ -127,9 +128,9 @@ e) thieves, children, cities.
 
 :::cp me
 Complete: "How ___ money and how ___ documents did he lose?"
-a) much / much
-b) many / many
-c) many / much
+a) many / much
+b) much / much
+c) many / many
 d) much / many
 e) few / little
 = D | Money é incontável; documents, contável.
@@ -137,8 +138,8 @@ e) few / little
 
 :::cp me
 "There were few witnesses" means that there were
-a) enough witnesses.
-b) a lot of witnesses.
+a) a lot of witnesses.
+b) enough witnesses.
 c) too many witnesses.
 d) the same witnesses.
 e) almost no witnesses.
@@ -147,50 +148,50 @@ e) almost no witnesses.
 
 :::cp me
 Complete: "The dog hurt ___ leg. ___ sad."
-a) it / Is
-b) it's / Its
-c) its / It's
-d) its / Its
-e) it's / It's
-= C | Its é possessivo; it's é it is.
+a) it's / Its
+b) its / Its
+c) it's / It's
+d) its / It's
+e) it / Is
+= D | Its é possessivo; it's é it is.
 :::
 
 :::cp me
 Complete: "I need ___ advice about ___ exam I will take tomorrow."
-a) some / the
-b) many / a
-c) some / an, porque exam é específico
-d) a / the
-e) an / an
-= A | Advice é incontável. O exame é específico, o de amanhã.
+a) an / an
+b) some / the
+c) a / the
+d) many / a
+e) some / an, porque exam é específico
+= B | Advice é incontável. O exame é específico, o de amanhã.
 :::
 
 :::cp me
 A tradução de "my sister's boss" é
-a) a irmã do meu chefe.
-b) minha irmã tem chefes.
+a) o chefe da minha irmã.
+b) a irmã do meu chefe.
 c) os chefes das minhas irmãs.
-d) o chefe da minha irmã.
-e) minha irmã é chefe.
-= D | O possuidor vem antes do 's.
+d) minha irmã é chefe.
+e) minha irmã tem chefes.
+= A | O possuidor vem antes do 's.
 :::
 
 :::cp me
 Assinale a frase em que o artigo está correto.
-a) It was an useful tool.
-b) She waited for an hour.
-c) He is a engineer.
+a) She waited for a hour.
+b) He is a engineer.
+c) She waited for an hour.
 d) She lives in the Brazil.
-e) She waited for a hour.
-= B | Hour tem h mudo. O correto nas demais é an engineer, in Brazil, a useful tool.
+e) It was an useful tool.
+= C | Hour tem h mudo. O correto nas demais é an engineer, in Brazil, a useful tool.
 :::
 
 :::cp me
 Complete: "We have ___ time, so we can still help."
-a) a little
-b) few
-c) little
-d) many
-e) a few
-= A | Time é incontável, e a frase tem sentido positivo.
+a) a few
+b) a little
+c) many
+d) few
+e) little
+= B | Time é incontável, e a frase tem sentido positivo.
 :::

@@ -10,6 +10,7 @@ materia_curta: Matemática
 assunto: Raciocínio lógico
 etapa: 4
 total: 6
+rotulo: Etapa
 titulo: Diagramas lógicos e argumentação
 tempo: 60
 objetivos: Representar todo, algum e nenhum em diagramas ; Testar a validade de argumentos ; Contar elementos com dois e três conjuntos
@@ -42,9 +43,9 @@ Todo soldado é militar. Todo militar tem hierarquia. Logo, todo soldado tem hie
 
 :::cp me
 Se todo perito é policial e algum policial é músico, então
-a) nenhum policial é perito.
+a) algum perito é músico, necessariamente.
 b) todo músico é perito.
-c) algum perito é músico, necessariamente.
+c) nenhum policial é perito.
 d) é possível que nenhum perito seja músico.
 e) todo policial é perito.
 = D | O músico pode estar na parte de policiais que não são peritos. A conclusão de que algum perito é músico não é obrigatória.
@@ -53,10 +54,10 @@ e) todo policial é perito.
 :::cp me
 Todo A é B. Nenhum B é C. Conclui-se que
 a) nenhum A é C.
-b) algum C é B.
+b) algum A é C.
 c) todo C é A.
-d) algum A é C.
-e) todo B é A.
+d) todo B é A.
+e) algum C é B.
 = A | A está dentro de B, e B está separado de C.
 :::
 
@@ -81,10 +82,10 @@ Premissas: Se Ana mente, Beto foge. Se Beto foge, Caio é preso. Caio não é pr
 
 :::cp me
 Se o réu é culpado, então deixou vestígios. O réu não deixou vestígios. Logo,
-a) o réu fugiu.
+a) o réu é culpado.
 b) nada se pode concluir.
 c) o réu deixou vestígios.
-d) o réu é culpado.
+d) o réu fugiu.
 e) o réu não é culpado.
 = E | Negar a segunda parte obriga a negar a primeira.
 :::
@@ -132,42 +133,42 @@ e) nenhum farejador é treinado.
 
 :::cp me
 "Se João joga, Pedro assiste. Se Pedro assiste, Lia torce. João joga." Logo,
-a) nada se conclui sobre Lia.
+a) Lia não torce.
 b) Lia torce.
-c) João não joga.
-d) Lia não torce.
-e) Pedro não assiste.
+c) Pedro não assiste.
+d) João não joga.
+e) nada se conclui sobre Lia.
 = B | João joga, então Pedro assiste, então Lia torce.
 :::
 
 :::cp me
 "Ou o carro é azul, ou é preto. O carro não é azul." Conclui-se que o carro
-a) é preto.
-b) não é preto.
-c) não tem cor definida.
-d) é azul e preto.
-e) pode ser branco.
-= A | Uma das partes tem de ser verdadeira, e a primeira foi negada.
+a) não é preto.
+b) pode ser branco.
+c) é azul e preto.
+d) é preto.
+e) não tem cor definida.
+= D | Uma das partes tem de ser verdadeira, e a primeira foi negada.
 :::
 
 :::cp me
 Algum advogado é professor. Todo professor é leitor. Logo,
 a) todo advogado é leitor.
-b) nenhum advogado é leitor.
+b) algum advogado é leitor.
 c) todo leitor é professor.
-d) algum professor não é leitor.
-e) algum advogado é leitor.
-= E | O advogado que é professor também é leitor.
+d) nenhum advogado é leitor.
+e) algum professor não é leitor.
+= B | O advogado que é professor também é leitor.
 :::
 
 :::cp me
 É inválido o argumento
-a) Chove ou faz sol. Não chove. Logo, faz sol.
+a) Se chove, a rua alaga. Choveu. Logo, a rua alagou.
 b) Se chove, a rua alaga. A rua não alagou. Logo, não choveu.
-c) Se chove, a rua alaga. Choveu. Logo, a rua alagou.
-d) Se chove, a rua alaga. A rua alagou. Logo, choveu.
+c) Se chove, a rua alaga. A rua alagou. Logo, choveu.
+d) Chove ou faz sol. Não chove. Logo, faz sol.
 e) Todo gato é animal. Mia é gato. Logo, Mia é animal.
-= D | Afirmar a segunda parte não autoriza concluir a primeira.
+= C | Afirmar a segunda parte não autoriza concluir a primeira.
 :::
 
 :::cp me
@@ -182,10 +183,10 @@ e) 35 pessoas.
 
 :::cp me
 "Se Davi é sargento, então Eva é cabo. Se Eva é cabo, então Fábio é soldado. Fábio não é soldado." Conclui-se que
-a) Davi é sargento e Eva não é cabo.
-b) Davi é sargento e Eva é cabo.
-c) Davi não é sargento e Eva não é cabo.
+a) Davi é sargento e Eva é cabo.
+b) Davi é sargento e Eva não é cabo.
+c) Davi não é sargento e Eva é cabo.
 d) nada se conclui sobre Davi.
-e) Davi não é sargento e Eva é cabo.
-= C | Parte-se da certeza e volta-se pela cadeia, negando.
+e) Davi não é sargento e Eva não é cabo.
+= E | Parte-se da certeza e volta-se pela cadeia, negando.
 :::

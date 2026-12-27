@@ -10,6 +10,7 @@ materia_curta: Processo Penal Militar
 assunto: Medidas preventivas e assecuratórias
 etapa: 2
 total: 3
+rotulo: Etapa
 titulo: Prisões, menagem, liberdade provisória e custódia
 tempo: 85
 objetivos: Aplicar as regras gerais de prisão ; Diferenciar flagrante, preventiva e menagem ; Conhecer a liberdade provisória ; Relacionar o CPPM à audiência de custódia
@@ -48,11 +49,11 @@ De dia, com mandado, se o morador recusar a entrega, o executor convoca **duas t
 
 :::cp me
 A prisão de militar deverá ser feita por
-a) militar de menor graduação.
+a) qualquer policial civil, com preferência.
 b) outro militar de posto ou graduação superior ou, se igual, mais antigo.
-c) membro do Ministério Público.
+c) militar de menor graduação.
 d) oficial de justiça, exclusivamente.
-e) qualquer policial civil, com preferência.
+e) membro do Ministério Público.
 = B | Art. 223.
 :::
 
@@ -99,10 +100,10 @@ O despacho é sempre **fundamentado**. A preventiva **não** será decretada se 
 
 :::cp me
 É fundamento da prisão preventiva previsto no CPPM e ausente do Código de Processo Penal comum
-a) a garantia da ordem econômica.
-b) a garantia da ordem pública.
-c) a conveniência da instrução criminal.
-d) a segurança da aplicação da lei penal.
+a) a garantia da ordem pública.
+b) a conveniência da instrução criminal.
+c) a segurança da aplicação da lei penal.
+d) a garantia da ordem econômica.
 e) a manutenção das normas ou princípios de hierarquia e disciplina militares.
 = E | Art. 255, e.
 :::
@@ -135,10 +136,10 @@ e) a manutenção das normas ou princípios de hierarquia e disciplina militares
 :::cp me
 A menagem
 a) não será concedida ao reincidente.
-b) é concedida pelo encarregado do inquérito.
+b) só pode ser concedida a oficiais.
 c) é cabível em qualquer crime.
-d) persiste após a sentença condenatória.
-e) só pode ser concedida a oficiais.
+d) é concedida pelo encarregado do inquérito.
+e) persiste após a sentença condenatória.
 = A | Art. 269.
 :::
 
@@ -156,11 +157,11 @@ e) só pode ser concedida a oficiais.
 
 :::cp me
 Encontrado um desertor, conforme o CPPM,
-a) ele deverá ser notificado antes, por edital.
+a) somente oficial poderá prendê-lo.
 b) a prisão depende de mandado judicial, sempre.
 c) qualquer pessoa poderá e os militares deverão prendê-lo.
 d) somente a polícia civil poderá prendê-lo.
-e) somente oficial poderá prendê-lo.
+e) ele deverá ser notificado antes, por edital.
 = C | Art. 243.
 :::
 
@@ -177,79 +178,79 @@ e) 48 horas.
 :::cp me
 Não havendo testemunhas da infração, o auto de prisão em flagrante
 a) não poderá ser lavrado.
-b) será substituído por sindicância.
-c) depende de confissão.
+b) depende de confissão.
+c) será lavrado somente pelo juiz.
 d) poderá ser lavrado, com a assinatura de pelo menos duas pessoas que tenham testemunhado a apresentação do preso.
-e) será lavrado somente pelo juiz.
+e) será substituído por sindicância.
 = D | Art. 245, § 2º.
 :::
 
 :::cp me
 A menagem poderá ser concedida pelo juiz nos crimes cujo máximo da pena privativa de liberdade não exceda a
-a) seis anos.
-b) quatro anos.
-c) oito anos.
-d) um ano.
-e) dois anos.
-= B | Art. 263.
+a) quatro anos.
+b) um ano.
+c) dois anos.
+d) seis anos.
+e) oito anos.
+= A | Art. 263.
 :::
 
 :::cp me
 O insubmisso
-a) ficará em prisão comum.
-b) não tem direito a menagem.
-c) terá o quartel por menagem, independentemente de decisão judicial.
-d) terá a cidade por menagem, por decisão do STM.
-e) será posto em liberdade mediante fiança.
-= C | Art. 266.
+a) não tem direito a menagem.
+b) terá a cidade por menagem, por decisão do STM.
+c) ficará em prisão comum.
+d) será posto em liberdade mediante fiança.
+e) terá o quartel por menagem, independentemente de decisão judicial.
+= E | Art. 266.
 :::
 
 :::cp me
 A recaptura de indiciado ou acusado evadido
-a) independe de prévia ordem da autoridade e pode ser feita por qualquer pessoa.
-b) só pode ocorrer durante o dia.
-c) só pode ser feita por oficial.
-d) depende de novo mandado.
-e) depende de autorização do Ministério Público.
-= A | Art. 230, parágrafo único.
+a) depende de novo mandado.
+b) só pode ser feita por oficial.
+c) independe de prévia ordem da autoridade e pode ser feita por qualquer pessoa.
+d) depende de autorização do Ministério Público.
+e) só pode ocorrer durante o dia.
+= C | Art. 230, parágrafo único.
 :::
 
 :::cp me
 O emprego de força na prisão só é permitido quando
-a) houver ordem verbal do superior.
-b) o preso for reincidente.
-c) o preso for civil.
-d) indispensável, no caso de desobediência, resistência ou tentativa de fuga.
-e) o crime for hediondo.
-= D | Art. 234.
+a) o preso for reincidente.
+b) indispensável, no caso de desobediência, resistência ou tentativa de fuga.
+c) o crime for hediondo.
+d) houver ordem verbal do superior.
+e) o preso for civil.
+= B | Art. 234.
 :::
 
 :::cp me
 São requisitos da prisão preventiva no CPPM
-a) indícios do fato e suspeita da vítima.
-b) certeza da autoria e confissão.
-c) flagrante e ausência de testemunhas.
-d) condenação em primeiro grau.
-e) prova do fato delituoso e indícios suficientes de autoria.
-= E | Art. 254.
+a) certeza da autoria e confissão.
+b) flagrante e ausência de testemunhas.
+c) condenação em primeiro grau.
+d) prova do fato delituoso e indícios suficientes de autoria.
+e) indícios do fato e suspeita da vítima.
+= D | Art. 254.
 :::
 
 :::cp me
 Se a autoridade militar verificar a manifesta inexistência de infração penal militar no fato que motivou a apresentação do preso,
-a) relaxará a prisão.
-b) decretará a preventiva.
-c) encaminhará o preso ao STM.
-d) manterá a prisão até a audiência.
-e) aplicará menagem.
-= A | Art. 247, § 2º. Se houver infração comum, o preso segue para a autoridade civil.
+a) decretará a preventiva.
+b) manterá a prisão até a audiência.
+c) relaxará a prisão.
+d) aplicará menagem.
+e) encaminhará o preso ao STM.
+= C | Art. 247, § 2º. Se houver infração comum, o preso segue para a autoridade civil.
 :::
 
 :::cp me
 O tempo de menagem concedida em residência ou cidade
-a) será descontado integralmente.
-b) será descontado em dobro.
-c) extingue a punibilidade.
-d) será convertido em multa.
-e) não será levado em conta no cumprimento da pena.
-= E | Art. 268.
+a) será descontado em dobro.
+b) não será levado em conta no cumprimento da pena.
+c) será descontado integralmente.
+d) extingue a punibilidade.
+e) será convertido em multa.
+= B | Art. 268.
 :::

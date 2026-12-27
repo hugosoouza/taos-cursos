@@ -10,6 +10,7 @@ materia_curta: Processo Penal Militar
 assunto: Processos especiais
 etapa: 1
 total: 2
+rotulo: Etapa
 titulo: Deserção e insubmissão
 tempo: 65
 objetivos: Contar o prazo de ausência ; Diferenciar oficial, praça estável e praça sem estabilidade ; Conhecer os prazos do desertor ; Aplicar o rito da insubmissão
@@ -47,10 +48,10 @@ A **prescrição** da deserção tem regra própria (art. 132 do CPM): embora de
 
 :::cp me
 Para a lavratura do termo de deserção, a contagem dos dias de ausência inicia-se
-a) na data da denúncia.
+a) no momento exato da falta.
 b) ao meio-dia do dia da falta.
 c) 24 horas após a publicação em boletim.
-d) no momento exato da falta.
+d) na data da denúncia.
 e) à zero hora do dia seguinte àquele em que for verificada a falta injustificada.
 = E | Art. 451, § 1º.
 :::
@@ -89,10 +90,10 @@ O desertor não julgado em **60 dias**, contados da **apresentação ou captura*
 :::cp me
 Consumada a deserção de praça sem estabilidade, ela será
 a) imediatamente excluída do serviço ativo.
-b) transferida de unidade.
-c) reformada.
-d) agregada, até decisão definitiva.
-e) promovida à reserva.
+b) agregada, até decisão definitiva.
+c) promovida à reserva.
+d) reformada.
+e) transferida de unidade.
 = A | Art. 456, § 4º.
 :::
 
@@ -111,9 +112,9 @@ e) promovida à reserva.
 O insubmisso que se apresentar ou for capturado
 a) será recolhido a presídio comum.
 b) terá direito ao quartel por menagem e será submetido a inspeção de saúde.
-c) será dispensado do processo, em qualquer caso.
-d) pagará fiança.
-e) será julgado de imediato, sem inspeção.
+c) será julgado de imediato, sem inspeção.
+d) será dispensado do processo, em qualquer caso.
+e) pagará fiança.
 = B | Art. 464.
 :::
 
@@ -131,9 +132,9 @@ e) será julgado de imediato, sem inspeção.
 
 :::cp me
 O termo de deserção tem o caráter de
-a) denúncia.
-b) sanção disciplinar.
-c) sentença condenatória.
+a) sentença condenatória.
+b) denúncia.
+c) sanção disciplinar.
 d) instrução provisória.
 e) recurso.
 = D | Art. 452.
@@ -152,31 +153,31 @@ e) 120 dias.
 :::cp me
 O oficial desertor será
 a) excluído de imediato.
-b) reincluído após inspeção de saúde.
+b) demitido pelo comandante.
 c) agregado, permanecendo nessa situação até decisão transitada em julgado.
-d) demitido pelo comandante.
+d) reincluído após inspeção de saúde.
 e) transferido para a reserva.
 = C | Art. 454, § 1º.
 :::
 
 :::cp me
 O desertor sem estabilidade que se apresentar ou for capturado deverá
-a) ser denunciado sem reinclusão.
-b) ser reformado.
-c) ser agregado sem exame.
-d) ser submetido a inspeção de saúde e, se apto, reincluído.
+a) ser submetido a inspeção de saúde e, se apto, reincluído.
+b) ser denunciado sem reinclusão.
+c) ser reformado.
+d) ser agregado sem exame.
 e) ser absolvido.
-= D | Art. 457, § 1º.
+= A | Art. 457, § 1º.
 :::
 
 :::cp me
 O termo de deserção será assinado pelo comandante e por
-a) duas testemunhas idôneas.
-b) cinco testemunhas.
-c) pelo próprio desertor.
+a) cinco testemunhas.
+b) um promotor de justiça.
+c) duas testemunhas idôneas.
 d) dois peritos.
-e) um promotor de justiça.
-= A | Arts. 451 e 454.
+e) pelo próprio desertor.
+= C | Arts. 451 e 454.
 :::
 
 :::cp me
@@ -191,19 +192,19 @@ e) 30 minutos para cada parte.
 
 :::cp me
 O oficial acusado de deserção será julgado pelo
-a) tribunal do júri.
-b) Conselho Especial de Justiça.
-c) comandante da unidade.
-d) Conselho de Disciplina.
-e) Conselho Permanente de Justiça.
-= B | Art. 455.
+a) Conselho Permanente de Justiça.
+b) Conselho de Disciplina.
+c) tribunal do júri.
+d) Conselho Especial de Justiça.
+e) comandante da unidade.
+= D | Art. 455.
 :::
 
 :::cp me
 Verificada a incapacidade definitiva para o serviço militar do desertor sem estabilidade,
 a) a pena será reduzida à metade.
-b) será julgado como civil.
-c) o processo será suspenso por dois anos.
+b) o processo será suspenso por dois anos.
+c) será julgado como civil.
 d) será agregado.
 e) ele ficará isento da reinclusão e do processo, com arquivamento dos autos.
 = E | Art. 457, § 2º.
@@ -211,20 +212,20 @@ e) ele ficará isento da reinclusão e do processo, com arquivamento dos autos.
 
 :::cp me
 A parte de ausência de uma praça será encaminhada
-a) após a denúncia.
-b) após oito dias.
-c) vinte e quatro horas depois de iniciada a contagem dos dias de ausência.
+a) após oito dias.
+b) vinte e quatro horas depois de iniciada a contagem dos dias de ausência.
+c) após sessenta dias.
 d) no momento da captura.
-e) após sessenta dias.
-= C | Art. 456.
+e) após a denúncia.
+= B | Art. 456.
 :::
 
 :::cp me
 O termo de insubmissão
-a) equivale à condenação.
-b) é o instrumento legal autorizador da captura do insubmisso, para efeito da incorporação.
-c) extingue a punibilidade.
+a) é o instrumento legal autorizador da captura do insubmisso, para efeito da incorporação.
+b) equivale à condenação.
+c) depende de confirmação do STF.
 d) é lavrado pelo insubmisso.
-e) depende de confirmação do STF.
-= B | Art. 463, § 1º.
+e) extingue a punibilidade.
+= A | Art. 463, § 1º.
 :::

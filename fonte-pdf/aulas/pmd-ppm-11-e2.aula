@@ -10,6 +10,7 @@ materia_curta: Processo Penal Militar
 assunto: Processos especiais
 etapa: 2
 total: 2
+rotulo: Etapa
 titulo: Habeas corpus, restauração de autos e ações originárias
 tempo: 55
 objetivos: Identificar hipóteses de habeas corpus ; Tratar a punição disciplinar militar ; Conhecer a restauração de autos ; Reconhecer as ações de competência originária
@@ -64,10 +65,10 @@ Um soldado recebe detenção por falta que considera pequena e quer discutir se 
 :::cp me
 Quanto às punições disciplinares militares, o habeas corpus
 a) é sempre cabível para rever o mérito.
-b) depende de autorização do comandante.
+b) nunca é cabível, nem por incompetência da autoridade.
 c) não é cabível para discutir o mérito, mas admite-se o exame da legalidade.
-d) nunca é cabível, nem por incompetência da autoridade.
-e) é cabível somente para oficiais.
+d) é cabível somente para oficiais.
+e) depende de autorização do comandante.
 = C | Art. 142, § 2º, da Constituição e jurisprudência do STF.
 :::
 
@@ -94,10 +95,10 @@ Até a decisão, a sentença condenatória em execução **continua a produzir e
 
 :::cp me
 Aparecendo os autos originais no curso da restauração,
-a) prevalecerão os restaurados.
+a) serão destruídos.
 b) neles continuará o processo, sendo apensados os da restauração.
 c) o processo será extinto.
-d) serão destruídos.
+d) prevalecerão os restaurados.
 e) o acusado será absolvido.
 = B | Art. 485, parágrafo único.
 :::
@@ -115,9 +116,9 @@ São processos que **começam no Tribunal**. No Superior Tribunal Militar, o exe
 
 :::cp me
 A correição parcial destina-se a corrigir
-a) relatório de inquérito.
-b) sentença condenatória definitiva.
-c) punição disciplinar.
+a) sentença condenatória definitiva.
+b) punição disciplinar.
+c) relatório de inquérito.
 d) decisão do Conselho de Disciplina.
 e) erro ou omissão inescusáveis, abuso ou ato tumultuário do juiz, quando não houver recurso previsto.
 = E | Art. 498, a.
@@ -137,42 +138,42 @@ e) erro ou omissão inescusáveis, abuso ou ato tumultuário do juiz, quando nã
 
 :::cp me
 O habeas corpus poderá ser impetrado
-a) somente pelo defensor público.
-b) somente por advogado.
-c) somente por militar.
+a) somente por advogado.
+b) somente pelo paciente.
+c) somente pelo defensor público.
 d) por qualquer pessoa, em seu favor ou de outrem, bem como pelo Ministério Público.
-e) somente pelo paciente.
+e) somente por militar.
 = D | Art. 470.
 :::
 
 :::cp me
 O pedido de habeas corpus será rejeitado se
 a) o paciente a ele se opuser.
-b) o crime for doloso.
-c) o impetrante não for advogado.
+b) o impetrante não for advogado.
+c) já houver denúncia.
 d) o paciente for militar.
-e) já houver denúncia.
+e) o crime for doloso.
 = A | Art. 470, § 1º.
 :::
 
 :::cp me
 Se a ordem de habeas corpus for concedida para frustrar ameaça de coação ilegal, dar-se-á ao paciente
-a) livramento condicional.
-b) indulto.
-c) fiança.
-d) salvo-conduto.
-e) menagem.
-= D | Art. 479.
+a) menagem.
+b) fiança.
+c) salvo-conduto.
+d) livramento condicional.
+e) indulto.
+= C | Art. 479.
 :::
 
 :::cp me
 Haverá ilegalidade ou abuso de poder, para fins de habeas corpus, quando
-a) o mandado for assinado pelo juiz competente.
+a) a prisão decorrer de sentença definitiva válida.
 b) a preventiva estiver fundamentada.
-c) a prisão decorrer de sentença definitiva válida.
-d) o flagrante for regular.
-e) alguém estiver preso por mais tempo do que determina a lei.
-= E | Art. 467, f.
+c) o flagrante for regular.
+d) alguém estiver preso por mais tempo do que determina a lei.
+e) o mandado for assinado pelo juiz competente.
+= D | Art. 467, f.
 :::
 
 :::cp me
@@ -189,30 +190,30 @@ e) 48 horas.
 A concessão de habeas corpus
 a) extingue sempre a ação penal.
 b) não obstará o processo nem lhe porá termo, desde que não conflite com os fundamentos da concessão.
-c) equivale à absolvição.
-d) anula a denúncia, em qualquer caso.
-e) impede nova prisão em qualquer situação.
+c) anula a denúncia, em qualquer caso.
+d) impede nova prisão em qualquer situação.
+e) equivale à absolvição.
 = B | Art. 476.
 :::
 
 :::cp me
 Os autos originais extraviados na segunda instância serão restaurados, em regra,
-a) em primeira instância.
-b) no STF.
-c) na unidade militar do acusado.
+a) no STF.
+b) na unidade militar do acusado.
+c) no Ministério Público.
 d) na polícia civil.
-e) no Ministério Público.
-= A | Art. 481, § 3º, salvo processo originário do Tribunal ou que nele tramite em recurso.
+e) em primeira instância.
+= E | Art. 481, § 3º, salvo processo originário do Tribunal ou que nele tramite em recurso.
 :::
 
 :::cp me
 Julgada a restauração, os autos respectivos
-a) terão valor de indício.
-b) servirão apenas para arquivo.
-c) valerão pelos originais.
-d) dependerão de ratificação do acusado.
-e) valerão por um ano.
-= C | Art. 485.
+a) valerão pelos originais.
+b) terão valor de indício.
+c) dependerão de ratificação do acusado.
+d) valerão por um ano.
+e) servirão apenas para arquivo.
+= A | Art. 485.
 :::
 
 :::cp me
@@ -227,9 +228,9 @@ e) 30 dias.
 
 :::cp me
 Poderá ser concedido habeas corpus, mesmo havendo sentença condenatória, quando
-a) o condenado for praça.
+a) o condenado for primário.
 b) a pena for superior a quatro anos.
-c) o condenado for primário.
+c) o condenado for praça.
 d) a ação ou a condenação já estiver prescrita.
 e) houver arrependimento.
 = D | Art. 468, b.

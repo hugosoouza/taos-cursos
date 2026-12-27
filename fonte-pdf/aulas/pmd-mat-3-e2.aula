@@ -10,6 +10,7 @@ materia_curta: Matemática
 assunto: Razão, proporção e porcentagem
 etapa: 2
 total: 2
+rotulo: Etapa
 titulo: Regra de três e porcentagem
 tempo: 60
 objetivos: Resolver regra de três simples e composta ; Calcular aumentos e descontos ; Tratar variações sucessivas
@@ -38,11 +39,11 @@ Aumento de 20% é multiplicar por 1,20. Desconto de 20% é multiplicar por 0,80.
 
 :::cp me
 Uma viatura a 80 km/h faz um trajeto em 3 horas. A 60 km/h, o tempo será de
-a) 3 horas e 20 minutos.
-b) 3 horas e 45 minutos.
-c) 4 horas e 30 minutos.
+a) 2 horas e 15 minutos.
+b) 3 horas e 20 minutos.
+c) 3 horas e 45 minutos.
 d) 4 horas.
-e) 2 horas e 15 minutos.
+e) 4 horas e 30 minutos.
 = D | Inversa: 80 × 3 = 60 × x, então x = 4.
 :::
 
@@ -132,11 +133,11 @@ e) 13.800.
 
 :::cp me
 Um produto teve aumento de 30% e depois desconto de 30%. Em relação ao preço inicial, o preço final é
-a) 9% maior.
+a) igual.
 b) 9% menor.
-c) igual.
-d) 3% menor.
-e) 6% menor.
+c) 3% menor.
+d) 6% menor.
+e) 9% maior.
 = B | 1,3 × 0,7 = 0,91.
 :::
 

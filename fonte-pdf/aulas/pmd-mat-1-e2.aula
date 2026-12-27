@@ -10,6 +10,7 @@ materia_curta: Matemática
 assunto: Raciocínio lógico
 etapa: 2
 total: 6
+rotulo: Etapa
 titulo: Tabela-verdade, tautologia e contradição
 tempo: 55
 objetivos: Decorar o resultado de cada conectivo ; Calcular o número de linhas ; Classificar proposições compostas
@@ -42,11 +43,11 @@ Em palavras:
 
 :::cp me
 Se P é verdadeira e Q é falsa, é verdadeira a proposição
-a) ¬P ∨ Q.
-b) P ∧ Q.
+a) P ∧ Q.
+b) P → Q.
 c) P ∨ Q.
 d) P ↔ Q.
-e) P → Q.
+e) ¬P ∨ Q.
 = C | Basta uma verdadeira para o ou. Em ¬P ∨ Q, as duas partes são falsas.
 :::
 
@@ -108,11 +109,11 @@ A última coluna é igual à da condicional P → Q. Isso prova que as duas são
 :::cp me
 É uma tautologia a proposição
 a) P → (P ∨ Q).
-b) P ↔ ¬P.
-c) P → (P ∧ Q).
+b) P → (P ∧ Q).
+c) P ∧ Q.
 d) P ∧ ¬P.
-e) P ∧ Q.
-= A | Se P é verdadeira, P ∨ Q também é, e a condicional nunca fica falsa. As duas últimas são contradições.
+e) P ↔ ¬P.
+= A | Se P é verdadeira, P ∨ Q também é, e a condicional nunca fica falsa. As letras D e E são contradições, e as letras B e C dependem dos valores.
 :::
 
 # Resumo em pontos-chave
@@ -128,10 +129,10 @@ e) P ∧ Q.
 
 :::cp me
 Sabendo que "Se Ana corre, então Beto dorme" é falsa, conclui-se que
-a) Ana corre e Beto dorme.
-b) nada se pode concluir.
+a) Ana não corre e Beto dorme.
+b) Ana corre e Beto dorme.
 c) Ana não corre e Beto não dorme.
-d) Ana não corre e Beto dorme.
+d) nada se pode concluir.
 e) Ana corre e Beto não dorme.
 = E | A condicional só é falsa com a primeira verdadeira e a segunda falsa.
 :::
@@ -148,42 +149,42 @@ e) 64 linhas.
 
 :::cp me
 Com P verdadeira, Q falsa e R verdadeira, o valor de (P ∧ Q) → R é
-a) verdadeiro só se Q também fosse verdadeira.
+a) falso, porque Q é falsa.
 b) verdadeiro, porque a condição P ∧ Q é falsa.
-c) falso, porque Q é falsa.
+c) falso, porque R é verdadeira.
 d) indeterminado.
-e) falso, porque R é verdadeira.
+e) verdadeiro só se Q também fosse verdadeira.
 = B | F → V é verdadeira.
 :::
 
 :::cp me
 P ∧ ¬P é um exemplo de
-a) contingência.
-b) sentença aberta.
+a) tautologia.
+b) contingência.
 c) equivalência.
 d) contradição.
-e) tautologia.
+e) sentença aberta.
 = D | Uma proposição e a sua negação nunca são verdadeiras ao mesmo tempo.
 :::
 
 :::cp me
 Sabe-se que "Lia é perita ou Caio é escrivão" é falsa. Então,
 a) Lia é perita e Caio não é escrivão.
-b) Lia não é perita e Caio não é escrivão.
+b) Lia não é perita ou Caio é escrivão, sem saber qual.
 c) Lia é perita e Caio é escrivão.
 d) só se sabe que Lia não é perita.
-e) Lia não é perita ou Caio é escrivão, sem saber qual.
-= B | O ou só é falso com as duas partes falsas.
+e) Lia não é perita e Caio não é escrivão.
+= E | O ou só é falso com as duas partes falsas.
 :::
 
 :::cp me
 São verdadeiras: "Se chove, então levo capa" e "Chove". Logo,
-a) levo capa só se não chover.
-b) não chove.
-c) talvez leve capa.
-d) levo capa.
-e) não levo capa.
-= D | V → Q só é verdadeira se Q for verdadeira.
+a) não levo capa.
+b) levo capa.
+c) não chove.
+d) talvez leve capa.
+e) levo capa só se não chover.
+= B | V → Q só é verdadeira se Q for verdadeira.
 :::
 
 :::cp me
@@ -198,10 +199,10 @@ e) 4.
 
 :::cp me
 A proposição ¬(P ∧ Q) ∨ P é
-a) falsa quando P é falsa.
-b) equivalente a P ∧ Q.
-c) contradição.
-d) contingência.
-e) tautologia.
-= E | Para ser falsa, precisaria de P falsa e P ∧ Q verdadeira, o que não ocorre.
+a) tautologia.
+b) contradição.
+c) contingência.
+d) equivalente a P ∧ Q.
+e) falsa quando P é falsa.
+= A | Para ser falsa, precisaria de P falsa e P ∧ Q verdadeira, o que não ocorre.
 :::

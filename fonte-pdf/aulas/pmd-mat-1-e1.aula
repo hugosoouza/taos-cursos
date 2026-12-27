@@ -10,6 +10,7 @@ materia_curta: Matemática
 assunto: Raciocínio lógico
 etapa: 1
 total: 6
+rotulo: Etapa
 titulo: Proposições e conectivos
 tempo: 45
 objetivos: Reconhecer o que é proposição ; Traduzir frases para símbolos ; Identificar os cinco conectivos
@@ -51,9 +52,9 @@ Sentença aberta tem um termo indefinido. Enquanto não se diz quem é x ou quem
 Assinale a alternativa que apresenta uma proposição.
 a) Feche a porta!
 b) O número 9 é par.
-c) Boa sorte!
+c) Quantos policiais há no posto?
 d) x é maior que 5.
-e) Quantos policiais há no posto?
+e) Boa sorte!
 = B | É falsa, mas pode ser julgada. As demais são ordem, pergunta, sentença aberta e exclamação.
 :::
 
@@ -79,11 +80,11 @@ A negação, representada por ¬P ou ~P, não liga duas proposições: ela troca
 
 :::cp me
 Sendo P: "Chove" e Q: "A pista alaga", a frase "A pista alaga, se chove" é representada por
-a) P ∧ Q.
-b) Q → P.
-c) P ∨ Q.
+a) Q → P.
+b) P ∧ Q.
+c) P ↔ Q.
 d) P → Q.
-e) P ↔ Q.
+e) P ∨ Q.
 = D | O que segue o se é a primeira parte da condicional, ainda que apareça no fim.
 :::
 
@@ -100,10 +101,10 @@ Leia a seta da esquerda para a direita: Suficiente → Necessária.
 :::cp me
 Na proposição "Se o alarme toca, então a equipe sai", é correto afirmar que
 a) o toque do alarme é condição suficiente para a saída da equipe.
-b) a saída da equipe é condição suficiente para o toque do alarme.
-c) não há relação de condição.
-d) o toque do alarme é condição necessária para a saída da equipe.
-e) as duas partes são condições necessárias e suficientes.
+b) o toque do alarme é condição necessária para a saída da equipe.
+c) a saída da equipe é condição suficiente para o toque do alarme.
+d) as duas partes são condições necessárias e suficientes.
+e) não há relação de condição.
 = A | O antecedente é suficiente; o consequente é necessário.
 :::
 
@@ -130,70 +131,70 @@ e) 5
 
 :::cp me
 "Marcos estudou, mas não foi aprovado", com P: Marcos estudou e Q: Marcos foi aprovado, é representada por
-a) P ↔ ¬Q.
+a) P ∨ ¬Q.
 b) P → ¬Q.
 c) P ∧ ¬Q.
-d) P ∨ ¬Q.
-e) ¬P ∧ Q.
+d) ¬P ∧ Q.
+e) P ↔ ¬Q.
 = C | Mas tem valor de conjunção.
 :::
 
 :::cp me
 O conectivo de "Ou viajo, ou estudo" é a
-a) conjunção.
-b) bicondicional.
+a) disjunção inclusiva.
+b) conjunção.
 c) condicional.
-d) disjunção inclusiva.
+d) bicondicional.
 e) disjunção exclusiva.
 = E | A repetição do ou indica que só uma das partes pode ocorrer.
 :::
 
 :::cp me
 Em "Ser maior de idade é condição necessária para dirigir legalmente", a condicional correspondente é
-a) É maior de idade ou dirige legalmente.
-b) É maior de idade e dirige legalmente.
+a) Se é maior de idade, então dirige legalmente.
+b) Se dirige legalmente, então é maior de idade.
 c) Se não dirige legalmente, então não é maior de idade.
-d) Se dirige legalmente, então é maior de idade.
-e) Se é maior de idade, então dirige legalmente.
-= D | A condição necessária fica depois da seta.
+d) É maior de idade e dirige legalmente.
+e) É maior de idade ou dirige legalmente.
+= B | A condição necessária fica depois da seta.
 :::
 
 :::cp me
 A frase "x + 2 = 9" se torna proposição verdadeira quando
-a) a igualdade é lida em voz alta.
-b) x é substituído por 11.
-c) x permanece sem valor.
-d) x é substituído por qualquer número.
-e) x é substituído por 7.
-= E | Com x igual a 7, tem-se 9 = 9. Com 11, seria proposição falsa.
+a) x é substituído por 11.
+b) x permanece sem valor.
+c) x é substituído por 7.
+d) a igualdade é lida em voz alta.
+e) x é substituído por qualquer número.
+= C | Com x igual a 7, tem-se 9 = 9. Com 11, seria proposição falsa.
 :::
 
 :::cp me
 A proposição "Se faz sol e não venta, então a trilha abre" tem a forma
-a) (P ∨ ¬Q) → R.
-b) (P ∧ ¬Q) → R.
+a) P ∧ (¬Q → R).
+b) (P ∨ ¬Q) → R.
 c) P → (Q ∧ R).
 d) (P ∧ Q) → ¬R.
-e) P ∧ (¬Q → R).
-= B | Toda a expressão antes do então é a condição.
+e) (P ∧ ¬Q) → R.
+= E | Toda a expressão antes do então é a condição.
 :::
 
 :::cp me
 Segundo o princípio do terceiro excluído,
-a) toda proposição composta é falsa.
-b) existe um valor intermediário entre V e F.
-c) uma proposição é verdadeira ou falsa, sem outra possibilidade.
-d) toda proposição é verdadeira.
-e) uma proposição pode ser verdadeira e falsa.
-= C | A segunda alternativa viola a não contradição.
+a) uma proposição é verdadeira ou falsa, sem outra possibilidade.
+b) uma proposição pode ser verdadeira e falsa.
+c) toda proposição é verdadeira.
+d) existe um valor intermediário entre V e F.
+e) toda proposição composta é falsa.
+= A | A letra B viola o princípio da não contradição, que é outro.
 :::
 
 :::cp me
 Em "Pedro é juiz se, e somente se, Lia é médica",
-a) cada parte é condição necessária e suficiente para a outra.
-b) as duas partes têm de ser falsas.
-c) só a primeira é suficiente.
-d) só a segunda é necessária.
+a) só a primeira é suficiente.
+b) só a segunda é necessária.
+c) as duas partes têm de ser falsas.
+d) cada parte é condição necessária e suficiente para a outra.
 e) há uma conjunção.
-= A | É a bicondicional.
+= D | É a bicondicional.
 :::

@@ -10,6 +10,7 @@ materia_curta: Matemática
 assunto: Contagem e probabilidade
 etapa: 2
 total: 2
+rotulo: Etapa
 titulo: Probabilidade
 tempo: 55
 objetivos: Calcular probabilidade simples ; Usar o evento complementar ; Diferenciar soma, produto e probabilidade condicional
@@ -107,11 +108,11 @@ Em um curso há 30 homens, 12 deles com nível superior, e 20 mulheres, 13 delas
 
 :::cp me
 Ao lançar dois dados comuns, a probabilidade de a soma ser 7 é
-a) 7/36.
-b) 1/9.
-c) 1/12.
+a) 1/9.
+b) 1/12.
+c) 5/36.
 d) 1/6.
-e) 5/36.
+e) 7/36.
 = D | São 6 pares, de (1,6) a (6,1), em 36 possibilidades.
 :::
 
@@ -137,21 +138,21 @@ e) 62,5%.
 
 :::cp me
 Uma moeda honesta é lançada 4 vezes. A probabilidade de sair pelo menos uma coroa é
-a) 4/16.
+a) 1/16.
 b) 15/16.
-c) 1/16.
-d) 1/2.
-e) 3/4.
+c) 1/2.
+d) 3/4.
+e) 4/16.
 = B | 1 − (1/2)⁴ = 1 − 1/16.
 :::
 
 :::cp me
 A probabilidade de um atirador acertar o alvo é de 3/4. Em dois tiros independentes, a de acertar exatamente um é
 a) 3/8.
-b) 3/4.
-c) 3/16.
-d) 1/16.
-e) 9/16.
+b) 3/16.
+c) 1/16.
+d) 9/16.
+e) 3/4.
 = A | Acerta e erra, ou erra e acerta: 3/4 × 1/4 × 2 = 6/16 = 3/8.
 :::
 
@@ -167,18 +168,18 @@ e) 9/20.
 
 :::cp me
 De 6 policiais, 4 homens e 2 mulheres, sorteiam-se dois para uma missão. A probabilidade de serem duas mulheres é
-a) 2/15.
-b) 1/3.
+a) 1/3.
+b) 1/6.
 c) 1/15.
-d) 1/9.
-e) 1/6.
+d) 2/15.
+e) 1/9.
 = C | 2/6 × 1/5 = 2/30 = 1/15.
 :::
 
 :::cp me
 Lançado um dado e sabendo-se que saiu número par, a probabilidade de ter saído 6 é
-a) 1/6.
-b) 1/2.
+a) 1/2.
+b) 1/6.
 c) 2/3.
 d) 5/6.
 e) 1/3.

@@ -10,6 +10,7 @@ materia_curta: Português
 assunto: Redação de correspondência oficial
 etapa: 2
 total: 2
+rotulo: Etapa
 titulo: Padrão ofício, e-mail, exposição de motivos e mensagem
 tempo: 50
 objetivos: Montar um ofício na ordem correta ; Aplicar as regras de formatação ; Distinguir ofício, mensagem e exposição de motivos
@@ -66,11 +67,11 @@ Cargo do Signatário
 
 :::cp me
 Quanto à data no padrão ofício, está correta a forma
-a) Brasília, 02/02/2026
-b) Brasília-DF, 02 de fevereiro de 2026.
+a) Brasília-DF, 02 de fevereiro de 2026.
+b) Brasília, 02/02/2026
 c) Brasília, 2 de fevereiro de 2026.
-d) Distrito Federal, 2º de fevereiro de 2026.
-e) Brasília, 2 de Fevereiro de 2026
+d) Brasília, 2 de Fevereiro de 2026
+e) Distrito Federal, 2º de fevereiro de 2026.
 = C | Sem sigla da unidade da Federação, sem zero à esquerda, com mês em minúscula e ponto-final. O ordinal é só para o dia 1º.
 :::
 
@@ -91,9 +92,9 @@ e) Brasília, 2 de Fevereiro de 2026
 :::cp me
 Dois órgãos enviam juntos o mesmo expediente a um único destinatário. Trata-se de
 a) ofício circular.
-b) mensagem.
+b) ofício conjunto circular.
 c) memorando.
-d) ofício conjunto circular.
+d) mensagem.
 e) ofício conjunto.
 = E | Vários remetentes, um destinatário. Circular exige mais de um destinatário.
 :::
@@ -110,11 +111,11 @@ Segundo o Manual, para ter valor documental e ser aceito como original, o e-mail
 
 :::cp me
 O instrumento de comunicação oficial entre os Chefes dos Poderes é
-a) a ata.
+a) a exposição de motivos.
 b) a mensagem.
-c) a exposição de motivos.
-d) o memorando.
-e) o ofício circular.
+c) o memorando.
+d) o ofício circular.
+e) a ata.
 = B | A exposição de motivos é dirigida pelo Ministro ao Presidente ou ao Vice-Presidente.
 :::
 
@@ -134,8 +135,8 @@ e) o ofício circular.
 :::cp me
 Segundo a 3ª edição do Manual, a comunicação interna entre unidades do mesmo órgão é feita por
 a) ofício.
-b) aviso.
-c) memorando.
+b) memorando.
+c) aviso.
 d) mensagem.
 e) telegrama.
 = A | A distinção entre aviso, memorando e ofício foi abolida.
@@ -143,70 +144,70 @@ e) telegrama.
 
 :::cp me
 A numeração dos parágrafos no padrão ofício
-a) inclui o vocativo e o fecho.
-b) começa pelo segundo parágrafo.
-c) é obrigatória em qualquer caso.
+a) é obrigatória em qualquer caso.
+b) é proibida.
+c) inclui o vocativo e o fecho.
 d) é feita apenas quando o texto tem três ou mais parágrafos.
-e) é proibida.
+e) começa pelo segundo parágrafo.
 = D | Vocativo e fecho não são numerados.
 :::
 
 :::cp me
 O campo Assunto deve
 a) trazer o nome do signatário.
-b) resumir o conteúdo do documento de forma breve.
-c) ser escrito só em maiúsculas e sublinhado.
-d) ser omitido em ofícios internos.
-e) reproduzir o primeiro parágrafo.
-= B | Recomenda-se frase curta, sem verbos, em negrito e com ponto-final.
+b) reproduzir o primeiro parágrafo.
+c) resumir o conteúdo do documento de forma breve.
+d) ser escrito só em maiúsculas e sublinhado.
+e) ser omitido em ofícios internos.
+= C | Recomenda-se frase curta, sem verbos, em negrito e com ponto-final.
 :::
 
 :::cp me
 Quanto à identificação do signatário, é correto afirmar que
-a) substitui o fecho.
-b) dispensa o cargo.
+a) não consta das comunicações assinadas pelo Presidente da República.
+b) deve vir em negrito e com linha para assinatura.
 c) fica alinhada à esquerda, antes do fecho.
-d) não consta das comunicações assinadas pelo Presidente da República.
-e) deve vir em negrito e com linha para assinatura.
-= D | Nos demais casos, traz nome e cargo, centralizados.
+d) dispensa o cargo.
+e) substitui o fecho.
+= A | Nos demais casos, traz nome e cargo, centralizados.
 :::
 
 :::cp me
 No e-mail oficial, é adequado
 a) encerrar com Att.
 b) usar emoticons para demonstrar cordialidade.
-c) repetir local e data no corpo da mensagem.
-d) escrever trechos em caixa alta para dar ênfase.
-e) preencher o campo assunto de forma clara e específica.
-= E | Facilita a localização e a organização das mensagens.
+c) escrever trechos em caixa alta para dar ênfase.
+d) preencher o campo assunto de forma clara e específica.
+e) repetir local e data no corpo da mensagem.
+= D | Facilita a localização e a organização das mensagens.
 :::
 
 :::cp me
 Um projeto de decreto proposto por dois ministérios ao Presidente da República deve ser encaminhado por
-a) exposição de motivos interministerial.
-b) mensagem conjunta.
+a) mensagem conjunta.
+b) exposição de motivos interministerial.
 c) ofício circular.
 d) memorando interministerial.
 e) parecer.
-= A | Envolve mais de um ministério e se dirige ao Presidente.
+= B | Envolve mais de um ministério e se dirige ao Presidente.
 :::
 
 :::cp me
 A numeração das páginas do ofício
-a) é facultativa em qualquer documento.
-b) começa na primeira página.
-c) começa a ser impressa na segunda página.
+a) começa na primeira página.
+b) é facultativa em qualquer documento.
+c) fica no cabeçalho, ao lado do brasão.
 d) usa algarismos romanos.
-e) fica no cabeçalho, ao lado do brasão.
-= C | É obrigatória a partir da segunda página.
+e) começa a ser impressa na segunda página.
+= E | É obrigatória a partir da segunda página.
 :::
 
 :::cp me
 O tamanho de fonte indicado pelo Manual para o corpo do texto é
-a) 11, em Times New Roman.
-b) 14, em Arial.
-c) 10, em Calibri.
-d) 12, em Calibri ou Carlito.
+a) 14, em Arial.
+b) 11, em Times New Roman.
+c) 12, em Calibri ou Carlito.
+d) 10, em Calibri.
 e) 12, em Comic Sans.
-= D | Onze é para citações recuadas, e dez, para notas de rodapé.
+= C | Onze é para citações recuadas, e dez, para notas de rodapé.
 :::

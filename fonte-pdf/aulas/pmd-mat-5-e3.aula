@@ -10,6 +10,7 @@ materia_curta: Matemática
 assunto: Geometria
 etapa: 3
 total: 4
+rotulo: Etapa
 titulo: Prismas e cilindros
 tempo: 45
 objetivos: Calcular volume de prismas e cilindros ; Diferenciar área lateral e total ; Relacionar volume e litros
@@ -85,9 +86,9 @@ Dobrar a altura dobra o volume. Dobrar o raio multiplica o volume por 4, porque 
 Se o raio de um cilindro é dobrado e a altura é reduzida à metade, o volume
 a) dobra.
 b) não se altera.
-c) triplica.
-d) quadruplica.
-e) cai pela metade.
+c) quadruplica.
+d) cai pela metade.
+e) triplica.
 = A | Fator 4 do raio vezes 1/2 da altura: 2.
 :::
 
