@@ -1,0 +1,229 @@
+---
+id: pmd-mat-2-a07
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 7
+total: 17
+rotulo: Aula
+titulo: Análise combinatória: arranjo e combinação
+tempo: 60
+objetivos: Decidir se a ordem importa ; Calcular arranjos ; Calcular combinações ; Usar combinações complementares
+cobre: 2684-2:7
+---
+# Introdução
+
+Três amigos ganham medalhas de ouro, prata e bronze. Outros três ganham, cada um, uma caneta de brinde. No primeiro caso, trocar dois deles de lugar rende discussão. No segundo, ninguém percebe. Essa é toda a diferença entre **arranjo** e **combinação**.
+
+Nos dois, escolhem-se **alguns** entre vários. A pergunta decisiva é uma: **a ordem importa?** O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Ordem importa:** arranjo. Cargos, pódio, senha, número.
+- **Ordem não importa:** combinação. Comissão, dupla, equipe, grupo, jogo de loteria.
+- **C(n, p) = A(n, p) ÷ p!.**
+- **C(n, p) = C(n, n − p):** escolher 8 de 10 é deixar 2 de fora.
+:::
+
+# O teste da troca
+
+Escolha um resultado qualquer e **troque dois elementos de lugar**.
+
+| Situação | Trocar muda? | Tipo |
+|---|---|---|
+| presidente e vice | sim | **arranjo** |
+| 1º, 2º e 3º colocados | sim | **arranjo** |
+| comissão de 3 pessoas | não | **combinação** |
+| sabores misturados em uma vitamina | não | **combinação** |
+| senha de 4 letras distintas | sim | **arranjo** |
+| cartas recebidas em uma mão de baralho | não | **combinação** |
+
+:::cp ce
+Escolher 3 policiais, entre 9, para uma ronda em que todos têm a mesma função é um problema de arranjo.
+= E | Errado. Trocar dois deles não cria outra equipe. A ordem não importa: é combinação.
+:::
+
+# Arranjo
+
+:::doc Fórmula
+**A(n, p) = n! ÷ (n − p)!**, que é o produto de *p* fatores a partir de *n*, em ordem decrescente.
+:::
+
+:::exemplo Diretoria
+De 10 pessoas, escolher presidente, vice e tesoureiro: A(10, 3) = 10 × 9 × 8 = **720**.
+:::
+
+Na prática, arranjo é o **princípio da contagem sem repetição**. Quem prefere não decorar a fórmula multiplica direto.
+
+:::cp me
+O número de maneiras de premiar o 1º, o 2º e o 3º colocados de uma corrida com 9 participantes, sem empates, é
+a) 27.
+b) 84.
+c) 504.
+d) 720.
+e) 729.
+= C | A ordem importa: 9 × 8 × 7 = 504. O valor 84 seria o de grupos de três.
+:::
+
+# Combinação
+
+:::doc Fórmula
+**C(n, p) = n! ÷ [p! × (n − p)!]**
+:::
+
+**Jeito rápido:** em cima, *p* fatores a partir de *n*; embaixo, *p*!.
+
+- C(10, 3) = (10 × 9 × 8) ÷ (3 × 2 × 1) = 720 ÷ 6 = **120**.
+- C(8, 2) = (8 × 7) ÷ 2 = **28**.
+- C(7, 4) = C(7, 3) = (7 × 6 × 5) ÷ 6 = **35**.
+
+
+:::exemplo Mesma turma, duas perguntas
+**5 soldados:** Ana, Beto, Caio, Diva e Eva.
+
+**Comandante e motorista:** 5 × 4 = **20**. **Dupla de patrulha:** 20 ÷ 2 = **10**.
+
+A dupla {Ana, Beto} aparece duas vezes na primeira lista: *Ana comanda* e *Beto comanda*.
+:::
+
+:::cp me
+De um pelotão de 12 soldados, 3 serão escolhidos para a mesma tarefa. O número de escolhas é
+a) 36.
+b) 220.
+c) 440.
+d) 1.320.
+e) 1.728.
+= B | A ordem não importa: (12 × 11 × 10) ÷ 6 = 220. O valor 1.320 é o do arranjo.
+:::
+
+## Valores que se repetem
+
+| | Resultado | Por quê |
+|---|---|---|
+| **C(n, 0)** | 1 | não levar ninguém |
+| **C(n, 1)** | n | levar um |
+| **C(n, n)** | 1 | levar todos |
+| **C(n, 2)** | n × (n − 1) ÷ 2 | pares |
+
+:::macete Combinação complementar
+**C(10, 8) = C(10, 2) = 45.** Se *p* passa da metade, troque pelo que **sobra**.
+:::
+
+:::cp ce
+C(20, 18) é igual a 190.
+= C | Certo. É igual a C(20, 2): 20 × 19 ÷ 2 = 190.
+:::
+
+# Primeiro escolhe, depois organiza
+
+Alguns problemas pedem as duas coisas.
+
+:::exemplo Equipe com chefe
+De 8 pessoas, forma-se uma equipe de 4 com um **chefe**.
+
+**Caminho 1:** escolha a equipe, C(8, 4) = 70, e o chefe dentro dela, 4. Total: **280**. **Caminho 2:** escolha o chefe, 8, e os outros três, C(7, 3) = 35. Total: **280**.
+:::
+
+
+:::cp me
+De 6 pessoas, serão escolhidas 3, que depois formarão fila. O número de filas possíveis é
+a) 18.
+b) 20.
+c) 120.
+d) 216.
+e) 720.
+= C | Escolher: C(6, 3) = 20. Organizar: 3! = 6. O produto é 120, igual a 6 × 5 × 4.
+:::
+
+# Achar o n
+
+:::exemplo Quantas pessoas
+Em uma reunião houve **66** apertos de mão, um para cada par. Quantas pessoas havia? n × (n − 1) ÷ 2 = 66, e n × (n − 1) = 132 = 12 × 11. Eram **12**.
+:::
+
+:::cp ce
+Se de um grupo se formam exatamente 21 duplas diferentes, o grupo tem 7 pessoas.
+= C | Certo. Se n × (n − 1) ÷ 2 = 21, então n × (n − 1) = 42 = 7 × 6.
+:::
+
+# Resumo em pontos-chave
+
+- Teste da troca: mudou, arranjo; não mudou, combinação.
+- Arranjo: p fatores decrescentes a partir de n.
+- Combinação: arranjo dividido por p!.
+- C(n, p) = C(n, n menos p).
+- Com funções, a ordem importa.
+- Escolher e depois organizar: combinação vezes permutação.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O valor de C(9, 7) é
+a) 81.
+b) 72.
+c) 63.
+d) 36.
+e) 2.
+= D | É igual a C(9, 2) = 9 × 8 ÷ 2 = 36.
+:::
+
+:::cp ce
+Uma aposta em que se marcam 6 números de 60, sem que a ordem importe, é um caso de combinação.
+= C | Certo. A aposta é o conjunto dos números marcados. A ordem da marcação não a altera.
+:::
+
+:::cp me
+Um banco de questões tem 10 itens, e o professor escolherá 4 para uma prova, sem se importar com a ordem. O número de provas possíveis é
+a) 40.
+b) 151.
+c) 420.
+d) 5.040.
+e) 210.
+= E | C(10, 4) = (10 × 9 × 8 × 7) ÷ 24 = 5.040 ÷ 24 = 210.
+:::
+
+:::cp ce
+O número de arranjos de 5 elementos, 2 a 2, é o dobro do número de combinações correspondentes.
+= C | Certo. Cada dupla gera 2! = 2 ordens: são 20 arranjos e 10 combinações.
+:::
+
+:::cp me
+Seis candidatos disputam duas vagas idênticas. O número de resultados possíveis é
+a) 15.
+b) 6.
+c) 12.
+d) 30.
+e) 36.
+= A | As vagas são iguais, e a ordem não importa: 6 × 5 ÷ 2 = 15.
+:::
+
+:::cp me
+Se A(n, 2) = 90, então C(n, 2) é igual a
+a) 10.
+b) 30.
+c) 45.
+d) 90.
+e) 180.
+= C | A combinação de dois é metade do arranjo: 90 ÷ 2 = 45. Aliás, n = 10.
+:::
+
+:::cp ce
+Escolher 5 pessoas para viajar, de um grupo de 7, pode ser feito de tantas maneiras quantas são as de escolher 2 para ficar.
+= C | Certo. C(7, 5) = C(7, 2) = 21. Cada grupo que viaja define um que fica.
+:::
+
+:::cp me
+Uma equipe terá 1 comandante e 2 auxiliares sem distinção entre si, escolhidos de 7 policiais. O número de equipes é
+a) 35.
+b) 42.
+c) 126.
+d) 210.
+e) 105.
+= E | Comandante, 7 opções. Auxiliares, C(6, 2) = 15. O produto é 105.
+:::

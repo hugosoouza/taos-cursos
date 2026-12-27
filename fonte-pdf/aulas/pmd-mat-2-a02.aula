@@ -1,0 +1,215 @@
+---
+id: pmd-mat-2-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 2
+total: 17
+rotulo: Aula
+titulo: Princípio de contagem: restrições e números
+tempo: 60
+objetivos: Começar pela posição com restrição ; Contar números pares e múltiplos de 5 ; Separar em casos quando o zero atrapalha ; Contar números maiores que um valor dado
+cobre: 2684-2:2
+---
+# Introdução
+
+Todo problema de contagem tem alguém exigente: a posição que não aceita zero, a que só recebe par, a que não quer o 7. **Atenda o exigente primeiro.** É como marcar jantar com um grupo grande: começa-se por quem só pode na quinta-feira.
+
+Esta aula trata das **restrições**, principalmente na formação de números. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Preencha antes a posição com **mais restrição**.
+- **Número** não começa com zero.
+- **Par:** o último algarismo é 0, 2, 4, 6 ou 8.
+- **Zero no fim e zero proibido no começo** sem repetição: divida em **dois casos**.
+:::
+
+# Números sem zero na frente
+
+:::exemplo Três algarismos distintos
+Quantos números de **3 algarismos distintos** existem?
+
+**Centena:** não pode ser 0, e são **9** opções. **Dezena:** qualquer um, menos o já usado: volta o 0, e são **9**. **Unidade:** **8**.
+
+9 × 9 × 8 = **648**.
+:::
+
+Se a repetição fosse permitida: 9 × 10 × 10 = **900**, que são os números de 100 a 999.
+
+| Pergunta | Conta | Total |
+|---|---|---|
+| números de 4 algarismos | 9 × 10 × 10 × 10 | **9.000** |
+| números de 4 algarismos **distintos** | 9 × 9 × 8 × 7 | **4.536** |
+| **senhas** de 4 algarismos distintos | 10 × 9 × 8 × 7 | **5.040** |
+
+:::cp me
+O número de números de dois algarismos distintos é
+a) 72.
+b) 80.
+c) 81.
+d) 90.
+e) 100.
+= C | A dezena tem 9 opções, sem o zero. A unidade tem 9, porque o zero volta e sai o algarismo usado: 9 × 9 = 81.
+:::
+
+# Comece pelo exigente
+
+:::exemplo Pares sem o zero no jogo
+Com os algarismos **1, 2, 3, 4, 5 e 6**, sem repetir, quantos números **pares** de 3 algarismos se formam?
+
+**Unidade** primeiro: 2, 4 ou 6, **3** opções. **Centena:** 5. **Dezena:** 4. Total: 3 × 5 × 4 = **60**.
+:::
+
+Quem começa pela centena trava na unidade, porque não sabe quantos pares sobraram.
+
+:::cp ce
+Com os algarismos 1, 2, 3, 4 e 5, sem repetir, formam-se 24 números ímpares de 3 algarismos.
+= E | Errado. A unidade tem 3 opções, 1, 3 e 5. Sobram 4 e 3 para as outras posições: 3 × 4 × 3 = 36.
+:::
+
+# Dois exigentes: o caso do zero
+
+Com o **zero** entre os algarismos e a exigência de número par ou múltiplo de 5, há duas posições exigentes que disputam o mesmo algarismo. **Separe em casos.**
+
+:::exemplo Pares com 0, 1, 2, 3, 4 e 5
+Números **pares** de 3 algarismos **distintos**:
+
+**Caso 1, termina em 0:** unidade, 1 opção. Centena, 5. Dezena, 4. São **20**.
+
+**Caso 2, termina em 2 ou 4:** unidade, 2 opções. Centena, sem o 0 e sem o usado, 4. Dezena, 4, porque o 0 volta. São 2 × 4 × 4 = **32**.
+
+Total: 20 + 32 = **52**.
+:::
+
+:::atencao Com repetição, não há disputa
+Se os algarismos puderem repetir, o zero no fim não tira nada do começo. Pares de 3 algarismos com 0 a 5: 5 × 6 × 3 = **90**, direto.
+:::
+
+:::cp me
+Com os algarismos 0, 1, 2, 3, 4 e 5, sem repetir, a quantidade de múltiplos de 5 com três algarismos é
+a) 20.
+b) 32.
+c) 36.
+d) 40.
+e) 60.
+= C | Terminados em 0: 5 × 4 = 20. Terminados em 5: a centena não pode ser 0 nem 5, com 4 opções, e a dezena tem 4: 16. Total: 36.
+:::
+
+# Maior que um valor
+
+:::exemplo Maiores que 400
+Com 1, 2, 3, 4, 5 e 6, sem repetir, quantos números de 3 algarismos são **maiores que 400**? A centena tem de ser 4, 5 ou 6: 3 opções. As outras, 5 e 4. Total: **60**.
+:::
+
+:::exemplo Maiores que 350
+Com os mesmos algarismos:
+
+**Centena 4, 5 ou 6:** 3 × 5 × 4 = **60**. **Centena 3:** a dezena tem de ser 5 ou 6, com 2 opções, e a unidade, 4: **8**. Total: **68**.
+:::
+
+
+:::cp ce
+Com os algarismos 1, 2, 3, 4 e 5, com repetição permitida, há 50 números de três algarismos maiores que 400.
+= C | Certo. A centena é 4 ou 5. As outras têm 5 opções cada: 2 × 5 × 5 = 50.
+:::
+
+# Contar pelo que sobra
+
+Às vezes é mais curto contar **tudo** e tirar o que **não serve**.
+
+:::exemplo Com algum algarismo repetido
+Quantos números de 3 algarismos têm **ao menos um algarismo repetido**? Todos: 900. Com algarismos distintos: 648. Resposta: 900 − 648 = **252**.
+:::
+
+:::cp me
+A quantidade de senhas de 3 algarismos em que aparece ao menos um algarismo 7 é
+a) 100.
+b) 243.
+c) 300.
+d) 729.
+e) 271.
+= E | Todas são 1.000. Sem nenhum 7, são 9 × 9 × 9 = 729. A diferença é 271.
+:::
+
+# Resumo em pontos-chave
+
+- Preencha primeiro a posição mais restrita.
+- Número não começa com zero.
+- Zero permitido na segunda posição: a contagem de opções se recompõe.
+- Par ou múltiplo de 5 com zero e sem repetição: dois casos.
+- Maior que um valor: separe pelo primeiro algarismo.
+- Ao menos um: total menos nenhum.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A quantidade de números pares de 4 algarismos, com repetição permitida, é
+a) 4.500.
+b) 2.268.
+c) 3.600.
+d) 4.536.
+e) 5.000.
+= A | Milhar, 9 opções. Centena e dezena, 10 cada. Unidade, 5. O produto é 4.500.
+:::
+
+:::cp ce
+Há 4.536 números de quatro algarismos distintos.
+= C | Certo. As opções são 9, 9, 8 e 7, e o produto é 4.536.
+:::
+
+:::cp me
+Com os algarismos 2, 3, 5, 6, 7 e 9, sem repetir, a quantidade de números de 3 algarismos menores que 600 é
+a) 36.
+b) 60.
+c) 72.
+d) 80.
+e) 120.
+= B | A centena é 2, 3 ou 5, com 3 opções. As demais têm 5 e 4: 3 × 5 × 4 = 60.
+:::
+
+:::cp ce
+Com os algarismos 0, 1, 2 e 3, sem repetir, formam-se 24 números de quatro algarismos.
+= E | Errado. O milhar não aceita o zero: 3 × 3 × 2 × 1 = 18.
+:::
+
+:::cp me
+Uma fila de 5 cadeiras será ocupada por 5 pessoas, e o comandante deve sentar em uma das pontas. O número de maneiras é
+a) 120.
+b) 72.
+c) 60.
+d) 48.
+e) 24.
+= D | O comandante tem 2 lugares. Os outros quatro se organizam de 4 × 3 × 2 × 1 = 24 maneiras. 2 × 24 = 48.
+:::
+
+:::cp me
+A quantidade de números de 3 algarismos distintos que são ímpares é
+a) 225.
+b) 320.
+c) 360.
+d) 405.
+e) 450.
+= B | Unidade, 5 opções. Centena, sem o zero e sem o usado, 8. Dezena, 8. O produto é 320.
+:::
+
+:::cp ce
+Para contar números pares de três algarismos distintos, de 0 a 9, é preciso separar os que terminam em zero dos demais.
+= C | Certo. O zero no fim libera a centena, e os outros pares no fim deixam o zero como candidato proibido no começo. As contagens são diferentes.
+:::
+
+:::cp me
+Uma senha tem 4 algarismos distintos e começa com algarismo ímpar. O número de senhas é
+a) 625.
+b) 2.016.
+c) 2.520.
+d) 3.125.
+e) 5.040.
+= C | O primeiro tem 5 opções. Os demais, 9, 8 e 7: 5 × 504 = 2.520.
+:::

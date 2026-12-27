@@ -90,7 +90,7 @@ Julgue os itens.
 
 :::cp ce
 "Se o candidato é aprovado, então é nomeado" é equivalente a "O candidato não é aprovado ou é nomeado".
-= C | Certo. P → Q ⇔ ¬P ∨ Q.
+= C | Certo. É a troca do "se" pelo "ou": P → Q ⇔ ¬P ∨ Q.
 :::
 
 :::cp ce
@@ -142,7 +142,7 @@ b) Gil não é cabo e Ivo não é soldado.
 c) Gil não é cabo e Ivo é soldado.
 d) Gil é cabo e Ivo não é soldado.
 e) se Gil não é cabo, então Ivo não é soldado.
-= C | ¬(P ∨ ¬Q) = ¬P ∧ Q.
+= C | Nega-se cada parte e troca-se "ou" por "e": ¬(P ∨ ¬Q) = ¬P ∧ Q.
 :::
 
 # Resumo em pontos-chave
@@ -186,7 +186,7 @@ e) Nenhum recurso foi aceito ou algum prazo venceu.
 
 :::cp ce
 As proposições "O cão late ou o ladrão entra" e "Se o cão não late, então o ladrão entra" são equivalentes.
-= C | Certo. P ∨ Q ⇔ ¬P → Q.
+= C | Certo. É a mesma troca, no sentido contrário: P ∨ Q ⇔ ¬P → Q.
 :::
 
 :::cp me

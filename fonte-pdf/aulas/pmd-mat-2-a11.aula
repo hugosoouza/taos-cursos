@@ -1,0 +1,218 @@
+---
+id: pmd-mat-2-a11
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 11
+total: 17
+rotulo: Aula
+titulo: Probabilidade: dados, cartas e contagem
+tempo: 60
+objetivos: Calcular somas de dois dados ; Resolver questões com baralho ; Usar combinações no numerador e no denominador ; Calcular probabilidade em filas e anagramas
+cobre: 2684-2:11
+---
+# Introdução
+
+O dado de seis faces e o baralho são os colegas mais fiéis da probabilidade. Quase ninguém joga dado hoje em dia, mas o examinador continua jogando. E, quando o total é grande demais para listar, entra a **análise combinatória** das aulas anteriores, agora em cima e embaixo da fração.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Dois dados:** 36 resultados. A soma mais provável é **7**.
+- **Baralho:** 52 cartas, 4 naipes, 13 valores, 26 vermelhas e 12 figuras.
+- **Escolher vários de uma vez:** combinação em cima e embaixo.
+- O critério de contagem tem de ser **o mesmo** nas duas partes da fração.
+:::
+
+# Dois dados
+
+São 6 × 6 = **36** pares igualmente prováveis. (2, 5) e (5, 2) são **diferentes**.
+
+| Soma | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **Pares** | 1 | 2 | 3 | 4 | 5 | **6** | 5 | 4 | 3 | 2 | 1 |
+
+:::macete A escada
+Até o 7, o número de pares é **soma − 1**. Depois do 7, é **13 − soma**.
+:::
+
+
+- **Soma 7:** 6/36 = **1/6**.
+- **Soma maior que 9:** 3 + 2 + 1 = 6 pares, **1/6**.
+- **Números iguais:** 6 pares, **1/6**.
+- **Soma par:** 18 pares, **1/2**.
+- **Produto ímpar:** os dois ímpares, 3 × 3 = 9 pares, **1/4**.
+
+:::cp me
+No lançamento de dois dados comuns, a probabilidade de a soma ser menor que 5 é
+a) 1/12.
+b) 1/9.
+c) 5/36.
+d) 1/6.
+e) 5/18.
+= D | Somas 2, 3 e 4: 1 + 2 + 3 = 6 pares em 36.
+:::
+
+:::cp ce
+No lançamento de dois dados, a probabilidade de a soma ser 12 é igual à de ser 2.
+= C | Certo. Cada uma ocorre em um só par: (6, 6) e (1, 1). A chance é de 1/36.
+:::
+
+# Três moedas
+
+São 2³ = **8** resultados.
+
+| Caras | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| **Resultados** | 1 | 3 | 3 | 1 |
+| **Chance** | 1/8 | 3/8 | 3/8 | 1/8 |
+
+Os números 1, 3, 3 e 1 são **C(3, 0), C(3, 1), C(3, 2) e C(3, 3)**: escolher em quais moedas saiu cara. Com 4 moedas: 1, 4, 6, 4, 1, em 16.
+
+:::cp ce
+Em quatro lançamentos de uma moeda honesta, a probabilidade de saírem exatamente duas caras é de 1/2.
+= E | Errado. São C(4, 2) = 6 resultados em 16: 3/8. O caso mais provável não chega à metade.
+:::
+
+# O baralho
+
+| Grupo | Cartas | Chance |
+|---|---|---|
+| uma carta determinada | 1 | 1/52 |
+| um **valor**, como os reis | 4 | **1/13** |
+| um **naipe**, como copas | 13 | **1/4** |
+| uma **cor** | 26 | **1/2** |
+| **figuras**: valete, dama e rei | 12 | **3/13** |
+
+Se o enunciado der outra composição, como baralho de 40 cartas ou com curingas, **siga o enunciado**.
+
+:::cp me
+De um baralho comum de 52 cartas, retira-se uma. A probabilidade de ser uma figura de naipe vermelho é
+a) 3/52.
+b) 1/13.
+c) 3/26.
+d) 3/13.
+e) 1/4.
+= C | São 3 figuras em cada naipe, e 2 naipes vermelhos: 6 em 52.
+:::
+
+# Com combinações
+
+Ao retirar **várias peças de uma vez**, conte grupos.
+
+:::exemplo Comissão sorteada
+De **5 homens e 4 mulheres**, sorteiam-se 3 pessoas. Qual é a chance de saírem **2 mulheres e 1 homem**?
+
+**Possíveis:** C(9, 3) = 84. **Favoráveis:** C(4, 2) × C(5, 1) = 6 × 5 = 30. **P = 30/84 = 5/14.**
+:::
+
+
+:::cp me
+De 6 policiais, 4 homens e 2 mulheres, sorteiam-se dois. A probabilidade de serem as duas mulheres é
+a) 1/15.
+b) 1/9.
+c) 2/15.
+d) 1/6.
+e) 1/3.
+= A | Um par em C(6, 2) = 15 pares possíveis.
+:::
+
+:::atencao Mesma régua em cima e embaixo
+Se o total foi contado **com** ordem, 6 × 5 = 30, os favoráveis também têm de ser: 2 × 1 = 2. 2/30 = **1/15**. Misturar dá 1/30, errado.
+:::
+
+# Filas e anagramas
+
+:::exemplo Lado a lado
+5 pessoas em fila ao acaso. Chance de **Ana e Beto** ficarem juntos: juntos, 4! × 2 = 48; total, 120. **48/120 = 2/5.**
+
+Chance de Ana ser a **primeira**: 24/120 = **1/5**, como a de qualquer outra pessoa.
+:::
+
+:::cp ce
+Sorteado ao acaso um anagrama da palavra AMOR, a probabilidade de começar por vogal é de 1/2.
+= C | Certo. A primeira letra tem a mesma chance de ser qualquer uma das quatro, e duas são vogais.
+:::
+
+# Resumo em pontos-chave
+
+- Dois dados: 36 pares ordenados; soma 7 é a mais provável.
+- Moedas: combinações sobre 2 elevado ao número de moedas.
+- Baralho: 4 de cada valor, 13 de cada naipe, 12 figuras.
+- Vários de uma vez: combinação sobre combinação.
+- Conte em cima e embaixo do mesmo jeito.
+- Posição em fila: cada pessoa tem chance igual.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Ao lançar dois dados comuns, a probabilidade de a soma ser 7 ou 11 é
+a) 5/18.
+b) 2/9.
+c) 7/36.
+d) 1/6.
+e) 1/18.
+= B | São 6 pares com soma 7 e 2 com soma 11: 8 em 36.
+:::
+
+:::cp ce
+Ao lançar dois dados, a probabilidade de os números serem diferentes é de 5/6.
+= C | Certo. São 6 pares iguais em 36. Os outros 30 têm números diferentes: 30/36.
+:::
+
+:::cp me
+De uma urna com 5 bolas brancas e 3 pretas, retiram-se 2 de uma vez. A probabilidade de as duas serem brancas é
+a) 5/28.
+b) 5/14.
+c) 25/64.
+d) 2/5.
+e) 5/8.
+= B | C(5, 2) ÷ C(8, 2) = 10/28 = 5/14.
+:::
+
+:::cp me
+Uma senha de 3 algarismos distintos é digitada ao acaso por quem sabe apenas que eles são distintos. A probabilidade de acertar na primeira tentativa é
+a) 1/120.
+b) 1/504.
+c) 1/648.
+d) 1/720.
+e) 1/1000.
+= D | São 10 × 9 × 8 = 720 senhas possíveis, e uma só é a certa.
+:::
+
+:::cp ce
+A probabilidade de sair um ás na retirada de uma carta de um baralho de 52 é de 1/13.
+= C | Certo. São quatro ases em 52 cartas: 4/52 = 1/13.
+:::
+
+:::cp me
+Sorteiam-se 2 números diferentes entre 1, 2, 3, 4 e 5. A probabilidade de a soma ser par é
+a) 1/5.
+b) 3/10.
+c) 2/5.
+d) 1/2.
+e) 3/5.
+= C | São 10 pares. A soma é par com dois ímpares, C(3, 2) = 3, ou com dois pares, 1: 4 em 10.
+:::
+
+:::cp ce
+Em três lançamentos de moeda, sair exatamente uma cara e sair exatamente uma coroa têm a mesma probabilidade.
+= C | Certo. Cada caso tem três resultados em oito: 3/8.
+:::
+
+:::cp me
+Quatro amigos sentam ao acaso em quatro cadeiras em fila. A probabilidade de os dois mais velhos ocuparem as pontas é
+a) 1/2.
+b) 1/3.
+c) 1/4.
+d) 1/12.
+e) 1/6.
+= E | Pontas, 2 maneiras. Meio, 2. São 4 em 24. Outro caminho: o par das pontas é um dos 6 pares possíveis.
+:::

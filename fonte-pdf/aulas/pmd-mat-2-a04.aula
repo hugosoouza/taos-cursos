@@ -1,0 +1,227 @@
+---
+id: pmd-mat-2-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 4
+total: 17
+rotulo: Aula
+titulo: Análise combinatória: fatorial e permutação simples
+tempo: 60
+objetivos: Operar com fatorial ; Simplificar frações com fatoriais ; Contar filas com todos os elementos ; Contar anagramas sem letras repetidas
+cobre: 2684-2:4
+---
+# Introdução
+
+O ponto de exclamação, na Matemática, não indica entusiasmo. **5!** lê-se *cinco fatorial* e vale 120. O entusiasmo aparece quando se vê o tamanho do resultado: 10 pessoas podem formar uma fila de **3.628.800** maneiras. A fila do banco, portanto, já podia ter sido pior.
+
+Aqui se estuda o **fatorial** e o caso mais direto da análise combinatória: a **permutação**, em que se organizam **todos** os elementos. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **n!** é o produto de n até 1. **0! = 1.**
+- Para simplificar, **abra o maior** até chegar ao menor e corte.
+- **Todos em fila, sem repetição:** n!.
+- **Anagrama** é qualquer ordem das letras, com ou sem sentido.
+:::
+
+# Fatorial
+
+:::doc Definição
+n! = n × (n − 1) × (n − 2) × ... × 2 × 1, com **1! = 1** e **0! = 1**.
+:::
+
+| n | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|---|
+| **n!** | 1 | 1 | 2 | 6 | 24 | 120 | 720 | 5.040 | 40.320 |
+
+Cada um sai do anterior: 8! = 8 × 7! = 8 × 5.040. É a propriedade que resolve as simplificações: **n! = n × (n − 1)!**.
+
+
+:::pegadinha O fatorial não se distribui
+(2 + 3)! é 5! = **120**. Mas 2! + 3! = 2 + 6 = **8**. Também não vale 6! ÷ 3! = 2!: o certo é 720 ÷ 6 = **120**.
+:::
+
+## Simplificar
+
+:::exemplo Abrir o maior
+**10! ÷ 8!** = (10 × 9 × 8!) ÷ 8! = 10 × 9 = **90**.
+
+**9! ÷ (7! × 2!)** = (9 × 8) ÷ 2 = **36**.
+
+**(n + 1)! ÷ n!** = **n + 1**.
+:::
+
+:::cp me
+O valor de 12! ÷ (10! × 3!) é
+a) 11.
+b) 22.
+c) 44.
+d) 66.
+e) 132.
+= B | 12 × 11 = 132, dividido por 3! = 6, resulta 22.
+:::
+
+:::cp ce
+Se n! = 720, então (n + 1)! = 5.040.
+= C | Certo. 720 é 6!. O próximo é 7! = 7 × 720 = 5.040.
+:::
+
+:::exemplo Equação com fatorial
+Se **n! ÷ (n − 2)! = 56**, então n × (n − 1) = 56. Dois números seguidos de produto 56: 8 × 7. Logo, **n = 8**.
+:::
+
+# Permutação simples
+
+Permutar é **organizar em fila todos** os *n* elementos distintos.
+
+:::doc Fórmula
+**Pₙ = n!**
+:::
+
+É o princípio da contagem com as opções diminuindo até acabar: 5 pessoas em 5 lugares, 5 × 4 × 3 × 2 × 1.
+
+- 6 livros diferentes em uma prateleira: 6! = **720**.
+- 4 viaturas em 4 vagas: 4! = **24**.
+- Ordem de apresentação de 7 candidatos: 7! = **5.040**.
+
+:::cp me
+Oito policiais serão distribuídos em oito postos diferentes, um em cada posto. O número de distribuições é
+a) 64.
+b) 5.040.
+c) 20.160.
+d) 40.320.
+e) 362.880.
+= D | São todos os policiais em todos os postos: 8! = 40.320.
+:::
+
+# Anagramas
+
+Anagrama é cada **reordenação** das letras de uma palavra. AMOR gera ROMA, RAMO, MORA e também RMAO, que não quer dizer nada e conta do mesmo jeito.
+
+Com letras **todas diferentes**, são *n!*.
+
+| Palavra | Letras | Anagramas |
+|---|---|---|
+| **PAZ** | 3 | 6 |
+| **AMOR** | 4 | 24 |
+| **TURMA** | 5 | 120 |
+| **CABIDE** | 6 | 720 |
+
+:::exemplo Posições fixas
+Anagramas de **TURMA**:
+
+- **Começam com T:** fixa o T, permutam 4. 4! = **24**.
+- **Começam com T e terminam com A:** permutam 3. 3! = **6**.
+- **Começam com vogal:** 2 opções, U ou A, e permutam as 4 restantes. 2 × 24 = **48**.
+- **Começam e terminam com vogal:** 2 × 1 nas pontas e 3! no meio. 2 × 6 = **12**.
+:::
+
+:::cp ce
+Os anagramas da palavra LIVRO que começam por vogal são 48.
+= C | Certo. Há 2 vogais para a primeira posição, e as outras 4 letras se permutam: 2 × 24 = 48.
+:::
+
+:::cp me
+O número de anagramas da palavra PRESO que começam e terminam por consoante é
+a) 12.
+b) 18.
+c) 36.
+d) 72.
+e) 120.
+= C | São 3 consoantes, P, R e S. Nas pontas, 3 × 2 = 6. No meio, 3! = 6. O produto é 36.
+:::
+
+# A posição de um anagrama
+
+:::exemplo Ordem alfabética
+Escritos em ordem alfabética os anagramas de **AMOR**, qual é a posição de **MORA**?
+
+**Antes de M** só começam os de A: 3! = 6. **Com M na frente:** o segundo pode ser A, antes de O: 2! = 2. Com **MO**, o terceiro pode ser A, antes de R: 1, que é MOAR. Depois vem **MORA**.
+
+Posição: 6 + 2 + 1 + 1 = **10ª**.
+:::
+
+
+# Resumo em pontos-chave
+
+- n! é o produto de n até 1, e 0! vale 1.
+- Simplifique abrindo o maior fatorial.
+- Fatorial de soma não é soma de fatoriais.
+- Permutação simples: todos em fila, n!.
+- Anagrama não precisa ter sentido.
+- Posição fixa: retire a letra e permute o resto.
+- Posição com opções: multiplique pelo número delas.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O valor da expressão (7! + 6!) ÷ 6! é
+a) 7.
+b) 8.
+c) 13.
+d) 42.
+e) 49.
+= B | 7! = 7 × 6!. Então, (7 × 6! + 6!) ÷ 6! = 7 + 1 = 8.
+:::
+
+:::cp ce
+0! é igual a 0.
+= E | Errado. Por definição, 0! = 1, o que mantém válidas as fórmulas de arranjo e de combinação.
+:::
+
+:::cp me
+Seis pessoas farão uma fila, e Rui será o último. O número de filas possíveis é
+a) 24.
+b) 36.
+c) 120.
+d) 600.
+e) 720.
+= C | Fixado Rui, as outras cinco se organizam de 5! = 120 maneiras.
+:::
+
+:::cp ce
+O número de anagramas da palavra BRASILEX, formada por oito letras diferentes, é 40.320.
+= C | Certo. São oito letras distintas: 8! = 40.320.
+:::
+
+:::cp me
+O número de anagramas da palavra NOITE que têm as vogais nas posições ímpares é
+a) 60.
+b) 36.
+c) 24.
+d) 12.
+e) 6.
+= D | São três posições ímpares para três vogais: 3! = 6. As duas consoantes ocupam as pares: 2! = 2. O produto é 12.
+:::
+
+:::cp me
+Se n! ÷ (n − 1)! = 15, o valor de n é
+a) 5.
+b) 14.
+c) 16.
+d) 30.
+e) 15.
+= E | n! ÷ (n − 1)! é sempre igual a n. Logo, n = 15.
+:::
+
+:::cp ce
+Quatro casais podem se apresentar em ordem, um casal de cada vez, de 24 maneiras.
+= C | Certo. Quem se ordena são os quatro casais: 4! = 24.
+:::
+
+:::cp me
+O número de anagramas da palavra MURAL que terminam em RA, nessa ordem, é
+a) 6.
+b) 12.
+c) 24.
+d) 48.
+e) 120.
+= A | Fixadas as duas últimas letras, permutam-se M, U e L: 3! = 6.
+:::

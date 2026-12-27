@@ -1,0 +1,203 @@
+---
+id: pmd-mat-2-a14
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 14
+total: 17
+rotulo: Aula
+titulo: Probabilidade: eventos independentes
+tempo: 60
+objetivos: Aplicar a regra do "e" ; Reconhecer independência ; Somar caminhos diferentes ; Calcular retiradas com reposição
+cobre: 2684-2:14
+---
+# Introdução
+
+A moeda deu cara **cinco vezes seguidas**. *"Agora vem coroa, está devendo."* A moeda não deve nada a ninguém, não tem memória nem consciência pesada. A chance do sexto lançamento continua **1/2**.
+
+É o que se chama **independência**: o que ocorreu não muda a chance do que vai ocorrer. E, para eventos independentes ligados por ***e***, as chances **se multiplicam**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **P(A e B) = P(A) × P(B)**, se independentes.
+- **Com reposição**, moedas e dados: independentes.
+- **Exatamente um de dois:** são **dois caminhos**. Some.
+- Multiplicar chances **diminui** o resultado. Se aumentou, há erro.
+:::
+
+# A regra do e
+
+:::doc Interseção de independentes
+**P(A ∩ B) = P(A) × P(B)**
+:::
+
+:::exemplo Cara e 6
+Lançam-se uma moeda e um dado. Chance de **cara e 6**: 1/2 × 1/6 = **1/12**. Confere: há 2 × 6 = 12 resultados, e só um serve.
+:::
+
+:::exemplo Três tiros
+Um atirador acerta 80% dos tiros, independentes. **Acertar os três:** 0,8 × 0,8 × 0,8 = 0,512 = **51,2%**. **Errar os três:** 0,2³ = 0,008 = **0,8%**.
+:::
+
+
+:::cp me
+Dois alarmes independentes funcionam com probabilidades de 90% e 80%. A probabilidade de os dois funcionarem é
+a) 10%.
+b) 72%.
+c) 85%.
+d) 98%.
+e) 170%.
+= B | Um e outro, independentes: 0,9 × 0,8 = 0,72. A soma, 170%, nem poderia ser uma probabilidade.
+:::
+
+# Com reposição
+
+Se a bola **volta** à urna, a segunda retirada é igual à primeira.
+
+:::exemplo Vermelhas com reposição
+Urna com **3 vermelhas e 7 azuis**. Duas vermelhas, com reposição: 3/10 × 3/10 = **9/100**.
+:::
+
+:::cp ce
+Em uma urna com 2 bolas brancas e 3 pretas, a probabilidade de retirar duas brancas seguidas, com reposição, é de 16%.
+= C | Certo. 2/5 × 2/5 = 4/25 = 0,16. A bola volta, e a chance se repete.
+:::
+
+# Dois caminhos: somar depois de multiplicar
+
+*"Exatamente um acerto em dois tiros"* pode ser **acerta e erra** ou **erra e acerta**.
+
+:::fig Em cada ramo, multiplique. Entre ramos diferentes, some.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" style="width:91mm;font-family:Inter,sans-serif"><circle cx="30" cy="100" r="3.2" fill="#b4412f"/><line x1="30" y1="100" x2="130" y2="50" stroke="#2f6cc4" stroke-width="1.6" /><text x="74" y="62" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">0,8</text><text x="160" y="54" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">acerta</text><line x1="190" y1="50" x2="290" y2="26" stroke="#2f6cc4" stroke-width="1.6" /><text x="246" y="33.0" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">0,8</text><text x="298" y="30" font-size="12" fill="#0b2a5b" text-anchor="start" font-weight="600">acerta</text><line x1="190" y1="50" x2="290" y2="74" stroke="#2f6cc4" stroke-width="1.6" /><text x="246" y="76.0" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">0,2</text><text x="298" y="78" font-size="12" fill="#0b2a5b" text-anchor="start" font-weight="600">erra</text><line x1="30" y1="100" x2="130" y2="150" stroke="#2f6cc4" stroke-width="1.6" /><text x="74" y="148" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">0,2</text><text x="160" y="154" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">erra</text><line x1="190" y1="150" x2="290" y2="126" stroke="#2f6cc4" stroke-width="1.6" /><text x="246" y="133.0" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">0,8</text><text x="298" y="130" font-size="12" fill="#0b2a5b" text-anchor="start" font-weight="600">acerta</text><line x1="190" y1="150" x2="290" y2="174" stroke="#2f6cc4" stroke-width="1.6" /><text x="246" y="176.0" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">0,2</text><text x="298" y="178" font-size="12" fill="#0b2a5b" text-anchor="start" font-weight="600">erra</text></svg>
+:::
+
+- **Acerta e acerta:** 0,8 × 0,8 = **0,64**.
+- **Acerta e erra:** 0,8 × 0,2 = **0,16**.
+- **Erra e acerta:** 0,2 × 0,8 = **0,16**.
+- **Erra e erra:** 0,2 × 0,2 = **0,04**.
+
+**Exatamente um acerto:** 0,16 + 0,16 = **32%**. A soma dos quatro ramos é 1, como deve ser.
+
+:::pegadinha Esquecer a outra ordem
+Quem calcula só *"acerta e erra"* responde 16%, só metade da chance. Pergunte sempre: **em que ordem?** Se o texto não fixa, conte todas.
+:::
+
+:::cp me
+Um atirador acerta o alvo com probabilidade de 3/4. Em dois tiros independentes, a de acertar exatamente um é
+a) 1/16.
+b) 3/16.
+c) 3/8.
+d) 9/16.
+e) 3/4.
+= C | Dois caminhos: 3/4 × 1/4 + 1/4 × 3/4 = 6/16 = 3/8.
+:::
+
+# Pessoas com chances diferentes
+
+:::exemplo A e B resolvem o problema
+**A** resolve com chance 1/2, e **B**, com 1/3, sem consulta.
+
+- **Os dois:** 1/2 × 1/3 = **1/6**.
+- **Nenhum:** 1/2 × 2/3 = **1/3**.
+- **Ao menos um:** 1 − 1/3 = **2/3**.
+- **Só A:** 1/2 × 2/3 = **1/3**. **Só B:** 1/2 × 1/3 = **1/6**.
+- **Exatamente um:** 1/3 + 1/6 = **1/2**.
+:::
+
+
+:::cp ce
+Se A acerta uma questão com probabilidade de 0,7, e B, de modo independente, com 0,6, a probabilidade de os dois errarem é de 0,12.
+= C | Certo. Multiplicam-se as chances de erro: 0,3 × 0,4 = 0,12.
+:::
+
+# Como verificar a independência
+
+A e B são independentes quando **P(A e B) = P(A) × P(B)**.
+
+:::exemplo Um dado, dois eventos
+**A:** sair par, 1/2. **B:** sair múltiplo de 3, {3, 6}, 1/3. **A e B:** {6}, 1/6. Como 1/2 × 1/3 = 1/6, são **independentes**.
+
+**D:** sair maior que 3, {4, 5, 6}, 1/2. **A e D:** {4, 6}, 1/3. Mas 1/2 × 1/2 = 1/4. **Não** são independentes.
+:::
+
+:::cp ce
+Depois de sair cara cinco vezes seguidas em uma moeda honesta, a probabilidade de sair coroa no lançamento seguinte é maior que 1/2.
+= E | Errado. Os lançamentos são independentes. A chance continua igual a 1/2.
+:::
+
+# Resumo em pontos-chave
+
+- E, com independência: multiplique.
+- Moeda e dado não têm memória.
+- Com reposição, a chance não muda.
+- Exatamente um: some os caminhos possíveis.
+- Teste da independência: a chance dos dois é igual ao produto.
+- Exclusivos com chance positiva não são independentes.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um dado é lançado duas vezes. A probabilidade de sair 6 nas duas é
+a) 1/36.
+b) 1/12.
+c) 1/6.
+d) 11/36.
+e) 1/3.
+= A | Lançamentos independentes: 1/6 × 1/6 = 1/36.
+:::
+
+:::cp ce
+Se três componentes independentes funcionam com probabilidade de 0,9 cada, a de os três funcionarem é de 0,729.
+= C | Certo. O produto das três chances é 0,9 × 0,9 × 0,9 = 0,729.
+:::
+
+:::cp me
+Com reposição, retiram-se duas cartas de um baralho de 52. A probabilidade de as duas serem de copas é
+a) 1/2.
+b) 1/4.
+c) 1/8.
+d) 1/16.
+e) 1/17.
+= D | 1/4 × 1/4 = 1/16. Sem reposição, seria 13/52 × 12/51 = 1/17.
+:::
+
+:::cp me
+Um candidato chuta duas questões de 5 alternativas. A probabilidade de acertar exatamente uma é
+a) 4%.
+b) 16%.
+c) 20%.
+d) 32%.
+e) 36%.
+= D | Dois caminhos: 0,2 × 0,8 + 0,8 × 0,2 = 0,32. O valor 36% é o de acertar ao menos uma.
+:::
+
+:::cp ce
+Lançados uma moeda e um dado, a probabilidade de sair coroa e número par é de 1/4.
+= C | Certo. São eventos independentes: 1/2 × 1/2 = 1/4.
+:::
+
+:::cp me
+Dois policiais atiram uma vez cada, com chances de acerto de 0,8 e 0,5, independentes. A probabilidade de só um deles acertar é
+a) 0,9.
+b) 0,5.
+c) 0,4.
+d) 0,3.
+e) 0,1.
+= B | Só o primeiro: 0,8 × 0,5 = 0,4. Só o segundo: 0,2 × 0,5 = 0,1. A soma é 0,5.
+:::
+
+:::cp ce
+Se P(A) = 0,4, P(B) = 0,5 e P(A e B) = 0,2, os eventos A e B são independentes.
+= C | Certo. O produto 0,4 × 0,5 é igual a 0,2, a chance da interseção.
+:::
+
+:::cp ce
+Se A e B são independentes, com P(A) = 0,4 e P(B) = 0,5, então P(A ou B) = 0,9.
+= E | Errado. Falta descontar a interseção, que é 0,2: 0,4 + 0,5 − 0,2 = 0,7.
+:::

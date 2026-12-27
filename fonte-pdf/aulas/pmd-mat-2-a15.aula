@@ -1,0 +1,204 @@
+---
+id: pmd-mat-2-a15
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 15
+total: 17
+rotulo: Aula
+titulo: Probabilidade: retiradas sem reposição
+tempo: 60
+objetivos: Ajustar a fração a cada retirada ; Somar as ordens possíveis ; Comparar com e sem reposição ; Resolver sorteios em sequência
+cobre: 2684-2:15
+---
+# Introdução
+
+Caixa de bombons, dez unidades, três de coco. Você tira um sem olhar e **come**. Agora são nove. A caixa mudou, e a chance do próximo também. É assim que funciona a retirada **sem reposição**: cada bombom comido altera a probabilidade, e ninguém nunca devolveu um bombom.
+
+A conta ainda é de multiplicar. O que muda são as **frações**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Sem reposição:** o **total** diminui 1 a cada retirada. O número dos favoráveis diminui **se** saiu um deles.
+- **De uma vez** é igual a **sem reposição**.
+- **Cores diferentes:** some as ordens.
+- Confira pelo caminho das **combinações**.
+:::
+
+# A segunda fração muda
+
+:::exemplo Duas vermelhas
+Urna com **5 vermelhas e 3 azuis**. Duas vermelhas, sem reposição:
+
+**1ª:** 5/8. **2ª:** saiu uma vermelha, e restam 4 em 7. **P** = 5/8 × 4/7 = 20/56 = **5/14**.
+
+Por combinações: C(5, 2) ÷ C(8, 2) = 10/28 = **5/14**.
+:::
+
+:::fig Urna com 5 vermelhas (V) e 3 azuis (A), sem reposição: as chances da segunda retirada dependem da primeira.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" style="width:91mm;font-family:Inter,sans-serif"><circle cx="30" cy="100" r="3.2" fill="#b4412f"/><line x1="30" y1="100" x2="130" y2="50" stroke="#2f6cc4" stroke-width="1.6" /><text x="74" y="62" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">5/8</text><text x="160" y="54" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">V</text><line x1="190" y1="50" x2="290" y2="26" stroke="#2f6cc4" stroke-width="1.6" /><text x="246" y="33.0" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">4/7</text><text x="298" y="30" font-size="12" fill="#0b2a5b" text-anchor="start" font-weight="600">V</text><line x1="190" y1="50" x2="290" y2="74" stroke="#2f6cc4" stroke-width="1.6" /><text x="246" y="76.0" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">3/7</text><text x="298" y="78" font-size="12" fill="#0b2a5b" text-anchor="start" font-weight="600">A</text><line x1="30" y1="100" x2="130" y2="150" stroke="#2f6cc4" stroke-width="1.6" /><text x="74" y="148" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">3/8</text><text x="160" y="154" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">A</text><line x1="190" y1="150" x2="290" y2="126" stroke="#2f6cc4" stroke-width="1.6" /><text x="246" y="133.0" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">5/7</text><text x="298" y="130" font-size="12" fill="#0b2a5b" text-anchor="start" font-weight="600">V</text><line x1="190" y1="150" x2="290" y2="174" stroke="#2f6cc4" stroke-width="1.6" /><text x="246" y="176.0" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">2/7</text><text x="298" y="178" font-size="12" fill="#0b2a5b" text-anchor="start" font-weight="600">A</text></svg>
+:::
+
+
+:::cp me
+Uma urna tem 3 bolas vermelhas e 7 azuis. Retirando duas sem reposição, a probabilidade de as duas serem vermelhas é
+a) 6/100.
+b) 1/15.
+c) 9/100.
+d) 2/9.
+e) 3/10.
+= B | 3/10 × 2/9 = 6/90 = 1/15. O valor 9/100 é o da retirada com reposição.
+:::
+
+# Cores diferentes: some as ordens
+
+:::exemplo Uma de cada cor
+Mesma urna, 5 vermelhas e 3 azuis. **Uma vermelha e uma azul**, em qualquer ordem:
+
+**V e A:** 5/8 × 3/7 = 15/56. **A e V:** 3/8 × 5/7 = 15/56. **Soma:** 30/56 = **15/28**.
+:::
+
+As duas ordens têm **o mesmo valor**: os numeradores trocam de lugar, e os denominadores não. Por isso basta calcular **uma** e multiplicar pelo número de ordens.
+
+:::exemplo Duas boas e uma ruim
+**6 peças boas e 4 ruins**, retiram-se 3. Chance de **exatamente 2 boas**: uma ordem, 6/10 × 5/9 × 4/8 = 120/720 = 1/6. São **3** ordens, com a ruim na 1ª, na 2ª ou na 3ª. Total: **1/2**.
+:::
+
+
+:::cp ce
+De uma urna com 4 bolas brancas e 2 pretas, retiradas duas sem reposição, a probabilidade de saírem de cores diferentes é de 8/15.
+= C | Certo. Uma ordem: 4/6 × 2/5 = 8/30. São duas ordens: 16/30 = 8/15.
+:::
+
+:::pegadinha Se o texto fixa a ordem, não some
+*"A primeira vermelha **e a segunda** azul"* tem **uma** ordem só: 15/56. *"Uma vermelha e uma azul"* tem duas: 30/56.
+:::
+
+# Com ou sem reposição
+
+| Urna com 5 V e 5 A | Com reposição | Sem reposição |
+|---|---|---|
+| **duas vermelhas** | 1/2 × 1/2 = **25%** | 5/10 × 4/9 = **22,2%** |
+| **cores diferentes** | **50%** | 2 × 5/10 × 5/9 = **55,6%** |
+
+Sem reposição, repetir a cor fica **mais difícil**, e variar, **mais fácil**.
+
+
+:::cp ce
+Retirar três bolas ao mesmo tempo tem a mesma probabilidade de resultado que retirar três, uma a uma, sem reposição.
+= C | Certo. Nos dois casos, nenhuma bola volta. O grupo de três se forma com as mesmas chances.
+:::
+
+# A chance do segundo a sortear
+
+:::exemplo Dez papéis, um premiado
+Dez pessoas tiram, em ordem, um papel de uma caixa com 10, dos quais **1** é premiado. É melhor ser o primeiro?
+
+**Primeiro:** 1/10. **Segundo:** o primeiro não acertou, 9/10, e ele acerta, 1/9: 9/10 × 1/9 = **1/10**. **Terceiro:** 9/10 × 8/9 × 1/8 = **1/10**.
+
+A chance é **igual** para todos. Dá para deixar os apressados irem na frente.
+:::
+
+:::cp me
+Em uma urna com 4 bolas azuis e 6 verdes, retiram-se duas sem reposição e sem olhar a primeira. A probabilidade de a segunda ser azul é
+a) 2/15.
+b) 4/15.
+c) 1/3.
+d) 2/5.
+e) 4/9.
+= D | Azul e azul: 4/10 × 3/9 = 12/90. Verde e azul: 6/10 × 4/9 = 24/90. A soma é 36/90 = 2/5, igual à da primeira.
+:::
+
+# Parar quando sair
+
+:::exemplo A terceira chave
+Um molho tem 5 chaves, e só uma abre. Chance de acertar **exatamente na 3ª** tentativa, sem repetir chave: erra, erra, acerta: 4/5 × 3/4 × 1/3 = **1/5**.
+:::
+
+
+:::cp ce
+No mesmo molho, a probabilidade de abrir a porta em até duas tentativas é de 2/5.
+= C | Certo. Na primeira, 1/5. Na segunda, 4/5 × 1/4 = 1/5. A soma é 2/5.
+:::
+
+# Resumo em pontos-chave
+
+- Sem reposição, o denominador cai 1 por retirada.
+- O numerador cai só se saiu um dos que interessam.
+- De uma vez equivale a sem reposição.
+- Ordem não fixada: multiplique pelo número de ordens.
+- Combinações dão o mesmo resultado.
+- A posição no sorteio não altera a chance.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+De um baralho de 52 cartas, retiram-se duas sem reposição. A probabilidade de serem dois ases é
+a) 1/221.
+b) 1/169.
+c) 1/52.
+d) 1/13.
+e) 2/13.
+= A | 4/52 × 3/51 = 1/13 × 1/17 = 1/221. O valor 1/169 é o da retirada com reposição.
+:::
+
+:::cp ce
+De um grupo de 3 homens e 3 mulheres, sorteadas duas pessoas, a probabilidade de serem do mesmo sexo é de 2/5.
+= C | Certo. A segunda tem de repetir o sexo da primeira: restam 2 em 5 pessoas.
+:::
+
+:::cp me
+Uma caixa tem 7 lâmpadas boas e 3 queimadas. Retiram-se 3, sem reposição. A probabilidade de todas serem boas é
+a) 17/24.
+b) 7/10.
+c) 21/50.
+d) 343/1000.
+e) 7/24.
+= E | 7/10 × 6/9 × 5/8 = 210/720 = 7/24.
+:::
+
+:::cp me
+Uma urna tem 2 bolas brancas, 3 pretas e 5 cinza. Retiradas duas, sem reposição, a probabilidade de a primeira ser branca e a segunda, cinza é
+a) 1/10.
+b) 1/9.
+c) 1/5.
+d) 2/9.
+e) 7/10.
+= B | A ordem está fixada: 2/10 × 5/9 = 10/90 = 1/9. O valor 2/9 somaria a ordem inversa, que o texto não pede.
+:::
+
+:::cp ce
+Na mesma urna, a probabilidade de as duas serem pretas é de 9%.
+= E | Errado. Sem reposição, 3/10 × 2/9 = 1/15, cerca de 6,7%. O valor 9% é o da retirada com reposição.
+:::
+
+:::cp me
+De 5 pares de meias de cores diferentes, com as 10 meias soltas na gaveta, retiram-se duas ao acaso. A probabilidade de formarem um par é
+a) 1/45.
+b) 1/10.
+c) 1/9.
+d) 1/5.
+e) 1/2.
+= C | A primeira pode ser qualquer uma. Entre as 9 que restam, só uma é o par dela.
+:::
+
+:::cp ce
+Em um sorteio de um prêmio entre 20 pessoas, com papéis retirados em sequência e sem devolução, quem retira por último tem a mesma chance de quem retira primeiro.
+= C | Certo. A posição não altera a chance: 1/20 para cada pessoa.
+:::
+
+:::cp me
+Uma gaveta tem 4 canetas azuis, 3 pretas e 2 vermelhas. Retiradas três, sem reposição, a probabilidade de sair uma de cada cor é
+a) 8/243.
+b) 1/21.
+c) 2/7.
+d) 1/3.
+e) 5/14.
+= C | Favoráveis, 4 × 3 × 2 = 24. Possíveis, C(9, 3) = 84. A fração é 24/84 = 2/7.
+:::

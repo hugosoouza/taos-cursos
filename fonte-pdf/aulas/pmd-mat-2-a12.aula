@@ -1,0 +1,207 @@
+---
+id: pmd-mat-2-a12
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Contagem e probabilidade
+etapa: 12
+total: 17
+rotulo: Aula
+titulo: Probabilidade: evento complementar
+tempo: 60
+objetivos: Calcular o complementar ; Resolver "pelo menos um" ; Reconhecer quando o caminho inverso é mais curto ; Distribuir chances desiguais
+cobre: 2684-2:12
+---
+# Introdução
+
+*"Qual a chance de esquecer **pelo menos uma** coisa ao fazer a mala?"* Listar todas as maneiras de esquecer leva a noite. Mais rápido é calcular a chance de **não esquecer nada**, que é pequena, e descontar de 100%.
+
+É a ideia do **evento complementar**: às vezes, o que **não** interessa é mais fácil de contar. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **P(não A) = 1 − P(A).**
+- ***Pelo menos um*** pede **1 − P(nenhum)**.
+- ***Nenhum*** é um caso só: multiplique os *nãos*.
+- As chances de **todos** os resultados somam **1**.
+:::
+
+# O complementar
+
+:::doc Regra
+**P(A) + P(não A) = 1**, ou **100%**.
+:::
+
+- Chance de chover: 30%. De não chover: **70%**.
+- Chance de sair 6 no dado: 1/6. De não sair: **5/6**.
+- Chance de soma 7 em dois dados: 1/6. De soma diferente de 7: **5/6**.
+
+:::cp me
+A probabilidade de um equipamento falhar em um dia é de 0,04. A de ele não falhar nesse dia é
+a) 4%.
+b) 60%.
+c) 94%.
+d) 96%.
+e) 99,6%.
+= D | 1 − 0,04 = 0,96, ou 96%. O equipamento falha ou não falha.
+:::
+
+# Pelo menos um
+
+O contrário de *"pelo menos um"* é ***"nenhum"***.
+
+:::exemplo Três moedas
+Chance de **pelo menos uma cara** em três lançamentos. **Nenhuma cara:** 1/2 × 1/2 × 1/2 = 1/8. **Resposta:** 1 − 1/8 = **7/8**.
+
+Pelo caminho direto, seriam uma, duas ou três caras: 3/8 + 3/8 + 1/8 = **7/8**. Mesmo resultado, com mais contas.
+:::
+
+:::exemplo Dois dados
+Chance de **pelo menos um 6**. Nenhum 6: 5/6 × 5/6 = 25/36. Resposta: **11/36**.
+:::
+
+:::pegadinha Não some as chances
+Em dois dados, *"1/6 + 1/6 = 1/3"* está **errado**, porque conta duas vezes o par (6, 6). O certo é 11/36, um pouco menos que 12/36. Pela soma, em seis dados a chance seria de 100%, e todo mundo já lançou seis vezes sem ver um 6.
+:::
+
+
+:::cp ce
+Em quatro lançamentos de uma moeda honesta, a probabilidade de sair pelo menos uma coroa é de 15/16.
+= C | Certo. Nenhuma coroa: (1/2)⁴ = 1/16. O complementar é 15/16.
+:::
+
+:::cp me
+Dois alarmes independentes funcionam com probabilidades de 90% e 80%. A probabilidade de pelo menos um funcionar é
+a) 28%.
+b) 72%.
+c) 85%.
+d) 90%.
+e) 98%.
+= E | Nenhum funcionar: 0,1 × 0,2 = 0,02. O complementar é 0,98.
+:::
+
+# Com combinações
+
+:::exemplo Peças com defeito
+Um lote tem **8 peças boas e 2 com defeito**. Retiram-se 3. Chance de **ao menos uma** com defeito:
+
+**Nenhuma:** C(8, 3) ÷ C(10, 3) = 56/120 = 7/15. **Resposta:** 1 − 7/15 = **8/15**.
+:::
+
+
+:::exemplo Aniversários no mesmo mês
+Quatro pessoas, com os 12 meses igualmente prováveis. Chance de **ao menos duas** no mesmo mês.
+
+**Todas em meses diferentes:** 12/12 × 11/12 × 10/12 × 9/12 = 11.880/20.736 = 55/96. **Resposta:** **41/96**, cerca de **43%**.
+:::
+
+
+:::cp ce
+O complementar de "todas as peças são boas" é "todas as peças têm defeito".
+= E | Errado. É "ao menos uma peça tem defeito". Entre todas boas e todas ruins há os casos mistos.
+:::
+
+# Chances desiguais
+
+Quando os resultados não têm a mesma chance, use a **soma igual a 1**.
+
+:::exemplo Dado viciado
+Em um dado viciado, o 6 tem o **dobro** da chance de cada um dos outros. Chame de *x* a chance de cada face de 1 a 5. Então 5x + 2x = 1, e x = 1/7. O 6 tem chance **2/7**, e a de sair **par** é 1/7 + 1/7 + 2/7 = **4/7**.
+:::
+
+:::cp me
+Em uma corrida com três participantes, A tem o dobro da chance de B, e B, o dobro da de C. A probabilidade de C vencer é
+a) 1/7.
+b) 1/6.
+c) 1/5.
+d) 1/4.
+e) 1/3.
+= A | Se C tem x, B tem 2x, e A, 4x. 7x = 1, e x = 1/7.
+:::
+
+# Quantas vezes para passar de uma chance
+
+:::exemplo Mais de 90% de sair cara
+Quantos lançamentos de moeda garantem **mais de 90%** de chance de ao menos uma cara? É preciso (1/2)ⁿ < 0,1. Com n = 3, 1/8 = 0,125, ainda não. Com **n = 4**, 1/16 = 0,0625. Resposta: **4**.
+:::
+
+:::cp ce
+Se a chance de acertar um tiro é de 60%, em dois tiros independentes a de acertar ao menos um é de 84%.
+= C | Certo. Errar os dois: 0,4 × 0,4 = 0,16. O complementar é 0,84.
+:::
+
+# Resumo em pontos-chave
+
+- As chances de A e de não A somam 1.
+- Pelo menos um: 1 menos nenhum.
+- Nenhum: multiplique as chances de não.
+- Não some chances de tentativas repetidas.
+- Contrário de todos é ao menos um não.
+- Chances desiguais: chame de x e iguale a soma a 1.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+De uma urna com 4 bolas vermelhas e 6 azuis, retiram-se 2 de uma vez. A probabilidade de ao menos uma ser vermelha é
+a) 1/3.
+b) 2/5.
+c) 8/15.
+d) 16/25.
+e) 2/3.
+= E | Nenhuma vermelha: C(6, 2) ÷ C(10, 2) = 15/45 = 1/3. O complementar é 2/3.
+:::
+
+:::cp ce
+Se a probabilidade de um time vencer é de 45% e a de empatar é de 25%, a de perder é de 30%.
+= C | Certo. Os três resultados esgotam as possibilidades: 100 − 45 − 25 = 30.
+:::
+
+:::cp me
+Um dado é lançado três vezes. A probabilidade de sair ao menos um 1 é
+a) 25/216.
+b) 1/6.
+c) 91/216.
+d) 1/2.
+e) 125/216.
+= C | Nenhum 1: (5/6)³ = 125/216. O complementar é 91/216, cerca de 42%.
+:::
+
+:::cp ce
+Em dois lançamentos de um dado, a probabilidade de não sair nenhum número par é de 1/4.
+= C | Certo. Cada lançamento dá ímpar com chance 1/2: 1/2 × 1/2 = 1/4.
+:::
+
+:::cp me
+Um aluno chuta 3 questões de cinco alternativas cada. A probabilidade de acertar ao menos uma é
+a) 12/125.
+b) 1/5.
+c) 61/125.
+d) 64/125.
+e) 3/5.
+= C | Errar todas: (4/5)³ = 64/125. O complementar é 61/125, menos da metade.
+:::
+
+:::cp me
+Uma prova tem 4 itens de certo ou errado, respondidos ao acaso. A probabilidade de errar ao menos um é
+a) 15/16.
+b) 7/8.
+c) 3/4.
+d) 1/2.
+e) 1/16.
+= A | Acertar todos: (1/2)⁴ = 1/16. Errar ao menos um é o complementar.
+:::
+
+:::cp ce
+Em um dado viciado em que o 6 sai com probabilidade de 1/2 e as outras faces têm chances iguais entre si, a probabilidade de sair 1 é de 1/10.
+= C | Certo. Sobra 1/2 para cinco faces: 1/10 para cada uma.
+:::
+
+:::cp ce
+Se a chance de um cadeado abrir ao acaso é de 1/1.000, a chance de abrir em ao menos uma de duas tentativas independentes é exatamente 2/1.000.
+= E | Errado. É 1 − (999/1.000)², um pouco menos que 2/1.000, porque a soma conta em dobro o caso em que as duas tentativas acertam.
+:::
