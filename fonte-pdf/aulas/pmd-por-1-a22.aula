@@ -1,0 +1,318 @@
+---
+id: pmd-por-1-a22
+tema: militar
+banca: do último edital (Instituto AOCP)
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Língua Portuguesa
+materia_curta: Português
+assunto: Gramática normativa
+etapa: 22
+total: 57
+rotulo: Aula
+titulo: Pronome relativo que II: função sintática e preposição
+tempo: 60
+objetivos: Dar a função sintática do que ; Decidir quando há preposição antes do relativo ; Escolher a preposição certa ; Usar quem depois de preposição
+cobre: 244-1:22
+---
+# Introdução
+
+"A lei que o advogado se referiu mudou." Muita gente lê essa frase e não vê problema. Falta uma letra: *a lei **a** que o advogado se referiu*. Quem se refere se refere **a** algo, e a preposição que o verbo pede precisa aparecer em algum lugar.
+
+O pronome *que*, além de ligar orações, **ocupa uma vaga** na oração em que está: pode ser sujeito, objeto, adjunto. Saber a vaga é saber se há preposição. Este é um dos temas em que análise sintática e escrita correta são a mesma coisa. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Olhe para a frente:** quem pede a preposição é o verbo ou o nome da oração do *que*.
+- **Função do que:** troque-o pelo antecedente e analise a frase que sobrou.
+- **Falta de preposição:** *o filme que gostei, a vaga que concorri, a pessoa que confio*. Todas erradas.
+- **Preposição sobrando:** *o relatório de que li*. Ler não pede *de*.
+:::
+
+# Como achar a função do que
+
+Três passos:
+
+1. separe a **oração adjetiva**;
+2. troque o *que* pelo **antecedente**;
+3. ponha a frase na **ordem direta** e analise o termo.
+
+*O carro **que** comprei quebrou.* Separe: *que comprei*. Troque: *o carro comprei*. Ordem direta: *comprei **o carro***. O termo é objeto direto, logo o *que* é **objeto direto**.
+
+:::atencao A função do que não é a do antecedente
+No exemplo, *o carro* é **sujeito** de *quebrou*, na oração principal. O *que* é **objeto direto** de *comprei*, na adjetiva. São orações diferentes e funções independentes. A banca coloca a função do antecedente como alternativa errada.
+:::
+
+# As funções possíveis
+
+| Função | Exemplo | Frase remontada |
+|---|---|---|
+| **Sujeito** | *O homem **que** caiu passa bem.* | o homem caiu |
+| **Objeto direto** | *O homem **que** vi passa bem.* | vi o homem |
+| **Objeto indireto** | *O homem **de que** lhe falei passa bem.* | falei do homem |
+| **Complemento nominal** | *A decisão **a que** ele é contrário saiu.* | ele é contrário à decisão |
+| **Predicativo** | *O atleta **que** ele foi não volta.* | ele foi um atleta |
+| **Adjunto adverbial** | *A rua **em que** moro é calma.* | moro na rua |
+| **Agente da passiva** | *A lei **por que** somos regidos é antiga.* | somos regidos pela lei |
+
+Um atalho para as duas primeiras: se depois do *que* vem logo o **verbo**, sem outro sujeito, o *que* costuma ser sujeito. Se vem um **sujeito** próprio, ele costuma ser objeto.
+
+- *O cão **que** mordeu o carteiro* → o cão mordeu: **sujeito**.
+- *O cão **que** o carteiro mordeu* → o carteiro mordeu o cão: **objeto direto**.
+
+:::pegadinha Sujeito depois do verbo
+"As medidas **que** anunciou o governador." Depois do *que* vem o verbo, mas o sujeito está adiante: *o governador anunciou as medidas*. O *que* é objeto direto. A concordância confirma: *anunciou* está no singular, e *medidas*, no plural.
+:::
+
+:::cp me
+Em "A testemunha que o juiz ouviu mudou a versão", o pronome que exerce a função de
+a) objeto direto.
+b) sujeito.
+c) objeto indireto.
+d) adjunto adnominal.
+e) predicativo do sujeito.
+= A | O juiz ouviu a testemunha. Testemunha é sujeito de mudou, mas o que está na outra oração.
+:::
+
+:::cp me
+O pronome "que" exerce a função de sujeito em
+a) Prenderam o homem que a vítima apontou.
+b) Prenderam o homem de que suspeitavam.
+c) Prenderam o homem que procurávamos.
+d) Prenderam o homem que assaltou a farmácia.
+e) Prenderam o homem a que ela se referiu.
+= D | O homem assaltou a farmácia. Nas letras A e C, é objeto direto; nas letras B e E, objeto indireto.
+:::
+
+# A preposição antes do relativo
+
+A regra cabe em uma linha: **se o verbo ou o nome da oração adjetiva exige preposição, ela vem antes do relativo**.
+
+| Regência | Com o relativo |
+|---|---|
+| gostar **de** | *o esporte **de que** gosto* |
+| referir-se **a** | *o fato **a que** me refiro* |
+| confiar **em** | *a equipe **em que** confio* |
+| concordar **com** | *a ideia **com que** concordo* |
+| lutar **por** | *a causa **por que** luto* |
+| assistir **a**, ver | *o jogo **a que** assisti* |
+| aspirar **a**, desejar | *o cargo **a que** aspiro* |
+| precisar **de** | *os itens **de que** precisamos* |
+| ter acesso **a** | *os dados **a que** tive acesso* |
+| ter medo **de** | *o animal **de que** tenho medo* |
+| ser favorável **a** | *a proposta **a que** sou favorável* |
+
+O roteiro é sempre o mesmo. Vá ao verbo da adjetiva, veja o que ele pede e só então volte ao relativo.
+
+:::exemplo Montando a frase em dois tempos
+Junte: *O concurso é difícil. Eu me inscrevi **no concurso**.*
+Inscrever-se pede **em**. A preposição vai para antes do relativo: *O concurso **em que** me inscrevi é difícil*.
+Sem ela, *o concurso que me inscrevi*, a frase é comum na fala, mas está fora da norma-padrão.
+:::
+
+## Quando não se põe preposição
+
+Sujeito e objeto direto **não** levam preposição:
+
+- *O laudo **que** li está incompleto.* Ler o laudo.
+- *O laudo **que** chegou está incompleto.* O laudo chegou.
+
+Colocar *de* ou *em* por capricho é erro do mesmo tamanho: *o laudo **de que** li*.
+
+:::doc Verbos que dão questão
+- **Informar** alguém **de** algo, ou algo **a** alguém: *o fato **de que** fui informado*.
+- **Lembrar** algo, sem preposição, e **lembrar-se de** algo: *a data **que** lembro*; *a data **de que** me lembro*.
+- **Esquecer** algo e **esquecer-se de** algo seguem o mesmo modelo.
+- **Obedecer a**: *as regras **a que** obedecemos*.
+- **Implicar** algo, no sentido de acarretar: *as mudanças **que** a lei implica*.
+:::
+
+:::cp me
+Assinale a alternativa correta quanto à preposição antes do relativo.
+a) As normas que obedecemos são públicas.
+b) As normas a que obedecemos são públicas.
+c) As normas de que obedecemos são públicas.
+d) As normas em que obedecemos são públicas.
+e) As normas com que obedecemos são públicas.
+= B | Obedecer exige a preposição a.
+:::
+
+:::cp me
+A preposição antes do relativo está sobrando em
+a) O formulário de que preciso acabou.
+b) O formulário a que tive acesso é antigo.
+c) O formulário de que preenchi foi recusado.
+d) O formulário em que anotei os dados sumiu.
+e) O formulário com que me inscrevi foi recusado.
+= C | Preencher é transitivo direto: o formulário que preenchi. Nas demais, a preposição vem do verbo ou do nome.
+:::
+
+# Quem, depois de preposição
+
+Quando o antecedente é **pessoa** e há preposição, usa-se de preferência **quem**: *a pessoa **em quem** confio*, *o colega **com quem** divido a sala*, *a autoridade **a quem** me dirigi*.
+
+A forma com *que* também existe, *a pessoa em que confio*, mas *quem* é a escolha mais comum em textos formais. Com antecedente que é **coisa**, *quem* não cabe: *a empresa **em que** confio*.
+
+*Quem* como relativo, na escrita formal, vem sempre **com preposição** quando tem antecedente expresso. *O homem quem chegou* está errado: *o homem **que** chegou*. A construção *fui eu quem fez*, vista na aula anterior, é um caso à parte.
+
+# Tempo e lugar: em que
+
+Para **tempo**, use *em que*, ou *quando*: *o dia **em que** nos conhecemos*, *o ano **em que** entrei na corporação*. A preposição pode ficar subentendida em expressões de tempo, *no dia que cheguei*, mas a forma completa é a que evita discussão em prova.
+
+Para **lugar**, *em que* e *onde* se equivalem: *a cidade **em que** nasci*, *a cidade **onde** nasci*. O uso de *onde* é tema das próximas aulas.
+
+:::cp me
+Complete corretamente: "O dia ___ prestei o juramento foi o mais feliz. O oficial ___ devo a carreira estava lá."
+a) que / quem
+b) onde / a que
+c) em que / quem
+d) de que / de quem
+e) em que / a quem
+= E | Prestei o juramento em um dia. Devo a carreira a alguém.
+:::
+
+# Leitura aplicada
+
+:::exemplo Texto com quatro lacunas
+O abrigo **(1)** a cidade se orgulha atende duzentas pessoas por dia. As refeições **(2)** são servidas ali vêm de doações. A coordenadora, **(3)** conversamos ontem, disse que o maior problema **(4)** enfrenta é a falta de cobertores.
+:::
+
+Vá ao verbo de cada adjetiva:
+
+- **(1)** *a cidade se orgulha* **de** algo: ***de que***.
+- **(2)** *são servidas*: as refeições são servidas, sujeito: ***que***.
+- **(3)** *conversamos* **com** a coordenadora, pessoa: ***com quem***.
+- **(4)** *enfrenta* o problema, objeto direto: ***que***.
+
+A lacuna 4 tem uma isca: *problema* costuma vir com *em que* na fala, *o problema em que*. O verbo *enfrentar* não pede preposição, e a conversa acaba aí.
+
+:::cp me
+Preenchem-se corretamente as lacunas do texto, na ordem, com
+a) que / que / que / em que
+b) de que / de que / com quem / que
+c) a que / que / quem / de que
+d) de que / que / com quem / que
+e) de que / que / a quem / com que
+= D | Orgulhar-se de; são servidas, sujeito; conversar com; enfrentar, sem preposição.
+:::
+
+:::cp me
+Se o verbo da lacuna 4 fosse "lida", em vez de "enfrenta", o pronome deveria ser
+a) que.
+b) de que.
+c) a que.
+d) em que.
+e) com que.
+= E | Lidar com um problema: a preposição muda porque o verbo mudou.
+:::
+
+# Resumo em pontos-chave
+
+- Para achar a função do que, troque-o pelo antecedente e monte a ordem direta.
+- A função do que independe da função do antecedente.
+- Sujeito e objeto direto não levam preposição.
+- Quem pede a preposição é o verbo ou o nome da oração adjetiva.
+- Pessoa com preposição: quem. Coisa: que ou o qual.
+- Tempo: em que. Lugar: em que ou onde.
+
+# Bateria de questões
+
+:::cp me
+Em "Os recursos de que o hospital dispõe são poucos", o termo "de que" é
+a) objeto direto de dispõe.
+b) complemento nominal de recursos.
+c) objeto indireto de dispõe.
+d) sujeito de são.
+e) adjunto adverbial de lugar.
+= C | O hospital dispõe dos recursos. Dispor, nesse sentido, é transitivo indireto.
+:::
+
+:::cp me
+Em "É uma mudança a que todos são favoráveis", o termo "a que" é
+a) complemento nominal de favoráveis.
+b) objeto indireto de são.
+c) sujeito de são.
+d) predicativo de todos.
+e) agente da passiva.
+= A | Todos são favoráveis à mudança. O termo completa um adjetivo.
+:::
+
+:::cp me
+Assinale a frase correta.
+a) O cargo que ele aspira, no sentido de desejar, exige curso superior.
+b) O cargo a que ele aspira exige curso superior.
+c) O cargo de que ele aspira exige curso superior.
+d) O cargo em que ele aspira exige curso superior.
+e) O cargo quem ele aspira exige curso superior.
+= B | Aspirar, no sentido de desejar, pede a preposição a.
+:::
+
+:::cp me
+A frase "Este é o filme que assisti ontem" fica adequada à norma-padrão, sem mudança do verbo, em
+a) Este é o filme de que assisti ontem.
+b) Este é o filme cujo assisti ontem.
+c) Este é o filme onde assisti ontem.
+d) Este é o filme a que assisti ontem.
+e) Este é o filme que o assisti ontem.
+= D | Assistir, no sentido de ver, pede a. O correto é a que ou ao qual.
+:::
+
+:::cp me
+Em "O campeão que ele foi ninguém esquece", o pronome que é
+a) predicativo do sujeito.
+b) sujeito.
+c) objeto direto.
+d) objeto indireto.
+e) adjunto adverbial.
+= A | Ele foi um campeão. O verbo ser é de ligação, e o que ocupa o lugar do predicativo.
+:::
+
+:::cp me
+Complete, na ordem: "A tese ___ discordo tem apoio. A tese ___ defendo tem poucos adeptos."
+a) que / de que
+b) com que / em que
+c) de que / que
+d) de que / a que
+e) que / que
+= C | Discordar de algo. Defender algo, sem preposição.
+:::
+
+:::cp me
+Está **incorreta** a frase
+a) Os colegas com quem convivo são discretos.
+b) Os colegas com os quais convivo são discretos.
+c) Os colegas que conheço são discretos.
+d) Os colegas de quem falo são discretos.
+e) Os colegas que convivo são discretos.
+= E | Conviver com: faltou a preposição. O correto é com quem ou com os quais.
+:::
+
+:::cp me
+Unindo-se "O regulamento mudou" e "A punição se baseia no regulamento", com pronome relativo, obtém-se
+a) O regulamento que a punição se baseia mudou.
+b) O regulamento em que a punição se baseia mudou.
+c) O regulamento de que a punição se baseia mudou.
+d) O regulamento cuja punição se baseia mudou.
+e) O regulamento a que a punição se baseia mudou.
+= B | Basear-se em. A preposição vai para antes do relativo.
+:::
+
+:::cp me
+Em "As flores que enviou a embaixada murcharam", o pronome que é
+a) sujeito, porque está antes do verbo enviou.
+b) sujeito de murcharam.
+c) objeto indireto de enviou.
+d) adjunto adverbial de modo.
+e) objeto direto, porque a embaixada enviou as flores.
+= E | Enviou está no singular e concorda com embaixada, sujeito posposto.
+:::
+
+:::cp me
+Assinale a alternativa em que o relativo foi bem empregado para se referir a pessoa.
+a) O perito a quem recorremos confirmou a fraude.
+b) O perito quem confirmou a fraude viajou.
+c) O perito que recorremos confirmou a fraude.
+d) O perito quem recorremos confirmou a fraude.
+e) O perito a cujo recorremos confirmou a fraude.
+= A | Recorrer a, com pessoa: a quem. Na letra B, sem preposição, o correto é que confirmou.
+:::
