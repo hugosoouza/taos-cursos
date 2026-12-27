@@ -1,0 +1,224 @@
+---
+id: pmd-mat-1-a08
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Estruturas lógicas
+etapa: 8
+total: 32
+rotulo: Aula
+titulo: Tautologia, contradição e contingência
+tempo: 60
+objetivos: Definir tautologia, contradição e contingência ; Classificar pela última coluna ; Reconhecer as tautologias clássicas ; Relacionar cada tipo com a sua negação
+cobre: 2684-1:8
+---
+# Introdução
+
+*"Amanhã vai chover ou não vai."* A previsão nunca erra, e ninguém contrataria quem a fez. Frase que acerta sempre, em qualquer situação, é uma **tautologia**. Já *"Amanhã vai chover e não vai"* erra sempre: é uma **contradição**. Entre uma e outra ficam as frases normais, que dependem do tempo. São as **contingências**.
+
+A classificação só exige olhar a **última coluna** da tabela-verdade. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Só V:** tautologia. **Só F:** contradição. **Misturado:** contingência.
+- **P ∨ ¬P** é a tautologia mais famosa. **P ∧ ¬P**, a contradição.
+- **Negação** de tautologia é contradição, e vice-versa.
+- **Um único F** já impede a tautologia.
+:::
+
+# As três classes
+
+| Classe | Última coluna | Exemplo | Em palavras |
+|---|---|---|---|
+| **Tautologia** | só **V** | P ∨ ¬P | sempre verdadeira |
+| **Contradição** | só **F** | P ∧ ¬P | sempre falsa |
+| **Contingência** | V e F | P ∧ Q | depende |
+
+| P | ¬P | P ∨ ¬P | P ∧ ¬P |
+|---|---|---|---|
+| V | F | **V** | **F** |
+| F | V | **V** | **F** |
+
+As duas têm nome conhecido. **P ∨ ¬P** é o princípio do **terceiro excluído** em fórmula. **P ∧ ¬P** é o que o princípio da **não contradição** proíbe.
+
+A tautologia é verdadeira **pela forma**, e não pelo assunto. *O réu é culpado ou não é culpado* é verdadeira sem que se abra o processo. Por isso mesmo, não informa nada.
+
+:::pegadinha Verdadeira não é o mesmo que tautologia
+*"Brasília é a capital do Brasil"* é **verdadeira**, mas **não** é tautologia. É uma proposição simples, P, e a tabela de P tem um V e um F. Tautologia é a fórmula que dá V em **todas** as linhas.
+:::
+
+:::cp ce
+Toda proposição simples é uma contingência.
+= C | Certo. Sozinha, uma letra pode ser V ou F. A tabela tem as duas possibilidades, e por isso nenhuma simples é tautologia ou contradição pela forma.
+:::
+
+# Classificando pela tabela
+
+:::exemplo (P ∧ Q) → P
+Quatro linhas. A última coluna só tem V: **tautologia**.
+:::
+
+| P | Q | P ∧ Q | (P ∧ Q) → P |
+|---|---|---|---|
+| V | V | V | **V** |
+| V | F | F | **V** |
+| F | V | F | **V** |
+| F | F | F | **V** |
+
+:::exemplo (P ∨ Q) → P
+Parecida com a anterior, mas com *ou* no lugar do *e*. Há um F: **contingência**.
+:::
+
+| P | Q | P ∨ Q | (P ∨ Q) → P |
+|---|---|---|---|
+| V | V | V | **V** |
+| V | F | V | **V** |
+| F | V | V | **F** |
+| F | F | F | **V** |
+
+:::exemplo (P → Q) ∧ (P ∧ ¬Q)
+O primeiro parêntese diz que não ocorre V com F. O segundo diz que ocorre. As duas coisas não convivem: **contradição**.
+:::
+
+| P | Q | P → Q | P ∧ ¬Q | (P → Q) ∧ (P ∧ ¬Q) |
+|---|---|---|---|---|
+| V | V | V | F | **F** |
+| V | F | F | V | **F** |
+| F | V | V | F | **F** |
+| F | F | V | F | **F** |
+
+:::cp me
+A proposição (P → Q) ∨ P é
+a) uma contradição.
+b) uma contingência.
+c) equivalente a P.
+d) falsa quando P e Q são falsas.
+e) uma tautologia.
+= E | Para o ou ser falso, seria preciso P falsa e P → Q falsa. Mas, com P falsa, P → Q é verdadeira. Nunca dá F.
+:::
+
+# As tautologias que vale conhecer
+
+| Fórmula | Em palavras |
+|---|---|
+| P ∨ ¬P | é ou não é |
+| ¬(P ∧ ¬P) | não pode ser e não ser |
+| P → P | se é, é |
+| (P ∧ Q) → P | quem tem as duas tem uma |
+| P → (P ∨ Q) | quem tem uma tem ao menos uma |
+| [(P → Q) ∧ P] → Q | cumprida a condição, vem o resultado |
+| [(P → Q) ∧ ¬Q] → ¬P | faltou o resultado, faltou a condição |
+| (P → Q) ↔ (¬Q → ¬P) | a condicional e a contrapositiva |
+
+A sexta e a sétima reaparecem nas aulas de argumentação com nome próprio: *modus ponens* e *modus tollens*.
+
+:::macete Equivalência e tautologia
+Duas fórmulas são **equivalentes** quando ligá-las por **↔** dá uma **tautologia**. Faz sentido: se as duas colunas são iguais, a bicondicional é V em todas as linhas.
+:::
+
+:::cp ce
+A proposição P → (P ∧ Q) é uma tautologia.
+= E | Errado. Com P verdadeira e Q falsa, fica V → F, que é falsa. A tautologia parecida é (P ∧ Q) → P.
+:::
+
+# Negando cada classe
+
+| Proposição | A negação dela é |
+|---|---|
+| tautologia | **contradição** |
+| contradição | **tautologia** |
+| contingência | **contingência** |
+
+A negação troca V por F em toda a coluna. Coluna só com V vira coluna só com F. Coluna misturada continua misturada.
+
+**Combinações úteis**, sendo **T** uma tautologia e **C** uma contradição:
+
+| Fórmula | Resultado |
+|---|---|
+| T ∨ P | T |
+| T ∧ P | tem o valor de P |
+| C ∨ P | tem o valor de P |
+| C ∧ P | C |
+| C → P | T |
+| P → T | T |
+
+:::cp ce
+Se A é uma contradição, então A → B é uma tautologia, qualquer que seja a proposição B.
+= C | Certo. O antecedente é sempre falso, e a condicional com antecedente falso é verdadeira.
+:::
+
+# Resumo em pontos-chave
+
+- Tautologia: só V. Contradição: só F. Contingência: os dois.
+- Proposição verdadeira não é o mesmo que tautologia.
+- P ∨ ¬P e P → P são tautologias; P ∧ ¬P é contradição.
+- Um F basta para derrubar a tautologia; um V, para derrubar a contradição.
+- A negação troca tautologia por contradição e mantém a contingência.
+- A ↔ B tautologia quer dizer A equivalente a B.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+É uma tautologia a proposição
+a) P → (P ∧ Q)
+b) P ∧ Q
+c) P ∧ ¬P
+d) P → (P ∨ Q)
+e) P ↔ ¬P
+= D | Se P é verdadeira, P ∨ Q também é, e a condicional nunca fica falsa. As letras C e E são contradições, e as letras A e B dependem dos valores.
+:::
+
+:::cp ce
+A proposição "O suspeito fugiu e o suspeito não fugiu" é uma contradição.
+= C | Certo. Tem a forma P ∧ ¬P, falsa em todas as linhas.
+:::
+
+:::cp ce
+A frase "Se o preso confessa, então o preso confessa" é uma tautologia.
+= C | Certo. É P → P: V → V e F → F, sempre verdadeira.
+:::
+
+:::cp me
+A proposição P ↔ ¬P é
+a) uma tautologia.
+b) uma contingência.
+c) uma contradição.
+d) verdadeira quando P é falsa.
+e) equivalente a P.
+= C | P e ¬P têm sempre valores diferentes, e a bicondicional só é verdadeira com valores iguais.
+:::
+
+:::cp ce
+Se a tabela-verdade de uma proposição tem 7 linhas verdadeiras e 1 falsa, a proposição é uma tautologia.
+= E | Errado. Uma linha falsa basta para que seja contingência.
+:::
+
+:::cp me
+A negação de uma contingência é
+a) uma tautologia.
+b) uma contingência.
+c) uma contradição.
+d) uma tautologia ou uma contradição, conforme o caso.
+e) uma sentença aberta.
+= B | A coluna misturada, depois da troca de V por F, continua misturada.
+:::
+
+:::cp ce
+A proposição (P ∨ ¬P) ∧ Q é uma tautologia, porque contém a tautologia P ∨ ¬P.
+= E | Errado. T ∧ Q tem o valor de Q. Quando Q é falsa, a proposição é falsa.
+:::
+
+:::cp me
+A proposição ¬(P ∧ Q) ∨ P é
+a) uma tautologia.
+b) uma contradição.
+c) uma contingência.
+d) equivalente a P ∧ Q.
+e) falsa quando P é falsa.
+= A | Para ser falsa, precisaria de P falsa e P ∧ Q verdadeira, o que não ocorre.
+:::

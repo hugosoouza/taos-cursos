@@ -1,0 +1,214 @@
+---
+id: pmd-mat-1-a19
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Lógica de argumentação
+etapa: 19
+total: 32
+rotulo: Aula
+titulo: Inferências lógicas: as regras na prática
+tempo: 60
+objetivos: Aplicar as regras de inferência ; Combinar duas regras em sequência ; Usar equivalências dentro do argumento ; Reconhecer o dilema
+cobre: 2684-1:19
+---
+# Introdução
+
+O detetive de romance olha para a lama no sapato e anuncia: *"O senhor esteve no jardim."* A plateia aplaude. A lógica pergunta quais eram as premissas: *"Só há lama no jardim. Há lama no sapato."* Então, sim: **inferência** correta. Sem a primeira premissa, era chute com bigode.
+
+**Inferir** é tirar de informações dadas uma conclusão **obrigatória**. As regras de inferência são os passos permitidos. São poucas, e cada uma tem nome. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Condicional + primeira parte V:** sai a segunda.
+- **Condicional + segunda parte F:** sai a negação da primeira.
+- ***Ou* + uma parte F:** sai a outra.
+- ***E* verdadeiro:** pode separar as partes.
+- **Duas condicionais que se tocam:** encadeie.
+:::
+
+# O quadro das regras
+
+O traço de *logo* é indicado por **∴**.
+
+| Regra | Forma | Exemplo |
+|---|---|---|
+| ***modus ponens*** | P → Q; P ∴ **Q** | Se treino, durmo. Treinei. Logo, dormi. |
+| ***modus tollens*** | P → Q; ¬Q ∴ **¬P** | Se treino, durmo. Não dormi. Logo, não treinei. |
+| **silogismo hipotético** | P → Q; Q → R ∴ **P → R** | Se treino, durmo. Se durmo, rendo. Logo, se treino, rendo. |
+| **silogismo disjuntivo** | P ∨ Q; ¬P ∴ **Q** | Leio ou durmo. Não li. Logo, dormi. |
+| **simplificação** | P ∧ Q ∴ **P** | Leio e durmo. Logo, leio. |
+| **conjunção** | P; Q ∴ **P ∧ Q** | Li. Dormi. Logo, li e dormi. |
+| **adição** | P ∴ **P ∨ Q** | Li. Logo, li ou dormi. |
+
+A **adição** parece inútil, mas cai: de *"Li"* conclui-se *"Li ou fui à Lua"*. O *ou* só precisa de uma parte verdadeira.
+
+:::pegadinha O "ou" com uma parte verdadeira
+*Leio ou durmo. Li. Logo, não dormi.* **Inválido.** O *ou* aceita as duas. Só o ***ou... ou*** permitiria excluir a segunda parte.
+:::
+
+:::cp me
+"Rui estuda ou trabalha. Rui estuda." Dessas premissas, pode-se concluir que
+a) Rui não trabalha.
+b) nada se sabe sobre Rui trabalhar.
+c) Rui trabalha.
+d) Rui estuda e trabalha.
+e) Rui não estuda.
+= B | O ou é verdadeiro com uma parte ou com as duas. A primeira já o garante, e a segunda fica em aberto.
+:::
+
+# Encadear duas regras
+
+:::exemplo Três premissas, dois passos
+**Premissas:** 1. Se há vestígio, então há perícia. 2. Se há perícia, então há laudo. 3. Não há laudo.
+
+**Passo 1**, *modus tollens* em 2 e 3: **não há perícia**.
+
+**Passo 2**, *modus tollens* em 1 com o resultado: **não há vestígio**.
+:::
+
+:::exemplo Misturando regras
+**Premissas:** 1. O vigia dormiu ou o portão falhou. 2. Se o portão falhou, então o técnico foi chamado. 3. O técnico não foi chamado.
+
+**Passo 1**, *modus tollens* em 2 e 3: **o portão não falhou**.
+
+**Passo 2**, silogismo disjuntivo em 1: **o vigia dormiu**. Alguém vai ter uma conversa.
+:::
+
+:::cp ce
+Das premissas "Se Ana fala, Beto cala", "Se Beto cala, Caio ri" e "Ana fala", conclui-se "Caio ri".
+= C | Certo. Dois modus ponens seguidos: Beto cala, e então Caio ri.
+:::
+
+:::cp ce
+Das premissas "Se Ana fala, Beto cala" e "Beto cala ou Caio ri" e "Caio não ri", conclui-se "Ana fala".
+= E | Errado. Do ou, conclui-se que Beto cala. Mas isso é a segunda parte da condicional: afirmá-la não garante a primeira.
+:::
+
+# Equivalência dentro do argumento
+
+Às vezes a premissa está na forma errada para a regra. **Troque por uma equivalente.**
+
+:::exemplo Ou vira se
+**Premissas:** 1. Não chove ou a rua alaga. 2. Chove.
+
+A primeira equivale a *"Se chove, então a rua alaga"*. Com 2, *modus ponens*: **a rua alaga**.
+:::
+
+:::exemplo Contrapositiva para encaixar
+**Premissas:** 1. Se é denúncia anônima, então não há testemunha. 2. Se não é denúncia anônima, então há registro. 3. Há testemunha.
+
+Contrapositiva de 1: *se há testemunha, então não é anônima*. Com 3: **não é anônima**. Com 2: **há registro**.
+:::
+
+:::cp me
+"Se não pago a taxa, perco a vaga. Não perdi a vaga." Logo,
+a) não paguei a taxa.
+b) paguei a taxa e perdi a vaga.
+c) nada se conclui sobre a taxa.
+d) a taxa foi dispensada.
+e) paguei a taxa.
+= E | Modus tollens: a negação da segunda parte nega a primeira. A negação de não pago é pago.
+:::
+
+# Dilema
+
+Duas condicionais e um *ou* que cobre os dois antecedentes.
+
+**P → R; Q → R; P ∨ Q ∴ R**
+
+*Se vou de ônibus, chego tarde. Se vou de carro, chego tarde. Vou de ônibus ou de carro. Logo, chego tarde.* Qualquer morador de cidade grande conhece essa regra pela experiência.
+
+Na versão com resultados diferentes: **P → R; Q → S; P ∨ Q ∴ R ∨ S**.
+
+:::cp ce
+Das premissas "Se confessa, é preso", "Se não confessa, é preso", conclui-se "É preso".
+= C | Certo. Confessa ou não confessa cobre todos os casos. Nos dois, o resultado é o mesmo.
+:::
+
+:::cp me
+"Se é sábado, Lia corre. Se é domingo, Lia nada. Hoje é sábado ou domingo." Conclui-se que
+a) Lia corre ou nada.
+b) Lia corre e nada.
+c) Lia corre.
+d) Lia nada.
+e) Lia não corre nem nada.
+= A | Não se sabe qual dos dias é, e por isso o resultado fica com ou.
+:::
+
+# Resumo em pontos-chave
+
+- Modus ponens: P → Q e P dão Q.
+- Modus tollens: P → Q e ¬Q dão ¬P.
+- Silogismo disjuntivo: P ou Q e ¬P dão Q.
+- Encadeamento: P → Q e Q → R dão P → R.
+- E verdadeiro separa; proposição verdadeira aceita qualquer ou.
+- Premissa que não encaixa: troque pela equivalente.
+- Dilema: os dois caminhos levam ao mesmo lugar.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+"Se o sensor falha, a luz pisca. Se a luz pisca, o técnico vem. O sensor falhou." Conclui-se que
+a) a luz pisca e o técnico não vem.
+b) o técnico não vem.
+c) a luz pisca e o técnico vem.
+d) a luz não pisca.
+e) nada se sabe sobre o técnico.
+= C | Dois modus ponens em sequência.
+:::
+
+:::cp ce
+Do fato de que "Nilo é cabo" é verdadeira, pode-se inferir que "Nilo é cabo ou Nilo é astronauta" é verdadeira.
+= C | Certo. É a adição: basta uma parte verdadeira para o ou.
+:::
+
+:::cp ce
+De "Nilo é cabo ou é soldado" e "Nilo é cabo", infere-se que Nilo não é soldado, segundo as regras da lógica proposicional.
+= E | Errado. O ou é inclusivo. A conclusão exigiria ou...ou, ou outra premissa que dissesse que ninguém é as duas coisas.
+:::
+
+:::cp me
+O argumento "P → Q; R → ¬Q; P; logo, ¬R" é
+a) inválido, porque afirma a segunda parte da condicional.
+b) inválido, porque R não aparece na primeira premissa.
+c) válido, apenas se R for falsa.
+d) válido, por modus ponens e, depois, modus tollens.
+e) uma contradição entre as premissas.
+= D | P dá Q. Com Q verdadeira, ¬Q é falsa, e R → ¬Q obriga R a ser falsa.
+:::
+
+:::cp ce
+Das premissas "Não corro ou canso" e "Corro", conclui-se "Canso".
+= C | Certo. A primeira equivale a se corro, então canso. Ou, direto: não corro é falsa, e sobra canso.
+:::
+
+:::cp me
+"O réu mentiu, ou a testemunha se enganou. Se a testemunha se enganou, então a luz estava apagada. A luz estava acesa." Logo,
+a) o réu não mentiu.
+b) o réu mentiu.
+c) a testemunha se enganou.
+d) o réu e a testemunha mentiram.
+e) nada se conclui sobre o réu.
+= B | Luz acesa nega luz apagada: a testemunha não se enganou. No ou, sobra a outra parte.
+:::
+
+:::cp ce
+De "Se é feriado, a loja fecha" e "A loja abriu", conclui-se que não é feriado.
+= C | Certo. Abriu é a negação de fecha. É modus tollens.
+:::
+
+:::cp me
+"Se Davi viaja, então Eva fica. Se Eva fica, então Fábio não sai. Fábio saiu." Conclui-se que
+a) Davi viaja e Eva não fica.
+b) Davi não viaja e Eva fica.
+c) Davi viaja e Eva fica.
+d) só se sabe que Eva não fica.
+e) Davi não viaja e Eva não fica.
+= E | Fábio saiu nega a última parte. Volta-se pela cadeia: Eva não fica, Davi não viaja.
+:::

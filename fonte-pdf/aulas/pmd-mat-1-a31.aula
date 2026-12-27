@@ -1,0 +1,237 @@
+---
+id: pmd-mat-1-a31
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Raciocínio lógico
+etapa: 31
+total: 32
+rotulo: Aula
+titulo: Princípio da casa dos pombos
+tempo: 60
+objetivos: Entender o pior caso ; Garantir repetição em um grupo ; Calcular retiradas mínimas de meias, bolas e cartas ; Diferenciar repetir de completar
+cobre: 2684-1:31
+---
+# Introdução
+
+Dez pombos chegam a um pombal de nove casas. **Alguma casa terá pelo menos dois.** Ninguém sabe qual casa, nem quais pombos. Mas é garantido. O princípio inteiro cabe nesse pombal, e mesmo assim rende boas questões, porque o difícil é descobrir **quem são os pombos** e **quantas são as casas**.
+
+Ele também se chama **princípio das gavetas** ou **de Dirichlet**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Palavras de alerta: ***garantir*, *com certeza*, *no mínimo quantos*.**
+- Pense no **pior caso** e some **1**.
+- Para ter **2 iguais**: número de **tipos + 1**.
+- O total de peças no saco, muitas vezes, está lá só para distrair.
+:::
+
+# O princípio
+
+:::doc Casa dos pombos
+Se há **mais** objetos do que categorias, ao menos uma categoria recebe **dois ou mais** objetos.
+:::
+
+| Grupo | Pombos | Casas | Garantia |
+|---|---|---|---|
+| 13 pessoas | pessoas | 12 meses | 2 no mesmo mês |
+| 8 pessoas | pessoas | 7 dias da semana | 2 nascidas no mesmo dia da semana |
+| 367 pessoas | pessoas | 366 dias | 2 aniversários na mesma data |
+
+Com **12** pessoas, seria possível um aniversário em cada mês. A garantia só começa na **13ª**.
+
+:::pegadinha Garantir não é acontecer
+Em um grupo de 5 pessoas **pode** haver duas do mesmo mês. O princípio não proíbe a sorte. Ele diz a partir de que número a sorte deixa de ser necessária.
+:::
+
+:::cp ce
+Em um grupo de 12 pessoas, é certo que ao menos duas fazem aniversário no mesmo mês.
+= E | Errado. É possível que cada uma tenha um mês diferente. A certeza exige 13 pessoas.
+:::
+
+:::cp ce
+Em um grupo de 30 pessoas, é certo que ao menos duas nasceram no mesmo dia do mês, considerando os dias de 1 a 31.
+= E | Errado. São 31 dias possíveis para 30 pessoas. A certeza exige 32.
+:::
+
+# O pior caso
+
+O raciocínio é o do **azarado**: retire as peças como se a sorte fizesse de tudo para atrapalhar. Quando não houver mais como atrapalhar, some **1**.
+
+:::exemplo Meias no escuro
+Uma gaveta tem 10 meias pretas, 8 brancas e 6 cinza. Quantas retirar, no escuro, para ter certeza de um **par da mesma cor**?
+
+**Azarado:** sai uma de cada cor. São 3 meias, e nenhum par. A **4ª** repete alguma cor. Resposta: **4**.
+:::
+
+As quantidades 10, 8 e 6 **não** entraram na conta. Bastou o número de cores.
+
+:::cp me
+Uma caixa tem 20 canetas azuis, 15 pretas, 10 vermelhas e 5 verdes. O menor número de canetas a retirar, sem olhar, para garantir duas da mesma cor é
+a) 2.
+b) 4.
+c) 5.
+d) 16.
+e) 46.
+= C | São quatro cores. No pior caso, saem quatro canetas diferentes, e a quinta repete.
+:::
+
+# Uma cor escolhida
+
+Se a pergunta quer uma cor **determinada**, o azarado retira **todas as outras** antes.
+
+:::exemplo Duas pretas
+Mesma gaveta: 10 pretas, 8 brancas e 6 cinza. Quantas retirar para garantir **duas pretas**?
+
+**Azarado:** saem as 8 brancas e as 6 cinza, 14 meias. Depois, só há pretas. Mais duas: **16**.
+:::
+
+:::exemplo Uma de cada cor
+Quantas retirar para garantir ao menos **uma de cada cor**?
+
+**Azarado:** esgota as duas cores **mais numerosas**, 10 + 8 = 18. A próxima é da terceira cor: **19**.
+:::
+
+| Objetivo | Pior caso | Resposta |
+|---|---|---|
+| **2 iguais**, qualquer cor | uma de cada: 3 | **4** |
+| **2 pretas** | 8 + 6, e uma preta: 15 | **16** |
+| **1 de cada cor** | 10 + 8 = 18 | **19** |
+| **2 cores diferentes** | todas as 10 pretas | **11** |
+
+:::macete Qual cor o azarado esgota
+Para garantir **cores diferentes** ou **todas as cores**, ele começa pelas **mais numerosas**. As pequenas ficam por último.
+:::
+
+:::cp ce
+Em uma urna com 7 bolas azuis e 4 brancas, é preciso retirar 8 bolas para garantir ao menos uma branca.
+= C | Certo. No pior caso, saem antes as sete azuis. A oitava é branca.
+:::
+
+:::cp ce
+Na mesma urna, é preciso retirar 8 bolas para garantir ao menos uma azul.
+= E | Errado. O pior caso esgota as quatro brancas. Bastam 5 retiradas.
+:::
+
+# Cartas
+
+Um baralho comum tem **52** cartas: **4 naipes** com **13 valores** cada.
+
+| Garantir | Pior caso | Resposta |
+|---|---|---|
+| 2 do mesmo **naipe** | 4 | **5** |
+| 2 do mesmo **valor** | 13 | **14** |
+| 1 carta de **copas** | 39 | **40** |
+| 1 **ás** | 48 | **49** |
+
+:::cp me
+De um baralho de 52 cartas, o número mínimo de cartas a retirar, sem ver, para garantir que haja ao menos dois naipes diferentes é
+a) 2.
+b) 5.
+c) 13.
+d) 14.
+e) 40.
+= D | No pior caso, saem as 13 cartas de um naipe. A décima quarta é de outro.
+:::
+
+# Pares de sapatos e luvas
+
+Aqui há uma diferença: o par exige um **direito** e um **esquerdo**.
+
+:::exemplo Luvas
+Uma caixa tem 6 pares de luvas pretas, todas do mesmo modelo: 6 direitas e 6 esquerdas. Quantas retirar para garantir **um par** que sirva nas duas mãos?
+
+**Azarado:** saem as 6 direitas. A **7ª** é esquerda. Resposta: **7**. Se fossem meias, bastariam **2**.
+:::
+
+:::cp ce
+Em uma gaveta com meias de uma só cor, sem diferença entre pé direito e esquerdo, retirar duas meias garante um par.
+= C | Certo. Há uma só categoria, e a segunda meia já repete a primeira.
+:::
+
+# Resumo em pontos-chave
+
+- Mais pombos que casas: alguma casa tem dois ou mais.
+- Pior caso, mais um.
+- Dois iguais quaisquer: número de tipos mais um.
+- Cor determinada: esgote todas as outras.
+- Todas as cores: esgote todas, menos a que tem menos peças, e some um.
+- Garantir é diferente de ser possível.
+- Luvas e sapatos têm lado.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O menor número de pessoas que garante duas nascidas no mesmo dia da semana é
+a) 2.
+b) 7.
+c) 8.
+d) 14.
+e) 15.
+= C | São sete dias. A oitava pessoa repete algum.
+:::
+
+:::cp me
+Uma urna tem 5 bolas vermelhas, 6 verdes e 9 amarelas. O menor número de bolas a retirar para garantir ao menos uma de cada cor é
+a) 4.
+b) 12.
+c) 15.
+d) 16.
+e) 20.
+= D | O pior caso esgota as duas cores mais numerosas: 9 + 6 = 15. A décima sexta é vermelha.
+:::
+
+:::cp me
+Na mesma urna, o menor número de retiradas para garantir uma bola vermelha é
+a) 4.
+b) 6.
+c) 10.
+d) 15.
+e) 16.
+= E | Antes dela podem sair as 6 verdes e as 9 amarelas. A décima sexta é vermelha.
+:::
+
+:::cp ce
+Na mesma urna, retirar 4 bolas garante duas da mesma cor.
+= C | Certo. São três cores. A quarta bola repete uma delas.
+:::
+
+:::cp ce
+Em uma turma de 40 alunos, há com certeza dois que fazem aniversário no mesmo mês.
+= C | Certo. São mais de 12 pessoas para 12 meses.
+:::
+
+:::cp me
+Um molho tem 6 chaves, e só uma abre a porta. O número mínimo de tentativas que garante identificar a chave certa, ainda que sem testá-la na fechadura, é
+a) 1.
+b) 3.
+c) 4.
+d) 5.
+e) 6.
+= D | No pior caso, as cinco primeiras testadas falham, e a sexta só pode ser a certa. Para abrir a porta, seria preciso ainda usá-la.
+:::
+
+:::cp ce
+De um baralho de 52 cartas, retirar 13 garante duas de mesmo valor.
+= E | Errado. No pior caso, saem os 13 valores, um de cada. A garantia vem com a 14ª.
+:::
+
+:::cp ce
+Se há 9 pombos em 9 casas, então cada casa tem exatamente um pombo.
+= E | Errado. Podem estar todos na mesma casa. Com nove para nove, o princípio não garante repetição, mas também não a impede.
+:::
+
+:::cp me
+Uma caixa tem 4 pares de sapatos de modelos diferentes, com os 8 pés soltos. O menor número de pés a retirar para garantir um par completo é
+a) 2.
+b) 4.
+c) 5.
+d) 7.
+e) 8.
+= C | As casas são os quatro modelos. No pior caso, sai um pé de cada. O quinto completa um par.
+:::

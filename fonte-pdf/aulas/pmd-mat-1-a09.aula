@@ -1,0 +1,221 @@
+---
+id: pmd-mat-1-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Estruturas lógicas
+etapa: 9
+total: 32
+rotulo: Aula
+titulo: Tautologia: métodos rápidos
+tempo: 60
+objetivos: Testar tautologia sem montar a tabela ; Usar o método do absurdo ; Testar contradição e contingência ; Resolver questões com frases ; Lidar com três letras
+cobre: 2684-1:9
+---
+# Introdução
+
+Para provar que nenhum pneu do caminhão está furado, é preciso olhar todos. Para provar que **algum** está, basta achar um. O teste rápido de tautologia parte daí: em vez de conferir as oito linhas, você **caça o F**. Achou, não é tautologia. Provou que ele não pode existir, é.
+
+A aula transforma essa ideia em método e resolve questões do tipo que toma tempo de quem monta tabela inteira. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Suponha que a fórmula é falsa.** Siga as consequências.
+- **Deu contradição?** É **tautologia**.
+- **Não deu?** Você achou a linha do F: **não** é.
+- Para testar **contradição**, suponha que é **verdadeira**.
+:::
+
+# O método do absurdo
+
+**Passo a passo:**
+
+1. Ache o **conectivo principal**.
+2. Suponha que o resultado é **F**.
+3. Distribua os valores obrigatórios.
+4. Veja se aparece uma letra com **dois valores**.
+
+O método funciona melhor quando o principal é **→** ou **∨**, porque o F deles é **único**: V → F e F ∨ F.
+
+:::exemplo É tautologia: [(P → Q) ∧ P] → Q
+**Suponha F.** Então, (P → Q) ∧ P = **V** e Q = **F**.
+
+*E* verdadeiro: P → Q = V e P = **V**.
+
+Mas V → F é **F**, e não V. **Contradição.** O F é impossível: **tautologia**.
+:::
+
+:::exemplo Não é tautologia: [(P → Q) ∧ Q] → P
+**Suponha F.** Então, (P → Q) ∧ Q = **V** e P = **F**.
+
+*E* verdadeiro: Q = **V** e P → Q = V. Com P = F e Q = V, P → Q é mesmo V.
+
+**Tudo combina.** A linha P = F, Q = V dá F. É **contingência**.
+:::
+
+:::cp me
+Pelo método do absurdo, a proposição (P ∧ Q) → (P ∨ Q)
+a) é uma contingência, porque é falsa quando P e Q são falsas.
+b) é uma contradição, porque e e ou são conectivos opostos.
+c) é uma contingência, porque é falsa quando só uma das letras é verdadeira.
+d) é uma tautologia, porque exigiria P e Q verdadeiras e falsas ao mesmo tempo.
+e) não pode ser classificada sem a tabela completa.
+= D | Para ser falsa, P ∧ Q teria de ser V, com as duas letras V, e P ∨ Q teria de ser F, com as duas F. Impossível.
+:::
+
+# Quando o principal é "e" ou "se, e somente se"
+
+O F do ***e*** pode ocorrer de três modos, e o método fica comprido. Melhor pensar assim: **A ∧ B só é tautologia se A e B forem, cada uma, tautologias**. Ache um F em qualquer das duas, e acabou.
+
+Na **bicondicional**, compare os dois lados: são **equivalentes**? Se forem, é tautologia. Se um for a **negação** do outro, é contradição. Se nem uma coisa nem outra, contingência.
+
+:::exemplo Compare os lados
+**(P → Q) ↔ (¬P ∨ Q):** as duas colunas são V F V V. Equivalentes: **tautologia**.
+
+**(P ∧ Q) ↔ (¬P ∨ ¬Q):** a primeira é V F F F; a segunda, F V V V. Opostas: **contradição**.
+
+**(P → Q) ↔ (Q → P):** V F V V e V V F V. Nem iguais, nem opostas: **contingência**.
+:::
+
+:::cp ce
+A proposição (P → Q) ↔ (P ∧ ¬Q) é uma contradição.
+= C | Certo. P ∧ ¬Q é verdadeira só em V F, a única linha em que P → Q é falsa. Os lados são opostos em todas as linhas.
+:::
+
+# Testar a contradição
+
+Aqui se inverte: suponha **V** e procure o choque.
+
+:::exemplo (P ∧ Q) ∧ ¬(P ∨ Q)
+**Suponha V.** Então, P ∧ Q = V, com P = V e Q = V. E ¬(P ∨ Q) = V, com P ∨ Q = F, isto é, P = F e Q = F.
+
+**Choque.** O V é impossível: **contradição**.
+:::
+
+:::cp ce
+A proposição (P ∨ Q) ∧ ¬P é uma contradição.
+= E | Errado. Com P falsa e Q verdadeira, P ∨ Q é V e ¬P é V. Há uma linha verdadeira: é contingência.
+:::
+
+# Três letras sem oito linhas
+
+:::exemplo [(P → Q) ∧ (Q → R)] → (P → R)
+**Suponha F.** Então, o antecedente é V e **P → R = F**.
+
+P → R = F: **P = V, R = F**.
+
+Antecedente V: P → Q = V, com P = V, então **Q = V**. E Q → R = V, com Q = V, então **R = V**.
+
+R seria F e V. **Choque: tautologia.** É o encadeamento: se P leva a Q e Q leva a R, P leva a R.
+:::
+
+:::exemplo (P → R) → (P ∨ Q → R)
+**Suponha F.** P → R = V e (P ∨ Q) → R = F.
+
+Da segunda: P ∨ Q = V e **R = F**. Da primeira, com R = F: **P = F**. Então, para P ∨ Q ser V, **Q = V**.
+
+Nenhum choque: a linha P = F, Q = V, R = F dá F. **Contingência.**
+:::
+
+:::cp me
+A proposição (P → Q) → [(P ∧ R) → Q] é
+a) uma contradição.
+b) uma tautologia.
+c) uma contingência, falsa se R é falsa.
+d) uma contingência, falsa se Q é falsa.
+e) equivalente a P ∧ Q.
+= B | Para ser falsa: P → Q = V, P ∧ R = V e Q = F. Então P = V e R = V. Mas V → F é F, e não V. Choque.
+:::
+
+# Frases em vez de letras
+
+A banca escreve a tautologia em português. Traduza e teste.
+
+- *"Se Ana é cabo e Beto é sargento, então Ana é cabo."* (P ∧ Q) → P: **tautologia**.
+- *"Se Ana é cabo ou Beto é sargento, então Ana é cabo."* (P ∨ Q) → P: **contingência**.
+- *"Ana é cabo ou, se Ana é cabo, então Beto é sargento."* P ∨ (P → Q): **tautologia**.
+
+:::pegadinha Negação escondida
+*"Lia está presente ou Lia está ausente."* É P ∨ ¬P, porque **ausente** é a negação de **presente**. Já *"Lia é alta ou Lia é baixa"* **não** é tautologia: há quem tenha estatura média. Palavra de sentido contrário só serve de negação quando **não existe meio-termo**.
+:::
+
+:::cp ce
+A frase "A porta está aberta ou a porta está fechada", tomando-se fechada como não aberta, é uma tautologia.
+= C | Certo. O enunciado define fechada como a negação de aberta. A forma é P ∨ ¬P.
+:::
+
+# Resumo em pontos-chave
+
+- Suponha F para testar tautologia; suponha V para testar contradição.
+- Choque de valores confirma; valores compatíveis derrubam.
+- O método é direto quando o principal é a condicional ou o ou.
+- Bicondicional: lados iguais, tautologia; lados opostos, contradição.
+- A ∧ B só é tautologia se as duas forem.
+- Contrário de sentido só é negação quando não há meio-termo.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+É uma tautologia
+a) [(P ∨ Q) ∧ P] → Q
+b) [(P → Q) ∧ Q] → P
+c) [(P ∨ Q) ∧ ¬P] → Q
+d) [(P → Q) ∧ ¬P] → ¬Q
+e) (P ∨ Q) → (P ∧ Q)
+= C | Na letra C, supor F leva a P falsa, Q falsa e P ∨ Q verdadeira: choque. Nas outras, existe linha falsa. Na letra A, por exemplo, P verdadeira e Q falsa.
+:::
+
+:::cp ce
+A proposição P ∨ (P → Q) é uma tautologia.
+= C | Certo. Para ser falsa, P seria falsa e P → Q falsa. Mas, com P falsa, a condicional é verdadeira.
+:::
+
+:::cp ce
+Se A é tautologia e B é contingência, então A ∧ B é tautologia.
+= E | Errado. A ∧ B tem o valor de B, que às vezes é falsa. É contingência.
+:::
+
+:::cp me
+A proposição ¬P ∧ ¬(P → Q) é
+a) uma contradição.
+b) uma tautologia.
+c) uma contingência.
+d) verdadeira quando P é falsa.
+e) verdadeira quando Q é falsa.
+= A | ¬(P → Q) só é verdadeira com P verdadeira e Q falsa. Mas ¬P exige P falsa. Nunca as duas ao mesmo tempo.
+:::
+
+:::cp ce
+A frase "Se Rui viaja ou Lia viaja, então Rui viaja" é uma tautologia.
+= E | Errado. É (P ∨ Q) → P, falsa quando só Lia viaja.
+:::
+
+:::cp me
+Para mostrar que uma proposição com três letras não é tautologia, basta
+a) encontrar uma linha em que ela seja verdadeira.
+b) mostrar que metade das linhas é falsa.
+c) montar as oito linhas e contar as verdadeiras.
+d) mostrar que as três letras podem ser falsas.
+e) encontrar uma linha em que ela seja falsa.
+= E | Tautologia exige V em todas as linhas. Um único F já a desmente.
+:::
+
+:::cp ce
+A proposição ¬(P ∧ Q) ↔ (¬P ∨ ¬Q) é uma tautologia.
+= C | Certo. Os dois lados têm a mesma coluna, F V V V. É uma das leis de De Morgan, tema da próxima aula.
+:::
+
+:::cp me
+A proposição (P → Q) ∧ (P → ¬Q) é
+a) uma contingência, verdadeira quando P é falsa.
+b) uma contradição, porque Q e ¬Q não ocorrem juntas.
+c) uma tautologia, porque as duas condicionais se completam.
+d) uma contingência, verdadeira quando P é verdadeira.
+e) equivalente a Q.
+= A | Com P falsa, as duas condicionais são verdadeiras. Com P verdadeira, uma delas é falsa. A proposição tem a mesma tabela de ¬P.
+:::

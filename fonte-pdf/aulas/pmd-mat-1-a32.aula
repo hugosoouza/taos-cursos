@@ -1,0 +1,212 @@
+---
+id: pmd-mat-1-a32
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Raciocínio lógico
+etapa: 32
+total: 32
+rotulo: Aula
+titulo: Princípio da casa dos pombos: forma geral
+tempo: 60
+objetivos: Garantir três ou mais na mesma categoria ; Calcular o maior mínimo pela divisão ; Encontrar as casas em problemas disfarçados ; Lidar com categorias que se esgotam
+cobre: 2684-1:32
+---
+# Introdução
+
+A aula anterior garantiu **dois** pombos na mesma casa. E se o síndico do pombal quiser **três**? Ou cinco? A conta é quase a mesma, e a parte nova está em **duas perguntas inversas**: quantos objetos são necessários para garantir *k* repetidos, e quantos repetidos estão garantidos com *n* objetos.
+
+Esta aula fecha o raciocínio lógico do curso. O gabarito comentado das questões está no fim.
+
+:::macete Como o assunto costuma ser cobrado
+- **Garantir k na mesma casa:** (k − 1) × casas + 1.
+- **Com n objetos em c casas:** divida e **arredonde para cima**.
+- Se uma cor tem **menos** de k − 1 peças, o azarado só pode usar as que existem.
+- Compare sempre a **13ª**, a **25ª** e a **37ª** pessoa: 2, 3 e 4 no mesmo mês.
+:::
+
+# Garantir k repetidos
+
+O azarado enche cada casa com **k − 1** objetos, o máximo sem atingir a meta. O seguinte completa.
+
+:::doc Fórmula
+**mínimo = (k − 1) × (número de casas) + 1**
+:::
+
+| Garantir no mesmo mês | Conta | Pessoas |
+|---|---|---|
+| **2** pessoas | 1 × 12 + 1 | **13** |
+| **3** pessoas | 2 × 12 + 1 | **25** |
+| **4** pessoas | 3 × 12 + 1 | **37** |
+| **5** pessoas | 4 × 12 + 1 | **49** |
+
+:::exemplo Três do mesmo naipe
+De um baralho, quantas cartas garantem **três** do mesmo naipe? No pior caso, **duas** de cada um dos 4 naipes: 8. A **9ª** completa três.
+:::
+
+:::cp me
+O menor número de pessoas que garante três nascidas no mesmo dia da semana é
+a) 8.
+b) 14.
+c) 15.
+d) 21.
+e) 22.
+= C | No pior caso, há duas pessoas em cada um dos sete dias, 14 no total. A décima quinta completa três.
+:::
+
+# A pergunta inversa
+
+Com **n** objetos em **c** casas, alguma casa tem pelo menos **n ÷ c, arredondado para cima**.
+
+:::exemplo Cem pessoas
+Em um grupo de 100, quantas, no mínimo, fazem aniversário no mesmo mês, com certeza?
+
+100 ÷ 12 = 8, com resto 4. Se cada mês tivesse no máximo 8, seriam 96 pessoas. Sobram 4. Então algum mês tem **pelo menos 9**.
+:::
+
+:::pegadinha Divisão exata não ganha mais um
+Com **96** pessoas, a garantia é **8**, e não 9. O arredondamento para cima só muda o número quando há **resto**.
+:::
+
+:::cp ce
+Em um grupo de 60 pessoas, há com certeza um mês com pelo menos 5 aniversariantes.
+= C | Certo. 60 ÷ 12 = 5. Se todos os meses tivessem no máximo 4, haveria no máximo 48 pessoas.
+:::
+
+:::cp ce
+Em um grupo de 60 pessoas, há com certeza um mês com pelo menos 6 aniversariantes.
+= E | Errado. É possível que cada mês tenha exatamente 5.
+:::
+
+# Quando a categoria se esgota
+
+A fórmula supõe que **há peças suficientes** em cada casa. Se não há, o azarado usa o que tem.
+
+:::exemplo Cinco da mesma cor
+Uma urna tem 10 bolas azuis, 7 brancas e 3 pretas. Quantas retirar para garantir **5** da mesma cor?
+
+A fórmula daria 4 × 3 + 1 = 13. Mas só há **3** pretas. **Pior caso:** 4 azuis, 4 brancas e 3 pretas, 11 bolas. A próxima é azul ou branca e completa cinco: **12**.
+:::
+
+:::cp me
+Uma caixa tem 9 fichas verdes, 6 amarelas e 2 roxas. O menor número de fichas a retirar para garantir 4 da mesma cor é
+a) 4.
+b) 8.
+c) 9.
+d) 10.
+e) 16.
+= C | Pior caso: 3 verdes, 3 amarelas e as 2 roxas, 8 fichas. A nona é verde ou amarela e completa quatro.
+:::
+
+# Descobrir as casas
+
+Nas questões mais difíceis, o enunciado esconde as categorias.
+
+:::exemplo Restos da divisão
+Entre **quaisquer 4** números inteiros, há dois cuja **diferença** é múltipla de 3. As casas são os **restos** da divisão por 3: 0, 1 e 2. São três casas para quatro números. Dois têm o mesmo resto, e a diferença deles é divisível por 3.
+:::
+
+:::exemplo Pares de soma fixa
+De 1 a 10, quantos números diferentes escolher para garantir dois de **soma 11**? As casas são os pares {1, 10}, {2, 9}, {3, 8}, {4, 7} e {5, 6}. São **5** casas. Com **6** números, um par se completa.
+:::
+
+:::exemplo Combinações de respostas
+Uma prova tem 4 itens de certo ou errado, todos respondidos. São 2 × 2 × 2 × 2 = **16** gabaritos possíveis. Com **17** candidatos, dois terão marcado **tudo igual**.
+:::
+
+:::cp ce
+Entre quaisquer três números inteiros, há dois cuja soma é par.
+= C | Certo. As casas são par e ímpar. Entre três números, dois têm a mesma paridade, e a soma deles é par.
+:::
+
+:::cp me
+Uma lanchonete oferece 3 tipos de pão e 4 de recheio, e cada cliente escolhe um de cada. O menor número de clientes que garante dois pedidos iguais é
+a) 5.
+b) 8.
+c) 12.
+d) 13.
+e) 24.
+= D | São 3 × 4 = 12 pedidos possíveis. O décimo terceiro cliente repete algum.
+:::
+
+# Resumo em pontos-chave
+
+- Garantir k: encha cada casa com k menos 1 e some 1.
+- Com n objetos em c casas: divida e arredonde para cima.
+- Divisão exata não pede acréscimo.
+- Casa com poucas peças entra inteira no pior caso.
+- As casas podem ser restos, pares de números ou combinações.
+- Antes da conta, escreva quem são os pombos e quem são as casas.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Em um batalhão com 370 policiais, o número mínimo que certamente nasceu no mesmo mês, em algum mês do ano, é
+a) 12.
+b) 13.
+c) 30.
+d) 31.
+e) 32.
+= D | 370 ÷ 12 = 30, com resto 10. Com no máximo 30 por mês, seriam 360. Algum mês tem pelo menos 31.
+:::
+
+:::cp ce
+O menor número de pessoas que garante quatro aniversariantes no mesmo mês é 37.
+= C | Certo. São três em cada mês, 36, mais uma.
+:::
+
+:::cp ce
+De um baralho de 52 cartas, retirar 16 garante cinco do mesmo naipe.
+= E | Errado. No pior caso, saem quatro de cada naipe, 16 cartas. A garantia vem com a 17ª.
+:::
+
+:::cp me
+Uma urna tem 12 bolas vermelhas, 12 azuis e 4 brancas. O menor número de retiradas para garantir 6 da mesma cor é
+a) 6.
+b) 14.
+c) 15.
+d) 16.
+e) 18.
+= C | Pior caso: 5 vermelhas, 5 azuis e as 4 brancas, 14 bolas. A décima quinta completa seis de uma cor.
+:::
+
+:::cp ce
+Se 25 viaturas são distribuídas por 6 companhias, alguma companhia recebe pelo menos 5.
+= C | Certo. 25 ÷ 6 = 4, com resto 1. Com no máximo quatro em cada, seriam 24.
+:::
+
+:::cp ce
+Se 25 viaturas são distribuídas por 6 companhias, toda companhia recebe pelo menos 4.
+= E | Errado. O princípio garante algo sobre alguma companhia, não sobre todas. Uma delas pode não receber nenhuma.
+:::
+
+:::cp me
+Escolhem-se números diferentes entre 1 e 20. A menor quantidade que garante dois números de soma 21 é
+a) 2.
+b) 10.
+c) 11.
+d) 12.
+e) 20.
+= C | Os pares de soma 21 são dez: {1, 20}, {2, 19}, até {10, 11}. Com onze números, um par se completa.
+:::
+
+:::cp ce
+Entre quaisquer seis números inteiros, há dois que deixam o mesmo resto na divisão por 5.
+= C | Certo. São cinco restos possíveis, de 0 a 4. O sexto número repete algum.
+:::
+
+:::cp me
+Um teste tem 3 questões, cada uma com 5 alternativas, e todos os candidatos respondem a todas. O menor número de candidatos que garante duas folhas de respostas iguais é
+a) 16.
+b) 18.
+c) 125.
+d) 126.
+e) 244.
+= D | São 5 × 5 × 5 = 125 folhas possíveis. O candidato 126 repete alguma.
+:::

@@ -1,0 +1,219 @@
+---
+id: pmd-mat-1-a17
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Lógica de argumentação
+etapa: 17
+total: 32
+rotulo: Aula
+titulo: Diagramas lógicos e negações: resolução de questões
+tempo: 65
+objetivos: Combinar duas ou mais frases em um só desenho ; Testar cada alternativa contra o diagrama ; Procurar contraexemplo ; Resolver itens de nível de prova
+cobre: 2684-1:17
+---
+# Introdução
+
+Aula de resolução. As questões foram escritas para esta aula, no formato de prova, e não reproduzem as do vídeo.
+
+O método tem cara de brincadeira de advogado: para cada alternativa, você tenta **desmenti-la** com um desenho que respeite as premissas. Conseguiu? Ela cai. Tentou de tudo e não conseguiu? É a resposta. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Desenhe **primeiro** o *todo* e o *nenhum*. **Por último**, o *algum*.
+- O *algum* só garante **um ponto**, e o ponto vai para o lugar **menos comprometedor**.
+- **Uma** posição que desminta a alternativa basta para eliminá-la.
+:::
+
+# Todo com todo
+
+*Todo A é B. Todo B é C.* Três círculos, um dentro do outro. **Conclusão: todo A é C.**
+
+:::fig Todo cabo é praça e toda praça é militar: todo cabo é militar.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" style="width:77mm;font-family:Inter,sans-serif"><ellipse cx="160" cy="92" rx="148" ry="80" fill="#eef4fc" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" /><ellipse cx="140" cy="100" rx="100" ry="56" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" /><ellipse cx="118" cy="108" rx="58" ry="30" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" /><text x="118" y="112" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Cabos</text><text x="188" y="78" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Praças</text><text x="160" y="30" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Militares</text></svg>
+:::
+
+:::exemplo Cuidado com a ordem
+*Todo A é B. Todo C é B.* Aqui, A e C estão **dentro de B**, mas nada se sabe **entre eles**. Podem estar separados, cruzados ou um dentro do outro. **Não há conclusão** sobre A e C.
+
+*Todo gato é animal. Todo cão é animal.* E nenhum gato virou cão por causa disso.
+:::
+
+:::cp me
+Todo perito é concursado. Todo delegado é concursado. É correto concluir que
+a) algum perito é delegado.
+b) nenhum perito é delegado.
+c) quem não é concursado não é perito nem delegado.
+d) todo concursado é perito ou delegado.
+e) todo perito é delegado.
+= C | Quem está fora do círculo maior está fora dos dois menores. Sobre a relação entre peritos e delegados, as frases nada informam.
+:::
+
+# Todo com nenhum
+
+*Todo A é B. Nenhum B é C.* A está dentro de B, e B está separado de C. **Conclusão: nenhum A é C.**
+
+:::fig Toda cobra é réptil e nenhum réptil é ave: nenhuma cobra é ave.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 140" style="width:82mm;font-family:Inter,sans-serif"><ellipse cx="110" cy="72" rx="98" ry="60" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" /><ellipse cx="100" cy="84" rx="56" ry="28" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" /><circle cx="275" cy="72" r="48" fill="#fdf1ef" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><text x="100" y="88" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Cobras</text><text x="110" y="34" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Répteis</text><text x="275" y="76" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Aves</text></svg>
+:::
+
+:::cp ce
+Se todo soldado é militar e nenhum militar é menor de idade, então nenhum soldado é menor de idade.
+= C | Certo. O círculo dos soldados está dentro do dos militares, que está separado do dos menores.
+:::
+
+:::cp ce
+Se todo soldado é militar e nenhum soldado é médico, então nenhum militar é médico.
+= E | Errado. O nenhum atinge só o círculo menor. Pode haver militar médico que não seja soldado.
+:::
+
+# Todo com algum
+
+*Todo A é B. Algum C é A.* O ponto de C que está em A está também em B. **Conclusão: algum C é B.**
+
+*Todo A é B. Algum C é **B**.* O ponto de C está em B, mas pode estar **fora** de A. **Sem conclusão** sobre C e A.
+
+:::pegadinha O algum que cai no círculo maior
+*"Todo recruta é jovem. Algum jovem é casado."* Logo, algum recruta é casado? **Não se sabe.** O jovem casado pode não ser recruta. O *algum* só leva a conclusão quando cai no círculo **de dentro**.
+:::
+
+:::cp me
+Todo artista é criativo. Algum médico é artista. Então,
+a) todo médico é criativo.
+b) algum médico não é criativo.
+c) todo criativo é artista.
+d) algum médico é criativo.
+e) nenhum artista é médico.
+= D | O médico que é artista está dentro do círculo dos criativos.
+:::
+
+:::cp me
+Todo perito é policial e algum policial é músico. Então,
+a) algum perito é músico, necessariamente.
+b) é possível que nenhum perito seja músico.
+c) todo músico é perito.
+d) nenhum policial é perito.
+e) todo policial é perito.
+= B | O policial músico pode estar fora do círculo dos peritos.
+:::
+
+# Nenhum com algum
+
+*Nenhum A é B. Algum C é A.* O ponto de C que está em A está **fora** de B. **Conclusão: algum C não é B.**
+
+:::exemplo Em frase
+*Nenhum réu é testemunha. Algum vizinho é réu.* O vizinho que é réu não é testemunha. Logo, **algum vizinho não é testemunha**.
+
+Não se conclui que *nenhum vizinho* é testemunha: outro vizinho pode ser.
+:::
+
+:::cp ce
+Nenhum fiscal é corrupto. Algum engenheiro é fiscal. Logo, algum engenheiro não é corrupto.
+= C | Certo. O engenheiro que é fiscal está fora do grupo dos corruptos.
+:::
+
+:::cp ce
+Nenhum fiscal é corrupto. Algum engenheiro não é fiscal. Logo, algum engenheiro é corrupto.
+= E | Errado. Não ser fiscal não obriga a ser corrupto. O ponto está fora do círculo dos fiscais, e pode estar fora do outro também.
+:::
+
+# Duas premissas "algum"
+
+*Algum A é B. Algum B é C.* **Sem conclusão.** São dois pontos, e nada diz que sejam o mesmo. *Algum advogado é professor. Algum professor é nadador.* Pode não haver advogado nadador.
+
+# Combinar com a negação
+
+Se a questão diz que uma frase é **falsa**, troque-a pela negação **verdadeira** antes de desenhar.
+
+:::exemplo Frase falsa vira premissa
+*É **falso** que todo guarda dorme cedo. É verdade que quem não dorme cedo chega atrasado.*
+
+A primeira vira: **algum guarda não dorme cedo**. A segunda: todo que não dorme cedo se atrasa. **Conclusão: algum guarda chega atrasado.**
+:::
+
+:::cp me
+É falso que "nenhum sócio pagou". É verdadeiro que "todo sócio que pagou recebeu recibo". Logo,
+a) todo sócio recebeu recibo.
+b) nenhum sócio recebeu recibo.
+c) todo sócio pagou.
+d) algum sócio não pagou.
+e) algum sócio recebeu recibo.
+= E | A negação da primeira é algum sócio pagou. Quem pagou recebeu recibo.
+:::
+
+# Resumo em pontos-chave
+
+- Todo A é B e todo B é C: todo A é C.
+- Todo A é B e nenhum B é C: nenhum A é C.
+- Todo A é B e algum C é A: algum C é B.
+- Nenhum A é B e algum C é A: algum C não é B.
+- Dois alguns não concluem nada.
+- Todo A é B e todo C é B não ligam A e C.
+- Frase dada como falsa: troque pela negação antes de desenhar.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Algum advogado é professor. Todo professor é leitor. Logo,
+a) algum advogado é leitor.
+b) todo advogado é leitor.
+c) todo leitor é professor.
+d) nenhum advogado é leitor.
+e) algum professor não é leitor.
+= A | O advogado que é professor também é leitor.
+:::
+
+:::cp ce
+Todo cofre é pesado. Este objeto não é pesado. Logo, este objeto não é cofre.
+= C | Certo. Fora do círculo maior, fora do menor.
+:::
+
+:::cp ce
+Algum escrivão é poeta. Algum poeta é cantor. Logo, algum escrivão é cantor.
+= E | Errado. Os dois poetas podem ser pessoas diferentes.
+:::
+
+:::cp me
+Nenhum gato late. Todo beagle late. Conclui-se que
+a) algum beagle é gato.
+b) todo animal que late é beagle.
+c) nenhum beagle é gato.
+d) todo gato é beagle.
+e) algum gato late.
+= C | Os beagles estão dentro do grupo dos que latem, separado do grupo dos gatos.
+:::
+
+:::cp me
+É falso que "algum preso foi solto". Todo preso solto assina um termo. É necessariamente verdadeiro que
+a) nenhum preso assinou termo.
+b) todo preso assinou termo.
+c) algum preso assinou termo.
+d) algum preso não foi solto, mas outro foi.
+e) nenhum preso foi solto.
+= E | A negação de algum é nenhum. Sobre o termo, nada se conclui: preso não solto pode assinar por outro motivo.
+:::
+
+:::cp ce
+Todo A é B. Algum A é C. Logo, algum B é C.
+= C | Certo. O ponto comum a A e C está também em B.
+:::
+
+:::cp ce
+Nenhum A é B. Nenhum B é C. Logo, nenhum A é C.
+= E | Errado. A e C estão separados de B, mas podem se cruzar ou até coincidir.
+:::
+
+:::cp me
+Todo réu confesso colabora. Quem colabora recebe benefício. Tito não recebeu benefício. Então, Tito
+a) não é réu confesso.
+b) é réu confesso.
+c) colaborou, mas não confessou.
+d) não é réu.
+e) confessou, mas não colaborou.
+= A | Confesso está em colabora, que está em recebe benefício. Fora do maior, fora de todos. Tito pode ser réu não confesso.
+:::

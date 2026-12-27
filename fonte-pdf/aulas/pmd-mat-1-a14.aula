@@ -1,0 +1,215 @@
+---
+id: pmd-mat-1-a14
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Estruturas lógicas
+etapa: 14
+total: 32
+rotulo: Aula
+titulo: Equivalências e negações: resolução de questões
+tempo: 65
+objetivos: Ler o comando antes da frase ; Traduzir, transformar e voltar ao português ; Eliminar alternativas pelo conectivo ; Resolver itens de nível de prova
+cobre: 2684-1:14
+---
+# Introdução
+
+Aula de treino. A teoria já foi vista nas quatro aulas anteriores; aqui, ela trabalha. As situações foram escritas para esta aula, no formato das provas de carreira policial, e não reproduzem as questões resolvidas no vídeo.
+
+Boa parte dos erros neste assunto não vem da lógica, e sim da pressa: o candidato aplica com perfeição a regra da **negação** em uma questão que pedia **equivalência**. É como acertar o pênalti no gol do próprio time. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **1º** Circule o comando: *equivalente* ou *negação*?
+- **2º** Traduza para letras.
+- **3º** Aplique a regra.
+- **4º** Volte ao português e procure a alternativa.
+- **Atalho:** corte pelo **conectivo** antes de ler as frases inteiras.
+:::
+
+# O quadro completo
+
+| Original | Equivalente | Negação |
+|---|---|---|
+| P ∧ Q | Q ∧ P | ¬P ∨ ¬Q |
+| P ∨ Q | ¬P → Q | ¬P ∧ ¬Q |
+| P → Q | ¬Q → ¬P; ¬P ∨ Q | P ∧ ¬Q |
+| P ↔ Q | (P → Q) ∧ (Q → P) | P ⊻ Q |
+| P ⊻ Q | ¬P ↔ Q | P ↔ Q |
+| Todo A é B | Quem não é B não é A | Algum A não é B |
+| Nenhum A é B | Nenhum B é A; todo A é não B | Algum A é B |
+| Algum A é B | Algum B é A | Nenhum A é B |
+
+**Como o comando aparece:**
+
+| Pede equivalência | Pede negação |
+|---|---|
+| *é equivalente a* | *a negação de* |
+| *tem o mesmo valor lógico de* | *é falso dizer que* |
+| *é o mesmo que dizer* | *não é verdade que* |
+| *de outro modo, pode-se afirmar* | *a contradição de*, *o desmentido de* |
+
+# Quatro resoluções passo a passo
+
+:::exemplo Primeira: "não é verdade que"
+*"Não é verdade que, se o réu é primário, então recebe a pena mínima." A frase equivale a...*
+
+O comando tem *não é verdade que* **dentro da frase** e *equivale* fora. Portanto: escreva a **negação** da condicional.
+
+P: é primário. Q: recebe a mínima. ¬(P → Q) = **P ∧ ¬Q**.
+
+*"O réu é primário e não recebe a pena mínima."*
+:::
+
+:::exemplo Segunda: duas etapas
+*"Se o laudo atrasa, então o juiz não decide e o preso é solto." Qual é a negação?*
+
+P → (¬Q ∧ R). Nega: P ∧ ¬(¬Q ∧ R) = **P ∧ (Q ∨ ¬R)**.
+
+*"O laudo atrasa, e o juiz decide ou o preso não é solto."*
+:::
+
+:::exemplo Terceira: do "ou" para o "se"
+*"O portão está trancado ou o alarme está ligado." Qual condicional equivale?*
+
+P ∨ Q = **¬P → Q**. *"Se o portão **não** está trancado, então o alarme está ligado."* Ou, pela outra ponta, **¬Q → P**: *"Se o alarme **não** está ligado, então o portão está trancado."* As duas servem: uma é a contrapositiva da outra.
+:::
+
+:::exemplo Quarta: cortar pelo conectivo
+*A negação de "Se Davi corre, então Eva nada ou Fábio pedala" é: (A) Se Davi não corre... (B) Se Eva não nada... (C) Davi corre, e Eva não nada e Fábio não pedala. (D) Davi não corre ou... (E) Davi corre, e Eva não nada ou Fábio não pedala.*
+
+A negação da condicional tem *e* depois da primeira parte, **mantida**. Sobram **C** e **E**. O *ou* da segunda parte, negado, vira *e*. Resposta: **C**. Três alternativas caíram sem leitura completa.
+:::
+
+# Certo ou errado
+
+Julgue os itens.
+
+:::cp ce
+"Se o candidato é aprovado, então é nomeado" é equivalente a "O candidato não é aprovado ou é nomeado".
+= C | Certo. P → Q ⇔ ¬P ∨ Q.
+:::
+
+:::cp ce
+A negação de "O delegado ouviu a vítima e a testemunha" é "O delegado não ouviu a vítima nem a testemunha".
+= E | Errado. Nem é e não. A negação do e é um ou: não ouviu a vítima ou não ouviu a testemunha.
+:::
+
+:::cp ce
+"É falso que todos os cofres estavam trancados" tem o mesmo valor lógico de "Pelo menos um cofre não estava trancado".
+= C | Certo. A expressão é falso que nega a frase, e a negação de todos estavam é algum não estava.
+:::
+
+:::cp ce
+"Se não há provas, então não há condenação" equivale a "Se há condenação, então há provas".
+= C | Certo. É a contrapositiva: inverte e nega as duas partes.
+:::
+
+:::cp ce
+"Nenhum preso fugiu" equivale a "Todo preso não fugiu", e a sua negação é "Algum preso fugiu".
+= C | Certo. Dizer que nenhum fugiu é dizer que cada um deles não fugiu. Para desmentir, basta um que tenha fugido.
+:::
+
+# Múltipla escolha
+
+:::cp me
+"Se a vítima reconhece o suspeito, então o delegado pede a prisão." A negação dessa proposição é
+a) A vítima não reconhece o suspeito e o delegado não pede a prisão.
+b) A vítima reconhece o suspeito e o delegado não pede a prisão.
+c) Se o delegado não pede a prisão, então a vítima não reconhece o suspeito.
+d) A vítima não reconhece o suspeito ou o delegado pede a prisão.
+e) Se a vítima não reconhece o suspeito, então o delegado não pede a prisão.
+= B | Mantém a primeira e nega a segunda. As letras C e D são equivalentes à original.
+:::
+
+:::cp me
+Uma afirmação equivalente a "Se o carro é roubado, então o seguro paga ou o dono arca com o prejuízo" é
+a) Se o seguro não paga e o dono não arca com o prejuízo, então o carro não é roubado.
+b) Se o seguro não paga ou o dono não arca com o prejuízo, então o carro não é roubado.
+c) O carro é roubado, e o seguro não paga e o dono não arca com o prejuízo.
+d) Se o carro não é roubado, então o seguro não paga e o dono não arca com o prejuízo.
+e) O carro é roubado ou o seguro paga ou o dono arca com o prejuízo.
+= A | Contrapositiva: ¬(Q ∨ R) → ¬P, com ¬(Q ∨ R) igual a ¬Q ∧ ¬R. A letra C é a negação.
+:::
+
+:::cp me
+Dizer que "não é verdade que Gil é cabo ou Ivo não é soldado" é o mesmo que dizer que
+a) Gil não é cabo ou Ivo é soldado.
+b) Gil não é cabo e Ivo não é soldado.
+c) Gil não é cabo e Ivo é soldado.
+d) Gil é cabo e Ivo não é soldado.
+e) se Gil não é cabo, então Ivo não é soldado.
+= C | ¬(P ∨ ¬Q) = ¬P ∧ Q.
+:::
+
+# Resumo em pontos-chave
+
+- Comando primeiro, regra depois.
+- Não é verdade que manda negar o que vem em seguida.
+- Condicional equivale a se ou a ou; nega-se com e.
+- A primeira parte da condicional fica intacta na negação.
+- Ou vira e, e vira ou, sempre que a negação entra no parêntese.
+- Nenhum A é B equivale a nenhum B é A.
+- Corte pelo conectivo antes de ler tudo.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+"Todo aluno do curso é pontual" é logicamente equivalente a
+a) Quem é pontual é aluno do curso.
+b) Quem não é aluno do curso não é pontual.
+c) Algum aluno do curso é pontual.
+d) Quem não é pontual não é aluno do curso.
+e) Nenhum aluno pontual é do curso.
+= D | Contrapositiva da condicional escondida: se é aluno, então é pontual.
+:::
+
+:::cp ce
+A negação da negação de "Se chove, então a pista fecha" é "Chove e a pista não fecha".
+= E | Errado. Negar duas vezes devolve a frase original. Chove e a pista não fecha é a negação simples.
+:::
+
+:::cp me
+A negação de "Algum recurso foi aceito e nenhum prazo venceu" é
+a) Nenhum recurso foi aceito e algum prazo venceu.
+b) Algum recurso não foi aceito ou algum prazo não venceu.
+c) Nenhum recurso foi aceito ou nenhum prazo venceu.
+d) Todos os recursos foram aceitos ou todos os prazos venceram.
+e) Nenhum recurso foi aceito ou algum prazo venceu.
+= E | O e vira ou. Algum foi aceito nega-se com nenhum foi aceito. Nenhum venceu nega-se com algum venceu.
+:::
+
+:::cp ce
+As proposições "O cão late ou o ladrão entra" e "Se o cão não late, então o ladrão entra" são equivalentes.
+= C | Certo. P ∨ Q ⇔ ¬P → Q.
+:::
+
+:::cp me
+"A menos que chova, o treino será no campo" é equivalente a
+a) Chove ou o treino é no campo.
+b) Não chove e o treino é no campo.
+c) Se chove, então o treino não é no campo.
+d) Se o treino é no campo, então não chove.
+e) Chove e o treino não é no campo.
+= A | A menos que vale se não: se não chove, então o treino é no campo. Na forma de ou, nega-se a primeira: chove ou o treino é no campo.
+:::
+
+:::cp ce
+"Se 2 + 2 = 4, então 3 + 3 = 6" e "Se 3 + 3 ≠ 6, então 2 + 2 ≠ 4" têm o mesmo valor lógico.
+= C | Certo. A segunda é a contrapositiva da primeira. As duas são verdadeiras.
+:::
+
+:::cp me
+A negação de "Se a denúncia é anônima, então não há processo imediato, mas há investigação" é
+a) A denúncia é anônima, e há processo imediato e não há investigação.
+b) A denúncia não é anônima, e há processo imediato ou não há investigação.
+c) A denúncia é anônima, e há processo imediato ou não há investigação.
+d) Se a denúncia não é anônima, então há processo imediato e não há investigação.
+e) A denúncia é anônima, e não há processo imediato ou há investigação.
+= C | P → (¬Q ∧ R). Negação: P ∧ (Q ∨ ¬R). O mas vale e, e por isso vira ou.
+:::

@@ -1,0 +1,222 @@
+---
+id: pmd-mat-1-a22
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Lógica de argumentação
+etapa: 22
+total: 32
+rotulo: Aula
+titulo: Diagramas lógicos com quantidades: problemas de conjuntos
+tempo: 65
+objetivos: Resolver problemas com dois conjuntos ; Preencher o diagrama de três conjuntos ; Usar a fórmula da união ; Calcular mínimos e máximos da interseção
+cobre: 2684-1:22
+---
+# Introdução
+
+Em uma festa, 30 pessoas comeram bolo e 25 comeram torta. Havia 40 convidados. Sobrou gente? Faltou bolo? Não: **alguns comeram os dois**, e fingiram que não. Contar duas vezes a mesma pessoa é o erro que estes problemas exploram.
+
+O diagrama resolve, desde que se comece pelo **meio**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Comece pela interseção.** Sempre.
+- **Dois conjuntos:** A ou B = A + B − (A e B).
+- **"Só A"** é diferente de **"A"**. *Quem lê A* inclui quem lê também B.
+- **Três conjuntos:** primeiro os três, depois os pares, depois os sozinhos.
+- Não se esqueça de **quem está fora** de tudo.
+:::
+
+# Dois conjuntos
+
+O diagrama tem **quatro** regiões: só A, A e B, só B, nenhum.
+
+:::exemplo Idiomas
+Em um grupo de 80 policiais, 50 falam inglês, 35 falam espanhol e 15 falam os dois. Quantos não falam nenhum?
+
+**Meio:** 15. **Só inglês:** 50 − 15 = 35. **Só espanhol:** 35 − 15 = 20.
+
+**Soma:** 35 + 15 + 20 = 70. **Nenhum:** 80 − 70 = **10**.
+:::
+
+:::fig O número 15 é escrito primeiro. Os 10 de fora completam os 80.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170" style="width:77mm;font-family:Inter,sans-serif"><rect x="4" y="4" width="312" height="162" fill="none" stroke="#9fbbe3" rx="6"/><circle cx="125" cy="92" r="58" fill="#dfe9f8" fill-opacity="0.8" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="195" cy="92" r="58" fill="#c9daf5" fill-opacity="0.6" stroke="#0b2a5b" stroke-width="1.6"/><text x="100" y="28" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Inglês</text><text x="220" y="28" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Espanhol</text><text x="98" y="97" font-size="14" fill="#0b2a5b" text-anchor="middle" font-weight="600">35</text><text x="160" y="97" font-size="14" fill="#0b2a5b" text-anchor="middle" font-weight="600">15</text><text x="222" y="97" font-size="14" fill="#0b2a5b" text-anchor="middle" font-weight="600">20</text><text x="296" y="156" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">10</text></svg>
+:::
+
+**Pela fórmula:** n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 50 + 35 − 15 = 70.
+
+| Símbolo | Nome | Palavra |
+|---|---|---|
+| A **∪** B | união | A **ou** B |
+| A **∩** B | interseção | A **e** B |
+| A **−** B | diferença | A, mas **não** B: **só A** |
+
+:::cp me
+Em uma pesquisa com 100 pessoas, 60 leem o jornal A, 45 leem o jornal B e 20 não leem nenhum dos dois. O número das que leem os dois é
+a) 5.
+b) 15.
+c) 20.
+d) 25.
+e) 35.
+= D | Leem ao menos um: 100 − 20 = 80. Então, 60 + 45 − 80 = 25.
+:::
+
+:::cp ce
+Em uma turma, 18 alunos gostam de futebol e 12 gostam de vôlei. Logo, a turma tem pelo menos 30 alunos.
+= E | Errado. Pode haver alunos que gostam dos dois. O mínimo é 18, se todos os 12 do vôlei também gostarem de futebol.
+:::
+
+# Três conjuntos
+
+São **oito** regiões. Preencha de **dentro para fora**.
+
+:::exemplo Patrulhas
+Em um batalhão com 100 policiais, 48 fazem ronda a pé (P), 45 de moto (M) e 40 de carro (C). Fazem P e M, 15; P e C, 18; M e C, 12; os três, 5.
+
+**1. Os três:** 5.
+
+**2. Só dois:** P e M: 15 − 5 = **10**. P e C: 18 − 5 = **13**. M e C: 12 − 5 = **7**.
+
+**3. Só um:** P: 48 − (5 + 10 + 13) = **20**. M: 45 − (5 + 10 + 7) = **23**. C: 40 − (5 + 13 + 7) = **15**.
+
+**4. Soma:** 5 + 10 + 13 + 7 + 20 + 23 + 15 = 93. **Nenhum:** 100 − 93 = **7**.
+:::
+
+:::fig As sete regiões internas somam 93. Fora dos círculos ficam 7 policiais.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" style="width:77mm;font-family:Inter,sans-serif"><rect x="4" y="4" width="312" height="252" fill="none" stroke="#9fbbe3" rx="6"/><circle cx="125" cy="105" r="66" fill="#dfe9f8" fill-opacity="0.7" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="195" cy="105" r="66" fill="#c9daf5" fill-opacity="0.55" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="160" cy="165" r="66" fill="#cfe6ee" fill-opacity="0.55" stroke="#0b2a5b" stroke-width="1.6"/><text x="84" y="34" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">A pé</text><text x="236" y="34" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Moto</text><text x="160" y="248" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">Carro</text><text x="95" y="95" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">20</text><text x="225" y="95" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">23</text><text x="160" y="205" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">15</text><text x="160" y="84" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">10</text><text x="118" y="148" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">13</text><text x="202" y="148" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">7</text><text x="160" y="128" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">5</text><text x="296" y="248" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">7</text></svg>
+:::
+
+**Fórmula:** n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(A ∩ C) − n(B ∩ C) + n(A ∩ B ∩ C).
+
+**Conferindo:** 48 + 45 + 40 − 15 − 18 − 12 + 5 = **93**.
+
+:::pegadinha "Exatamente dois" e "pelo menos dois"
+No exemplo, fazem **exatamente dois** tipos: 10 + 13 + 7 = **30**. Fazem **pelo menos dois**: 30 + 5 = **35**. E o dado *"15 fazem P e M"* **inclui** os 5 que fazem os três, a não ser que o texto diga *só* ou *apenas*.
+:::
+
+:::cp me
+No exemplo das patrulhas, o número de policiais que fazem um único tipo de ronda é
+a) 20.
+b) 30.
+c) 58.
+d) 93.
+e) 133.
+= C | Somam-se as regiões de só um: 20 + 23 + 15 = 58. O 133 é a soma dos totais, que conta gente repetida.
+:::
+
+:::cp ce
+No exemplo das patrulhas, fazem ronda a pé, mas não de moto, 33 policiais.
+= C | Certo. São os 48 que fazem a pé menos os 15 que fazem a pé e de moto: 33. No diagrama, 20 + 13.
+:::
+
+# Quando falta a interseção
+
+Chame a interseção de **x** e monte a equação.
+
+:::exemplo Com incógnita
+Dos 60 recrutas, 38 nadam e 30 correm. Todos fazem ao menos uma das atividades. Quantos fazem as duas?
+
+(38 − x) + x + (30 − x) = 60. Então, 68 − x = 60, e **x = 8**.
+:::
+
+# Mínimo e máximo da interseção
+
+Em 100 pessoas, 70 têm carro e 60 têm moto.
+
+- **Máximo com os dois:** o menor dos dois grupos: **60**.
+- **Mínimo com os dois:** 70 + 60 − 100 = **30**. As 130 posses não cabem em 100 pessoas sem repetir 30.
+
+Se a soma **não passar** do total, o mínimo é **zero**.
+
+:::cp ce
+Em um grupo de 50 pessoas, 35 usam óculos e 25 usam relógio. Pelo menos 10 usam óculos e relógio.
+= C | Certo. 35 + 25 − 50 = 10. Esse é o menor número possível.
+:::
+
+# Porcentagem no lugar de quantidade
+
+O raciocínio é igual, com total de **100%**.
+
+*Em uma cidade, 55% assinam o serviço X, 40% o Y e 20% os dois.* Ao menos um: 55 + 40 − 20 = **75%**. Nenhum: **25%**.
+
+# Resumo em pontos-chave
+
+- Comece pela interseção e vá para fora.
+- União de dois: soma menos a interseção.
+- Só A é A menos quem está também nos outros.
+- P e M inclui quem faz os três, salvo aviso de só.
+- União de três: soma, tira os pares, devolve o trio.
+- Mínimo da interseção: soma menos o total, se der positivo.
+- Total é a união mais quem está fora.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Em uma turma de 50 alunos, 30 estudam inglês, 25 estudam espanhol e 10 estudam os dois. O número dos que não estudam nenhum é
+a) 0.
+b) 5.
+c) 10.
+d) 15.
+e) 20.
+= B | 30 + 25 − 10 = 45. Então, 50 − 45 = 5.
+:::
+
+:::cp ce
+Se 40 pessoas gostam de café e, dessas, 12 também gostam de chá, então 28 gostam só de café.
+= C | Certo. 40 − 12 = 28.
+:::
+
+:::cp me
+De 120 candidatos, 80 foram aprovados na prova física, 70 na prova escrita e 10 em nenhuma. Foram aprovados nas duas
+a) 30.
+b) 40.
+c) 50.
+d) 60.
+e) 110.
+= B | Em ao menos uma: 120 − 10 = 110. Então, 80 + 70 − 110 = 40.
+:::
+
+:::cp me
+Em um grupo, 25 leem A, 20 leem B, 15 leem C; 8 leem A e B, 6 leem A e C, 5 leem B e C e 3 leem os três. O número de pessoas que leem ao menos um é
+a) 38.
+b) 41.
+c) 44.
+d) 57.
+e) 60.
+= C | 25 + 20 + 15 − 8 − 6 − 5 + 3 = 44.
+:::
+
+:::cp ce
+No grupo da questão anterior, 14 pessoas leem somente A.
+= C | Certo. A inclui 3 dos três, 8 − 3 = 5 que leem só A e B, e 6 − 3 = 3 que leem só A e C. 25 − 11 = 14.
+:::
+
+:::cp me
+Em uma empresa, 65% dos funcionários usam ônibus, 50% usam metrô e 10% não usam nenhum. A porcentagem dos que usam os dois é
+a) 5%.
+b) 15%.
+c) 25%.
+d) 35%.
+e) 40%.
+= C | Usam ao menos um: 90%. Então, 65 + 50 − 90 = 25.
+:::
+
+:::cp ce
+Em 40 pessoas, 22 têm cão e 15 têm gato. É certo que alguma pessoa tem os dois.
+= E | Errado. 22 + 15 = 37, menor que 40. Os grupos podem não ter ninguém em comum.
+:::
+
+:::cp me
+Dos 90 sócios de um clube, 50 praticam natação e 42 praticam tênis. Sabendo-se que 8 não praticam nenhum dos dois, praticam só natação
+a) 10.
+b) 32.
+c) 40.
+d) 42.
+e) 50.
+= C | Ao menos um: 82. Os dois: 50 + 42 − 82 = 10. Só natação: 50 − 10 = 40.
+:::

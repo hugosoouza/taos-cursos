@@ -1,0 +1,180 @@
+---
+id: pmd-mat-1-a27
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Raciocínio lógico
+etapa: 27
+total: 32
+rotulo: Aula
+titulo: Verdades e mentiras
+tempo: 60
+objetivos: Resolver problemas em que alguém mente ; Usar a contradição entre falas ; Testar hipóteses com método ; Organizar as falas em quadro
+cobre: 2684-1:27
+---
+# Introdução
+
+Quebraram o vaso da sala. Cada filho aponta para o outro, e a mãe sabe que **só um** diz a verdade. Mãe experiente resolve em cinco segundos. Para os demais, existe esta aula.
+
+Os problemas de **verdades e mentiras** dão as falas de várias pessoas e a informação de quantas mentem. O caminho não é adivinhar quem tem cara de culpado, e sim **testar hipóteses** até sobrar uma. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Procure duas falas que se contradizem.** Uma é verdadeira, e a outra, falsa.
+- Se **só um mente** (ou só um diz a verdade), ele está **nessa dupla**.
+- As **demais** falas ficam decididas na hora.
+- **Sem contradição?** Teste cada suspeito e conte V e F.
+:::
+
+# O atalho da contradição
+
+Duas falas são **contraditórias** quando uma é a **negação** da outra: *"Foi o Rui"* e *"Não foi o Rui"*. Uma é V, e a outra é F, sem saber qual.
+
+:::exemplo Só um mente
+Quatro suspeitos, um culpado. **Só um mentiu.**
+
+- **Ana:** "Foi o Beto."
+- **Beto:** "Foi a Diva."
+- **Caio:** "Não fui eu."
+- **Diva:** "O Beto mente quando diz que fui eu."
+
+**Beto** e **Diva** se contradizem. O único mentiroso está entre os dois. Logo, **Ana e Caio dizem a verdade**. Ana diz que foi o **Beto**. O culpado é **Beto**, que era também quem mentia.
+:::
+
+:::exemplo Só um diz a verdade
+Três caixas; em uma há um prêmio. **Só uma etiqueta é verdadeira.**
+
+- **Caixa 1:** "O prêmio está aqui."
+- **Caixa 2:** "O prêmio não está aqui."
+- **Caixa 3:** "O prêmio não está na caixa 1."
+
+**1** e **3** se contradizem: uma delas é a verdadeira. Então a **2 é falsa**, e o prêmio **está na caixa 2**. Conferindo: 1 é falsa, 3 é verdadeira. Uma só, como pedido.
+:::
+
+:::cp ce
+Se duas falas são contraditórias e só uma pessoa mente, todas as outras pessoas dizem a verdade.
+= C | Certo. Uma das duas falas contraditórias é falsa. Como há um só mentiroso, ele já está ali, e as demais falas são verdadeiras.
+:::
+
+:::cp me
+Um dos três, Gil, Hugo ou Ivo, comeu o bolo. Gil diz: "Foi o Hugo." Hugo diz: "Não fui eu." Ivo diz: "Não fui eu." Se só um diz a verdade, quem comeu o bolo foi
+a) Gil.
+b) Hugo.
+c) Gil ou Hugo, sem que se possa decidir.
+d) ninguém, porque as falas são incompatíveis.
+e) Ivo.
+= E | Gil e Hugo se contradizem: a única verdade está entre eles. Então, Ivo mente, e foi ele. Conferindo: Gil mente, e Hugo diz a verdade.
+:::
+
+# O quadro de hipóteses
+
+Quando não há contradição direta, teste **cada** possibilidade. Uma coluna para cada suspeito, uma linha para cada fala.
+
+:::exemplo Três suspeitos, um mentiroso
+**Só um mente.** Lia: "Não fui eu." Nilo: "Foi a Lia ou o Otto." Otto: "Foi o Nilo."
+:::
+
+| Fala | Se foi Lia | Se foi Nilo | Se foi Otto |
+|---|---|---|---|
+| **Lia:** não fui eu | F | V | V |
+| **Nilo:** foi Lia ou Otto | V | F | V |
+| **Otto:** foi o Nilo | F | V | F |
+| **Mentiras** | 2 | **1** | **1** |
+
+Duas colunas têm uma mentira: **Nilo** e **Otto**. Com essa informação, **não dá para decidir**. Se o enunciado acrescentar *"o culpado mentiu"*, nas duas colunas o culpado de fato mente, e a dúvida continua. Se acrescentar *"Otto disse a verdade"*, sobra **Nilo**.
+
+:::atencao Leia a condição até o fim
+*"Só um mentiu"*, *"só um disse a verdade"*, *"o culpado mentiu"*, *"só o culpado mentiu"* são condições diferentes. Sublinhe qual delas o enunciado traz.
+:::
+
+:::cp ce
+Em um quadro de hipóteses, a resposta é a coluna em que o número de falas verdadeiras e falsas coincide com o do enunciado.
+= C | Certo. É assim que se decide. Se mais de uma coluna coincide, falta informação ou há outra condição no texto.
+:::
+
+# Falas que se referem a outras falas
+
+*"Quem falou antes de mim mente."* Trate a fala como qualquer proposição: ela é V se a anterior for F, e F se a anterior for V.
+
+**Acusar inverte, e apoiar repete.** Se A diz *"B mente"*, então A e B têm valores **diferentes**. Se A diz *"B fala a verdade"*, A e B têm valores **iguais**.
+
+:::exemplo Quatro em fila
+Um: "O segundo mente." Dois: "O terceiro mente." Três: "O quarto mente." Quatro: "O primeiro diz a verdade."
+
+**Suponha** Um = V. Dois = F. Três = V. Quatro = F. Mas Quatro diz que Um é verdadeiro, o que é V. **Choque.**
+
+**Suponha** Um = F. Dois = V. Três = F. Quatro = V. Quatro diz que Um é verdadeiro, o que é F. **Choque.**
+
+As falas são **incompatíveis**: não há como distribuir verdades e mentiras entre os quatro. Uma questão honesta não traz esse conjunto, e chegar a ele costuma ser sinal de fala mal copiada.
+:::
+
+:::cp ce
+Se Rui diz "Lia mente" e Lia diz "Rui mente", exatamente um dos dois diz a verdade.
+= C | Certo. Os valores são opostos. Rui V obriga Lia F, e Rui F obriga Lia V. Os dois casos são possíveis, mas sempre com uma só verdade.
+:::
+
+# Resumo em pontos-chave
+
+- Falas contraditórias: uma verdadeira e uma falsa.
+- Com um só mentiroso, ele está na dupla contraditória.
+- As demais falas ficam decididas.
+- Sem contradição: quadro com uma coluna por suspeito.
+- A diz que B mente: valores opostos.
+- Leia com cuidado quem mente e quantos mentem.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Quatro colegas são suspeitos de esconder o rádio, e só um o escondeu. Eva: "Foi o Gil." Fábio: "Não fui eu." Gil: "Não fui eu." Hélio: "Foi a Eva." Sabendo-se que só um diz a verdade, quem escondeu o rádio foi
+a) Eva.
+b) Fábio.
+c) Gil.
+d) Hélio.
+e) Eva ou Gil, sem que se possa decidir.
+= B | Eva e Gil se contradizem, e a única verdade está entre eles. Então, Fábio e Hélio mentem. Se Fábio mente ao dizer que não foi ele, foi Fábio.
+:::
+
+:::cp ce
+Ana diz: "Eu e Beto estamos mentindo." Conclui-se que Ana mente e Beto diz a verdade.
+= C | Certo. Se Ana dissesse a verdade, estaria mentindo, o que é impossível. Logo, Ana mente. Como a frase dela é falsa, não estão os dois mentindo, e Beto diz a verdade.
+:::
+
+:::cp me
+Só um dos quatro mentiu, e só um é o autor. Ari: "Foi Bruno ou Celso." Bruno: "Não fui eu." Celso: "Foi o Davi." Davi: "Celso mente." O autor é
+a) Ari.
+b) Bruno.
+c) Davi.
+d) Celso.
+e) impossível de determinar.
+= D | Celso e Davi se contradizem, e o mentiroso é um deles. Ari e Bruno dizem a verdade: foi Bruno ou Celso, e não foi Bruno. Foi Celso.
+:::
+
+:::cp ce
+Se só uma de três pessoas diz a verdade, e a primeira afirma "Foi a segunda", enquanto a segunda afirma "Não fui eu", então a terceira mente.
+= C | Certo. As duas primeiras falas são contraditórias, e a única verdade está entre elas.
+:::
+
+:::cp ce
+As falas "Foi o Rui" e "Foi a Lia", em um caso com um só autor, são contraditórias.
+= E | Errado. Não podem ser ambas verdadeiras, mas podem ser ambas falsas, se foi outra pessoa. Contraditória de "Foi o Rui" é "Não foi o Rui".
+:::
+
+:::cp me
+Em um grupo, cada pessoa sempre mente ou sempre diz a verdade. Rute diz: "Nenhum de nós três fala a verdade." Saulo diz: "Exatamente um de nós três fala a verdade." Tina fica calada. Então,
+a) só Saulo fala a verdade.
+b) só Rute fala a verdade.
+c) só Tina fala a verdade.
+d) Saulo e Tina falam a verdade.
+e) os três mentem.
+= A | Rute não pode dizer a verdade, porque a frase incluiria ela mesma. Então, alguém fala a verdade. Se Saulo mentisse, sobraria só Tina, e seria exatamente um: a frase dele seria verdadeira. Logo, Saulo diz a verdade, e é o único.
+:::
+
+:::cp ce
+Se A afirma "B diz a verdade", então A e B são ambos verdadeiros ou ambos mentirosos.
+= C | Certo. A fala de A tem o mesmo valor de B. Os dois ficam iguais.
+:::

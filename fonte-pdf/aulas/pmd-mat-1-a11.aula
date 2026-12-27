@@ -1,0 +1,219 @@
+---
+id: pmd-mat-1-a11
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Estruturas lógicas
+etapa: 11
+total: 32
+rotulo: Aula
+titulo: Negação da condicional, da bicondicional e dos quantificadores
+tempo: 60
+objetivos: Negar a condicional sem usar se ; Negar a bicondicional e a disjunção exclusiva ; Negar todo, algum e nenhum ; Resolver negações combinadas
+cobre: 2684-1:11
+---
+# Introdução
+
+*"Se você vier de ônibus, chega em meia hora."* Você foi, levou duas horas e quer desmentir quem disse isso. Não adianta responder *"se eu não vier de ônibus..."*. O que desmente é o fato: *"**Vim** de ônibus **e não cheguei** em meia hora."* A negação da condicional **não tem *se***. É um relato do que deu errado.
+
+Essa é a regra mais cobrada da aula. As outras são a bicondicional, a exclusiva e os quantificadores *todo, algum* e *nenhum*. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Nega o *se... então*:** **MANÉ**. **MA**ntém a primeira **E** **NE**ga a segunda. O *se* some.
+- **Nega *todo*:** *algum... **não***. **Nega *algum*:** *nenhum*. **Nega *nenhum*:** *algum*.
+- ***Todo* nunca** se nega com ***nenhum***.
+- **Nega o *se, e somente se*:** *ou... ou*.
+:::
+
+# Negar a condicional
+
+**¬(P → Q)** é o mesmo que **P ∧ ¬Q**.
+
+A tabela explica: a condicional só é falsa em **P = V, Q = F**. Negar é afirmar justamente essa linha.
+
+- *"Se o policial treina, então acerta o alvo."*
+- **Negação:** *"O policial treina **e não** acerta o alvo."*
+
+:::pegadinha As quatro iscas
+Para *"Se chove, então a rua alaga"*, a banca oferece como negação:
+
+- *Se não chove, então a rua não alaga.* É a **inversa**.
+- *Se a rua não alaga, então não chove.* É a **contrapositiva**: diz o mesmo que a original!
+- *Não chove ou a rua alaga.* Também diz o mesmo que a original.
+- *Não chove e a rua não alaga.* Negou as duas.
+
+A certa: ***Chove e a rua não alaga.***
+:::
+
+:::cp me
+A negação de "Se o alarme dispara, então o vigia acorda" é
+a) O alarme dispara e o vigia não acorda.
+b) Se o alarme não dispara, então o vigia não acorda.
+c) Se o vigia não acorda, então o alarme não dispara.
+d) O alarme não dispara ou o vigia acorda.
+e) O alarme não dispara e o vigia não acorda.
+= A | Mantém-se a primeira e nega-se a segunda. As letras C e D são equivalentes à frase original.
+:::
+
+## Outras formas da condicional
+
+Antes de negar, ponha na forma padrão.
+
+- *"Quando chove, a rua alaga"*: P → Q. **Negação:** *Chove e a rua não alaga.*
+- *"A rua alaga, se chove"*: P → Q. A mesma negação.
+- *"Quem estuda passa"*: **Negação:** *Alguém estuda e não passa.*
+
+# Negar a bicondicional e a exclusiva
+
+A **bicondicional** é V com valores **iguais**. A **exclusiva**, com valores **diferentes**. Uma é a negação da outra.
+
+| Original | Negação |
+|---|---|
+| P ↔ Q | **P ⊻ Q** (ou P, ou Q) |
+| P ⊻ Q | **P ↔ Q** (P se, e somente se, Q) |
+
+Outra forma da negação da bicondicional: **(P ∧ ¬Q) ∨ (Q ∧ ¬P)**, isto é, aconteceu uma sem a outra. Negar **só um dos lados** também funciona: **¬P ↔ Q**.
+
+:::cp ce
+A negação de "Rui viaja se, e somente se, Lia viaja" pode ser "Ou Rui viaja, ou Lia viaja".
+= C | Certo. A exclusiva é verdadeira exatamente nas linhas em que a bicondicional é falsa.
+:::
+
+# Negar os quantificadores
+
+| Original | Negação | Nome da regra |
+|---|---|---|
+| **Todo** A é B | **Algum** A **não** é B | basta uma exceção |
+| **Algum** A é B | **Nenhum** A é B | é preciso negar todos |
+| **Nenhum** A é B | **Algum** A é B | basta um caso |
+| **Algum** A **não** é B | **Todo** A é B | some a exceção |
+
+*Algum* pode aparecer como ***pelo menos um***, ***existe***, ***há***, ***ao menos um***.
+
+- *"Todos os presos foram ouvidos."* **Negação:** *"**Pelo menos um** preso **não** foi ouvido."*
+- *"Nenhuma porta estava aberta."* **Negação:** *"**Alguma** porta estava aberta."*
+- *"Existe testemunha do fato."* **Negação:** *"**Não existe** testemunha do fato."*
+
+:::atencao Por que "nenhum" não nega "todo"
+*"Todo cisne é branco."* Para desmentir, basta **um** cisne preto. Dizer *"Nenhum cisne é branco"* é exagero. As duas frases podem ser **falsas ao mesmo tempo**, quando há cisnes brancos e pretos. E negação não admite isso.
+:::
+
+:::cp me
+A negação de "Todos os documentos foram assinados" é
+a) Nenhum documento foi assinado.
+b) Todos os documentos não foram assinados.
+c) Alguns documentos foram assinados.
+d) Pelo menos um documento foi assinado.
+e) Pelo menos um documento não foi assinado.
+= E | Basta uma exceção para a frase original ser falsa.
+:::
+
+:::cp ce
+A negação de "Algum policial é músico" é "Algum policial não é músico".
+= E | Errado. As duas podem ser verdadeiras ao mesmo tempo. A negação é "Nenhum policial é músico".
+:::
+
+# Negações combinadas
+
+Desça por camadas: primeiro o conectivo principal, depois as partes.
+
+:::exemplo Condicional com "e"
+*"Se Rui viaja, então Ana fica **e** Leo sai."* P → (Q ∧ R).
+
+Mantém a primeira, nega a segunda: P ∧ ¬(Q ∧ R). De Morgan: **P ∧ (¬Q ∨ ¬R)**.
+
+*"Rui viaja, e Ana não fica **ou** Leo não sai."*
+:::
+
+:::exemplo Quantificador com condicional
+*"Se todos chegarem, então a reunião começa."*
+
+**Negação:** *"Todos chegaram **e** a reunião **não** começou."* O *todos* está na primeira parte, que é **mantida**: não se mexe nele.
+:::
+
+:::exemplo Quantificador com "e"
+*"Todo recruta corre e nada."* **Negação:** *"Algum recruta não corre **ou** não nada."*
+:::
+
+:::cp ce
+A negação de "Se chove, então todos os jogos são adiados" é "Chove e nenhum jogo é adiado".
+= E | Errado. Mantém-se a primeira e nega-se a segunda. A negação de todos são adiados é pelo menos um não é adiado.
+:::
+
+# Resumo em pontos-chave
+
+- Nega se...então: mantém a primeira e nega a segunda, ligadas por e.
+- A negação da condicional não tem se.
+- Nega se, e somente se: ou...ou.
+- Nega todo: algum não. Nega nenhum: algum. Nega algum: nenhum.
+- Todo e nenhum podem ser falsos juntos; por isso um não nega o outro.
+- Em frases combinadas, comece pelo conectivo principal.
+- O que está na primeira parte da condicional fica como está.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A negação de "Nenhum soldado faltou" é
+a) Todos os soldados faltaram.
+b) Algum soldado não faltou.
+c) Nenhum soldado compareceu.
+d) Algum soldado faltou.
+e) Todos os soldados compareceram.
+= D | Para desmentir nenhum, basta um caso. A letra E diz o mesmo que a frase original.
+:::
+
+:::cp ce
+A negação de "Se o contrato é nulo, então a multa não é devida" é "O contrato é nulo e a multa é devida".
+= C | Certo. Mantém-se a primeira parte. A segunda tinha não, e a negação dela é a multa é devida.
+:::
+
+:::cp me
+A negação de "Se há fumaça e calor, então o detector dispara" é
+a) Não há fumaça ou calor, e o detector não dispara.
+b) Há fumaça e calor, e o detector não dispara.
+c) Se não há fumaça nem calor, então o detector não dispara.
+d) Há fumaça ou calor, e o detector não dispara.
+e) Se o detector não dispara, então não há fumaça ou não há calor.
+= B | A primeira parte inteira é mantida, inclusive o e. Só a segunda é negada. A letra E é equivalente à original.
+:::
+
+:::cp ce
+"Todo gato é pardo" e "Nenhum gato é pardo" são negações uma da outra.
+= E | Errado. Podem ser falsas ao mesmo tempo, quando alguns gatos são pardos e outros não.
+:::
+
+:::cp ce
+A negação de "Quem chega cedo encontra vaga" é "Alguém chega cedo e não encontra vaga".
+= C | Certo. A frase vale para todos os que chegam cedo. Para desmenti-la, basta uma pessoa que chegou cedo e não achou vaga.
+:::
+
+:::cp me
+A negação de "Ou o réu confessa, ou o advogado recorre" é
+a) O réu não confessa e o advogado não recorre, apenas.
+b) O réu confessa e o advogado recorre, apenas.
+c) O réu confessa se, e somente se, o advogado recorre.
+d) Se o réu confessa, então o advogado não recorre.
+e) O réu não confessa ou o advogado não recorre.
+= C | A negação da exclusiva é a bicondicional: as duas coisas ocorrem ou nenhuma ocorre. As letras A e B trazem, cada uma, só metade dos casos.
+:::
+
+:::cp ce
+A negação de P → (Q ∨ R) é P ∧ ¬Q ∧ ¬R.
+= C | Certo. Mantém-se P e nega-se o parêntese. Por De Morgan, a negação de Q ∨ R é ¬Q ∧ ¬R.
+:::
+
+:::cp me
+A negação de "Existe viatura disponível em todos os batalhões" é
+a) Em nenhum batalhão há viatura disponível.
+b) Em todos os batalhões não há viatura disponível.
+c) Em pelo menos um batalhão há viatura disponível.
+d) Existe viatura indisponível em todos os batalhões.
+e) Em pelo menos um batalhão não há viatura disponível.
+= E | A frase diz que todo batalhão tem viatura disponível. A negação é que algum não tem.
+:::

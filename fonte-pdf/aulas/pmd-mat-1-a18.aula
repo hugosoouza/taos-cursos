@@ -1,0 +1,241 @@
+---
+id: pmd-mat-1-a18
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Lógica de argumentação
+etapa: 18
+total: 32
+rotulo: Aula
+titulo: Argumentos: premissas, conclusão e validade
+tempo: 60
+objetivos: Reconhecer premissas e conclusão ; Diferenciar validade de verdade ; Identificar os argumentos válidos clássicos ; Reconhecer as duas falácias mais cobradas
+cobre: 2684-1:18
+---
+# Introdução
+
+*"Todo peixe voa. Meu gato é peixe. Logo, meu gato voa."* Tudo errado, e o argumento é **perfeito**. Se as duas primeiras frases fossem verdadeiras, a terceira não teria escapatória. É esse o ponto: a lógica não confere se o gato voa. Ela confere se a **conclusão é obrigatória**.
+
+A aula apresenta o vocabulário dos argumentos e as formas que mais aparecem em prova, válidas e inválidas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Válido** não é sinônimo de **verdadeiro**.
+- **Válido:** premissas V obrigam conclusão V.
+- **Afirmar a primeira** ou **negar a segunda**: válidos.
+- **Negar a primeira** ou **afirmar a segunda**: **falácias**.
+:::
+
+# As partes do argumento
+
+**Argumento** é um conjunto de proposições em que umas, as **premissas**, sustentam outra, a **conclusão**.
+
+| Parte | Função | Palavras que anunciam |
+|---|---|---|
+| **premissas** (hipóteses) | dão a base | *pois, porque, já que, visto que, como* |
+| **conclusão** (tese) | o que se quer provar | *logo, portanto, então, assim, por isso* |
+
+A conclusão nem sempre vem no fim: *"O suspeito mentiu, **pois** disse que estava em casa e a câmera o mostra na rua."* A conclusão é *o suspeito mentiu*; o que vem depois do *pois* são premissas.
+
+**Silogismo** é o argumento com **duas premissas** e uma conclusão.
+
+:::cp ce
+Em "Haverá prova no sábado, já que o edital não foi alterado", a premissa é "Haverá prova no sábado".
+= E | Errado. Já que anuncia a premissa: o edital não foi alterado. A conclusão é haverá prova no sábado.
+:::
+
+# Validade e verdade
+
+**Argumento válido** é aquele em que, **supondo-se verdadeiras todas as premissas**, a conclusão é **necessariamente** verdadeira. Se houver **uma** situação com premissas V e conclusão F, é **inválido**, também chamado **falácia** ou **sofisma**.
+
+| Premissas | Conclusão | O argumento pode ser válido? |
+|---|---|---|
+| todas V | V | sim |
+| alguma F | V | sim |
+| alguma F | F | sim |
+| **todas V** | **F** | **nunca** |
+
+- **Proposição** é verdadeira ou falsa.
+- **Argumento** é válido ou inválido.
+
+:::pegadinha Conclusão verdadeira não salva o argumento
+*"Todo cearense é brasileiro. Machado de Assis era brasileiro. Logo, Fortaleza fica no Ceará."* Três verdades, e o argumento é **inválido**: a conclusão não vem das premissas. O que se julga é a **ligação**.
+:::
+
+:::cp ce
+Um argumento válido pode ter conclusão falsa.
+= C | Certo. Pode, desde que alguma premissa seja falsa. O gato que voa é exemplo.
+:::
+
+:::cp ce
+Se as premissas e a conclusão de um argumento são verdadeiras, o argumento é válido.
+= E | Errado. Falta a ligação: a conclusão precisa decorrer das premissas. Três verdades soltas não formam argumento válido.
+:::
+
+# As formas válidas
+
+| Forma | Premissas | Conclusão | Nome |
+|---|---|---|---|
+| **afirmar a primeira** | P → Q; P | Q | *modus ponens* |
+| **negar a segunda** | P → Q; ¬Q | ¬P | *modus tollens* |
+| **encadear** | P → Q; Q → R | P → R | silogismo hipotético |
+| **eliminar** | P ∨ Q; ¬P | Q | silogismo disjuntivo |
+
+- *Se chove, a rua alaga. Choveu.* **Logo, a rua alagou.**
+- *Se chove, a rua alaga. A rua não alagou.* **Logo, não choveu.**
+- *Se chove, a rua alaga. Se a rua alaga, o trânsito para.* **Logo, se chove, o trânsito para.**
+- *Foi o mordomo ou a cozinheira. Não foi a cozinheira.* **Logo, foi o mordomo.**
+
+:::cp me
+Se o réu é culpado, então deixou vestígios. O réu não deixou vestígios. Logo,
+a) o réu não é culpado.
+b) o réu é culpado.
+c) nada se pode concluir.
+d) o réu escondeu os vestígios.
+e) o réu deixou vestígios.
+= A | Negar a segunda parte obriga a negar a primeira: modus tollens.
+:::
+
+# As duas falácias
+
+| Falácia | Premissas | Conclusão indevida | Onde falha |
+|---|---|---|---|
+| **afirmar o consequente** | P → Q; **Q** | P | Q pode ter outra causa |
+| **negar o antecedente** | P → Q; **¬P** | ¬Q | idem |
+
+- *Se chove, a rua alaga. A rua alagou. Logo, choveu.* **Inválido:** pode ter sido um cano.
+- *Se chove, a rua alaga. Não choveu. Logo, a rua não alagou.* **Inválido:** o cano, de novo.
+
+:::macete Os quatro casos em uma linha
+Com P → Q, só **P** e **¬Q** rendem conclusão. Com **Q** ou **¬P**, a resposta é *nada se conclui*.
+:::
+
+:::cp me
+É inválido o argumento
+a) Se chove, a rua alaga. Choveu. Logo, a rua alagou.
+b) Se chove, a rua alaga. A rua não alagou. Logo, não choveu.
+c) Se chove, a rua alaga. A rua alagou. Logo, choveu.
+d) Chove ou faz sol. Não chove. Logo, faz sol.
+e) Todo gato é animal. Mia é gato. Logo, Mia é animal.
+= C | Afirmar a segunda parte não autoriza concluir a primeira.
+:::
+
+# Testar a validade
+
+Três caminhos:
+
+| Caminho | Quando usar |
+|---|---|
+| **reconhecer a forma** | argumento curto, com condicional ou *ou* |
+| **diagramas** | frases com *todo, algum, nenhum* |
+| **tentar premissas V e conclusão F** | qualquer argumento de proposições |
+
+:::exemplo Terceiro caminho
+*Se estudo, passo. Se passo, comemoro. Não comemorei. Logo, não estudei.*
+
+**Conclusão F:** estudei = V. **Primeira premissa V:** passo = V. **Segunda premissa V:** comemoro = V. Mas a **terceira** premissa diz *não comemorei*, que ficaria F.
+
+Não foi possível ter tudo V e conclusão F. **Válido.**
+:::
+
+:::cp ce
+É válido o argumento: "Ou viajo, ou estudo. Não viajei. Logo, estudei."
+= C | Certo. Com a exclusiva verdadeira e a primeira parte falsa, a segunda é verdadeira.
+:::
+
+# Dedução, indução e analogia
+
+O edital fala em **analogias, inferências, deduções** e **conclusões**.
+
+| Tipo | Como funciona | Garantia |
+|---|---|---|
+| **dedução** | do geral para o particular | conclusão **certa**, se as premissas são V |
+| **indução** | de casos particulares para uma regra geral | conclusão **provável** |
+| **analogia** | de um caso para outro parecido | conclusão **provável** |
+
+- **Dedução:** *Todo metal conduz corrente. O cobre é metal. Logo, o cobre conduz.*
+- **Indução:** *Os cem cisnes que vi são brancos. Logo, todos os cisnes são brancos.* Um cisne preto acaba com a festa.
+- **Analogia:** *Este bairro tem o mesmo perfil do vizinho, onde a ronda reduziu furtos. Aqui também deve reduzir.*
+
+**Inferência** é o nome geral: o ato de tirar uma conclusão de informações dadas.
+
+:::cp ce
+A conclusão obtida por indução é certa, desde que o número de casos observados seja grande.
+= E | Errado. É provável, e não certa. Um único caso contrário a desmente.
+:::
+
+# Resumo em pontos-chave
+
+- Premissas sustentam; conclusão é o que se prova.
+- Válido: premissas V obrigam conclusão V.
+- Verdade é da proposição; validade é do argumento.
+- Válidos: afirmar a primeira, negar a segunda, encadear, eliminar.
+- Falácias: afirmar a segunda, negar a primeira.
+- Dedução dá certeza; indução e analogia dão probabilidade.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um argumento é válido quando
+a) todas as premissas são verdadeiras.
+b) a conclusão é verdadeira.
+c) as premissas e a conclusão são verdadeiras.
+d) é impossível que as premissas sejam verdadeiras e a conclusão, falsa.
+e) a maioria das pessoas aceita a conclusão.
+= D | A validade depende da ligação entre premissas e conclusão.
+:::
+
+:::cp ce
+O argumento "Se treino, emagreço. Não treinei. Logo, não emagreci." é inválido.
+= C | Certo. É a falácia de negar o antecedente. Pode-se emagrecer por outro motivo.
+:::
+
+:::cp ce
+O argumento "Se o alarme toca, o vigia corre. O vigia não correu. Logo, o alarme não tocou." é uma falácia.
+= E | Errado. É válido: nega-se a segunda parte e conclui-se a negação da primeira.
+:::
+
+:::cp me
+Em "Pedro deve estar em casa, porque o carro dele está na garagem", a conclusão é
+a) O carro de Pedro está na garagem.
+b) Pedro tem um carro.
+c) Pedro não saiu de carro.
+d) A garagem fica na casa de Pedro.
+e) Pedro deve estar em casa.
+= E | O porque anuncia a premissa. O que ela sustenta é a conclusão.
+:::
+
+:::cp me
+"Se Lia passa, Rui paga o jantar. Se Rui paga o jantar, Ivo comparece." A conclusão válida é
+a) se Ivo comparece, então Lia passa.
+b) se Lia passa, então Ivo comparece.
+c) se Rui não paga o jantar, então Ivo não comparece.
+d) Lia passa e Ivo comparece.
+e) se Lia não passa, então Ivo não comparece.
+= B | Encadeamento: P → Q e Q → R dão P → R. As letras A e E invertem ou negam a cadeia, e a letra D afirma fatos que não foram dados.
+:::
+
+:::cp ce
+"Dez viaturas desta marca quebraram no primeiro ano; logo, todas as viaturas da marca quebram no primeiro ano" é um raciocínio indutivo.
+= C | Certo. Parte de casos observados para uma regra geral.
+:::
+
+:::cp ce
+"Todo número par é divisível por 2. O número 9 é par. Logo, 9 é divisível por 2" é argumento válido.
+= C | Certo. A segunda premissa é falsa, mas a forma é correta: se as duas fossem verdadeiras, a conclusão também seria.
+:::
+
+:::cp me
+O cano estourou ou a caixa transbordou. O cano não estourou. Portanto,
+a) a caixa não transbordou.
+b) o cano estourou depois.
+c) nada se pode concluir.
+d) a caixa transbordou.
+e) a caixa e o cano estão intactos.
+= D | Com o ou verdadeiro e uma parte falsa, a outra é verdadeira.
+:::

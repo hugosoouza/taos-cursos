@@ -1,0 +1,238 @@
+---
+id: pmd-mat-1-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Estruturas lógicas
+etapa: 3
+total: 32
+rotulo: Aula
+titulo: Condição suficiente, condição necessária e tradução de frases
+tempo: 60
+objetivos: Distinguir condição suficiente de necessária ; Passar da frase para a seta sem inverter ; Traduzir frases com vários conectivos ; Conhecer recíproca, inversa e contrapositiva pelo nome
+cobre: 2684-1:3
+---
+# Introdução
+
+*Ter ingresso é necessário para entrar no estádio. É suficiente?* Pergunte a quem chegou com o ingresso certo, no dia errado. A diferença entre **necessário** e **suficiente** derruba muita gente em prova, e cabe inteira em uma seta.
+
+A aula aprofunda a **condicional**, mostra como ler frases longas sem se perder e apresenta três parentes dela: a recíproca, a inversa e a contrapositiva. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Suficiente → Necessária.** A seta sai do **S** e chega ao **N**: *S vem antes de N na seta*.
+- *P é suficiente para Q*: **P → Q**.
+- *P é necessária para Q*: **Q → P**. A ordem **inverte**.
+- *Necessária e suficiente*: **P ↔ Q**.
+:::
+
+# Suficiente e necessária
+
+Em **P → Q**:
+
+- **P é condição suficiente** para Q: ocorrendo P, está garantido Q.
+- **Q é condição necessária** para P: sem Q, não há P.
+
+:::exemplo O caso do brasiliense
+*Se Caio nasceu em Brasília, então Caio nasceu no Brasil.*
+
+Nascer em Brasília **basta** para ter nascido no Brasil: é **suficiente**. Nascer no Brasil é **indispensável** para ter nascido em Brasília, mas **não basta**: ele pode ter nascido em Manaus. É **necessária**.
+:::
+
+| Frase | Fórmula |
+|---|---|
+| P é condição **suficiente** para Q. | P → Q |
+| P é condição **necessária** para Q. | Q → P |
+| Q é condição **necessária** para P. | P → Q |
+| Para Q, **basta** P. | P → Q |
+| Para Q, **é preciso** P. | Q → P |
+| P é **necessária e suficiente** para Q. | P ↔ Q |
+
+:::macete S e N na seta
+Leia a condicional e escreva embaixo das partes, da esquerda para a direita, **S** e **N**. *Se chove (S), então a rua molha (N).* Quem está antes é o **S**uficiente; quem está depois, o **N**ecessário. Pense em *Sul* e *Norte*, se ajudar.
+:::
+
+:::cp me
+Na proposição "Se o alarme toca, então a equipe sai", é correto afirmar que
+a) o toque do alarme é condição necessária para a saída da equipe.
+b) a saída da equipe é condição suficiente para o toque do alarme.
+c) as duas partes são condições necessárias e suficientes uma da outra.
+d) o toque do alarme é condição suficiente para a saída da equipe.
+e) a saída da equipe não é condição de nada.
+= D | O antecedente é suficiente, e o consequente é necessário. A equipe pode sair por outro motivo, e por isso o alarme não é necessário.
+:::
+
+:::cp ce
+A frase "Ser maior de idade é condição necessária para dirigir legalmente" é representada por "Se é maior de idade, então dirige legalmente".
+= E | Errado. A condição necessária fica depois da seta: se dirige legalmente, então é maior de idade. Ser maior não basta: falta a habilitação.
+:::
+
+# As armadilhas da língua
+
+## "Só" e "somente"
+
+- *A viatura sai **somente se** houver combustível.* Sair → haver combustível.
+- ***Só** entra quem tem crachá.* Entrar → ter crachá.
+- ***Somente** policiais usam este vestiário.* Usar o vestiário → ser policial.
+
+O que vem depois de *somente se* é **necessário**. Ter crachá não garante a entrada: a portaria pode estar fechada.
+
+## "A menos que", "a não ser que"
+
+*A festa acaba às dez, **a menos que** o síndico viaje.* Leia como ***se não***: *se o síndico **não** viaja, então a festa acaba às dez*: **¬P → Q**.
+
+## "Quem", "todo", "aquele que"
+
+***Quem** estuda aprende.* Estudar → aprender. ***Todo** cão late.* Ser cão → latir. As frases universais têm uma condicional escondida.
+
+## Consequência escrita antes
+
+*A audiência é adiada **se** a testemunha falta.* Faltar → adiar. O *se*, sozinho, sempre anuncia o antecedente.
+
+:::cp ce
+A frase "Só passa no portão quem mostra o crachá" equivale a "Se alguém mostra o crachá, então passa no portão".
+= E | Errado. Mostrar o crachá é necessário, e não suficiente. A forma correta é: se alguém passa no portão, então mostrou o crachá.
+:::
+
+# Os parentes da condicional
+
+A partir de **P → Q**, *Se chove, então a rua molha*:
+
+| Nome | Fórmula | Frase | Equivale à original? |
+|---|---|---|---|
+| **Recíproca** | Q → P | Se a rua molha, então chove. | **não** |
+| **Inversa** (contrária) | ¬P → ¬Q | Se não chove, então a rua não molha. | **não** |
+| **Contrapositiva** | ¬Q → ¬P | Se a rua não molha, então não chove. | **sim** |
+
+A rua também molha com a mangueira do vizinho. É o que derruba a recíproca e a inversa. A **contrapositiva** resiste: rua seca, então não choveu. O assunto volta com calma nas aulas de equivalência; por ora, guarde os nomes.
+
+:::cp me
+A recíproca de "Se o réu confessa, então a pena diminui" é
+a) Se o réu não confessa, então a pena não diminui.
+b) Se a pena não diminui, então o réu não confessa.
+c) O réu confessa e a pena não diminui.
+d) O réu não confessa ou a pena diminui.
+e) Se a pena diminui, então o réu confessa.
+= E | A recíproca só troca a ordem. A letra A é a inversa, e a letra B, a contrapositiva.
+:::
+
+# Traduzindo frases longas
+
+**Método em quatro passos:**
+
+1. **Sublinhe os verbos** e dê uma letra a cada fato **afirmativo**. A negação fica para o símbolo.
+2. Ache o **conectivo principal**: em geral, o *se... então* ou o *se, e somente se*.
+3. Traduza **cada lado** separadamente.
+4. Ponha os **parênteses**.
+
+:::exemplo Frase com quatro fatos
+*"Se o policial não usa colete ou não carrega o rádio, então a patrulha não sai, mas o comandante é avisado."*
+
+**P:** o policial usa colete. **Q:** carrega o rádio. **R:** a patrulha sai. **S:** o comandante é avisado.
+
+**Principal:** se... então. **Antes:** ¬P ∨ ¬Q. **Depois:** ¬R ∧ S.
+
+**Resultado:** (¬P ∨ ¬Q) → (¬R ∧ S).
+:::
+
+:::atencao Letra é para o fato afirmativo
+Se a questão der *P: "O policial **não** usa colete"*, então a frase *o policial usa colete* será **¬P**. Obedeça ao que o enunciado definir, mesmo que pareça ao contrário.
+:::
+
+:::cp me
+Sendo P: "O documento é falso", Q: "O perito assina" e R: "O processo segue", a frase "Se o documento não é falso e o perito assina, então o processo segue" é representada por
+a) ¬(P ∧ Q) → R
+b) (¬P ∧ Q) → R
+c) ¬P ∧ (Q → R)
+d) (P ∧ Q) → R
+e) (¬P ∨ Q) → R
+= B | A negação atinge só o primeiro fato, e a conjunção inteira vem antes do então.
+:::
+
+# Contar proposições simples
+
+A banca pergunta **quantas proposições simples** há em uma composta. Conte os **fatos diferentes**, e não os verbos repetidos.
+
+*"Se Ana viaja, então Beto trabalha; e, se Beto trabalha, então Caio descansa."* Fatos: Ana viaja, Beto trabalha, Caio descansa. São **três**, embora haja quatro orações. *Beto trabalha* aparece duas vezes, mas conta uma só.
+
+:::cp ce
+A proposição "Se chove, então levo capa; se não chove, então vou de moto" é formada por três proposições simples distintas.
+= C | Certo. Os fatos são: chove, levo capa e vou de moto. A frase não chove é a negação da primeira, e não um fato novo.
+:::
+
+# Resumo em pontos-chave
+
+- Em P → Q, P é suficiente, e Q é necessária.
+- P é necessária para Q inverte: Q → P.
+- Somente se e só apontam o que é necessário.
+- A menos que vale se não.
+- Todo A é B e quem faz A faz B escondem A → B.
+- Recíproca e inversa não equivalem à original; a contrapositiva, sim.
+- Na tradução, letra para o fato afirmativo e parênteses para cada lado.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+"Ter mais de 18 anos é condição necessária para votar nesta assembleia" significa que
+a) se alguém tem mais de 18 anos, então vota nesta assembleia.
+b) só quem vota nesta assembleia tem mais de 18 anos.
+c) se alguém vota nesta assembleia, então tem mais de 18 anos.
+d) quem não vota nesta assembleia não tem mais de 18 anos.
+e) alguém vota nesta assembleia se, e somente se, tem mais de 18 anos.
+= C | A condição necessária ocupa o lugar do consequente. A pessoa pode ter mais de 18 anos e não votar.
+:::
+
+:::cp ce
+Se "Lucas é atleta" é condição suficiente para "Lucas acorda cedo", então todo dia em que Lucas acorda cedo prova que ele é atleta.
+= E | Errado. Atleta → acorda cedo. A volta não é garantida: Lucas pode acordar cedo para pegar o ônibus.
+:::
+
+:::cp me
+Em "Pedro é juiz se, e somente se, Lia é médica",
+a) cada parte é condição necessária e suficiente para a outra.
+b) só a primeira parte é suficiente.
+c) só a segunda parte é necessária.
+d) há uma conjunção das duas partes.
+e) as duas partes são necessariamente verdadeiras.
+= A | A bicondicional vale nos dois sentidos. As partes podem ser ambas falsas, e a frase continua verdadeira.
+:::
+
+:::cp ce
+"O show começa às nove, a menos que falte energia" pode ser reescrita como "Se não falta energia, então o show começa às nove".
+= C | Certo. A menos que vale se não.
+:::
+
+:::cp me
+A contrapositiva de "Se há flagrante, então há prisão" é
+a) Se não há flagrante, então não há prisão.
+b) Se há prisão, então há flagrante.
+c) Se não há prisão, então não há flagrante.
+d) Há flagrante e não há prisão.
+e) Não há flagrante e há prisão.
+= C | Inverte-se a ordem e negam-se as duas partes.
+:::
+
+:::cp ce
+Em "Quem canta seus males espanta", há uma condicional em que "cantar" é o consequente.
+= E | Errado. Quem canta equivale a se alguém canta. Cantar é o antecedente, e espantar os males, o consequente.
+:::
+
+:::cp me
+Sendo P: "Rui não treina" e Q: "Rui emagrece", a frase "Se Rui treina, então emagrece" é representada por
+a) P → Q
+b) P → ¬Q
+c) ¬P → ¬Q
+d) ¬P → Q
+e) ¬(P → Q)
+= D | A letra P já traz a negação. Rui treina é, portanto, ¬P.
+:::
+
+:::cp ce
+A proposição "Se Ana é cabo e Beto é cabo, então Ana é cabo" contém duas proposições simples distintas.
+= C | Certo. Ana é cabo aparece duas vezes, mas é um só fato. O outro é Beto é cabo.
+:::

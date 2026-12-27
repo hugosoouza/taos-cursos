@@ -1,0 +1,221 @@
+---
+id: pmd-mat-1-a24
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Raciocínio lógico
+etapa: 24
+total: 32
+rotulo: Aula
+titulo: Raciocínio sequencial: sequências numéricas
+tempo: 60
+objetivos: Achar a regra de uma sequência ; Usar a tabela de diferenças ; Separar sequências intercaladas ; Reconhecer progressões, quadrados, primos e Fibonacci
+cobre: 2684-1:24
+---
+# Introdução
+
+*2, 10, 12, 16, 17, 18, 19...* Qual é o próximo? Muita gente já perdeu meia hora fazendo contas. São os números cujo nome começa com **d**: dois, dez, doze, dezesseis... O próximo é **duzentos**. A piada é velha e ensina o principal: a sequência tem **uma regra**, e a regra nem sempre é aritmética.
+
+Nesta aula, as regras numéricas. Nas próximas, letras, figuras e ciclos. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **1º** Olhe a **diferença** entre vizinhos.
+- **2º** A diferença não é constante? Olhe a **diferença das diferenças**.
+- **3º** Cresce depressa? Teste **multiplicação**.
+- **4º** Sobe e desce? São **duas sequências intercaladas**.
+- **5º** Teste a regra em **todos** os termos antes de responder.
+:::
+
+# Diferença constante e razão constante
+
+| Tipo | Regra | Exemplo |
+|---|---|---|
+| **progressão aritmética** (PA) | soma sempre o mesmo | 4, 11, 18, 25, **32** (+7) |
+| **progressão geométrica** (PG) | multiplica sempre pelo mesmo | 3, 6, 12, 24, **48** (×2) |
+
+**Termo distante na PA.** Para o termo de posição *n*: **aₙ = a₁ + (n − 1) · r**, em que *r* é a diferença constante, a **razão**.
+
+:::exemplo O vigésimo termo
+Na sequência 4, 11, 18, 25..., qual é o 20º termo?
+
+a₂₀ = 4 + (20 − 1) · 7 = 4 + 133 = **137**.
+:::
+
+:::pegadinha São n menos 1 saltos
+Do 1º ao 20º termo há **19** saltos, e não 20. É a conta dos postes e dos espaços: 20 postes em fila têm 19 vãos.
+:::
+
+:::cp me
+Na sequência 5, 9, 13, 17, ..., o 30º termo é
+a) 117.
+b) 120.
+c) 121.
+d) 125.
+e) 150.
+= C | 5 + 29 · 4 = 5 + 116 = 121. Quem multiplica por 30 encontra 125.
+:::
+
+# A tabela de diferenças
+
+Quando a diferença muda, anote-a embaixo e procure a regra **dela**.
+
+**2, 5, 10, 17, 26, ?**
+
+| Termos | 2 | 5 | 10 | 17 | 26 | **37** |
+|---|---|---|---|---|---|---|
+| **Diferenças** | | +3 | +5 | +7 | +9 | **+11** |
+
+As diferenças são os ímpares. Próximo: 26 + 11 = **37**. É também *n² + 1*: 1 + 1, 4 + 1, 9 + 1...
+
+**1, 2, 4, 7, 11, 16, ?** Diferenças: 1, 2, 3, 4, 5. Próximo: 16 + 6 = **22**.
+
+:::cp ce
+Na sequência 3, 4, 7, 12, 19, 28, o próximo termo é 39.
+= C | Certo. As diferenças são 1, 3, 5, 7 e 9. A próxima é 11: 28 + 11 = 39.
+:::
+
+# Multiplicar e somar
+
+Às vezes a regra tem duas operações.
+
+- **3, 7, 15, 31, ?** Dobra e soma 1: 31 · 2 + 1 = **63**.
+- **2, 5, 14, 41, ?** Triplica e tira 1: 41 · 3 − 1 = **122**.
+- **1, 1, 2, 6, 24, ?** Multiplica por 1, 2, 3, 4... : 24 · 5 = **120**.
+- **96, 48, 24, 12, ?** Divide por 2: **6**.
+
+:::cp me
+O próximo termo da sequência 4, 9, 19, 39, 79 é
+a) 119.
+b) 149.
+c) 158.
+d) 159.
+e) 160.
+= D | Dobra e soma 1: 79 · 2 + 1 = 159. As diferenças, 5, 10, 20 e 40, também dobram: a próxima é 80.
+:::
+
+# Sequências intercaladas
+
+Se os números sobem e descem sem lógica aparente, separe as posições **ímpares** das **pares**.
+
+:::exemplo Duas filas em uma
+**3, 20, 6, 18, 9, 16, 12, ?**
+
+**Ímpares:** 3, 6, 9, 12 (+3). **Pares:** 20, 18, 16, **14** (−2).
+
+O próximo está em posição par: **14**.
+:::
+
+:::cp ce
+Na sequência 1, 50, 4, 45, 7, 40, 10, o próximo termo é 35.
+= C | Certo. As posições pares são 50, 45, 40: diminuem de 5 em 5. O oitavo termo é 35.
+:::
+
+# Famílias que vale reconhecer
+
+| Nome | Sequência |
+|---|---|
+| **quadrados** | 1, 4, 9, 16, 25, 36, 49... |
+| **cubos** | 1, 8, 27, 64, 125... |
+| **primos** | 2, 3, 5, 7, 11, 13, 17, 19, 23... |
+| **Fibonacci** | 1, 1, 2, 3, 5, 8, 13, 21, 34... |
+| **triangulares** | 1, 3, 6, 10, 15, 21... |
+| **potências de 2** | 1, 2, 4, 8, 16, 32, 64... |
+
+Na de **Fibonacci**, cada termo é a **soma dos dois anteriores**: 13 + 21 = 34. A regra vale com outros começos: *2, 5, 7, 12, 19, 31, **50***.
+
+:::cp me
+Na sequência 3, 4, 7, 11, 18, 29, o próximo termo é
+a) 36.
+b) 40.
+c) 45.
+d) 47.
+e) 58.
+= D | Cada termo é a soma dos dois anteriores: 18 + 29 = 47.
+:::
+
+# Regra dada por fórmula
+
+A banca pode dar a **lei de formação**: *a₁ = 2 e aₙ₊₁ = 3aₙ − 1.* Calcule um a um: 2, 5, 14, 41. Ou: *aₙ = n² − n*. Então a₁ = 0, a₂ = 2, a₃ = 6, a₁₀ = **90**.
+
+:::cp ce
+Se aₙ = 2n + 3, então a diferença entre dois termos consecutivos é sempre igual a 2.
+= C | Certo. De um termo para o seguinte, n aumenta 1, e 2n aumenta 2. A sequência é 5, 7, 9, 11...
+:::
+
+# Resumo em pontos-chave
+
+- Diferença constante é PA; razão constante é PG.
+- Termo geral da PA: primeiro mais (n menos 1) vezes a razão.
+- Diferença que muda: procure a regra das diferenças.
+- Crescimento rápido: teste multiplicar e somar.
+- Sobe e desce: separe posições ímpares e pares.
+- Fibonacci: soma dos dois anteriores.
+- Confira a regra em todos os termos.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O próximo termo da sequência 2, 3, 5, 9, 17, 33 é
+a) 49.
+b) 50.
+c) 64.
+d) 65.
+e) 66.
+= D | As diferenças são 1, 2, 4, 8, 16. A próxima é 32: 33 + 32 = 65. Ou: dobra e tira 1.
+:::
+
+:::cp ce
+O 15º termo da sequência 7, 10, 13, 16, ... é 49.
+= C | Certo. 7 + 14 · 3 = 7 + 42 = 49.
+:::
+
+:::cp me
+Na sequência 100, 95, 85, 70, 50, o próximo termo é
+a) 20.
+b) 25.
+c) 30.
+d) 35.
+e) 45.
+= B | As diferenças são 5, 10, 15 e 20, para baixo. A próxima é 25: 50 − 25 = 25.
+:::
+
+:::cp ce
+Na sequência 1, 4, 9, 16, 25, o décimo termo é 100.
+= C | Certo. São os quadrados: 10² = 100.
+:::
+
+:::cp me
+Na sequência 5, 2, 10, 4, 20, 6, 40, 8, o décimo termo é
+a) 10.
+b) 12.
+c) 16.
+d) 60.
+e) 80.
+= A | As posições pares são 2, 4, 6, 8, 10. A décima posição é a quinta das pares: 10. O nono termo é que seria 80.
+:::
+
+:::cp ce
+O número 91 pertence à sequência dos números primos.
+= E | Errado. 91 = 7 × 13. Tem cara de primo, mas não é.
+:::
+
+:::cp me
+Um prédio registra visitantes: 6 na segunda, 11 na terça, 21 na quarta e 41 na quinta. Mantido o padrão, na sexta serão
+a) 51.
+b) 61.
+c) 71.
+d) 81.
+e) 82.
+= D | Dobra e tira 1: 41 · 2 − 1 = 81. As diferenças, 5, 10 e 20, dobram: a próxima é 40.
+:::
+
+:::cp ce
+Se a sequência começa em 1 e cada termo seguinte é o triplo do anterior, o quinto termo é 81.
+= C | Certo. 1, 3, 9, 27, 81.
+:::

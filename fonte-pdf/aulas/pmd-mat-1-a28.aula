@@ -1,0 +1,211 @@
+---
+id: pmd-mat-1-a28
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Raciocínio lógico
+etapa: 28
+total: 32
+rotulo: Aula
+titulo: Verdades e mentiras: casos especiais
+tempo: 60
+objetivos: Resolver problemas com quem mente em certos dias ; Contar mentirosos ; Lidar com três tipos de falantes ; Entender o enigma das portas
+cobre: 2684-1:28
+---
+# Introdução
+
+Um condenado tem duas portas à frente: uma leva à rua, e a outra, de volta à cela. Dois guardas, um que sempre mente e outro que nunca mente. **Uma pergunta só.** O enigma é antigo e reaparece de tempos em tempos com outros figurinos. Ao final da aula, você saberá a pergunta. Convém não precisar dela.
+
+Aqui estão as variações do tema: **dias** em que se mente, **contagem** de mentirosos, **filas e rodas**, e o personagem que **às vezes** mente. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Mente em alguns dias:** faça uma tabela com os 7 dias.
+- ***"Exatamente k mentem"*,** dito por cada um: só uma frase pode ser verdadeira.
+- ***"Quem está ao lado mente"*:** V e F se **alternam**.
+- **Ninguém** pode dizer *"eu estou mentindo"*, nem o verdadeiro, nem o mentiroso.
+:::
+
+# A frase impossível
+
+*"Eu minto"*, dita sobre a própria frase. Quem diz a verdade não pode afirmá-la, porque seria falsa. Quem mente também não, porque seria verdadeira. Em problemas de verdadeiros e mentirosos, **ninguém** diz isso.
+
+Consequência útil: se alguém afirma *"Eu sou mentiroso"*, o enunciado trata de um terceiro tipo, o que **às vezes** mente.
+
+# Mentir conforme o dia
+
+:::exemplo Ontem eu menti
+Rui mente às **segundas, terças e quartas** e diz a verdade nos demais dias. Um dia ele afirma: *"Ontem eu menti."* Em que dias isso pode ocorrer?
+
+**Em dia de verdade:** a frase é V, e ontem foi dia de mentira. Hoje é **quinta**.
+
+**Em dia de mentira:** a frase é F, e ontem foi dia de verdade. Hoje é **segunda**.
+
+Resposta: **segunda ou quinta**.
+:::
+
+| Dia | seg | ter | qua | qui | sex | sáb | dom |
+|---|---|---|---|---|---|---|---|
+| **Rui** | F | F | F | V | V | V | V |
+| **"Ontem menti"** cabe? | **sim** | não | não | **sim** | não | não | não |
+
+A frase cabe quando o tipo de **hoje** é **diferente** do tipo de **ontem**: são os dias de **mudança**.
+
+:::exemplo Dois personagens
+Lia mente às **quintas, sextas e sábados**. Para ela, a frase cabe na **quinta** e no **domingo**. Se, no mesmo dia, Rui e Lia dizem *"Ontem eu menti"*, o dia é **quinta-feira**, o único comum.
+:::
+
+:::cp me
+Ivo mente às segundas, terças e quartas e diz a verdade nos outros dias. Ele pode dizer "Amanhã eu mentirei"
+a) no domingo e na segunda-feira.
+b) só no domingo.
+c) na quarta e na quinta-feira.
+d) em qualquer dia de verdade.
+e) no domingo e na quarta-feira.
+= E | O tipo de hoje tem de ser diferente do de amanhã. Domingo é V, e segunda, F. Quarta é F, e quinta, V.
+:::
+
+# Quantos mentem
+
+:::exemplo Cinco frases que se excluem
+Cinco pessoas dizem, na ordem: *"Exatamente **um** de nós mente."* *"Exatamente **dois** mentem."* *"Exatamente **três**..."* *"Exatamente **quatro**..."* *"Exatamente **cinco**..."*
+
+Só **uma** frase pode ser V, ou **nenhuma**. Se nenhuma fosse, todos os cinco mentiriam, e a quinta frase seria V: choque. Então **uma** é V, e **quatro** mentem. Quem disse *quatro* fala a verdade.
+:::
+
+:::cp ce
+Se dez pessoas afirmam, na ordem, "exatamente 1 de nós mente", "exatamente 2 mentem", e assim até "exatamente 10 mentem", então 9 delas mentem.
+= C | Certo. As frases se excluem, e uma só é verdadeira: a da nona pessoa, que fala em nove mentirosos.
+:::
+
+# Filas e rodas
+
+*"Quem está à minha frente mente."* Cada um tem valor **oposto** ao da pessoa que acusa. A fila se alterna: V, F, V, F...
+
+Em **roda**, a alternância só fecha se o número de pessoas for **par**. Seis pessoas em círculo, todas dizendo *"a pessoa à minha direita mente"*: **três** mentem. Com cinco, a situação é **impossível**.
+
+:::cp me
+Oito pessoas estão em roda, e cada uma sempre mente ou sempre diz a verdade. Todas afirmam: "A pessoa à minha direita é mentirosa." O número de mentirosos é
+a) 1.
+b) 3.
+c) 4.
+d) 7.
+e) 8.
+= C | Os tipos se alternam na roda. Em oito lugares, são quatro de cada.
+:::
+
+# Três tipos de falantes
+
+Um **sempre diz a verdade** (V), um **sempre mente** (M) e um **alterna** (A), que pode dizer uma coisa ou outra.
+
+:::exemplo Quem é quem
+Entre Ana, Beto e Caio há um de cada tipo.
+
+- **Ana:** "O Beto é o que diz sempre a verdade."
+- **Beto:** "Eu não sou o que alterna."
+- **Caio:** "Eu sou o que sempre mente."
+
+**Caio** não pode ser V, porque a frase seria falsa, nem M, porque seria verdadeira. É o que **alterna**. Se **Ana** fosse V, Beto também seria V, e só há um. Então Ana é **M**, e Beto, **V**. Conferindo: Ana diz que Beto é V, e isso seria verdadeiro, mas ela é M. **Choque.**
+
+As três falas são, portanto, **incompatíveis**. Se Ana tivesse dito *"O Beto alterna"*, tudo se encaixaria: Ana mente, Beto diz a verdade e Caio alterna.
+:::
+
+O exemplo mostra por que se deve **conferir** a solução nas três falas antes de marcar.
+
+:::cp ce
+Em um grupo com um que sempre diz a verdade, um que sempre mente e um que alterna, quem afirma "Eu sempre minto" é o que alterna.
+= C | Certo. O verdadeiro não diria uma falsidade sobre si, e o mentiroso não diria uma verdade.
+:::
+
+# O enigma das portas
+
+Dois guardas, um verdadeiro e um mentiroso, e você não sabe qual é qual. A pergunta, a qualquer um:
+
+***"Se eu perguntasse ao outro guarda qual é a porta da rua, o que ele responderia?"***
+
+- O **verdadeiro** conta com fidelidade a mentira do outro: aponta a porta **errada**.
+- O **mentiroso** inverte a verdade do outro: aponta a porta **errada**.
+
+Nos dois casos, a resposta é errada. **Saia pela outra.** A pergunta passa por um mentiroso exatamente **uma** vez, e por isso a resposta sai trocada.
+
+:::cp ce
+No enigma das portas, a resposta à pergunta sobre o que o outro guarda diria é sempre a porta errada.
+= C | Certo. A informação passa uma vez pelo mentiroso, seja qual for o guarda consultado, e chega invertida.
+:::
+
+# Resumo em pontos-chave
+
+- Eu minto: frase que nem verdadeiro nem mentiroso pode dizer.
+- Ontem menti ou amanhã mentirei: só nos dias de mudança de tipo.
+- Exatamente k mentem, em lista: só uma frase é verdadeira.
+- Quem diz que o vizinho mente tem valor oposto ao dele.
+- Roda de opostos só fecha com número par.
+- Três tipos: comece por quem falou de si mesmo.
+- Confira a solução em todas as falas.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Nair mente às quintas, sextas e sábados e diz a verdade nos demais dias. Hoje ela disse: "Ontem eu menti." Hoje é
+a) quinta-feira ou sexta-feira.
+b) quinta-feira ou domingo.
+c) sexta-feira ou sábado.
+d) domingo ou segunda-feira.
+e) só domingo.
+= B | A frase cabe nos dias de mudança: quinta é dia de mentira depois de um dia de verdade, e domingo é dia de verdade depois de um dia de mentira.
+:::
+
+:::cp ce
+Se todas as pessoas de uma roda de cinco, cada uma sempre verdadeira ou sempre mentirosa, dizem "quem está à minha direita mente", então exatamente duas mentem.
+= E | Errado. A situação é impossível: os tipos teriam de se alternar, e, com número ímpar, dois vizinhos ficariam iguais.
+:::
+
+:::cp me
+Seis pessoas em fila sempre mentem ou sempre dizem a verdade. A primeira da fila diz: "Todas as que estão atrás de mim mentem." Cada uma das outras diz: "A pessoa imediatamente à minha frente mente." O número de mentirosos é
+a) 1.
+b) 2.
+c) 3.
+d) 4.
+e) 5.
+= C | Se a primeira falasse a verdade, a segunda mentiria, e a terceira diria a verdade, contra o que a primeira afirmou. Logo, a primeira mente. A segunda diz a verdade, a terceira mente, e assim por diante: mentem a 1ª, a 3ª e a 5ª.
+:::
+
+:::cp ce
+Uma pessoa que sempre mente pode dizer: "Eu sempre digo a verdade."
+= C | Certo. A frase é falsa, dita por quem mente. O verdadeiro também poderia dizê-la, e por isso ela não ajuda a distinguir os dois.
+:::
+
+:::cp me
+Gil e Hugo são gêmeos: um sempre mente, e o outro nunca mente. Um deles diz: "Eu sou o Gil." O outro diz: "Eu sou o Gil." O que se conclui é que
+a) quem mente é o Gil.
+b) os dois mentem.
+c) os dois dizem a verdade.
+d) quem diz a verdade é o Gil.
+e) nada se pode afirmar.
+= D | Uma das frases é verdadeira, e a outra, falsa. Quem diz a verdade é, de fato, o Gil. O mentiroso, que se diz Gil, é o Hugo.
+:::
+
+:::cp ce
+Se três pessoas dizem, na ordem, "um de nós mente", "dois de nós mentem" e "três de nós mentem", sempre com o sentido de exatamente, a segunda diz a verdade.
+= C | Certo. As frases se excluem, e uma só é verdadeira. Então dois mentem, que é o que a segunda afirma.
+:::
+
+:::cp me
+Otto diz a verdade só às segundas-feiras. Em um dia da semana, ele afirma: "Hoje é segunda-feira." Pode-se concluir que
+a) era segunda-feira.
+b) não era segunda-feira.
+c) a frase pode ter sido dita em qualquer dia da semana.
+d) era domingo ou terça-feira.
+e) Otto não poderia ter dito essa frase.
+= C | Na segunda, a frase é verdadeira, e ele diz a verdade. Nos outros dias, a frase é falsa, e ele mente. Ela cabe em todos.
+:::
+
+:::cp ce
+No enigma das duas portas, perguntar a um guarda "Você é o mentiroso?" permite descobrir a porta certa.
+= E | Errado. Os dois respondem que não: o verdadeiro, com razão, e o mentiroso, mentindo. A resposta não distingue os guardas nem fala da porta.
+:::

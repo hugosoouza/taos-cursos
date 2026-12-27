@@ -1,0 +1,222 @@
+---
+id: pmd-mat-1-a12
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Estruturas lógicas
+etapa: 12
+total: 32
+rotulo: Aula
+titulo: Equivalências lógicas: as da condicional
+tempo: 60
+objetivos: Entender o que é equivalência ; Aplicar a contrapositiva ; Transformar condicional em disjunção ; Fazer o caminho de volta ; Não confundir equivalência com negação
+cobre: 2684-1:12
+---
+# Introdução
+
+*"Quem não chora não mama"* e *"Quem mama chora"* dizem a mesma coisa. Soam diferentes, têm um charme diferente, mas uma nunca é verdadeira sem a outra. São **equivalentes**: têm a mesma tabela-verdade, linha por linha.
+
+A banca adora pedir que você **reescreva** uma condicional sem mudar o valor. Há dois modos principais, e a aula é sobre eles. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Contrapositiva:** **inverte e nega** as duas: P → Q vira **¬Q → ¬P**.
+- **NEyMAr:** **NE**ga a primeira, ***ou***, **MA**ntém a segunda: P → Q vira **¬P ∨ Q**.
+- **Só inverter** ou **só negar** está errado.
+- **Leia o comando:** pediu **equivalente** ou pediu **negação**?
+:::
+
+# O que é equivalência
+
+Duas proposições são **equivalentes** quando têm **o mesmo valor em todas as linhas** da tabela-verdade. Símbolo: **⇔** ou **≡**.
+
+| P | Q | P → Q | ¬Q → ¬P | ¬P ∨ Q |
+|---|---|---|---|---|
+| V | V | **V** | **V** | **V** |
+| V | F | **F** | **F** | **F** |
+| F | V | **V** | **V** | **V** |
+| F | F | **V** | **V** | **V** |
+
+As três últimas colunas são iguais. As três fórmulas são modos diferentes de escrever a mesma informação.
+
+# Contrapositiva
+
+**P → Q ⇔ ¬Q → ¬P**
+
+Continua sendo *se... então*. Mudam a **ordem** e os **sinais**.
+
+- *"Se chove, então a rua alaga."*
+- *"Se a rua **não** alaga, então **não** chove."*
+
+:::exemplo Com negação dentro
+*"Se o suspeito **não** tem álibi, então é investigado."*
+
+Inverte e nega: *"Se **não** é investigado, então **tem** álibi."* O *não* da primeira parte some, porque a negação de *não tem* é *tem*.
+:::
+
+:::exemplo Com "e" e "ou"
+*"Se Ana chega e Beto sai, então a sala lota."* (P ∧ Q) → R.
+
+Contrapositiva: ¬R → ¬(P ∧ Q), que é ¬R → (¬P ∨ ¬Q).
+
+*"Se a sala **não** lota, então Ana **não** chega **ou** Beto **não** sai."* O *e* virou *ou*, por De Morgan.
+:::
+
+:::cp me
+É equivalente a "Se estudo, então passo" a proposição
+a) Se passo, então estudo.
+b) Se não estudo, então não passo.
+c) Estudo e não passo.
+d) Se não passo, então não estudo.
+e) Estudo ou passo.
+= D | É a contrapositiva: inverte e nega. A letra C é a negação da frase, e as letras A e B, a recíproca e a inversa.
+:::
+
+:::cp ce
+"Se o prazo venceu, então o recurso não é aceito" equivale a "Se o recurso é aceito, então o prazo não venceu".
+= C | Certo. Inverteu-se a ordem e negaram-se as duas partes. A negação de não é aceito é é aceito.
+:::
+
+# Condicional em forma de "ou"
+
+**P → Q ⇔ ¬P ∨ Q**
+
+Nega-se a **primeira**, mantém-se a **segunda** e troca-se *se... então* por *ou*.
+
+- *"Se chove, então a rua alaga."*
+- *"**Não** chove **ou** a rua alaga."*
+
+Faz sentido: das duas uma. Ou não choveu, e a regra nem entrou em cena, ou choveu, e a rua alagou.
+
+:::exemplo Com negação na primeira parte
+*"Se **não** pago, então a luz é cortada."* → *"**Pago** ou a luz é cortada."*
+
+É a forma do ultimato: *"Pague **ou** a luz será cortada."* Todo mundo usa essa equivalência quando ameaça alguém.
+:::
+
+# O caminho de volta
+
+Do *ou* para o *se... então*: **P ∨ Q ⇔ ¬P → Q**.
+
+**Nega a primeira**, mantém a segunda e escreve *se... então*.
+
+- *"O réu paga a multa **ou** é preso."* → *"Se o réu **não** paga a multa, então é preso."*
+
+Como o *ou* pode trocar de ordem, também vale **¬Q → P**: *"Se o réu **não** é preso, então paga a multa."*
+
+:::cp me
+"Não corro ou fico cansado" é equivalente a
+a) Se fico cansado, então corro.
+b) Corro e fico cansado.
+c) Se corro, então fico cansado.
+d) Se não corro, então fico cansado.
+e) Corro ou não fico cansado.
+= C | Nega-se a primeira, não corro, que vira corro, e mantém-se a segunda, com se...então.
+:::
+
+# Equivalência não é negação
+
+É a troca mais cara da prova. Compare as duas para a mesma frase, *"Se Lia dirige, então Rui descansa"*:
+
+| Pedido | Resposta | Conectivo |
+|---|---|---|
+| **Equivalente 1** | Se Rui **não** descansa, então Lia **não** dirige. | *se... então* |
+| **Equivalente 2** | Lia **não** dirige **ou** Rui descansa. | *ou* |
+| **Negação** | Lia dirige **e** Rui **não** descansa. | *e* |
+
+:::pegadinha Olhe o conectivo da alternativa
+Condicional **equivale** a *se... então* ou a *ou*. A **negação** dela tem *e*. Se o comando pede equivalência e a alternativa tem *e*, descarte. Se pede negação e a alternativa tem *se*, descarte. Isso elimina metade das opções antes da leitura.
+:::
+
+:::cp ce
+"O vigia dorme e a loja é furtada" é equivalente a "Se o vigia dorme, então a loja é furtada".
+= E | Errado. A condicional equivale a uma disjunção: o vigia não dorme ou a loja é furtada. Com e, a frase afirma os dois fatos.
+:::
+
+# Todo e a contrapositiva
+
+*"Todo A é B"* esconde *"Se é A, então é B"*. A contrapositiva vale: *"Se **não** é B, então **não** é A"*, isto é, *"**Quem não é B não é A**"*.
+
+- *"Todo soldado é militar."* ⇔ *"Quem não é militar não é soldado."*
+- *"Quem não chora não mama."* ⇔ *"Quem mama chora."*
+
+:::cp ce
+"Todo réu primário tem bons antecedentes" equivale, do ponto de vista lógico, a "Quem tem bons antecedentes é réu primário".
+= E | Errado. Só se inverteu, sem negar. A forma equivalente é "Quem não tem bons antecedentes não é réu primário".
+:::
+
+# Resumo em pontos-chave
+
+- Equivalentes têm a mesma tabela-verdade.
+- Condicional: contrapositiva (inverte e nega) ou disjunção (nega a primeira ou mantém a segunda).
+- Volta: P ou Q é o mesmo que se não P, então Q.
+- Só inverter e só negar não são equivalências.
+- Condicional equivale a se ou a ou; a sua negação tem e.
+- Todo A é B equivale a quem não é B não é A.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A proposição "Se há vaga, então Nilo se matricula" é equivalente a
+a) Não há vaga ou Nilo se matricula.
+b) Há vaga e Nilo não se matricula.
+c) Não há vaga e Nilo se matricula.
+d) Há vaga ou Nilo não se matricula.
+e) Se Nilo se matricula, então há vaga.
+= A | Nega a primeira, ou, mantém a segunda. A letra B é a negação.
+:::
+
+:::cp ce
+A contrapositiva da contrapositiva de uma condicional é a própria condicional.
+= C | Certo. Inverter e negar duas vezes volta ao começo: ¬(¬P) é P, e ¬(¬Q) é Q.
+:::
+
+:::cp ce
+"Fale a verdade ou será processado", entendida como disjunção, equivale a "Se você não fala a verdade, então será processado".
+= C | Certo. P ∨ Q é o mesmo que ¬P → Q.
+:::
+
+:::cp me
+É equivalente a "Se Caio é pontual, então não perde o ônibus" a proposição
+a) Se Caio não perde o ônibus, então é pontual.
+b) Se Caio não é pontual, então perde o ônibus.
+c) Caio é pontual e perde o ônibus.
+d) Caio é pontual ou não perde o ônibus.
+e) Se Caio perde o ônibus, então não é pontual.
+= E | Contrapositiva. A negação de não perde é perde.
+:::
+
+:::cp me
+"Se a chuva não para, então o jogo é adiado ou cancelado" equivale a
+a) Se o jogo não é adiado ou não é cancelado, então a chuva para.
+b) Se o jogo não é adiado nem cancelado, então a chuva para.
+c) Se a chuva para, então o jogo não é adiado nem cancelado.
+d) A chuva não para, e o jogo não é adiado nem cancelado.
+e) A chuva não para ou o jogo é adiado ou cancelado.
+= B | A contrapositiva nega o ou, que vira e: não é adiado e não é cancelado. A letra D é a negação.
+:::
+
+:::cp ce
+P → Q e Q → P são equivalentes.
+= E | Errado. Uma é a recíproca da outra. As tabelas diferem em duas linhas.
+:::
+
+:::cp ce
+"Quem é policial passou por concurso" equivale a "Quem não passou por concurso não é policial".
+= C | Certo. É a contrapositiva da condicional escondida na frase.
+:::
+
+:::cp me
+A proposição ¬P → ¬Q é equivalente a
+a) ¬P ∨ Q
+b) P ∧ ¬Q
+c) P → Q
+d) P ∨ ¬Q
+e) ¬P ∧ Q
+= D | Nega-se a primeira, ¬P, que vira P, põe-se ou e mantém-se ¬Q. A letra E é a negação da fórmula.
+:::

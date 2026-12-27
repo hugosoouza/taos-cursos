@@ -1,0 +1,191 @@
+---
+id: pmd-mat-1-a29
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Raciocínio lógico
+etapa: 29
+total: 32
+rotulo: Aula
+titulo: Relações arbitrárias e associação lógica
+tempo: 60
+objetivos: Montar o quadro de associação ; Usar o sim que elimina e o não que aproxima ; Cruzar informações de dois grupos ; Resolver problemas de três categorias
+cobre: 2684-1:29
+---
+# Introdução
+
+*"Três amigos, três carros, três cachorros. O dono do fusca não é o Beto. O dono do poodle não dirige."* O edital chama isso de **estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios**. O nome assusta. Na prática, é a revista de passatempo da sala de espera, valendo ponto.
+
+O método é um só: um **quadro** com *sim* e *não*. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Um S** preenche de **N** o resto da linha e da coluna.
+- **Linha com um só espaço vago** recebe **S**.
+- Comece pelas dicas **afirmativas**. Depois, as negativas.
+- Dica que liga **duas características** vale para a **mesma pessoa**: *quem mora no Gama pratica judô*.
+:::
+
+# O quadro de duas categorias
+
+:::exemplo Pessoas e funções
+Ana, Beto e Caio são cabo, sargento e tenente, não nessa ordem.
+
+1. O cabo não é Ana nem Caio. 2. Ana não é sargento.
+
+**Dica 1:** Ana e Caio têm N em *cabo*. Sobra **Beto = cabo**. O S elimina *sargento* e *tenente* para Beto.
+
+**Dica 2:** Ana tem N em *sargento* e em *cabo*. Sobra **Ana = tenente**. Então, **Caio = sargento**.
+:::
+
+| | Cabo | Sargento | Tenente |
+|---|---|---|---|
+| **Ana** | N | N | **S** |
+| **Beto** | **S** | N | N |
+| **Caio** | N | **S** | N |
+
+Cada linha e cada coluna têm **um único S**. É a conferência final.
+
+:::cp me
+Rui, Lia e Ivo têm um gato, um cão e um peixe, um animal cada. Rui não tem o gato. Lia tem o cão. Então, o gato é de
+a) Ivo.
+b) Rui.
+c) Lia.
+d) Rui ou Ivo, sem que se possa decidir.
+e) Lia ou Ivo, sem que se possa decidir.
+= A | Lia tem o cão. Rui, que não tem o gato, fica com o peixe. O gato é de Ivo.
+:::
+
+# Três categorias
+
+Faça **um quadro para cada par** ou, mais rápido, uma **tabela de respostas** com as pessoas nas linhas.
+
+:::exemplo Pessoas, cidades e esportes
+Lia, Nilo e Otto moram no Gama, em Sobradinho e em Taguatinga e praticam natação, judô e corrida.
+
+1. Lia não mora no Gama. 2. Quem mora no Gama pratica judô. 3. Otto corre. 4. Quem nada mora em Taguatinga.
+
+**Dica 3:** Otto = corrida. **Dica 2:** como Otto não faz judô, **não** mora no Gama. **Dica 1:** Lia também não. Então, **Nilo = Gama = judô**.
+
+Sobra a natação para **Lia**, que, pela **dica 4**, mora em **Taguatinga**. **Otto** fica com **Sobradinho**.
+:::
+
+| Pessoa | Cidade | Esporte |
+|---|---|---|
+| **Lia** | Taguatinga | natação |
+| **Nilo** | Gama | judô |
+| **Otto** | Sobradinho | corrida |
+
+:::pegadinha A dica que liga duas características
+*"Quem mora no Gama pratica judô"* diz também: **quem não pratica judô não mora no Gama**. É a contrapositiva, e quase sempre é ela que destrava o problema.
+:::
+
+:::cp ce
+No exemplo, se a dica 3 fosse suprimida, ainda seria possível concluir que Nilo mora no Gama.
+= E | Errado. Só se saberia que Lia não mora lá. Sobrariam Nilo e Otto.
+:::
+
+# Dicas negativas em cadeia
+
+:::exemplo Só com nãos
+Quatro caixas, A, B, C e D, guardam ouro, prata, bronze e cobre.
+
+1. O ouro não está em A nem em B. 2. O cobre está em C. 3. A prata não está em A.
+
+**2:** C = cobre. **1:** ouro não está em A, B nem C. **D = ouro.** **3:** a prata não está em A. **B = prata.** Sobra **A = bronze**.
+:::
+
+:::cp me
+Rosa, Sara e Tito dirigem um sedã, uma moto e uma van, nas cores azul, branca e preta. A moto é preta. Rosa dirige o sedã. O veículo de Sara não é preto. O de Rosa não é azul. O veículo de Sara é
+a) a van branca.
+b) a moto preta.
+c) a van azul.
+d) o sedã branco.
+e) a van preta.
+= C | Sara não tem o preto, e por isso não tem a moto. O sedã é de Rosa. Sobra a van. Rosa não tem o azul, nem o preto, que é da moto: o sedã é branco. A van é azul.
+:::
+
+# Quando sobram duas possibilidades
+
+Se todas as dicas foram usadas e uma parte do quadro continua vaga, **a pergunta costuma ser sobre a parte resolvida**. Volte ao enunciado: não gaste tempo com o que ele não perguntou. Mas confira, antes, se alguma dica foi lida pela metade.
+
+:::cp ce
+Em um quadro de associação com 4 pessoas e 4 profissões, cada uma com uma pessoa, o quadro completo terá exatamente 4 respostas "sim" e 12 "não".
+= C | Certo. São 16 casas. Cada linha tem um sim: quatro no total. Sobram doze não.
+:::
+
+# Resumo em pontos-chave
+
+- Monte o quadro com todas as categorias.
+- Um sim elimina o resto da linha e da coluna.
+- Três nãos em quatro casas obrigam o sim.
+- Comece pelas afirmativas e pelo que se repete nas dicas.
+- Dica entre características vale também na contrapositiva.
+- No fim, um só sim por linha e por coluna.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Lia, Nilo e Olga trabalham com medicina, advocacia e engenharia, uma área para cada um, e têm um animal cada: gato, cão ou peixe. Quem exerce a medicina tem o peixe. Lia não exerce a medicina nem a advocacia. Nilo tem o cão. Quem tem o gato é
+a) Olga, da medicina.
+b) Nilo, da advocacia.
+c) Lia, da advocacia.
+d) Lia, da engenharia.
+e) Olga, da engenharia.
+= D | Lia é da engenharia. Nilo tem o cão, e por isso não é da medicina, que tem o peixe: é da advocacia. Olga é da medicina e tem o peixe. O gato é de Lia.
+:::
+
+:::cp ce
+Se a dica diz "quem usa boné não é o cabo", então o cabo não usa boné.
+= C | Certo. É a contrapositiva: cabo implica não usar boné.
+:::
+
+:::cp me
+Quatro policiais, Ana, Beto, Caio e Diva, trabalharam um em cada dia, de segunda a quinta. Beto trabalhou na segunda, e Diva, na quinta. Caio não trabalhou na terça. Então,
+a) Ana trabalhou na quarta, e Caio, na terça.
+b) Ana trabalhou na segunda, e Beto, na terça.
+c) Caio trabalhou na quinta.
+d) não é possível saber o dia de Ana.
+e) Ana trabalhou na terça, e Caio, na quarta.
+= E | Sobram terça e quarta. Caio não ficou com a terça: ficou com a quarta. A terça é de Ana.
+:::
+
+:::cp ce
+Em um problema com três pessoas e três cidades, saber que Ana não mora em X e Beto não mora em X basta para saber quem mora em X.
+= C | Certo. A cidade tem um morador, e sobra a terceira pessoa.
+:::
+
+:::cp ce
+Em um problema com três pessoas e três cidades, saber que Ana mora em X basta para saber onde mora cada um dos outros.
+= E | Errado. Sobram duas pessoas para duas cidades, com duas possibilidades. Falta uma dica.
+:::
+
+:::cp me
+Três livros, de capa verde, vermelha e cinza, são de Direito, História e Lógica. O de Lógica não é verde nem cinza. O de História não é cinza. O livro de capa cinza é de
+a) História.
+b) Direito.
+c) Lógica.
+d) Direito ou História, sem que se possa decidir.
+e) História ou Lógica, sem que se possa decidir.
+= B | Lógica é o vermelho. História não é cinza nem vermelho: é o verde. Sobra o cinza para Direito.
+:::
+
+:::cp me
+Com os dados da questão anterior, é correto afirmar que
+a) a capa verde é do livro de Lógica.
+b) a capa vermelha é do livro de Direito.
+c) a capa cinza é do livro de História.
+d) a capa verde é do livro de História.
+e) a capa vermelha é do livro de História.
+= D | Vermelho é Lógica, verde é História, e cinza é Direito.
+:::
+
+:::cp ce
+Duas dicas que dizem "Rui não é o mais velho" e "o mais velho usa óculos" permitem concluir que Rui não usa óculos.
+= E | Errado. Só se sabe que o mais velho usa óculos. Outros também podem usar, salvo se o texto disser que há um único par de óculos.
+:::

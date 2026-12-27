@@ -1,0 +1,238 @@
+---
+id: pmd-mat-1-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Estruturas lógicas
+etapa: 5
+total: 32
+rotulo: Aula
+titulo: Tabela-verdade: montagem passo a passo
+tempo: 60
+objetivos: Montar a tabela de qualquer proposição ; Seguir a ordem de cálculo ; Resolver tabelas de oito linhas ; Contar linhas verdadeiras e falsas ; Usar atalhos
+cobre: 2684-1:5
+---
+# Introdução
+
+Montar tabela-verdade é como preparar feijoada: ninguém joga tudo na panela de uma vez. Primeiro uma coisa, depois outra, e cada etapa usa o que ficou pronto na anterior. Quem tenta calcular *(P ∧ ¬Q) → (R ∨ ¬P)* de cabeça, em uma tacada, queima o fundo.
+
+A aula ensina a ordem, resolve tabelas de quatro e de oito linhas e mostra **atalhos**, porque na prova o relógio conta. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Ordem:** parênteses, negação, *e/ou*, condicional, bicondicional.
+- **Uma coluna por operação.** A **última** é a resposta.
+- A banca pede a **sequência** da última coluna ou o **número** de V e de F.
+- **Atalho:** procure só as linhas que dão F.
+:::
+
+# O método
+
+1. Liste as letras **diferentes** e calcule as linhas: 2ⁿ.
+2. Preencha as colunas das letras no padrão de 4 em 4, 2 em 2, 1 em 1.
+3. Crie uma coluna para cada **negação** que aparecer.
+4. Crie uma coluna para cada **parêntese**.
+5. Faça por último o **conectivo principal**, o que está fora dos parênteses.
+
+O **conectivo principal** é o último a ser calculado. É ele quem dá o nome à proposição. *(P ∧ Q) → R* é uma **condicional**, e não uma conjunção.
+
+# Duas letras
+
+:::exemplo ¬P ∨ Q
+Quatro linhas. Primeiro ¬P, depois o *ou*, que só é F com tudo F.
+:::
+
+| P | Q | ¬P | ¬P ∨ Q |
+|---|---|---|---|
+| V | V | F | **V** |
+| V | F | F | **F** |
+| F | V | V | **V** |
+| F | F | V | **V** |
+
+A última coluna, **V F V V**, é igual à de **P → Q**. Isso quer dizer que as duas fórmulas dizem a mesma coisa. Chamam-se **equivalentes**, assunto de aulas próximas.
+
+:::exemplo (P → Q) ∧ ¬Q
+Quatro linhas. Colunas: ¬Q, depois P → Q, depois o *e*, que é o principal.
+:::
+
+| P | Q | ¬Q | P → Q | (P → Q) ∧ ¬Q |
+|---|---|---|---|---|
+| V | V | F | V | **F** |
+| V | F | V | F | **F** |
+| F | V | F | V | **F** |
+| F | F | V | V | **V** |
+
+:::cp me
+A última coluna da tabela-verdade de ¬(P ∨ Q), na ordem V V, V F, F V, F F, é
+a) V V V F
+b) F V V V
+c) V F F F
+d) F F F V
+e) F F V V
+= D | O ou dá V V V F. A negação, por fora dos parênteses, inverte tudo: F F F V.
+:::
+
+:::cp ce
+A proposição P ∧ (Q → P) é falsa em duas das quatro linhas da sua tabela-verdade.
+= C | Certo. Se P é V, então Q → P é V, e a conjunção é V. Se P é F, a conjunção é F. São duas linhas verdadeiras e duas falsas.
+:::
+
+# Três letras
+
+:::exemplo (P ∧ Q) → R
+Oito linhas. Primeiro o parêntese, depois a condicional.
+:::
+
+| P | Q | R | P ∧ Q | (P ∧ Q) → R |
+|---|---|---|---|---|
+| V | V | V | V | **V** |
+| V | V | F | V | **F** |
+| V | F | V | F | **V** |
+| V | F | F | F | **V** |
+| F | V | V | F | **V** |
+| F | V | F | F | **V** |
+| F | F | V | F | **V** |
+| F | F | F | F | **V** |
+
+Só uma linha falsa: a que tem P ∧ Q verdadeira e R falsa.
+
+:::exemplo (P ∨ ¬Q) ∧ R
+Oito linhas: ¬Q, depois o parêntese, depois o *e*.
+:::
+
+| P | Q | R | ¬Q | P ∨ ¬Q | (P ∨ ¬Q) ∧ R |
+|---|---|---|---|---|---|
+| V | V | V | F | V | **V** |
+| V | V | F | F | V | **F** |
+| V | F | V | V | V | **V** |
+| V | F | F | V | V | **F** |
+| F | V | V | F | F | **F** |
+| F | V | F | F | F | **F** |
+| F | F | V | V | V | **V** |
+| F | F | F | V | V | **F** |
+
+:::cp ce
+A proposição (P ∨ ¬Q) ∧ R é verdadeira em exatamente três das oito linhas da tabela-verdade.
+= C | Certo. Pela tabela, é V nas linhas V V V, V F V e F F V.
+:::
+
+# Os atalhos
+
+Montar oito linhas custa minutos. Muitas vezes basta perguntar: **quando dá F?** ou **quando dá V?**, o que for mais raro.
+
+| Conectivo principal | O raro é | Pergunta |
+|---|---|---|
+| **∧** | V | quando as duas partes são V? |
+| **∨** | F | quando as duas partes são F? |
+| **→** | F | quando a primeira é V e a segunda é F? |
+
+:::exemplo Contar sem montar
+Em quantas linhas **(P ∨ Q) → R** é falsa?
+
+Condicional falsa exige **P ∨ Q = V** e **R = F**. Com R fixo em F, sobram as quatro combinações de P e Q. O *ou* é V em três delas. São **3** linhas falsas e, portanto, 8 − 3 = **5** verdadeiras.
+:::
+
+:::pegadinha Letra que não aparece no parêntese
+Ao contar, não se esqueça das letras livres. Em *P ∧ Q*, sozinha, há **uma** linha V. Mas, se a tabela tem também a letra R, essa situação se repete com R = V e com R = F: são **duas** linhas.
+:::
+
+:::cp me
+O número de linhas da tabela-verdade de P → (Q ∧ R) em que a proposição é falsa é
+a) 1.
+b) 2.
+c) 3.
+d) 4.
+e) 5.
+= C | É falsa quando P é V e Q ∧ R é F. Com P fixo em V, a conjunção é falsa em três das quatro combinações de Q e R.
+:::
+
+# Tabelas incompletas
+
+A banca costuma dar a tabela com casas vazias, ou pedir só uma linha. Nesse caso, **substitua os valores** e calcule como conta de aritmética.
+
+:::exemplo Uma linha só
+Com P = V, Q = F e R = V, calcule **(P → Q) ∨ (¬Q ∧ R)**.
+
+**P → Q:** V → F = F. **¬Q:** V. **¬Q ∧ R:** V ∧ V = V. **Resultado:** F ∨ V = **V**.
+:::
+
+:::cp ce
+Com P falsa, Q verdadeira e R falsa, a proposição (P → Q) → (Q ∧ R) é verdadeira.
+= E | Errado. P → Q é V. Q ∧ R é V ∧ F, que dá F. V → F resulta em F.
+:::
+
+# Resumo em pontos-chave
+
+- Uma coluna por operação; a última é a resposta.
+- Conectivo principal é o que se calcula por último e dá nome à proposição.
+- Negação antes de e/ou, que vêm antes da condicional.
+- Negação fora dos parênteses inverte a coluna inteira.
+- Para contar, procure o caso raro do conectivo principal.
+- Letra livre dobra o número de linhas de cada situação.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A última coluna da tabela-verdade de P → ¬Q, na ordem V V, V F, F V, F F, é
+a) F V V V
+b) V F V V
+c) V V V F
+d) F V V F
+e) V V F V
+= A | Só é falsa com P verdadeira e ¬Q falsa, isto é, com P e Q verdadeiras: a primeira linha.
+:::
+
+:::cp ce
+A proposição (P → Q) ∧ R é uma condicional.
+= E | Errado. O conectivo principal é o que está fora dos parênteses, o e. É uma conjunção.
+:::
+
+:::cp me
+Com P verdadeira, Q falsa e R verdadeira, é falsa a proposição
+a) (P ∧ Q) → R
+b) P ∨ (Q ∧ R)
+c) (P ∧ R) → Q
+d) (Q → P) ∧ R
+e) ¬Q ∧ (P ∨ Q)
+= C | P ∧ R é V, e Q é F: V → F resulta em F. Nas demais, o cálculo dá V.
+:::
+
+:::cp ce
+Na tabela-verdade de (P ∧ Q) ∨ R, a proposição é verdadeira em cinco das oito linhas.
+= C | Certo. Com R = V, são quatro linhas verdadeiras. Com R = F, é preciso P ∧ Q = V, o que ocorre em uma. Total: cinco.
+:::
+
+:::cp me
+A proposição (P ∨ Q) ∧ ¬(P ∧ Q) tem a mesma tabela-verdade de
+a) P ↔ Q
+b) P ∨ Q
+c) P ∧ Q
+d) P → Q
+e) P ⊻ Q
+= E | Ela diz: uma ou outra, mas não ambas. É a definição da disjunção exclusiva: F V V F.
+:::
+
+:::cp ce
+Se a última coluna de uma proposição com duas letras é V F F V, essa proposição tem a mesma tabela da bicondicional P ↔ Q.
+= C | Certo. A bicondicional é verdadeira nas linhas em que os valores são iguais, a primeira e a quarta.
+:::
+
+:::cp me
+O número de linhas verdadeiras na tabela de P ∧ ¬Q, considerada em uma tabela com as letras P, Q e R, é
+a) 1.
+b) 2.
+c) 3.
+d) 4.
+e) 6.
+= B | P = V e Q = F determinam a situação. R fica livre e pode ser V ou F: duas linhas.
+:::
+
+:::cp ce
+Com P e Q falsas, a proposição (¬P → Q) ∨ P é verdadeira.
+= E | Errado. ¬P é V, e Q é F: V → F dá F. F ∨ F dá F.
+:::
