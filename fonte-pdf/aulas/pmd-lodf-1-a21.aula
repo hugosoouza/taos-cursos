@@ -1,0 +1,250 @@
+---
+id: pmd-lodf-1-a21
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Lei Orgânica do Distrito Federal
+materia_curta: Lei Orgânica do DF
+assunto: Processo legislativo
+etapa: 21
+total: 39
+rotulo: Aula
+titulo: Processo Legislativo: espécies, emenda e iniciativa
+tempo: 60
+objetivos: Listar as cinco espécies normativas do DF ; Aplicar o rito da emenda à Lei Orgânica ; Identificar a iniciativa privativa do governador ; Reconhecer vício de iniciativa
+cobre: 15962-1:21
+---
+# Introdução
+
+Fazer lei parece fila de cartório: tem ordem, tem carimbo e tem gente que chega no guichê errado. No processo legislativo, o guichê errado se chama **vício de iniciativa**, e derruba a lei inteira, por melhor que seja a ideia.
+
+Esta aula trata das **espécies**, da **emenda** à Lei Orgânica e de **quem pode propor**. A tramitação, a sanção e o veto ficam para a próxima. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Espécies:** são **cinco**. Não há **medida provisória** nem **lei delegada**.
+- **Emenda:** **2 turnos**, **10 dias** de intervalo, **três quintos**.
+- **Promulgação da emenda:** **Mesa Diretora**, sem sanção.
+- **Servidor, cargo, secretaria e orçamento:** iniciativa do **governador**.
+:::
+
+# As cinco espécies
+
+:::doc Lei Orgânica do DF, art. 69
+O processo legislativo compreende a elaboração de: I - **emendas à Lei Orgânica**; II - **leis complementares**; III - **leis ordinárias**; IV - **decretos legislativos**; V - **resoluções**.
+:::
+
+| Espécie | Para que serve | Aprovação | Sanção? |
+|---|---|---|---|
+| **emenda** | mudar a Lei Orgânica | **três quintos**, 2 turnos | **não** |
+| **lei complementar** | temas que a Lei Orgânica **reserva** | **maioria absoluta** | sim |
+| **lei ordinária** | os demais temas | **maioria simples** | sim |
+| **decreto legislativo** | matéria privativa, com efeito **externo** | maioria simples, em regra | **não** |
+| **resolução** | matéria privativa, com efeito **interno** | maioria simples, em regra | **não** |
+
+:::exemplo Do lado de fora e do lado de dentro
+A Câmara **susta** um decreto do governador: o efeito vai para **fora** da Casa, por **decreto legislativo**. A Câmara muda o seu **regimento interno**: o efeito fica **dentro**, por **resolução**.
+:::
+
+:::pegadinha O que falta na lista
+A Constituição, no art. 59, traz ainda a **lei delegada** e a **medida provisória**. O art. 69 da Lei Orgânica **não** as inclui. O governador do DF não edita medida provisória, e a delegação entre os Poderes é **vedada** pelo art. 53, § 1º.
+:::
+
+:::cp ce
+O processo legislativo do Distrito Federal, segundo a Lei Orgânica, compreende a elaboração de medidas provisórias.
+= E | Errado. O art. 69 lista emendas à Lei Orgânica, leis complementares, leis ordinárias, decretos legislativos e resoluções. A medida provisória é do processo federal.
+:::
+
+:::cp me
+A alteração do regimento interno da Câmara Legislativa é feita, em regra, por
+a) lei ordinária.
+b) resolução.
+c) lei complementar.
+d) decreto do governador.
+e) emenda à Lei Orgânica.
+= B | O regimento é matéria privativa, de efeito interno, e dispensa sanção. O decreto legislativo cuida dos assuntos privativos de efeito externo.
+:::
+
+:::cp ce
+O decreto legislativo e a resolução não passam pela sanção do governador.
+= C | Certo. Eles tratam das competências privativas da Câmara, do art. 60, para as quais o art. 58 dispensa a sanção.
+:::
+
+# A emenda à Lei Orgânica
+
+:::doc Lei Orgânica do DF, art. 70
+A Lei Orgânica poderá ser emendada mediante proposta: I - de **um terço**, no mínimo, dos membros da Câmara Legislativa; II - do **Governador** do Distrito Federal; III - de **cidadãos**, mediante iniciativa popular assinada, no mínimo, por **um por cento** dos eleitores do Distrito Federal distribuídos em, pelo menos, **três zonas eleitorais**, com não menos de **três décimos por cento** do eleitorado de cada uma delas. § 1º A proposta submete-se a **2 turnos** de discussão e votação, com interstício mínimo de **10 dias**, e, para sua aprovação, depende do voto favorável de **3/5** dos deputados distritais.
+:::
+
+## Os números
+
+| Etapa | Número | No DF |
+|---|---|---|
+| propor pela Câmara | **1/3** | **8** deputados |
+| propor pelos cidadãos | **1%**, em **3** zonas, com **0,3%** em cada | eleitores do DF |
+| aprovar | **3/5** em cada turno | **15** deputados |
+| intervalo entre os turnos | mínimo de **10 dias** | |
+
+Três quintos de 24 dão **14,4**. Como não existe voto quebrado, são precisos **15**.
+
+
+## O fim do caminho
+
+- **Promulga:** a **Mesa Diretora** da Câmara (§ 2º).
+- **Sanção:** **não existe**. O governador pode propor a emenda, mas não pode vetá-la.
+- **Rejeitada:** a matéria só volta na **sessão legislativa** seguinte (§ 4º), sem exceção.
+
+## O que trava a emenda
+
+- **Conteúdo:** proposta que **fere princípios da Constituição Federal** nem é deliberada (§ 3º).
+- **Momento:** a Lei Orgânica não é emendada na vigência de **intervenção federal**, **estado de defesa** ou **estado de sítio** (§ 5º).
+
+:::pegadinha Rejeitou, voltou?
+**Projeto de lei** rejeitado pode voltar no mesmo ano, por proposta da **maioria absoluta** (art. 74, § 7º). **Emenda** rejeitada **não** pode, nem com todos os deputados pedindo.
+:::
+
+:::cp me
+Uma proposta de emenda à Lei Orgânica recebeu, no primeiro turno, 15 votos favoráveis e, no segundo, doze dias depois, 14. A proposta foi
+a) aprovada, porque alcançou a maioria absoluta nos dois turnos.
+b) aprovada, porque alcançou 15 votos em um dos turnos.
+c) rejeitada, porque o intervalo entre os turnos foi curto.
+d) rejeitada, porque precisava de 15 votos em cada turno.
+e) aprovada, se o governador a sancionar.
+= D | Três quintos de 24 correspondem a 15 votos, exigidos nos dois turnos. O intervalo mínimo é de 10 dias e foi respeitado.
+:::
+
+:::cp ce
+O governador do Distrito Federal pode propor emenda à Lei Orgânica e também pode vetá-la.
+= E | Errado. Ele pode propor, pelo art. 70, II, mas a emenda não passa por sanção nem veto. Quem promulga é a Mesa Diretora.
+:::
+
+:::cp ce
+Durante intervenção federal no Distrito Federal, a Lei Orgânica não pode ser emendada.
+= C | Certo. É o art. 70, § 5º, que inclui também o estado de defesa e o estado de sítio.
+:::
+
+:::cp ce
+A matéria de proposta de emenda rejeitada pode ser reapresentada na mesma sessão legislativa pela maioria absoluta dos deputados.
+= E | Errado. O art. 70, § 4º, veda nova proposta na mesma sessão legislativa, sem exceção. A maioria absoluta serve para reapresentar projeto de lei.
+:::
+
+# Quem pode propor uma lei
+
+O art. 71 dá a iniciativa das leis a **cinco** autores:
+
+| Autor | Alcance |
+|---|---|
+| qualquer **deputado** ou **comissão** | geral |
+| **Governador** | geral, mais os temas **privativos** |
+| **cidadãos** | geral, com **1%** do eleitorado |
+| **Tribunal de Contas** | cargos, vencimentos e a **sua** organização |
+| **Defensoria Pública** | **sua** organização, cargos e estatuto |
+
+## Iniciativa privativa do governador
+
+Só o governador pode iniciar lei sobre (art. 71, § 1º):
+
+- **cargos**, funções e empregos na administração **direta, autárquica e fundacional**, ou aumento da remuneração;
+- **servidores públicos**: regime jurídico, provimento, estabilidade e aposentadoria;
+- organização da **Procuradoria-Geral** do DF;
+- criação, estrutura e atribuições de **Secretarias**, órgãos e entidades;
+- **plano plurianual**, **diretrizes orçamentárias** e **orçamento anual**;
+- **plano diretor**, lei de **uso e ocupação do solo**, preservação do conjunto urbanístico de **Brasília** e planos de desenvolvimento **local**;
+- **afetação**, desafetação, **alienação** e cessão de **bens imóveis** do DF.
+
+:::macete Gente, máquina, dinheiro e chão
+**Gente:** servidores e cargos. **Máquina:** secretarias e procuradoria. **Dinheiro:** leis orçamentárias. **Chão:** plano diretor e imóveis.
+:::
+
+## O vício de iniciativa
+
+:::exemplo Boa ideia, autor errado
+Um deputado distrital propõe lei que cria uma **secretaria** para cuidar de idosos. A Câmara aprova, e o governador **sanciona**, satisfeito. A lei continua **inconstitucional**: o autor tinha de ser o governador.
+:::
+
+:::juris A sanção não conserta: STF
+Para o STF, a **sanção** do projeto **não corrige** o vício de iniciativa. A Súmula nº 5 do tribunal, que dizia o contrário, está **superada**.
+:::
+
+:::cp me
+Lei distrital de autoria de deputado criou cem cargos em uma secretaria e foi sancionada pelo governador. A lei é
+a) válida, porque a sanção corrige o vício de iniciativa.
+b) válida, porque todo deputado pode propor qualquer lei.
+c) inválida, porque cargos só podem ser criados por emenda à Lei Orgânica.
+d) válida, desde que haja recursos no orçamento.
+e) inválida, porque a iniciativa era privativa do governador e a sanção não corrige o vício.
+= E | O art. 71, § 1º, I, reserva ao governador a iniciativa sobre cargos da administração. O STF não admite a sanção como remédio para o vício.
+:::
+
+:::cp ce
+A iniciativa de lei sobre o plano diretor de ordenamento territorial é privativa do governador do Distrito Federal.
+= C | Certo. É o art. 71, § 1º, VI. Os deputados podem apresentar emendas ao projeto, com pertinência temática.
+:::
+
+## Emendas dos deputados
+
+Os deputados podem **emendar** o projeto do governador, com **dois** limites:
+
+- **pertinência temática:** a emenda trata do **mesmo assunto** (art. 71, § 3º);
+- **despesa:** não pode haver **aumento** da despesa prevista nos projetos de iniciativa **exclusiva** do governador, salvo as regras próprias das leis **orçamentárias** (art. 72, I).
+
+A vedação de aumento também vale para projetos sobre os **serviços administrativos** da Câmara, do Tribunal de Contas e da Defensoria (art. 72, II).
+
+:::atencao Gratuidade precisa de fonte
+Proposta que dê **gratuidade** ou subsídio em serviço público prestado de forma **indireta**, como o ônibus de empresa concessionária, só é deliberada se **indicar a fonte de custeio** (art. 71, § 2º).
+:::
+
+:::cp ce
+É admitida emenda de deputado que aumente a despesa prevista em projeto de iniciativa exclusiva do governador sobre cargos do Executivo.
+= E | Errado. O art. 72, I, veda o aumento de despesa nesses projetos. A ressalva alcança as leis orçamentárias, com regras próprias da Constituição.
+:::
+
+:::cp ce
+Projeto que concede passe livre em transporte operado por concessionária precisa indicar a fonte de custeio para ser objeto de deliberação.
+= C | Certo. É o art. 71, § 2º. O serviço é público e prestado de forma indireta.
+:::
+
+# Resumo em pontos-chave
+
+- **Cinco espécies:** emenda, lei complementar, lei ordinária, decreto legislativo e resolução. **Sem** medida provisória e **sem** lei delegada.
+- **Emenda:** proposta de **1/3** dos deputados, do **governador** ou de **1%** dos eleitores; **2 turnos**, **10 dias**, **3/5** (**15** votos); promulgação pela **Mesa**.
+- Sem emenda em **intervenção**, estado de **defesa** ou de **sítio**.
+- Emenda **rejeitada** só volta no ano legislativo seguinte.
+- **Iniciativa privativa** do governador: servidores, cargos, secretarias, leis orçamentárias, plano diretor e imóveis.
+- **Sanção não corrige** vício de iniciativa.
+- Emenda parlamentar: **pertinência** temática e, nos projetos exclusivos, **sem aumento** de despesa.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Pode propor emenda à Lei Orgânica do Distrito Federal
+a) um terço, no mínimo, dos membros da Câmara Legislativa.
+b) qualquer deputado distrital, individualmente.
+c) o Tribunal de Contas do Distrito Federal.
+d) o Presidente da República.
+e) o Tribunal de Justiça do Distrito Federal e Territórios.
+= A | São oito deputados. O governador e os cidadãos, por iniciativa popular, também podem propor.
+:::
+
+:::cp ce
+A emenda à Lei Orgânica é promulgada pela Mesa Diretora da Câmara Legislativa.
+= C | Certo. É o art. 70, § 2º. A emenda recebe o respectivo número de ordem.
+:::
+
+:::cp ce
+O intervalo mínimo entre os dois turnos de votação da emenda à Lei Orgânica é de quarenta e oito horas.
+= E | Errado. O art. 70, § 1º, fixa interstício mínimo de dez dias.
+:::
+
+:::cp me
+A Defensoria Pública do Distrito Federal tem iniciativa de lei sobre
+a) o orçamento anual do Distrito Federal.
+b) a organização da Procuradoria-Geral do Distrito Federal.
+c) a sua própria organização e o estatuto dos defensores públicos.
+d) o regime jurídico de todos os servidores distritais.
+e) o plano diretor de ordenamento territorial.
+= C | O art. 71, V, remete às matérias do art. 114, § 4º. Os outros temas são de iniciativa privativa do governador.
+:::

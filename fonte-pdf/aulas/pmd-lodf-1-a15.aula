@@ -1,0 +1,286 @@
+---
+id: pmd-lodf-1-a15
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Lei Orgânica do Distrito Federal
+materia_curta: Lei Orgânica do DF
+assunto: Administração e servidores
+etapa: 15
+total: 39
+rotulo: Aula
+titulo: Servidores Públicos: ingresso, remuneração e acumulação
+tempo: 60
+objetivos: Aplicar as regras de acesso e concurso ; Diferenciar função de confiança e cargo em comissão ; Reconhecer o teto e as vedações remuneratórias ; Resolver casos de acumulação de cargos
+cobre: 15962-1:15
+---
+# Introdução
+
+Você está exatamente no assunto desta aula: tentando entrar no serviço público pela porta da frente, que se chama **concurso**. Depois dela, a Lei Orgânica ainda diz quanto dá para ganhar, o que não dá para somar e com quantos cargos se pode ficar.
+
+As regras estão quase todas nos incisos do **art. 19**, com reforço no **art. 33**. O gabarito comentado das questões está no fim da aula.
+
+:::atencao Servidor civil e policial militar
+O capítulo dos servidores trata dos **civis** do Distrito Federal. O policial militar segue estatuto **federal**, a **Lei nº 7.289/1984**. Pela Súmula Vinculante **39** do STF, compete privativamente à **União** legislar sobre **vencimentos** dos membros das polícias civil e militar e do corpo de bombeiros militar do Distrito Federal.
+:::
+
+:::macete Como o assunto costuma ser cobrado
+- **Concurso:** até **2 anos**, prorrogável **uma vez**, por **igual** período.
+- **Função de confiança:** só **efetivo**.
+- **Teto do DF:** subsídio dos **Desembargadores do TJDFT**.
+- **Acumular:** professor, saúde e **horário compatível**.
+:::
+
+# Acesso e concurso
+
+:::doc Lei Orgânica do DF, art. 19, I a IV
+I – os cargos, os empregos e as funções públicas são acessíveis aos **brasileiros** que preencham os requisitos estabelecidos em lei, assim como aos **estrangeiros, na forma da legislação**; II – a investidura em cargo ou emprego público depende de aprovação prévia em **concurso público de provas ou de provas e títulos** [...], ressalvadas as nomeações para **cargo em comissão** declarado, em lei, de **livre nomeação e exoneração**; III - o prazo de validade do concurso público será de **até dois anos**, prorrogável **uma vez**, por **igual período**; IV - durante o prazo **improrrogável** previsto no edital de convocação, o aprovado [...] será convocado com **prioridade** sobre novos concursados [...].
+:::
+
+- **Provas** ou **provas e títulos**. Concurso só de títulos **não existe**.
+- **Emprego** público também exige concurso, mesmo em empresa estatal.
+- A prorrogação repete o prazo **inicial**: concurso de **um** ano prorroga por mais **um**.
+
+:::exemplo Contando a validade
+Um concurso com validade de **18 meses** pode ser prorrogado por mais **18**, e chega a **36 meses**. Não pode ser prorrogado por 24, porque o período é **igual** ao primeiro. O maior prazo possível é **4 anos**: dois mais dois.
+:::
+
+
+:::juris Direito à nomeação: STF, Tema 161
+Quem é aprovado **dentro do número de vagas** do edital tem **direito à nomeação** no prazo de validade do concurso. A administração escolhe o **momento**, dentro desse prazo.
+:::
+
+:::cp me
+Um concurso distrital foi aberto com validade de um ano. A prorrogação pode ser feita
+a) uma única vez, por mais dois anos.
+b) duas vezes, por um ano cada.
+c) uma única vez, por mais um ano.
+d) quantas vezes forem necessárias, até quatro anos.
+e) por prazo escolhido pelo governador, a qualquer tempo.
+= C | O art. 19, III, permite uma prorrogação por igual período. O limite de quatro anos só é alcançado quando a validade inicial é de dois.
+:::
+
+:::cp ce
+O estrangeiro pode ocupar cargo público no Distrito Federal, na forma da legislação.
+= C | Certo. É o art. 19, I, no mesmo sentido do art. 37, I, da Constituição. Brasileiros precisam cumprir os requisitos da lei; estrangeiros dependem do que a legislação permitir.
+:::
+
+:::cp ce
+A Lei Orgânica admite concurso público apenas de títulos para cargos de alta complexidade.
+= E | Errado. O art. 19, II, admite concurso de provas ou de provas e títulos. A complexidade do cargo define o tipo de prova, e não a dispensa.
+:::
+
+## Vagas reservadas e contratação temporária
+
+- **Pessoas com deficiência** (VII): a **lei** reserva **percentual** de cargos e empregos, com **adaptações** no concurso.
+- **Contratação temporária** (VIII): a **lei** define os casos, para necessidade **temporária** de **excepcional interesse público**.
+
+Duas palavras seguram a contratação temporária: **temporária** e **excepcional**. Falta permanente de pessoal se resolve com **concurso**.
+
+# Função de confiança e cargo em comissão
+
+:::doc Lei Orgânica do DF, art. 19, V (parte válida)
+as **funções de confiança**, exercidas **exclusivamente** por servidores ocupantes de **cargo efetivo**, e [os] cargos em comissão a serem preenchidos por servidores de carreira nos casos e condições previstos em lei, destinam-se **apenas** às atribuições de **direção, chefia e assessoramento**;
+:::
+
+| | Função de confiança | Cargo em comissão |
+|---|---|---|
+| **Quem ocupa** | só servidor **efetivo** | efetivo **ou** pessoa sem vínculo, nos limites da lei |
+| **Concurso para ela** | não há | não há |
+| **Serve para** | direção, chefia, assessoramento | direção, chefia, assessoramento |
+| **Saída** | livre dispensa | livre exoneração |
+
+:::juris O percentual que caiu: STF, ADI 6585
+O texto da Lei Orgânica reservava aos servidores de carreira **"pelo menos cinquenta por cento dos"** cargos em comissão. O STF declarou essa expressão **inconstitucional**. O percentual deve vir de **lei**, e não da Lei Orgânica.
+:::
+
+:::pegadinha Técnico não é chefe
+Criar cargo em comissão para **digitar** documentos ou **dirigir** carro é irregular: falta direção, chefia ou assessoramento. A palavra **apenas** do inciso V fecha a lista.
+:::
+
+:::cp ce
+A função de confiança pode ser exercida por pessoa sem cargo efetivo, desde que seja de confiança da autoridade.
+= E | Errado. Ela é exclusiva de servidor ocupante de cargo efetivo. Quem não tem vínculo pode ocupar cargo em comissão.
+:::
+
+:::cp me
+Está de acordo com o art. 19, V, da Lei Orgânica a criação de cargo em comissão para
+a) digitar relatórios no protocolo.
+b) dirigir os veículos do órgão.
+c) atender o telefone da recepção.
+d) assessorar o secretário na formulação de políticas.
+e) fazer a limpeza dos gabinetes.
+= D | Só cabem atribuições de direção, chefia e assessoramento. As tarefas técnicas e de apoio pedem cargo efetivo ou contrato de serviço.
+:::
+
+# Remuneração
+
+## Quem fixa e quando revisa
+
+:::doc Lei Orgânica do DF, art. 19, IX
+a remuneração dos servidores públicos e o subsídio de que trata o art. 33, § 5º, somente podem ser fixados ou alterados por **lei específica**, observada a iniciativa privativa em cada caso, assegurada **revisão geral anual**, sempre na **mesma data** e **sem distinção de índices**;
+:::
+
+Aumento por **decreto** ou **portaria** não vale. Nem a **Justiça** pode aumentar vencimentos com base em isonomia, segundo a Súmula Vinculante **37** do STF.
+
+## O teto
+
+O art. 19, X, usou a permissão que a Constituição dá aos Estados e ao DF e adotou limite **único**: o subsídio mensal dos **Desembargadores do TJDFT**.
+
+- **Alcança:** cargos, funções e empregos, membros de Poder, agentes políticos, aposentados e pensionistas.
+- **Não alcança:** o subsídio dos **Deputados Distritais**.
+- **Fora da conta:** as parcelas **indenizatórias** previstas em lei (§ 4º).
+
+:::juris Empregados de estatais: STF, ADI 6584
+O STF derrubou a emenda que estendia o teto a **todas** as estatais do DF. O teto só vale para empregados de entidade que **recebe recursos do Distrito Federal** para pagar **pessoal** ou **custeio em geral**.
+:::
+
+:::exemplo Duas empresas, duas respostas
+A empresa **A** paga os salários com dinheiro repassado pelo DF. O teto **vale**. A empresa **B** se sustenta com o que vende e não recebe verba para pessoal nem custeio. O teto **não vale**.
+:::
+
+:::cp me
+No Distrito Federal, o limite remuneratório do art. 19, X, da Lei Orgânica corresponde ao subsídio
+a) do governador, para o Poder Executivo.
+b) dos Desembargadores do Tribunal de Justiça do Distrito Federal e Territórios.
+c) dos Deputados Distritais, para todos os Poderes.
+d) dos Secretários de Estado.
+e) do Presidente da República.
+= B | É um teto único para os Poderes do DF. O próprio inciso retira dele os subsídios dos Deputados Distritais.
+:::
+
+:::cp ce
+O teto remuneratório do Distrito Federal alcança os empregados de toda sociedade de economia mista distrital, ainda que ela não receba recursos públicos para pessoal ou custeio.
+= E | Errado. Na ADI 6584, o STF limitou o teto às entidades que recebem recursos do DF para essas despesas.
+:::
+
+## Quatro proibições e uma garantia
+
+| Inciso | Regra | Tradução |
+|---|---|---|
+| **XI** | vencimentos do **Legislativo** não superam os do **Executivo** | o Executivo é o limite |
+| **XII** | vedada **vinculação** ou **equiparação** | um cargo não puxa o outro |
+| **XIII** | acréscimo não entra na base de outro acréscimo | fim do **efeito cascata** |
+| **XIV** | subsídio e vencimentos são **irredutíveis** | garantia, com exceções |
+
+:::exemplo Efeito cascata na conta
+Vencimento de **R$ 4.000**, com dois adicionais de **10%**. Cada um incide sobre os 4.000: **400 + 400**, total de **R$ 4.800**. No efeito cascata, o segundo incidiria sobre 4.400 e daria 440. É essa soma que está **proibida**.
+:::
+
+
+:::cp ce
+Os acréscimos pecuniários recebidos pelo servidor podem servir de base de cálculo para acréscimos posteriores.
+= E | Errado. O art. 19, XIII, proíbe o efeito cascata: eles não são computados nem acumulados para a concessão de acréscimos ulteriores.
+:::
+
+## Subsídio: parcela única
+
+:::doc Lei Orgânica do DF, art. 33, § 5º
+O **membro de Poder**, o detentor de **mandato eletivo**, os **Secretários de Estado**, os **administradores regionais** e os demais casos previstos na Constituição Federal são remunerados **exclusivamente por subsídio**, fixado em **parcela única**, vedado o acréscimo de qualquer **gratificação, adicional, abono, prêmio, verba de representação** ou outra espécie remuneratória [...].
+:::
+
+Os servidores organizados em **carreira** também **podem** receber por subsídio (§ 6º). E os Poderes **Executivo** e **Legislativo** publicam os valores até **31 de janeiro** de cada ano (§ 8º).
+
+:::cp ce
+O administrador regional é remunerado por vencimento básico acrescido de verba de representação.
+= E | Errado. Ele está na lista do art. 33, § 5º, e recebe exclusivamente por subsídio, em parcela única, sem verba de representação.
+:::
+
+# Acumulação de cargos
+
+A regra é **não** acumular. As exceções do art. 19, XV, pedem sempre **compatibilidade de horários** e respeito ao **teto**:
+
+- **dois** cargos de **professor**;
+- um de **professor** com outro **técnico ou científico**;
+- **dois** cargos ou empregos privativos de profissionais de **saúde**, com profissões **regulamentadas**.
+
+:::atencao A Constituição mudou em 2025
+A Emenda Constitucional nº **138/2025** trocou "técnico ou científico" por **"de qualquer natureza"** no art. 37, XVI, b: professor pode acumular com **outro cargo qualquer**, havendo horário compatível. A Lei Orgânica **ainda traz** a expressão antiga. Se a questão disser "segundo a **Constituição**", use a regra nova. Se disser "nos termos da **Lei Orgânica**", confira o texto dela.
+:::
+
+A proibição alcança **empregos** e **funções** e a administração **indireta** inteira, com subsidiárias e controladas (XVI).
+
+## Aposentado que volta
+
+O § 14 proíbe somar **proventos** de regime próprio ou da inatividade militar com **remuneração** de cargo público, com **três** exceções:
+
+- cargos **acumuláveis**;
+- cargos **eletivos**;
+- cargos **em comissão** de livre nomeação e exoneração.
+
+:::juris Teto em cada vínculo: STF, Temas 377 e 384
+Quando a acumulação é **permitida**, o teto é verificado em **cada cargo**, separadamente, e não sobre a **soma**.
+:::
+
+:::cp me
+Havendo compatibilidade de horários, a Lei Orgânica permite que a mesma pessoa ocupe
+a) um cargo de enfermeiro e um de fisioterapeuta.
+b) três cargos de professor.
+c) dois cargos de assistente administrativo.
+d) um cargo de enfermeiro e um de motorista.
+e) dois cargos de analista de sistemas.
+= A | São dois cargos privativos de profissionais de saúde, com profissões regulamentadas. A exceção para professor alcança só dois cargos.
+:::
+
+:::cp ce
+Um policial militar da reserva pode receber os proventos e a remuneração de cargo em comissão declarado em lei de livre nomeação e exoneração.
+= C | Certo. O art. 19, § 14, veda a soma como regra e ressalva os cargos em comissão, além dos eletivos e dos acumuláveis.
+:::
+
+# Resumo em pontos-chave
+
+- Acesso a **brasileiros** e, na forma da legislação, a **estrangeiros**.
+- Concurso de **provas** ou de **provas e títulos**, com validade de até **2 anos** e **uma** prorrogação igual.
+- **Função de confiança:** só efetivo. **Cargo em comissão:** também quem não tem vínculo. Ambos para **direção, chefia e assessoramento**.
+- O percentual de 50% da Lei Orgânica foi **derrubado** pelo STF (ADI 6585).
+- Remuneração só por **lei específica**, com **revisão geral anual**.
+- **Teto:** Desembargadores do **TJDFT**, sem alcançar o subsídio dos **Deputados Distritais**.
+- Proibidos: **equiparação** e **efeito cascata**. Garantida: **irredutibilidade**, com exceções.
+- **Subsídio:** parcela única para membro de Poder, mandatário, secretário e administrador regional.
+- **Acumulação:** professor com professor, professor com técnico ou científico, saúde com saúde. Na Constituição, desde a EC nº 138/2025, professor com cargo de **qualquer natureza**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A lei distrital que autoriza a contratação por tempo determinado deve se destinar a
+a) falta permanente de professores.
+b) provimento de cargos de direção.
+c) substituição definitiva de aposentados.
+d) redução do número de concursos.
+e) necessidade temporária de excepcional interesse público.
+= E | É o art. 19, VIII. Necessidade permanente se atende com cargo efetivo, preenchido por concurso.
+:::
+
+:::cp ce
+Os vencimentos dos cargos do Poder Legislativo distrital não podem ser superiores aos pagos pelo Poder Executivo.
+= C | Certo. É o art. 19, XI. A Constituição traz a mesma regra no art. 37, XII, incluindo o Judiciário.
+:::
+
+:::cp ce
+Compete à Câmara Legislativa do Distrito Federal fixar, por lei distrital, os vencimentos dos policiais militares do DF.
+= E | Errado. A Súmula Vinculante 39 reserva o tema à União, de forma privativa. A polícia militar do DF é organizada e mantida pela União.
+:::
+
+:::cp ce
+A Lei Orgânica do Distrito Federal reserva percentual fixo de cinquenta por cento dos cargos em comissão a servidores de carreira.
+= E | Errado. A expressão foi declarada inconstitucional pelo STF na ADI 6585. O tema fica para a lei.
+:::
+
+:::cp me
+O reajuste dos servidores distritais concedido por decreto do governador, sem lei, é
+a) inválido, porque a remuneração só pode ser alterada por lei específica.
+b) válido, se houver dotação orçamentária.
+c) válido, se for igual para todos.
+d) inválido apenas para os servidores do Legislativo.
+e) válido até a revisão geral anual seguinte.
+= A | O art. 19, IX, exige lei específica, com a iniciativa própria de cada caso. O decreto só detalha a execução da lei.
+:::
+
+:::cp ce
+A proibição de acumular cargos públicos alcança os empregos em empresas públicas e sociedades de economia mista.
+= C | Certo. O art. 19, XVI, estende a proibição a empregos e funções da administração indireta, inclusive subsidiárias e controladas.
+:::

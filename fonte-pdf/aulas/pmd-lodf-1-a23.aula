@@ -1,0 +1,239 @@
+---
+id: pmd-lodf-1-a23
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Lei Orgânica do Distrito Federal
+materia_curta: Lei Orgânica do DF
+assunto: Fiscalização e Tribunal de Contas
+etapa: 23
+total: 39
+rotulo: Aula
+titulo: Controle Externo e Competências do TCDF
+tempo: 60
+objetivos: Diferenciar controle externo e interno ; Separar parecer prévio de julgamento de contas ; Aplicar as regras de registro, sustação e multa ; Identificar quem deve prestar contas
+cobre: 15962-1:23
+---
+# Introdução
+
+O Tribunal de Contas tem nome de tribunal, sala de tribunal e gente de toga, mas não faz parte do Poder Judiciário. Ele também tem uma mania saudável: quer ver a nota fiscal de tudo.
+
+Esta aula trata da **fiscalização** e das **competências** do Tribunal de Contas do Distrito Federal, o **TCDF**. Quem compõe o tribunal e como funciona o controle interno são temas da próxima. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Contas do governador:** o TCDF dá **parecer prévio** em **60 dias**; quem **julga** é a **Câmara**.
+- **Contas dos administradores:** o TCDF **julga**.
+- **Ato ilegal:** o TCDF **susta**. **Contrato:** quem susta é a **Câmara**.
+- **Débito ou multa:** a decisão vale como **título executivo**.
+:::
+
+# Quem fiscaliza
+
+:::doc Lei Orgânica do DF, art. 77
+A fiscalização **contábil, financeira, orçamentária, operacional e patrimonial** do Distrito Federal e das entidades da administração direta, indireta e das fundações [...], quanto à **legalidade, legitimidade, economicidade**, aplicação de **subvenções** e **renúncia de receitas**, será exercida pela **Câmara Legislativa**, mediante controle **externo**, e pelo sistema de controle **interno** de cada Poder.
+:::
+
+| Controle | Quem faz | Posição |
+|---|---|---|
+| **externo** | **Câmara Legislativa**, com auxílio do **TCDF** | olha de **fora** |
+| **interno** | **cada Poder**, sobre si mesmo | olha de **dentro** |
+
+:::pegadinha Titular e auxiliar
+*"O controle externo é exercido pelo Tribunal de Contas, com auxílio da Câmara Legislativa."* **Errado.** É o contrário: o titular é a **Câmara**, e o **TCDF** auxilia.
+:::
+
+## O que se examina
+
+- **Legalidade:** o ato segue a lei?
+- **Legitimidade:** atende ao interesse público?
+- **Economicidade:** o custo compensa o resultado?
+
+## Quem presta contas
+
+:::doc Lei Orgânica do DF, art. 77, parágrafo único
+Deve prestar contas **qualquer pessoa física ou jurídica, pública ou privada**, que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores **públicos** [...].
+:::
+
+O critério é o **dinheiro público**, e não o crachá. A associação particular que recebe verba do DF para um projeto social **presta contas**.
+
+:::cp ce
+Entidade privada sem fins lucrativos que recebe subvenção do Distrito Federal está dispensada de prestar contas, por não integrar a administração.
+= E | Errado. O art. 77, parágrafo único, alcança qualquer pessoa, pública ou privada, que gerencie dinheiro público.
+:::
+
+:::cp ce
+O controle externo é exercido pela Câmara Legislativa, com auxílio do Tribunal de Contas do Distrito Federal.
+= C | Certo. É o que resulta dos arts. 77 e 78 da Lei Orgânica.
+:::
+
+# Contas: parecer ou julgamento
+
+:::doc Lei Orgânica do DF, art. 78, I e II, a
+I - **apreciar** as contas anuais do **Governador**, fazer sobre elas relatório analítico e emitir **parecer prévio** no prazo de **sessenta dias**, contados do seu recebimento da Câmara Legislativa; II - **julgar** as contas: a) dos **administradores** e demais **responsáveis** por dinheiros, bens e valores da administração direta e indireta [...], bem como daqueles que derem causa a **perda, extravio ou outra irregularidade** de que resulte **prejuízo ao erário**;
+:::
+
+| Contas de | O TCDF | Quem julga |
+|---|---|---|
+| **Governador** | **aprecia** e dá **parecer prévio** | **Câmara Legislativa** |
+| **administradores** e responsáveis | **julga** | **TCDF** |
+| quem causou **prejuízo** ao erário | **julga** | **TCDF** |
+| dirigentes de entidade privada com **subvenção** | **julga**, até o limite do valor transferido | **TCDF** |
+| o próprio **Tribunal de Contas** | **presta** contas | **Câmara Legislativa** |
+
+:::exemplo O calendário das contas do governador
+A Câmara abre os trabalhos em **1º de fevereiro**. O governador tem **60 dias** para entregar as contas do ano anterior (art. 100, XVII). A Câmara as envia ao TCDF, que tem mais **60 dias** para o parecer. Depois, os deputados **julgam**.
+:::
+
+:::macete Um verbo para cada um
+Do **governador**, o tribunal **aprecia**. Dos **demais**, o tribunal **julga**.
+:::
+
+:::cp me
+As contas anuais do governador do Distrito Federal são
+a) julgadas pelo Tribunal de Contas, após parecer da Câmara Legislativa.
+b) julgadas pelo Superior Tribunal de Justiça.
+c) julgadas pela Câmara Legislativa, após parecer prévio do Tribunal de Contas.
+d) julgadas pelo Tribunal de Contas da União.
+e) aprovadas automaticamente, se não houver denúncia em sessenta dias.
+= C | O art. 78, I, dá ao tribunal o parecer prévio. O julgamento é da Câmara, pelo art. 60, XV.
+:::
+
+:::cp ce
+Compete ao Tribunal de Contas do Distrito Federal julgar as contas do servidor que, responsável por bens públicos, deu causa a extravio com prejuízo ao erário.
+= C | Certo. É o art. 78, II, a. A regra alcança quem causa perda, extravio ou outra irregularidade danosa.
+:::
+
+:::juris Contas não prestadas são tomadas
+Se o governador **não apresenta** as contas no prazo, a **Câmara** faz a **tomada de contas** (art. 60, XIII). A falta de documento não livra ninguém do julgamento.
+:::
+
+# O registro dos atos de pessoal
+
+O TCDF aprecia, para fins de **registro**, a legalidade de **dois** grupos de atos (art. 78, III):
+
+- **admissão** de pessoal, a qualquer título, **menos** a nomeação para **cargo em comissão**;
+- **concessão** de **aposentadoria**, **reforma** e **pensão**, **menos** a melhoria posterior que **não altere** o fundamento legal.
+
+*Reforma* é palavra de **militar**: é uma das formas de ir para a inatividade.
+
+:::juris O contraditório e o prazo: STF
+Pela Súmula Vinculante **3**, o contraditório é assegurado quando a decisão do Tribunal de Contas puder **anular ou revogar** ato que beneficia o interessado, **excetuada** a apreciação da concessão **inicial** de aposentadoria, reforma e pensão. No Tema **445**, o STF fixou **cinco anos** para esse exame, contados da **chegada** do processo ao tribunal.
+:::
+
+:::cp ce
+As nomeações para cargo em comissão são submetidas ao Tribunal de Contas para fins de registro.
+= E | Errado. O art. 78, III, exclui expressamente os cargos de provimento em comissão.
+:::
+
+:::cp me
+Está sujeita à apreciação de legalidade, para fins de registro, pelo Tribunal de Contas do Distrito Federal
+a) a concessão de aposentadoria a servidor efetivo.
+b) a nomeação de assessor para cargo em comissão.
+c) a concessão de férias a servidor.
+d) a sanção de lei pelo governador.
+e) a eleição da Mesa Diretora da Câmara.
+= A | É a parte final do art. 78, III, que inclui também reforma e pensão. A nomeação para cargo em comissão é a exceção do inciso.
+:::
+
+# Encontrada a ilegalidade
+
+O caminho tem uma ordem:
+
+1. o tribunal **assinala prazo** para o órgão corrigir (X);
+2. não corrigido, **susta** a execução do **ato** e **comunica** à Câmara (XI);
+3. **aplica** as sanções da lei, inclusive **multa** proporcional ao dano (IX);
+4. **representa** ao Poder competente sobre os abusos (XII).
+
+## Se for contrato
+
+:::doc Lei Orgânica do DF, art. 78, §§ 1º e 2º
+§ 1° No caso de **contrato**, o ato de sustação será adotado **diretamente** pela **Câmara Legislativa**, que solicitará, de imediato, ao Poder Executivo as medidas cabíveis. § 2° Se a Câmara Legislativa ou o Poder Executivo, no prazo de **noventa dias**, não efetivar as medidas previstas no parágrafo anterior, o **Tribunal decidirá** da questão.
+:::
+
+| | Ato | Contrato |
+|---|---|---|
+| **Quem susta** | **TCDF** | **Câmara Legislativa** |
+| **E se ela não agir?** | | depois de **90 dias**, o TCDF **decide** |
+
+:::exemplo Portaria e contrato
+O TCDF encontra uma **portaria** que paga gratificação ilegal. Dá prazo, o órgão ignora, e o tribunal **susta** a portaria. No mesmo órgão, há um **contrato** superfaturado. Aqui, a sustação cabe à **Câmara**. Se nada for feito em noventa dias, o **tribunal** decide.
+:::
+
+:::cp ce
+Verificada ilegalidade em contrato, o ato de sustação cabe diretamente ao Tribunal de Contas do Distrito Federal, sem participação da Câmara Legislativa.
+= E | Errado. Pelo art. 78, § 1º, a sustação de contrato é adotada pela Câmara. O tribunal decide se, em noventa dias, as medidas não forem tomadas.
+:::
+
+:::cp ce
+O Tribunal de Contas pode sustar a execução de ato administrativo impugnado, se o órgão não corrigir a ilegalidade no prazo assinalado.
+= C | Certo. São os incisos X e XI do art. 78. A decisão é comunicada à Câmara Legislativa.
+:::
+
+## A força da decisão
+
+As decisões que imputam **débito** ou **multa** têm eficácia de **título executivo** (§ 5º). O valor pode ser cobrado diretamente na Justiça, **sem** novo processo para provar a dívida. Quem cobra é a **Procuradoria-Geral** do DF, que faz a cobrança judicial da dívida do ente.
+
+:::pegadinha Título executivo judicial?
+A decisão é do Tribunal de **Contas**, que é órgão **administrativo**. O título é **extrajudicial**. E a decisão pode ser levada ao **Judiciário**, porque nenhuma lesão fica fora da apreciação dele.
+:::
+
+# Outras competências
+
+- **Inspeções e auditorias:** por iniciativa **própria**, da **Câmara** ou das suas **comissões** (V).
+- **Metas:** avaliar a execução do plano plurianual, das diretrizes e do orçamento (IV).
+- **Convênios:** fiscalizar recursos recebidos ou repassados pelo DF (VII).
+- **Empresas** de cujo capital o DF participe, de forma direta ou indireta (VI).
+- **Denúncias:** apreciar e **apurar** irregularidades (XIV).
+- **Relatório** das atividades à Câmara: **trimestral** e **anual** (§ 3º).
+
+:::cp me
+As inspeções e auditorias do Tribunal de Contas do Distrito Federal nas unidades do Executivo e do Legislativo podem ser realizadas
+a) somente por ordem do governador.
+b) somente por ordem do Poder Judiciário.
+c) apenas depois de denúncia de cidadão.
+d) por iniciativa do próprio tribunal, da Câmara Legislativa ou das suas comissões.
+e) apenas no último ano do mandato do governador.
+= D | É o art. 78, V, que cita as comissões técnicas e as de inquérito. A fiscalização não precisa esperar denúncia.
+:::
+
+# Resumo em pontos-chave
+
+- **Externo:** Câmara, com auxílio do TCDF. **Interno:** cada Poder.
+- Presta contas **qualquer pessoa** que lida com dinheiro público.
+- **Governador:** parecer prévio em **60 dias**; julgamento pela **Câmara**.
+- **Administradores** e responsáveis: julgamento pelo **TCDF**.
+- **Registro:** admissão, **menos** cargo em comissão; aposentadoria, reforma e pensão.
+- **Ato:** o TCDF susta. **Contrato:** a Câmara susta; após **90 dias**, o TCDF decide.
+- **Débito ou multa:** **título executivo**.
+- Relatório das atividades: **trimestral** e **anual**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Tribunal de Contas do Distrito Federal é órgão do Poder Judiciário local.
+= E | Errado. Ele auxilia a Câmara Legislativa no controle externo. O Judiciário que atua no DF é o TJDFT, mantido pela União.
+:::
+
+:::cp ce
+A decisão do Tribunal de Contas do Distrito Federal que imputa débito tem eficácia de título executivo.
+= C | Certo. É o art. 78, § 5º. A regra vale também para a multa.
+:::
+
+:::cp me
+O parecer prévio sobre as contas do governador deve ser emitido pelo Tribunal de Contas no prazo de
+a) trinta dias, contados do fim do exercício financeiro.
+b) noventa dias, contados da posse do governador.
+c) cento e oitenta dias, contados da abertura da sessão legislativa.
+d) quinze dias úteis, contados do pedido do governador.
+e) sessenta dias, contados do recebimento das contas enviadas pela Câmara Legislativa.
+= E | É o art. 78, I. O prazo de noventa dias é o da sustação de contratos.
+:::
+
+:::cp ce
+O Tribunal de Contas do Distrito Federal encaminha à Câmara Legislativa relatório das suas atividades apenas uma vez por ano.
+= E | Errado. O art. 78, § 3º, manda encaminhar relatório trimestral e anual.
+:::
