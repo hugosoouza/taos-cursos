@@ -187,9 +187,10 @@ def marca(meta):
 def html_aula(meta, secoes, cps):
     e = html.escape
     materia_curta = meta.get('materia_curta', meta['materia'])
-    cabeca = '%s · %s · Etapa %s' % (materia_curta, meta['assunto'], meta['etapa'])
+    rotulo = meta.get('rotulo', 'Etapa')
+    cabeca = '%s · %s · %s %s' % (materia_curta, meta['assunto'], rotulo, meta['etapa'])
     topo = marca(meta) + f'''
-<div class="topo"><div class="kicker">{e(meta['assunto'])} · Etapa {e(meta['etapa'])} de {e(meta['total'])}</div><h1>{e(meta['titulo'])}</h1><div class="sub">{e(meta['materia'])}</div></div>'''
+<div class="topo"><div class="kicker">{e(meta['assunto'])} · {e(rotulo)} {e(meta['etapa'])} de {e(meta['total'])}</div><h1>{e(meta['titulo'])}</h1><div class="sub">{e(meta['materia'])}</div></div>'''
     gab = html_gabarito(cps)
     if meta.get('tema') == 'militar':
         topo += sumario_aula(meta, secoes, cps)
