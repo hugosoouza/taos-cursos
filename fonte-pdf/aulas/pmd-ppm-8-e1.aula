@@ -10,6 +10,7 @@ materia_curta: Processo Penal Militar
 assunto: Medidas preventivas e assecuratórias
 etapa: 1
 total: 3
+rotulo: Etapa
 titulo: Busca, apreensão, sequestro, hipoteca legal e arresto
 tempo: 65
 objetivos: Diferenciar sequestro, hipoteca legal e arresto ; Conhecer as causas de levantamento ; Dominar busca domiciliar e pessoal ; Aplicar as regras de restituição
@@ -60,11 +61,11 @@ Com a condenação definitiva, os bens são avaliados e vendidos em **leilão p�
 
 :::cp me
 Estão sujeitos a sequestro, segundo o CPPM,
-a) os bens dos juízes militares.
-b) todos os bens herdados pelo acusado.
+a) todos os bens herdados pelo acusado.
+b) os bens da vítima.
 c) os bens adquiridos com os proventos da infração penal que haja lesado patrimônio sob administração militar.
 d) somente os imóveis de origem lícita.
-e) os bens da vítima.
+e) os bens dos juízes militares.
 = C | Art. 199.
 :::
 
@@ -92,11 +93,11 @@ Um servidor desviou dinheiro do rancho e comprou uma moto: **sequestro**, porque
 
 :::cp me
 Para evitar que o acusado transfira imóvel de origem lícita antes da inscrição da hipoteca legal, a medida cabível é
-a) a interdição do estabelecimento.
+a) a busca domiciliar.
 b) o arresto.
-c) a busca domiciliar.
+c) o sequestro.
 d) a restituição.
-e) o sequestro.
+e) a interdição do estabelecimento.
 = B | Art. 215, a.
 :::
 
@@ -126,11 +127,11 @@ As coisas apreendidas **não** são restituídas enquanto **interessarem ao proc
 
 :::cp me
 A busca em mulher, segundo o CPPM,
-a) só pode ser feita por médica.
-b) depende sempre de mandado.
-c) depende de autorização do marido.
+a) é proibida.
+b) só pode ser feita por médica.
+c) depende sempre de mandado.
 d) será feita por outra mulher, se não importar retardamento ou prejuízo da diligência.
-e) é proibida.
+e) depende de autorização do marido.
 = D | Art. 183.
 :::
 
@@ -159,18 +160,18 @@ e) 120 dias, contado do sequestro.
 A hipoteca legal recai sobre
 a) bens imóveis do acusado.
 b) dinheiro em espécie.
-c) veículos militares.
+c) bens móveis da vítima.
 d) bens públicos.
-e) bens móveis da vítima.
+e) veículos militares.
 = A | Art. 206.
 :::
 
 :::cp me
 Para a decretação do sequestro é necessária a existência de
-a) concordância do terceiro.
+a) sentença condenatória definitiva.
 b) confissão do acusado.
-c) autorização do comandante.
-d) sentença condenatória definitiva.
+c) concordância do terceiro.
+d) autorização do comandante.
 e) indícios veementes da proveniência ilícita dos bens.
 = E | Art. 200.
 :::
@@ -188,9 +189,9 @@ e) 90 dias da sentença.
 :::cp me
 Terceiro que teve bem sequestrado poderá embargar alegando
 a) que o adquiriu de boa-fé.
-b) que o bem é de pequeno valor.
-c) que desconhece o Código.
-d) que o acusado é seu parente.
+b) que desconhece o Código.
+c) que o acusado é seu parente.
+d) que o bem é de pequeno valor.
 e) que a pena é branda.
 = A | Art. 203, II, b.
 :::
@@ -198,49 +199,49 @@ e) que a pena é branda.
 :::cp me
 Não será permitido arrestar
 a) imóvel de veraneio.
-b) aplicações financeiras.
-c) obra de arte de valor apreciável.
-d) bens que signifiquem conforto indispensável ao acusado e à sua família.
-e) joias de alto valor.
-= D | Art. 217.
+b) bens que signifiquem conforto indispensável ao acusado e à sua família.
+c) joias de alto valor.
+d) aplicações financeiras.
+e) obra de arte de valor apreciável.
+= B | Art. 217.
 :::
 
 :::cp me
 A revista pessoal independe de mandado
 a) em qualquer situação.
-b) quando o revistado é desconhecido na região.
-c) apenas durante a noite.
+b) apenas durante a noite.
+c) quando feita no ato da captura de pessoa que deve ser presa.
 d) somente se o revistado for militar.
-e) quando feita no ato da captura de pessoa que deve ser presa.
-= E | Art. 182, a.
+e) quando o revistado é desconhecido na região.
+= C | Art. 182, a.
 :::
 
 :::cp me
 A apreensão de documento em poder do defensor do acusado
-a) é permitida, se o defensor for dativo.
-b) não é permitida, salvo quando constituir elemento do corpo de delito.
-c) é permitida para conhecer a tese de defesa.
-d) depende só de ordem do encarregado.
-e) é sempre permitida.
-= B | Art. 185, § 2º.
+a) é sempre permitida.
+b) é permitida, se o defensor for dativo.
+c) depende só de ordem do encarregado.
+d) não é permitida, salvo quando constituir elemento do corpo de delito.
+e) é permitida para conhecer a tese de defesa.
+= D | Art. 185, § 2º.
 :::
 
 :::cp me
 Se duvidoso o direito do reclamante da coisa apreendida, a restituição
-a) é proibida em definitivo.
+a) será decidida pelo encarregado do inquérito.
 b) será feita por sorteio.
-c) só poderá ser decidida em juízo.
-d) será decidida pelo encarregado do inquérito.
-e) caberá ao comandante.
-= C | Art. 192.
+c) é proibida em definitivo.
+d) caberá ao comandante.
+e) só poderá ser decidida em juízo.
+= E | Art. 192.
 :::
 
 :::cp me
 Sobre coisas facilmente deterioráveis arrestadas, o CPPM determina que
-a) sejam levadas a leilão público, com depósito do dinheiro apurado.
-b) sejam devolvidas ao acusado.
-c) fiquem com o escrivão.
-d) sejam destruídas.
-e) sejam doadas à unidade.
-= A | Art. 218.
+a) sejam destruídas.
+b) sejam levadas a leilão público, com depósito do dinheiro apurado.
+c) sejam doadas à unidade.
+d) fiquem com o escrivão.
+e) sejam devolvidas ao acusado.
+= B | Art. 218.
 :::

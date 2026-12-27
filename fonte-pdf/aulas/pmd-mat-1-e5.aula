@@ -10,6 +10,7 @@ materia_curta: Matemática
 assunto: Raciocínio lógico
 etapa: 5
 total: 6
+rotulo: Etapa
 titulo: Sequências lógicas
 tempo: 40
 objetivos: Descobrir a regra de sequências numéricas ; Usar progressões aritméticas e geométricas ; Resolver ciclos pelo resto da divisão
@@ -86,8 +87,8 @@ Para dias da semana, o ciclo é 7. Se hoje é segunda, daqui a 100 dias será qu
 
 :::cp me
 Se hoje é sexta-feira, daqui a 60 dias será
-a) segunda-feira.
-b) domingo.
+a) domingo.
+b) segunda-feira.
 c) quarta-feira.
 d) terça-feira.
 e) quinta-feira.
@@ -157,11 +158,11 @@ e) 400.
 
 :::cp me
 Na sequência A, B, C, D, E, A, B, C, D, E, ..., a 83ª letra é
-a) D.
+a) A.
 b) C.
-c) A.
-d) E.
-e) B.
+c) B.
+d) D.
+e) E.
 = B | 83 ÷ 5 = 16, com resto 3. A terceira letra é C.
 :::
 

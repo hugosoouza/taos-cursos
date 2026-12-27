@@ -10,6 +10,7 @@ materia_curta: Matemática
 assunto: Geometria
 etapa: 1
 total: 4
+rotulo: Etapa
 titulo: Polígonos e triângulos
 tempo: 60
 objetivos: Calcular ângulos e diagonais de polígonos ; Aplicar o teorema de Pitágoras ; Resolver questões de semelhança e área
@@ -181,8 +182,8 @@ e) 28 cm.
 :::cp me
 Um triângulo equilátero tem perímetro de 24 cm. A sua altura é
 a) 4√3 cm.
-b) 8 cm.
-c) 4 cm.
+b) 4 cm.
+c) 8 cm.
 d) 8√3 cm.
 e) 16√3 cm.
 = A | Lado 8. Altura: 8√3 ÷ 2.
@@ -200,10 +201,10 @@ e) 30 m.
 
 :::cp me
 Uma rampa de 12 m forma 30° com o solo. A altura alcançada é
-a) 12√3 m.
+a) 4 m.
 b) 6 m.
-c) 4 m.
+c) 6√3 m.
 d) 8 m.
-e) 6√3 m.
+e) 12√3 m.
 = B | sen 30° = 1/2 = h/12.
 :::

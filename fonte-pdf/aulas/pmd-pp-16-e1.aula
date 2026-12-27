@@ -10,6 +10,7 @@ materia_curta: Processo Penal
 assunto: Identificação criminal (Lei nº 12.037/2009)
 etapa: 1
 total: 1
+rotulo: Etapa
 titulo: Hipóteses, procedimentos e perfil genético
 tempo: 45
 objetivos: Listar documentos de identificação civil ; Reconhecer quando cabe a identificação criminal ; Dominar as regras do perfil genético ; Conhecer os bancos de dados
@@ -58,9 +59,9 @@ Conduzido apresenta identidade expedida há 30 anos, com foto de criança e plá
 
 :::cp me
 É hipótese de identificação criminal do civilmente identificado que depende de despacho judicial
-a) constar de registros o uso de outros nomes.
-b) apresentar o documento rasura.
-c) portar documentos com informações conflitantes.
+a) apresentar o documento rasura.
+b) portar documentos com informações conflitantes.
+c) constar de registros o uso de outros nomes.
 d) ser a medida essencial às investigações policiais.
 e) ser o documento insuficiente para a identificação.
 = D | Art. 3º, IV. Nas demais hipóteses, a autoridade encarregada decide diretamente.
@@ -88,10 +89,10 @@ Os dados ficam em banco gerenciado por **unidade oficial de perícia criminal**,
 
 :::cp me
 As informações genéticas contidas nos bancos de dados de perfis genéticos não poderão revelar traços somáticos ou comportamentais, exceto
-a) a orientação sexual.
-b) a origem étnica.
-c) a predisposição a doenças.
-d) a cor dos olhos.
+a) a origem étnica.
+b) a predisposição a doenças.
+c) a cor dos olhos.
+d) a orientação sexual.
 e) a determinação genética de gênero.
 = E | Art. 5º-A, § 1º.
 :::
@@ -124,51 +125,51 @@ O art. 7º-C autoriza, no **Ministério da Justiça e Segurança Pública**, o B
 :::cp me
 Para fins da Lei nº 12.037/2009, os documentos de identificação militares
 a) não servem para identificação civil.
-b) exigem confirmação datiloscópica.
+b) só valem se acompanhados da carteira de identidade.
 c) equiparam-se aos documentos de identificação civis.
-d) só valem se acompanhados da carteira de identidade.
-e) valem apenas em quartéis.
+d) valem apenas em quartéis.
+e) exigem confirmação datiloscópica.
 = C | Art. 2º, parágrafo único.
 :::
 
 :::cp me
 NÃO autoriza, por si só, a identificação criminal do civilmente identificado
-a) o uso anterior de outros nomes, constante de registros policiais.
+a) a rasura no documento apresentado.
 b) a existência de antecedentes criminais.
-c) o indício de falsificação do documento.
-d) a apresentação de documentos conflitantes.
-e) a rasura no documento apresentado.
+c) o uso anterior de outros nomes, constante de registros policiais.
+d) o indício de falsificação do documento.
+e) a apresentação de documentos conflitantes.
 = B | A mera existência de antecedentes não está no art. 3º.
 :::
 
 :::cp me
 A identificação criminal incluirá, como regra, os processos
 a) datiloscópico e fotográfico.
-b) genético, em todos os casos, e fotográfico.
+b) grafotécnico e psicológico.
 c) datiloscópico e toxicológico.
 d) fotográfico e balístico.
-e) grafotécnico e psicológico.
+e) genético, em todos os casos, e fotográfico.
 = A | Art. 5º. O perfil genético é restrito às hipóteses dos §§ 1º e 2º.
 :::
 
 :::cp me
 Após condenação, a exclusão do perfil genético do banco de dados ocorrerá, mediante requerimento, depois de decorridos
-a) 10 anos da sentença.
-b) 20 anos do crime.
-c) 20 anos do cumprimento da pena.
-d) 5 anos do cumprimento da pena.
+a) 5 anos do cumprimento da pena.
+b) 10 anos da sentença.
+c) 20 anos do crime.
+d) 20 anos do cumprimento da pena.
 e) 30 anos da coleta.
-= C | Art. 7º-A, II.
+= D | Art. 7º-A, II.
 :::
 
 :::cp me
 O despacho que considera a identificação criminal essencial às investigações pode ser provocado
 a) somente pela autoridade policial.
-b) pela autoridade policial, pelo Ministério Público ou pela defesa.
-c) somente pelo perito oficial.
-d) somente pelo Ministério Público.
-e) somente pela vítima.
-= B | Art. 3º, IV. O juiz também pode decidir de ofício.
+b) somente pela vítima.
+c) somente pelo Ministério Público.
+d) somente pelo perito oficial.
+e) pela autoridade policial, pelo Ministério Público ou pela defesa.
+= E | Art. 3º, IV. O juiz também pode decidir de ofício.
 :::
 
 :::cp me
@@ -184,39 +185,39 @@ e) ofício do Ministério da Saúde.
 :::cp me
 Antes do trânsito em julgado da condenação, a menção à identificação criminal do indiciado em atestado de antecedentes é
 a) obrigatória.
-b) permitida, se houver denúncia.
-c) facultativa, a critério do delegado.
-d) permitida a pedido de empregador.
-e) vedada.
-= E | Art. 6º.
+b) vedada.
+c) permitida a pedido de empregador.
+d) permitida, se houver denúncia.
+e) facultativa, a critério do delegado.
+= B | Art. 6º.
 :::
 
 :::cp me
 Absolvido o réu por sentença transitada em julgado, ele poderá requerer a retirada da identificação fotográfica do processo, desde que
-a) haja concordância da vítima.
-b) não tenha sido preso em flagrante.
-c) decorram 5 anos da absolvição.
-d) apresente provas de sua identificação civil.
-e) pague as custas do processo.
-= D | Art. 7º.
+a) pague as custas do processo.
+b) decorram 5 anos da absolvição.
+c) apresente provas de sua identificação civil.
+d) haja concordância da vítima.
+e) não tenha sido preso em flagrante.
+= C | Art. 7º.
 :::
 
 :::cp me
 O Banco Nacional Multibiométrico e de Impressões Digitais tem como objetivo
-a) substituir a carteira de identidade.
+a) fiscalizar o voto obrigatório.
 b) subsidiar investigações criminais federais, estaduais ou distritais.
-c) subsidiar campanhas publicitárias.
-d) controlar a frequência de servidores.
-e) fiscalizar o voto obrigatório.
+c) substituir a carteira de identidade.
+d) subsidiar campanhas publicitárias.
+e) controlar a frequência de servidores.
 = B | Art. 7º-C, § 2º.
 :::
 
 :::cp me
 Preso em flagrante por crime contra a liberdade sexual, o autor será submetido à identificação criminal com
-a) coleta de material biológico para obtenção do perfil genético.
+a) coleta de material somente após o trânsito em julgado.
 b) simples conferência do documento, vedada qualquer coleta.
-c) exame psicológico obrigatório.
-d) divulgação de sua fotografia à imprensa.
-e) coleta de material somente após o trânsito em julgado.
-= A | Art. 5º, § 2º, combinado com o art. 3º, VII, b.
+c) coleta de material biológico para obtenção do perfil genético.
+d) exame psicológico obrigatório.
+e) divulgação de sua fotografia à imprensa.
+= C | Art. 5º, § 2º, combinado com o art. 3º, VII, b.
 :::

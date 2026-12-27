@@ -10,6 +10,7 @@ materia_curta: Português
 assunto: Interpretação, coesão e tipologia textual
 etapa: 2
 total: 5
+rotulo: Etapa
 titulo: Coesão: referência e conectores
 tempo: 55
 objetivos: Descobrir a que termo cada palavra se refere ; Dominar o valor dos conectores ; Diferenciar coesão de coerência
@@ -67,20 +68,20 @@ Itens de coesão perguntam o que um pronome retoma. Leia o trecho anterior intei
 :::cp me
 Em "A soldado socorreu a vítima e a levou ao hospital. Esta passa bem", o pronome esta retoma
 a) a vítima.
-b) a levou.
-c) o hospital.
-d) a soldado.
+b) a soldado.
+c) a levou.
+d) o hospital.
 e) a cidade.
 = A | Esta aponta para o termo mais próximo que faz sentido, e quem passa bem é a vítima.
 :::
 
 :::cp me
 Em "O capitão chegou cedo. O oficial queria revisar a escala", a retomada se dá por
-a) elipse.
-b) pronome demonstrativo.
+a) repetição literal.
+b) elipse.
 c) hiperônimo, isto é, palavra de sentido mais amplo.
-d) numeral.
-e) repetição literal.
+d) pronome demonstrativo.
+e) numeral.
 = C | Oficial é termo mais amplo que capitão.
 :::
 
@@ -125,8 +126,8 @@ A banca costuma propor a troca de um conector por outro. Para julgar, verifique 
 :::cp me
 O conector que mantém o sentido de "Conquanto estivesse ferido, o policial concluiu a missão" é
 a) porque.
-b) portanto.
-c) desde que.
+b) desde que.
+c) portanto.
 d) embora.
 e) conforme.
 = D | Conquanto é concessivo, como embora e ainda que. Não confunda com contanto que, que é condicional.
@@ -145,80 +146,80 @@ e) conforme.
 
 :::cp me
 "O número de acidentes caiu; ___, a fiscalização será mantida." Para expressar oposição, a lacuna deve ser preenchida por
-a) a fim de que
+a) portanto
 b) porquanto
-c) portanto
-d) por conseguinte
+c) por conseguinte
+d) a fim de que
 e) entretanto
 = E | Seria esperado reduzir a fiscalização, mas ela será mantida. Há contraste.
 :::
 
 :::cp me
 A palavra porquanto, em "Recuou, porquanto não havia reforço", tem valor de
-a) tempo.
+a) concessão.
 b) causa ou explicação.
 c) conclusão.
-d) concessão.
+d) tempo.
 e) comparação.
 = B | Equivale a porque, pois.
 :::
 
 :::cp me
 Em "Só peço isto: respeito", o pronome isto é
-a) sem função de coesão.
-b) possessivo.
-c) relativo.
-d) anafórico, porque retoma o que veio antes.
-e) catafórico, porque anuncia o que vem depois.
-= E | Catáfora antecipa; anáfora retoma.
+a) anafórico, porque retoma o que veio antes.
+b) relativo.
+c) possessivo.
+d) catafórico, porque anuncia o que vem depois.
+e) sem função de coesão.
+= D | Catáfora antecipa; anáfora retoma.
 :::
 
 :::cp me
 Há elipse, isto é, omissão de termo facilmente recuperável, em
-a) O tenente assinou o ofício, e ele saiu.
+a) O tenente assinou o ofício e saiu.
 b) O tenente assinou o ofício, e o tenente saiu.
-c) O tenente assinou o ofício. Aquele homem saiu.
-d) O tenente assinou o ofício e saiu.
-e) O tenente assinou o ofício. O oficial saiu.
-= D | O sujeito de saiu está omitido.
+c) O tenente assinou o ofício, e ele saiu.
+d) O tenente assinou o ofício. O oficial saiu.
+e) O tenente assinou o ofício. Aquele homem saiu.
+= A | O sujeito de saiu está omitido.
 :::
 
 :::cp me
 "Desde que" tem sentido de tempo em
-a) Trabalha aqui desde que se formou.
-b) Pode sair, desde que avise.
-c) Desde que concorde, assine.
-d) Irei, desde que me chamem.
-e) Aceito, desde que haja garantia.
-= A | Nas demais, equivale a contanto que, condição.
+a) Pode sair, desde que avise.
+b) Aceito, desde que haja garantia.
+c) Trabalha aqui desde que se formou.
+d) Desde que concorde, assine.
+e) Irei, desde que me chamem.
+= C | Nas demais, equivale a contanto que, condição.
 :::
 
 :::cp me
 Assinale a alternativa em que há problema de coerência.
-a) Estudou muito e foi aprovado.
-b) Foi aprovado, pois estudou muito.
-c) Embora tenha estudado muito, foi aprovado em primeiro lugar.
-d) Como estudou muito, foi aprovado.
-e) Embora tenha estudado pouco, foi aprovado.
-= C | A concessão pede quebra de expectativa. Estudar muito e ser aprovado é o resultado esperado.
+a) Embora tenha estudado pouco, foi aprovado.
+b) Como estudou muito, foi aprovado.
+c) Estudou muito e foi aprovado.
+d) Foi aprovado, pois estudou muito.
+e) Embora tenha estudado muito, foi aprovado em primeiro lugar.
+= E | A concessão pede quebra de expectativa. Estudar muito e ser aprovado é o resultado esperado.
 :::
 
 :::cp me
 A substituição de "a fim de que" por outra expressão mantém o sentido em "Reforçaram a segurança a fim de que o evento ocorresse" com
-a) à medida que.
+a) de modo que, com valor de consequência já realizada.
 b) para que.
-c) ainda que.
-d) de modo que, com valor de consequência já realizada.
-e) visto que.
+c) visto que.
+d) ainda que.
+e) à medida que.
 = B | Ambas indicam finalidade.
 :::
 
 :::cp me
 Em "A polícia e o corpo de bombeiros atuaram juntos: aquela isolou a área; este controlou o fogo", quem isolou a área foi
-a) os dois órgãos.
-b) um terceiro órgão.
-c) o corpo de bombeiros.
-d) a área.
-e) a polícia.
-= E | Aquela retoma o termo mais distante, a polícia. Este retoma o mais próximo.
+a) a polícia.
+b) o corpo de bombeiros.
+c) os dois órgãos.
+d) um terceiro órgão.
+e) a área.
+= A | Aquela retoma o termo mais distante, a polícia. Este retoma o mais próximo.
 :::
