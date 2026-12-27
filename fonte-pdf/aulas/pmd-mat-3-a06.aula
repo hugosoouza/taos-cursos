@@ -1,0 +1,187 @@
+---
+id: pmd-mat-3-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Proporcionalidade
+etapa: 6
+total: 14
+rotulo: Aula
+titulo: Divisão em partes direta e inversamente proporcionais
+tempo: 60
+objetivos: Combinar um critério direto e um inverso ; Montar a tabela de fatores ; Resolver com três critérios ; Achar o total a partir de uma parte
+cobre: 2684-3:6
+---
+# Introdução
+
+Na vida real, o critério raramente é um só. O bônus leva em conta os **anos de casa**, que ajudam, e as **faltas**, que atrapalham. Quem tem 20 anos de serviço e 40 faltas descobre, na planilha, que os dois se cancelam.
+
+A regra é curta: critério **direto multiplica**, critério **inverso divide**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Para cada pessoa: **direto ÷ inverso**.
+- Depois, **iguale os denominadores** e siga com o **k**.
+- Faça a **tabela**. De cabeça, troca-se o critério de um pelo do outro.
+- *"...e ao mesmo tempo inversamente..."* indica dois critérios para a **mesma** pessoa.
+:::
+
+# O fator de cada um
+
+:::exemplo Tempo e faltas
+**R$ 1.700** entre dois servidores, em partes **diretas** ao tempo de serviço e **inversas** às faltas.
+
+| | Tempo | Faltas | Fator |
+|---|---|---|---|
+| **Rui** | 6 | 2 | 6/2 = **3** |
+| **Lia** | 5 | 4 | 5/4 |
+
+Fatores 3 e 5/4. Com denominador 4: 12/4 e 5/4. Números **12 e 5**. 17k = 1.700, e k = 100. Rui recebe **R$ 1.200**, e Lia, **R$ 500**.
+:::
+
+O raciocínio: Rui tem **mais** tempo, que aumenta a parte, e **menos** faltas, que também aumenta. Tinha de receber mais.
+
+:::cp me
+Um valor será dividido entre A e B em partes diretamente proporcionais a 3 e 4 e, ao mesmo tempo, inversamente proporcionais a 2 e 5, nessa ordem. As partes são proporcionais a
+a) 3 e 4.
+b) 6 e 20.
+c) 8 e 15.
+d) 12 e 10.
+e) 15 e 8.
+= E | Fatores: 3/2 e 4/5. Com denominador 10, são 15/10 e 8/10.
+:::
+
+# Com três pessoas
+
+:::exemplo Três agentes
+**R$ 5.800**, direto às horas e inverso às ocorrências de atraso.
+
+| | Horas | Atrasos | Fator | Com denominador 6 |
+|---|---|---|---|---|
+| **Ana** | 8 | 2 | 4 | **24** |
+| **Beto** | 10 | 3 | 10/3 | **20** |
+| **Caio** | 7 | 3 | 7/3 | **14** |
+
+Soma: 58. k = 5.800 ÷ 58 = **100**. Recebem **R$ 2.400**, **R$ 2.000** e **R$ 1.400**.
+:::
+
+
+:::atencao Simplifique no fim
+24, 20 e 14 ainda se dividem por 2: 12, 10 e 7. Dá o mesmo resultado, com soma 29 e k = 200.
+:::
+
+:::cp ce
+Se dois servidores têm o mesmo número de faltas, a divisão direta ao tempo e inversa às faltas equivale à divisão direta só ao tempo.
+= C | Certo. Dividir os dois fatores pelo mesmo número não muda a razão entre eles.
+:::
+
+:::cp me
+Uma verba de R$ 4.600 será dividida entre dois setores, em partes diretas ao número de servidores, 10 e 12, e inversas ao gasto do ano anterior, 4 e 9 milhões. O primeiro setor receberá
+a) R$ 1.600.
+b) R$ 2.070.
+c) R$ 2.090.
+d) R$ 3.000.
+e) R$ 3.450.
+= D | Fatores: 10/4 = 5/2 e 12/9 = 4/3. Com denominador 6, 15 e 8. 23k = 4.600, e k = 200. O primeiro recebe 3.000.
+:::
+
+# Três critérios
+
+A regra não muda: multiplique os diretos e divida pelos inversos.
+
+:::exemplo Agentes, dias e queixas
+Direta a agentes e dias, inversa a queixas. Equipe A: 4 agentes, 6 dias, 3 queixas: 4 × 6 ÷ 3 = **8**. Equipe B: 5 agentes, 8 dias, 4 queixas: 5 × 8 ÷ 4 = **10**. Para dividir **R$ 9.000**: razão 4 para 5, k = 1.000. A recebe **R$ 4.000**, e B, **R$ 5.000**.
+:::
+
+:::cp ce
+Em uma divisão direta a horas e inversa a erros, quem dobra as horas e dobra os erros tem o fator dobrado.
+= E | Errado. O fator é horas divididas por erros. Multiplicar os dois por 2 não o altera.
+:::
+
+# A partir de uma parte
+
+:::exemplo Descobrir o total
+Divisão direta a 2 e 3 e inversa a 5 e 4. A pessoa **A** recebeu **R$ 160**. Fatores: 2/5 e 3/4. Com denominador 20: 8 e 15. 8k = 160, e k = 20. B recebeu **R$ 300**, e o total era **R$ 460**.
+:::
+
+
+:::cp ce
+No exemplo, se A tivesse recebido R$ 240, o total seria de R$ 690.
+= C | Certo. 8k = 240, e k = 30. O total é 23 × 30 = 690.
+:::
+
+# Resumo em pontos-chave
+
+- Fator de cada um: diretos multiplicados, divididos pelos inversos.
+- Monte a tabela com uma linha por pessoa.
+- Iguale os denominadores e fique com os numeradores.
+- Some, ache k e multiplique.
+- Critério igual para todos pode ser ignorado.
+- Confira se a maior parte ficou com quem tinha o maior fator.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Dividindo-se 420 em partes diretamente proporcionais a 2 e 3 e inversamente proporcionais a 4 e 9, nessa ordem, a maior parte é
+a) 280.
+b) 252.
+c) 240.
+d) 210.
+e) 168.
+= B | Fatores 2/4 = 1/2 e 3/9 = 1/3, ou 3 e 2. 5k = 420, e k = 84. A maior é 252.
+:::
+
+:::cp ce
+Em uma divisão direta a 5 e 5 e inversa a 2 e 3, as partes são proporcionais a 2 e 3.
+= E | Errado. O critério direto é igual e sai da conta. Sobra a inversa a 2 e 3, que equivale à direta a 3 e 2.
+:::
+
+:::cp me
+Dois peritos dividirão R$ 3.500 em partes diretas ao número de laudos, 12 e 10, e inversas ao prazo gasto, 6 e 4 dias. O que fez 12 laudos receberá aproximadamente
+a) R$ 1.556.
+b) R$ 1.750.
+c) R$ 1.909.
+d) R$ 1.944.
+e) R$ 2.100.
+= A | Fatores 12/6 = 2 e 10/4 = 2,5, ou 4 e 5. 9k = 3.500, e 4k é cerca de 1.555,56.
+:::
+
+:::cp ce
+No caso da questão anterior, o perito com menos laudos recebe mais, porque foi proporcionalmente mais rápido.
+= C | Certo. O fator dele é 2,5 laudos por dia, contra 2 do outro.
+:::
+
+:::cp me
+A gratificação de R$ 2.600 será repartida entre três agentes, de modo direto aos anos de serviço, 4, 6 e 9, e inverso às faltas, 2, 3 e 1. O terceiro receberá
+a) R$ 400.
+b) R$ 900.
+c) R$ 1.231.
+d) R$ 1.800.
+e) R$ 2.000.
+= D | Fatores 2, 2 e 9. 13k = 2.600, e k = 200. O terceiro recebe 9 × 200 = 1.800.
+:::
+
+:::cp ce
+Se o critério direto de A é o dobro do de B, e o critério inverso de A também é o dobro do de B, os dois recebem partes iguais.
+= C | Certo. O fator de A é (2x)/(2y) = x/y, igual ao de B.
+:::
+
+:::cp me
+Um valor foi dividido em partes diretas a 5 e 7 e inversas a 3 e 6. A segunda pessoa recebeu R$ 350. A primeira recebeu
+a) R$ 700.
+b) R$ 500.
+c) R$ 490.
+d) R$ 250.
+e) R$ 245.
+= B | Fatores 5/3 = 10/6 e 7/6, ou 10 e 7. 7k = 350, e k = 50. A primeira recebe 500.
+:::
+
+:::cp ce
+Na divisão direta ao tempo e inversa às faltas, um servidor sem nenhuma falta tem fator igual a zero.
+= E | Errado. Não se divide por zero: o fator não existe. O enunciado sério evita o caso, por exemplo, somando 1 às faltas.
+:::

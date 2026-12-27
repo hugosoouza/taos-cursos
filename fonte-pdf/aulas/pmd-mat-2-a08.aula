@@ -138,8 +138,8 @@ e) 280.
 Se os grupos têm **tamanhos diferentes**, não há troca a descontar: 7 pessoas em um grupo de 4 e outro de 3 são C(7, 4) = **35** maneiras.
 
 :::cp ce
-Seis pessoas podem ser separadas em três duplas, sem nome nem ordem entre elas, de 15 maneiras.
-= C | Certo. São 15 × 6 × 1 = 90 com as duplas em ordem, divididas por 3! = 6.
+Seis pessoas podem ser separadas em três duplas, sem nome nem ordem entre elas, de 90 maneiras.
+= E | Errado. São 15 × 6 × 1 = 90 com as duplas em ordem. Sem ordem, divide-se por 3! = 6: são 15.
 :::
 
 # Resumo em pontos-chave

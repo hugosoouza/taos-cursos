@@ -148,12 +148,12 @@ Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais 
 
 :::cp me
 Em um batalhão com 370 policiais, o número mínimo que certamente nasceu no mesmo mês, em algum mês do ano, é
-a) 12.
-b) 13.
+a) 32.
+b) 31.
 c) 30.
-d) 31.
-e) 32.
-= D | 370 ÷ 12 = 30, com resto 10. Com no máximo 30 por mês, seriam 360. Algum mês tem pelo menos 31.
+d) 13.
+e) 12.
+= B | 370 ÷ 12 = 30, com resto 10. Com no máximo 30 por mês, seriam 360. Algum mês tem pelo menos 31.
 :::
 
 :::cp ce
@@ -170,10 +170,10 @@ De um baralho de 52 cartas, retirar 16 garante cinco do mesmo naipe.
 Uma urna tem 12 bolas vermelhas, 12 azuis e 4 brancas. O menor número de retiradas para garantir 6 da mesma cor é
 a) 6.
 b) 14.
-c) 15.
-d) 16.
-e) 18.
-= C | Pior caso: 5 vermelhas, 5 azuis e as 4 brancas, 14 bolas. A décima quinta completa seis de uma cor.
+c) 16.
+d) 18.
+e) 15.
+= E | Pior caso: 5 vermelhas, 5 azuis e as 4 brancas, 14 bolas. A décima quinta completa seis de uma cor.
 :::
 
 :::cp ce
@@ -188,12 +188,12 @@ Se 25 viaturas são distribuídas por 6 companhias, toda companhia recebe pelo m
 
 :::cp me
 Escolhem-se números diferentes entre 1 e 20. A menor quantidade que garante dois números de soma 21 é
-a) 2.
-b) 10.
-c) 11.
+a) 11.
+b) 2.
+c) 10.
 d) 12.
 e) 20.
-= C | Os pares de soma 21 são dez: {1, 20}, {2, 19}, até {10, 11}. Com onze números, um par se completa.
+= A | Os pares de soma 21 são dez: {1, 20}, {2, 19}, até {10, 11}. Com onze números, um par se completa.
 :::
 
 :::cp ce

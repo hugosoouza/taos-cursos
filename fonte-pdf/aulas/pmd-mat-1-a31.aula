@@ -178,12 +178,12 @@ e) 15.
 
 :::cp me
 Uma urna tem 5 bolas vermelhas, 6 verdes e 9 amarelas. O menor número de bolas a retirar para garantir ao menos uma de cada cor é
-a) 4.
-b) 12.
+a) 20.
+b) 16.
 c) 15.
-d) 16.
-e) 20.
-= D | O pior caso esgota as duas cores mais numerosas: 9 + 6 = 15. A décima sexta é vermelha.
+d) 12.
+e) 4.
+= B | O pior caso esgota as duas cores mais numerosas: 9 + 6 = 15. A décima sexta é vermelha.
 :::
 
 :::cp me
@@ -228,10 +228,10 @@ Se há 9 pombos em 9 casas, então cada casa tem exatamente um pombo.
 
 :::cp me
 Uma caixa tem 4 pares de sapatos de modelos diferentes, com os 8 pés soltos. O menor número de pés a retirar para garantir um par completo é
-a) 2.
-b) 4.
-c) 5.
+a) 5.
+b) 2.
+c) 4.
 d) 7.
 e) 8.
-= C | As casas são os quatro modelos. No pior caso, sai um pé de cada. O quinto completa um par.
+= A | As casas são os quatro modelos. No pior caso, sai um pé de cada. O quinto completa um par.
 :::

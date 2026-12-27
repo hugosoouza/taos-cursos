@@ -79,8 +79,8 @@ Na mesma sequência, qual é a 210ª letra? 210 ÷ 7 = 30, resto **0**. É a úl
 :::
 
 :::cp ce
-Na repetição infinita da palavra TAOS, a 50ª letra é A.
-= C | Certo. São 4 letras. 50 ÷ 4 = 12, com resto 2. A segunda letra é A.
+Na repetição infinita da palavra TAOS, a 50ª letra é O.
+= E | Errado. São 4 letras. 50 ÷ 4 = 12, com resto 2. A segunda letra é A.
 :::
 
 :::cp me
@@ -165,17 +165,17 @@ Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais 
 
 :::cp me
 Um vigilante trabalha um dia e folga dois. Se trabalhou no dia 1º, também trabalhará no dia
-a) 24.
-b) 26.
+a) 30.
+b) 28.
 c) 27.
-d) 28.
-e) 30.
-= D | O ciclo tem 3 dias, e ele trabalha quando o dia dividido por 3 tem resto 1. 28 = 9 × 3 + 1.
+d) 26.
+e) 24.
+= B | O ciclo tem 3 dias, e ele trabalha quando o dia dividido por 3 tem resto 1. 28 = 9 × 3 + 1.
 :::
 
 :::cp ce
-Se hoje é sábado, daqui a 50 dias será domingo.
-= C | Certo. 50 ÷ 7 = 7, com resto 1. Sábado mais 1 é domingo.
+Se hoje é sábado, daqui a 50 dias será sexta-feira.
+= E | Errado. 50 ÷ 7 = 7, com resto 1. Anda-se um dia para a frente: domingo.
 :::
 
 :::cp me
@@ -214,8 +214,8 @@ e) sexta-feira.
 :::
 
 :::cp ce
-Um sinal repete o ciclo de 30 segundos de verde, 5 de amarelo e 25 de vermelho, começando pelo verde. Aos 200 segundos, ele está verde.
-= C | Certo. O ciclo tem 60 segundos. 200 ÷ 60 tem resto 20, que está dentro dos primeiros 30, os do verde.
+Um sinal repete o ciclo de 30 segundos de verde, 5 de amarelo e 25 de vermelho, começando pelo verde. Aos 200 segundos, ele está vermelho.
+= E | Errado. O ciclo tem 60 segundos. 200 ÷ 60 tem resto 20, que está dentro dos primeiros 30, os do verde.
 :::
 
 :::cp me

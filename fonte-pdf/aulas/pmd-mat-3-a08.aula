@@ -1,0 +1,195 @@
+---
+id: pmd-mat-3-a08
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Proporcionalidade
+etapa: 8
+total: 14
+rotulo: Aula
+titulo: Regra de três simples: exercícios
+tempo: 60
+objetivos: Resolver problemas de consumo e estoque ; Tratar atrasos e adiantamentos ; Lidar com engrenagens e relógios ; Interpretar enunciados longos
+cobre: 2684-3:8
+---
+# Introdução
+
+Aula de mão na massa. São os tipos de problema que mais confundem na regra de três simples, com a solução passo a passo. Quase todos têm uma informação que sobra, posta ali com a inocência de quem deixa uma casca de banana no corredor.
+
+Leia a pergunta **antes** dos dados. Depois, classifique e calcule. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Já passaram alguns dias?** Trabalhe com o que **resta**.
+- ***Chegaram mais 5*** é diferente de ***agora são 5***.
+- **Relógio que atrasa:** ache o atraso por hora.
+- **Engrenagens:** mais dentes, **menos** voltas.
+:::
+
+# O que já aconteceu
+
+:::exemplo Mantimentos no meio do caminho
+**20 pessoas** têm comida para **15 dias**. Passados **5 dias**, chegam **5 pessoas**. Quanto dura o resto?
+
+Na hora em que elas chegam, a comida daria para as 20 por mais **10 dias**. Agora são **25**. 20 × 10 = 25 × x, e x = **8 dias**.
+:::
+
+:::pegadinha Usar os 15 dias
+Quem faz 20 × 15 ÷ 25 = 12 esquece que cinco dias de comida já foram **consumidos**.
+:::
+
+:::cp me
+Um acampamento com 30 soldados tem água para 12 dias. Depois de 4 dias, 10 soldados vão embora. A água restante durará mais
+a) 6 dias.
+b) 8 dias.
+c) 12 dias.
+d) 16 dias.
+e) 18 dias.
+= C | Restavam 8 dias para 30. Agora são 20: 30 × 8 = 20 × x, e x = 12.
+:::
+
+# A obra que atrasa
+
+:::exemplo Reforço no meio
+**8 operários** fariam uma obra em **12 dias**. Depois de **4 dias**, chegam **mais 8**. Em quantos dias, no total, a obra termina?
+
+Restavam **8 dias** de trabalho para 8 operários. Com 16, a metade: **4 dias**. Total: 4 + 4 = **8 dias**.
+:::
+
+:::exemplo Quantos contratar
+**10 operários** têm **20 dias** para uma obra. Após **8 dias**, percebe-se que ela tem de acabar **4 dias antes**. Restavam 12 dias; agora, 8. 10 × 12 = x × 8, e x = **15**. É preciso contratar **5**.
+:::
+
+:::cp ce
+Uma equipe de 6 pessoas faria um serviço em 10 dias. Trabalhados 5 dias, saem 3 pessoas. O serviço, ao todo, levará 20 dias.
+= E | Errado. Restavam 5 dias para 6 pessoas, que passam a 10 dias para 3. Total: 5 + 10 = 15. O valor 20 ignora os dias já trabalhados.
+:::
+
+# Relógios
+
+:::exemplo Atraso
+Um relógio **atrasa 3 minutos** a cada **24 horas**. Acertado ao meio-dia de segunda, quanto terá atrasado ao meio-dia de **sexta**? São 4 dias: **12 minutos**. Marcará **11h48**.
+:::
+
+:::cp me
+Um relógio adianta 20 segundos a cada 6 horas. Em 3 dias, terá adiantado
+a) 1 minuto.
+b) 2 minutos.
+c) 3 minutos e 20 segundos.
+d) 4 minutos.
+e) 6 minutos.
+= D | 3 dias são 72 horas, ou 12 períodos de 6 horas. 12 × 20 = 240 segundos.
+:::
+
+# Engrenagens e rodas
+
+Duas engrenagens encaixadas passam o **mesmo número de dentes**. Dentes × voltas é constante.
+
+:::exemplo Encaixadas
+Uma tem **60 dentes**, e a outra, **24**. Quando a maior dá **10 voltas**, a menor dá 60 × 10 ÷ 24 = **25 voltas**.
+:::
+
+:::exemplo Rodas do mesmo carro
+Uma roda de 2 m de volta e outra de 3 m percorrem o mesmo caminho. Enquanto a maior dá 200 voltas, a menor dá **300**.
+:::
+
+:::cp ce
+Em um par de engrenagens encaixadas, a que tem menos dentes dá menos voltas.
+= E | Errado. O número de dentes que passam é o mesmo nas duas. Menos dentes por volta exigem mais voltas.
+:::
+
+# Compras e rendimento
+
+:::exemplo A tinta que rende
+Uma lata cobre **40 m²** com **duas demãos**. Com **uma**, cobre **80**. Para pintar 200 m² com duas demãos: 200 ÷ 40 = **5 latas**.
+:::
+
+:::exemplo O arredondamento
+Um ônibus leva **42** pessoas. Para **300**: 300 ÷ 42 = 7,14. São **8** ônibus. Sete deixariam seis pessoas na calçada.
+:::
+
+:::cp me
+Para transportar 530 pessoas em vans de 15 lugares, em uma só viagem, são necessárias, no mínimo,
+a) 38 vans.
+b) 36 vans.
+c) 35 vans.
+d) 33 vans.
+e) 30 vans.
+= B | 530 ÷ 15 = 35,33. Com 35 vans vão 525 pessoas, e sobram 5.
+:::
+
+:::cp ce
+Se 2 pintores pintam 60 m² de muro em um dia, 5 pintores, no mesmo ritmo, pintam 150 m² em um dia.
+= C | Certo. Cada um pinta 30 m² por dia, e 5 × 30 = 150.
+:::
+
+# Resumo em pontos-chave
+
+- Leia a pergunta primeiro.
+- Se o tempo já passou, use só o que resta.
+- Chegaram mais: some ao que havia.
+- Tempo total: o que passou mais o que falta.
+- Engrenagens: dentes vezes voltas é constante.
+- Pessoas e veículos: arredonde para cima.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um quartel tem ração para alimentar 48 cavalos por 35 dias. Se forem comprados mais 12 cavalos, a ração durará
+a) 23 dias.
+b) 25 dias.
+c) 28 dias.
+d) 30 dias.
+e) 44 dias.
+= C | Serão 60 cavalos: 48 × 35 ÷ 60 = 28.
+:::
+
+:::cp ce
+Uma equipe de 12 agentes cumpriria uma tarefa em 15 dias. Se 3 forem retirados antes do início, a tarefa levará 20 dias.
+= C | Certo. 12 × 15 = 180, e 180 ÷ 9 = 20.
+:::
+
+:::cp me
+Uma obra seria feita por 20 operários em 30 dias. Após 10 dias, 5 operários são dispensados. O tempo total da obra será de
+a) 26 dias e 16 horas, contado o dia de 24 horas.
+b) 30 dias.
+c) 35 dias.
+d) 36 dias e 16 horas, contado o dia de 24 horas.
+e) 40 dias.
+= D | Restavam 20 dias para 20. Com 15, 400 ÷ 15 = 26 dias e 2/3. Somados aos 10 iniciais, 36 dias e 2/3. Dois terços de 24 horas são 16 horas. A esquece os dez dias já trabalhados.
+:::
+
+:::cp me
+Uma engrenagem de 36 dentes está encaixada em outra de 48. Quando a primeira dá 32 voltas, a segunda dá
+a) 16 voltas.
+b) 20 voltas.
+c) 28 voltas.
+d) 43 voltas.
+e) 24 voltas.
+= E | 36 × 32 = 1.152, e 1.152 ÷ 48 = 24.
+:::
+
+:::cp ce
+Se um relógio atrasa 2 minutos por dia, depois de 30 dias estará atrasado 30 minutos.
+= E | Errado. São 2 minutos em cada dia: 30 × 2 = 60 minutos, uma hora inteira.
+:::
+
+:::cp ce
+Um folheto com 12 mil exemplares foi impresso em 5 horas. No mesmo ritmo, 30 mil exemplares levariam 12 horas e 30 minutos.
+= C | Certo. São 2,4 mil por hora, e 30 ÷ 2,4 = 12,5.
+:::
+
+:::cp me
+Um carro anda 14 km com um litro de gasolina ou 9,8 km com um litro de etanol. Com a gasolina a R$ 6,00, o etanol compensa, pelo custo por quilômetro, se custar menos que
+a) R$ 4,20.
+b) R$ 3,80.
+c) R$ 4,00.
+d) R$ 4,50.
+e) R$ 5,00.
+= A | O etanol rende 9,8 ÷ 14 = 0,7 do que rende a gasolina. 0,7 × 6 = 4,20.
+:::

@@ -85,8 +85,8 @@ e) 90.
 No mata-mata, cada jogo **elimina um**. Para sobrar o campeão entre 16, são **15** jogos. Não é preciso desenhar a chave.
 
 :::cp ce
-Um torneio de mata-mata com 32 participantes, em jogos únicos e sem disputa de terceiro lugar, tem 31 jogos.
-= C | Certo. Cada jogo elimina um participante, e 31 têm de sair.
+Um torneio de mata-mata com 32 participantes, em jogos únicos e sem disputa de terceiro lugar, tem 32 jogos.
+= E | Errado. Cada jogo elimina um participante, e 31 têm de sair: são 31 jogos.
 :::
 
 # Combinação com repetição
@@ -117,8 +117,8 @@ e) 243.
 :::
 
 :::cp ce
-A equação x + y = 7 tem 8 soluções em números inteiros não negativos.
-= C | Certo. O x vai de 0 a 7, e o y fica determinado. Pela fórmula, C(8, 7) = 8.
+A equação x + y = 7 tem 7 soluções em números inteiros não negativos.
+= E | Errado. O x vai de 0 a 7, e são oito valores. O y fica determinado. Contar 7 esquece o zero.
 :::
 
 # Um mesmo grupo, cinco perguntas

@@ -99,8 +99,8 @@ e) 80%.
 :::
 
 :::cp ce
-No mesmo caso, a probabilidade de o funcionário usar exatamente um dos dois transportes é de 70%.
-= C | Certo. Só ônibus, 50%. Só metrô, 20%. A soma é 70%.
+No mesmo caso, a probabilidade de o funcionário usar exatamente um dos dois transportes é de 80%.
+= E | Errado. Só ônibus, 50%. Só metrô, 20%. A soma é 70%.
 :::
 
 # Achar a interseção
@@ -149,8 +149,8 @@ e) 20%.
 :::
 
 :::cp ce
-Ao lançar um dado, a probabilidade de sair número par ou maior que 3 é de 2/3.
-= C | Certo. Servem 2, 4, 5 e 6: quatro em seis. O 4 e o 6 atendem às duas condições e contam uma vez.
+Ao lançar um dado, a probabilidade de sair número par ou maior que 3 é de 1.
+= E | Errado. Somar 3/6 com 3/6 conta em dobro o 4 e o 6. Servem 2, 4, 5 e 6: quatro em seis, ou 2/3.
 :::
 
 :::cp me

@@ -153,8 +153,8 @@ e) 1/3.
 :::
 
 :::cp ce
-Se três componentes independentes funcionam com probabilidade de 0,9 cada, a de os três funcionarem é de 0,729.
-= C | Certo. O produto das três chances é 0,9 × 0,9 × 0,9 = 0,729.
+Se três componentes independentes funcionam com probabilidade de 0,9 cada, a de os três funcionarem é de 0,9.
+= E | Errado. Multiplicam-se as três chances: 0,9 × 0,9 × 0,9 = 0,729. O conjunto é menos confiável que cada peça.
 :::
 
 :::cp me

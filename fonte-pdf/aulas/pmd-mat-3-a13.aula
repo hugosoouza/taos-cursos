@@ -1,0 +1,209 @@
+---
+id: pmd-mat-3-a13
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Proporcionalidade
+etapa: 13
+total: 14
+rotulo: Aula
+titulo: Porcentagem: aumentos, descontos e variações
+tempo: 60
+objetivos: Usar o fator de aumento e de desconto ; Compor variações sucessivas ; Recuperar o valor original ; Diferenciar por cento de ponto percentual
+cobre: 2684-3:13
+---
+# Introdução
+
+A loja aumenta o preço em 20% na quinta e, na sexta, dá 20% de desconto. O cartaz diz *"imperdível"*. O preço final é **4% menor** que o de quarta, e não igual. Desta vez, a loja errou contra ela mesma. Costuma ser o contrário.
+
+O segredo é trocar a porcentagem por um **fator** e **multiplicar**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Aumento de **i%:** fator **1 + i**. Desconto: **1 − i**.
+- Mudanças **seguidas:** **multiplique** os fatores. **Nunca** some as taxas.
+- **Valor antigo:** **divida** pelo fator.
+- **Variação:** (final − inicial) ÷ **inicial**.
+:::
+
+# O fator
+
+| Situação | Fator |
+|---|---|
+| aumento de 15% | **1,15** |
+| aumento de 5% | **1,05** |
+| aumento de 100% | **2** |
+| aumento de 200% | **3** |
+| desconto de 15% | **0,85** |
+| desconto de 3% | **0,97** |
+| desconto de 100% | **0** |
+
+:::exemplo Direto ao resultado
+Salário de **R$ 4.000** com reajuste de **8%**: 4.000 × 1,08 = **R$ 4.320**. Colete de **R$ 850** com **12%** de desconto: 850 × 0,88 = **R$ 748**.
+:::
+
+
+:::pegadinha Triplicar não é aumentar 300%
+Triplicar é multiplicar por 3: aumento de **200%**. Quem aumenta 300% fica com **quatro** vezes o valor.
+:::
+
+:::cp ce
+Um valor que dobrou teve aumento de 200%.
+= E | Errado. Dobrar é aumentar 100%: o fator é 2, e 2 − 1 = 1.
+:::
+
+# Mudanças sucessivas
+
+:::exemplo Dois aumentos
+**10%** e depois **10%**: 1,10 × 1,10 = 1,21. Aumento de **21%**, e não de 20%. O segundo incide sobre um valor já maior.
+:::
+
+:::exemplo Sobe e desce
+**+20%** e depois **−20%**: 1,20 × 0,80 = 0,96. Queda de **4%**.
+:::
+
+:::macete Sobe e desce a mesma taxa
+O resultado é sempre **queda**, de **i²**: com 10%, cai 1%. Com 20%, 4%. Com 30%, **9%**. A ordem não importa.
+:::
+
+:::cp me
+Dois descontos sucessivos de 10% e 20% equivalem a um único desconto de
+a) 15%.
+b) 25%.
+c) 28%.
+d) 30%.
+e) 32%.
+= C | 0,9 × 0,8 = 0,72, e 1 − 0,72 = 0,28.
+:::
+
+:::cp ce
+Um produto que sobe 25% e depois cai 20% volta ao preço inicial.
+= C | Certo. 1,25 × 0,80 = 1. As taxas são diferentes porque as bases são diferentes.
+:::
+
+# O valor original
+
+:::exemplo Desconto desfeito
+Com **20%** de desconto, um rádio saiu por **R$ 640**. Preço antigo: 640 ÷ 0,80 = **R$ 800**.
+
+Somar 20% de 640 dá R$ 768, **errado**: os 20% eram do preço antigo, e não do novo.
+:::
+
+:::cp me
+Um servidor recebeu reajuste de 8% e passou a ganhar R$ 5.400. O salário anterior era de
+a) R$ 4.800.
+b) R$ 4.968.
+c) R$ 5.000.
+d) R$ 5.100.
+e) R$ 5.832.
+= C | 5.400 ÷ 1,08 = 5.000. Tirar 8% de 5.400 dá 4.968, resultado errado.
+:::
+
+# Calcular a variação
+
+:::exemplo Ocorrências
+De **50** para **65**: (65 − 50) ÷ 50 = 0,30: aumento de **30%**. De **65** para **50**: 15 ÷ 65 = 0,2307...: queda de cerca de **23,1%**.
+:::
+
+A diferença é a mesma, 15. A **base** é que muda: divide-se pelo valor **inicial**.
+
+:::cp ce
+Se o número de acidentes caiu de 80 para 60, a redução foi de 25%.
+= C | Certo. 20 ÷ 80 = 0,25. Dividir por 60 daria 33,3%, com a base errada.
+:::
+
+# Por cento e ponto percentual
+
+:::atencao Não são a mesma coisa
+Um índice que passa de **10%** para **12%** subiu **2 pontos percentuais**. Em relação ao que era, subiu 2 ÷ 10 = **20%**. A notícia escolhe o que assusta mais.
+:::
+
+:::cp ce
+Se a taxa de aprovação passou de 40% para 50%, houve aumento de 10 pontos percentuais, o que representa um aumento de 25% na taxa.
+= C | Certo. A diferença é de 10 pontos, e 10 ÷ 40 = 0,25.
+:::
+
+# Lucro e prejuízo
+
+**Lucro = venda − custo.** A taxa depende da **base**: sobre o **custo** ou sobre a **venda**. Leia qual o enunciado pede.
+
+:::exemplo Duas taxas, um lucro
+Custo **R$ 80**, venda **R$ 100**. Lucro: R$ 20. Sobre o custo: **25%**. Sobre a venda: **20%**.
+:::
+
+:::cp ce
+Um produto comprado por R$ 50 e vendido por R$ 60 deu lucro de cerca de 16,7% sobre o custo.
+= E | Errado. O lucro é 10, e 10 ÷ 50 = 0,2: são 20% sobre o custo. Os 16,7% são sobre a venda.
+:::
+
+# Resumo em pontos-chave
+
+- Aumento: 1 mais a taxa. Desconto: 1 menos a taxa.
+- Sucessivos: multiplique os fatores.
+- Mesma taxa para cima e para baixo: queda.
+- Valor original: divida pelo fator.
+- Variação: diferença sobre o valor inicial.
+- Ponto percentual é diferença entre taxas.
+- Lucro: veja se a base é o custo ou a venda.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um produto teve aumento de 30% e depois desconto de 30%. Em relação ao preço inicial, o preço final é
+a) 3% menor.
+b) 6% menor.
+c) 9% maior.
+d) 9% menor.
+e) igual.
+= D | 1,3 × 0,7 = 0,91. Resta 91% do preço inicial.
+:::
+
+:::cp ce
+Três aumentos sucessivos de 10% equivalem a um aumento de 33,1%.
+= C | Certo. 1,1 × 1,1 × 1,1 = 1,331, um aumento de 33,1%.
+:::
+
+:::cp me
+Um valor de R$ 250 passou a R$ 310. O aumento percentual foi de
+a) 19,4%.
+b) 20%.
+c) 60%.
+d) 80,6%.
+e) 24%.
+= E | 60 ÷ 250 = 0,24. Dividir por 310 daria 19,4%, com a base errada.
+:::
+
+:::cp ce
+Se um preço aumentou 60% e se quer voltar ao valor inicial, o desconto deve ser de 37,5%.
+= C | Certo. 1 ÷ 1,6 = 0,625, e 1 − 0,625 = 0,375.
+:::
+
+:::cp me
+Uma mercadoria, depois de um aumento de 10% e de outro de 20%, passou a custar R$ 1.584. O preço inicial era de
+a) R$ 1.200.
+b) R$ 1.100.
+c) R$ 1.108,80.
+d) R$ 1.218,46.
+e) R$ 1.320.
+= A | 1,1 × 1,2 = 1,32, e 1.584 ÷ 1,32 = 1.200.
+:::
+
+:::cp ce
+Uma inflação que passa de 4% para 6% ao ano aumenta 2%.
+= E | Errado. Aumenta 2 pontos percentuais. Em relação aos 4%, o aumento é de 50%.
+:::
+
+:::cp me
+Um lojista quer dar 20% de desconto sobre o preço de etiqueta e ainda lucrar 40% sobre o custo de R$ 80. O preço de etiqueta deve ser de
+a) R$ 150,00.
+b) R$ 140,00.
+c) R$ 134,40.
+d) R$ 128,00.
+e) R$ 112,00.
+= B | A venda efetiva é 80 × 1,4 = 112. A etiqueta é 112 ÷ 0,8 = 140.
+:::

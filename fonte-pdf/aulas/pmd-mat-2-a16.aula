@@ -52,8 +52,8 @@ e) 1/4.
 :::
 
 :::cp ce
-Lançado um dado, e sabendo-se que saiu número maior que 2, a probabilidade de ter saído número par é de 1/2.
-= C | Certo. Restam 3, 4, 5 e 6. Desses quatro, são pares o 4 e o 6.
+Lançado um dado, e sabendo-se que saiu número maior que 2, a probabilidade de ter saído número par é de 1/3.
+= E | Errado. Restam 3, 4, 5 e 6. Desses quatro, são pares o 4 e o 6: 2/4 = 1/2. O valor 1/3 divide por todas as seis faces.
 :::
 
 # Tabelas
@@ -167,8 +167,8 @@ e) 1/18.
 :::
 
 :::cp ce
-Um casal tem dois filhos, com chances iguais de menino e de menina. Sabendo-se que ao menos um é menino, a probabilidade de os dois serem meninos é de 1/3.
-= C | Certo. Dos quatro casos, sai o de duas meninas. Restam três, e em um os dois são meninos.
+Um casal tem dois filhos, com chances iguais de menino e de menina. Sabendo-se que ao menos um é menino, a probabilidade de os dois serem meninos é de 1/2.
+= E | Errado. Dos quatro casos, sai o de duas meninas. Restam três, e em um os dois são meninos: 1/3.
 :::
 
 :::cp me

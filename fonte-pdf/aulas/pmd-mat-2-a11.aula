@@ -163,8 +163,8 @@ e) 1/18.
 :::
 
 :::cp ce
-Ao lançar dois dados, a probabilidade de os números serem diferentes é de 5/6.
-= C | Certo. São 6 pares iguais em 36. Os outros 30 têm números diferentes: 30/36.
+Ao lançar dois dados, a probabilidade de os números serem diferentes é de 1/6.
+= E | Errado. São 6 pares iguais em 36, chance de 1/6. Os outros 30 têm números diferentes: 5/6.
 :::
 
 :::cp me
@@ -188,8 +188,8 @@ e) 1/1000.
 :::
 
 :::cp ce
-A probabilidade de sair um ás na retirada de uma carta de um baralho de 52 é de 1/13.
-= C | Certo. São quatro ases em 52 cartas: 4/52 = 1/13.
+A probabilidade de sair um ás na retirada de uma carta de um baralho de 52 é de 1/52.
+= E | Errado. São quatro ases em 52 cartas: 4/52 = 1/13. A chance de 1/52 é a de uma carta determinada.
 :::
 
 :::cp me

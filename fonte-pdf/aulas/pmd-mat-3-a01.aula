@@ -1,0 +1,216 @@
+---
+id: pmd-mat-3-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Proporcionalidade
+etapa: 1
+total: 14
+rotulo: Aula
+titulo: Razão e proporção: conceito e razões especiais
+tempo: 60
+objetivos: Montar a razão na ordem certa ; Simplificar razões ; Calcular escala, velocidade e densidade ; Passar da razão às quantidades
+cobre: 2684-3:1
+---
+# Introdução
+
+A receita pede **3 xícaras de farinha para 2 de açúcar**. Quem quer o bolo maior dobra tudo: 6 para 4. Quem inverte a ordem da frase faz um doce que ninguém come duas vezes. **Razão** é isto: uma comparação por divisão, em que a **ordem** conta.
+
+É a base de tudo o que vem nesta unidade: proporção, divisão de valores, regra de três e porcentagem. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- *"Razão entre A e B"* é **A ÷ B**. Quem vem primeiro fica **em cima**.
+- Use a constante **k**: razão 2 para 7 vira **2k e 7k**.
+- **Escala 1:n:** a medida real é *n* vezes a do desenho.
+- **1 km = 100.000 cm.** Corte cinco zeros.
+:::
+
+# O que é razão
+
+:::doc Definição
+A razão entre *a* e *b*, com *b* diferente de zero, é o quociente **a ÷ b**. O *a* é o **antecedente**, e o *b*, o **consequente**.
+:::
+
+:::exemplo Dez mulheres e quinze homens
+- **Entre mulheres e homens:** 10/15 = **2/3**.
+- **Entre homens e mulheres:** 15/10 = **3/2**.
+- **Entre mulheres e o total:** 10/25 = **2/5**.
+:::
+
+Escreve-se *2/3*, *2:3* ou *2 para 3*. Quer dizer: a **cada 2** mulheres, há **3** homens.
+
+:::pegadinha Parte com parte, parte com todo
+2 para 3 **entre os grupos** não é o mesmo que 2/3 **do total**. Com razão de 2 para 3 entre mulheres e homens, as mulheres são **2/5** do grupo.
+:::
+
+:::cp ce
+Se a razão entre soldados novos e antigos é de 1 para 4, os novos são 25% da tropa.
+= E | Errado. São 1 em cada 5 pessoas: 20%. O valor 25% compara novos com antigos, e não com o total.
+:::
+
+As grandezas têm de estar na **mesma unidade**. A razão entre 40 minutos e 2 horas é 40/120 = **1/3**, e não 40/2.
+
+:::cp me
+A razão entre 50 centímetros e 2 metros é
+a) 1/4.
+b) 2/5.
+c) 1/2.
+d) 4/1.
+e) 25/1.
+= A | 2 metros são 200 centímetros: 50/200 = 1/4.
+:::
+
+# Da razão às quantidades: a constante k
+
+A razão simplificada esconde os números verdadeiros. Quem os devolve é o **k**.
+
+:::exemplo Mulheres no batalhão
+A razão entre mulheres e homens é de **2 para 7**. São **270** policiais. Mulheres: 2k. Homens: 7k. Então 9k = 270, e k = 30. São **60** mulheres e **210** homens.
+:::
+
+Funciona com a **diferença**: se os homens são 150 **a mais**, 7k − 2k = 150, e k = 30 outra vez.
+
+:::cp me
+A idade de um pai está para a do filho como 7 para 2. Se a diferença é de 30 anos, o pai tem
+a) 35 anos.
+b) 40 anos.
+c) 42 anos.
+d) 45 anos.
+e) 49 anos.
+= C | 7k − 2k = 30, e k = 6. O pai tem 7 × 6 = 42, e o filho, 12.
+:::
+
+# Escala
+
+:::doc Escala
+**Escala = medida no desenho ÷ medida real**, na mesma unidade.
+:::
+
+Em **1:50.000**, cada 1 cm do mapa vale 50.000 cm, ou 500 m, no terreno.
+
+:::exemplo Do mapa para o terreno
+Dois postos estão a **6 cm** em um mapa de escala 1:50.000. Distância real: 6 × 50.000 = 300.000 cm = **3 km**.
+:::
+
+:::exemplo Do terreno para o mapa
+Uma avenida de **18 km**, em escala 1:200.000. 18 km = 1.800.000 cm. No mapa: 1.800.000 ÷ 200.000 = **9 cm**.
+:::
+
+:::macete Escala maior, número menor
+1:1.000 é escala **maior** que 1:50.000, porque 1/1.000 é maior que 1/50.000. A maior mostra **mais detalhes** de uma área pequena.
+:::
+
+:::cp ce
+Em um mapa de escala 1:25.000, uma rua de 1 km aparece com 4 cm.
+= C | Certo. 1 km = 100.000 cm, e 100.000 ÷ 25.000 = 4.
+:::
+
+:::cp me
+Em uma planta, uma sala de 6 metros de comprimento foi desenhada com 12 centímetros. A escala da planta é
+a) 1:2.
+b) 1:50.
+c) 1:5.
+d) 1:20.
+e) 1:500.
+= B | 6 m = 600 cm. 12/600 = 1/50.
+:::
+
+# Outras razões com nome
+
+| Razão | Conta | Unidade |
+|---|---|---|
+| **velocidade média** | distância ÷ tempo | km/h |
+| **densidade demográfica** | habitantes ÷ área | hab./km² |
+| **consumo médio** | distância ÷ litros | km/L |
+| **densidade de um corpo** | massa ÷ volume | g/cm³ |
+
+:::exemplo Ronda
+Uma viatura percorre **150 km** em **2 h 30 min**. 2 h 30 min = 2,5 h. Velocidade média: 150 ÷ 2,5 = **60 km/h**.
+:::
+
+:::atencao Minuto não é centésimo
+2 h 30 min **não** é 2,30 h. Trinta minutos são meia hora: **2,5 h**. E 2 h 15 min são **2,25 h**.
+:::
+
+:::cp ce
+Um município com 45.000 habitantes e 150 km² tem densidade demográfica de 300 habitantes por quilômetro quadrado.
+= C | Certo. 45.000 ÷ 150 = 300 habitantes para cada quilômetro quadrado.
+:::
+
+# Resumo em pontos-chave
+
+- Razão entre a e b: a dividido por b, nessa ordem.
+- Parte sobre parte é diferente de parte sobre todo.
+- Iguale as unidades antes de dividir.
+- Use k para achar as quantidades.
+- Escala 1:n: multiplique para achar o real; divida para achar o desenho.
+- 1 km tem 100.000 cm.
+- Velocidade média: distância total sobre tempo total.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A razão entre aprovados e inscritos em um concurso foi de 3 para 50. Se foram aprovados 420 candidatos, o número de inscritos foi
+a) 2.520.
+b) 6.580.
+c) 7.000.
+d) 7.420.
+e) 21.000.
+= C | 3k = 420, e k = 140. Os inscritos são 50 × 140 = 7.000.
+:::
+
+:::cp ce
+Se a razão entre homens e mulheres de uma equipe é de 5/3, então as mulheres são 3/8 da equipe.
+= C | Certo. São 5k homens e 3k mulheres, em um total de 8k.
+:::
+
+:::cp me
+Uma viatura percorre 240 km com 20 litros de combustível. Mantido o consumo, com 35 litros ela percorre
+a) 360 km.
+b) 400 km.
+c) 440 km.
+d) 480 km.
+e) 420 km.
+= E | São 240 ÷ 20 = 12 km por litro. 12 × 35 = 420.
+:::
+
+:::cp ce
+Quem percorre 90 km em 1 h 15 min tem velocidade média de 72 km/h.
+= C | Certo. 1 h 15 min = 1,25 h, e 90 ÷ 1,25 = 72.
+:::
+
+:::cp me
+Um mapa tem escala 1:500.000. Duas cidades distantes 40 km aparecem separadas por
+a) 0,8 cm.
+b) 2 cm.
+c) 12,5 cm.
+d) 8 cm.
+e) 20 cm.
+= D | 40 km = 4.000.000 cm. Dividido por 500.000, resulta 8.
+:::
+
+:::cp ce
+A escala 1:10.000 é menor que a escala 1:100.000.
+= E | Errado. 1/10.000 é maior que 1/100.000. A escala 1:10.000 mostra mais detalhes.
+:::
+
+:::cp me
+Em uma mistura, a razão entre água e produto é de 5 para 1. Em 18 litros da mistura, a quantidade de produto é de
+a) 1 litro.
+b) 3 litros.
+c) 3,6 litros.
+d) 5 litros.
+e) 15 litros.
+= B | 5k + k = 18, e k = 3. O valor 3,6 toma o produto como 1/5 do total, quando ele é 1/6.
+:::
+
+:::cp ce
+Em uma ida a 60 km/h e volta a 40 km/h, pelo mesmo caminho, a velocidade média do percurso todo é de 50 km/h.
+= E | Errado. Com 120 km de ida e 120 de volta, são 2 + 3 = 5 horas para 240 km: 48 km/h. O trecho lento dura mais e pesa mais.
+:::

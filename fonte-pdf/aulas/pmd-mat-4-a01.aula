@@ -1,0 +1,204 @@
+---
+id: pmd-mat-4-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Sistema de medidas
+etapa: 1
+total: 3
+rotulo: Aula
+titulo: Comprimento e área
+tempo: 60
+objetivos: Converter unidades de comprimento ; Converter unidades de área ; Usar hectare e medidas de terreno ; Resolver problemas de piso e cerca
+cobre: 2684-4:1
+---
+# Introdução
+
+Em 1999, uma sonda enviada a Marte se perdeu porque uma equipe trabalhava em unidades métricas e a outra, em unidades inglesas. Custou mais de cem milhões de dólares. Na prova, o mesmo erro custa um ponto, o que dói quase igual.
+
+**Medir** é comparar com uma **unidade**. Nesta aula, o **metro** e o **metro quadrado**, as conversões e os problemas de piso, cerca e terreno. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Comprimento:** cada degrau vale **10**.
+- **Área:** cada degrau vale **100**, porque são duas dimensões.
+- **1 m² = 10.000 cm²**, e não 100.
+- **1 hectare = 10.000 m²**, um quadrado de 100 m de lado.
+:::
+
+# A escada do comprimento
+
+| km | hm | dam | **m** | dm | cm | mm |
+|---|---|---|---|---|---|---|
+| 1.000 m | 100 m | 10 m | **1 m** | 0,1 m | 0,01 m | 0,001 m |
+
+**Para a direita**, unidade menor, o número **aumenta**: multiplique por 10 a cada degrau. **Para a esquerda**, divida.
+
+:::exemplo Andar na escada
+- **3,2 km em metros:** 3 degraus à direita: 3,2 × 1.000 = **3.200 m**.
+- **450 cm em metros:** 2 degraus à esquerda: 450 ÷ 100 = **4,5 m**.
+- **0,07 m em milímetros:** 3 degraus à direita: **70 mm**.
+:::
+
+Os prefixos ajudam: **quilo** é mil, **hecto** é cem, **deca** é dez, **deci** é um décimo, **centi**, um centésimo, e **mili**, um milésimo.
+
+:::cp ce
+Uma corda de 2,35 m tem 235 mm.
+= E | Errado. São 3 degraus até o milímetro: 2.350 mm. Em centímetros é que são 235.
+:::
+
+:::cp me
+Um percurso de 7,4 km foi dividido em trechos iguais de 200 m. O número de trechos é
+a) 3,7.
+b) 27.
+c) 35.
+d) 37.
+e) 370.
+= D | Na mesma unidade, 7.400 ÷ 200 = 37.
+:::
+
+# A escada da área
+
+Um metro quadrado é um quadrado de 1 m de lado, isto é, de **100 cm por 100 cm**: **10.000 cm²**.
+
+| km² | hm² | dam² | **m²** | dm² | cm² | mm² |
+|---|---|---|---|---|---|---|
+| 1.000.000 | 10.000 | 100 | **1** | 0,01 | 0,0001 | 0,000001 |
+
+:::exemplo Conversões
+- **3,5 m² em cm²:** 2 degraus: 3,5 × 10.000 = **35.000 cm²**.
+- **0,08 km² em m²:** 3 degraus: 0,08 × 1.000.000 = **80.000 m²**.
+- **600 cm² em m²:** 600 ÷ 10.000 = **0,06 m²**.
+:::
+
+:::pegadinha O quadrado que passa despercebido
+1 m = 100 cm, mas **1 m² não é 100 cm²**. Cem centímetros quadrados são um quadrado de 10 cm de lado, menor que uma folha de caderno.
+:::
+
+:::cp me
+Uma área de 2,4 m² equivale a
+a) 240.000 cm².
+b) 24.000 cm².
+c) 2.400 cm².
+d) 240 cm².
+e) 24 cm².
+= B | Cada metro quadrado tem 10.000 cm²: 2,4 × 10.000 = 24.000.
+:::
+
+# Terrenos
+
+| Medida | Equivale a |
+|---|---|
+| **1 hectare (ha)** | 10.000 m² = 1 hm² |
+| **1 km²** | 100 ha |
+| **1 are (a)** | 100 m² |
+
+O **alqueire** muda conforme a região. Se cair, o enunciado tem de dar o valor.
+
+:::cp ce
+Um terreno retangular de 400 m por 250 m tem 10 hectares.
+= C | Certo. 400 × 250 = 100.000 m², e cada hectare tem 10.000.
+:::
+
+:::cp me
+Uma reserva de 6,3 km² corresponde a
+a) 6,3 hectares.
+b) 63 hectares.
+c) 630 hectares.
+d) 6.300 hectares.
+e) 63.000 hectares.
+= C | Cada quilômetro quadrado tem 100 hectares.
+:::
+
+# Piso e cerca
+
+:::exemplo Quantas placas
+Sala de **6 m por 4 m**, com placas quadradas de **50 cm**. Área: 24 m². Cada placa: 0,5 × 0,5 = 0,25 m². 24 ÷ 0,25 = **96 placas**.
+
+Pela fila: cabem 12 no comprimento e 8 na largura: 12 × 8 = **96**.
+:::
+
+:::exemplo Arame
+Cerca de **4 fios** em volta de um terreno de **80 m por 50 m**. Perímetro: 2 × (80 + 50) = 260 m. Arame: 4 × 260 = **1.040 m**.
+:::
+
+:::atencao Perda e quebra
+*"Considere 10% de perda"* pede multiplicar a quantidade por **1,10**. Com 96 placas: 105,6, ou seja, **106**.
+:::
+
+:::cp ce
+Para cercar um terreno quadrado de 1 hectare com uma volta de arame são necessários 1.000 m.
+= E | Errado. O lado é de 100 m, e o perímetro, 4 × 100 = 400 m.
+:::
+
+# Resumo em pontos-chave
+
+- Comprimento: 10 por degrau. Área: 100 por degrau.
+- Unidade menor, número maior.
+- 1 m² = 10.000 cm².
+- 1 km² = 1.000.000 m² = 100 ha.
+- 1 ha = 10.000 m².
+- Iguale as unidades antes de dividir.
+- Piso usa área; cerca usa perímetro.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um terreno de 2,8 hectares tem
+a) 280 m².
+b) 2.800 m².
+c) 28.000 m².
+d) 280.000 m².
+e) 2.800.000 m².
+= C | 2,8 × 10.000 = 28.000 metros quadrados.
+:::
+
+:::cp ce
+A soma de 1,2 km com 350 m e 8.000 cm é igual a 1.630 m.
+= C | Certo. São 1.200 + 350 + 80 = 1.630 metros.
+:::
+
+:::cp me
+Um pátio de 12 m por 9 m será coberto com placas de 60 cm por 60 cm. O número de placas é
+a) 30.
+b) 108.
+c) 180.
+d) 300.
+e) 3.000.
+= D | Cabem 20 em um lado e 15 no outro: 20 × 15 = 300.
+:::
+
+:::cp ce
+5.000 cm² é o mesmo que 50 m².
+= E | Errado. Cada metro quadrado tem 10.000 cm²: 5.000 ÷ 10.000 = 0,5. Dividir por 100 é conversão de comprimento.
+:::
+
+:::cp me
+Um corredor deu 15 voltas em uma pista de 400 m. Percorreu
+a) 0,6 km.
+b) 5,5 km.
+c) 60 km.
+d) 600 km.
+e) 6 km.
+= E | 15 × 400 = 6.000 m, que são 6 km.
+:::
+
+:::cp ce
+Uma fita de 3 m pode ser cortada em 12 pedaços de 25 cm, sem sobra.
+= C | Certo. 300 cm divididos por 25 cm resultam em 12.
+:::
+
+:::cp me
+Um loteamento de 5 hectares terá 20% da área destinada a ruas, e o restante dividido em lotes de 200 m². O número de lotes é
+a) 200.
+b) 50.
+c) 160.
+d) 250.
+e) 2.000.
+= A | 80% de 50.000 = 40.000 m², e 40.000 ÷ 200 = 200.
+:::

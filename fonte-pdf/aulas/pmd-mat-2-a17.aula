@@ -58,8 +58,8 @@ e) 66,7%.
 :::
 
 :::cp ce
-Em 5 lançamentos de uma moeda honesta, a probabilidade de sair exatamente uma cara é de 5/32.
-= C | Certo. São cinco ordens, cada uma com chance (1/2)⁵ = 1/32.
+Em 5 lançamentos de uma moeda honesta, a probabilidade de sair exatamente uma cara é de 1/32.
+= E | Errado. Cada ordem tem chance de 1/32, mas a cara pode sair em qualquer dos cinco lançamentos: 5/32.
 :::
 
 ## Ao menos k
@@ -122,8 +122,8 @@ Paga-se R$ 5 para lançar um dado. Quem tira 6 ganha R$ 18. Valor esperado do pr
 :::
 
 :::cp ce
-Em 600 lançamentos de um dado comum, espera-se que o 4 apareça cerca de 100 vezes.
-= C | Certo. 600 × 1/6 = 100. É uma média, e não uma garantia.
+Em 600 lançamentos de um dado comum, é certo que o 4 aparece exatamente 100 vezes.
+= E | Errado. O valor 600 × 1/6 = 100 é uma média esperada. O número real varia em torno dele.
 :::
 
 # Resumo em pontos-chave
@@ -165,8 +165,8 @@ e) 27/64.
 :::
 
 :::cp ce
-Se 10% das peças têm defeito, a probabilidade de não haver nenhuma defeituosa em 2 peças sorteadas de um lote muito grande é de 81%.
-= C | Certo. Em lote muito grande, trata-se como independente: 0,9 × 0,9 = 0,81.
+Se 10% das peças têm defeito, a probabilidade de não haver nenhuma defeituosa em 2 peças sorteadas de um lote muito grande é de 90%.
+= E | Errado. Em lote muito grande, trata-se como independente: 0,9 × 0,9 = 0,81. O valor 90% é o de uma peça só.
 :::
 
 :::cp me

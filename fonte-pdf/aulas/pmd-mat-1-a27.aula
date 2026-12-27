@@ -112,8 +112,8 @@ As falas são **incompatíveis**: não há como distribuir verdades e mentiras e
 :::
 
 :::cp ce
-Se Rui diz "Lia mente" e Lia diz "Rui mente", exatamente um dos dois diz a verdade.
-= C | Certo. Os valores são opostos. Rui V obriga Lia F, e Rui F obriga Lia V. Os dois casos são possíveis, mas sempre com uma só verdade.
+Se Rui diz "Lia mente" e Lia diz "Rui mente", os dois podem estar mentindo.
+= E | Errado. Se Rui mente, é falso que Lia mente, e ela diz a verdade. Sempre há exatamente uma fala verdadeira.
 :::
 
 # Resumo em pontos-chave
@@ -140,8 +140,8 @@ e) Eva ou Gil, sem que se possa decidir.
 :::
 
 :::cp ce
-Ana diz: "Eu e Beto estamos mentindo." Conclui-se que Ana mente e Beto diz a verdade.
-= C | Certo. Se Ana dissesse a verdade, estaria mentindo, o que é impossível. Logo, Ana mente. Como a frase dela é falsa, não estão os dois mentindo, e Beto diz a verdade.
+Ana diz: "Eu e Beto estamos mentindo." Conclui-se que Ana e Beto mentem.
+= E | Errado. Se os dois mentissem, a frase seria verdadeira, e Ana não estaria mentindo. Logo, Ana mente, e Beto diz a verdade.
 :::
 
 :::cp me

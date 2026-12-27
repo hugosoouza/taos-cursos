@@ -1,0 +1,201 @@
+---
+id: pmd-mat-3-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Proporcionalidade
+etapa: 4
+total: 14
+rotulo: Aula
+titulo: Divisão em partes diretamente proporcionais
+tempo: 60
+objetivos: Dividir com a constante k ; Trabalhar com frações e decimais ; Dividir por dois critérios ; Resolver sociedades e lucros
+cobre: 2684-3:4
+---
+# Introdução
+
+Três amigos racham a pizza. Um comeu duas fatias, outro três, o terceiro cinco. Dividir a conta por três é a maneira mais rápida de descobrir quem é amigo de verdade. A maneira justa é a **proporcional**: quem consumiu mais paga mais.
+
+É a **divisão em partes diretamente proporcionais**. O método é único, e o **k** resolve tudo. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **1.** Some os números da proporção. **2.** Divida o total pela soma: é o **k**. **3.** Multiplique.
+- Os números podem ser **simplificados** antes: 20, 30 e 50 são 2, 3 e 5.
+- Com **frações**, use o denominador comum e fique só com os numeradores.
+- **Dois critérios diretos:** multiplique um pelo outro.
+:::
+
+# O método
+
+:::exemplo A conta da pizza
+Conta de **R$ 80**, para quem comeu 2, 3 e 5 fatias. Soma: 10. k = 80 ÷ 10 = **8**. Pagam **R$ 16**, **R$ 24** e **R$ 40**. Confira: 16 + 24 + 40 = 80.
+:::
+
+:::exemplo Gratificação por tempo
+**R$ 6.000** entre servidores com **3, 4 e 5** anos de serviço. Soma: 12. k = 500. Recebem **R$ 1.500**, **R$ 2.000** e **R$ 2.500**.
+:::
+
+O **k** tem significado: no primeiro caso, é o preço de cada fatia. No segundo, o que cabe a cada ano de serviço.
+
+:::cp me
+Dividindo-se 480 cartuchos entre duas equipes, em partes diretamente proporcionais a 3 e 5, a maior parte é
+a) 180.
+b) 240.
+c) 288.
+d) 300.
+e) 320.
+= D | 8k = 480, e k = 60. A maior é 5 × 60 = 300.
+:::
+
+:::cp ce
+Dividir 700 em partes diretamente proporcionais a 20, 50 e 70 dá o mesmo resultado que dividir em partes proporcionais a 2, 5 e 7.
+= C | Certo. Todos os números foram divididos por 10, e a razão entre eles não mudou. As partes são 100, 250 e 350.
+:::
+
+# Quando não se dá o total
+
+:::exemplo A diferença
+Dois sócios dividem um valor em partes proporcionais a **4 e 7**. O segundo recebeu **R$ 900 a mais**. 7k − 4k = 900, e k = 300. Total: 11 × 300 = **R$ 3.300**.
+:::
+
+:::exemplo Uma das partes
+Um prêmio foi dividido em partes proporcionais a **2, 3 e 7**, e a **menor** foi de R$ 400. k = 200. A maior é **R$ 1.400**, e o total, **R$ 2.400**.
+:::
+
+:::cp ce
+Se um valor foi dividido em partes proporcionais a 3 e 8, e a menor foi de R$ 150, o valor total era de R$ 400.
+= E | Errado. 3k = 150, e k = 50. O total é 11 × 50 = 550. O valor 400 é só a parte maior.
+:::
+
+# Com frações e decimais
+
+:::exemplo Proporcional a 1/2 e 1/3
+Dividir **50** em partes **diretamente** proporcionais a 1/2 e 1/3. Denominador comum 6: 3/6 e 2/6. Os números passam a ser **3 e 2**. 5k = 50, e k = 10. Partes: **30** e **20**.
+:::
+
+Com **0,5; 1,5 e 2**, multiplique tudo por 2: **1, 3 e 4**.
+
+:::cp me
+Dividindo-se 130 em partes diretamente proporcionais a 1/2, 1/3 e 1/4, a menor parte é
+a) 10.
+b) 30.
+c) 40.
+d) 52.
+e) 60.
+= B | Com denominador 12, os números são 6, 4 e 3. 13k = 130, e k = 10. A menor é 30.
+:::
+
+# Dois critérios diretos
+
+*"Proporcional ao número de agentes **e** às horas trabalhadas."* Multiplique os critérios de cada um.
+
+| Equipe | Agentes | Horas | Produto |
+|---|---|---|---|
+| **A** | 4 | 6 | **24** |
+| **B** | 3 | 10 | **30** |
+| **C** | 6 | 6 | **36** |
+
+:::exemplo O pagamento
+**R$ 9.000** divididos pelos produtos 24, 30 e 36, que simplificam para **4, 5 e 6**. Soma 15, k = 600. Recebem **R$ 2.400**, **R$ 3.000** e **R$ 3.600**.
+:::
+
+
+O produto tem sentido: 4 agentes por 6 horas são **24 horas de trabalho**.
+
+# Sociedades
+
+Divide-se o lucro pelo **capital** e pelo **tempo** em que ele ficou na empresa.
+
+:::exemplo Entrou depois
+Rui aplicou **R$ 10.000** por **12 meses**. Lia, **R$ 20.000** por **9 meses**. Lucro: **R$ 15.000**.
+
+Rui: 10 × 12 = 120. Lia: 20 × 9 = 180. Simplificando, **2 e 3**. k = 3.000. Rui recebe **R$ 6.000**, e Lia, **R$ 9.000**.
+:::
+
+:::cp ce
+Dois sócios aplicaram o mesmo capital, um por 5 meses e outro por 10. Dividido o lucro pelo capital e pelo tempo, os dois recebem partes iguais.
+= E | Errado. Com capitais iguais, só o tempo decide: 5 para 10. O segundo recebe o dobro.
+:::
+
+# Resumo em pontos-chave
+
+- Some os números, ache k e multiplique.
+- Simplifique os números antes de começar.
+- Total desconhecido: use a diferença ou uma das partes.
+- Frações: denominador comum, e fique com os numeradores.
+- Dois critérios diretos: multiplique.
+- Sociedade: capital vezes tempo.
+- A soma das partes tem de dar o total.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Dividindo-se 900 em partes diretamente proporcionais a 2, 3 e 4, a menor parte é
+a) 100.
+b) 200.
+c) 225.
+d) 300.
+e) 400.
+= B | 9k = 900, e k = 100. A menor é 2 × 100 = 200.
+:::
+
+:::cp ce
+Se um valor é dividido em partes diretamente proporcionais a 1, 2 e 3, a maior parte é metade do total.
+= C | Certo. São 3k em um total de 6k, seja qual for o valor.
+:::
+
+:::cp me
+Três batalhões receberão coletes em número proporcional aos seus efetivos, de 200, 300 e 450 policiais. O segundo recebeu 120 coletes. O total de coletes distribuídos foi
+a) 80.
+b) 180.
+c) 300.
+d) 360.
+e) 380.
+= E | Os números simplificam para 4, 6 e 9. 6k = 120, e k = 20. O total é 19 × 20 = 380.
+:::
+
+:::cp ce
+Dividir 60 em partes diretamente proporcionais a 0,2 e 0,3 resulta em 12 e 18.
+= E | Errado. Multiplicados por 10, os números são 2 e 3. 5k = 60, e k = 12: as partes são 24 e 36. E 12 com 18 nem somam 60.
+:::
+
+:::cp me
+Dois policiais dividirão R$ 2.100 em partes diretamente proporcionais aos dias trabalhados, 12 e 18, e às horas por dia, 6 e 8. O primeiro receberá
+a) R$ 1.400.
+b) R$ 1.200.
+c) R$ 840.
+d) R$ 700.
+e) R$ 600.
+= D | Produtos: 72 e 144, ou 1 e 2. 3k = 2.100, e k = 700.
+:::
+
+:::cp ce
+Se a maior de duas partes proporcionais a 5 e 9 supera a menor em 60, a menor é 75.
+= C | Certo. 9k − 5k = 60, e k = 15. A menor é 5 × 15 = 75.
+:::
+
+:::cp me
+Um terreno foi dividido entre três irmãos, em partes proporcionais às idades, de 20, 25 e 35 anos. O mais velho ficou com 1.400 m². A área total é de
+a) 3.200 m².
+b) 800 m².
+c) 2.400 m².
+d) 2.800 m².
+e) 4.200 m².
+= A | Os números são 4, 5 e 7. 7k = 1.400, e k = 200. O total é 16 × 200 = 3.200.
+:::
+
+:::cp me
+Ivo abriu uma loja com R$ 30.000. Quatro meses depois, Nair entrou com R$ 45.000. Ao fim de 12 meses do início, o lucro de R$ 24.000, dividido pelo capital e pelo tempo, rendeu a Nair
+a) R$ 8.000.
+b) R$ 9.600.
+c) R$ 12.000.
+d) R$ 14.400.
+e) R$ 16.000.
+= C | Ivo: 30 × 12 = 360. Nair: 45 × 8 = 360. As partes são iguais.
+:::

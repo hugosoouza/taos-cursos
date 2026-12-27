@@ -1,0 +1,194 @@
+---
+id: pmd-mat-3-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Proporcionalidade
+etapa: 5
+total: 14
+rotulo: Aula
+titulo: Divisão em partes inversamente proporcionais
+tempo: 60
+objetivos: Trocar os números pelos inversos ; Dividir entre dois e entre três ; Usar o atalho do produto ; Reconhecer quando a divisão é inversa
+cobre: 2684-3:5
+---
+# Introdução
+
+O prêmio de assiduidade vai para quem **falta menos**. Se a divisão fosse direta às faltas, o campeão seria aquele colega que ninguém vê desde março. Aqui a lógica é a contrária: **mais** faltas, **menos** dinheiro.
+
+É a **divisão em partes inversamente proporcionais**. Basta trocar cada número pelo seu **inverso** e repetir o método da aula anterior. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Inversamente** a 2, 3 e 4 é **diretamente** a 1/2, 1/3 e 1/4.
+- **Só dois números:** troque-os de lugar. Inversa a 4 e 7 é direta a 7 e 4.
+- **Três ou mais:** denominador comum. Trocar de lugar **não** funciona.
+- Confira: o **maior** número fica com a **menor** parte.
+:::
+
+# O método
+
+**1.** Escreva os inversos. **2.** Reduza ao mesmo denominador. **3.** Fique com os numeradores e use o **k**.
+
+:::exemplo Duas pessoas
+Dividir **210** em partes inversamente proporcionais a **3 e 4**.
+
+Inversos: 1/3 e 1/4. Com denominador 12: 4/12 e 3/12. Números novos: **4 e 3**. 7k = 210, e k = 30. Quem tem **3** recebe **120**. Quem tem **4** recebe **90**.
+:::
+
+:::macete Com dois números, inverta a posição
+Inversa a **3 e 4** é direta a **4 e 3**. Pronto, sem frações.
+:::
+
+:::cp me
+Um prêmio de R$ 1.100 será dividido entre dois servidores em partes inversamente proporcionais às suas faltas, 4 e 7. Quem faltou 4 vezes receberá
+a) R$ 300.
+b) R$ 400.
+c) R$ 550.
+d) R$ 700.
+e) R$ 800.
+= D | Inversa a 4 e 7 é direta a 7 e 4. 11k = 1.100, e k = 100. Quem faltou menos recebe 700.
+:::
+
+:::cp ce
+Dividir um valor em partes inversamente proporcionais a 2 e 5 é o mesmo que dividi-lo em partes diretamente proporcionais a 5 e 2.
+= C | Certo. Os inversos, 1/2 e 1/5, com denominador 10, são 5/10 e 2/10.
+:::
+
+# Três ou mais números
+
+:::exemplo Três servidores
+Dividir **R$ 1.300** em partes inversamente proporcionais a **2, 3 e 4** faltas.
+
+Inversos com denominador 12: 6/12, 4/12 e 3/12. Números: **6, 4 e 3**. 13k = 1.300, e k = 100. Recebem **R$ 600**, **R$ 400** e **R$ 300**.
+:::
+
+:::pegadinha Não basta virar a lista
+Inverter a ordem e usar 4, 3 e 2 **não** serve. Para 2, 3 e 4, os números certos são **6, 4 e 3**. Teste o produto constante: 2 × 6 = 3 × 4 = 4 × 3 = **12**.
+:::
+
+O teste do produto é a melhor conferência: **número original × parte** dá sempre o mesmo valor. No exemplo, 2 × 600 = 3 × 400 = 4 × 300 = 1.200.
+
+:::cp me
+Dividindo-se 310 em partes inversamente proporcionais a 2, 3 e 5, a maior parte é
+a) 155.
+b) 150.
+c) 100.
+d) 62.
+e) 60.
+= B | Denominador 30: 15, 10 e 6. 31k = 310, e k = 10. A maior, de quem tem 2, é 150.
+:::
+
+:::macete O atalho do produto
+Divida um múltiplo comum por cada número. Para **3, 6 e 9**, o múltiplo 18: 18/3 = **6**, 18/6 = **3**, 18/9 = **2**.
+:::
+
+:::cp ce
+Partes inversamente proporcionais a 3, 6 e 9 são diretamente proporcionais a 6, 3 e 2.
+= C | Certo. 3 × 6 = 6 × 3 = 9 × 2 = 18. O produto é constante.
+:::
+
+# Quando um dos números é fração
+
+O inverso de uma fração **vira a fração**: o inverso de 2/3 é 3/2. O inverso de 1/4 é **4**.
+
+:::exemplo Inversa a 1/2 e 1/5
+Os inversos são **2 e 5**. Dividir 140: 7k = 140, e k = 20. Partes: **40** e **100**.
+:::
+
+:::exemplo Inversa a 0,5 e 2
+0,5 = 1/2, de inverso 2. O inverso de 2 é 1/2. Números 2 e 0,5, ou **4 e 1**.
+:::
+
+:::cp ce
+Dividir 90 em partes inversamente proporcionais a 1/4 e 1/5 resulta em 50 e 40.
+= E | Errado. Os inversos são 4 e 5, nessa ordem. 9k = 90, e k = 10: as partes são 40 e 50, nessa ordem também.
+:::
+
+# Reconhecer a divisão inversa
+
+O enunciado costuma dizer *inversamente*. Quando não diz, pergunte: **quem tem mais merece mais ou menos?**
+
+| Critério | Direta ou inversa |
+|---|---|
+| horas trabalhadas | direta |
+| número de faltas | **inversa** |
+| erros cometidos | **inversa** |
+| dependentes, em um auxílio | direta |
+| tempo gasto na prova de corrida | **inversa** |
+
+:::cp me
+Três agentes receberão 47 folgas ao longo do ano, em partes inversamente proporcionais ao número de advertências, 3, 4 e 5. O agente com 5 advertências terá
+a) 9 folgas.
+b) 12 folgas.
+c) 15 folgas.
+d) 16 folgas.
+e) 20 folgas.
+= B | Denominador 60: 20, 15 e 12. A soma é 47, e k = 1. O de 5 advertências fica com 12.
+:::
+
+# Resumo em pontos-chave
+
+- Inversa: divida diretamente pelos inversos.
+- Dois números: troque-os de lugar.
+- Três ou mais: denominador comum.
+- O produto do número pela sua parte é constante.
+- Inverso de fração: vire a fração.
+- O maior número fica com a menor parte.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Dividindo-se 130 em partes inversamente proporcionais a 2, 3 e 4, a menor parte é
+a) 65.
+b) 60.
+c) 40.
+d) 30.
+e) 10.
+= D | Números 6, 4 e 3. 13k = 130, e k = 10. A menor, de quem tem 4, é 30.
+:::
+
+:::cp ce
+Na divisão inversamente proporcional a 2 e 6, quem tem 2 recebe um terço do que recebe quem tem 6.
+= E | Errado. Na inversa, o menor número fica com a maior parte. Os números novos são 3 e 1: quem tem 2 recebe o triplo.
+:::
+
+:::cp me
+Dois irmãos dividiram R$ 960 em partes inversamente proporcionais às idades, 10 e 14 anos. O mais novo recebeu
+a) R$ 400.
+b) R$ 480.
+c) R$ 560.
+d) R$ 600.
+e) R$ 640.
+= C | Direta a 14 e 10, ou 7 e 5. 12k = 960, e k = 80. O mais novo recebe 7 × 80 = 560.
+:::
+
+:::cp ce
+Se um valor foi dividido em partes inversamente proporcionais a 4 e 5, e quem tem 4 recebeu R$ 200, quem tem 5 recebeu R$ 160.
+= C | Certo. O produto é constante: 4 × 200 = 800 = 5 × 160.
+:::
+
+:::cp ce
+Partes inversamente proporcionais a 2, 3 e 4 são diretamente proporcionais a 4, 3 e 2.
+= E | Errado. São proporcionais a 6, 4 e 3. Trocar a ordem só funciona com dois números.
+:::
+
+:::cp me
+Uma quantia foi dividida em partes inversamente proporcionais a 3, 5 e 6. A menor parte foi de R$ 250. A quantia era de
+a) R$ 700.
+b) R$ 750.
+c) R$ 1.050.
+d) R$ 1.150.
+e) R$ 1.250.
+= C | Denominador 30: 10, 6 e 5. 5k = 250, e k = 50. O total é 21 × 50 = 1.050.
+:::
+
+:::cp ce
+Dividir em partes inversamente proporcionais a 1/2, 1/3 e 1/6 é o mesmo que dividir em partes diretamente proporcionais a 2, 3 e 6.
+= C | Certo. O inverso de cada fração de numerador 1 é o próprio denominador.
+:::

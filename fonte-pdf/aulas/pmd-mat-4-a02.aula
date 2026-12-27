@@ -1,0 +1,216 @@
+---
+id: pmd-mat-4-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Sistema de medidas
+etapa: 2
+total: 3
+rotulo: Aula
+titulo: Volume, capacidade e massa
+tempo: 60
+objetivos: Converter unidades de volume ; Ligar metro cúbico e litro ; Converter massa ; Resolver problemas de reservatório e vazão
+cobre: 2684-4:2
+---
+# Introdução
+
+A caixa-d'água da casa tem **mil litros**, e quase ninguém percebe que isso é exatamente **um metro cúbico**: uma caixa de um metro de largura, um de comprimento e um de altura. Essa igualdade é a **ponte** entre o mundo dos metros e o dos litros, e quase toda questão do assunto passa por ela.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **1 m³ = 1.000 litros.**
+- **1 dm³ = 1 litro.** Um cubo de 10 cm de lado.
+- **1 cm³ = 1 mL.**
+- **Volume:** cada degrau vale **1.000**.
+:::
+
+# A escada do volume
+
+| km³ | hm³ | dam³ | **m³** | dm³ | cm³ | mm³ |
+|---|---|---|---|---|---|---|
+| 10⁹ | 10⁶ | 10³ | **1** | 0,001 | 0,000001 | 10⁻⁹ |
+
+Um metro cúbico tem 100 × 100 × 100 = **1.000.000 cm³**.
+
+:::exemplo Conversões
+- **2,5 m³ em dm³:** 1 degrau: **2.500 dm³**.
+- **0,003 m³ em cm³:** 2 degraus: 0,003 × 1.000.000 = **3.000 cm³**.
+- **750 cm³ em dm³:** 750 ÷ 1.000 = **0,75 dm³**.
+:::
+
+:::cp ce
+1 m³ equivale a 1.000 cm³.
+= E | Errado. Equivale a 1.000.000 cm³. Mil é o número de decímetros cúbicos.
+:::
+
+# A ponte com o litro
+
+A escada do **litro** anda de 10 em 10: **kL, hL, daL, L, dL, cL, mL**.
+
+| Volume | Capacidade |
+|---|---|
+| **1 m³** | 1.000 L |
+| **1 dm³** | 1 L |
+| **1 cm³** | 1 mL |
+
+:::exemplo Caixa-d'água
+**2 m** por **1,5 m** por **1 m**: 3 m³ = **3.000 litros**.
+:::
+
+:::exemplo Aquário
+**50 cm × 30 cm × 40 cm** = 60.000 cm³ = 60.000 mL = **60 litros**. Ou em decímetros: 5 × 3 × 4 = **60 dm³**.
+:::
+
+:::macete Meça em decímetros
+Se a pergunta é em litros, passe as medidas para **dm** antes de multiplicar. O volume já sai em litros.
+:::
+
+:::cp me
+Um reservatório de 4,2 m³ está com metade da capacidade. A quantidade de água é de
+a) 210 litros.
+b) 420 litros.
+c) 2.100 litros.
+d) 4.200 litros.
+e) 21.000 litros.
+= C | 4,2 m³ são 4.200 litros, e a metade é 2.100.
+:::
+
+:::cp ce
+Uma garrafa de 1,5 litro enche, no máximo, 5 copos de 250 mL.
+= E | Errado. 1,5 litro são 1.500 mL, e 1.500 ÷ 250 = 6 copos cheios.
+:::
+
+# Nível da água
+
+:::exemplo Quanto sobe
+Um tanque tem base de **2 m por 1,5 m**. Despejam-se **600 litros**. Quanto sobe o nível? 600 L = 0,6 m³. Base: 3 m². Altura: 0,6 ÷ 3 = 0,2 m = **20 cm**.
+:::
+
+:::cp me
+Um aquário de base 40 cm por 25 cm recebe uma pedra, que fica submersa, e o nível da água sobe 3 cm. O volume da pedra é de
+a) 0,3 litro.
+b) 1 litro.
+c) 3 litros.
+d) 30 litros.
+e) 300 litros.
+= C | 40 × 25 × 3 = 3.000 cm³ = 3 litros.
+:::
+
+# Massa
+
+Escada: **kg, hg, dag, g, dg, cg, mg**, de 10 em 10.
+
+- **1 tonelada** = 1.000 kg.
+- **1 kg** = 1.000 g.
+- **1 g** = 1.000 mg.
+
+**Água:** 1 litro tem massa de cerca de **1 kg**, e 1 m³, de **1 tonelada**. Isso vale para a **água**. Um litro de óleo pesa menos, e um de mercúrio, muito mais.
+
+:::cp me
+Um caminhão leva 3,2 toneladas em caixas de 40 kg. O número de caixas é
+a) 8.
+b) 60.
+c) 128.
+d) 800.
+e) 80.
+= E | A carga é de 3.200 kg, e 3.200 ÷ 40 = 80 caixas.
+:::
+
+:::exemplo Comprimidos
+Um frasco tem **30 comprimidos** de **500 mg**. Total: 15.000 mg = **15 g**.
+:::
+
+:::cp ce
+2,5 kg de café enchem exatamente 10 pacotes de 250 g.
+= C | Certo. 2.500 ÷ 250 = 10 pacotes, sem sobra.
+:::
+
+# Vazão
+
+:::exemplo Encher a caixa
+Uma torneira despeja **12 litros por minuto**. Caixa de **1,8 m³**: 1.800 ÷ 12 = 150 minutos = **2 h 30 min**.
+:::
+
+:::atencao Vazão em outras unidades
+**1 m³ por hora** = 1.000 L em 60 min, cerca de **16,7 L/min**. **1 L/s** = **3,6 m³/h**.
+:::
+
+
+:::cp ce
+Uma torneira que goteja 5 mL por minuto desperdiça 7,2 litros por dia.
+= C | Certo. O dia tem 1.440 minutos, e 1.440 × 5 = 7.200 mL.
+:::
+
+# Resumo em pontos-chave
+
+- Volume: 1.000 por degrau.
+- 1 m³ = 1.000 L; 1 dm³ = 1 L; 1 cm³ = 1 mL.
+- Medidas em dm dão o volume em litros.
+- Litro e grama: escada de 10 em 10.
+- 1 t = 1.000 kg; 1 g = 1.000 mg.
+- Altura da água: volume dividido pela área da base.
+- Vazão: volume dividido pelo tempo.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um cubo de 50 cm de aresta, cheio de água, contém
+a) 125 litros.
+b) 12,5 litros.
+c) 25 litros.
+d) 150 litros.
+e) 1.250 litros.
+= A | 5 dm × 5 dm × 5 dm = 125 dm³ = 125 litros.
+:::
+
+:::cp ce
+0,35 m³ corresponde a 350 litros.
+= C | Certo. Cada metro cúbico tem 1.000 litros: 0,35 × 1.000.
+:::
+
+:::cp me
+Uma bomba com vazão de 5 litros por segundo esvazia uma piscina de 45 m³ em
+a) 15 minutos.
+b) 1 hora e 30 minutos.
+c) 2 horas e 50 minutos.
+d) 9 horas.
+e) 2 horas e 30 minutos.
+= E | 45.000 ÷ 5 = 9.000 segundos, e 9.000 ÷ 3.600 = 2,5 horas.
+:::
+
+:::cp ce
+Dez mil comprimidos de 200 mg têm, juntos, 20 kg.
+= E | Errado. 10.000 × 200 mg = 2.000.000 mg = 2.000 g, ou 2 kg.
+:::
+
+:::cp me
+Um tambor de 200 litros será esvaziado em galões de 18 litros. O número de galões completamente cheios é
+a) 9.
+b) 10.
+c) 12.
+d) 11.
+e) 20.
+= D | 11 × 18 = 198, e sobram 2 litros, que não enchem outro galão.
+:::
+
+:::cp ce
+Um tanque de base 1 m por 80 cm com 400 litros de água tem nível de 50 cm.
+= C | Certo. 0,4 m³ ÷ 0,8 m² = 0,5 m, ou 50 cm.
+:::
+
+:::cp me
+Uma chuva de 30 mm sobre uma laje plana de 50 m², toda recolhida, rende
+a) 15 litros.
+b) 1.500 litros.
+c) 150 litros.
+d) 1.666 litros.
+e) 15.000 litros.
+= B | 30 mm = 0,03 m. 50 × 0,03 = 1,5 m³ = 1.500 litros. Cada milímetro de chuva equivale a 1 litro por metro quadrado.
+:::

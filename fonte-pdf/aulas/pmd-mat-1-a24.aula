@@ -74,8 +74,8 @@ As diferenças são os ímpares. Próximo: 26 + 11 = **37**. É também *n² + 1
 **1, 2, 4, 7, 11, 16, ?** Diferenças: 1, 2, 3, 4, 5. Próximo: 16 + 6 = **22**.
 
 :::cp ce
-Na sequência 3, 4, 7, 12, 19, 28, o próximo termo é 39.
-= C | Certo. As diferenças são 1, 3, 5, 7 e 9. A próxima é 11: 28 + 11 = 39.
+Na sequência 3, 4, 7, 12, 19, 28, o próximo termo é 37.
+= E | Errado. As diferenças são 1, 3, 5, 7 e 9. A próxima é 11: 28 + 11 = 39.
 :::
 
 # Multiplicar e somar
@@ -129,12 +129,12 @@ Na de **Fibonacci**, cada termo é a **soma dos dois anteriores**: 13 + 21 = 34.
 
 :::cp me
 Na sequência 3, 4, 7, 11, 18, 29, o próximo termo é
-a) 36.
-b) 40.
+a) 58.
+b) 47.
 c) 45.
-d) 47.
-e) 58.
-= D | Cada termo é a soma dos dois anteriores: 18 + 29 = 47.
+d) 40.
+e) 36.
+= B | Cada termo é a soma dos dois anteriores: 18 + 29 = 47.
 :::
 
 # Regra dada por fórmula
@@ -171,8 +171,8 @@ e) 66.
 :::
 
 :::cp ce
-O 15º termo da sequência 7, 10, 13, 16, ... é 49.
-= C | Certo. São 14 saltos de 3 a partir do 7: 7 + 42 = 49.
+O 15º termo da sequência 7, 10, 13, 16, ... é 52.
+= E | Errado. Do primeiro ao 15º são 14 saltos, e não 15: 7 + 14 × 3 = 49.
 :::
 
 :::cp me
@@ -210,9 +210,9 @@ Um prédio registra visitantes: 6 na segunda, 11 na terça, 21 na quarta e 41 na
 a) 51.
 b) 61.
 c) 71.
-d) 81.
-e) 82.
-= D | Dobra e tira 1: 41 · 2 − 1 = 81. As diferenças, 5, 10 e 20, dobram: a próxima é 40.
+d) 82.
+e) 81.
+= E | Dobra e tira 1: 41 · 2 − 1 = 81. As diferenças, 5, 10 e 20, dobram: a próxima é 40.
 :::
 
 :::cp ce

@@ -162,8 +162,8 @@ e) 6.720.
 :::
 
 :::cp ce
-Cinco viaturas, duas delas azuis e diferentes entre si, podem ser estacionadas em fila, com as azuis lado a lado, de 48 maneiras.
-= C | Certo. O bloco e mais três viaturas são quatro peças: 24. Dentro do bloco, duas ordens: 48.
+Cinco viaturas, duas delas azuis e diferentes entre si, podem ser estacionadas em fila, com as azuis lado a lado, de 24 maneiras.
+= E | Errado. O bloco e mais três viaturas são quatro peças: 24. Falta a ordem dentro do bloco: 24 × 2 = 48.
 :::
 
 :::cp me

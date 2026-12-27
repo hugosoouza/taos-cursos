@@ -140,8 +140,8 @@ Se for preciso passar pelo ponto P, que está a 2 D e 1 C de A: de A a P, 3! ÷ 
 
 
 :::cp ce
-Em uma malha com 3 quarteirões na horizontal e 2 na vertical, há 10 caminhos mínimos entre os cantos opostos.
-= C | Certo. São 5 passos, com 3 iguais de um tipo e 2 do outro: 120 ÷ (6 × 2) = 10.
+Em uma malha com 3 quarteirões na horizontal e 2 na vertical, há 6 caminhos mínimos entre os cantos opostos.
+= E | Errado. São 5 passos, com 3 iguais de um tipo e 2 do outro: 120 ÷ (6 × 2) = 10.
 :::
 
 # Resumo em pontos-chave
@@ -168,8 +168,8 @@ e) 120.
 :::
 
 :::cp ce
-A palavra CARRO tem 60 anagramas.
-= C | Certo. São cinco letras, com o R duas vezes: 120 ÷ 2 = 60.
+A palavra CARRO tem 120 anagramas.
+= E | Errado. São cinco letras, com o R duas vezes: 120 ÷ 2 = 60. O valor 120 contaria como diferentes as trocas entre os dois erres.
 :::
 
 :::cp me
