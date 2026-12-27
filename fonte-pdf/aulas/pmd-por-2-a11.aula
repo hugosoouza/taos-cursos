@@ -1,0 +1,196 @@
+---
+id: pmd-por-2-a11
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Língua Portuguesa
+materia_curta: Português
+assunto: Interpretação e coesão
+etapa: 11
+total: 19
+rotulo: Aula
+titulo: Resolução de prova (Bacen, Analista, 2024): como julgar itens sobre tese e argumentos
+tempo: 60
+objetivos: Conhecer a lógica do item de certo ou errado ; Localizar tese, argumento e concessão ; Julgar inferências em texto argumentativo ; Decidir quando deixar em branco
+cobre: 244-2:11
+---
+# Introdução
+
+Na prova de múltipla escolha, a banca põe cinco portas na sua frente e avisa que uma abre. No certo ou errado, há uma porta só. Você precisa dizer se ela está destrancada, sem comparar com nenhuma outra.
+
+A videoaula resolve a prova de Analista do Banco Central de 2024. Este material treina a mesma habilidade em textos e itens **escritos para o curso**: nenhum deles é cópia da prova aplicada. O foco aqui é o texto **argumentativo**: quem defende o quê, com quais razões. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Uma palavra derruba o item:** *somente, sempre, todos, comprova, exclusivamente*.
+- **Item longo:** divida em pedaços. Um pedaço falso torna tudo falso.
+- **Tese:** o que o autor quer que você aceite. **Argumento:** a razão que ele oferece.
+- **Concessão:** o autor admite algo contra si, e isso não vira a tese dele.
+:::
+
+# Anatomia do item
+
+Itens de interpretação costumam nascer de quatro operações sobre o texto:
+
+| Operação | O que a banca faz | Como você confere |
+|---|---|---|
+| **paráfrase** | diz o mesmo com outras palavras | compare ideia com ideia |
+| **exagero** | troca *alguns* por *todos*, *pode* por *deve* | compare o tamanho das palavras |
+| **inversão** | troca causa por efeito, autor por citado | refaça a seta |
+| **acréscimo** | põe um dado verossímil que não está lá | procure a linha |
+
+A primeira produz itens **certos**. As outras três, **errados**.
+
+:::exemplo Um trecho, quatro itens
+**Trecho:** *Parte dos jovens deixou de usar dinheiro em papel.*
+
+- *Entre os jovens, há quem não use mais cédulas.* Certo: paráfrase.
+- *Os jovens deixaram de usar dinheiro em papel.* Errado: exagero.
+- *O dinheiro em papel deixou parte dos jovens.* Errado: inversão.
+- *Parte dos jovens deixou o papel por causa dos golpes.* Errado: acréscimo.
+:::
+
+# Marcar ou deixar em branco
+
+Em muitas provas do Cebraspe, o edital prevê que cada erro **anule** um acerto, ou tire parte dele. A regra muda de um concurso para outro, e só o edital diz qual vale. Enquanto o da PMDF não sai, treine a decisão:
+
+- encontrou a linha que confirma ou nega? **Marque**;
+- ficou entre dois sentidos, mas eliminou um defeito claro? **Marque**;
+- não entendeu o trecho e não achou a linha? **Deixe para o fim** e só então decida.
+
+O branco é decisão, e não esquecimento. Anote na prova os itens pulados.
+
+# Primeiro texto
+
+:::doc Texto I · O troco
+O troco está desaparecendo. Quem paga com o celular não espera moeda, não confere cédula, não ouve o pedido de desculpas do caixa que ficou sem trocado. Ganhou-se tempo, e ninguém sensato lamenta a fila menor.
+
+Perdeu-se, porém, uma pequena aula de matemática. Durante gerações, a criança que ia à padaria aprendia a subtrair porque precisava voltar com o dinheiro certo. O erro tinha consequência imediata: faltava pão ou sobrava bronca. Hoje, o número aparece pronto na tela, e o aplicativo não erra.
+
+Não se trata de defender a volta da moeda. Trata-se de perceber que a facilidade retirou da rotina um exercício que a escola, sozinha, terá de repor. A tecnologia resolve a conta. Entender a conta continua sendo tarefa de gente.
+:::
+
+Antes de julgar, separe as peças:
+
+| Peça | No texto |
+|---|---|
+| **tese** | a facilidade do pagamento digital tirou um exercício de matemática que será preciso repor |
+| **argumento** | a criança aprendia a subtrair porque o erro tinha consequência |
+| **concessão** | ganhou-se tempo; ninguém sensato lamenta a fila menor |
+| **objeção afastada** | *não se trata de defender a volta da moeda* |
+
+:::cp ce
+O autor do Texto I propõe que as famílias voltem a usar moedas para ensinar matemática às crianças.
+= E | Errado. O terceiro parágrafo nega exatamente isso: não se trata de defender a volta da moeda. O item atribui ao autor a posição que ele afastou.
+:::
+
+:::cp ce
+Ao afirmar que "ninguém sensato lamenta a fila menor", o autor reconhece uma vantagem do pagamento digital.
+= C | Certo. É uma concessão. Ele admite o ganho de tempo antes de apresentar o que se perdeu.
+:::
+
+:::cp ce
+Infere-se do Texto I que ir à padaria com dinheiro funcionava como exercício prático de subtração.
+= C | Certo. O segundo parágrafo diz que a criança aprendia a subtrair porque precisava voltar com o dinheiro certo.
+:::
+
+:::cp ce
+De acordo com o Texto I, a escola nunca ensinou as crianças a subtrair.
+= E | Errado. O texto diz que a escola terá de repor, sozinha, um exercício perdido. Nada afirma sobre ela nunca ter ensinado. Nunca é exagero.
+:::
+
+# Relações entre as partes
+
+Depois do conteúdo, vêm os itens sobre **construção**. São quatro perguntas:
+
+1. O que este parágrafo faz em relação ao anterior? Confirma, contesta, exemplifica?
+2. A que se refere este pronome ou esta expressão?
+3. Que sentido tem este conector?
+4. O que muda se eu trocar esta palavra por aquela?
+
+No Texto I, o ***porém*** do segundo parágrafo é a dobradiça: antes dele, o ganho; depois, a perda. E *um exercício*, no terceiro parágrafo, retoma a subtração feita na padaria.
+
+:::cp ce
+O vocábulo "porém", no início do segundo parágrafo, introduz uma ideia que contrasta com o ganho de tempo mencionado antes.
+= C | Certo. Ganhou-se tempo, perdeu-se uma aula. O conector marca a oposição entre os dois parágrafos.
+:::
+
+:::cp ce
+No segundo parágrafo, a expressão "faltava pão ou sobrava bronca" apresenta consequências do erro na conta.
+= C | Certo. Os dois-pontos ligam a expressão à consequência imediata do erro, citada logo antes.
+:::
+
+:::cp ce
+Em "Entender a conta continua sendo tarefa de gente", a palavra "continua" permite concluir que, antes, essa tarefa não cabia às pessoas.
+= E | Errado. Continuar pressupõe o contrário: a tarefa já era das pessoas e permanece com elas.
+:::
+
+# Resumo em pontos-chave
+
+- No certo ou errado, o item se compara com o texto, e não com outros itens.
+- Paráfrase produz item certo; exagero, inversão e acréscimo, item errado.
+- Um pedaço falso derruba o item inteiro.
+- Concessão não é tese.
+- A regra de desconto por erro está no edital de cada concurso.
+- Continua, ainda e já trazem pressuposto.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::doc Texto II · Poupar é prever
+Costuma-se dizer que o brasileiro não poupa porque não pensa no futuro. A frase é cômoda e, em boa parte dos casos, injusta. Para guardar dinheiro no fim do mês, é preciso que haja dinheiro no fim do mês.
+
+Isso não significa que o hábito seja inútil para quem ganha pouco. Uma reserva pequena evita o empréstimo caro no dia em que a geladeira quebra. Mas ensinar a poupar sem falar de renda é como ensinar a nadar em piscina vazia: a técnica pode estar certa, e ninguém sai do lugar.
+:::
+
+:::cp ce
+No Texto II, a opinião de que "o brasileiro não poupa porque não pensa no futuro" é defendida pelo autor.
+= E | Errado. Costuma-se dizer marca voz alheia. Em seguida, o autor a chama de cômoda e, em boa parte dos casos, injusta.
+:::
+
+:::cp ce
+Segundo o Texto II, a falta de renda ajuda a explicar por que muitas pessoas não conseguem guardar dinheiro.
+= C | Certo. É o sentido de para guardar dinheiro no fim do mês, é preciso que haja dinheiro no fim do mês.
+:::
+
+:::cp ce
+O autor do Texto II considera inútil que pessoas de baixa renda formem reserva.
+= E | Errado. O segundo parágrafo diz que isso não significa que o hábito seja inútil e dá o exemplo da geladeira.
+:::
+
+:::cp ce
+A comparação com a piscina vazia sugere que a orientação financeira perde o efeito quando ignora a renda das pessoas.
+= C | Certo. A técnica corresponde ao ensino; a água, à renda. Sem ela, ninguém sai do lugar.
+:::
+
+:::cp ce
+Em "A frase é cômoda e, em boa parte dos casos, injusta", a expressão entre vírgulas restringe o alcance da crítica do autor.
+= C | Certo. Em boa parte dos casos impede que se leia em todos os casos. É um limite que o próprio autor impõe.
+:::
+
+:::cp me
+No Texto II, o exemplo da geladeira que quebra serve para
+a) provar que os empréstimos são sempre baratos.
+b) criticar a qualidade dos eletrodomésticos.
+c) demonstrar que é impossível poupar.
+d) ilustrar a falta de planejamento do governo.
+e) mostrar a utilidade de uma reserva, ainda que pequena.
+= E | A reserva evita o empréstimo caro. O exemplo apoia a ideia de que o hábito não é inútil.
+:::
+
+:::cp me
+O pronome "Isso", no início do segundo parágrafo do Texto II, retoma
+a) a palavra futuro.
+b) o hábito de pedir empréstimo.
+c) a ideia de que só se poupa quando há dinheiro disponível.
+d) a geladeira quebrada.
+e) a comparação com a piscina.
+= C | Isso encapsula o conteúdo final do primeiro parágrafo. Empréstimo, geladeira e piscina só aparecem depois.
+:::
+
+:::cp ce
+A substituição de "cômoda" por "confortável", no primeiro parágrafo do Texto II, preservaria a ideia de que a frase dispensa quem a diz de examinar o problema.
+= C | Certo. As duas palavras, aplicadas a uma frase, indicam o que é fácil de dizer e poupa esforço de quem fala.
+:::

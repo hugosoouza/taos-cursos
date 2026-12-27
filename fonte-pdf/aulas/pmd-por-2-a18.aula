@@ -1,0 +1,198 @@
+---
+id: pmd-por-2-a18
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Língua Portuguesa
+materia_curta: Português
+assunto: Interpretação e coesão
+etapa: 18
+total: 19
+rotulo: Aula
+titulo: Resolução de prova (SUSEP, Analista, 2025): gramática a serviço do sentido
+tempo: 60
+objetivos: Julgar itens que misturam interpretação e gramática ; Avaliar o efeito da pontuação no sentido ; Conferir concordância, regência e crase dentro do texto ; Resolver itens com mais de uma afirmação
+cobre: 244-2:18
+---
+# Introdução
+
+*"Não, espere."* e *"Não espere."* A vírgula decide se o ônibus vai embora. Gramática em prova moderna raramente aparece sozinha. Ela vem grudada no texto, dentro de uma pergunta sobre sentido.
+
+A videoaula resolve a prova de Analista da SUSEP de 2025. Aqui, os textos e itens são **originais, escritos para treino**, e não reproduzem a prova. O objetivo é juntar as duas metades do seu estudo: o que você aprendeu nas aulas de gramática e o que vem treinando em interpretação. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Vírgula:** *a retirada prejudicaria a correção*? *Alteraria o sentido*? São perguntas distintas.
+- **Concordância:** ache o núcleo. O substantivo mais próximo é isca.
+- **Crase:** troque o feminino por um masculino. Deu *ao*? Há crase.
+- **Item duplo:** a afirmação pode estar certa, e a justificativa, errada.
+:::
+
+# Vírgula que muda e vírgula que não muda
+
+| Caso | Com vírgula | Sem vírgula | Efeito |
+|---|---|---|---|
+| **adjetiva** | *Os seguros, que são caros, protegem.* | *Os seguros que são caros protegem.* | muda: todos ou só alguns |
+| **adjunto curto no início** | *Hoje, há sol.* | *Hoje há sol.* | não muda: vírgula facultativa |
+| **vocativo** | *Vamos ouvir, Pedro.* | *Vamos ouvir Pedro.* | muda: falar com ele ou ouvi-lo |
+| **aposto** | *Meu irmão, Davi, chegou.* | *Meu irmão Davi chegou.* | pode mudar: um só irmão, ou um entre vários |
+| **sujeito e verbo** | *Os seguros, protegem.* (errado) | *Os seguros protegem.* | com vírgula, **erro** |
+
+:::cp ce
+A inserção de uma vírgula logo após "contrato", em "O contrato protege o consumidor", mantém a correção gramatical.
+= E | Errado. Não se separa com vírgula o sujeito, o contrato, do verbo protege.
+:::
+
+# Concordância escondida
+
+O sujeito longo esconde o núcleo. Ponha entre parênteses o que vem com a preposição:
+
+- *O **preço** (das apólices de seguro) **subiu**.*
+- *A **análise** (dos riscos e das perdas) **foi** concluída.*
+- ***Faltam** duas assinaturas.* O sujeito vem depois do verbo.
+- ***Devem** existir motivos. **Deve** haver motivos.* Haver, impessoal, contagia o auxiliar.
+
+:::cp me
+Está correta a concordância em
+a) A divulgação dos resultados das pesquisas surpreenderam os analistas.
+b) Falta poucos documentos para concluir o processo.
+c) A divulgação dos resultados das pesquisas surpreendeu os analistas.
+d) Devem haver outras causas para o problema.
+e) Existe muitas dúvidas sobre o contrato.
+= C | O núcleo é divulgação, no singular. As demais deveriam trazer surpreendeu, faltam, deve haver e existem.
+:::
+
+# Regência e crase em contexto
+
+| Frase | Por que sim ou por que não |
+|---|---|
+| *O cliente tem direito **à** indenização.* | direito **a** + **a** indenização |
+| *O cliente tem direito **a** indenização.* | também correta: sentido genérico, sem artigo |
+| *Entregou o formulário **a** uma atendente.* | antes de *uma*, não há crase |
+| *A cláusula **a que** se refere o texto* | *referir-se a* leva a preposição para antes do relativo |
+| *O prazo **de que** dispomos* | *dispor de* |
+
+:::pegadinha A crase que muda o sentido
+*Chegou **a** noite* (anoiteceu). *Chegou **à** noite* (alguém chegou nesse período). *Bateu **a** porta* (fechou). *Bateu **à** porta* (chamou). Item sobre retirada do acento pode ser questão de **sentido**, e não de erro.
+:::
+
+:::cp ce
+As frases "Saiu a francesa" e "Saiu à francesa" estão gramaticalmente corretas, mas têm sentidos diferentes.
+= C | Certo. Na primeira, a francesa é o sujeito: uma mulher da França saiu. Na segunda, à francesa é locução de modo: alguém saiu sem se despedir.
+:::
+
+# Primeiro texto
+
+:::doc Texto I · A letra miúda
+Todo contrato de seguro traz uma promessa grande e uma letra pequena. A promessa ocupa o folheto. A letra pequena, que quase ninguém lê, diz em que casos a promessa não vale.
+
+Não há, nisso, necessariamente má-fé. Nenhuma empresa cobre todos os riscos do mundo, e é justo que o cliente saiba quais ficaram de fora. O problema começa quando a exceção, escrita para esclarecer, é redigida de modo que ninguém a entenda.
+
+Clareza custa pouco: uma frase curta, um exemplo, um corpo de letra que dispense a lupa. Contrato bom é aquele que se lê antes do acidente, e não depois.
+:::
+
+:::cp ce
+No primeiro parágrafo do Texto I, a retirada das vírgulas que isolam "que quase ninguém lê" prejudicaria a relação de sentido, pois passaria a restringir "a letra pequena".
+= C | Certo. A oração é explicativa: acrescenta um dado sobre a letra pequena. Sem vírgulas, distinguiria uma letra pequena de outra.
+:::
+
+:::cp ce
+Em "Não há, nisso, necessariamente má-fé", a forma verbal "há" poderia ser substituída por "existe", sem alteração do sentido.
+= C | Certo. Má-fé seria o sujeito de existe, no singular. As duas formas estão corretas.
+:::
+
+:::cp ce
+No segundo parágrafo, a expressão "de modo que ninguém a entenda" traz o pronome "a", que retoma "a empresa".
+= E | Errado. O que ninguém entende é a exceção, sujeito de é redigida. Empresa aparece em período anterior e não combina com o sentido.
+:::
+
+:::cp ce
+O autor do Texto I defende que os contratos de seguro não tragam exceções à cobertura.
+= E | Errado. Ele afirma ser justo que o cliente saiba quais riscos ficaram de fora. A crítica é à redação obscura, e não à existência de exceções.
+:::
+
+:::cp me
+Em "Contrato bom é aquele que se lê antes do acidente, e não depois", o autor sugere que
+a) os acidentes acontecem por falta de leitura.
+b) a leitura do contrato evita acidentes.
+c) o contrato só deve ser assinado depois de um acidente.
+d) a clareza permite ao cliente conhecer os limites da cobertura a tempo.
+e) ninguém lê contratos depois de um acidente.
+= D | Quem lê antes sabe com o que pode contar. As demais criam entre leitura e acidente uma relação que o texto não afirma.
+:::
+
+# Item com duas afirmações
+
+*Em "O problema começa quando a exceção é redigida...", o termo "O problema" é sujeito de "começa" **e** introduz uma crítica do autor.*
+
+Julgue cada metade: *o problema* é o sujeito? Sim. Há crítica? Sim. O item está **certo**. Bastaria uma metade falsa para mudar o gabarito. Desconfie quando a primeira parte for fácil: a dificuldade costuma estar na segunda.
+
+# Resumo em pontos-chave
+
+- A mesma vírgula pode ser erro, estilo ou mudança de sentido.
+- Núcleo do sujeito manda no verbo, esteja perto ou longe.
+- Haver, no sentido de existir, não vai ao plural.
+- Crase às vezes separa duas frases corretas com sentidos diferentes.
+- Item duplo: julgue as metades em separado.
+- Criticar a forma não é condenar a existência.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::doc Texto II · Probabilidade
+As pessoas temem mais o avião do que o carro, embora viajem de carro com muito mais frequência e muito menos cuidado. O medo não consulta estatística. Ele se alimenta de imagens, e um acidente aéreo produz imagens que ninguém esquece.
+
+A mesma lógica explica por que se compra guarda-chuva depois da tempestade. Prevenir-se é trabalhar contra a própria cabeça, que só acredita no que já viu.
+:::
+
+:::cp ce
+No Texto II, a conjunção "embora" introduz informação que contrasta com o maior medo de avião.
+= C | Certo. Seria de esperar mais medo daquilo que se faz com mais frequência e menos cuidado. O fato contraria a expectativa.
+:::
+
+:::cp ce
+Em "O medo não consulta estatística", há emprego de linguagem figurada.
+= C | Certo. Consultar é ação humana atribuída ao medo: personificação.
+:::
+
+:::cp ce
+A expressão "A mesma lógica", no segundo parágrafo, retoma a ideia de que as imagens vistas pesam mais do que os dados.
+= C | Certo. É o raciocínio do parágrafo anterior, aplicado agora ao guarda-chuva comprado depois da tempestade.
+:::
+
+:::cp ce
+Em "que só acredita no que já viu", a supressão da vírgula anterior a "que" manteria inalterado o sentido da oração.
+= E | Errado. Com vírgula, a oração explica como é a cabeça de cada um. Sem ela, passaria a restringir, como se houvesse outra cabeça.
+:::
+
+:::cp ce
+A forma "por que", em "explica por que se compra guarda-chuva", está correta, pois equivale a "por qual razão".
+= C | Certo. Na interrogativa indireta, escreve-se separado e sem acento.
+:::
+
+:::cp me
+O trecho "Prevenir-se é trabalhar contra a própria cabeça" significa que a prevenção
+a) provoca dor de cabeça nas pessoas.
+b) é inútil, porque os acidentes acontecem.
+c) depende da compra de guarda-chuvas.
+d) contraria a opinião dos especialistas.
+e) exige agir antes de ter visto o dano, contra a tendência natural.
+= E | A cabeça só acredita no que já viu. Prevenir é agir sem essa prova.
+:::
+
+:::cp me
+Assinale a alternativa em que a retirada do acento grave **não** causa erro, mas muda o sentido.
+a) O guarda bateu à porta.
+b) O cliente se dirigiu à recepção do hotel.
+c) O texto se refere à cláusula final.
+d) A loja abre às oito horas.
+e) A empresa atendeu à solicitação do cliente idoso.
+= A | Bater à porta é chamar; bater a porta é fechá-la com força. Nas letras B, C e D, a retirada causa erro. Na letra E, atender aceita as duas regências, com o mesmo sentido.
+:::
+
+:::cp ce
+O segmento "muito mais frequência e muito menos cuidado" apresenta estrutura paralela, que reforça o contraste entre uso e prudência.
+= C | Certo. A repetição de muito mais e muito menos, seguida de substantivo, equilibra as duas partes.
+:::

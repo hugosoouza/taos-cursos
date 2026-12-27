@@ -1,0 +1,212 @@
+---
+id: pmd-por-2-a14
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Língua Portuguesa
+materia_curta: Português
+assunto: Interpretação e coesão
+etapa: 14
+total: 19
+rotulo: Aula
+titulo: Resolução de prova (CNJ, Analista, 2024): equivalência e transformação de estruturas
+tempo: 60
+objetivos: Transformar oração em nome e nome em oração ; Julgar reescritas em texto de tema jurídico ; Conferir correção e sentido em cada etapa ; Reconhecer transformações que alteram o que foi dito
+cobre: 244-2:14
+---
+# Introdução
+
+A Constituição diz que *"ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória"* (art. 5º, LVII). Um jornal resume: *"Todo réu é inocente"*. Parece o mesmo e não é. A Constituição fala em **ser considerado**, e fixa um **até quando**. O resumo transformou uma regra de tratamento em afirmação de fato.
+
+**Equivalência e transformação de estruturas** é item do programa e o ponto em que a gramática encontra a leitura. A videoaula resolve a prova de Analista do CNJ de 2024. Os textos e itens daqui são **originais, para treino**, e não reproduzem a prova. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Reescrita inteira:** vá termo a termo. Quem? Fez o quê? Quando? Com que certeza?
+- **Nome no lugar de verbo:** quem era sujeito vira *de* ou *por*.
+- **Dupla negação:** *não é impossível* não é o mesmo que *é certo*.
+- **Texto jurídico:** *pode* e *deve*, *salvo* e *inclusive* mudam direitos.
+:::
+
+# Verbo que vira nome
+
+| Oração | Nome |
+|---|---|
+| *O juiz **decidiu** rápido.* | *a rápida **decisão** do juiz* |
+| *O tribunal **anulou** a sentença.* | *a **anulação** da sentença **pelo** tribunal* |
+| *O réu **confia** na defesa.* | *a **confiança** do réu na defesa* |
+| *A lei **é clara**.* | *a **clareza** da lei* |
+
+Três ajustes acontecem juntos: o **advérbio** vira adjetivo (*rapidamente → rápida*), o **sujeito** vira *de* ou *por*, e o **tempo verbal some**. Este último é um perigo: *a anulação da sentença* já ocorreu ou ainda vai ocorrer? Quem transforma precisa cuidar para não perder a informação.
+
+:::pegadinha Quem age, quem sofre
+*A crítica **do** advogado* pode ser a que ele fez ou a que ele recebeu. *A crítica **ao** advogado* só pode ser a que ele recebeu. É a diferença entre **adjunto** (quem age) e **complemento nominal** (quem sofre). A banca troca *do* por *ao* e pergunta se o sentido mudou.
+:::
+
+:::cp ce
+A expressão "a defesa do réu pelo advogado" equivale, em sentido, à oração "o advogado defende o réu".
+= C | Certo. O réu é quem recebe a ação, e pelo advogado indica quem age.
+:::
+
+:::cp me
+A forma nominal correspondente a "Os peritos analisaram cuidadosamente a carta" é
+a) a carta cuidadosa dos peritos.
+b) a análise da carta aos peritos cuidadosos.
+c) o cuidado dos peritos analisados.
+d) a cuidadosa análise da carta pelos peritos.
+e) a análise dos peritos pela carta.
+= D | O advérbio vira adjetivo, o objeto vem com de, e o agente, com por.
+:::
+
+# Que e para que
+
+Uma oração desenvolvida pode virar infinitivo, e o contrário também vale:
+
+- *Convém **que se ouçam** as partes. → Convém **ouvir** as partes.*
+- *Estudou **para que fosse aprovado**. → Estudou **para ser aprovado**.*
+- *Ao **chegar**, assinou. → **Quando chegou**, assinou.*
+- *Os documentos **recebidos ontem**. → Os documentos **que foram recebidos ontem**.*
+
+**Confira o sujeito.** *Pediu **para sair*** pode ser ele mesmo sair. *Pediu **que saíssem*** é sobre os outros. A forma reduzida só é equivalente se continuar claro de quem se fala.
+
+# Negações que se somam
+
+| Expressão | Vale por | Não vale por |
+|---|---|---|
+| ***não é impossível*** | é possível | é certo |
+| ***não raro*** | com alguma frequência | raramente |
+| ***ninguém ignora*** | todos sabem | ninguém sabe |
+| ***não deixou de comparecer*** | compareceu | faltou |
+| ***nada impede que*** | é permitido, é viável | é obrigatório |
+
+:::cp ce
+"Não raro, o recurso é aceito" significa que o recurso é aceito com alguma frequência.
+= C | Certo. Não raro nega a raridade. Não chega a significar sempre, e o item não afirma isso.
+:::
+
+:::cp ce
+A reescrita de "Ninguém ignora que o prazo é curto" como "Ninguém sabe que o prazo é curto" preserva o sentido.
+= E | Errado. Ignorar é não saber. Ninguém ignora equivale a todos sabem, o oposto da reescrita.
+:::
+
+# Palavras que mudam o alcance
+
+- ***salvo, exceto*** retiram; ***inclusive*** inclui.
+- ***até*** pode marcar limite de tempo: *até sexta-feira*.
+- ***ou*** abre alternativa; ***e*** exige os dois.
+- ***a partir de*** inclui o ponto inicial; ***depois de***, em regra, não.
+- ***preferencialmente*** não é *obrigatoriamente*; ***exclusivamente*** não é *principalmente*.
+
+:::exemplo O e e o ou
+*Será aceito RG **ou** passaporte.* Basta um. *Serão aceitos RG **e** passaporte.* A frase é ambígua: aceitam-se os dois tipos, ou exigem-se os dois? Se o original usa *ou*, a troca por *e* não é segura.
+:::
+
+# Primeiro texto
+
+:::doc Texto I · O silêncio e a pergunta
+A Constituição assegura ao preso o direito de permanecer calado. Muita gente lê a regra como prêmio ao culpado. É um engano compreensível, porque só se costuma ouvir falar dela nos filmes, e quase sempre na boca do vilão.
+
+O direito nasceu para proteger quem ainda não foi julgado. Se o silêncio valesse como confissão, a pergunta do Estado viraria uma armadilha: responder mal condenaria, e não responder também. Por isso, o Código de Processo Penal determina que o silêncio não pode ser interpretado em prejuízo da defesa.
+
+O policial que informa esse direito não está ajudando o suspeito a escapar. Está cuidando para que a prova, quando vier, permaneça de pé.
+:::
+
+:::doc O que a lei diz
+**Constituição Federal, art. 5º, LXIII:** *o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado.*
+
+**Código de Processo Penal, art. 186, parágrafo único:** *O silêncio, que não importará em confissão, não poderá ser interpretado em prejuízo da defesa.*
+:::
+
+:::cp ce
+No primeiro parágrafo do Texto I, o autor atribui aos filmes parte da responsabilidade pela má compreensão do direito ao silêncio.
+= C | Certo. A oração iniciada por porque explica o engano: só se costuma ouvir falar da regra nos filmes, na boca do vilão.
+:::
+
+:::cp ce
+A substituição de "o silêncio não pode ser interpretado em prejuízo da defesa" por "o silêncio deve ser interpretado em benefício da defesa" preserva o sentido do trecho.
+= E | Errado. Proibir que prejudique não é obrigar que beneficie. Entre os dois há a leitura neutra. A troca cria uma regra nova.
+:::
+
+:::cp ce
+Em "Se o silêncio valesse como confissão", o verbo indica situação hipotética, contrária ao que o autor afirma sobre a lei.
+= C | Certo. O imperfeito do subjuntivo monta a hipótese para mostrar o absurdo. Na lei, o silêncio não vale como confissão.
+:::
+
+:::cp me
+A expressão "permaneça de pé", no último período do Texto I, significa que a prova
+a) fique guardada em local alto.
+b) seja apresentada oralmente.
+c) dispense a presença do suspeito.
+d) seja produzida com rapidez.
+e) continue válida.
+= E | Sentido figurado: a prova obtida com respeito aos direitos resiste a questionamento.
+:::
+
+# Resumo em pontos-chave
+
+- Transformar é conferir quem age, quem sofre, quando e com que certeza.
+- Verbo em nome: advérbio vira adjetivo, e o tempo pode sumir.
+- Crítica do advogado é ambígua; crítica ao advogado, não.
+- Não é impossível: possível, e não certo.
+- Não prejudicar é diferente de beneficiar.
+- Salvo retira; inclusive inclui; ou basta um.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A oração "É necessário que se cumpram os prazos" pode ser reescrita, com correção e mesmo sentido, como "É necessário o cumprimento dos prazos".
+= C | Certo. A oração vira nome e continua sujeito. Necessário concorda com cumprimento, no masculino.
+:::
+
+:::cp ce
+"O juiz ouviu todas as testemunhas, inclusive a vizinha" tem o mesmo sentido de "O juiz ouviu todas as testemunhas, salvo a vizinha".
+= E | Errado. Inclusive põe a vizinha entre as pessoas ouvidas. Salvo a retira.
+:::
+
+:::cp ce
+A reescrita de "Nada impede que o advogado acompanhe a perícia" como "O advogado é obrigado a acompanhar a perícia" altera o sentido original.
+= C | Certo. O original permite; a reescrita obriga. Como o item afirma que há alteração, ele está certo.
+:::
+
+:::cp ce
+Em "Concluída a audiência, as partes deixaram a sala", a oração reduzida pode ser desenvolvida como "Embora a audiência tenha sido concluída".
+= E | Errado. A relação é de tempo: depois que a audiência foi concluída. Embora introduziria um obstáculo que não existe.
+:::
+
+:::cp me
+A frase equivalente a "O tribunal não deixou de examinar nenhum pedido" é
+a) O tribunal não examinou nenhum pedido.
+b) O tribunal deixou de examinar alguns pedidos.
+c) O tribunal examinou todos os pedidos.
+d) O tribunal examinou apenas um pedido.
+e) O tribunal negou todos os pedidos.
+= C | Não deixar de examinar é examinar, e nenhum estende a afirmação a todos os pedidos.
+:::
+
+:::cp me
+Há mudança de sentido na passagem de
+a) "a chegada do juiz" para "o juiz chegou".
+b) "a denúncia do vizinho feita por Marta" para "a denúncia de Marta feita pelo vizinho".
+c) "o respeito à lei" para "respeitar a lei".
+d) "a leitura da sentença pelo juiz" para "o juiz leu a sentença".
+e) "ao sair" para "quando saiu", com o mesmo sujeito.
+= B | Na primeira versão, Marta denuncia o vizinho. Na segunda, o vizinho denuncia Marta. Os papéis se inverteram.
+:::
+
+:::cp me
+"O servidor pode, a pedido, ser transferido." Assinale a reescrita que respeita o conteúdo.
+a) É possível a transferência do servidor, desde que ele a solicite.
+b) O servidor deve ser transferido, ainda que não peça.
+c) O servidor será transferido, mesmo contra a vontade.
+d) É proibida a transferência a pedido do servidor.
+e) A transferência do servidor é obrigatória quando solicitada.
+= A | Pode indica possibilidade, e a pedido, a condição. A letra E transforma possibilidade em obrigação.
+:::
+
+:::cp ce
+Na frase "O réu, que é primário, terá o pedido analisado", a retirada das vírgulas manteria inalterada a informação sobre o réu.
+= E | Errado. Com vírgulas, há um réu, e acrescenta-se que ele é primário. Sem elas, a oração passa a distinguir um réu primário entre outros.
+:::
