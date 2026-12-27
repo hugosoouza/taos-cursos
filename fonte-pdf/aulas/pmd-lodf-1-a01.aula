@@ -1,0 +1,230 @@
+---
+id: pmd-lodf-1-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Lei Orgânica do Distrito Federal
+materia_curta: Lei Orgânica do DF
+assunto: Fundamentos da LODF
+etapa: 1
+total: 39
+rotulo: Aula
+titulo: Introdução à Lei Orgânica do DF
+tempo: 60
+objetivos: Explicar o que é a Lei Orgânica do DF e o seu lugar entre as leis ; Descrever a promulgação e o preâmbulo ; Reconhecer a divisão da lei em títulos ; Aplicar o rito de emenda
+cobre: 15962-1:1
+---
+# Introdução
+
+A Lei Orgânica do Distrito Federal tem nome de lei de **Município**, conteúdo de Constituição de **Estado** e trezentos e tantos artigos de quem não quis deixar nada de fora. Tem regra sobre orçamento, sobre cemitério, sobre cartaz na rua e até sobre a primeira via da carteira de identidade.
+
+A boa notícia: a prova costuma usar as **mesmas palavras** da lei. Quem conhece o texto percebe a palavra trocada. Nesta aula, o mapa geral: o que é a lei, de onde veio e como se muda. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Aprovação do texto original:** dois turnos, **dez dias**, **dois terços** (CF, art. 32).
+- **Emenda à Lei Orgânica:** dois turnos, **dez dias**, **três quintos** (LODF, art. 70).
+- **Quem promulga:** a própria **Câmara Legislativa**. Não há sanção do governador.
+- **Iniciativa popular de emenda:** **1%** dos eleitores, em **três** zonas, com **0,3%** em cada uma.
+:::
+
+# O que é a Lei Orgânica
+
+O DF não tem Constituição própria. A Constituição Federal determinou que ele fosse regido por uma **lei orgânica**.
+
+:::doc Constituição Federal, art. 32
+O Distrito Federal, vedada sua divisão em Municípios, reger-se-á por **lei orgânica**, votada em **dois turnos** com interstício mínimo de **dez dias**, e aprovada por **dois terços** da Câmara Legislativa, que a **promulgará**, atendidos os princípios estabelecidos nesta Constituição.
+:::
+
+**Interstício** é o intervalo entre as duas votações. **Promulgar** é declarar oficialmente que a norma existe. Quem promulgou foi a Câmara, em **8 de junho de 1993**.
+
+Apesar do nome, o Supremo Tribunal Federal trata a Lei Orgânica do DF como equivalente às **Constituições dos Estados**. Ela é a norma mais alta do Distrito Federal, abaixo apenas da Constituição Federal.
+
+| Ente | Norma de organização | Aprovação do texto original |
+|---|---|---|
+| **União** | Constituição Federal | Assembleia Constituinte |
+| **Estado** | Constituição Estadual | Assembleia Legislativa |
+| **Município** | lei orgânica | dois terços da Câmara Municipal |
+| **DF** | **lei orgânica** | **dois terços** da Câmara Legislativa |
+
+:::cp me
+A Lei Orgânica do Distrito Federal, em seu texto original, foi
+a) votada em turno único e sancionada pelo governador.
+b) votada em dois turnos, aprovada por dois terços da Câmara Legislativa e promulgada por ela.
+c) aprovada pelo Senado Federal e promulgada pelo presidente da República.
+d) aprovada por maioria simples da Câmara Legislativa, com referendo popular.
+e) editada por decreto do governador nomeado, antes da eleição de 1990.
+= B | É o rito do art. 32 da Constituição Federal. O governador não sanciona nem veta: a promulgação cabe à Câmara.
+:::
+
+:::cp ce
+A Lei Orgânica do Distrito Federal está subordinada à Constituição Federal.
+= C | Certo. O próprio art. 32 manda atender aos princípios da Constituição. O art. 1º da Lei Orgânica repete a ideia, ao falar em princípios constitucionais.
+:::
+
+# O preâmbulo
+
+:::doc Preâmbulo da Lei Orgânica
+Sob a proteção de Deus, nós, **Deputados Distritais**, legítimos representantes do povo do Distrito Federal, investidos de **Poder Constituinte**, respeitando os preceitos da Constituição (...), promulgamos a presente Lei Orgânica, que constitui a **Lei Fundamental** do Distrito Federal, com o objetivo de organizar o exercício do poder, fortalecer as instituições democráticas e os direitos da pessoa humana.
+:::
+
+Três objetivos aparecem ali: **organizar o poder**, **fortalecer as instituições democráticas** e **fortalecer os direitos da pessoa humana**.
+
+O preâmbulo não cria regra obrigatória. No julgamento da ADI 2.076, o STF decidiu que o preâmbulo da Constituição Federal não tem força normativa, e a mesma lógica vale para os textos locais.
+
+:::cp ce
+O preâmbulo da Lei Orgânica a chama de Lei Fundamental do Distrito Federal.
+= C | Certo. É a expressão do texto, que também indica os objetivos: organizar o exercício do poder e fortalecer as instituições democráticas e os direitos da pessoa humana.
+:::
+
+# O mapa da lei
+
+| Título | Assunto |
+|---|---|
+| **I** | fundamentos: autonomia, valores, objetivos, petição, soberania popular |
+| **II** | organização do DF: Regiões Administrativas, competências, vedações, administração, servidores, bens |
+| **III** | Poderes: Legislativo, Executivo, funções essenciais à Justiça e **segurança pública** |
+| **IV** | tributação e orçamento |
+| **V** | ordem econômica |
+| **VI** | ordem social e meio ambiente |
+| **VII** | política urbana e rural |
+| **VIII** | disposições gerais |
+
+No fim, há o **Ato das Disposições Transitórias**, com numeração própria. Por isso existem **dois** artigos 1º na Lei Orgânica: o do corpo e o das transitórias.
+
+:::exemplo Onde está a PMDF
+A Polícia Militar aparece no **Título III**, no capítulo da **segurança pública**. O **Título II** ainda traz o nome de um capítulo sobre servidores militares, mas o seu único artigo foi **revogado** pela Emenda nº 80/2014. Material antigo que cite o art. 45 está vencido.
+:::
+
+:::cp me
+Na estrutura da Lei Orgânica do Distrito Federal, a segurança pública é tratada no título dedicado
+a) à ordem econômica.
+b) à tributação e ao orçamento.
+c) à política urbana e rural.
+d) à organização dos Poderes.
+e) às disposições transitórias.
+= D | O Título III reúne o Legislativo, o Executivo, as funções essenciais à Justiça e a segurança pública.
+:::
+
+# Como se emenda
+
+:::doc Lei Orgânica do DF, art. 70
+A Lei Orgânica poderá ser emendada mediante proposta: I - de **um terço**, no mínimo, dos membros da Câmara Legislativa; II - do **Governador** do Distrito Federal; III - de **cidadãos**, mediante iniciativa popular assinada, no mínimo, por **um por cento** dos eleitores do Distrito Federal distribuídos em, pelo menos, **três zonas eleitorais**, com não menos de **três décimos por cento** do eleitorado de cada uma delas.
+:::
+
+A votação tem **dois turnos**, com intervalo mínimo de **dez dias**, e a aprovação exige **três quintos** dos deputados distritais. Quem promulga é a **Mesa Diretora** da Câmara, com número de ordem.
+
+:::exemplo Quantos votos são
+A Câmara tem **24** deputados. Um terço são **8** assinaturas para propor. Três quintos de 24 são **14,4**: como não existe voto quebrado, são necessários **15**. Dois terços seriam **16**.
+:::
+
+
+:::pegadinha De dois terços para três quintos
+Até 2024, a emenda também exigia **dois terços**. A **Emenda à Lei Orgânica nº 131/2024** reduziu para **três quintos**. Material antigo traz o número velho. E os dois terços continuam certos em **outra** pergunta: a da aprovação do texto **original**, no art. 32 da Constituição Federal.
+:::
+
+:::cp ce
+A emenda à Lei Orgânica do Distrito Federal depende do voto favorável de três quintos dos deputados distritais, em dois turnos.
+= C | Certo. É a redação atual do art. 70, § 1º, dada pela Emenda nº 131/2024. Antes dela, o quórum era de dois terços.
+:::
+
+## O que não pode
+
+- **Conteúdo:** proposta que **ferir princípios da Constituição Federal** não é votada.
+- **Repetição:** matéria rejeitada ou prejudicada não volta na **mesma sessão legislativa**, que é o ano de trabalho da Câmara.
+- **Momento:** nada de emenda durante **intervenção federal**, **estado de defesa** ou **estado de sítio**.
+
+:::cp me
+Com intervenção federal decretada no Distrito Federal, um deputado distrital pretende levar à votação uma proposta de emenda à Lei Orgânica. A votação
+a) não pode ocorrer enquanto durar a intervenção.
+b) pode ocorrer, desde que haja quórum de dois terços.
+c) pode ocorrer, com autorização do interventor.
+d) só pode ocorrer em turno único.
+e) depende de sanção do presidente da República.
+= A | O art. 70, § 5º, proíbe emendar a Lei Orgânica na vigência de intervenção federal, estado de defesa ou estado de sítio. Nenhum quórum supera a proibição.
+:::
+
+# Quando uma lei contraria a Lei Orgânica
+
+Lei distrital que contraria a Lei Orgânica pode ser derrubada em **ação direta de inconstitucionalidade** no **TJDFT** (Lei nº 11.697/2008, art. 8º, I, *n*). É por isso que o texto oficial traz tantas notas de artigos declarados inconstitucionais.
+
+| A lei distrital contraria... | Onde se discute, em ação direta |
+|---|---|
+| a **Lei Orgânica** | **TJDFT** |
+| a **Constituição Federal**, em matéria de **Estado** | **STF** |
+| a Constituição Federal, em matéria de **Município** | não cabe ação direta no STF (**Súmula 642**) |
+
+:::cp ce
+O Tribunal de Justiça do Distrito Federal e dos Territórios pode julgar ação direta contra lei distrital que ofenda a Lei Orgânica.
+= C | Certo. A competência está na lei de organização judiciária do DF. A Lei Orgânica funciona, nesse controle, como a Constituição Estadual funciona nos Estados.
+:::
+
+:::cp ce
+A Lei Orgânica do Distrito Federal é uma lei ordinária e pode ser alterada por outra lei ordinária posterior.
+= E | Errado. Só muda por emenda, com rito mais difícil: dois turnos, intervalo mínimo de dez dias e três quintos dos votos. É a norma mais alta do DF.
+:::
+
+# Resumo em pontos-chave
+
+- LODF: norma de organização do DF, promulgada em 8 de junho de 1993.
+- Texto original: dois turnos, dez dias, dois terços, promulgação pela Câmara.
+- Emenda: dois turnos, dez dias, três quintos, promulgação pela Mesa Diretora.
+- Propõem emenda: um terço dos deputados, governador e cidadãos.
+- Iniciativa popular: 1% do eleitorado, três zonas, 0,3% em cada uma.
+- Sem emenda em intervenção federal, estado de defesa e estado de sítio.
+- Lei distrital contra a LODF: ação direta no TJDFT.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Podem propor emenda à Lei Orgânica do Distrito Federal
+a) apenas o governador e o presidente da Câmara Legislativa.
+b) qualquer deputado distrital, individualmente.
+c) o Tribunal de Contas e o Tribunal de Justiça.
+d) os administradores regionais, em conjunto.
+e) um terço dos deputados distritais, o governador e os cidadãos, por iniciativa popular.
+= E | São os três incisos do art. 70. Um deputado sozinho pode apresentar projeto de lei, mas não proposta de emenda.
+:::
+
+:::cp ce
+A emenda à Lei Orgânica é promulgada pelo governador do Distrito Federal, depois de sancionada.
+= E | Errado. Quem promulga é a Mesa Diretora da Câmara Legislativa, pelo art. 70, § 2º. Emenda não passa por sanção nem por veto.
+:::
+
+:::cp ce
+Entre os dois turnos de votação de uma emenda à Lei Orgânica, deve haver intervalo mínimo de dez dias.
+= C | Certo. O art. 70, § 1º, exige o interstício. É o mesmo intervalo que a Constituição Federal pediu para a aprovação do texto original.
+:::
+
+:::cp me
+Uma proposta de emenda à Lei Orgânica recebeu 14 votos favoráveis em cada turno, com os 24 deputados presentes. A proposta foi
+a) aprovada, porque superou a maioria absoluta de 13 votos.
+b) aprovada, porque bastava a maioria dos presentes.
+c) rejeitada, porque três quintos de 24 exigem 15 votos.
+d) rejeitada, porque eram necessários 20 votos.
+e) aprovada, desde que o governador a sancione.
+= C | Três quintos de 24 são 14,4, e o arredondamento é para cima. Maioria absoluta serve, por exemplo, para lei complementar.
+:::
+
+:::cp ce
+Proposta de emenda rejeitada em março pode ser reapresentada em agosto do mesmo ano.
+= E | Errado. A matéria rejeitada ou prejudicada não pode ser objeto de nova proposta na mesma sessão legislativa, pelo art. 70, § 4º.
+:::
+
+:::cp me
+A iniciativa popular para emendar a Lei Orgânica exige a assinatura de, no mínimo,
+a) cinco por cento dos eleitores do DF, em todas as zonas eleitorais.
+b) um por cento dos eleitores do país, em cinco Estados.
+c) dez por cento dos eleitores de uma única zona eleitoral.
+d) um por cento dos eleitores do DF, em pelo menos três zonas eleitorais, com três décimos por cento em cada uma.
+e) metade dos eleitores de cada Região Administrativa.
+= D | É o art. 70, III. A exigência de cinco Estados é da iniciativa popular de lei federal, no art. 61, § 2º, da Constituição.
+:::
+
+:::cp ce
+Na numeração da Lei Orgânica, as disposições transitórias continuam a contagem dos artigos do texto principal.
+= E | Errado. Elas têm numeração própria, que recomeça no art. 1º. Citar apenas o número, sem dizer que é do ato transitório, leva ao artigo errado.
+:::
