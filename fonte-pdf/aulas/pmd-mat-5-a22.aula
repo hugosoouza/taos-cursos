@@ -1,0 +1,223 @@
+---
+id: pmd-mat-5-a22
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 22
+total: 24
+rotulo: Aula
+titulo: Circunferência: ângulos, tangentes e posições
+tempo: 60
+objetivos: Relacionar ângulo central e inscrito ; Usar o triângulo inscrito na semicircunferência ; Aplicar as propriedades da reta tangente ; Reconhecer posições relativas
+cobre: 2684-5:22
+---
+# Introdução
+
+Imagine uma fileira circular que passa pelas duas pontas do palco. Dois espectadores sentados nela, em pontos diferentes, veem o palco **sob o mesmo ângulo**. O preço do ingresso pode ser outro, mas a geometria é democrática: é a propriedade do **ângulo inscrito**.
+
+Nesta aula, os ângulos na circunferência, as retas tangentes e as posições entre retas e círculos. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Central:** mede **o arco**. **Inscrito:** mede **metade** do arco.
+- **Diâmetro como lado:** o triângulo inscrito é **retângulo**.
+- **Tangente:** perpendicular ao **raio** no ponto de contato.
+- Do mesmo ponto externo, as duas tangentes têm o **mesmo comprimento**.
+:::
+
+# Central e inscrito
+
+:::fig O ângulo central (vermelho) e o inscrito (azul) olham o mesmo arco. O central é o dobro.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 204" style="width:65mm;font-family:Inter,sans-serif"><circle cx="130" cy="100" r="82" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><line x1="130" y1="100" x2="58.985916889676034" y2="141.0" stroke="#b4412f" stroke-width="1.6" /><line x1="130" y1="100" x2="201.01408311032395" y2="141.00000000000003" stroke="#b4412f" stroke-width="1.6" /><line x1="115.76084943131171" y1="19.24576425299894" x2="58.985916889676034" y2="141.0" stroke="#2f6cc4" stroke-width="1.6" /><line x1="115.76084943131171" y1="19.24576425299894" x2="201.01408311032395" y2="141.00000000000003" stroke="#2f6cc4" stroke-width="1.6" /><circle cx="130" cy="100" r="3.2" fill="#b4412f"/><text x="130" y="124" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">2α</text><text x="119" y="44" font-size="12" fill="#2f6cc4" text-anchor="middle" font-weight="600">α</text><text x="130" y="196" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">arco</text></svg>
+:::
+
+:::doc Os dois ângulos
+**Central:** vértice no **centro**. Mede o mesmo que o arco. **Inscrito:** vértice na **circunferência**. Mede a **metade** do arco.
+:::
+
+:::exemplo O mesmo arco
+Arco de **110°**. Central: **110°**. Inscrito: **55°**. Todos os inscritos que olham esse arco medem **55°**.
+:::
+
+:::cp me
+Um ângulo inscrito mede 38°. O ângulo central que determina o mesmo arco mede
+a) 19°.
+b) 38°.
+c) 76°.
+d) 142°.
+e) 152°.
+= C | O central é o dobro do inscrito: 2 × 38 = 76.
+:::
+
+:::cp ce
+Dois ângulos inscritos na mesma circunferência, que determinam o mesmo arco, são iguais.
+= C | Certo. Cada um mede a metade do mesmo arco, seja qual for a posição do vértice.
+:::
+
+:::doc Semicircunferência
+Se um lado do triângulo inscrito é o **diâmetro**, o ângulo oposto a ele mede **90°**: é metade de um arco de 180°.
+:::
+
+:::exemplo Do diâmetro a Pitágoras
+Triângulo inscrito com um lado igual ao diâmetro, de **26 cm**, e outro de **10 cm**. É retângulo. O terceiro: √(676 − 100) = **24 cm**.
+:::
+
+:::cp ce
+Um triângulo retângulo de catetos 6 cm e 8 cm está inscrito em uma circunferência. O raio dela é de 5 cm.
+= C | Certo. A hipotenusa, de 10 cm, é o diâmetro.
+:::
+
+## Quadrilátero inscrito
+
+Os ângulos **opostos** somam **180°**, porque os dois arcos, juntos, completam a volta.
+
+:::cp me
+Em um quadrilátero inscrito em uma circunferência, um ângulo mede 85°. O ângulo oposto a ele mede
+a) 5°.
+b) 85°.
+c) 95°.
+d) 105°.
+e) 170°.
+= C | Os opostos somam 180: 180 − 85 = 95.
+:::
+
+# A tangente
+
+:::fig Do ponto P saem duas tangentes de mesmo comprimento, perpendiculares aos raios nos pontos de contato.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 200" style="width:79mm;font-family:Inter,sans-serif"><circle cx="130" cy="100" r="82" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><line x1="290" y1="100" x2="172.025" y2="29.58764756805806" stroke="#b4412f" stroke-width="1.8" /><line x1="290" y1="100" x2="172.025" y2="170.41235243194194" stroke="#b4412f" stroke-width="1.8" /><line x1="130" y1="100" x2="172.025" y2="29.58764756805806" stroke="#2f6cc4" stroke-width="1.6" /><line x1="130" y1="100" x2="172.025" y2="170.41235243194194" stroke="#2f6cc4" stroke-width="1.6" /><line x1="130" y1="100" x2="290" y2="100" stroke="#0b2a5b" stroke-width="1.6" stroke-dasharray="5 3"/><circle cx="130" cy="100" r="3.2" fill="#b4412f"/><text x="300" y="104" font-size="13" fill="#0b2a5b" text-anchor="start" font-weight="600">P</text><text x="238" y="44" font-size="12" fill="#b4412f" text-anchor="start" font-weight="600">tangente</text><text x="140" y="56" font-size="13" fill="#2f6cc4" text-anchor="end" font-weight="600">r</text></svg>
+:::
+
+:::doc Propriedades
+- A tangente toca a circunferência em **um** ponto e é **perpendicular** ao raio nele.
+- Do mesmo ponto externo, os dois segmentos tangentes são **iguais**.
+:::
+
+:::exemplo O comprimento da tangente
+Raio **7 cm**, ponto P a **25 cm** do centro. Tangente: √(625 − 49) = **24 cm**.
+:::
+
+:::pegadinha Quem é a hipotenusa
+A hipotenusa é a distância de **P ao centro**, e não a tangente. O ângulo reto fica no ponto de **contato**.
+:::
+
+:::cp me
+De um ponto a 17 cm do centro de uma circunferência traça-se uma tangente de 15 cm. O raio da circunferência mede
+a) 2 cm.
+b) 8 cm.
+c) 9 cm.
+d) 16 cm.
+e) 22,7 cm.
+= B | 289 − 225 = 64, e a raiz é 8.
+:::
+
+:::exemplo Circunferência dentro do triângulo
+Em um triângulo **retângulo**, o raio da circunferência inscrita é **(b + c − a) ÷ 2**. No 3-4-5: (3 + 4 − 5) ÷ 2 = **1**.
+:::
+
+:::cp ce
+O raio da circunferência inscrita em um triângulo retângulo de lados 6, 8 e 10 é igual a 4.
+= E | Errado. (6 + 8 − 10) ÷ 2 = 2. O valor 4 esquece a divisão.
+:::
+
+# Posições
+
+| Reta e circunferência | Pontos comuns | Distância ao centro |
+|---|---|---|
+| **Secante** | 2 | menor que r |
+| **Tangente** | 1 | igual a r |
+| **Externa** | 0 | maior que r |
+
+Entre **duas circunferências**, compare a distância **d** entre os centros com os raios:
+
+- **d = R + r:** tangentes **por fora**.
+- **d = R − r:** tangentes **por dentro**.
+- **Entre os dois valores:** cortam-se em 2 pontos.
+- **d maior que R + r:** separadas.
+
+:::cp ce
+Duas circunferências de raios 5 cm e 3 cm, com centros a 7 cm um do outro, cortam-se em dois pontos.
+= C | Certo. 7 está entre 5 − 3 = 2 e 5 + 3 = 8.
+:::
+
+:::cp ce
+Duas circunferências de raios 9 cm e 4 cm, com centros a 5 cm um do outro, são tangentes por fora.
+= E | Errado. A distância é igual à diferença dos raios: 9 − 4 = 5. São tangentes por dentro.
+:::
+
+# Resumo em pontos-chave
+
+- Central igual ao arco; inscrito, metade.
+- Ângulo inscrito na semicircunferência: 90°.
+- Triângulo retângulo inscrito: a hipotenusa é o diâmetro.
+- Quadrilátero inscrito: opostos somam 180°.
+- Tangente perpendicular ao raio.
+- Tangentes do mesmo ponto: iguais.
+- Duas circunferências: compare d com R + r e R − r.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um triângulo está inscrito em uma circunferência, e um dos seus lados é o diâmetro. Um dos ângulos mede 28°. O maior dos outros dois mede
+a) 56°.
+b) 62°.
+c) 118°.
+d) 152°.
+e) 90°.
+= E | O ângulo oposto ao diâmetro é reto. O terceiro mede 62°, e o maior é o de 90°.
+:::
+
+:::cp ce
+Um ângulo inscrito que determina um arco de 180° é reto.
+= C | Certo. É a metade de 180: o ângulo da semicircunferência mede 90°.
+:::
+
+:::cp me
+A distância do ponto P ao centro de uma circunferência é de 20 cm, e o raio mede 12 cm. O segmento tangente traçado de P mede
+a) 16 cm.
+b) 8 cm.
+c) 14 cm.
+d) 23,3 cm.
+e) 32 cm.
+= A | 400 − 144 = 256, e a raiz é 16. O valor 23,3 soma os quadrados.
+:::
+
+:::cp ce
+O ângulo inscrito mede o dobro do central que determina o mesmo arco.
+= E | Errado. É o contrário: o central mede o dobro do inscrito.
+:::
+
+:::cp me
+Dois discos de raios 7 cm e 4 cm encostam um no outro, por fora. A distância entre os centros é de
+a) 3 cm.
+b) 5,5 cm.
+c) 14 cm.
+d) 11 cm.
+e) 22 cm.
+= D | Tangentes por fora: 7 + 4 = 11. O valor 3 seria a distância com um dentro do outro.
+:::
+
+:::cp ce
+Uma reta que passa a 6 cm do centro de uma circunferência de 6 cm de raio é secante.
+= E | Errado. A distância é igual ao raio: a reta é tangente e toca um só ponto.
+:::
+
+:::cp me
+Os vértices de um triângulo dividem a circunferência em arcos de 100°, 120° e 140°. O menor ângulo do triângulo mede
+a) 40°.
+b) 50°.
+c) 60°.
+d) 70°.
+e) 100°.
+= B | Cada ângulo é metade do arco oposto: 50, 60 e 70 graus.
+:::
+
+:::cp ce
+Se de um ponto externo saem duas tangentes a uma circunferência, e uma delas mede 9 cm, a outra também mede 9 cm.
+= C | Certo. Os segmentos tangentes traçados do mesmo ponto têm o mesmo comprimento.
+:::

@@ -1,0 +1,215 @@
+---
+id: pmd-mat-5-a13
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 13
+total: 24
+rotulo: Aula
+titulo: Polígonos regulares: área, apótema e polígonos na circunferência
+tempo: 60
+objetivos: Calcular a área de um polígono regular pelo apótema ; Calcular a área do hexágono regular ; Relacionar lado e raio nos polígonos inscritos ; Comparar inscrito e circunscrito
+cobre: 2684-5:13
+---
+# Introdução
+
+A pizza que vem em caixa quadrada levanta duas questões. A primeira é por que a caixa é quadrada. A segunda é como ligar o tamanho de uma ao da outra, e esta tem fórmula: a pizza está **inscrita** na caixa, e o lado da caixa é o **diâmetro** da pizza.
+
+Nesta aula, os polígonos regulares **dentro** e **fora** da circunferência, o apótema e a área. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Área do regular:** semiperímetro × apótema.
+- **Hexágono inscrito:** lado = **raio**.
+- **Quadrado inscrito:** lado = **r√2**. A diagonal é o diâmetro.
+- **Triângulo inscrito:** lado = **r√3**.
+:::
+
+# Apótema e área
+
+:::doc Apótema
+Distância do **centro** ao **meio de um lado** do polígono regular. É o raio da circunferência **inscrita**.
+
+**Área = p × a**, em que *p* é o **semiperímetro** e *a*, o apótema.
+:::
+
+A fórmula nasce de cortar o polígono em **n** triângulos com vértice no centro. Cada um tem base igual ao lado e altura igual ao apótema.
+
+:::exemplo Um octógono
+Lado **10 cm**, apótema de aproximadamente **12 cm**. Semiperímetro: 40. Área: 40 × 12 = **480 cm²**, aproximadamente.
+:::
+
+:::cp me
+Um pentágono regular tem lado de 8 cm e apótema de aproximadamente 5,5 cm. A sua área é de cerca de
+a) 44 cm².
+b) 88 cm².
+c) 110 cm².
+d) 176 cm².
+e) 220 cm².
+= C | O semiperímetro é 20, e 20 × 5,5 = 110. O valor 220 usa o perímetro inteiro.
+:::
+
+# O hexágono regular
+
+As três diagonais maiores cortam o hexágono em **seis triângulos equiláteros**. Daí, tudo se resolve.
+
+:::fig Hexágono regular: ligado ao centro, cada lado forma um triângulo equilátero.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 200" style="width:70mm;font-family:Inter,sans-serif"><polygon points="86.0,178.2 42.0,102.0 86.0,25.8 174.0,25.8 218.0,102.0 174.0,178.2" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><line x1="130" y1="102" x2="86.00000000000003" y2="178.2102355330306" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="4 3"/><line x1="130" y1="102" x2="42.0" y2="102.00000000000001" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="4 3"/><line x1="130" y1="102" x2="85.99999999999996" y2="25.789764466969416" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="4 3"/><line x1="130" y1="102" x2="173.99999999999994" y2="25.78976446696936" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="4 3"/><line x1="130" y1="102" x2="218.0" y2="101.99999999999997" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="4 3"/><line x1="130" y1="102" x2="173.99999999999997" y2="178.2102355330306" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="4 3"/><circle cx="130" cy="102" r="3.2" fill="#b4412f"/><circle cx="86.0" cy="178.2" r="2.6" fill="#0b2a5b"/><circle cx="42.0" cy="102.0" r="2.6" fill="#0b2a5b"/><circle cx="86.0" cy="25.8" r="2.6" fill="#0b2a5b"/><circle cx="174.0" cy="25.8" r="2.6" fill="#0b2a5b"/><circle cx="218.0" cy="102.0" r="2.6" fill="#0b2a5b"/><circle cx="174.0" cy="178.2" r="2.6" fill="#0b2a5b"/></svg>
+:::
+
+| Medida | Fórmula | Lado 4 cm |
+|---|---|---|
+| **Área** | 6 × ℓ²√3/4 = **3ℓ²√3/2** | 24√3 cm² |
+| **Apótema** | ℓ√3/2 | 2√3 cm |
+| **Diagonal maior** | 2ℓ | 8 cm |
+| **Diagonal menor** | ℓ√3 | 4√3 cm |
+
+:::cp ce
+A área de um hexágono regular de lado 2 cm é de 6√3 cm².
+= C | Certo. Seis triângulos de área 4√3/4 = √3 cada um: 6√3.
+:::
+
+:::cp me
+Um hexágono regular tem perímetro de 36 cm. A sua área é de
+a) 9√3 cm².
+b) 18√3 cm².
+c) 36√3 cm².
+d) 54√3 cm².
+e) 108√3 cm².
+= D | O lado é 6. Cada triângulo tem 36√3/4 = 9√3, e os seis, 54√3.
+:::
+
+# Inscritos e circunscritos
+
+:::fig No quadrado inscrito, a diagonal é o diâmetro. No circunscrito, o lado é o diâmetro.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 196" style="width:86mm;font-family:Inter,sans-serif"><circle cx="90" cy="95" r="70" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><polygon points="40.5,45.5 139.5,45.5 139.5,144.5 40.5,144.5" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><line x1="40.5" y1="144.5" x2="139.5" y2="45.5" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="5 3"/><text x="76" y="92" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">2r</text><rect x="200" y="25" width="140" height="140" fill="#c9daf5" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="270" cy="95" r="70" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><line x1="200" y1="95" x2="340" y2="95" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="5 3"/><text x="270" y="88" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">2r</text><text x="90" y="186" font-size="11" fill="#0b2a5b" text-anchor="middle" font-weight="600">quadrado inscrito</text><text x="270" y="186" font-size="11" fill="#0b2a5b" text-anchor="middle" font-weight="600">quadrado circunscrito</text></svg>
+:::
+
+:::doc Inscrito e circunscrito
+**Polígono inscrito:** os vértices estão **na** circunferência, e ele fica dentro. **Polígono circunscrito:** os lados **tocam** a circunferência, e ele fica fora.
+:::
+
+| Polígono inscrito | Lado | Apótema |
+|---|---|---|
+| **Triângulo** | r√3 | r/2 |
+| **Quadrado** | r√2 | r√2/2 |
+| **Hexágono** | **r** | r√3/2 |
+
+:::exemplo O quadrado de dentro
+Circunferência de raio **5 cm**. Diagonal do quadrado: **10**. Área: diagonal² ÷ 2 = 100 ÷ 2 = **50 cm²**. O de fora tem lado 10 e área **100 cm²**: o **dobro**.
+:::
+
+:::cp ce
+O quadrado circunscrito a uma circunferência tem o dobro da área do quadrado inscrito nela.
+= C | Certo. O de fora tem (2r)² = 4r², e o de dentro, (r√2)² = 2r².
+:::
+
+:::cp me
+Uma mesa redonda de 1,20 m de diâmetro é cortada para formar o maior quadrado possível. A área do quadrado é de
+a) 0,36 m².
+b) 0,60 m².
+c) 0,72 m².
+d) 1,13 m².
+e) 1,44 m².
+= C | A diagonal é 1,20: 1,44 ÷ 2 = 0,72. O valor 1,44 é o do quadrado que contém a mesa.
+:::
+
+:::pegadinha Quem está dentro de quem
+*"Quadrado inscrito na circunferência"* e *"circunferência inscrita no quadrado"* são figuras diferentes. **Inscrito** é quem está **dentro**.
+:::
+
+:::cp ce
+Se uma circunferência está inscrita em um quadrado de lado 10 cm, o seu raio é de 10 cm.
+= E | Errado. A circunferência está dentro e toca os quatro lados: o diâmetro é 10, e o raio, 5 cm.
+:::
+
+# O triângulo equilátero
+
+Altura: **ℓ√3/2**. O centro divide a altura em duas partes: **1/3** é o apótema (raio de dentro) e **2/3**, o raio de fora.
+
+:::exemplo Altura 9 cm
+Raio da inscrita: **3 cm**. Raio da circunscrita: **6 cm**.
+:::
+
+:::cp ce
+Em um triângulo equilátero, o raio da circunferência circunscrita é o triplo do raio da inscrita.
+= E | Errado. São dois terços contra um terço da altura: o dobro.
+:::
+
+# Resumo em pontos-chave
+
+- Área do regular: semiperímetro vezes apótema.
+- Hexágono: seis triângulos equiláteros.
+- Hexágono inscrito: lado igual ao raio.
+- Quadrado inscrito: diagonal igual ao diâmetro.
+- Quadrado circunscrito: lado igual ao diâmetro.
+- Equilátero: raios de 1/3 e 2/3 da altura.
+- Inscrito está dentro; circunscrito, fora.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O perímetro de um hexágono regular inscrito em uma circunferência de 14 cm de diâmetro é de
+a) 21 cm.
+b) 28 cm.
+c) 44 cm.
+d) 84 cm.
+e) 42 cm.
+= E | O lado é igual ao raio, 7. São 6 × 7 = 42. O valor 84 usa o diâmetro como lado.
+:::
+
+:::cp ce
+O apótema de um quadrado de lado 8 cm mede 4 cm.
+= C | Certo. É a distância do centro ao meio do lado: metade do lado.
+:::
+
+:::cp me
+Um terreno em forma de hexágono regular tem 20 m de lado. Com √3 = 1,73, a sua área é de
+a) 1.200 m².
+b) 1.038 m².
+c) 692 m².
+d) 519 m².
+e) 173 m².
+= B | 6 × 400 × 1,73 ÷ 4 = 600 × 1,73 = 1.038.
+:::
+
+:::cp ce
+O lado do triângulo equilátero inscrito em uma circunferência é igual ao raio.
+= E | Errado. É r√3. O polígono regular inscrito de lado igual ao raio é o hexágono.
+:::
+
+:::cp me
+Uma porca hexagonal regular tem 1 cm de lado. A distância entre dois lados opostos é de
+a) 1 cm.
+b) 1,5 cm.
+c) 2 cm.
+d) √3 cm.
+e) 2√3 cm.
+= D | São dois apótemas: 2 × √3/2 = √3. O valor 2 é a distância entre vértices opostos.
+:::
+
+:::cp ce
+Com o mesmo perímetro de 12 cm, um hexágono regular tem área maior que a de um quadrado.
+= C | Certo. Hexágono de lado 2: 6√3, cerca de 10,4. Quadrado de lado 3: 9. Quanto mais lados, maior a área.
+:::
+
+:::cp me
+Um círculo está inscrito em um quadrado de 144 cm² de área. O raio do círculo é de
+a) 3 cm.
+b) 6 cm.
+c) 8,5 cm.
+d) 12 cm.
+e) 24 cm.
+= B | O lado do quadrado é 12, igual ao diâmetro. O raio é 6.
+:::
+
+:::cp ce
+A área de um quadrado inscrito em uma circunferência de raio 4 cm é de 64 cm².
+= E | Errado. A diagonal é 8, e 64 ÷ 2 = 32. O valor 64 é o do quadrado circunscrito.
+:::

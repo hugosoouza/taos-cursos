@@ -1,0 +1,198 @@
+---
+id: pmd-mat-5-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 6
+total: 24
+rotulo: Aula
+titulo: Cilindros: problemas resolvidos
+tempo: 60
+objetivos: Resolver problemas de nível e de transferência de líquido ; Calcular tubos e peças vazadas ; Comparar cilindro e prisma ; Aplicar porcentagem às medidas
+cobre: 2684-5:6
+---
+# Introdução
+
+A receita manda usar uma forma redonda de 20 cm, e em casa só há a de 24. A massa fica mais baixa, assa mais depressa e queima enquanto o cozinheiro calcula πr². Os problemas de cilindro são assim: a mesma quantidade em **outro recipiente**.
+
+Nesta aula, os tipos mais trabalhosos, com a solução passo a passo. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Mesmo líquido, outro recipiente:** iguale os volumes. O π cancela.
+- **Peça vazada:** π(R² − r²)h, o de fora menos o de dentro.
+- **Cilindro dentro da caixa:** ocupa **π/4** da base, cerca de 78,5%.
+- **Raio +10%:** volume × 1,21.
+:::
+
+# Trocar de recipiente
+
+:::exemplo A forma de bolo
+A massa enche **6 cm** de uma forma de raio **10 cm**. Em outra, de raio **12 cm**, chega a que altura?
+π × 100 × 6 = π × 144 × h. O π some: h = 600 ÷ 144 = **4,17 cm**, aproximadamente.
+:::
+
+:::exemplo Encher copos
+Uma jarra cilíndrica de raio **6 cm** tem suco até **20 cm**. Quantos copos cilíndricos de raio **3 cm** e altura **10 cm** ela enche?
+Jarra: 36 × 20 = 720π. Copo: 9 × 10 = 90π. 720 ÷ 90 = **8 copos**.
+:::
+
+:::cp me
+A água de um cilindro de raio 5 cm, com nível de 18 cm, é passada para uma caixa de base quadrada de 15 cm de lado. Com π = 3, o nível na caixa será de
+a) 3 cm.
+b) 6 cm.
+c) 9 cm.
+d) 12 cm.
+e) 18 cm.
+= B | Volume: 3 × 25 × 18 = 1.350 cm³. A base da caixa tem 225 cm²: 1.350 ÷ 225 = 6.
+:::
+
+:::cp ce
+Um copo cilíndrico de 6 cm de diâmetro e 10 cm de altura tem a mesma capacidade que dois copos de 3 cm de diâmetro e 10 cm de altura.
+= E | Errado. Com a metade do diâmetro, cada copo pequeno tem um quarto da capacidade. São necessários quatro.
+:::
+
+# O objeto submerso
+
+:::exemplo Pedrinhas no copo
+Em um copo de raio **4 cm**, 10 pedrinhas iguais fazem a água subir **2 cm**. Volume das dez: 16π × 2 = 32π cm³. Cada uma: **3,2π cm³**, cerca de **10 cm³**.
+:::
+
+:::cp ce
+Em um cilindro de raio 10 cm, uma peça submersa que eleva a água em 3 cm tem volume de 300π cm³.
+= C | Certo. 100π × 3 = 300π, que é o volume de água deslocada.
+:::
+
+# Peças vazadas
+
+:::fig Vista de cima de um tubo: raio externo R e raio interno r. O material ocupa a parte escura.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 204" style="width:65mm;font-family:Inter,sans-serif"><circle cx="130" cy="100" r="82" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="130" cy="100" r="46" fill="#ffffff" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><line x1="130" y1="100" x2="197.1704676316973" y2="52.96673221921422" stroke="#b4412f" stroke-width="1.6" /><line x1="130" y1="100" x2="84.0" y2="100.0" stroke="#b4412f" stroke-width="1.6" /><circle cx="130" cy="100" r="3.2" fill="#b4412f"/><text x="186" y="54" font-size="13" fill="#b4412f" text-anchor="end" font-weight="600">R</text><text x="106" y="94" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">r</text></svg>
+:::
+
+:::exemplo O tubo de concreto
+Tubo de **2 m** de comprimento, raio externo **50 cm** e interno **40 cm**.
+Corte: π × (0,25 − 0,16) = 0,09π m². Volume de concreto: 0,09π × 2 = 0,18π, cerca de **0,565 m³**.
+:::
+
+:::pegadinha Subtrair os raios antes
+π(R − r)² **não** é a área da coroa. Com 50 e 40, isso daria 100π, e o certo é 2.500π − 1.600π = **900π**. Eleve primeiro, subtraia depois.
+:::
+
+:::cp me
+Uma arruela cilíndrica tem raio externo de 5 cm, furo de raio 3 cm e espessura de 2 cm. O volume do material é de
+a) 8π cm³.
+b) 16π cm³.
+c) 32π cm³.
+d) 50π cm³.
+e) 68π cm³.
+= C | A área é π × (25 − 9) = 16π, e 16π × 2 = 32π. O valor 8π subtrai os raios antes de elevar.
+:::
+
+# Cilindro e caixa
+
+:::exemplo A lata na caixa
+Uma lata de raio **5 cm** e altura **12 cm** cabe justa em uma caixa de base quadrada. Caixa: 10 × 10 × 12 = 1.200 cm³. Lata, com π = 3,14: 942 cm³. Espaço vazio: **258 cm³**, ou **21,5%**.
+:::
+
+:::cp ce
+O maior cilindro que se pode tirar de um cubo de madeira de 10 cm de aresta tem raio de 10 cm.
+= E | Errado. O diâmetro da base não passa da aresta: 10 cm. O raio é 5 cm.
+:::
+
+# Porcentagem nas medidas
+
+:::exemplo Raio e altura mudam
+O raio aumenta **20%**, e a altura diminui **25%**. Volume: 1,2² × 0,75 = 1,44 × 0,75 = 1,08. Aumento de **8%**.
+:::
+
+:::cp me
+O raio da base de um cilindro é aumentado em 10% e a altura não muda. O volume aumenta
+a) 10%.
+b) 20%.
+c) 21%.
+d) 30%.
+e) 33,1%.
+= C | 1,1² = 1,21. O valor 33,1% seria o aumento se a altura também crescesse 10%.
+:::
+
+:::cp ce
+Reduzindo-se o raio de um cilindro à metade e dobrando-se a altura, o volume não se altera.
+= E | Errado. O raio contribui com 1/4, e a altura, com 2: o volume cai à metade.
+:::
+
+# Resumo em pontos-chave
+
+- Mesmo líquido: volumes iguais, e o π se cancela.
+- Submerso: área da base vezes a subida.
+- Tubo: diferença dos quadrados dos raios.
+- Lata em caixa justa: lado igual ao diâmetro.
+- Raio muda ao quadrado; altura, não.
+- Leia se deram raio ou diâmetro.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um tanque cilíndrico de raio 1 m recebe 628 litros de água. Com π = 3,14, o nível sobe
+a) 2 cm.
+b) 10 cm.
+c) 31,4 cm.
+d) 62,8 cm.
+e) 20 cm.
+= E | 628 litros são 0,628 m³. A base tem 3,14 m²: 0,628 ÷ 3,14 = 0,2 m.
+:::
+
+:::cp ce
+Uma jarra cilíndrica de raio 5 cm e altura 20 cm, cheia, enche exatamente 5 copos cilíndricos de raio 5 cm e altura 4 cm.
+= C | Certo. As bases são iguais, e basta comparar as alturas: 20 ÷ 4 = 5.
+:::
+
+:::cp me
+Um tronco cilíndrico de 40 cm de diâmetro e 3 m de comprimento, com π = 3, tem volume de
+a) 3,6 m³.
+b) 1,44 m³.
+c) 0,72 m³.
+d) 0,36 m³.
+e) 0,036 m³.
+= D | Raio de 0,2 m: 3 × 0,04 × 3 = 0,36. O valor 1,44 usa o diâmetro como raio.
+:::
+
+:::cp ce
+A área de uma coroa circular de raios 10 cm e 8 cm é de 4π cm².
+= E | Errado. É π × (100 − 64) = 36π. O valor 4π eleva ao quadrado a diferença dos raios.
+:::
+
+:::cp me
+De um cubo de madeira de 20 cm de aresta tira-se o maior cilindro possível, com a base apoiada em uma face. Com π = 3,14, o volume de madeira perdida é de
+a) 1.280 cm³.
+b) 1.720 cm³.
+c) 2.000 cm³.
+d) 4.560 cm³.
+e) 6.280 cm³.
+= B | Cubo: 8.000. Cilindro: 3,14 × 100 × 20 = 6.280. A diferença é 1.720.
+:::
+
+:::cp ce
+Se um líquido passa de um cilindro para outro com o dobro do raio, a altura do líquido cai à quarta parte.
+= C | Certo. A área da base fica quatro vezes maior, e o volume é o mesmo.
+:::
+
+:::cp me
+Uma torneira despeja 9 litros por minuto em um tambor cilíndrico de raio 30 cm e altura 80 cm. Com π = 3, o tambor fica cheio em
+a) 24 minutos.
+b) 8 minutos.
+c) 12 minutos.
+d) 48 minutos.
+e) 96 minutos.
+= A | Em decímetros: 3 × 9 × 8 = 216 litros, e 216 ÷ 9 = 24.
+:::
+
+:::cp ce
+Com π = 3,14, um cilindro justo dentro de uma caixa de base quadrada, com a mesma altura, ocupa 78,5% do volume dela.
+= C | Certo. πr² ÷ 4r² = 3,14 ÷ 4 = 0,785.
+:::

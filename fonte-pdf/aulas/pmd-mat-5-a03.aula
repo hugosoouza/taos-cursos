@@ -1,0 +1,197 @@
+---
+id: pmd-mat-5-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 3
+total: 24
+rotulo: Aula
+titulo: Prismas: problemas de volume, nível e revestimento
+tempo: 60
+objetivos: Calcular a subida do nível da água ; Comparar capacidades e tempos de enchimento ; Calcular revestimento e pintura ; Entender o efeito de mudar as medidas
+cobre: 2684-5:3
+---
+# Introdução
+
+Arquimedes, segundo a lenda, descobriu como medir o volume de uma coroa ao entrar na banheira, e saiu pela rua gritando *eureca*, sem se vestir. O método vale até hoje: **o que afunda empurra para cima o próprio volume de água**. A parte de sair correndo é opcional.
+
+Esta aula reúne os problemas de prisma que exigem mais do que aplicar a fórmula. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Subida do nível:** volume do objeto ÷ **área da base**.
+- **Tempo de encher:** volume ÷ vazão.
+- **Pintura e azulejo:** some só as faces que o enunciado manda.
+- **Porcentagem nas medidas:** multiplique os **fatores**.
+:::
+
+# O nível da água
+
+:::exemplo A pedra no aquário
+Base de **40 cm × 25 cm**. Uma pedra, coberta pela água, faz o nível subir **2 cm**. Volume da pedra: 40 × 25 × 2 = 2.000 cm³ = **2 litros**.
+:::
+
+:::exemplo O caminho contrário
+Um cubo de **10 cm** de aresta é mergulhado por inteiro em um tanque de base **50 cm × 40 cm**, sem transbordar. O nível sobe 1.000 ÷ 2.000 = **0,5 cm**.
+:::
+
+:::atencao Só vale para o que afunda
+A regra pede o objeto **todo submerso** e água que **não transborda**. O que flutua desloca só a parte mergulhada.
+:::
+
+:::cp me
+Em um tanque de base 80 cm por 50 cm, a água está a 30 cm de altura. Mergulha-se por inteiro um bloco de 12 litros, sem transbordar. A nova altura da água é de
+a) 30,3 cm.
+b) 31,2 cm.
+c) 32 cm.
+d) 33 cm.
+e) 42 cm.
+= D | 12 litros são 12.000 cm³, e a base tem 4.000 cm². A água sobe 3 cm.
+:::
+
+:::cp ce
+Despejados 500 litros de água em um tanque vazio de base 2 m por 1 m, o nível chega a 25 cm.
+= C | Certo. São 0,5 m³ sobre 2 m² de base: 0,5 ÷ 2 = 0,25 m.
+:::
+
+# Encher e esvaziar
+
+:::exemplo Duas etapas
+Caixa de **3 m × 2 m × 1,5 m**, com água até a metade. Uma bomba entrega **50 litros por minuto**. Quanto falta para encher?
+Volume: 9 m³. Falta metade: 4,5 m³ = 4.500 litros. 4.500 ÷ 50 = **90 minutos**.
+:::
+
+:::cp me
+Uma torneira com vazão de 20 litros por minuto enche um reservatório de 1,2 m × 1 m × 0,5 m em
+a) 6 minutos.
+b) 24 minutos.
+c) 30 minutos.
+d) 60 minutos.
+e) 300 minutos.
+= C | O volume é 0,6 m³, ou 600 litros. 600 ÷ 20 = 30.
+:::
+
+# Revestir e pintar
+
+:::exemplo Azulejar a piscina
+Piscina de **10 m × 4 m × 1,5 m**. Azulejam-se o fundo e as quatro paredes, sem a tampa, que não existe.
+- **Fundo:** 40 m².
+- **Paredes:** perímetro 28 × 1,5 = 42 m².
+- **Total:** **82 m²**.
+:::
+
+:::exemplo Pintar a sala
+Sala de **5 m × 4 m**, com **3 m** de altura. Paredes: 18 × 3 = 54 m². Teto: 20 m². Descontando **8 m²** de portas e janelas: 54 + 20 − 8 = **66 m²**.
+:::
+
+:::cp ce
+Para revestir apenas as quatro paredes de uma sala de 6 m por 4 m, com 2,5 m de altura, são necessários 100 m² de papel de parede, sem descontar portas.
+= E | Errado. O perímetro é 20 m, e 20 × 2,5 = 50 m². O valor 100 dobra a conta sem motivo.
+:::
+
+:::pegadinha Quem pede área e quem pede volume
+Tinta, azulejo, papelão e lona pedem **área**. Água, areia, concreto e ar pedem **volume**. A unidade das alternativas confirma: m² ou m³.
+:::
+
+# Mudar as medidas
+
+:::exemplo Porcentagem no volume
+Aumenta-se o comprimento em **20%**, reduz-se a largura em **10%**, e a altura fica. Volume: 1,2 × 0,9 = 1,08: aumento de **8%**.
+:::
+
+:::exemplo O cubo que cresce
+A aresta aumenta **10%**. A área cresce 1,1² = 1,21: **21%**. O volume, 1,1³ = 1,331: **33,1%**.
+:::
+
+:::cp ce
+Se o comprimento, a largura e a altura de uma caixa são reduzidos à metade, o volume passa a ser 1/8 do inicial.
+= C | Certo. Multiplicam-se os três fatores: 1/2 × 1/2 × 1/2 = 1/8.
+:::
+
+:::cp me
+A aresta de um cubo aumenta 50%. O seu volume aumenta
+a) 337,5%.
+b) 237,5%.
+c) 150%.
+d) 125%.
+e) 50%.
+= B | 1,5³ = 3,375. O volume novo é 337,5% do antigo, e o aumento é de 237,5%.
+:::
+
+# Resumo em pontos-chave
+
+- Objeto submerso: sobe um volume igual ao dele.
+- Subida do nível: volume dividido pela área da base.
+- Tempo: volume dividido pela vazão.
+- Revestimento: some só as faces pedidas.
+- Paredes: perímetro vezes altura.
+- Medidas que mudam: multiplique os fatores.
+- Litros: passe a decímetros.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Uma laje retangular de 8 m por 5 m, com 10 cm de espessura, consome de concreto
+a) 0,4 m³.
+b) 4 m³.
+c) 13 m³.
+d) 40 m³.
+e) 400 m³.
+= B | 10 cm são 0,1 m: 8 × 5 × 0,1 = 4. O valor 400 multiplica metros por centímetros.
+:::
+
+:::cp ce
+Dez cubos de 5 cm de aresta, mergulhados por inteiro em um tanque de base 50 cm por 25 cm, elevam o nível da água em 1 cm.
+= C | Certo. Cada cubo tem 125 cm³, e dez, 1.250. A base tem 1.250 cm². A subida é de 1 cm.
+:::
+
+:::cp me
+Uma caixa de papelão com tampa mede 30 cm × 20 cm × 10 cm. Sem contar abas, para fazer 100 caixas gastam-se
+a) 11 m².
+b) 16 m².
+c) 22 m².
+d) 60 m².
+e) 220 m².
+= C | Uma caixa: 2 × (600 + 300 + 200) = 2.200 cm². Cem caixas: 220.000 cm², que são 22 m².
+:::
+
+:::cp ce
+Uma cisterna de 2 m × 2 m × 2,5 m, cheia, abastece por 10 dias uma família que consome 1.000 litros por dia.
+= C | Certo. São 10 m³, ou 10.000 litros. 10.000 ÷ 1.000 = 10 dias.
+:::
+
+:::cp me
+Um caminhão com caçamba de 5 m × 2 m × 1,2 m transporta areia até a borda. Para levar 96 m³, o número de viagens é
+a) 6.
+b) 7.
+c) 9.
+d) 12.
+e) 8.
+= E | Cada viagem leva 12 m³, e 96 ÷ 12 = 8.
+:::
+
+:::cp ce
+Se a aresta de um cubo diminui 20%, o seu volume diminui 20%.
+= E | Errado. O fator do volume é 0,8³ = 0,512. A redução é de 48,8%.
+:::
+
+:::cp me
+Um tanque de base quadrada de 1 m de lado tem água até 60 cm. Retirados 150 litros, a altura da água passa a ser de
+a) 45 cm.
+b) 15 cm.
+c) 30 cm.
+d) 50 cm.
+e) 58,5 cm.
+= A | 150 litros são 0,15 m³. Dividido por 1 m², o nível baixa 15 cm: 60 − 15 = 45.
+:::
+
+:::cp ce
+Um objeto mergulhado por inteiro em um tanque de base maior provoca subida maior do nível da água.
+= E | Errado. A subida é o volume dividido pela área da base. Base maior, subida menor.
+:::

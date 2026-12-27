@@ -1,0 +1,204 @@
+---
+id: pmd-mat-5-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 4
+total: 24
+rotulo: Aula
+titulo: Cilindros: elementos e volume
+tempo: 60
+objetivos: Identificar raio, altura e geratriz ; Calcular o volume do cilindro ; Relacionar volume e capacidade ; Comparar cilindros quando as medidas mudam
+cobre: 2684-5:4
+---
+# Introdução
+
+A lata de refrigerante é um cilindro por um bom motivo: gasta pouco alumínio, cabe na mão e aguenta a pressão. O cano, o tambor, a pilha e a caixa-d'água da vizinha também. É o sólido mais presente na vida de quem nunca quis estudar sólidos.
+
+O volume segue a ideia do prisma: **área da base × altura**. A diferença é que a base é um **círculo**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Volume:** V = **πr²h**.
+- Deram o **diâmetro**? Divida por **2** antes de elevar ao quadrado.
+- **Dobrar o raio** multiplica o volume por **4**. Dobrar a altura, por 2.
+- O enunciado diz qual **π** usar: 3, 3,14, ou deixar a letra.
+:::
+
+# Os elementos
+
+:::fig Cilindro reto: raio r da base e altura h.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 185" style="width:70mm;font-family:Inter,sans-serif"><path d="M70 45 V155 A70 20 0 0 0 210 155 V45" fill="#dfe9f8" stroke="#0b2a5b" stroke-width="1.6"/><path d="M70 155 A70 20 0 0 1 210 155" fill="none" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><ellipse cx="140" cy="45" rx="70" ry="20" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" /><line x1="140" y1="45" x2="210" y2="45" stroke="#b4412f" stroke-width="1.8" /><circle cx="140" cy="45" r="3.2" fill="#b4412f"/><text x="174" y="39" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">r</text><text x="222" y="104" font-size="13" fill="#0b2a5b" text-anchor="start" font-weight="600">h</text></svg>
+:::
+
+:::doc Cilindro reto
+Sólido com **duas bases circulares** iguais e paralelas, cuja altura é perpendicular a elas. A **geratriz** é o segmento da superfície lateral que liga as duas circunferências. No cilindro reto, ela é igual à **altura**.
+:::
+
+Também é chamado de **cilindro de revolução**, porque se obtém girando um **retângulo** em torno de um dos lados.
+
+:::cp ce
+Girando-se um retângulo de 3 cm por 8 cm em torno do lado de 8 cm, obtém-se um cilindro de raio 3 cm e altura 8 cm.
+= C | Certo. O lado que fica no eixo é a altura. O outro gira e faz o papel de raio.
+:::
+
+# O volume
+
+:::doc Volume
+**V = π × r² × h**
+:::
+
+:::exemplo Com a letra π
+Raio **3 cm**, altura **10 cm**: V = π × 9 × 10 = **90π cm³**. Com π = 3,14, são **282,6 cm³**.
+:::
+
+:::exemplo Um reservatório
+Diâmetro **4 m**, altura **5 m**, π = 3,14. Raio **2 m**. V = 3,14 × 4 × 5 = 62,8 m³ = **62.800 litros**.
+:::
+
+:::pegadinha O diâmetro no lugar do raio
+Usar 4 em vez de 2 daria 3,14 × 16 × 5 = 251,2 m³, **quatro vezes** o valor certo. Sublinhe a palavra *raio* ou *diâmetro* no enunciado.
+:::
+
+:::cp me
+Um tambor cilíndrico tem 60 cm de diâmetro e 1 m de altura. Com π = 3, a sua capacidade é de
+a) 27 litros.
+b) 90 litros.
+c) 180 litros.
+d) 270 litros.
+e) 1.080 litros.
+= D | Em decímetros: raio 3 e altura 10. 3 × 9 × 10 = 270. O valor 1.080 usa o diâmetro como raio.
+:::
+
+:::cp ce
+Um cilindro de raio 5 cm e altura 4 cm tem volume de 20π cm³.
+= E | Errado. O raio é elevado ao quadrado: 25 × 4 = 100. O volume é 100π cm³.
+:::
+
+# Achar a altura ou o raio
+
+:::exemplo A altura
+Um cilindro de raio **2 cm** tem volume **48π cm³**. 4h = 48, e h = **12 cm**.
+:::
+
+:::exemplo O raio
+Volume **75π cm³** e altura **3 cm**. r² = 25, e r = **5 cm**.
+:::
+
+:::cp me
+Uma lata cilíndrica de 10 cm de altura tem volume de 160π cm³. O seu diâmetro é de
+a) 4 cm.
+b) 8 cm.
+c) 12 cm.
+d) 16 cm.
+e) 32 cm.
+= B | r² = 16, e r = 4. O diâmetro é 8. O valor 4 é o raio.
+:::
+
+# Quando as medidas mudam
+
+O raio entra **ao quadrado**. A altura, não. Por isso, pesam de modo diferente.
+
+| Mudança | Volume |
+|---|---|
+| dobrar a altura | × 2 |
+| dobrar o raio | × **4** |
+| dobrar o raio e a altura | × **8** |
+| dobrar o raio e reduzir a altura à metade | × 2 |
+
+:::exemplo As duas pizzas
+Uma pizza de **40 cm** de diâmetro equivale a **quatro** de 20 cm, com a mesma espessura, e não a duas. Se o preço de duas pequenas é igual ao da grande, a grande é o melhor negócio.
+:::
+
+:::cp ce
+Um cilindro de raio 6 cm e altura 5 cm tem o mesmo volume que outro de raio 3 cm e altura 10 cm.
+= E | Errado. O primeiro tem 36 × 5 = 180π, e o segundo, 9 × 10 = 90π. A altura maior não compensa a metade do raio.
+:::
+
+:::cp me
+Se o raio de um cilindro é triplicado e a altura é reduzida à terça parte, o volume fica multiplicado por
+a) 1/3.
+b) 1.
+c) 3.
+d) 6.
+e) 9.
+= C | O raio contribui com 9, e a altura, com 1/3: 9 ÷ 3 = 3.
+:::
+
+# Resumo em pontos-chave
+
+- Volume: πr²h.
+- Raio é metade do diâmetro.
+- No cilindro reto, geratriz igual à altura.
+- Girar um retângulo gera um cilindro.
+- O raio pesa ao quadrado.
+- Para achar o raio, tire a raiz no fim.
+- Medidas em dm dão litros.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um copo cilíndrico tem raio de 3 cm e altura de 12 cm. Com π = 3, a sua capacidade é de
+a) 108 mL.
+b) 144 mL.
+c) 324 mL.
+d) 360 mL.
+e) 1.296 mL.
+= C | 3 × 9 × 12 = 324 cm³, e cada centímetro cúbico é 1 mL.
+:::
+
+:::cp ce
+Um cano de 10 cm de diâmetro tem corte de área quatro vezes maior que o de um cano de 5 cm de diâmetro.
+= C | Certo. O diâmetro dobrou, e a área do círculo fica multiplicada por 2² = 4.
+:::
+
+:::cp me
+Um poço cilíndrico de 2 m de diâmetro e 7 m de profundidade foi escavado. Com π = 22/7, o volume de terra retirado foi de
+a) 14 m³.
+b) 22 m³.
+c) 44 m³.
+d) 77 m³.
+e) 88 m³.
+= B | O raio é 1: 22/7 × 1 × 7 = 22. O valor 88 usa o diâmetro como raio.
+:::
+
+:::cp ce
+Dobrando-se a altura de um cilindro e mantendo-se o raio, o volume dobra.
+= C | Certo. A altura entra na fórmula uma vez só, sem expoente.
+:::
+
+:::cp me
+Um líquido ocupa 12 cm de altura em um cilindro de raio 4 cm. Passado para outro, de raio 8 cm, ocupará
+a) 24 cm.
+b) 6 cm.
+c) 4 cm.
+d) 3 cm.
+e) 1,5 cm.
+= D | O volume é o mesmo: 16 × 12 = 64 × h, e h = 3. O raio dobrou, e a altura caiu à quarta parte.
+:::
+
+:::cp ce
+Um cilindro tem volume de 200π cm³ e raio de 5 cm. A sua altura é de 40 cm.
+= E | Errado. 25h = 200, e h = 8 cm. O valor 40 divide por 5, sem elevar o raio ao quadrado.
+:::
+
+:::cp me
+Uma caixa-d'água cilíndrica tem 1 m de raio e 1,5 m de altura. Com π = 3,14, a sua capacidade é de
+a) 471 litros.
+b) 3.140 litros.
+c) 9.420 litros.
+d) 18.840 litros.
+e) 4.710 litros.
+= E | 3,14 × 1 × 1,5 = 4,71 m³, que são 4.710 litros.
+:::
+
+:::cp ce
+Com π = 3, um cilindro de raio 10 cm e altura 10 cm tem capacidade de 30 litros.
+= E | Errado. 3 × 100 × 10 = 3.000 cm³, que são 3 litros.
+:::

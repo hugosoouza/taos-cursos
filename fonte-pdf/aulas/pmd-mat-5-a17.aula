@@ -1,0 +1,221 @@
+---
+id: pmd-mat-5-a17
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 17
+total: 24
+rotulo: Aula
+titulo: Triângulos: semelhança e problemas resolvidos
+tempo: 60
+objetivos: Reconhecer triângulos semelhantes ; Usar o teorema de Tales e o segmento paralelo ; Relacionar razão de lados, perímetros e áreas ; Resolver problemas de sombra e de distância inacessível
+cobre: 2684-5:17
+---
+# Introdução
+
+Tales de Mileto, conta a tradição, mediu a altura da pirâmide sem subir nela: esperou a hora em que a sombra dele tinha o tamanho dele e mediu a sombra da pirâmide. É o melhor exemplo antigo de **preguiça bem aplicada**.
+
+O truque se chama **semelhança**: mesma forma, tamanhos diferentes, lados **proporcionais**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Dois ângulos iguais** bastam para a semelhança.
+- **Paralela a um lado** cria um triângulo semelhante ao inteiro.
+- Razão dos lados **k**: perímetros **k**, áreas **k²**.
+- **Mesma hora, mesmo sol:** altura ÷ sombra é constante.
+:::
+
+# Quando são semelhantes
+
+:::doc Semelhança
+Dois triângulos são semelhantes quando têm os **ângulos iguais** e os **lados correspondentes proporcionais**.
+:::
+
+| Caso | O que basta |
+|---|---|
+| **AA** | dois ângulos iguais |
+| **LAL** | dois lados proporcionais e o ângulo **entre** eles igual |
+| **LLL** | três lados proporcionais |
+
+:::exemplo Conferir os três lados
+**4, 6, 8** e **6, 9, 12**. 4/6 = 6/9 = 8/12 = **2/3**. Semelhantes.
+:::
+
+:::cp ce
+Dois triângulos equiláteros quaisquer são semelhantes.
+= C | Certo. Todos têm ângulos de 60°. O tamanho pode variar, e a forma é a mesma.
+:::
+
+:::cp ce
+Dois triângulos isósceles quaisquer são semelhantes.
+= E | Errado. Os ângulos podem ser diferentes. Um de 40°, 70°, 70° não é semelhante a um de 100°, 40°, 40°.
+:::
+
+# A paralela a um lado
+
+:::fig DE é paralelo a BC. O triângulo ADE é semelhante ao triângulo ABC.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 188" style="width:72mm;font-family:Inter,sans-serif"><polygon points="40,160 260,160 40,30" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><line x1="40" y1="95" x2="150" y2="95" stroke="#b4412f" stroke-width="1.8" /><text x="30" y="132" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600"></text><text x="98" y="88" font-size="12" fill="#b4412f" text-anchor="middle" font-weight="600">DE</text><text x="150" y="178" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">BC</text><text x="28" y="28" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">A</text><text x="28" y="99" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">D</text><text x="162" y="92" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">E</text><text x="28" y="166" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">B</text><text x="272" y="166" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">C</text></svg>
+:::
+
+:::doc Consequência
+**AD/AB = AE/AC = DE/BC**
+:::
+
+:::exemplo A viga
+AD = **4 m**, AB = **10 m**, BC = **15 m**. DE = 15 × 4 ÷ 10 = **6 m**.
+:::
+
+:::pegadinha O pedaço no lugar do todo
+O lado do triângulo grande é **AB inteiro**, e não DB. Com AD = 4 e DB = 6, a razão é 4/**10**, e não 4/6.
+:::
+
+:::cp me
+Em um triângulo ABC, D está em AB e E está em AC, com DE paralelo a BC. Se AD = 6 cm, DB = 3 cm e BC = 12 cm, então DE mede
+a) 4 cm.
+b) 6 cm.
+c) 8 cm.
+d) 9 cm.
+e) 24 cm.
+= C | A razão é 6/9 = 2/3, e 12 × 2/3 = 8. O valor 24 usa 6/3.
+:::
+
+A **base média**, que liga os meios de dois lados, é paralela ao terceiro e mede a **metade** dele.
+
+:::cp ce
+O segmento que une os pontos médios de dois lados de um triângulo mede metade do terceiro lado.
+= C | Certo. É a base média: razão 1/2 entre o triângulo pequeno e o inteiro.
+:::
+
+# Tales
+
+:::doc Teorema de Tales
+Um feixe de **retas paralelas** determina, em duas transversais, segmentos **proporcionais**.
+:::
+
+:::exemplo Quarteirões
+Três ruas paralelas cortam a avenida A em trechos de **40 m** e **60 m**, e a avenida B em **50 m** e **x**. 40/60 = 50/x, e x = **75 m**.
+:::
+
+:::cp me
+Três retas paralelas determinam, em uma transversal, segmentos de 6 cm e 10 cm e, em outra, segmentos correspondentes que somam 24 cm. O maior destes mede
+a) 9 cm.
+b) 12 cm.
+c) 14 cm.
+d) 15 cm.
+e) 16 cm.
+= D | 6 para 10 é 3 para 5. 8k = 24, e k = 3. O maior é 5 × 3 = 15.
+:::
+
+# Sombras e distâncias
+
+:::exemplo O poste
+Uma pessoa de **1,80 m** projeta sombra de **1,20 m**. No mesmo instante, a sombra do poste é de **6 m**. h/6 = 1,8/1,2 = 1,5, e h = **9 m**.
+:::
+
+:::exemplo O espelho no chão
+Um espelho está a **2 m** de uma pessoa cujos olhos estão a **1,60 m** do chão e a **15 m** de um muro, cujo topo ela vê refletido. h/15 = 1,6/2, e h = **12 m**.
+:::
+
+:::cp ce
+Se um poste de 5 m projeta sombra de 8 m, uma árvore que, no mesmo instante, projeta sombra de 12 m tem 9 m de altura.
+= E | Errado. 5/8 = h/12, e h = 7,5 m. O valor 9 soma os 4 m de diferença entre as sombras à altura.
+:::
+
+# A razão das áreas
+
+:::exemplo Perímetro e área
+Dois triângulos semelhantes têm lados na razão **2 para 5**. Perímetros: **2 para 5**. Áreas: **4 para 25**. Se o menor tem **12 cm²**, o maior tem 12 × 25 ÷ 4 = **75 cm²**.
+:::
+
+:::cp me
+Uma reta paralela à base de um triângulo de 90 cm² corta os outros lados a um terço da distância, contada do vértice. A área do trapézio que se forma é de
+a) 10 cm².
+b) 30 cm².
+c) 45 cm².
+d) 60 cm².
+e) 80 cm².
+= E | O triângulo pequeno tem 90 ÷ 9 = 10. Sobram 80 para o trapézio.
+:::
+
+:::cp ce
+Se os lados de um triângulo são o triplo dos lados de outro, semelhante a ele, a área também é o triplo.
+= E | Errado. A razão das áreas é 3² = 9.
+:::
+
+# Resumo em pontos-chave
+
+- Semelhança: ângulos iguais, lados proporcionais.
+- Dois ângulos iguais bastam.
+- Paralela a um lado: triângulo menor semelhante.
+- Use o lado inteiro do triângulo grande.
+- Base média: metade do terceiro lado.
+- Sombra no mesmo instante: razão constante.
+- Áreas: quadrado da razão dos lados.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Os lados de um triângulo medem 5 cm, 7 cm e 9 cm. O perímetro de outro, semelhante a ele, é de 63 cm. O maior lado do segundo mede
+a) 15 cm.
+b) 21 cm.
+c) 27 cm.
+d) 36 cm.
+e) 51 cm.
+= C | O perímetro do primeiro é 21, e a razão, 3. O maior lado é 9 × 3 = 27.
+:::
+
+:::cp ce
+Dois triângulos retângulos que têm um ângulo agudo igual são semelhantes.
+= C | Certo. Com o ângulo reto e o agudo, são dois ângulos iguais: caso AA.
+:::
+
+:::cp me
+Para medir a largura de um rio, um agente formou dois triângulos semelhantes. No menor, os catetos medem 4 m e 5 m. No maior, o cateto correspondente ao de 4 m mede 32 m, e o correspondente ao de 5 m é a largura do rio, de
+a) 160 m.
+b) 40 m.
+c) 36 m.
+d) 33 m.
+e) 25,6 m.
+= B | A razão é 32/4 = 8, e 5 × 8 = 40.
+:::
+
+:::cp ce
+Se dois triângulos semelhantes têm áreas de 16 cm² e 36 cm², a razão entre os seus lados é de 4 para 9.
+= E | Errado. Essa é a razão das áreas. A dos lados é a raiz: 2 para 3.
+:::
+
+:::cp me
+Uma lâmpada está no alto de um poste de 6 m. Uma pessoa de 1,50 m está a 9 m do poste. A sua sombra mede
+a) 3 m.
+b) 1,5 m.
+c) 2,25 m.
+d) 4,5 m.
+e) 12 m.
+= A | 6/(9 + s) = 1,5/s. Então 6s = 13,5 + 1,5s, e s = 3. O valor 2,25 esquece de somar a sombra à distância.
+:::
+
+:::cp ce
+Um triângulo de lados 3 cm, 4 cm e 5 cm é semelhante a um de lados 9 cm, 12 cm e 15 cm.
+= C | Certo. Os três lados foram multiplicados por 3: caso LLL.
+:::
+
+:::cp me
+A maquete de um triângulo está na escala 1:50 e tem 8 cm² de área. A área real é de
+a) 0,04 m².
+b) 0,4 m².
+c) 2 m².
+d) 4 m².
+e) 20 m².
+= C | A área se multiplica por 50² = 2.500: 20.000 cm², que são 2 m². O valor 0,04 multiplica só por 50.
+:::
+
+:::cp ce
+Em triângulos semelhantes, a razão entre as alturas correspondentes é igual à razão entre os lados correspondentes.
+= C | Certo. Toda medida de comprimento segue a mesma razão. Só as áreas mudam com o quadrado.
+:::

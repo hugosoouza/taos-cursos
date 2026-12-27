@@ -1,0 +1,223 @@
+---
+id: pmd-mat-5-a21
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 21
+total: 24
+rotulo: Aula
+titulo: Circunferência: elementos, comprimento e arcos
+tempo: 60
+objetivos: Diferenciar circunferência e círculo ; Reconhecer raio, diâmetro, corda e arco ; Calcular o comprimento da circunferência e de arcos ; Resolver problemas de voltas e rodas
+cobre: 2684-5:21
+---
+# Introdução
+
+O número **π** aparece sempre que alguém divide a volta de um círculo pelo seu diâmetro: prato, roda de caminhão ou anel de Saturno, dá sempre **3,14159...** e nunca termina. Tem até dia comemorativo, o 14 de março, que em inglês se escreve 3/14.
+
+Nesta aula, a **circunferência**: elementos, comprimento e arcos. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Comprimento:** C = **2πr** = π × diâmetro.
+- **Arco:** a mesma **fração** da volta que o ângulo: θ/360° × 2πr.
+- **Uma volta da roda** anda um comprimento: 2πr.
+- **Círculo** é a região. **Circunferência** é só a borda.
+:::
+
+# Os elementos
+
+:::fig Diâmetro, raio e corda de uma circunferência.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 204" style="width:65mm;font-family:Inter,sans-serif"><circle cx="130" cy="100" r="82" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><line x1="48.0" y1="99.99999999999999" x2="212.0" y2="100.0" stroke="#2f6cc4" stroke-width="1.6" /><line x1="130" y1="100" x2="171.0" y2="28.985916889676034" stroke="#b4412f" stroke-width="1.6" /><line x1="52.94520509555551" y1="128.04565175270483" x2="192.8156443357562" y2="152.70858399429625" stroke="#0b2a5b" stroke-width="1.6" stroke-dasharray="5 3"/><circle cx="130" cy="100" r="3.2" fill="#b4412f"/><text x="96" y="94" font-size="12" fill="#2f6cc4" text-anchor="middle" font-weight="600">diâmetro</text><text x="160" y="66" font-size="12" fill="#b4412f" text-anchor="start" font-weight="600">raio</text><text x="118" y="158" font-size="12" fill="#0b2a5b" text-anchor="middle" font-weight="600">corda</text></svg>
+:::
+
+| Elemento | O que é |
+|---|---|
+| **Raio** | do centro à circunferência |
+| **Corda** | liga dois pontos da circunferência |
+| **Diâmetro** | corda que passa pelo **centro**: 2r, a maior de todas |
+| **Arco** | pedaço da circunferência entre dois pontos |
+| **Círculo** | a circunferência e tudo o que está dentro |
+
+:::cp ce
+Todo diâmetro é uma corda, e a maior corda de uma circunferência é o diâmetro.
+= C | Certo. Ele liga dois pontos da circunferência e passa pelo centro, e nenhuma corda é maior.
+:::
+
+:::exemplo Distância da corda ao centro
+Raio **13 cm**, corda de **24 cm**. A perpendicular do centro divide a corda ao meio: 12. Distância: √(169 − 144) = **5 cm**.
+:::
+
+:::cp me
+Uma corda está a 8 cm do centro de uma circunferência de raio 10 cm. O seu comprimento é de
+a) 6 cm.
+b) 9 cm.
+c) 12 cm.
+d) 16 cm.
+e) 18 cm.
+= C | Meia corda: √(100 − 64) = 6. A corda inteira mede 12.
+:::
+
+# O comprimento
+
+:::doc Comprimento
+**C = 2 × π × r**
+:::
+
+:::exemplo Uma praça
+Praça circular de **50 m** de diâmetro, com π = 3,14: 3,14 × 50 = **157 m** por volta. Em **6 voltas**, 942 m.
+:::
+
+:::exemplo A roda
+Roda de **35 cm** de raio, com π = 22/7. Uma volta: 2 × 22/7 × 35 = **220 cm** = 2,2 m. Em **1,1 km**: 1.100 ÷ 2,2 = **500 voltas**.
+:::
+
+:::cp me
+A roda de uma bicicleta tem 60 cm de diâmetro. Com π = 3, para percorrer 5,4 km ela dá
+a) 300 voltas.
+b) 1.500 voltas.
+c) 3.000 voltas.
+d) 6.000 voltas.
+e) 9.000 voltas.
+= C | Uma volta: 1,8 m. 5.400 ÷ 1,8 = 3.000. O valor 1.500 toma 60 cm como raio.
+:::
+
+:::cp ce
+Se o raio de uma circunferência aumenta 1 m, o seu comprimento aumenta 2π m, qualquer que seja o raio inicial.
+= C | Certo. 2π(r + 1) − 2πr = 2π. Vale para uma moeda e para o planeta.
+:::
+
+:::cp ce
+Dobrando-se o raio, o comprimento da circunferência fica quatro vezes maior.
+= E | Errado. O raio entra sem expoente: o comprimento dobra. Quatro vezes é o aumento da área do círculo.
+:::
+
+# Arcos
+
+:::fig O arco é a fração da circunferência correspondente ao ângulo central θ.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 204" style="width:65mm;font-family:Inter,sans-serif"><circle cx="130" cy="100" r="82" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><path d="M130 100 L207.1 72.0 A82 82 0 0 0 115.8 19.2 Z" fill="#f6d9d3" stroke="#b4412f" stroke-width="1.6"/><circle cx="130" cy="100" r="3.2" fill="#b4412f"/><text x="152" y="84" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">θ</text><text x="190" y="30" font-size="12" fill="#0b2a5b" text-anchor="start" font-weight="600">arco</text></svg>
+:::
+
+:::doc Arco
+**Arco = (θ ÷ 360°) × 2πr**
+:::
+
+| Ângulo | 30° | 45° | 60° | 90° | 120° | 180° |
+|---|---|---|---|---|---|---|
+| **Fração da volta** | 1/12 | 1/8 | 1/6 | 1/4 | 1/3 | 1/2 |
+
+:::exemplo A curva da estrada
+Curva de raio **120 m** e ângulo de **60°**. Um sexto de 240π: **40π m**, cerca de **126 m**.
+:::
+
+:::cp me
+Em uma circunferência de raio 9 cm, um arco de 80° mede
+a) 2π cm.
+b) 4π cm.
+c) 8π cm.
+d) 9π cm.
+e) 18π cm.
+= B | 80/360 = 2/9, e 2/9 de 18π = 4π. O valor 18π é a volta inteira.
+:::
+
+## Radianos
+
+Um **radiano** é o ângulo cujo arco tem o tamanho do **raio**. A volta tem **2π rad**, e **180° = π rad**. Em radianos, **arco = ângulo × raio**.
+
+:::cp ce
+Um ângulo de 60° corresponde a π/3 radianos.
+= C | Certo. 180° são π radianos, e 60° é a terça parte de 180°.
+:::
+
+# Ponteiros
+
+:::exemplo O ponteiro dos minutos
+Ponteiro de **12 cm**. Em **20 minutos**, percorre 1/3 da volta: 24π ÷ 3 = **8π cm**, cerca de **25 cm**.
+:::
+
+:::macete Graus do relógio
+Ponteiro dos **minutos:** 6° por minuto. Ponteiro das **horas:** 30° por hora, ou **0,5°** por minuto.
+:::
+
+:::cp ce
+Às 3h30, o menor ângulo entre os ponteiros de um relógio é de 90°.
+= E | Errado. O ponteiro dos minutos está em 180°, e o das horas, em 3,5 × 30 = 105°. A diferença é de 75°.
+:::
+
+# Resumo em pontos-chave
+
+- Circunferência é a borda; círculo é a região.
+- Diâmetro: 2r, a maior corda.
+- Comprimento: 2πr.
+- Arco: fração da volta.
+- 180° são π radianos.
+- Roda: cada volta avança 2πr.
+- Perpendicular do centro divide a corda ao meio.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um atleta corre 5 voltas em uma pista circular de 40 m de raio. Com π = 3,14, percorre
+a) 251,2 m.
+b) 628 m.
+c) 1.004,8 m.
+d) 1.256 m.
+e) 2.512 m.
+= D | Uma volta: 2 × 3,14 × 40 = 251,2 m. Cinco voltas, 1.256.
+:::
+
+:::cp ce
+O comprimento de uma circunferência de 20 cm de diâmetro é de 40π cm.
+= E | Errado. É π vezes o diâmetro: 20π. O valor 40π usa o diâmetro como raio.
+:::
+
+:::cp me
+Uma polia de raio 6 cm está ligada por correia a outra de raio 15 cm. Quando a menor dá 50 voltas, a maior dá
+a) 10 voltas.
+b) 20 voltas.
+c) 25 voltas.
+d) 41 voltas.
+e) 125 voltas.
+= B | A correia anda o mesmo nas duas: 6 × 50 = 15 × n, e n = 20.
+:::
+
+:::cp ce
+Um arco de 45° de uma circunferência de 16 cm de raio mede 4π cm.
+= C | Certo. 1/8 de 32π = 4π centímetros.
+:::
+
+:::cp me
+Um arame de 88 cm é dobrado para formar uma circunferência. Com π = 22/7, o raio mede
+a) 44 cm.
+b) 28 cm.
+c) 21 cm.
+d) 14 cm.
+e) 7 cm.
+= D | 2 × 22/7 × r = 88, e r = 14. O valor 28 é o diâmetro.
+:::
+
+:::cp ce
+A razão entre o comprimento de uma circunferência e o seu diâmetro é maior nas circunferências maiores.
+= E | Errado. A razão é sempre π, seja qual for o tamanho.
+:::
+
+:::cp me
+O ponteiro das horas de um relógio, em 40 minutos, gira
+a) 10°.
+b) 40°.
+c) 80°.
+d) 240°.
+e) 20°.
+= E | São 0,5° por minuto: 40 × 0,5 = 20. O valor 240° é o giro do ponteiro dos minutos.
+:::
+
+:::cp ce
+Uma corda que passa a 3 cm do centro de uma circunferência de 5 cm de raio mede 8 cm.
+= C | Certo. Meia corda: √(25 − 9) = 4. A corda inteira mede 8 centímetros.
+:::

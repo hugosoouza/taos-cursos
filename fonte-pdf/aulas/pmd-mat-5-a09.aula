@@ -1,0 +1,210 @@
+---
+id: pmd-mat-5-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 9
+total: 24
+rotulo: Aula
+titulo: Pirâmides: elementos, volume e áreas
+tempo: 60
+objetivos: Identificar altura, apótema e aresta lateral ; Calcular o volume da pirâmide ; Calcular as áreas lateral e total ; Usar os dois triângulos retângulos da pirâmide
+cobre: 2684-5:9
+---
+# Introdução
+
+A Grande Pirâmide de Gizé foi erguida há mais de quatro mil anos, sem calculadora, sem guindaste e, até onde se sabe, sem aditivo de contrato. A base é quadrada, e as quatro faces, triangulares, se encontram em um **vértice**.
+
+Como o cone, a pirâmide termina em ponta, e o volume também se divide por **3**. A novidade é o **apótema**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Volume:** área da base × altura ÷ **3**.
+- **Área lateral:** soma dos **triângulos**, cuja altura é o **apótema da pirâmide**.
+- **Base quadrada:** ap² = h² + **(a/2)²**.
+- **Altura** é a de dentro. **Apótema** é a da face.
+:::
+
+# Os elementos
+
+:::fig Pirâmide de base quadrada: altura h, do vértice ao centro da base; apótema ap, a altura da face.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 195" style="width:74mm;font-family:Inter,sans-serif"><polygon points="50.0,165.0 190.0,165.0 150.0,25.0" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><polygon points="190.0,165.0 250.0,120.0 150.0,25.0" fill="#d3e0f4" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><line x1="50" y1="165" x2="110" y2="120" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><line x1="110" y1="120" x2="250" y2="120" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><line x1="110" y1="120" x2="150" y2="25" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><line x1="150" y1="25" x2="150" y2="142.5" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="5 3"/><line x1="150" y1="142.5" x2="220" y2="142.5" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="5 3"/><line x1="150" y1="25" x2="220" y2="142.5" stroke="#b4412f" stroke-width="1.8" /><text x="143" y="95" font-size="13" fill="#b4412f" text-anchor="end" font-weight="600">h</text><text x="195" y="130" font-size="11" fill="#b4412f" text-anchor="middle" font-weight="600">ap</text><text x="120" y="183" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">a</text></svg>
+:::
+
+| Elemento | O que é |
+|---|---|
+| **Altura (h)** | do vértice ao plano da base, na perpendicular |
+| **Apótema da pirâmide** | altura de uma face lateral |
+| **Apótema da base** | do centro da base ao meio de um lado |
+| **Aresta lateral** | do vértice da pirâmide a um vértice da base |
+
+**Pirâmide regular** é a que tem por base um **polígono regular** e o vértice bem acima do centro. As faces laterais são triângulos **isósceles** iguais.
+
+| Base com n lados | Quantidade | Base quadrada |
+|---|---|---|
+| **Faces** | n + 1 | 5 |
+| **Arestas** | 2n | 8 |
+| **Vértices** | n + 1 | 5 |
+
+:::cp ce
+Uma pirâmide de base hexagonal tem 7 faces, 12 arestas e 7 vértices.
+= C | Certo. São 6 faces laterais e a base; 6 arestas embaixo e 6 laterais; 6 vértices da base e o de cima.
+:::
+
+# O volume
+
+:::doc Volume
+**V = área da base × h ÷ 3**
+:::
+
+:::exemplo Base quadrada
+Lado **6 cm**, altura **4 cm**: 36 × 4 ÷ 3 = **48 cm³**.
+:::
+
+:::exemplo Base triangular
+Base: triângulo retângulo de catetos **3** e **4 cm**. Altura **10 cm**. 6 × 10 ÷ 3 = **20 cm³**.
+:::
+
+:::cp me
+Uma pirâmide de base quadrada, com 10 m de lado e 12 m de altura, tem volume de
+a) 40 m³.
+b) 120 m³.
+c) 400 m³.
+d) 600 m³.
+e) 1.200 m³.
+= C | 100 × 12 ÷ 3 = 400. O valor 1.200 é o do prisma de mesma base e altura.
+:::
+
+:::cp ce
+Um prisma tem o triplo do volume de uma pirâmide de mesma área da base e mesma altura.
+= C | Certo. É a origem do divisor 3 na fórmula da pirâmide.
+:::
+
+# Os dois Pitágoras
+
+Na base quadrada de lado **a**, o apótema da base é **a/2**.
+
+:::exemplo Do centro ao meio do lado
+Lado **6**, altura **4**. ap² = 4² + 3² = 25. Apótema: **5**.
+:::
+
+:::exemplo Do centro ao canto
+Para a **aresta lateral**, use a metade da **diagonal** da base. Lado **6**: diagonal 6√2, metade **3√2**. Aresta² = 4² + (3√2)² = 16 + 18 = 34. Aresta: **√34**, cerca de 5,83.
+:::
+
+:::pegadinha Metade do lado, e não o lado
+O erro mais comum é usar 6 no lugar de 3. A altura cai no **centro** da base, e dali até a borda há só metade do lado.
+:::
+
+:::cp me
+Uma pirâmide regular de base quadrada tem lado da base de 16 cm e altura de 15 cm. O apótema da pirâmide mede
+a) 15,5 cm.
+b) 17 cm.
+c) 21,9 cm.
+d) 23 cm.
+e) 31 cm.
+= B | Metade do lado é 8: 225 + 64 = 289, e a raiz é 17. O valor 21,9 usa o lado inteiro.
+:::
+
+# As áreas
+
+:::doc Base quadrada de lado a
+**Lateral:** 4 × (a × ap ÷ 2) = **2 × a × ap**. **Total:** lateral + a².
+:::
+
+:::exemplo Completa
+Lado **6**, apótema **5**. Cada face: 6 × 5 ÷ 2 = 15. Lateral: **60 cm²**. Total: 60 + 36 = **96 cm²**.
+:::
+
+:::cp ce
+Na área lateral da pirâmide, multiplica-se o lado da base pela altura da pirâmide.
+= E | Errado. A altura de cada face é o apótema da pirâmide, e não a altura do sólido, que fica por dentro.
+:::
+
+:::cp me
+O telhado de um quiosque é uma pirâmide de base quadrada de 8 m de lado e 3 m de altura. A área a ser coberta de telhas é de
+a) 48 m².
+b) 64 m².
+c) 80 m².
+d) 96 m².
+e) 144 m².
+= C | O apótema é √(9 + 16) = 5. A lateral tem 2 × 8 × 5 = 80. O valor 48 usa a altura.
+:::
+
+# Resumo em pontos-chave
+
+- Volume: base vezes altura, dividido por 3.
+- Apótema da pirâmide: altura da face.
+- Base quadrada: ap² = h² + (a/2)².
+- Aresta lateral: use a meia diagonal.
+- Lateral: soma dos triângulos.
+- Total: lateral mais uma base.
+- Telhado e barraca sem piso: só a lateral.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Uma pirâmide regular de base quadrada tem lado de 10 cm e apótema de 13 cm. O seu volume é de
+a) 1.300 cm³.
+b) 1.200 cm³.
+c) 433,3 cm³.
+d) 400 cm³.
+e) 130 cm³.
+= D | A altura é √(169 − 25) = 12. 100 × 12 ÷ 3 = 400. O valor 433,3 usa o apótema como altura.
+:::
+
+:::cp ce
+A área total da pirâmide da questão anterior é de 360 cm².
+= C | Certo. Lateral: 2 × 10 × 13 = 260. Base: 100. Total: 360.
+:::
+
+:::cp me
+Uma pirâmide tem volume de 150 cm³ e altura de 9 cm. A área da sua base é de
+a) 5,6 cm².
+b) 16,7 cm².
+c) 45 cm².
+d) 50 cm².
+e) 150 cm².
+= D | Base = 3 × 150 ÷ 9 = 50. O valor 16,7 esquece de multiplicar por 3.
+:::
+
+:::cp ce
+A pirâmide de base quadrada tem 5 faces, todas triangulares.
+= E | Errado. São quatro faces triangulares e uma quadrada, que é a base.
+:::
+
+:::cp me
+Uma barraca em forma de pirâmide de base quadrada tem 2 m de lado e 1,5 m de altura. O volume de ar no interior é de
+a) 1 m³.
+b) 2 m³.
+c) 3 m³.
+d) 4,5 m³.
+e) 6 m³.
+= B | 4 × 1,5 ÷ 3 = 2. O valor 6 esquece de dividir por 3.
+:::
+
+:::cp ce
+Se a altura de uma pirâmide é dobrada, e a base não muda, o volume quadruplica.
+= E | Errado. A altura entra sem expoente. O volume dobra.
+:::
+
+:::cp me
+Um bloco cúbico de gelo de 30 cm de aresta é esculpido até formar a maior pirâmide com a mesma base e a mesma altura do cubo. O volume de gelo retirado é de
+a) 4.500 cm³.
+b) 9.000 cm³.
+c) 13.500 cm³.
+d) 27.000 cm³.
+e) 18.000 cm³.
+= E | O cubo tem 27.000, e a pirâmide, 9.000. Retiram-se 18.000, dois terços.
+:::
+
+:::cp ce
+Em uma pirâmide regular, o apótema da pirâmide é maior que a altura.
+= C | Certo. O apótema é a hipotenusa de um triângulo em que a altura é um dos catetos.
+:::

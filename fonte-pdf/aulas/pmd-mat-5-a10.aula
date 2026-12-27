@@ -1,0 +1,209 @@
+---
+id: pmd-mat-5-a10
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 10
+total: 24
+rotulo: Aula
+titulo: Pirâmides: tetraedro, tronco e problemas
+tempo: 60
+objetivos: Reconhecer o tetraedro regular ; Usar a semelhança em cortes paralelos à base ; Calcular o tronco de pirâmide ; Usar a relação de Euler
+cobre: 2684-5:10
+---
+# Introdução
+
+O dado de quatro faces, usado em jogos de tabuleiro, é um **tetraedro**. Cai sempre com uma face para baixo e uma ponta para cima, qualidade que quem já pisou em um deles descalço nunca esquece.
+
+Nesta aula, o tetraedro regular, o corte paralelo à base, o tronco e a relação que liga faces, vértices e arestas de qualquer sólido convexo. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Tetraedro regular:** 4 triângulos equiláteros. Área total **a²√3**.
+- **Corte paralelo à base:** alturas na razão k, volumes na razão **k³**.
+- **Tronco:** pirâmide grande menos a pequena.
+- **Euler:** **V + F = A + 2**.
+:::
+
+# O tetraedro regular
+
+:::doc Tetraedro regular
+Pirâmide triangular em que as **quatro** faces são triângulos **equiláteros** iguais. Tem 4 faces, 4 vértices e 6 arestas.
+:::
+
+| Medida | Fórmula | Aresta 6 cm |
+|---|---|---|
+| **Uma face** | a²√3/4 | 9√3 cm² |
+| **Área total** | a²√3 | 36√3 cm² |
+| **Altura** | a√6/3 | 2√6 cm |
+| **Volume** | a³√2/12 | 18√2 cm³ |
+
+:::cp ce
+A área total de um tetraedro regular de aresta 4 cm é de 16√3 cm².
+= C | Certo. São quatro faces de 4√3 cm² cada uma: 16√3.
+:::
+
+:::cp me
+A soma dos comprimentos de todas as arestas de um tetraedro regular é 42 cm. A sua aresta mede
+a) 3,5 cm.
+b) 4,7 cm.
+c) 7 cm.
+d) 10,5 cm.
+e) 14 cm.
+= C | São 6 arestas iguais: 42 ÷ 6 = 7. Dividir por 4 confunde arestas com faces.
+:::
+
+# O corte paralelo à base
+
+Vale a mesma regra do cone: a parte de cima é uma pirâmide **semelhante** à inteira.
+
+:::exemplo Pelo meio
+Pirâmide de **24 cm** de altura e **800 cm³**. Corte a **12 cm** do vértice: razão 1/2. A de cima tem 800 ÷ 8 = **100 cm³**. O tronco, **700 cm³**.
+:::
+
+:::exemplo A área do corte
+Base de **90 cm²**, corte a **1/3** da altura, contado do vértice. A área do corte: 90 ÷ 9 = **10 cm²**.
+:::
+
+:::cp me
+Uma pirâmide de 15 cm de altura tem base de 225 cm². Um plano paralelo à base, a 5 cm dela, determina um corte de área
+a) 25 cm².
+b) 75 cm².
+c) 100 cm².
+d) 125 cm².
+e) 150 cm².
+= C | O corte está a 10 cm do vértice: razão 2/3. 225 × 4/9 = 100. O valor 25 usa a distância até a base.
+:::
+
+:::atencao Contado de onde
+*"A 5 cm da base"* e *"a 5 cm do vértice"* dão razões diferentes. A semelhança se mede sempre **a partir do vértice**.
+:::
+
+# O tronco
+
+:::doc Tronco de pirâmide
+**V = h ÷ 3 × (B + √(B·b) + b)**, em que **B** e **b** são as áreas das bases.
+:::
+
+:::exemplo Pedestal
+Bases quadradas de lados **6 m** e **3 m**, altura **4 m**. B = 36, b = 9, √(36 × 9) = 18. V = 4 ÷ 3 × 63 = **84 m³**.
+:::
+
+:::cp ce
+Um tronco de pirâmide de altura 3 m, com bases de 16 m² e 4 m², tem volume de 20 m³.
+= E | Errado. São 3 ÷ 3 × (16 + 8 + 4) = 28 m³. O valor 20 esquece o termo do meio, a raiz de 16 × 4.
+:::
+
+# A relação de Euler
+
+:::doc Euler
+Em todo poliedro **convexo**: **V + F = A + 2**, com V vértices, F faces e A arestas.
+:::
+
+| Sólido | V | F | A | V + F | A + 2 |
+|---|---|---|---|---|---|
+| **Tetraedro** | 4 | 4 | 6 | 8 | 8 |
+| **Cubo** | 8 | 6 | 12 | 14 | 14 |
+| **Pirâmide quadrada** | 5 | 5 | 8 | 10 | 10 |
+| **Prisma hexagonal** | 12 | 8 | 18 | 20 | 20 |
+
+:::exemplo Achar o que falta
+Um poliedro convexo tem **10 faces** e **24 arestas**. V + 10 = 26, e V = **16**.
+:::
+
+:::exemplo Contar arestas pelas faces
+A bola de futebol clássica tem **12 pentágonos** e **20 hexágonos**. Lados: 60 + 120 = 180. Cada aresta pertence a **duas** faces: **90** arestas. Vértices: 90 + 2 − 32 = **60**.
+:::
+
+:::cp me
+Um poliedro convexo tem 8 faces triangulares. O seu número de vértices é
+a) 4.
+b) 6.
+c) 8.
+d) 12.
+e) 24.
+= B | Arestas: 8 × 3 ÷ 2 = 12. V = 12 + 2 − 8 = 6. É o caso do octaedro.
+:::
+
+:::cp ce
+Existe poliedro convexo com 7 faces, 10 vértices e 14 arestas.
+= E | Errado. Pela relação de Euler, 10 + 7 = 17, e 14 + 2 = 16. Os números não fecham.
+:::
+
+# Resumo em pontos-chave
+
+- Tetraedro regular: 4 faces equiláteras, 6 arestas.
+- Área total do tetraedro: a²√3.
+- Corte paralelo: áreas com k², volumes com k³.
+- A razão se mede a partir do vértice.
+- Tronco: h/3 vezes (B + √(Bb) + b).
+- Euler: V + F = A + 2.
+- Arestas: soma dos lados das faces dividida por 2.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Uma vela em forma de pirâmide, de 12 cm de altura, queima a partir do vértice. Quando a altura do que resta é de 6 cm, a fração da cera que já queimou é
+a) 1/8.
+b) 1/4.
+c) 1/2.
+d) 3/4.
+e) 7/8.
+= A | Queimou a ponta, uma pirâmide com metade da altura: (1/2)³ = 1/8.
+:::
+
+:::cp ce
+Um poliedro convexo com 20 arestas e 12 vértices tem 10 faces.
+= C | Certo. Pela relação de Euler, F = 20 + 2 − 12 = 10.
+:::
+
+:::cp me
+Um poliedro convexo tem 6 faces quadradas e 8 faces triangulares. O número de arestas é
+a) 48.
+b) 40.
+c) 36.
+d) 24.
+e) 14.
+= D | Os lados somam 24 + 24 = 48, e cada aresta é contada duas vezes: 24.
+:::
+
+:::cp ce
+Se a aresta de um tetraedro regular é dobrada, a sua área total dobra.
+= E | Errado. A área depende do quadrado da aresta: fica quatro vezes maior.
+:::
+
+:::cp me
+Uma pirâmide de 270 cm³ é cortada por um plano paralelo à base, a 2/3 da altura, contados do vértice. O tronco tem volume de
+a) 80 cm³.
+b) 90 cm³.
+c) 180 cm³.
+d) 190 cm³.
+e) 260 cm³.
+= D | A pirâmide de cima tem 270 × 8/27 = 80. O tronco fica com 190.
+:::
+
+:::cp ce
+O número de arestas de uma pirâmide é o dobro do número de lados da base.
+= C | Certo. Para cada lado da base, há uma aresta embaixo e uma aresta lateral.
+:::
+
+:::cp me
+Uma pirâmide e um prisma têm a mesma base, de 20 cm², e o mesmo volume, de 120 cm³. A diferença entre as alturas é de
+a) 18 cm.
+b) 12 cm.
+c) 6 cm.
+d) 4 cm.
+e) 2 cm.
+= B | Prisma: 120 ÷ 20 = 6. Pirâmide: 3 × 120 ÷ 20 = 18. A diferença é 12.
+:::
+
+:::cp ce
+O tetraedro regular tem mais arestas do que a pirâmide de base quadrada.
+= E | Errado. O tetraedro tem 6 arestas, e a pirâmide de base quadrada, 8.
+:::

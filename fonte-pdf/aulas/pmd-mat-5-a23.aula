@@ -1,0 +1,229 @@
+---
+id: pmd-mat-5-a23
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 23
+total: 24
+rotulo: Aula
+titulo: Círculo: área, setor, coroa e figuras combinadas
+tempo: 60
+objetivos: Calcular a área do círculo ; Calcular setor, coroa e segmento circular ; Resolver figuras com quadrado e círculo ; Comparar áreas quando o raio muda
+cobre: 2684-5:23
+---
+# Introdução
+
+A pizzaria oferece uma grande de **40 cm** ou duas pequenas de **25 cm** pelo mesmo preço. Duas parecem mais do que uma. A área responde: a grande tem 400π, e as duas pequenas, 312,5π. Quem escolhe a grande come mais e ainda ganha a discussão.
+
+Nesta aula, a **área** do círculo e das suas partes. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Área do círculo:** **πr²**.
+- **Setor:** a mesma fração do ângulo: θ/360° × πr².
+- **Coroa:** π(**R² − r²**). Eleve antes de subtrair.
+- **Sobra do quadrado** com círculo dentro: ℓ² − πℓ²/4.
+:::
+
+# O círculo
+
+:::doc Área
+**A = π × r²**
+:::
+
+:::exemplo Direto e ao contrário
+- Raio **5 cm**: **25π cm²**.
+- Diâmetro **12 m**: raio 6, **36π m²**.
+- Área **49π**: raio **7**, comprimento **14π**.
+:::
+
+:::cp me
+Um círculo tem comprimento de 20π cm. A sua área é de
+a) 20π cm².
+b) 40π cm².
+c) 100π cm².
+d) 200π cm².
+e) 400π cm².
+= C | 2πr = 20π, e r = 10. Área: 100π. O valor 400π usa o diâmetro.
+:::
+
+:::cp ce
+Um círculo de diâmetro 8 cm tem área de 64π cm².
+= E | Errado. O raio é 4, e a área, 16π. O valor 64π eleva o diâmetro ao quadrado.
+:::
+
+:::macete Raio k vezes maior
+Comprimento × **k**, área × **k²**. Raio 10% maior: área **21%** maior.
+:::
+
+:::cp ce
+Se o raio de um círculo é reduzido à metade, a área passa a ser um quarto da inicial.
+= C | Certo. (1/2)² = 1/4, porque o raio está ao quadrado na fórmula.
+:::
+
+# O setor
+
+:::fig Setor circular de ângulo θ: a fatia da pizza.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 204" style="width:65mm;font-family:Inter,sans-serif"><circle cx="130" cy="100" r="82" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><path d="M130 100 L207.1 72.0 A82 82 0 0 0 115.8 19.2 Z" fill="#f6d9d3" stroke="#b4412f" stroke-width="1.6"/><circle cx="130" cy="100" r="3.2" fill="#b4412f"/><text x="152" y="84" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">θ</text><text x="190" y="30" font-size="12" fill="#0b2a5b" text-anchor="start" font-weight="600">arco</text></svg>
+:::
+
+:::doc Setor
+**A = (θ ÷ 360°) × πr²**, ou **arco × raio ÷ 2**.
+:::
+
+:::exemplo A fatia
+Pizza de **40 cm** de diâmetro em **8** fatias. Cada uma: 45°. Área: 400π ÷ 8 = **50π cm²**, cerca de **157 cm²**.
+:::
+
+:::exemplo O limpador de para-brisa
+Haste que varre de **10 cm** a **50 cm** do eixo, em ângulo de **120°**. Um terço da coroa: (2.500 − 100)π ÷ 3 = **800π cm²**.
+:::
+
+:::cp me
+Um setor circular de raio 6 cm e ângulo de 150° tem área de
+a) 5π cm².
+b) 12π cm².
+c) 15π cm².
+d) 18π cm².
+e) 36π cm².
+= C | 150/360 = 5/12, e 5/12 de 36π = 15π.
+:::
+
+:::cp ce
+Uma câmera com alcance de 12 m, que gira 90°, vigia uma área de 36π m².
+= C | Certo. Um quarto de 144π = 36π metros quadrados.
+:::
+
+# A coroa
+
+:::fig Coroa circular: a região entre duas circunferências de mesmo centro.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 204" style="width:65mm;font-family:Inter,sans-serif"><circle cx="130" cy="100" r="82" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="130" cy="100" r="46" fill="#ffffff" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><line x1="130" y1="100" x2="197.1704676316973" y2="52.96673221921422" stroke="#b4412f" stroke-width="1.6" /><line x1="130" y1="100" x2="84.0" y2="100.0" stroke="#b4412f" stroke-width="1.6" /><circle cx="130" cy="100" r="3.2" fill="#b4412f"/><text x="186" y="54" font-size="13" fill="#b4412f" text-anchor="end" font-weight="600">R</text><text x="106" y="94" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">r</text></svg>
+:::
+
+:::exemplo A pista
+Pista entre circunferências de raios **50 m** e **42 m**. Área: (2.500 − 1.764)π = **736π m²**.
+:::
+
+:::pegadinha A diferença ao quadrado
+π(50 − 42)² = 64π está errado: é a área de um círculo de raio 8.
+:::
+
+:::cp me
+Em volta de um chafariz circular de 3 m de raio há uma calçada de 2 m de largura. A área da calçada é de
+a) 4π m².
+b) 10π m².
+c) 21π m².
+d) 25π m².
+e) 16π m².
+= E | Raio de fora: 5. 25π − 9π = 16π. O valor 4π eleva ao quadrado a largura.
+:::
+
+# Quadrados e círculos
+
+:::fig Quadrado dentro do círculo e círculo dentro do quadrado: as sobras saem por diferença.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 196" style="width:86mm;font-family:Inter,sans-serif"><circle cx="90" cy="95" r="70" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><polygon points="40.5,45.5 139.5,45.5 139.5,144.5 40.5,144.5" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><line x1="40.5" y1="144.5" x2="139.5" y2="45.5" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="5 3"/><text x="76" y="92" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">2r</text><rect x="200" y="25" width="140" height="140" fill="#c9daf5" stroke="#0b2a5b" stroke-width="1.6"/><circle cx="270" cy="95" r="70" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6"/><line x1="200" y1="95" x2="340" y2="95" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="5 3"/><text x="270" y="88" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">2r</text><text x="90" y="186" font-size="11" fill="#0b2a5b" text-anchor="middle" font-weight="600">quadrado inscrito</text><text x="270" y="186" font-size="11" fill="#0b2a5b" text-anchor="middle" font-weight="600">quadrado circunscrito</text></svg>
+:::
+
+:::exemplo Círculo dentro do quadrado
+Quadrado de lado **10 cm**. Sobra: 100 − 25π, cerca de **21,5 cm²** com π = 3,14.
+:::
+
+:::exemplo Quadrado dentro do círculo
+Círculo de raio **10 cm**: 100π. Quadrado: 20² ÷ 2 = 200. Sobra: 314 − 200 = **114 cm²**.
+:::
+
+:::doc Segmento circular
+Região entre uma **corda** e o arco: **setor − triângulo**.
+:::
+
+:::exemplo Segmento de 90°
+Raio **6 cm**. Setor: 9π. Triângulo: 6 × 6 ÷ 2 = 18. Segmento: **9π − 18**, cerca de **10,3 cm²**.
+:::
+
+:::cp ce
+A área entre um quadrado de lado 4 cm e a circunferência inscrita nele é de (16 − 4π) cm².
+= C | Certo. O quadrado tem 16, e o círculo, de raio 2, 4π.
+:::
+
+:::cp ce
+Os quatro cantos que sobram de um quadrado, quando se retira o círculo inscrito, somam mais da metade da área do quadrado.
+= E | Errado. O círculo ocupa π/4, cerca de 78,5%. Os cantos somam cerca de 21,5%.
+:::
+
+# Resumo em pontos-chave
+
+- Círculo: πr².
+- Setor: fração do ângulo vezes πr².
+- Coroa: π(R² − r²).
+- Segmento: setor menos triângulo.
+- Sobra: área de fora menos a de dentro.
+- Raio k vezes maior: área k² vezes maior.
+- Confira se o enunciado deu o raio ou o diâmetro.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Uma praça circular de 40 m de diâmetro será gramada. Com π = 3,14, a área é de
+a) 1.256 m².
+b) 125,6 m².
+c) 628 m².
+d) 2.512 m².
+e) 5.024 m².
+= A | Raio de 20 m: 3,14 × 400 = 1.256. O valor 5.024 usa o diâmetro como raio.
+:::
+
+:::cp ce
+Uma pizza de 30 cm de diâmetro tem área maior que a de duas pizzas de 20 cm de diâmetro, somadas.
+= C | Certo. 225π contra 2 × 100π = 200π centímetros quadrados.
+:::
+
+:::cp me
+Um cão está preso, por uma corda de 6 m, ao canto externo de uma casa retangular de paredes maiores que 6 m. A área que ele alcança é de
+a) 9π m².
+b) 18π m².
+c) 24π m².
+d) 27π m².
+e) 36π m².
+= D | A casa bloqueia um quarto do círculo: 3/4 de 36π = 27π.
+:::
+
+:::cp ce
+A área de um setor de 60° é a terça parte da área do círculo.
+= E | Errado. 60° são a sexta parte de 360°. A terça parte corresponde a 120°.
+:::
+
+:::cp me
+Um campo retangular de 20 m × 10 m tem, nas duas pontas menores, meios círculos de 10 m de diâmetro. Com π = 3,14, a área total é de
+a) 200 m².
+b) 278,5 m².
+c) 239,25 m².
+d) 357 m².
+e) 514 m².
+= B | Os dois meios círculos formam um de raio 5: 78,5 m². Com 200, são 278,5.
+:::
+
+:::cp ce
+Aumentando-se em 20% o raio de um círculo, a área aumenta 40%.
+= E | Errado. 1,2² = 1,44. O aumento é de 44%.
+:::
+
+:::cp me
+Um círculo tem a mesma área de um quadrado de lado 10√π cm. O raio do círculo mede
+a) 5 cm.
+b) 10 cm.
+c) 20 cm.
+d) 31,4 cm.
+e) 100 cm.
+= B | O quadrado tem 100π. πr² = 100π, e r = 10.
+:::
+
+:::cp ce
+Um setor de raio 10 cm e arco de 6 cm tem área de 30 cm².
+= C | Certo. Arco vezes raio, sobre 2: 6 × 10 ÷ 2 = 30.
+:::

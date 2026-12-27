@@ -1,0 +1,218 @@
+---
+id: pmd-mat-5-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 1
+total: 24
+rotulo: Aula
+titulo: Prismas: paralelepípedo e cubo
+tempo: 60
+objetivos: Reconhecer os elementos de um prisma ; Calcular volume e área do paralelepípedo ; Calcular volume, área e diagonal do cubo ; Resolver problemas de caixas e reservatórios
+cobre: 2684-5:1
+---
+# Introdução
+
+A caixa da geladeira nova é um **paralelepípedo**: seis faces, doze arestas, oito vértices e uma criança de cinco anos morando dentro. Tijolo, armário, piscina e sala de aula têm a mesma forma, e por isso ela é a porta de entrada da geometria espacial.
+
+Nesta aula, o que é um **prisma** e os dois mais comuns: o paralelepípedo e o **cubo**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Volume de qualquer prisma:** área da base × altura.
+- **Paralelepípedo:** volume a·b·c, área total 2(ab + ac + bc).
+- **Cubo:** volume a³, área total 6a², diagonal a√3.
+- **Resposta em litros?** Meça tudo em **decímetros**: 1 dm³ = 1 litro.
+:::
+
+# O que é um prisma
+
+:::doc Definição
+**Prisma** é o sólido com **duas bases** iguais e paralelas, em forma de polígono, ligadas por faces laterais em forma de **paralelogramo**. No **prisma reto**, as faces laterais são **retângulos**.
+:::
+
+O nome vem da base: base triangular, **prisma triangular**; base hexagonal, **prisma hexagonal**. O paralelepípedo retângulo é o prisma reto de base **retangular**, e o cubo, o caso em que todas as arestas são iguais.
+
+| Prisma de base com n lados | Quantidade | Base quadrangular |
+|---|---|---|
+| **Faces** | n + 2 | 6 |
+| **Arestas** | 3n | 12 |
+| **Vértices** | 2n | 8 |
+
+:::cp ce
+Um prisma hexagonal tem 8 faces, 18 arestas e 12 vértices.
+= C | Certo. São 6 faces laterais e 2 bases; 3 × 6 = 18 arestas; 2 × 6 = 12 vértices.
+:::
+
+# O paralelepípedo
+
+:::fig Paralelepípedo de comprimento a, largura b e altura c. Em vermelho, a diagonal D, que atravessa o sólido por dentro.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 180" style="width:79mm;font-family:Inter,sans-serif"><polygon points="40.0,60.0 200.0,60.0 260.0,26.0 100.0,26.0" fill="#c9daf5" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><polygon points="200.0,150.0 260.0,116.0 260.0,26.0 200.0,60.0" fill="#d3e0f4" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><polygon points="40.0,150.0 200.0,150.0 200.0,60.0 40.0,60.0" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><line x1="40" y1="150" x2="100" y2="116" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><line x1="100" y1="116" x2="260" y2="116" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><line x1="100" y1="116" x2="100" y2="26" stroke="#0b2a5b" stroke-width="1.1" stroke-dasharray="4 3"/><line x1="40" y1="150" x2="260" y2="26" stroke="#b4412f" stroke-width="2" /><text x="108" y="98" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">D</text><text x="120" y="168" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">a</text><text x="240" y="146" font-size="13" fill="#0b2a5b" text-anchor="start" font-weight="600">b</text><text x="30" y="109" font-size="13" fill="#0b2a5b" text-anchor="end" font-weight="600">c</text></svg>
+:::
+
+| Medida | Fórmula |
+|---|---|
+| **Volume** | a × b × c |
+| **Área total** | 2 × (ab + ac + bc) |
+| **Diagonal** | √(a² + b² + c²) |
+
+:::exemplo Uma caixa
+Caixa de **5 cm × 4 cm × 3 cm**. Volume: 5 × 4 × 3 = **60 cm³**. Área total: 2 × (20 + 15 + 12) = 2 × 47 = **94 cm²**.
+:::
+
+A diagonal sai de **dois Pitágoras** seguidos: primeiro a diagonal da base, depois ela com a altura.
+
+:::exemplo A vareta na caixa
+A maior vareta reta que cabe em uma caixa de **12 cm × 4 cm × 3 cm** é a diagonal: √(144 + 16 + 9) = √169 = **13 cm**.
+:::
+
+:::cp me
+A diagonal de um paralelepípedo de 2 cm, 3 cm e 6 cm mede
+a) 5 cm.
+b) 7 cm.
+c) 8 cm.
+d) 9 cm.
+e) 11 cm.
+= B | 4 + 9 + 36 = 49, e a raiz é 7. O valor 11 é a soma das medidas, e não a diagonal.
+:::
+
+:::cp ce
+A área total de um paralelepípedo de 10 cm × 6 cm × 5 cm é de 140 cm².
+= E | Errado. São 60 + 50 + 30 = 140, mas cada face aparece duas vezes. A área total é 280 cm².
+:::
+
+:::pegadinha Caixa sem tampa
+**Sem tampa**, some só **uma** base. A caixa de 5 × 4 × 3, aberta em cima, gasta 94 − 20 = **74 cm²** de papelão.
+:::
+
+# O cubo
+
+| Medida | Fórmula | Aresta 4 cm |
+|---|---|---|
+| **Volume** | a³ | 64 cm³ |
+| **Área de uma face** | a² | 16 cm² |
+| **Área total** | 6a² | 96 cm² |
+| **Diagonal da face** | a√2 | 4√2 cm |
+| **Diagonal do cubo** | a√3 | 4√3 cm |
+
+:::exemplo Da área ao volume
+A área total de um cubo é **294 cm²**. Uma face: 294 ÷ 6 = 49. Aresta: **7 cm**. Volume: 7³ = **343 cm³**.
+:::
+
+:::cp me
+O volume de um cubo é 216 cm³. A sua área total é
+a) 36 cm².
+b) 144 cm².
+c) 180 cm².
+d) 216 cm².
+e) 1.296 cm².
+= D | A aresta é 6, porque 6³ = 216. A área total é 6 × 36 = 216. A igualdade dos números é coincidência da aresta 6.
+:::
+
+:::macete Quando a aresta muda
+Aresta multiplicada por **k**: a área fica multiplicada por **k²**, e o volume, por **k³**. Dobrou a aresta? Área × 4, volume × **8**.
+:::
+
+:::cp ce
+Se a aresta de um cubo é triplicada, o seu volume fica 9 vezes maior.
+= E | Errado. O volume depende do cubo da aresta: 3³ = 27 vezes. Nove vezes é o aumento da área.
+:::
+
+# Capacidade
+
+:::exemplo Reservatório
+Caixa-d'água de **2 m × 1,5 m × 1,2 m**. Volume: 3,6 m³ = **3.600 litros**.
+:::
+
+:::exemplo Quantas cabem
+Quantas caixinhas de **5 cm × 5 cm × 10 cm** cabem em um caixote de **50 cm × 40 cm × 30 cm**? Pelas filas: 10 × 8 × 3 = **240**.
+Dividir os volumes, 60.000 ÷ 250 = 240, só dá certo se as medidas **se encaixam** sem sobra.
+:::
+
+:::cp me
+Um aquário em forma de paralelepípedo mede 60 cm de comprimento, 30 cm de largura e 40 cm de altura. Com água até 3/4 da altura, contém
+a) 18 litros.
+b) 30 litros.
+c) 54 litros.
+d) 72 litros.
+e) 96 litros.
+= C | Em decímetros: 6 × 3 × 3 = 54. A altura da água é 3/4 de 4 dm, ou 3 dm.
+:::
+
+# Resumo em pontos-chave
+
+- Prisma: duas bases iguais e paralelas.
+- Volume: área da base vezes altura.
+- Paralelepípedo: a·b·c; área 2(ab + ac + bc).
+- Diagonal: raiz da soma dos três quadrados.
+- Cubo: a³, 6a², a√3.
+- Sem tampa: desconte uma base.
+- Decímetro cúbico é litro.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Uma piscina de 12 m por 5 m, com 1,5 m de profundidade em toda a extensão, tem capacidade de
+a) 900 litros.
+b) 9.000 litros.
+c) 18.500 litros.
+d) 90.000 litros.
+e) 900.000 litros.
+= D | 12 × 5 × 1,5 = 90 m³, e cada metro cúbico tem 1.000 litros.
+:::
+
+:::cp ce
+Um cubo de aresta 10 cm tem capacidade de 1 litro.
+= C | Certo. 10 cm são 1 dm, e 1 dm³ é 1 litro.
+:::
+
+:::cp me
+Uma caixa sem tampa, em forma de cubo de 20 cm de aresta, gasta de papelão, sem contar abas,
+a) 400 cm².
+b) 1.600 cm².
+c) 2.000 cm².
+d) 2.400 cm².
+e) 8.000 cm².
+= C | Cinco faces de 400 cm² somam 2.000. O valor 2.400 inclui a tampa.
+:::
+
+:::cp ce
+Em um cubo, a diagonal é menor que a diagonal de uma face.
+= E | Errado. A diagonal do cubo é a√3, e a da face, a√2. A do cubo é maior.
+:::
+
+:::cp me
+Derrete-se um cubo de metal de 8 cm de aresta e, com ele, fundem-se cubinhos de 2 cm de aresta. Sem perdas, o número de cubinhos é
+a) 128.
+b) 64.
+c) 32.
+d) 16.
+e) 4.
+= B | 512 ÷ 8 = 64. Pela razão das arestas, 4³ = 64.
+:::
+
+:::cp ce
+Se as três dimensões de um paralelepípedo são dobradas, o volume dobra.
+= E | Errado. Cada dimensão contribui com um fator 2: 2 × 2 × 2 = 8 vezes.
+:::
+
+:::cp me
+Um bloco de 40 cm × 20 cm × 10 cm, de um material que pesa 2 g por centímetro cúbico, tem massa de
+a) 1,6 kg.
+b) 4 kg.
+c) 8 kg.
+d) 160 kg.
+e) 16 kg.
+= E | São 8.000 cm³. A 2 g cada, 16.000 g, ou 16 kg.
+:::
+
+:::cp ce
+Uma sala de 6 m × 4 m × 3 m tem 72 m³ de ar.
+= C | Certo. O volume é o produto das três dimensões: 6 × 4 × 3 = 72.
+:::

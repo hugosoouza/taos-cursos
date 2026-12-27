@@ -1,0 +1,209 @@
+---
+id: pmd-mat-5-a15
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 15
+total: 24
+rotulo: Aula
+titulo: Triângulos: Pitágoras, relações métricas e trigonometria
+tempo: 60
+objetivos: Aplicar o teorema de Pitágoras ; Usar as relações métricas no triângulo retângulo ; Calcular seno, cosseno e tangente ; Usar os ângulos de 30°, 45° e 60°
+cobre: 2684-5:15
+---
+# Introdução
+
+O pedreiro que marca o canto da parede com uma corda de 3, 4 e 5 metros talvez nunca tenha ouvido falar em Pitágoras. Pitágoras também nunca ouviu falar dele. Mesmo assim, os dois concordam há dois mil e quinhentos anos: se o lado maior deu **5**, o canto é **reto**.
+
+Esta aula reúne o que mais rende no triângulo **retângulo**: Pitágoras, relações métricas e as três razões trigonométricas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **a² = b² + c²**, com **a** a hipotenusa, o lado oposto aos 90°.
+- **Ternos prontos:** 3-4-5, 5-12-13, 8-15-17, 7-24-25, e os seus **múltiplos**.
+- **Altura da hipotenusa:** a·h = b·c.
+- **Seno:** oposto sobre hipotenusa. **Cosseno:** adjacente sobre hipotenusa. **Tangente:** oposto sobre adjacente.
+:::
+
+# O teorema de Pitágoras
+
+:::fig Triângulo retângulo: catetos b e c, que formam o ângulo reto, e hipotenusa a.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245.0 178.0" style="width:59mm;font-family:Inter,sans-serif"><polygon points="40.0,150.0 200.0,150.0 40.0,30.0" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><text x="129.4" y="168.1" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">b</text><text x="133.6" y="83.8" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">a</text><text x="24.1" y="88.0" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">c</text><polygon points="40.0,150.0 51.0,150.0 51.0,139.0 40.0,139.0" fill="none" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/></svg>
+:::
+
+:::doc Teorema de Pitágoras
+Em todo triângulo **retângulo**, o quadrado da hipotenusa é igual à soma dos quadrados dos catetos: **a² = b² + c²**.
+:::
+
+:::exemplo A escada
+Uma escada de **13 m** se apoia no alto de um muro, com o pé a **5 m** da parede. h² = 169 − 25 = 144. O muro tem **12 m**.
+:::
+
+:::macete Múltiplos dos ternos
+9-12-15 é o 3-4-5 vezes 3. 10-24-26 é o 5-12-13 vezes 2. Reconhecer o terno dispensa a raiz quadrada.
+:::
+
+:::cp me
+Uma viatura segue 9 km para o norte e depois 12 km para o leste. A distância em linha reta até o ponto de partida é de
+a) 3 km.
+b) 10,5 km.
+c) 15 km.
+d) 18 km.
+e) 21 km.
+= C | É o terno 3-4-5 multiplicado por 3. O valor 21 é a distância percorrida.
+:::
+
+:::cp ce
+Um triângulo de lados 7 cm, 24 cm e 25 cm é retângulo.
+= C | Certo. 49 + 576 = 625, que é 25². Vale a recíproca do teorema.
+:::
+
+Duas medidas saem direto de Pitágoras:
+
+- **Diagonal do quadrado** de lado ℓ: **ℓ√2**.
+- **Altura do triângulo equilátero** de lado ℓ: **ℓ√3/2**.
+
+:::cp ce
+A diagonal de um quadrado de lado 5 cm mede 10 cm.
+= E | Errado. Mede 5√2, cerca de 7,1 cm. Dez centímetros é a soma de dois lados, caminho mais longo.
+:::
+
+# Relações métricas
+
+:::fig A altura h, relativa à hipotenusa, divide-a nas projeções m e n.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 196" style="width:77mm;font-family:Inter,sans-serif"><polygon points="30.0,150.0 280.0,150.0 120.0,30.0" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><line x1="120" y1="30" x2="120" y2="150" stroke="#b4412f" stroke-width="1.6" stroke-dasharray="5 3"/><polygon points="120,140 130,140 130,150 120,150" fill="none" fill-opacity="1" stroke="#b4412f" stroke-width="1.6" stroke-linejoin="round"/><text x="66" y="84" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">c</text><text x="210" y="84" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">b</text><text x="75" y="166" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">n</text><text x="200" y="166" font-size="13" fill="#b4412f" text-anchor="middle" font-weight="600">m</text><text x="128" y="98" font-size="13" fill="#b4412f" text-anchor="start" font-weight="600">h</text><text x="155" y="186" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">a = m + n</text></svg>
+:::
+
+:::doc Relações
+- **h² = m × n**
+- **b² = a × m** e **c² = a × n** (cada cateto com a projeção vizinha)
+- **a × h = b × c**
+:::
+
+:::exemplo Um triângulo inteiro
+Catetos **6** e **8**, hipotenusa **10**. Altura: 6 × 8 ÷ 10 = **4,8**. Projeção do 6: 36 ÷ 10 = **3,6**. Do 8: 64 ÷ 10 = **6,4**. Conferindo: 3,6 + 6,4 = 10.
+:::
+
+:::cp me
+A altura relativa à hipotenusa de um triângulo retângulo divide-a em segmentos de 4 cm e 9 cm. Essa altura mede
+a) 5 cm.
+b) 6 cm.
+c) 6,5 cm.
+d) 13 cm.
+e) 36 cm.
+= B | h² = 4 × 9 = 36, e h = 6. O valor 6,5 é a média dos segmentos.
+:::
+
+# Seno, cosseno e tangente
+
+| Razão | Conta |
+|---|---|
+| **seno** | cateto **oposto** ÷ hipotenusa |
+| **cosseno** | cateto **adjacente** ÷ hipotenusa |
+| **tangente** | cateto **oposto** ÷ cateto **adjacente** |
+
+| Ângulo | 30° | 45° | 60° |
+|---|---|---|---|
+| **seno** | 1/2 | √2/2 | √3/2 |
+| **cosseno** | √3/2 | √2/2 | 1/2 |
+| **tangente** | √3/3 | 1 | √3 |
+
+:::exemplo A altura do prédio
+A **30 m** da base, vê-se o topo de um prédio sob ângulo de **60°**. tg 60° = h ÷ 30, e h = 30√3, cerca de **52 m**.
+:::
+
+:::exemplo A rampa
+Uma rampa de **8 m** forma **30°** com o chão. sen 30° = h ÷ 8, e h = **4 m**.
+:::
+
+:::pegadinha Oposto depende do ângulo
+O cateto oposto a um dos ângulos agudos é adjacente ao outro. Marque o ângulo na figura **antes** de escolher a razão.
+:::
+
+:::cp ce
+Em um triângulo retângulo de lados 3, 4 e 5, o seno do menor ângulo é igual a 3/5.
+= C | Certo. O menor ângulo se opõe ao menor lado, 3, e a hipotenusa é 5.
+:::
+
+:::cp ce
+O seno de um ângulo agudo pode ser maior que 1.
+= E | Errado. O cateto é sempre menor que a hipotenusa. O seno de um ângulo agudo fica entre 0 e 1.
+:::
+
+# Resumo em pontos-chave
+
+- Pitágoras só vale no triângulo retângulo.
+- Hipotenusa: lado oposto ao ângulo reto.
+- Conheça os ternos e os seus múltiplos.
+- Quadrado: ℓ√2. Equilátero: altura ℓ√3/2.
+- Altura da hipotenusa: produto dos catetos sobre a hipotenusa.
+- h² = m · n.
+- Seno, cosseno e tangente: decore a tabela de 30°, 45° e 60°.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um cabo de aço vai do topo de um poste de 8 m a um ponto do chão, a 6 m da base. O comprimento do cabo é de
+a) 2 m.
+b) 7 m.
+c) 10 m.
+d) 12 m.
+e) 14 m.
+= C | 64 + 36 = 100, e a raiz é 10. O valor 14 soma os catetos.
+:::
+
+:::cp ce
+Em um triângulo retângulo de catetos 5 cm e 12 cm, a hipotenusa mede 17 cm.
+= E | Errado. 25 + 144 = 169, e a raiz é 13. Não se somam os catetos.
+:::
+
+:::cp me
+Os catetos de um triângulo retângulo medem 15 cm e 20 cm. A altura relativa à hipotenusa mede
+a) 25 cm.
+b) 17,5 cm.
+c) 12,5 cm.
+d) 12 cm.
+e) 10 cm.
+= D | A hipotenusa é 25, e 15 × 20 ÷ 25 = 12.
+:::
+
+:::cp ce
+Uma pipa presa a uma linha esticada de 100 m, que forma 30° com o chão, está a 50 m de altura.
+= C | Certo. sen 30° = 1/2, e metade de 100 é 50.
+:::
+
+:::cp me
+Do alto de um farol de 30 m, avista-se um barco sob ângulo de 45° em relação ao mar. A distância do barco à base do farol é de
+a) 15 m.
+b) 21 m.
+c) 42 m.
+d) 60 m.
+e) 30 m.
+= E | A tangente de 45° é 1: os dois catetos são iguais.
+:::
+
+:::cp ce
+A altura de um triângulo equilátero de lado 10 cm mede 5√3 cm.
+= C | Certo. 10 × √3 ÷ 2 = 5√3, cerca de 8,7 cm.
+:::
+
+:::cp me
+Uma TV de 50 polegadas tem a diagonal com essa medida e os lados na razão de 4 para 3. O lado maior mede
+a) 30 polegadas.
+b) 35 polegadas.
+c) 37,5 polegadas.
+d) 40 polegadas.
+e) 45 polegadas.
+= D | Terno 3-4-5 vezes 10: lados de 30 e 40.
+:::
+
+:::cp ce
+Dobrados os dois catetos de um triângulo retângulo, a hipotenusa quadruplica.
+= E | Errado. Ela dobra. O triângulo 3-4-5 vira 6-8-10.
+:::

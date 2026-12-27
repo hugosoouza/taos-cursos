@@ -1,0 +1,224 @@
+---
+id: pmd-mat-5-a14
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 14
+total: 24
+rotulo: Aula
+titulo: Triângulos: classificação, ângulos e condição de existência
+tempo: 60
+objetivos: Classificar triângulos pelos lados e pelos ângulos ; Usar a soma dos ângulos e o ângulo externo ; Aplicar a condição de existência ; Reconhecer os pontos notáveis
+cobre: 2684-5:14
+---
+# Introdução
+
+O triângulo é a figura mais **teimosa** da geometria: com os três lados fixos, não há como deformá-lo. Por isso ele aparece em telhado, ponte e torre. O quadrado, coitado, com um empurrão vira losango.
+
+A aula trata dos tipos de triângulo, dos ângulos e da regra que diz se três medidas **fecham** ou não. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Soma dos ângulos:** 180°.
+- **Ângulo externo:** soma dos **dois internos não vizinhos**.
+- **Existe?** O **maior** lado tem de ser **menor que a soma** dos outros dois.
+- **Isósceles:** dois lados iguais e **ângulos da base** iguais.
+:::
+
+# Os tipos
+
+| Pelos lados | Característica |
+|---|---|
+| **Equilátero** | três lados iguais; ângulos de 60° |
+| **Isósceles** | pelo menos dois lados iguais |
+| **Escaleno** | três lados diferentes |
+
+| Pelos ângulos | Característica |
+|---|---|
+| **Acutângulo** | três ângulos agudos |
+| **Retângulo** | um ângulo de 90° |
+| **Obtusângulo** | um ângulo maior que 90° |
+
+As classificações se combinam. Um triângulo de ângulos 45°, 45° e 90° é **isósceles** e **retângulo**.
+
+:::cp ce
+Todo triângulo equilátero é acutângulo.
+= C | Certo. Os três ângulos medem 60°, e todos são agudos.
+:::
+
+:::cp ce
+Um triângulo pode ter dois ângulos obtusos.
+= E | Errado. Dois ângulos maiores que 90° já passariam de 180°, a soma dos três.
+:::
+
+:::macete Teste pelos lados
+Com o maior lado **a**: se a² = b² + c², **retângulo**. Se a² é **menor**, **acutângulo**. Se é **maior**, **obtusângulo**.
+:::
+
+:::exemplo 5, 6 e 9
+81 contra 25 + 36 = 61. Maior: **obtusângulo**.
+:::
+
+# Os ângulos
+
+:::fig Triângulo qualquer: os três ângulos internos somam 180°.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305.0 178.0" style="width:73mm;font-family:Inter,sans-serif"><polygon points="40.0,150.0 260.0,150.0 100.0,40.0" fill="#dfe9f8" fill-opacity="1" stroke="#0b2a5b" stroke-width="1.6" stroke-linejoin="round"/><text x="157.0" y="169.5" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">base</text><text x="195.8" y="92.8" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">lado</text><text x="53.7" y="94.3" font-size="13" fill="#0b2a5b" text-anchor="middle" font-weight="600">lado</text></svg>
+:::
+
+:::exemplo Proporção
+Ângulos na razão **2 : 3 : 4**. 9k = 180, e k = 20. São **40°, 60° e 80°**.
+:::
+
+:::exemplo Isósceles
+O ângulo do **vértice** mede **40°**. Os da base: (180 − 40) ÷ 2 = **70°** cada.
+:::
+
+:::doc Ângulo externo
+O externo é igual à **soma dos dois internos não adjacentes** a ele.
+:::
+
+:::exemplo O externo
+Internos de **50°** e **65°**. O externo do terceiro vértice mede 50 + 65 = **115°**. Conferindo: o terceiro interno é 65°, e 180 − 65 = 115.
+:::
+
+:::cp me
+Em um triângulo isósceles, um ângulo da base mede 35°. O ângulo do vértice mede
+a) 35°.
+b) 70°.
+c) 72,5°.
+d) 110°.
+e) 145°.
+= D | Os dois da base somam 70, e 180 − 70 = 110.
+:::
+
+:::pegadinha Qual ângulo foi dado
+*"Um ângulo do isósceles mede 40°"* admite dois casos: 40°, 70°, 70° ou 40°, 40°, 100°. Se for *"o ângulo da base"*, só o segundo.
+:::
+
+:::cp ce
+Um triângulo isósceles com um ângulo de 100° tem os outros dois de 40°.
+= C | Certo. O ângulo de 100° não pode ser da base, porque dois deles somariam 200°. Restam 80° para dividir por dois.
+:::
+
+# Quando o triângulo existe
+
+:::doc Desigualdade triangular
+Cada lado é **menor que a soma** dos outros dois e **maior que a diferença** entre eles.
+:::
+
+:::exemplo Fecha ou não fecha
+- **3, 4 e 8:** 3 + 4 = 7, menor que 8. **Não existe.**
+- **5, 7 e 10:** 5 + 7 = 12, maior que 10. **Existe.**
+- **4, 6 e 10:** 4 + 6 = 10. **Não existe**: os lados ficam deitados sobre uma reta.
+:::
+
+:::cp me
+Dois lados de um triângulo medem 7 cm e 12 cm. O terceiro lado, em centímetros inteiros, pode ter
+a) 11 valores diferentes.
+b) 12 valores diferentes.
+c) 13 valores diferentes.
+d) 14 valores diferentes.
+e) 15 valores diferentes.
+= C | Tem de ser maior que 5 e menor que 19: de 6 a 18, são 13 valores.
+:::
+
+:::cp ce
+Existe triângulo de lados 6 cm, 8 cm e 15 cm.
+= E | Errado. 6 + 8 = 14, menor que 15. Os lados menores não se encontram.
+:::
+
+# Pontos notáveis
+
+| Ponto | Encontro das | Propriedade |
+|---|---|---|
+| **Baricentro** | medianas | divide cada mediana em 2 para 1 |
+| **Incentro** | bissetrizes | centro da circunferência de dentro |
+| **Circuncentro** | mediatrizes | centro da circunferência de fora |
+| **Ortocentro** | alturas | no retângulo, é o vértice do ângulo reto |
+
+:::exemplo Baricentro
+Uma mediana mede **12 cm**. Do vértice ao baricentro são **8 cm**, e dele ao lado, **4 cm**.
+:::
+
+:::cp ce
+O incentro é o ponto de encontro das medianas.
+= E | Errado. O incentro é o encontro das bissetrizes. O das medianas é o baricentro.
+:::
+
+# Resumo em pontos-chave
+
+- Soma dos internos: 180°.
+- Externo: soma dos dois não vizinhos.
+- Isósceles: ângulos da base iguais.
+- O maior lado é menor que a soma dos outros.
+- Maior lado ao quadrado diz o tipo.
+- Maior lado se opõe ao maior ângulo.
+- Baricentro divide a mediana em 2 para 1.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Os ângulos de um triângulo medem x, 2x e x + 20°. O maior deles mede
+a) 40°.
+b) 60°.
+c) 80°.
+d) 90°.
+e) 100°.
+= C | 4x + 20 = 180, e x = 40. Os ângulos são 40, 80 e 60.
+:::
+
+:::cp ce
+Em um triângulo retângulo, os dois ângulos agudos somam 90°.
+= C | Certo. A soma total é 180°, e 90° já pertencem ao ângulo reto.
+:::
+
+:::cp me
+Um triângulo isósceles tem lados de 4 cm e 9 cm. O seu perímetro é de
+a) 26 cm.
+b) 22 cm.
+c) 18 cm.
+d) 17 cm.
+e) 13 cm.
+= B | Com 4, 4 e 9, não fecha, porque 4 + 4 é menor que 9. Só serve 4, 9 e 9: soma 22.
+:::
+
+:::cp ce
+Um triângulo de lados 6 cm, 8 cm e 10 cm é obtusângulo.
+= E | Errado. 100 = 36 + 64. A igualdade indica triângulo retângulo.
+:::
+
+:::cp me
+Dois ângulos internos de um triângulo medem 48° e 77°. O ângulo externo do terceiro vértice mede
+a) 55°.
+b) 103°.
+c) 115°.
+d) 125°.
+e) 132°.
+= D | É a soma dos dois não vizinhos: 48 + 77 = 125. O valor 55 é o do terceiro interno.
+:::
+
+:::cp ce
+Em qualquer triângulo, ao maior lado se opõe o maior ângulo.
+= C | Certo. É uma propriedade geral. No retângulo, por exemplo, a hipotenusa se opõe ao ângulo reto.
+:::
+
+:::cp me
+A distância do vértice de um triângulo ao baricentro é de 10 cm. A mediana que parte desse vértice mede
+a) 5 cm.
+b) 12 cm.
+c) 20 cm.
+d) 30 cm.
+e) 15 cm.
+= E | Os 10 cm são dois terços da mediana: 10 × 3 ÷ 2 = 15.
+:::
+
+:::cp ce
+Um triângulo escaleno não pode ser retângulo.
+= E | Errado. Pode. O triângulo 3, 4 e 5 tem os três lados diferentes e um ângulo reto.
+:::
