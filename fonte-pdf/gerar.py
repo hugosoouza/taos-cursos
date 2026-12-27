@@ -317,9 +317,12 @@ def atualizar_materiais_pmdf():
         if not os.path.exists(os.path.join(curso, f[:-5] + '.pdf')):
             continue
         meta, _ = ler(os.path.join(pasta, f))
+        so_exercicios = re.search(r'^# Exercícios', open(os.path.join(pasta, f), encoding='utf-8').read(), re.M)
         for c in meta['cobre'].split(';'):
             un, nums = c.strip().split(':')
-            lista.setdefault(un, []).append({'n': meta['titulo'], 'f': f[:-5] + '.pdf', 'a': numeros(nums)})
+            # Lista de exercícios: o botão aparece só na última videoaula do assunto, para não repetir em todas.
+            a = numeros(nums)[-1:] if so_exercicios else numeros(nums)
+            lista.setdefault(un, []).append({'n': meta['titulo'], 'f': f[:-5] + '.pdf', 'a': a})
     with open(os.path.join(curso, 'materiais.js'), 'w', encoding='utf-8') as out:
         out.write('/* PDFs da PMDF por assunto (a = números das videoaulas do Gran cobertas pelo PDF).\n'
                   '   Gerado por fonte-pdf/gerar.py a partir de fonte-pdf/aulas/pmd-*.aula. Não edite à mão. */\n')
