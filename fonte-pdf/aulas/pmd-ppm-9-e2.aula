@@ -1,0 +1,234 @@
+---
+id: pmd-ppm-9-e2
+tema: militar
+banca: do último edital (Instituto AOCP)
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Processual Penal Militar
+materia_curta: Processo Penal Militar
+assunto: Atos probatórios
+etapa: 2
+total: 2
+titulo: Perícias, acareação, reconhecimento, documentos e indícios
+tempo: 65
+objetivos: Aplicar as regras de perícia e corpo de delito ; Conhecer acareação e reconhecimento ; Avaliar documentos ; Definir indício e seus requisitos
+cobre: 14021-9:7-13
+---
+# Introdução
+
+Esta etapa cuida das provas que não dependem do relato de uma única pessoa. O exame de corpo de delito e o reconhecimento de pessoas são os pontos com maior chance de cair.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Deixou **vestígios**: corpo de delito **indispensável**. A confissão **não** o supre.
+- Sumiram os vestígios: vale a **prova testemunhal**.
+- O juiz **não fica preso** ao laudo.
+- Autópsia: pelo menos **6 horas** após o óbito.
+- Exame complementar de lesões: logo que passem **30 dias** do fato.
+:::
+
+# Perícias e exames (arts. 314 a 346)
+
+- Podem ser determinadas pela autoridade **policial militar** ou **judiciária**, ou **requeridas** pelas partes.
+- O juiz pode **negar** perícia desnecessária, **exceto** o exame de corpo de delito.
+- São feitas, **sempre que possível**, por **dois peritos**.
+- **Quesitos** específicos, simples e de sentido inequívoco, sem sugestão de resposta.
+- **Divergência** entre peritos: registram-se as duas posições e nomeia-se um **terceiro**. Se este divergir de ambos, pode haver **novo exame**.
+- Vista do laudo às partes por **3 dias**.
+- O juiz **não fica adstrito** ao laudo: pode aceitá-lo ou rejeitá-lo, no todo ou em parte.
+
+## Corpo de delito (art. 328)
+
+É **indispensável**, direto ou indireto, quando a infração deixar vestígios. Desaparecidos os vestígios, supre-o a **prova testemunhal**. Pode ser feito em **qualquer dia e hora**.
+
+## Exames específicos
+
+| Exame | Regra |
+| **Complementar** de lesões | **30 dias** após o fato, para classificação do crime; a falta pode ser suprida por testemunhas |
+| **Autópsia** | ao menos **6 horas** após o óbito, salvo sinais evidentes de morte; **não** por médico que tratou o morto na última doença |
+| **Morte violenta** | basta exame **externo**, se não houver infração a apurar ou se as lesões externas bastarem |
+| **Exumação** | quando necessária, com auto circunstanciado |
+| **Local do crime** | providenciar **imediatamente** para que não se altere o estado das coisas |
+| **Laboratório** | guardar **material** para nova perícia |
+| **Escritos** | comparação com documentos reconhecidos; na falta, a pessoa escreve o que for ditado |
+
+Quanto aos escritos, a pessoa **não pode ser forçada** a fornecer padrão gráfico, porque ninguém é obrigado a produzir prova contra si.
+
+:::cp me
+Quando a infração deixar vestígios, o exame de corpo de delito
+a) dependerá de pedido da defesa.
+b) só será feito após a sentença.
+c) será facultativo.
+d) será indispensável, não podendo supri-lo a confissão do acusado.
+e) poderá ser substituído pela confissão.
+= D | Art. 328.
+:::
+
+# Acareação (arts. 365 a 367)
+
+É colocar frente a frente pessoas que **divergem** sobre fatos relevantes. Cabe **no inquérito e na instrução**, entre:
+
+- acusados;
+- testemunhas;
+- acusado e testemunha;
+- acusado ou testemunha e ofendido;
+- ofendidos.
+
+O acusado pode permanecer em **silêncio**. Ausente uma das testemunhas, informa-se à presente os pontos divergentes.
+
+# Reconhecimento (arts. 368 a 370)
+
+1. Quem vai reconhecer **descreve** a pessoa.
+2. A pessoa é colocada, se possível, **ao lado de outras** com semelhança.
+3. Se houver **receio de intimidação**, quem reconhece não será visto. Pelo Código, essa cautela só se aplica **no inquérito**.
+4. Lavra-se **termo**, com **duas testemunhas** presenciais.
+
+Se várias pessoas forem reconhecer, cada uma o fará **separadamente**, sem comunicação entre elas.
+
+:::juris Reconhecimento irregular
+STF e STJ consideram que as formalidades do reconhecimento, inclusive o fotográfico, são **garantia** do acusado e **não mera recomendação**. O reconhecimento feito sem elas não sustenta, sozinho, a condenação. As decisões tratam do art. 226 do Código de Processo Penal, de conteúdo semelhante.
+:::
+
+# Documentos (arts. 371 a 381)
+
+- São **quaisquer escritos, instrumentos ou papéis**, públicos ou particulares.
+- O **documento público** tem **presunção de veracidade** quanto à formação e aos fatos ocorridos diante do servidor.
+- Declaração em documento **particular assinado** presume-se verdadeira **em relação ao signatário**.
+- Correspondência **interceptada ou obtida por meio criminoso** não é admitida e será **desentranhada**.
+- O **destinatário** pode exibir a correspondência para defesa de direito, mesmo **sem consentimento** do remetente.
+- Podem ser juntados em **qualquer fase**, salvo se os autos estiverem **conclusos para julgamento**. A outra parte será **ouvida**.
+
+# Indícios (arts. 382 e 383)
+
+**Indício** é a circunstância ou fato **conhecido e provado**, a partir do qual se **induz** a existência de outro de que **não se tem prova**. Para constituir prova, é necessário:
+
+- **relação de causalidade**, próxima ou remota, entre o fato indicante e o indicado;
+- que a circunstância **coincida** com outros indícios ou com provas diretas.
+
+:::exemplo
+A digital do acusado no armário arrombado está provada. Dela se deduz que ele esteve ali. Sozinha, ela não prova o furto. Somada à posse do objeto furtado e à filmagem, forma prova.
+:::
+
+:::cp me
+A circunstância ou fato conhecido e provado, de que se induz a existência de outra circunstância ou fato, de que não se tem prova, chama-se
+a) acareação.
+b) confissão.
+c) indício.
+d) corpo de delito.
+e) contradita.
+= C | Art. 382.
+:::
+
+# Resumo em pontos-chave
+
+- Vestígio exige corpo de delito; testemunha só o supre se os vestígios sumirem.
+- Dois peritos, sempre que possível; terceiro se divergirem.
+- Juiz é livre diante do laudo.
+- Autópsia após 6 horas; complementar em 30 dias.
+- Reconhecimento tem formalidades obrigatórias.
+- Documento a qualquer tempo, menos com autos conclusos para julgamento.
+- Indício precisa de causalidade e coincidência.
+
+# Bateria de questões
+
+:::cp me
+As perícias serão, sempre que possível, feitas por
+a) um oficial e uma praça.
+b) dois peritos.
+c) um perito.
+d) cinco peritos.
+e) três peritos.
+= B | Art. 318.
+:::
+
+:::cp me
+Em relação ao laudo pericial, o juiz
+a) não ficará adstrito, podendo aceitá-lo ou rejeitá-lo, no todo ou em parte.
+b) só pode rejeitá-lo com autorização do Tribunal.
+c) não pode pedir esclarecimentos.
+d) só pode aceitá-lo integralmente.
+e) é obrigado a segui-lo.
+= A | Art. 326.
+:::
+
+:::cp me
+A autópsia será feita, em regra, pelo menos
+a) quarenta e oito horas depois do óbito.
+b) doze horas depois do óbito.
+c) duas horas depois do óbito.
+d) vinte e quatro horas depois do óbito.
+e) seis horas depois do óbito.
+= E | Art. 334.
+:::
+
+:::cp me
+A autópsia não poderá ser feita por médico
+a) militar.
+b) que tenha participado de outra perícia.
+c) que haja tratado o morto em sua última doença.
+d) do mesmo Estado.
+e) com menos de dez anos de profissão.
+= C | Art. 334, parágrafo único.
+:::
+
+:::cp me
+Não sendo possível o exame de corpo de delito direto, por haverem desaparecido os vestígios,
+a) o exame será dispensado sem outra prova.
+b) a prova testemunhal poderá supri-lo.
+c) o acusado será absolvido.
+d) a confissão poderá supri-lo.
+e) o processo será extinto.
+= B | Art. 328, parágrafo único.
+:::
+
+:::cp me
+A acareação é admitida
+a) somente entre testemunhas.
+b) somente na fase recursal.
+c) somente no inquérito.
+d) entre juiz e acusado.
+e) entre acusados, testemunhas e ofendidos, no inquérito e na instrução criminal.
+= E | Art. 365.
+:::
+
+:::cp me
+No reconhecimento de pessoa, quem tiver de fazê-lo será convidado, em primeiro lugar, a
+a) descrever a pessoa que deva ser reconhecida.
+b) prestar compromisso de perito.
+c) conversar com o acusado.
+d) escolher uma fotografia sugerida.
+e) assinar o termo em branco.
+= A | Art. 368, a.
+:::
+
+:::cp me
+A correspondência particular interceptada ou obtida por meios criminosos
+a) será admitida, se útil à acusação.
+b) será mantida nos autos em sigilo.
+c) valerá como indício.
+d) não será admitida em juízo, devendo ser desentranhada dos autos.
+e) será admitida, se o crime for grave.
+= D | Art. 375.
+:::
+
+:::cp me
+Os documentos poderão ser apresentados
+a) até o interrogatório.
+b) somente com a denúncia.
+c) até a inquirição da primeira testemunha.
+d) somente na defesa.
+e) em qualquer fase do processo, salvo se os autos estiverem conclusos para julgamento.
+= E | Art. 378.
+:::
+
+:::cp me
+Sobre o exame do local do crime, a autoridade
+a) recolherá os objetos antes da perícia.
+b) liberará o local ao público.
+c) dispensará a perícia, se houver testemunha.
+d) providenciará imediatamente para que não se altere o estado das coisas, até a chegada dos peritos.
+e) aguardará a denúncia.
+= D | Art. 339.
+:::

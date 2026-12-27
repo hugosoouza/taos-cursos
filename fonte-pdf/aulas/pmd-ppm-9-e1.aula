@@ -1,0 +1,222 @@
+---
+id: pmd-ppm-9-e1
+tema: militar
+banca: do último edital (Instituto AOCP)
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Processual Penal Militar
+materia_curta: Processo Penal Militar
+assunto: Atos probatórios
+etapa: 1
+total: 2
+titulo: Teoria geral, interrogatório, confissão, ofendido e testemunhas
+tempo: 75
+objetivos: Aplicar as regras gerais de prova ; Ler o interrogatório à luz da Constituição ; Listar os requisitos da confissão ; Dominar as regras sobre testemunhas
+cobre: 14021-9:1-6
+---
+# Introdução
+
+A prova no processo penal militar segue a lógica do processo comum, mas o texto de 1969 tem trechos que a Constituição superou. A aula apresenta a letra da lei e avisa onde ela mudou de sentido.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- O juiz forma convicção pela **livre apreciação do conjunto** das provas.
+- **Ninguém** é obrigado a produzir prova que o incrimine, nem ao cônjuge, ascendente, descendente ou irmão.
+- **Confissão**: livre, espontânea, expressa, sobre o fato principal, verossímil e compatível. É **retratável e divisível**.
+- Dispensados de depor: **familiares** do acusado. Proibidos: quem deve guardar **segredo**.
+- Compromisso: não se toma de **menor de 14 anos** nem de doente mental.
+:::
+
+# Teoria geral (arts. 294 a 301)
+
+- **Liberdade de prova**: admite-se qualquer espécie, desde que não atente contra a **moral**, a **saúde**, a **segurança** individual ou coletiva, a **hierarquia** ou a **disciplina**. Só a prova do **estado das pessoas** segue as restrições da lei civil.
+- **Ônus**: de quem **alega** o fato. O juiz pode determinar diligências de ofício para dirimir dúvida relevante.
+- **Provas ilícitas** são inadmissíveis (art. 5º, LVI, da Constituição).
+- **Avaliação**: cada prova é confrontada com as demais.
+- Atos na **língua nacional**, com intérprete quando necessário.
+
+| Pessoa | Perguntas | Respostas |
+| **Surdo** | por escrito | orais |
+| **Mudo** | orais | por escrito |
+| **Surdo-mudo** | por escrito | por escrito |
+
+# Interrogatório (arts. 302 a 306)
+
+Qualificação e interrogatório ocorrem **num só ato**, conduzido pelo **juiz**. Havendo mais de um acusado, são ouvidos **separadamente**.
+
+:::atencao
+**Dois pontos superados.** O art. 302 coloca o interrogatório **antes** das testemunhas. O STF decidiu que ele deve ser o **último ato da instrução** também na Justiça Militar (HC 127.900). E os arts. 305 e 308 dizem que o silêncio pode prejudicar a defesa. A Constituição garante o **direito ao silêncio** (art. 5º, LXIII), e ele **não** pode ser interpretado contra o acusado.
+:::
+
+:::cp me
+Segundo o Supremo Tribunal Federal, o interrogatório do acusado no processo penal militar deve ser realizado
+a) antes da denúncia.
+b) depois da sentença.
+c) logo após a citação, sem exceção.
+d) somente se o acusado confessar.
+e) ao final da instrução.
+= E | HC 127.900, em nome da ampla defesa.
+:::
+
+# Confissão (arts. 307 a 310)
+
+Para valer como prova, deve reunir **cinco** requisitos:
+
+1. ser feita perante **autoridade competente**;
+2. ser **livre, espontânea e expressa**;
+3. versar sobre o **fato principal**;
+4. ser **verossímil**;
+5. ter **compatibilidade e concordância** com as demais provas.
+
+É **retratável** (o acusado pode voltar atrás) e **divisível** (o juiz pode aceitar parte). Não supre o **exame de corpo de delito**. Se feita fora do interrogatório, é tomada **por termo**.
+
+# Ofendido (arts. 311 a 313)
+
+- É ouvido **sempre que possível**, mas **não é testemunha** e não presta compromisso.
+- Notificado, se faltar sem justo motivo, pode ser **conduzido**, sem outra sanção.
+- **Não** é obrigado a responder pergunta que o **incrimine** ou que seja **estranha** ao processo.
+- Declara na **presença do acusado**, que pode contraditá-lo.
+
+# Testemunhas (arts. 347 a 364)
+
+**Qualquer pessoa** pode ser testemunha. O comparecimento é **obrigatório**; a falta injustificada leva à **condução** e a multa.
+
+| Situação | Regra |
+| **Militar ou funcionário público** | **requisitado** ao chefe |
+| Militar de patente **superior** à do notificante | por intermédio da autoridade a que estiver subordinado |
+| Presidente, governadores, ministros, parlamentares, magistrados, membros do Ministério Público | ouvidos em **local, dia e hora ajustados** |
+| Enfermo ou idoso impossibilitado | ouvido **onde estiver** |
+| Residente fora da jurisdição | **precatória**, que **não suspende** a instrução |
+
+**Podem recusar-se a depor** (art. 354): ascendente, descendente, afim em linha reta, cônjuge, irmão do acusado e quem tenha com ele vínculo de adoção, **salvo** se não houver outro modo de obter a prova. Não prestam compromisso.
+
+**Proibidos de depor** (art. 355): quem deva guardar **segredo** por função, ministério, ofício ou profissão, salvo se **desobrigado** pela parte e **quiser** depor.
+
+As testemunhas são ouvidas **separadamente**. O juiz não permite **apreciações pessoais**, salvo se inseparáveis do relato. A parte pode **contraditar** a testemunha **antes** do depoimento.
+
+:::exemplo
+A mãe do soldado acusado pode recusar-se a depor. O psicólogo que o atende está proibido. Se o soldado liberar o psicólogo, este decide se quer falar.
+:::
+
+:::cp me
+O padre que soube do crime em confissão religiosa
+a) pode ser preso se não depuser.
+b) é obrigado a depor, como qualquer pessoa.
+c) é proibido de depor, salvo se desobrigado pela parte interessada e quiser dar seu testemunho.
+d) depõe somente em sigilo, obrigatoriamente.
+e) depõe sem compromisso, mas não pode calar.
+= C | Art. 355.
+:::
+
+# Resumo em pontos-chave
+
+- Prova livre, com limites na moral, saúde, segurança, hierarquia e disciplina.
+- Interrogatório ao final e silêncio sem prejuízo.
+- Confissão com cinco requisitos, retratável e divisível.
+- Ofendido pode ser conduzido, mas não punido pela ausência.
+- Família pode recusar; profissional com sigilo é proibido.
+- Precatória não suspende a instrução.
+
+# Bateria de questões
+
+:::cp me
+A confissão, no processo penal militar, é
+a) irretratável e divisível.
+b) prova absoluta.
+c) irretratável e indivisível.
+d) retratável e divisível.
+e) retratável e indivisível.
+= D | Art. 309.
+:::
+
+:::cp me
+Não se deferirá o compromisso
+a) aos servidores civis.
+b) aos menores de quatorze anos.
+c) aos estrangeiros.
+d) aos maiores de sessenta anos.
+e) aos militares da ativa.
+= B | Art. 352, § 2º.
+:::
+
+:::cp me
+O interrogatório do mudo será feito
+a) com perguntas orais e respostas por escrito.
+b) com perguntas por escrito e respostas orais.
+c) por seu superior hierárquico.
+d) sem a presença do defensor.
+e) somente por gestos.
+= A | Art. 299, b.
+:::
+
+:::cp me
+Sobre o ônus da prova, o CPPM dispõe que
+a) compete sempre ao juiz.
+b) não há regra a respeito.
+c) compete sempre ao acusado.
+d) compete a quem alegar o fato, podendo o juiz determinar diligências para dirimir dúvida relevante.
+e) compete ao ofendido.
+= D | Art. 296.
+:::
+
+:::cp me
+O ofendido, regularmente notificado, que deixar de comparecer sem motivo justo
+a) perderá a condição de vítima.
+b) será multado.
+c) causará a extinção do processo.
+d) será preso por cinco dias.
+e) poderá ser conduzido à presença da autoridade, sem ficar sujeito a sanção.
+= E | Art. 311, parágrafo único.
+:::
+
+:::cp me
+Se a testemunha for militar em atividade, seu comparecimento
+a) dependerá de sua vontade.
+b) será requisitado ao respectivo chefe.
+c) dependerá de autorização do Governador.
+d) será dispensado.
+e) será pedido por edital.
+= B | Art. 349.
+:::
+
+:::cp me
+A expedição de carta precatória para ouvir testemunha
+a) não suspenderá a instrução criminal.
+b) é vedada no processo militar.
+c) depende de recurso.
+d) anula a audiência.
+e) suspende o processo por 60 dias.
+= A | Art. 359, § 1º.
+:::
+
+:::cp me
+É requisito para que a confissão tenha valor de prova
+a) ser feita por escrito e registrada em cartório.
+b) ser confirmada pelo comandante.
+c) ter compatibilidade e concordância com as demais provas do processo.
+d) ser anterior ao inquérito.
+e) ser feita na presença do ofendido.
+= C | Art. 307, e.
+:::
+
+:::cp me
+O irmão do acusado, arrolado como testemunha,
+a) é proibido de depor.
+b) só poderá depor se for militar.
+c) é obrigado a depor sob compromisso.
+d) poderá eximir-se de depor, salvo quando não for possível obter a prova por outro modo.
+e) será conduzido e preso.
+= D | Art. 354.
+:::
+
+:::cp me
+Quanto ao silêncio do acusado, à luz da Constituição,
+a) autoriza a prisão preventiva.
+b) gera presunção de culpa.
+c) não pode ser interpretado em prejuízo da defesa.
+d) equivale a confissão.
+e) é agravante.
+= C | Art. 5º, LXIII, da Constituição. Os trechos contrários do CPPM estão superados.
+:::

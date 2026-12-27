@@ -26,7 +26,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
 CHROME = os.environ.get('CHROME', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
 CHROME_EXTRA = os.environ.get('CHROME_ARGS', '').split()  # ex.: --no-sandbox no Linux
-PASTA_CURSO = {'ped': 'seedf-pedagogia', 'ana': 'seedf-analista', 'mon': 'seedf-monitor', 'pmo': 'pmerj-oficiais'}
+PASTA_CURSO = {'ped': 'seedf-pedagogia', 'ana': 'seedf-analista', 'mon': 'seedf-monitor', 'pmo': 'pmerj-oficiais', 'pmd': 'pmdf'}
 
 # ---------------------------------------------------------------- texto em linha
 def inline(t):
@@ -284,6 +284,38 @@ def atualizar_materiais_pmerj():
         out.write('window.TATICO_PDF = ' + json.dumps(lista, ensure_ascii=False, indent=1) + ';\n')
     print('materiais.js da PMERJ: %d PDFs' % sum(len(v) for v in lista.values()))
 
+def numeros(t):
+    """'1-3,7' -> [1, 2, 3, 7]"""
+    out = []
+    for p in t.split(','):
+        a, _, b = p.strip().partition('-')
+        out += range(int(a), int(b or a) + 1)
+    return out
+
+def atualizar_materiais_pmdf():
+    """Refaz qg/cursos/pmdf/materiais.js. Cada aula pmd-*.aula diz no cabeçalho o que cobre:
+    'cobre: 975-7:1-6 ; 975-8:1-3' = assunto 975-7, videoaulas 1 a 6, e assunto 975-8, videoaulas 1 a 3."""
+    import json
+    pasta = os.path.join(AQUI, 'aulas')
+    curso = os.path.join(RAIZ, 'qg', 'cursos', 'pmdf')
+    lista = {}
+    ordem = lambda f: [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', f)]
+    for f in sorted((x for x in os.listdir(pasta) if x.startswith('pmd-') and x.endswith('.aula')), key=ordem):
+        if not os.path.exists(os.path.join(curso, f[:-5] + '.pdf')):
+            continue
+        meta, _ = ler(os.path.join(pasta, f))
+        so_exercicios = re.search(r'^# Exercícios', open(os.path.join(pasta, f), encoding='utf-8').read(), re.M)
+        for c in meta['cobre'].split(';'):
+            un, nums = c.strip().split(':')
+            # Lista de exercícios: o botão aparece só na última videoaula do assunto, para não repetir em todas.
+            a = numeros(nums)[-1:] if so_exercicios else numeros(nums)
+            lista.setdefault(un, []).append({'n': meta['titulo'], 'f': f[:-5] + '.pdf', 'a': a})
+    with open(os.path.join(curso, 'materiais.js'), 'w', encoding='utf-8') as out:
+        out.write('/* PDFs da PMDF por assunto (a = números das videoaulas do Gran cobertas pelo PDF).\n'
+                  '   Gerado por fonte-pdf/gerar.py a partir de fonte-pdf/aulas/pmd-*.aula. Não edite à mão. */\n')
+        out.write('window.TATICO_PDF = ' + json.dumps(lista, ensure_ascii=False) .replace('}, {', '},\n  {').replace('], "', '],\n "') + ';\n')
+    print('materiais.js da PMDF: %d assuntos, %d PDFs' % (len(lista), len({p['f'] for v in lista.values() for p in v})))
+
 if __name__ == '__main__':
     pasta = os.path.join(AQUI, 'aulas')
     args = sys.argv[1:]
@@ -296,3 +328,5 @@ if __name__ == '__main__':
         gerar(os.path.join(pasta, a + '.aula'))
     if any(a.startswith('pmo-') for a in alvos):
         atualizar_materiais_pmerj()
+    if any(a.startswith('pmd-') for a in alvos):
+        atualizar_materiais_pmdf()

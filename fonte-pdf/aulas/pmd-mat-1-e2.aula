@@ -1,0 +1,207 @@
+---
+id: pmd-mat-1-e2
+tema: militar
+banca: do último edital (Instituto AOCP)
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Raciocínio lógico
+etapa: 2
+total: 6
+titulo: Tabela-verdade, tautologia e contradição
+tempo: 55
+objetivos: Decorar o resultado de cada conectivo ; Calcular o número de linhas ; Classificar proposições compostas
+cobre: 2684-1:4-9
+---
+# Introdução
+
+A tabela-verdade mostra o valor da proposição composta em todas as situações possíveis. Só cinco regras precisam ser decoradas. O resto é aplicação. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+A condicional só é falsa em um caso: Vera Fischer é Falsa. V antes da seta e F depois resulta em F. Em todos os outros, é verdadeira.
+:::
+
+# As regras
+
+| P | Q | P ∧ Q | P ∨ Q | P ⊻ Q | P → Q | P ↔ Q |
+|---|---|---|---|---|---|---|
+| V | V | V | V | F | V | V |
+| V | F | F | V | V | F | F |
+| F | V | F | V | V | V | F |
+| F | F | F | F | F | V | V |
+
+Em palavras:
+
+- e: só é verdadeira se as duas forem verdadeiras.
+- ou: só é falsa se as duas forem falsas.
+- ou...ou: verdadeira se os valores forem diferentes.
+- se...então: falsa só quando a primeira é verdadeira e a segunda é falsa.
+- se e somente se: verdadeira se os valores forem iguais.
+
+:::cp me
+Se P é verdadeira e Q é falsa, é verdadeira a proposição
+a) ¬P ∨ Q.
+b) P ∧ Q.
+c) P ∨ Q.
+d) P ↔ Q.
+e) P → Q.
+= C | Basta uma verdadeira para o ou. Em ¬P ∨ Q, as duas partes são falsas.
+:::
+
+## Condicional com antecedente falso
+
+"Se 2 é ímpar, então a Lua é de queijo" é verdadeira na lógica, porque a primeira parte é falsa. Não importa o assunto, só os valores.
+
+# Número de linhas
+
+Com n proposições simples diferentes, a tabela tem 2ⁿ linhas.
+
+| Proposições simples | Linhas |
+|---|---|
+| 1 | 2 |
+| 2 | 4 |
+| 3 | 8 |
+| 4 | 16 |
+| 5 | 32 |
+
+:::atencao Conte letras diferentes
+Em (P ∧ Q) → (P ∨ R), há três proposições simples: P, Q e R. A letra P aparece duas vezes, mas conta uma só. São 8 linhas.
+:::
+
+:::cp me
+O número de linhas da tabela-verdade de (P → Q) ∨ (R ∧ ¬P) é
+a) 4.
+b) 6.
+c) 8.
+d) 12.
+e) 16.
+= C | São três proposições simples: P, Q e R. Então, 2³ = 8.
+:::
+
+# Passo a passo
+
+Calcule ¬P ∨ Q:
+
+| P | Q | ¬P | ¬P ∨ Q |
+|---|---|---|---|
+| V | V | F | V |
+| V | F | F | F |
+| F | V | V | V |
+| F | F | V | V |
+
+A última coluna é igual à da condicional P → Q. Isso prova que as duas são equivalentes, assunto da próxima aula. A ordem de cálculo é: parênteses, negação, e/ou, condicional e, por último, bicondicional.
+
+# Tautologia, contradição e contingência
+
+| Classificação | Resultado da última coluna | Exemplo |
+|---|---|---|
+| Tautologia | só V | P ∨ ¬P |
+| Contradição | só F | P ∧ ¬P |
+| Contingência | V e F misturados | P ∧ Q |
+
+:::exemplo Prova de uma tautologia
+(P ∧ Q) → P. Para ser falsa, seria preciso ter P ∧ Q verdadeira e P falsa. Impossível: se P ∧ Q é verdadeira, P é verdadeira. Logo, é tautologia. Procurar a linha falsa costuma ser mais rápido do que montar a tabela.
+:::
+
+:::cp me
+É uma tautologia a proposição
+a) P → (P ∨ Q).
+b) P ↔ ¬P.
+c) P → (P ∧ Q).
+d) P ∧ ¬P.
+e) P ∧ Q.
+= A | Se P é verdadeira, P ∨ Q também é, e a condicional nunca fica falsa. As duas últimas são contradições.
+:::
+
+# Resumo em pontos-chave
+
+- e: V só com V e V. ou: F só com F e F.
+- Condicional: F só com V → F.
+- Bicondicional: V com valores iguais; disjunção exclusiva: V com valores diferentes.
+- Linhas: 2 elevado ao número de proposições simples diferentes.
+- Tautologia: sempre V. Contradição: sempre F. Contingência: depende.
+- Para testar tautologia, procure a linha que daria F.
+
+# Bateria de questões
+
+:::cp me
+Sabendo que "Se Ana corre, então Beto dorme" é falsa, conclui-se que
+a) Ana corre e Beto dorme.
+b) nada se pode concluir.
+c) Ana não corre e Beto não dorme.
+d) Ana não corre e Beto dorme.
+e) Ana corre e Beto não dorme.
+= E | A condicional só é falsa com a primeira verdadeira e a segunda falsa.
+:::
+
+:::cp me
+Uma proposição com 5 proposições simples distintas tem tabela-verdade de
+a) 10 linhas.
+b) 16 linhas.
+c) 25 linhas.
+d) 32 linhas.
+e) 64 linhas.
+= D | 2⁵ = 32.
+:::
+
+:::cp me
+Com P verdadeira, Q falsa e R verdadeira, o valor de (P ∧ Q) → R é
+a) verdadeiro só se Q também fosse verdadeira.
+b) verdadeiro, porque a condição P ∧ Q é falsa.
+c) falso, porque Q é falsa.
+d) indeterminado.
+e) falso, porque R é verdadeira.
+= B | F → V é verdadeira.
+:::
+
+:::cp me
+P ∧ ¬P é um exemplo de
+a) contingência.
+b) sentença aberta.
+c) equivalência.
+d) contradição.
+e) tautologia.
+= D | Uma proposição e a sua negação nunca são verdadeiras ao mesmo tempo.
+:::
+
+:::cp me
+Sabe-se que "Lia é perita ou Caio é escrivão" é falsa. Então,
+a) Lia é perita e Caio não é escrivão.
+b) Lia não é perita e Caio não é escrivão.
+c) Lia é perita e Caio é escrivão.
+d) só se sabe que Lia não é perita.
+e) Lia não é perita ou Caio é escrivão, sem saber qual.
+= B | O ou só é falso com as duas partes falsas.
+:::
+
+:::cp me
+São verdadeiras: "Se chove, então levo capa" e "Chove". Logo,
+a) levo capa só se não chover.
+b) não chove.
+c) talvez leve capa.
+d) levo capa.
+e) não levo capa.
+= D | V → Q só é verdadeira se Q for verdadeira.
+:::
+
+:::cp me
+O número de linhas em que P ↔ Q é verdadeira, em uma tabela de quatro linhas, é
+a) 0.
+b) 1.
+c) 2.
+d) 3.
+e) 4.
+= C | Quando as duas são verdadeiras e quando as duas são falsas.
+:::
+
+:::cp me
+A proposição ¬(P ∧ Q) ∨ P é
+a) falsa quando P é falsa.
+b) equivalente a P ∧ Q.
+c) contradição.
+d) contingência.
+e) tautologia.
+= E | Para ser falsa, precisaria de P falsa e P ∧ Q verdadeira, o que não ocorre.
+:::

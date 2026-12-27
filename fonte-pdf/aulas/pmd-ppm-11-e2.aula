@@ -1,0 +1,236 @@
+---
+id: pmd-ppm-11-e2
+tema: militar
+banca: do último edital (Instituto AOCP)
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Processual Penal Militar
+materia_curta: Processo Penal Militar
+assunto: Processos especiais
+etapa: 2
+total: 2
+titulo: Habeas corpus, restauração de autos e ações originárias
+tempo: 55
+objetivos: Identificar hipóteses de habeas corpus ; Tratar a punição disciplinar militar ; Conhecer a restauração de autos ; Reconhecer as ações de competência originária
+cobre: 14021-11:9-12
+---
+# Introdução
+
+O **habeas corpus** protege a liberdade de locomoção e é o remédio constitucional que mais se cruza com a vida militar, por causa da punição disciplinar. A aula também trata da **restauração de autos** e dos processos que começam no Tribunal.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- HC pode ser impetrado por **qualquer pessoa**, em favor próprio ou de outrem, e pelo **Ministério Público**.
+- O pedido é rejeitado se o **paciente se opuser**.
+- **Não** cabe HC contra o **mérito** da punição disciplinar militar; cabe para examinar a **legalidade**.
+- Salvo-conduto: HC **preventivo**.
+- Restauração corre em **primeira instância**, salvo processo originário ou em recurso no STM.
+:::
+
+# Habeas corpus (arts. 466 a 480)
+
+Concede-se sempre que alguém **sofrer** ou se achar **ameaçado** de sofrer violência ou coação em sua **liberdade de locomoção**, por **ilegalidade ou abuso de poder**.
+
+| Espécie | Situação | Resultado |
+| **Liberatório** | já há coação | alvará de soltura |
+| **Preventivo** | há ameaça | **salvo-conduto** |
+
+## Quando há ilegalidade (art. 467)
+
+- ordem dada por quem **não tinha competência**;
+- sem as **formalidades legais**;
+- falta de **justa causa**;
+- fora dos casos **previstos em lei**;
+- **cessado o motivo** da prisão;
+- prisão por **mais tempo** do que a lei determina;
+- processo por fato que **não é crime em tese**;
+- punibilidade **extinta**;
+- processo **evidentemente nulo**.
+
+Pode ser concedido **mesmo após** sentença condenatória, nas hipóteses do art. 468: fato atípico, prescrição, nulidade manifesta e juiz incompetente.
+
+## Punição disciplinar militar
+
+O art. 466, parágrafo único, exclui do HC a punição aplicada conforme os **regulamentos disciplinares**, inclusive das polícias e bombeiros militares. A Constituição traz regra igual: **não caberá habeas corpus em relação a punições disciplinares militares** (art. 142, § 2º).
+
+O STF interpreta a vedação como proteção do **mérito**. O Judiciário pode verificar a **legalidade**: competência da autoridade, previsão legal, forma, prazo e respeito ao direito de defesa.
+
+:::exemplo
+Um soldado recebe detenção por falta que considera pequena e quer discutir se a punição foi justa: não cabe HC. Outro é punido sem direito de defesa, por quem não tinha competência: cabe HC para examinar a legalidade.
+:::
+
+:::cp me
+Quanto às punições disciplinares militares, o habeas corpus
+a) é sempre cabível para rever o mérito.
+b) depende de autorização do comandante.
+c) não é cabível para discutir o mérito, mas admite-se o exame da legalidade.
+d) nunca é cabível, nem por incompetência da autoridade.
+e) é cabível somente para oficiais.
+= C | Art. 142, § 2º, da Constituição e jurisprudência do STF.
+:::
+
+## Processamento
+
+- **Competência** no CPPM: Superior Tribunal Militar. Desde a **Lei nº 13.774/2018**, o juiz federal da Justiça Militar também julga HC, salvo contra ato de oficial-general. No **DF**, a competência se divide entre o juízo da Auditoria Militar e o TJDFT, conforme a autoridade apontada como coatora.
+- **Legitimidade**: qualquer pessoa e o Ministério Público. Não exige advogado. O Tribunal pode concedê-lo **de ofício**.
+- **Informações** do detentor em **5 dias**.
+- **Vista** ao procurador-geral por **48 horas**.
+- A concessão **não obsta** o processo, salvo se conflitar com seus fundamentos.
+- Quem **embaraça** a ordem responde por crime.
+
+# Restauração de autos (arts. 481 a 488)
+
+Cabe quando os autos originais são **extraviados ou destruídos**.
+
+1. Havendo **cópia autêntica ou certidão**, ela vale como original.
+2. Sem cópia: o escrivão certifica o que souber, requisitam-se cópias em repartições e **citam-se as partes**, ou por edital de **10 dias**.
+3. Testemunhas são **reinquiridas**, se ainda não houver sentença, e exames são repetidos, quando possível.
+4. As diligências terminam em **40 dias**, salvo força maior.
+5. Julgada a restauração, os autos **valem pelos originais**. Se os originais aparecerem, o processo segue **neles**.
+
+Até a decisão, a sentença condenatória em execução **continua a produzir efeito**, desde que conste da guia arquivada na prisão ou de registro inequívoco.
+
+:::cp me
+Aparecendo os autos originais no curso da restauração,
+a) prevalecerão os restaurados.
+b) neles continuará o processo, sendo apensados os da restauração.
+c) o processo será extinto.
+d) serão destruídos.
+e) o acusado será absolvido.
+= B | Art. 485, parágrafo único.
+:::
+
+# Ações originárias (arts. 489 a 498)
+
+São processos que **começam no Tribunal**. No Superior Tribunal Militar, o exemplo é o julgamento de **oficiais-generais** das Forças Armadas.
+
+- Denúncia oferecida pelo **procurador-geral** ao Tribunal.
+- **Relator** é ministro **togado**, sorteado, e atua como juiz da instrução.
+- Debates: **duas horas** para cada parte; réplica e tréplica de até uma hora.
+- Contra a decisão definitiva cabem **embargos**, em **5 dias**.
+
+**Correição parcial** (art. 498): corrige **erro ou omissão inescusável, abuso ou ato tumultuário** do juiz, quando **não houver recurso** previsto. Prazo de **5 dias**.
+
+:::cp me
+A correição parcial destina-se a corrigir
+a) relatório de inquérito.
+b) sentença condenatória definitiva.
+c) punição disciplinar.
+d) decisão do Conselho de Disciplina.
+e) erro ou omissão inescusáveis, abuso ou ato tumultuário do juiz, quando não houver recurso previsto.
+= E | Art. 498, a.
+:::
+
+# Resumo em pontos-chave
+
+- HC protege a locomoção, contra ilegalidade ou abuso.
+- Impetração livre; paciente pode opor-se.
+- Punição disciplinar: só exame de legalidade.
+- Salvo-conduto no HC preventivo.
+- Restauração em até 40 dias, com autos equivalentes aos originais.
+- Ação originária: denúncia do procurador-geral e relator togado.
+- Correição parcial: 5 dias, sem recurso previsto.
+
+# Bateria de questões
+
+:::cp me
+O habeas corpus poderá ser impetrado
+a) somente pelo defensor público.
+b) somente por advogado.
+c) somente por militar.
+d) por qualquer pessoa, em seu favor ou de outrem, bem como pelo Ministério Público.
+e) somente pelo paciente.
+= D | Art. 470.
+:::
+
+:::cp me
+O pedido de habeas corpus será rejeitado se
+a) o paciente a ele se opuser.
+b) o crime for doloso.
+c) o impetrante não for advogado.
+d) o paciente for militar.
+e) já houver denúncia.
+= A | Art. 470, § 1º.
+:::
+
+:::cp me
+Se a ordem de habeas corpus for concedida para frustrar ameaça de coação ilegal, dar-se-á ao paciente
+a) livramento condicional.
+b) indulto.
+c) fiança.
+d) salvo-conduto.
+e) menagem.
+= D | Art. 479.
+:::
+
+:::cp me
+Haverá ilegalidade ou abuso de poder, para fins de habeas corpus, quando
+a) o mandado for assinado pelo juiz competente.
+b) a preventiva estiver fundamentada.
+c) a prisão decorrer de sentença definitiva válida.
+d) o flagrante for regular.
+e) alguém estiver preso por mais tempo do que determina a lei.
+= E | Art. 467, f.
+:::
+
+:::cp me
+O prazo para o detentor prestar informações no habeas corpus é de
+a) 5 dias.
+b) 10 dias.
+c) 15 dias.
+d) 24 horas.
+e) 48 horas.
+= A | Art. 472.
+:::
+
+:::cp me
+A concessão de habeas corpus
+a) extingue sempre a ação penal.
+b) não obstará o processo nem lhe porá termo, desde que não conflite com os fundamentos da concessão.
+c) equivale à absolvição.
+d) anula a denúncia, em qualquer caso.
+e) impede nova prisão em qualquer situação.
+= B | Art. 476.
+:::
+
+:::cp me
+Os autos originais extraviados na segunda instância serão restaurados, em regra,
+a) em primeira instância.
+b) no STF.
+c) na unidade militar do acusado.
+d) na polícia civil.
+e) no Ministério Público.
+= A | Art. 481, § 3º, salvo processo originário do Tribunal ou que nele tramite em recurso.
+:::
+
+:::cp me
+Julgada a restauração, os autos respectivos
+a) terão valor de indício.
+b) servirão apenas para arquivo.
+c) valerão pelos originais.
+d) dependerão de ratificação do acusado.
+e) valerão por um ano.
+= C | Art. 485.
+:::
+
+:::cp me
+O prazo para requerer correição parcial é de
+a) 2 dias.
+b) 5 dias.
+c) 10 dias.
+d) 15 dias.
+e) 30 dias.
+= B | Art. 498, § 1º.
+:::
+
+:::cp me
+Poderá ser concedido habeas corpus, mesmo havendo sentença condenatória, quando
+a) o condenado for praça.
+b) a pena for superior a quatro anos.
+c) o condenado for primário.
+d) a ação ou a condenação já estiver prescrita.
+e) houver arrependimento.
+= D | Art. 468, b.
+:::

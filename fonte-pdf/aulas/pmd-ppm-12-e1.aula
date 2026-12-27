@@ -1,0 +1,241 @@
+---
+id: pmd-ppm-12-e1
+tema: militar
+banca: do último edital (Instituto AOCP)
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Processual Penal Militar
+materia_curta: Processo Penal Militar
+assunto: Nulidades e recursos
+etapa: 1
+total: 2
+titulo: Nulidades e teoria geral dos recursos
+tempo: 60
+objetivos: Aplicar os princípios das nulidades ; Reconhecer os casos do art. 500 ; Saber quando arguir ; Dominar pressupostos e efeitos dos recursos
+cobre: 14021-12:1-8
+---
+# Introdução
+
+**Nulidade** é a consequência do ato praticado com defeito. **Recurso** é o meio de pedir a revisão de uma decisão. Os dois temas têm princípios próprios, e a maioria das questões se resolve por eles.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Sem **prejuízo**, não há nulidade.
+- Ninguém alega nulidade a que **deu causa**.
+- Nulidade da instrução: argui-se nas **alegações escritas**.
+- Incompetência anula só os **atos decisórios**.
+- Ministério Público **não pode desistir** do recurso.
+- Recurso errado de boa-fé é aproveitado: **fungibilidade**.
+:::
+
+# Princípios das nulidades (arts. 499 a 509)
+
+| Princípio | Regra | Artigo |
+| **Prejuízo** | nenhum ato é nulo se não prejudicar acusação ou defesa | 499 |
+| **Interesse** | a parte não argui nulidade a que **deu causa** ou que só interesse à outra | 501 |
+| **Instrumentalidade** | não se anula ato que não influiu na **verdade substancial** ou na decisão | 502 |
+| **Convalidação** | comparecimento **sana** falta de citação; **silêncio** sana formalidade de interesse exclusivo da parte | 503 e 505 |
+| **Causalidade** | a nulidade de um ato envolve os **subsequentes**; a decisão indica quais | 506 |
+
+**Nulidade absoluta e relativa.** A absoluta viola norma de interesse público, como a competência em razão da matéria, e pode ser reconhecida a qualquer tempo. A relativa protege interesse da parte e **preclui** se não arguida no momento próprio. O STF costuma exigir demonstração de **prejuízo** nas duas.
+
+:::cp me
+Conforme o CPPM, nenhum ato judicial será declarado nulo se
+a) a parte requerer.
+b) da nulidade não resultar prejuízo para a acusação ou para a defesa.
+c) houver confissão.
+d) o crime for de menor gravidade.
+e) o acusado for praça.
+= B | Art. 499.
+:::
+
+# Casos de nulidade (art. 500)
+
+1. **Incompetência, impedimento, suspeição ou suborno** do juiz.
+2. **Ilegitimidade** de parte.
+3. Falta de fórmulas ou termos, entre eles: **denúncia**; exame de **corpo de delito**; **citação** e interrogatório do acusado presente; **prazos** da acusação e da defesa; intervenção do **Ministério Público**; **defensor** ao réu presente; intimação das testemunhas da denúncia; **sorteio** dos juízes militares e compromisso; notificação para o julgamento; intimação da sentença.
+4. Omissão de formalidade que seja **elemento essencial** do processo.
+
+Sobre a defesa, vale a **Súmula 523 do STF**: a **falta** de defesa é nulidade absoluta; a **deficiência** só anula se houver prova de prejuízo.
+
+## Momento de arguir (art. 504)
+
+| Nulidade | Momento |
+| da **instrução** | prazo das **alegações escritas** |
+| **posterior** às alegações | na fase de **julgamento** ou nas **razões de recurso** |
+| **incompetência** do juízo | **qualquer fase**, a requerimento ou de ofício |
+
+## Juízo incompetente
+
+A incompetência anula **somente os atos decisórios**, e o processo é remetido ao juiz competente. Os atos de instrução são **revalidados** por termo.
+
+A sentença do Conselho com juiz **irregularmente investido, impedido ou suspeito** **não** anula o processo, **salvo** se a maioria se formou com o **voto dele** (art. 509).
+
+:::pegadinha
+Fique atento ao art. 509. Se o julgamento terminou em 5 a 0 e um juiz era suspeito, a maioria existe sem ele e a sentença se mantém. Se foi 3 a 2 com o voto dele entre os três, há nulidade.
+:::
+
+:::cp me
+As nulidades ocorridas na instrução do processo deverão ser arguidas
+a) após o trânsito em julgado.
+b) somente em revisão criminal.
+c) na portaria do inquérito.
+d) no prazo para a apresentação das alegações escritas.
+e) antes da denúncia.
+= D | Art. 504, a.
+:::
+
+# Teoria geral dos recursos (arts. 510 a 515)
+
+Das decisões do Conselho ou do juiz, cabem **recurso em sentido estrito** e **apelação**. Contra acórdãos, há **embargos**, recursos aos **tribunais superiores** e, encerrado o processo, **revisão criminal**, que tem natureza de **ação**.
+
+## Princípios
+
+- **Voluntariedade**: recorre quem quer. Há poucos casos de recurso de ofício.
+- **Taxatividade**: só existem os previstos em lei.
+- **Unirrecorribilidade**: um recurso para cada decisão. Cabível a apelação, não se usa o recurso em sentido estrito, mesmo que se recorra de parte (art. 526, parágrafo único).
+- **Fungibilidade**: salvo **má-fé**, a parte não é prejudicada por usar um recurso no lugar do outro.
+- **Não reforma para pior**: em recurso **só da defesa**, a situação do réu não pode piorar. **Súmula 160 do STF**: é nula a decisão que acolhe, contra o réu, nulidade não arguida no recurso da acusação.
+
+## Pressupostos
+
+| Objetivos | Subjetivos |
+| **cabimento** e adequação | **legitimidade**: Ministério Público, réu, procurador ou defensor |
+| **tempestividade** | **interesse** na reforma da decisão |
+| **regularidade** de forma | |
+| ausência de fato **impeditivo ou extintivo**, como renúncia ou deserção do recurso | |
+
+O **Ministério Público não pode desistir** do recurso que interpôs. O acusado pode.
+
+Os prazos do CPPM são: **3 dias** (recurso em sentido estrito) e **5 dias** (apelação). A **Defensoria Pública** tem prazo em **dobro**.
+
+## Efeitos
+
+- **Devolutivo**: leva a matéria ao órgão que julga. Existe em todos.
+- **Suspensivo**: impede a execução imediata. É a regra na apelação de sentença condenatória.
+- **Extensivo**: o recurso de um réu **aproveita aos outros**, se o motivo **não for exclusivamente pessoal** (art. 515).
+- **Regressivo**: permite que o próprio juiz reveja a decisão, como no recurso em sentido estrito.
+
+:::cp me
+No concurso de agentes, a decisão do recurso interposto por um dos réus aproveitará aos outros
+a) somente se todos forem oficiais.
+b) em qualquer hipótese.
+c) em nenhuma hipótese.
+d) somente se todos pagarem custas.
+e) se fundada em motivos que não sejam de caráter exclusivamente pessoal.
+= E | Art. 515.
+:::
+
+# Resumo em pontos-chave
+
+- Prejuízo é a primeira pergunta em nulidade.
+- Causador do vício não pode alegá-lo.
+- Incompetência: qualquer fase, só atos decisórios.
+- Voto de juiz suspeito só anula se decisivo.
+- Fungibilidade depende de boa-fé.
+- Ministério Público não desiste do recurso.
+- Efeito extensivo não alcança motivo pessoal.
+
+# Bateria de questões
+
+:::cp me
+A incompetência do juízo anula
+a) apenas as perícias.
+b) apenas a citação.
+c) somente os atos decisórios, devendo o processo ser remetido ao juiz competente.
+d) nenhum ato.
+e) todos os atos, inclusive o inquérito.
+= C | Art. 508.
+:::
+
+:::cp me
+Nenhuma das partes poderá arguir nulidade
+a) a que tenha dado causa ou para que tenha concorrido.
+b) prevista em lei.
+c) por falta de denúncia.
+d) por incompetência do juízo.
+e) por falta de defensor.
+= A | Art. 501.
+:::
+
+:::cp me
+A sentença proferida por Conselho de Justiça com juiz suspeito
+a) anula sempre o processo.
+b) não anula o processo, salvo se a maioria se constituir com o seu voto.
+c) transforma-se em decisão monocrática.
+d) nunca gera nulidade.
+e) só é anulada se o réu for oficial.
+= B | Art. 509.
+:::
+
+:::cp me
+O silêncio das partes sana os atos nulos quando
+a) faltar denúncia.
+b) faltar citação e comparecimento.
+c) houver suborno do juiz.
+d) se tratar de formalidade de seu exclusivo interesse.
+e) houver incompetência em razão da matéria.
+= D | Art. 505.
+:::
+
+:::cp me
+Em relação ao recurso que haja interposto, o Ministério Público
+a) poderá desistir em crimes culposos.
+b) poderá desistir com anuência do réu.
+c) poderá desistir a qualquer tempo.
+d) poderá desistir se autorizado pelo juiz.
+e) não poderá desistir.
+= E | Art. 512.
+:::
+
+:::cp me
+A parte interpõe, de boa-fé, recurso em sentido estrito em caso de apelação. O recurso
+a) será processado conforme o rito do recurso cabível.
+b) será rejeitado sem exame.
+c) implica desistência.
+d) gera multa.
+e) causa a prisão do acusado.
+= A | Art. 514 e parágrafo único: fungibilidade.
+:::
+
+:::cp me
+Não se admitirá recurso da parte que
+a) for revel.
+b) for defendida por advogado dativo.
+c) não tiver interesse na reforma ou modificação da decisão.
+d) estiver presa.
+e) tiver confessado.
+= C | Art. 511, parágrafo único.
+:::
+
+:::cp me
+A nulidade de um ato, uma vez declarada,
+a) envolverá a dos atos subsequentes, com indicação daqueles a que se estende.
+b) atinge apenas os atos anteriores.
+c) extingue a punibilidade.
+d) gera absolvição.
+e) não atinge outros atos.
+= A | Art. 506, §§ 1º e 2º.
+:::
+
+:::cp me
+Segundo a Súmula 523 do STF, no processo penal, constitui nulidade absoluta
+a) a demora na sentença.
+b) a deficiência de defesa, sem prova de prejuízo.
+c) a falta de defesa.
+d) a ausência de réplica.
+e) a falta de interrogatório do ofendido.
+= C | A deficiência só anula se demonstrado o prejuízo.
+:::
+
+:::cp me
+A nulidade proveniente de incompetência do juízo pode ser declarada
+a) somente em apelação.
+b) somente na denúncia.
+c) somente pelo STF.
+d) somente até o interrogatório.
+e) a requerimento da parte ou de ofício, em qualquer fase do processo.
+= E | Art. 504, parágrafo único.
+:::
