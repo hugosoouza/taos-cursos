@@ -26,7 +26,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
 CHROME = os.environ.get('CHROME', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome')
 CHROME_EXTRA = os.environ.get('CHROME_ARGS', '').split()  # ex.: --no-sandbox no Linux
-PASTA_CURSO = {'ped': 'seedf-pedagogia', 'ana': 'seedf-analista', 'mon': 'seedf-monitor', 'pmo': 'pmerj-oficiais'}
+PASTA_CURSO = {'ped': 'seedf-pedagogia', 'ana': 'seedf-analista', 'mon': 'seedf-monitor', 'pmo': 'pmerj-oficiais', 'pmd': 'pmdf'}
 
 # ---------------------------------------------------------------- texto em linha
 def inline(t):
@@ -284,6 +284,48 @@ def atualizar_materiais_pmerj():
         out.write('window.TATICO_PDF = ' + json.dumps(lista, ensure_ascii=False, indent=1) + ';\n')
     print('materiais.js da PMERJ: %d PDFs' % sum(len(v) for v in lista.values()))
 
+# PDFs antigos da LODF (aulas 1 a 9), mantidos até as aulas novas da LODF ficarem prontas
+LODF_ANTIGOS = [
+    ('Aula 1 · Introdução: o que é a LODF, preâmbulo e emendas', 1),
+    ('Aula 2 · Autonomia do DF (art. 1º)', 2),
+    ('Aula 3 · Valores fundamentais (art. 2º)', 3),
+    ('Aula 4 · Objetivos prioritários (art. 3º)', 4),
+    ('Aula 5 · Direito de petição e representação (art. 4º)', 5),
+    ('Aula 6 · Soberania popular (art. 5º)', 6),
+    ('Aula 7 · Organização do DF: Brasília, símbolos, território (arts. 6º a 9º)', 7),
+    ('Aula 8 · Regiões Administrativas e Administrador Regional (arts. 10 e 11)', 8),
+    ('Aula 9 · Regiões Administrativas II: conselhos, criação e extinção (arts. 12 e 13)', 9),
+]
+
+def numeros(t):
+    """'1-3,7' -> [1, 2, 3, 7]"""
+    out = []
+    for p in t.split(','):
+        a, _, b = p.strip().partition('-')
+        out += range(int(a), int(b or a) + 1)
+    return out
+
+def atualizar_materiais_pmdf():
+    """Refaz qg/cursos/pmdf/materiais.js. Cada aula pmd-*.aula diz no cabeçalho o que cobre:
+    'cobre: 975-7:1-6 ; 975-8:1-3' = assunto 975-7, videoaulas 1 a 6, e assunto 975-8, videoaulas 1 a 3."""
+    import json
+    pasta = os.path.join(AQUI, 'aulas')
+    curso = os.path.join(RAIZ, 'qg', 'cursos', 'pmdf')
+    lista = {'15962-1': [{'n': n, 'f': 'lodf-aula-%02d.pdf' % a, 'a': [a]} for n, a in LODF_ANTIGOS]}
+    ordem = lambda f: [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', f)]
+    for f in sorted((x for x in os.listdir(pasta) if x.startswith('pmd-') and x.endswith('.aula')), key=ordem):
+        if not os.path.exists(os.path.join(curso, f[:-5] + '.pdf')):
+            continue
+        meta, _ = ler(os.path.join(pasta, f))
+        for c in meta['cobre'].split(';'):
+            un, nums = c.strip().split(':')
+            lista.setdefault(un, []).append({'n': meta['titulo'], 'f': f[:-5] + '.pdf', 'a': numeros(nums)})
+    with open(os.path.join(curso, 'materiais.js'), 'w', encoding='utf-8') as out:
+        out.write('/* PDFs da PMDF por assunto (a = números das videoaulas do Gran cobertas pelo PDF).\n'
+                  '   Gerado por fonte-pdf/gerar.py a partir de fonte-pdf/aulas/pmd-*.aula. Não edite à mão. */\n')
+        out.write('window.TATICO_PDF = ' + json.dumps(lista, ensure_ascii=False) .replace('}, {', '},\n  {').replace('], "', '],\n "') + ';\n')
+    print('materiais.js da PMDF: %d assuntos, %d PDFs' % (len(lista), len({p['f'] for v in lista.values() for p in v})))
+
 if __name__ == '__main__':
     pasta = os.path.join(AQUI, 'aulas')
     args = sys.argv[1:]
@@ -296,3 +338,5 @@ if __name__ == '__main__':
         gerar(os.path.join(pasta, a + '.aula'))
     if any(a.startswith('pmo-') for a in alvos):
         atualizar_materiais_pmerj()
+    if any(a.startswith('pmd-') for a in alvos):
+        atualizar_materiais_pmdf()
