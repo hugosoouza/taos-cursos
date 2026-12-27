@@ -25,6 +25,7 @@ O gabarito comentado das questões está no fim da aula.
 
 :::macete Como o assunto costuma ser cobrado
 - **Cassação** de direitos políticos é **vedada**. Só há **perda** ou **suspensão**, nas hipóteses do art. 15.
+- **Novidade**: desde a **EC nº 142/2026** (dezembro de 2026), a **prisão provisória** também suspende os direitos políticos, durante o recolhimento.
 - **Perda**: cancelamento da naturalização (e, para a maioria, recusa de cumprir obrigação a todos imposta). **Suspensão**: incapacidade civil absoluta, condenação criminal transitada (enquanto durarem os efeitos) e improbidade.
 - Inelegíveis absolutos: **inalistáveis e analfabetos**.
 - Chefes do Executivo: **um único período subsequente**; para concorrer a **outros cargos**, renunciar **até seis meses antes** do pleito.
@@ -52,6 +53,7 @@ Art. 15. É vedada a cassação de direitos políticos, cuja perda ou suspensão
 I - cancelamento da naturalização por sentença transitada em julgado;
 II - incapacidade civil absoluta;
 III - condenação criminal transitada em julgado, enquanto durarem seus efeitos;
+III-A - prisão provisória, durante o período de recolhimento;
 IV - recusa de cumprir obrigação a todos imposta ou prestação alternativa, nos termos do art. 5º, VIII;
 V - improbidade administrativa, nos termos do art. 37, § 4º.
 :::
@@ -61,6 +63,7 @@ V - improbidade administrativa, nos termos do art. 37, § 4º.
 | I | cancelamento da naturalização por sentença transitada em julgado | **perda** |
 | II | incapacidade civil absoluta | **suspensão** |
 | III | condenação criminal transitada em julgado, enquanto durarem os efeitos | **suspensão** |
+| III-A | prisão provisória, durante o período de recolhimento (EC nº 142/2026) | **suspensão** |
 | IV | recusa de cumprir obrigação a todos imposta ou prestação alternativa | **perda** (doutrina majoritária; a Lei nº 8.239/1991 fala em suspensão) |
 | V | improbidade administrativa | **suspensão** |
 
@@ -71,17 +74,17 @@ A suspensão do inciso III é **automática**, decorre do trânsito em julgado d
 :::
 
 :::exemplo Na prática
-O preso **provisório** (preso em flagrante ou preventivamente, ainda sem condenação definitiva) **mantém** os direitos políticos e pode votar; por isso a Justiça Eleitoral instala seções em estabelecimentos prisionais. Já o condenado com sentença **transitada em julgado** tem os direitos políticos suspensos enquanto durar o cumprimento da pena, inclusive em regime aberto ou livramento condicional.
+Durante décadas, o preso **provisório** (ainda sem condenação definitiva) manteve os direitos políticos e votou em seções instaladas nos presídios. A **EC nº 142/2026** mudou a regra: enquanto durar o recolhimento, os direitos políticos dele ficam **suspensos** (art. 15, III-A). Se for solto, volta a exercê-los, mesmo que o processo continue. Cuidado com questões e materiais antigos, que ainda trazem o gabarito anterior. Já o condenado com sentença **transitada em julgado** tem os direitos políticos suspensos enquanto durar o cumprimento da pena, inclusive em regime aberto ou livramento condicional.
 :::
 
 :::cp me
 Constitui hipótese de suspensão dos direitos políticos
 a) a cassação por ato do Poder Executivo.
-b) a prisão preventiva.
+b) a condenação criminal ainda sujeita a recurso, com o réu em liberdade.
 c) o oferecimento de denúncia criminal.
 d) o cancelamento da naturalização por sentença transitada em julgado.
 e) a condenação criminal transitada em julgado, enquanto durarem seus efeitos.
-= E | O cancelamento da naturalização gera perda; cassação é vedada; a prisão provisória não suspende direitos políticos.
+= E | O cancelamento da naturalização gera perda; cassação é vedada; e a condenação só suspende depois do trânsito em julgado (art. 15, III). Antes disso, apenas o recolhimento em prisão provisória suspende (III-A).
 :::
 
 # Inelegibilidades
@@ -157,8 +160,8 @@ e) elegível, se houver separação no curso do mandato.
 
 - Lei nº 9.709/1998: decreto legislativo por proposta de 1/3 de qualquer Casa; referendo em até 30 dias da promulgação; maioria simples; iniciativa popular sobre um só assunto, sem rejeição por vício de forma.
 - Estados: plebiscito + lei complementar federal. Municípios: lei estadual + plebiscito + EVM, no período de lei complementar federal.
-- Cassação vedada. Perda: cancelamento da naturalização; recusa de obrigação a todos imposta (maioria). Suspensão: incapacidade civil absoluta, condenação transitada (qualquer crime, enquanto durarem os efeitos), improbidade.
-- Preso provisório vota. Suspensão cessa com o cumprimento ou extinção da pena (Súmula 9 do TSE).
+- Cassação vedada. Perda: cancelamento da naturalização; recusa de obrigação a todos imposta (maioria). Suspensão: incapacidade civil absoluta, condenação transitada (qualquer crime, enquanto durarem os efeitos), prisão provisória durante o recolhimento (EC nº 142/2026), improbidade.
+- Na condenação, a suspensão cessa com o cumprimento ou extinção da pena (Súmula 9 do TSE).
 - Absolutas: inalistáveis e analfabetos.
 - Reeleição: chefes do Executivo, um único período subsequente; sem prefeito itinerante.
 - Desincompatibilização: chefes do Executivo renunciam até 6 meses antes para outros cargos.
@@ -174,7 +177,7 @@ b) suspensão por condenação criminal transitada em julgado.
 c) suspensão dos direitos políticos por improbidade.
 d) cassação de direitos políticos.
 e) perda dos direitos políticos por cancelamento da naturalização.
-= D | É o caput do art. 15.
+= D | É o caput do art. 15. A Constituição só admite perda ou suspensão, nos casos que ela mesma enumera.
 :::
 
 :::cp me
@@ -194,7 +197,7 @@ b) os inalistáveis e os analfabetos.
 c) os militares.
 d) os parentes do Presidente da República.
 e) os portugueses equiparados.
-= B | É o art. 14, § 4º.
+= B | É o art. 14, § 4º. A inelegibilidade é absoluta porque vale para qualquer cargo, em qualquer eleição.
 :::
 
 :::cp me
@@ -234,7 +237,7 @@ b) resolução do TSE.
 c) lei complementar.
 d) medida provisória.
 e) decreto legislativo.
-= C | É o art. 14, § 9º.
+= C | É o art. 14, § 9º. Lei ordinária não serve; a LC nº 64/1990, alterada pela Lei da Ficha Limpa, cumpre esse papel.
 :::
 
 :::cp me
@@ -244,7 +247,7 @@ b) quinze dias contados da diplomação.
 c) trinta dias contados da posse.
 d) um ano contado da diplomação.
 e) quinze dias contados da posse.
-= B | É o art. 14, § 10.
+= B | É o art. 14, § 10. A ação deve trazer provas de abuso do poder econômico, corrupção ou fraude e corre em segredo de justiça.
 :::
 
 :::cp me
@@ -254,15 +257,15 @@ b) noventa dias a contar da sanção.
 c) quinze dias a contar da promulgação da lei.
 d) trinta dias a contar da promulgação da lei ou da adoção da medida.
 e) sessenta dias a contar da publicação.
-= D | É o art. 11 da lei.
+= D | É o art. 11 da lei. O referendo vem depois do ato, por isso o prazo conta da promulgação ou da adoção da medida.
 :::
 
 :::cp me
-O preso provisório, ainda sem condenação transitada em julgado,
+Após a EC nº 142/2026, o preso provisório, ainda sem condenação transitada em julgado,
 a) perde os direitos políticos.
 b) só pode votar com autorização judicial.
 c) tem o alistamento cancelado.
-d) tem os direitos políticos suspensos.
+d) tem os direitos políticos suspensos durante o período de recolhimento.
 e) mantém os direitos políticos e pode votar.
-= E | A suspensão depende do trânsito em julgado da condenação.
+= D | É o art. 15, III-A, incluído pela EC nº 142/2026. A letra E era a resposta certa antes da emenda.
 :::
