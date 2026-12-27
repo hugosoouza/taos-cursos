@@ -43,7 +43,7 @@ b) 270 cm³.
 c) 300 cm³.
 d) 405 cm³.
 e) 810 cm³.
-= B | 81 × 10 ÷ 3.
+= B | A base tem 9 × 9 = 81 cm². O volume da pirâmide é um terço de base vezes altura: 81 × 10 ÷ 3 = 270 cm³.
 :::
 
 # Cones
@@ -66,7 +66,7 @@ b) 10 cm.
 c) 12 cm.
 d) 14 cm.
 e) 48 cm.
-= B | 36 + 64 = 100.
+= B | Raio e altura são os catetos, e a geratriz é a hipotenusa: g² = 36 + 64 = 100, então g = 10 cm.
 :::
 
 :::cp me
@@ -106,7 +106,7 @@ b) 21π cm³.
 c) 42π cm³.
 d) 49π cm³.
 e) 63π cm³.
-= B | π × 9 × 7 ÷ 3.
+= B | O volume do cone é π × r² × h ÷ 3: π × 9 × 7 ÷ 3 = 21π cm³. Esquecer a divisão por 3 leva a 63π, volume do cilindro.
 :::
 
 :::cp me
@@ -116,7 +116,7 @@ b) 25π cm².
 c) 50π cm².
 d) 100π cm².
 e) 125π cm².
-= D | 4 × π × 25.
+= D | A superfície da esfera é 4 × π × r²: 4 × π × 25 = 100π cm². Corresponde a quatro círculos de mesmo raio.
 :::
 
 :::cp me
@@ -126,7 +126,7 @@ b) 144π cm³.
 c) 216π cm³.
 d) 288π cm³.
 e) 864π cm³.
-= D | 4 × 216 ÷ 3 = 288.
+= D | O volume da esfera é 4 × π × r³ ÷ 3. Com r³ = 216, tem-se 4 × 216 ÷ 3 = 288, isto é, 288π cm³.
 :::
 
 :::cp me
@@ -136,7 +136,7 @@ b) 10 cm.
 c) 12 cm.
 d) 14 cm.
 e) 18 cm.
-= C | 169 − 25 = 144.
+= C | A geratriz é a hipotenusa: h² = 13² − 5² = 169 − 25 = 144, então h = 12 cm. É o trio 5, 12 e 13.
 :::
 
 :::cp me
@@ -146,7 +146,7 @@ b) 18π cm².
 c) 36π cm².
 d) 52π cm².
 e) 72π cm².
-= C | π × 4 × 9.
+= C | A área lateral do cone é π × r × g: π × 4 × 9 = 36π cm². A base, de 16π, não entra na lateral.
 :::
 
 :::cp me
@@ -156,7 +156,7 @@ b) 150 cm³.
 c) 225 cm³.
 d) 300 cm³.
 e) 1.350 cm³.
-= B | Um terço de 450.
+= B | Com a mesma base e a mesma altura, a pirâmide ocupa um terço do prisma: 450 ÷ 3 = 150 cm³.
 :::
 
 :::cp me
@@ -166,7 +166,7 @@ b) 4.
 c) 6.
 d) 8.
 e) 16.
-= D | O raio está ao cubo: 2³.
+= D | No volume da esfera, o raio está ao cubo. Se ele dobra, o volume fica multiplicado por 2³ = 8.
 :::
 
 :::cp me

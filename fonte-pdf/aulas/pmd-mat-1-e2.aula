@@ -144,7 +144,7 @@ b) 16 linhas.
 c) 25 linhas.
 d) 32 linhas.
 e) 64 linhas.
-= D | 2⁵ = 32.
+= D | O número de linhas é 2 elevado à quantidade de proposições simples distintas: 2⁵ = 2 × 2 × 2 × 2 × 2 = 32.
 :::
 
 :::cp me
@@ -154,7 +154,7 @@ b) verdadeiro, porque a condição P ∧ Q é falsa.
 c) falso, porque R é verdadeira.
 d) indeterminado.
 e) verdadeiro só se Q também fosse verdadeira.
-= B | F → V é verdadeira.
+= B | P ∧ Q é V ∧ F, que resulta em F. A condicional fica F → V. Sempre que a primeira parte é falsa, a condicional é verdadeira.
 :::
 
 :::cp me

@@ -132,7 +132,7 @@ b) Corro e fico cansado.
 c) Se não corro, então fico cansado.
 d) Se corro, então fico cansado.
 e) Corro ou não fico cansado.
-= D | ¬P ∨ Q equivale a P → Q.
+= D | A forma ¬P ∨ Q equivale a P → Q. Aqui, ¬P é "não corro", então P é "corro". Tira-se a negação da primeira, mantém-se a segunda e usa-se se...então.
 :::
 
 :::cp me
