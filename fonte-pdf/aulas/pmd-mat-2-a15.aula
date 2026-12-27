@@ -121,8 +121,8 @@ Um molho tem 5 chaves, e só uma abre. Chance de acertar **exatamente na 3ª** t
 
 
 :::cp ce
-No mesmo molho, a probabilidade de abrir a porta em até duas tentativas é de 2/5.
-= C | Certo. Na primeira, 1/5. Na segunda, 4/5 × 1/4 = 1/5. A soma é 2/5.
+No mesmo molho, a probabilidade de abrir a porta em até duas tentativas é de 1/4.
+= E | Errado. Na primeira, 1/5. Na segunda, 4/5 × 1/4 = 1/5. A soma é 2/5.
 :::
 
 # Resumo em pontos-chave
@@ -189,8 +189,8 @@ e) 1/2.
 :::
 
 :::cp ce
-Em um sorteio de um prêmio entre 20 pessoas, com papéis retirados em sequência e sem devolução, quem retira por último tem a mesma chance de quem retira primeiro.
-= C | Certo. A posição não altera a chance: 1/20 para cada pessoa.
+Em um sorteio de um prêmio entre 20 pessoas, com papéis retirados em sequência e sem devolução, quem retira por último tem menos chance do que quem retira primeiro.
+= E | Errado. A posição não altera a chance: antes de aberto qualquer papel, ela é de 1/20 para cada pessoa.
 :::
 
 :::cp me

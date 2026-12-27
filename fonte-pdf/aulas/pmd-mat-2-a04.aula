@@ -67,8 +67,8 @@ e) 132.
 :::
 
 :::cp ce
-Se n! = 720, então (n + 1)! = 5.040.
-= C | Certo. 720 é 6!. O próximo é 7! = 7 × 720 = 5.040.
+Se n! = 720, então (n + 1)! = 721.
+= E | Errado. 720 é 6!. O próximo é 7! = 7 × 720 = 5.040.
 :::
 
 :::exemplo Equação com fatorial
@@ -212,8 +212,8 @@ e) 15.
 :::
 
 :::cp ce
-Quatro casais podem se apresentar em ordem, um casal de cada vez, de 24 maneiras.
-= C | Certo. Quem se ordena são os quatro casais: 4! = 24.
+Quatro casais podem se apresentar em ordem, um casal de cada vez, de 40.320 maneiras.
+= E | Errado. Quem se ordena são os quatro casais: 4! = 24. O valor 40.320 é 8!, a ordem de oito pessoas soltas.
 :::
 
 :::cp me

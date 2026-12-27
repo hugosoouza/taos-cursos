@@ -129,8 +129,8 @@ Quantos lançamentos de moeda garantem **mais de 90%** de chance de ao menos uma
 :::
 
 :::cp ce
-Se a chance de acertar um tiro é de 60%, em dois tiros independentes a de acertar ao menos um é de 84%.
-= C | Certo. Errar os dois: 0,4 × 0,4 = 0,16. O complementar é 0,84.
+Se a chance de acertar um tiro é de 60%, em dois tiros independentes a de acertar ao menos um é de 36%.
+= E | Errado. Errar os dois: 0,4 × 0,4 = 0,16. O complementar é 84%. O valor 36% é o de acertar os dois.
 :::
 
 # Resumo em pontos-chave

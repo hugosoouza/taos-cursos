@@ -1,0 +1,212 @@
+---
+id: pmd-mat-3-a12
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Proporcionalidade
+etapa: 12
+total: 14
+rotulo: Aula
+titulo: Porcentagem: conceito e cálculo
+tempo: 60
+objetivos: Passar de porcentagem a fração e decimal ; Calcular a porcentagem de um valor ; Descobrir que porcentagem um valor é de outro ; Achar o todo a partir da parte
+cobre: 2684-3:12
+---
+# Introdução
+
+*"Até 70% de desconto."* A palavra importante do cartaz é ***até***. A segunda mais importante é o **%**, que quer dizer *por cem*: 70 em cada 100. Quem domina a porcentagem lê anúncio, contracheque e boleto com outros olhos, em geral mais tristes.
+
+Aqui, a base: **calcular a parte**, **achar a taxa** e **recuperar o todo**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **x% = x ÷ 100.** 35% = 0,35. 4% = **0,04**.
+- ***De*** quer dizer **vezes**: 20% **de** 60 = 0,20 × 60.
+- **De cabeça:** ache 10% e 1%, e monte o resto.
+- **Que porcentagem A é de B?** A ÷ B × 100. Quem vem depois do *de* fica **embaixo**.
+:::
+
+# Três roupas do mesmo número
+
+| % | Fração | Decimal |
+|---|---|---|
+| **1%** | 1/100 | 0,01 |
+| **5%** | 1/20 | 0,05 |
+| **10%** | 1/10 | 0,1 |
+| **12,5%** | 1/8 | 0,125 |
+| **20%** | 1/5 | 0,2 |
+| **25%** | 1/4 | 0,25 |
+| **33,3...%** | 1/3 | 0,333... |
+| **50%** | 1/2 | 0,5 |
+| **75%** | 3/4 | 0,75 |
+| **100%** | 1 | 1 |
+| **150%** | 3/2 | 1,5 |
+
+:::pegadinha O zero esquecido
+**8%** é **0,08**, e não 0,8, que é 80%. E **0,5%** é **0,005**: meio por cento, e não metade.
+:::
+
+:::cp ce
+A fração 3/8 corresponde a 37,5%.
+= C | Certo. 3 ÷ 8 = 0,375. Ou três vezes 12,5%.
+:::
+
+# Calcular a parte
+
+:::exemplo Dois jeitos
+**35% de 240.** Pelo decimal: 0,35 × 240 = **84**. De cabeça: 10% são 24; 30%, 72; 5%, 12. Total: **84**.
+:::
+
+:::exemplo Porcentagem de porcentagem
+Em uma unidade de **200** agentes, **30%** são mulheres, e **25% das mulheres** trabalham à noite. 30% de 200 = 60. 25% de 60 = **15**. Do total, são 0,30 × 0,25 = 0,075 = **7,5%**.
+:::
+
+:::macete Troca que ajuda
+**a% de b = b% de a.** Então 16% de 25 é igual a 25% de 16: **4**.
+:::
+
+:::cp me
+Em um concurso com 15.000 inscritos, 12% faltaram. O número de presentes foi
+a) 1.800.
+b) 12.000.
+c) 13.000.
+d) 13.200.
+e) 13.800.
+= D | Compareceram 88%: 0,88 × 15.000 = 13.200. O valor 1.800 é o dos que faltaram.
+:::
+
+:::cp ce
+20% de 30% correspondem a 50%.
+= E | Errado. O "de" multiplica as taxas, e não as soma: 0,2 × 0,3 = 0,06, ou 6%.
+:::
+
+# Achar a taxa
+
+**Taxa = parte ÷ todo.**
+
+:::exemplo Aprovados
+De **80** candidatos, **28** passaram. 28 ÷ 80 = 0,35 = **35%**.
+:::
+
+:::atencao Quem é o todo
+*"Que porcentagem **de** 80 é 28?"* O todo é 80. *"28 é quantos por cento **de** 20?"* 28 ÷ 20 = 1,4 = **140%**. A parte pode ser maior que o todo de referência.
+:::
+
+:::cp me
+Um batalhão tem 150 homens e 50 mulheres. As mulheres representam
+a) 20% do efetivo.
+b) 25% do efetivo.
+c) 30% do efetivo.
+d) 33,3% do efetivo.
+e) 50% do efetivo.
+= B | O efetivo é 200, e 50 ÷ 200 = 0,25. O valor 33,3% compara as mulheres com os homens.
+:::
+
+# Achar o todo
+
+:::exemplo A parte e a taxa
+**45** pessoas são **30%** da turma. Quantas são ao todo? 0,30 × T = 45, e T = 45 ÷ 0,30 = **150**.
+
+De cabeça: 30% são 45; 10%, 15; 100%, **150**.
+:::
+
+:::cp ce
+Se 18 é 24% de um número, esse número é 75.
+= C | Certo. 18 ÷ 0,24 = 75. Conferindo, 0,24 × 75 = 18.
+:::
+
+:::exemplo Grupos que se somam
+Em um curso, **40%** são homens, e as **mulheres** são **90**. Elas são 60%: 90 ÷ 0,6 = **150** alunos.
+:::
+
+# Mudar a composição
+
+:::exemplo Sair gente
+Em uma sala com **100** pessoas, **99%** são homens. Quantos homens devem sair para que eles sejam **98%**?
+
+A **única** mulher passa a ser 2% do total: 1 ÷ 0,02 = **50** pessoas. Saem **50** homens.
+:::
+
+O resultado parece absurdo, e está certo. Siga quem **não muda**: a mulher.
+
+:::cp ce
+Em um grupo de 20 pessoas com 10% de canhotos, se entrarem 5 canhotos, a porcentagem de canhotos passa a ser de 28%.
+= C | Certo. Eram 2 em 20 e passam a ser 7 em 25: 7 ÷ 25 = 0,28.
+:::
+
+# Resumo em pontos-chave
+
+- Por cento: dividido por cem.
+- De, em porcentagem, multiplica.
+- Taxa: parte sobre o todo de referência.
+- Todo: parte dividida pela taxa.
+- 10% e 1% servem para montar os outros.
+- Porcentagem de porcentagem: multiplique as taxas.
+- Composição que muda: siga o grupo que ficou igual.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Se 30% dos 400 agentes de uma unidade têm curso superior, e 40% desses fizeram pós-graduação, o número de agentes com pós-graduação é
+a) 28.
+b) 40.
+c) 48.
+d) 120.
+e) 160.
+= C | 30% de 400 = 120. 40% de 120 = 48.
+:::
+
+:::cp ce
+0,7 é o mesmo que 7%.
+= E | Errado. 0,7 = 70%. Sete por cento são 0,07.
+:::
+
+:::cp me
+Em uma cidade, 12.600 eleitores faltaram, o que corresponde a 18% do total. O número de eleitores é
+a) 14.868.
+b) 22.680.
+c) 57.400.
+d) 70.000.
+e) 82.600.
+= D | 12.600 ÷ 0,18 = 70.000. Conferindo: 1% são 700 eleitores.
+:::
+
+:::cp ce
+45 é 50% de 30.
+= E | Errado. 45 ÷ 30 = 1,5, que corresponde a 150%. O valor 45 é 50% maior que 30, o que é outra frase.
+:::
+
+:::cp me
+Em uma prova de 60 questões, um candidato acertou 45. O percentual de erro foi de
+a) 15%.
+b) 25%.
+c) 33,3%.
+d) 45%.
+e) 75%.
+= B | Errou 15 em 60: 15 ÷ 60 = 0,25. O valor 75% é o de acertos.
+:::
+
+:::cp me
+Um tanque com 200 litros de mistura tem 5% de óleo. A quantidade de óleo a acrescentar para que ele passe a 20% é de
+a) 15 litros.
+b) 30 litros.
+c) 37,5 litros.
+d) 40 litros.
+e) 50 litros.
+= C | O que não é óleo são 190 litros, que serão 80%: 190 ÷ 0,8 = 237,5. Acrescentam-se 37,5.
+:::
+
+:::cp ce
+15% de 80 é igual a 80% de 15.
+= C | Certo. Os dois são 15 × 80 ÷ 100 = 12.
+:::
+
+:::cp ce
+Se 60% dos policiais de um grupo são homens e 50% dos homens têm mais de 40 anos, então 50% do grupo é formado por homens com mais de 40 anos.
+= E | Errado. Os 50% são dos homens, e não do grupo: 0,6 × 0,5 = 0,3, ou 30% do grupo.
+:::

@@ -1,0 +1,189 @@
+---
+id: pmd-mat-3-a10
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Proporcionalidade
+etapa: 10
+total: 14
+rotulo: Aula
+titulo: Regra de três composta
+tempo: 60
+objetivos: Comparar cada grandeza com a da incógnita ; Montar as frações na posição certa ; Resolver pelo total de trabalho ; Conferir pelo bom senso
+cobre: 2684-3:10
+---
+# Introdução
+
+Na regra de três simples, duas grandezas. Na **composta**, três, quatro ou mais: operários, horas por dia, dias, metros de muro, e às vezes a dureza do terreno. Parece festa de fim de ano: todo mundo falando ao mesmo tempo.
+
+A solução é a mesma da festa: **conversar com um de cada vez**. Compara-se cada grandeza **só** com a da incógnita, como se as outras estivessem paradas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Ponha o **x** sozinho de um lado: x = valor antigo × frações.
+- **Direta:** fração **novo/antigo**.
+- **Inversa:** fração **antigo/novo**.
+- Ou descubra quanto **uma** pessoa faz em **uma** hora.
+:::
+
+# O método das frações
+
+:::exemplo O muro
+**8 operários**, em **6 horas** por dia, fazem **40 m** de muro em **10 dias**. Em quantos dias **12 operários**, em **8 horas** por dia, fazem **80 m**?
+
+| | Operários | Horas/dia | Metros | Dias |
+|---|---|---|---|---|
+| **antes** | 8 | 6 | 40 | 10 |
+| **depois** | 12 | 8 | 80 | **x** |
+
+- **Operários e dias:** mais gente, **menos** dias. Inversa: 8/12.
+- **Horas e dias:** mais horas por dia, **menos** dias. Inversa: 6/8.
+- **Metros e dias:** mais muro, **mais** dias. Direta: 80/40.
+
+x = 10 × 8/12 × 6/8 × 80/40 = **10 dias**.
+:::
+
+
+O resultado ser igual ao antigo não é erro: o muro dobrou, e o ritmo também, 12 × 8 = 96 contra 8 × 6 = 48.
+
+:::macete Conferência rápida de cada fração
+A fração deve **aumentar** o resultado quando a mudança exige mais, e **diminuir** quando exige menos. Mais gente, menos dias: a fração tem de ser **menor que 1**: 8/12.
+:::
+
+:::cp ce
+Comparando número de máquinas e quantidade de peças produzidas, com o mesmo tempo, as grandezas são inversamente proporcionais.
+= E | Errado. Mais máquinas, no mesmo tempo, produzem mais peças: a relação é direta.
+:::
+
+# O método do trabalho unitário
+
+Descubra o que faz **uma** unidade em **uma** hora.
+
+:::exemplo Máquinas e peças
+**4 máquinas** fazem **600 peças** em **5 horas**. Em quanto tempo **6 máquinas** fazem **1.080**?
+
+Uma máquina, em uma hora: 600 ÷ (4 × 5) = **30 peças**. Seis máquinas: 180 por hora. 1.080 ÷ 180 = **6 horas**.
+:::
+
+É o caminho mais seguro quando os números ajudam, porque **não** exige classificar nada.
+
+:::cp me
+Cinco impressoras imprimem 2.000 folhas em 20 minutos. Oito impressoras iguais, em 15 minutos, imprimem
+a) 1.500 folhas.
+b) 2.000 folhas.
+c) 2.400 folhas.
+d) 3.200 folhas.
+e) 4.267 folhas.
+= C | Cada uma imprime 2.000 ÷ 100 = 20 folhas por minuto. 8 × 15 × 20 = 2.400.
+:::
+
+:::cp me
+Se 6 digitadores fazem 720 fichas em 8 horas, o número de digitadores necessário para fazer 1.200 fichas em 10 horas é
+a) 6.
+b) 7.
+c) 8.
+d) 9.
+e) 10.
+= C | Um digitador faz 720 ÷ 48 = 15 fichas por hora, e 150 em 10 horas. 1.200 ÷ 150 = 8.
+:::
+
+# A incógnita não é o tempo
+
+A classificação é sempre em relação ao que se pergunta.
+
+:::exemplo Quantos metros
+**15 homens** cavam **30 m** em **4 dias**. Quantos metros **20 homens** cavam em **6 dias**? Agora as duas são **diretas**: mais homens, mais metros; mais dias, mais metros. x = 30 × 20/15 × 6/4 = **60 m**.
+:::
+
+
+:::pegadinha A mesma dupla, relações diferentes
+Homens e **dias** são inversas. Homens e **metros** são diretas. Não decore *"homem é inversa"*: pergunte com o que ele está sendo comparado.
+:::
+
+:::cp ce
+Se 3 gatos comem 9 latas de ração em 3 dias, 6 gatos comem 18 latas em 6 dias.
+= E | Errado. Cada gato come 1 lata por dia: 6 × 6 = 36. O valor 18 dobra só uma das grandezas.
+:::
+
+# Dificuldade e capacidade
+
+:::exemplo Terreno mais duro
+**10 homens** abrem uma vala em **6 dias**, em terreno de dureza **2**. Quantos dias levam **15 homens**, em terreno de dureza **5**, para uma vala igual? Mais homens, menos dias: 10/15. Mais dureza, mais dias: 5/2. x = 6 × 10/15 × 5/2 = **10 dias**.
+:::
+
+
+:::cp ce
+Se a eficiência dos operários de uma segunda equipe é o dobro da dos da primeira, o tempo gasto na mesma obra, com o mesmo número de operários e de horas por dia, cai pela metade.
+= C | Certo. Eficiência e tempo são inversamente proporcionais.
+:::
+
+# Resumo em pontos-chave
+
+- Compare cada grandeza só com a incógnita.
+- Direta: novo sobre antigo. Inversa: antigo sobre novo.
+- Multiplique o valor antigo por todas as frações.
+- Alternativa: quanto faz um, em uma hora.
+- A mesma grandeza pode ser direta ou inversa, conforme a pergunta.
+- Confira se cada fração aumenta ou diminui o resultado como devia.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Se 10 costureiras fazem 400 fardas em 8 dias, 15 costureiras fazem 900 fardas em
+a) 8 dias.
+b) 10 dias.
+c) 16 dias.
+d) 27 dias.
+e) 12 dias.
+= E | Uma costureira faz 400 ÷ 80 = 5 por dia. Quinze fazem 75. 900 ÷ 75 = 12.
+:::
+
+:::cp ce
+Trabalhando 8 horas por dia, uma equipe termina um serviço em 15 dias. Se trabalhar 10 horas por dia, termina em 12.
+= C | Certo. São 120 horas de serviço, e 120 ÷ 10 = 12.
+:::
+
+:::cp me
+Vinte operários constroem uma ponte em 30 dias, em 9 horas por dia. O número de operários para construí-la em 18 dias, em 10 horas por dia, é
+a) 11.
+b) 24.
+c) 27.
+d) 30.
+e) 37.
+= D | 20 × 30 × 9 = 5.400 horas de trabalho. 18 × 10 = 180 horas por operário. 5.400 ÷ 180 = 30.
+:::
+
+:::cp ce
+Se 5 torneiras enchem 3 tanques em 6 horas, 10 torneiras enchem 6 tanques em 6 horas.
+= C | Certo. Dobram as torneiras e os tanques. O tempo não muda.
+:::
+
+:::cp me
+Uma viatura, rodando 6 horas por dia a 60 km/h, faz um percurso em 5 dias. Rodando 5 horas por dia a 90 km/h, fará o mesmo percurso em
+a) 3 dias.
+b) 4 dias.
+c) 6 dias.
+d) 7 dias.
+e) 9 dias.
+= B | O percurso tem 6 × 60 × 5 = 1.800 km. Por dia, 450. 1.800 ÷ 450 = 4.
+:::
+
+:::cp ce
+Se 12 policiais consomem 180 refeições em 5 dias, 20 policiais consomem 300 refeições em 7 dias.
+= E | Errado. Cada policial consome 180 ÷ 60 = 3 por dia: 20 × 7 × 3 = 420. O valor 300 esquece que os dias também mudaram.
+:::
+
+:::cp me
+Quatro caminhões transportam 160 m³ de areia em 5 viagens cada um. Para transportar 420 m³ em 6 viagens cada, o número mínimo de caminhões iguais é
+a) 9.
+b) 7.
+c) 8.
+d) 10.
+e) 11.
+= A | Por viagem, um caminhão leva 160 ÷ 20 = 8 m³. Em 6 viagens, 48. 420 ÷ 48 = 8,75: são precisos 9.
+:::

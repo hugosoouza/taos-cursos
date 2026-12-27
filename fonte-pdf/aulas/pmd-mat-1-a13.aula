@@ -190,8 +190,8 @@ e) Lia é juíza e passou no concurso.
 :::
 
 :::cp ce
-A proposição P ∨ (P ∧ Q) é equivalente a P.
-= C | Certo. É a absorção. Se P é verdadeira, o ou é verdadeiro. Se P é falsa, as duas partes são falsas.
+A proposição P ∨ (P ∧ Q) é equivalente a Q.
+= E | Errado. É a absorção, e ela devolve P, e não Q. Com P verdadeira e Q falsa, a proposição é verdadeira.
 :::
 
 :::cp me
@@ -205,8 +205,8 @@ e) Se o carro não quebra, então Rui não se atrasa e não perde o voo.
 :::
 
 :::cp ce
-A proposição ¬(¬P ∨ ¬Q) é equivalente a P ∧ Q.
-= C | Certo. De Morgan nega as duas partes e troca ou por e; a dupla negação completa.
+A proposição ¬(¬P ∨ ¬Q) é equivalente a P ∨ Q.
+= E | Errado. De Morgan nega as duas partes e troca o ou por e. O resultado é P ∧ Q.
 :::
 
 :::cp me

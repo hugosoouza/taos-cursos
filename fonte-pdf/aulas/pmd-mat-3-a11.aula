@@ -1,0 +1,184 @@
+---
+id: pmd-mat-3-a11
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Proporcionalidade
+etapa: 11
+total: 14
+rotulo: Aula
+titulo: Regra de três composta: problemas de obra e produção
+tempo: 60
+objetivos: Resolver obras com mudança no meio ; Trabalhar com porcentagem do serviço ; Comparar equipes de eficiências diferentes ; Calcular reforços
+cobre: 2684-3:11
+---
+# Introdução
+
+*"A obra está 40% pronta, com 60% do prazo gasto."* A frase já ocupou muita placa por aí. Para saber **quantos operários** ainda contratar, é preciso separar o que **foi feito** do que **falta fazer**, e cada parte tem os seus próprios números.
+
+São os problemas mais longos da regra de três composta. Com ordem, ficam mansos. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Divida a obra em **duas fases**: a que passou e a que falta.
+- A fase que passou é o **antes**. A que falta é o **depois**.
+- *"Quantos **a mais**"* pede a **diferença**, e não o total.
+- Parte do serviço em fração: 3/5 feitos, restam **2/5**.
+:::
+
+# A obra atrasada
+
+:::exemplo Reforço
+Uma obra tem prazo de **30 dias**. **12 operários** trabalharam **20 dias** e fizeram só **metade**. Quantos operários **contratar** para terminar no prazo?
+
+| | Operários | Dias | Parte da obra |
+|---|---|---|---|
+| **fase 1** | 12 | 20 | 1/2 |
+| **fase 2** | **x** | 10 | 1/2 |
+
+A parte da obra é igual. Dias e operários são inversas: x = 12 × 20/10 = **24**. Contratar **12**.
+:::
+
+:::pegadinha Marcar o total
+A alternativa **24** é o número de operários na segunda fase. A pergunta era quantos **a mais**: 24 − 12 = **12**. Volte ao enunciado antes de marcar.
+:::
+
+:::exemplo Partes diferentes
+**15 operários** fizeram **3/5** da obra em **18 dias**. Faltam **2/5**, e restam **9 dias**.
+
+x = 15 × 18/9 × (2/5)/(3/5) = 15 × 2 × 2/3 = **20**. Contratar **5**.
+:::
+
+
+:::cp me
+Uma equipe de 10 pessoas fez 40% de um inventário em 8 dias. Mantido o ritmo de cada um, para terminar o restante em mais 6 dias, a equipe deve passar a ter
+a) 10 pessoas.
+b) 13 pessoas.
+c) 15 pessoas.
+d) 20 pessoas.
+e) 30 pessoas.
+= D | Uma pessoa faz 40 ÷ 80 = 0,5% por dia. Faltam 60% em 6 dias, 10% por dia: 10 ÷ 0,5 = 20.
+:::
+
+:::cp ce
+No caso da questão anterior, é preciso contratar 20 pessoas.
+= E | Errado. A equipe passa a ter 20, mas já tinha 10. Contratam-se 10.
+:::
+
+# Também muda a jornada
+
+:::exemplo Mais horas
+**20 operários**, em **8 horas** por dia, fizeram **1/3** de um prédio em **60 dias**. Para fazer os **2/3** restantes em **80 dias**, com **10 horas** por dia, são necessários:
+
+x = 20 × 60/80 × 8/10 × (2/3)/(1/3) = 20 × 3/4 × 4/5 × 2 = **24 operários**.
+:::
+
+
+Pelas horas: a primeira fase usou 20 × 60 × 8 = 9.600 horas para 1/3. Os 2/3 pedem 19.200. Cada operário dará 80 × 10 = 800. 19.200 ÷ 800 = **24**.
+
+:::cp ce
+Se 1/4 de um serviço exigiu 300 horas de trabalho, os outros 3/4 exigirão 900 horas, no mesmo ritmo.
+= C | Certo. O triplo do serviço pede o triplo das horas.
+:::
+
+# Eficiências diferentes
+
+:::exemplo Um vale por dois
+**6 operários experientes** fazem um serviço em **10 dias**. Um **novato** rende **metade**. Em quantos dias o fazem **4 experientes e 8 novatos**?
+
+8 novatos valem 4 experientes. A equipe equivale a **8 experientes**. 6 × 10 = 8 × x, e x = **7,5 dias**.
+:::
+
+:::cp me
+Uma máquina nova produz 50% mais que uma antiga. Se 9 máquinas antigas fazem um lote em 8 horas, 6 máquinas novas o fazem em
+a) 4 horas.
+b) 6 horas.
+c) 8 horas.
+d) 9 horas.
+e) 12 horas.
+= C | 6 novas valem 6 × 1,5 = 9 antigas. O tempo é o mesmo.
+:::
+
+# Consumo e estoque
+
+:::exemplo Reduzir a ração
+**40 soldados** têm alimento para **30 dias**, com **3 refeições** diárias. Chegam **20**, e as refeições passam a **2**. Quanto dura?
+
+Total: 40 × 30 × 3 = 3.600 refeições. Por dia: 60 × 2 = 120. 3.600 ÷ 120 = **30 dias**.
+:::
+
+:::cp ce
+Se um estoque dura 20 dias para 30 pessoas, com o mesmo consumo por pessoa ele dura cerca de 33 dias para 50 pessoas.
+= E | Errado. Mais pessoas, menos dias: 20 × 30 = 600, e 600 ÷ 50 = 12.
+:::
+
+# Resumo em pontos-chave
+
+- Separe o que foi feito do que falta.
+- Compare fase 1 com fase 2.
+- Calcule as horas de trabalho por fração da obra.
+- Quantos contratar: total menos os que já estão.
+- Novatos e máquinas: converta em unidades equivalentes.
+- Estoque: calcule o total e divida pelo gasto por dia.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Uma estrada de 60 km deve ser feita em 150 dias. Após 90 dias, 40 operários fizeram 24 km. Para cumprir o prazo, o número de operários a contratar é
+a) 10.
+b) 40.
+c) 50.
+d) 60.
+e) 90.
+= C | Um operário faz 24 ÷ 3.600 = 1/150 km por dia. Faltam 36 km em 60 dias: 0,6 km por dia, ou 90 operários. Contratam-se 50.
+:::
+
+:::cp ce
+Se 8 pessoas fazem metade de um serviço em 6 dias, 4 pessoas fazem a outra metade em 12 dias.
+= C | Certo. Metade das pessoas leva o dobro do tempo para a mesma quantidade de serviço.
+:::
+
+:::cp me
+Vinte agentes, em 6 horas por dia, analisam 480 processos em 4 dias. Para analisar 900 processos em 5 dias, com 30 agentes, a jornada diária deve ser de
+a) 4 horas.
+b) 5 horas.
+c) 7 horas.
+d) 8 horas.
+e) 6 horas.
+= E | São 480 ÷ 480 = 1 processo por hora de trabalho. 900 horas entre 150 agentes por dia: 6.
+:::
+
+:::cp ce
+Um operário duas vezes mais rápido que outro, sozinho, gasta metade do tempo do outro no mesmo serviço.
+= C | Certo. Rapidez e tempo são inversamente proporcionais.
+:::
+
+:::cp me
+Uma obra foi planejada para 24 operários em 40 dias. Começou com 16. Passados 30 dias, o número de operários que devem ser acrescentados para terminar no prazo é
+a) 32.
+b) 8.
+c) 24.
+d) 40.
+e) 48.
+= A | O total é 24 × 40 = 960 dias de trabalho. Feitos, 480. Restam 480 em 10 dias: 48 operários. Já há 16: faltam 32.
+:::
+
+:::cp ce
+Se 5 máquinas fazem 100 peças em 4 horas, para fazer 300 peças em 6 horas são necessárias 15 máquinas.
+= E | Errado. Cada máquina faz 5 por hora. 300 ÷ 6 = 50 por hora, e 50 ÷ 5 = 10. O valor 15 esquece que há mais horas.
+:::
+
+:::cp me
+Uma equipe fez 2/5 de um serviço em 12 dias. No mesmo ritmo, o serviço todo levará
+a) 48 dias.
+b) 30 dias.
+c) 24 dias.
+d) 20 dias.
+e) 18 dias.
+= B | 1/5 leva 6 dias, e 5/5 levam 30. Os 18 dias são só o que falta.
+:::

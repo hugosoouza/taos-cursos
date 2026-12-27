@@ -1,0 +1,196 @@
+---
+id: pmd-mat-3-a07
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Proporcionalidade
+etapa: 7
+total: 14
+rotulo: Aula
+titulo: Regra de três simples
+tempo: 60
+objetivos: Classificar a relação entre duas grandezas ; Montar a regra de três direta ; Montar a inversa ; Usar a redução à unidade
+cobre: 2684-3:7
+---
+# Introdução
+
+A regra de três é o canivete da Matemática: serve para receita, gasolina, remédio e salário. E, como todo canivete, corta quem segura do lado errado. O erro quase nunca está na conta. Está em não perceber se as grandezas **andam juntas** ou **em sentidos contrários**.
+
+Dois passos: **classificar** e **calcular**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Direta:** uma aumenta, a outra aumenta. Multiplique em **cruz**.
+- **Inversa:** uma aumenta, a outra diminui. Multiplique em **linha**.
+- Pergunte sempre com o resto **fixo**: *mesma obra, mais gente, mais ou menos dias?*
+- Depois da conta, confira se o resultado **faz sentido**.
+:::
+
+# Classificar
+
+| Grandezas | Raciocínio | Tipo |
+|---|---|---|
+| quantidade e preço | mais coletes, mais dinheiro | **direta** |
+| trabalhadores e dias | mais gente, **menos** dias | **inversa** |
+| velocidade e tempo | mais rápido, **menos** tempo | **inversa** |
+| tempo e distância | mais tempo, mais distância | **direta** |
+| pessoas e duração do estoque | mais gente, dura **menos** | **inversa** |
+| torneiras e tempo de encher | mais torneiras, **menos** tempo | **inversa** |
+
+:::cp ce
+Mantida a velocidade, a distância percorrida e o tempo gasto são grandezas diretamente proporcionais.
+= C | Certo. O dobro do tempo, à mesma velocidade, rende o dobro da distância.
+:::
+
+# Direta
+
+:::exemplo Coletes
+**5 coletes** custam **R$ 4.000**. Quanto custam **8**?
+
+| Coletes | R$ |
+|---|---|
+| 5 | 4.000 |
+| 8 | x |
+
+Cruz: 5 · x = 8 · 4.000, e x = 32.000 ÷ 5 = **R$ 6.400**.
+:::
+
+**Redução à unidade:** um colete custa 4.000 ÷ 5 = 800. Oito custam **6.400**. É o mesmo cálculo, em passos menores e com menos risco.
+
+:::cp me
+Uma máquina produz 450 peças em 6 horas. No mesmo ritmo, em 10 horas produz
+a) 270 peças.
+b) 460 peças.
+c) 675 peças.
+d) 750 peças.
+e) 900 peças.
+= D | São 450 ÷ 6 = 75 peças por hora, e 75 × 10 = 750.
+:::
+
+# Inversa
+
+:::exemplo Policiais e dias
+**6 policiais** fazem um serviço em **10 dias**. Em quantos dias **15** fazem o mesmo?
+
+Mais gente, menos dias. Linha: 6 × 10 = 15 × x, e x = 60 ÷ 15 = **4 dias**.
+:::
+
+O produto 60 é o **total de trabalho**: 60 dias de serviço de uma pessoa. Repartido entre 15, dá 4 para cada.
+
+:::pegadinha A cruz no lugar errado
+Multiplicar em cruz daria x = 15 × 10 ÷ 6 = **25 dias**. Mais gente levando mais tempo é sinal de regra invertida, ou de reunião.
+:::
+
+:::cp me
+Uma viatura a 80 km/h faz um trajeto em 3 horas. A 60 km/h, o tempo será de
+a) 4 horas.
+b) 2 horas e 15 minutos.
+c) 3 horas e 20 minutos.
+d) 3 horas e 45 minutos.
+e) 4 horas e 30 minutos.
+= A | Mais devagar, mais tempo: 80 × 3 = 60 × x, e x = 4.
+:::
+
+:::cp ce
+Se 4 torneiras iguais enchem um tanque em 9 horas, 6 torneiras do mesmo tipo o enchem em 13 horas e 30 minutos.
+= E | Errado. Mais torneiras, menos tempo. É inversa: 4 × 9 = 6 × x, e x = 6 horas.
+:::
+
+# Unidades e resultados quebrados
+
+:::exemplo Minutos
+Uma impressora faz **50 páginas** em **2 minutos**. Em quanto tempo faz **170**? x = 170 × 2 ÷ 50 = **6,8 minutos**. São 6 minutos e 0,8 × 60 = **48 segundos**.
+:::
+
+:::atencao 6,8 não é 6 min 80 s
+A parte decimal da hora ou do minuto se multiplica por **60**.
+:::
+
+:::cp ce
+O tempo de 2,4 horas corresponde a 2 horas e 24 minutos.
+= C | Certo. A parte decimal é 0,4 de 60 minutos: 24.
+:::
+
+# Quando não é regra de três
+
+Nem tudo é proporcional.
+
+- Um ovo cozinha em 7 minutos. **Cinco ovos**, na mesma panela: 7 minutos.
+- Um quadrado de lado 2 tem área 4. O de lado 6 tem área **36**, e não 12.
+- Uma corrida de táxi com **bandeirada** não custa o dobro no dobro da distância.
+
+:::cp ce
+Se uma camisa no varal seca em 2 horas, três camisas, lado a lado no mesmo sol, secam em 6 horas.
+= E | Errado. O tempo não depende do número de camisas, desde que haja espaço. As três secam nas mesmas 2 horas.
+:::
+
+# Resumo em pontos-chave
+
+- Classifique antes de calcular.
+- Direta: cruz. Inversa: linha.
+- Ou reduza à unidade: quanto vale um?
+- Na inversa, o produto é o total de trabalho.
+- Parte decimal de hora: multiplique por 60.
+- Desconfie de resultado contra o bom senso.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Dez soldados têm mantimentos para 12 dias. Chegando mais cinco, com o mesmo consumo por pessoa, os mantimentos durarão
+a) 6 dias.
+b) 8 dias.
+c) 9 dias.
+d) 10 dias.
+e) 18 dias.
+= B | Inversa: 10 × 12 = 15 × x, e x = 8.
+:::
+
+:::cp ce
+Se 3 kg de ração alimentam um cão por 10 dias, 12 kg o alimentam por 40 dias.
+= C | Certo. Mais ração, mais dias. O quádruplo de ração dura o quádruplo do tempo.
+:::
+
+:::cp me
+Um carro gasta 9 litros para percorrer 108 km. Para percorrer 300 km, gastará
+a) 12 litros.
+b) 22,5 litros.
+c) 25 litros.
+d) 27 litros.
+e) 33 litros.
+= C | São 108 ÷ 9 = 12 km por litro, e 300 ÷ 12 = 25.
+:::
+
+:::cp me
+Um livro tem 180 páginas com 40 linhas em cada. Se cada página tivesse 30 linhas, o livro teria
+a) 135 páginas.
+b) 190 páginas.
+c) 210 páginas.
+d) 240 páginas.
+e) 270 páginas.
+= D | Menos linhas por página, mais páginas: 180 × 40 = 7.200, e 7.200 ÷ 30 = 240.
+:::
+
+:::cp ce
+Se 5 agentes conferem um arquivo em 6 dias, 10 agentes, no mesmo ritmo, levam 12 dias.
+= E | Errado. É inversa: 5 × 6 = 30, e 30 ÷ 10 = 3 dias.
+:::
+
+:::cp ce
+Uma torneira que despeja 15 litros em 2 minutos enche um reservatório de 600 litros em 1 hora e 20 minutos.
+= C | Certo. 600 × 2 ÷ 15 = 80 minutos, que são 1 hora e 20 minutos.
+:::
+
+:::cp me
+Um poste de 6 metros projeta sombra de 4 metros. No mesmo instante, um prédio projeta sombra de 18 metros. A altura do prédio é de
+a) 36 metros.
+b) 27 metros.
+c) 24 metros.
+d) 20 metros.
+e) 12 metros.
+= B | Altura e sombra são diretas no mesmo instante: 6/4 = x/18, e x = 27.
+:::

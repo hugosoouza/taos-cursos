@@ -174,8 +174,8 @@ e) 2.
 :::
 
 :::cp ce
-Uma aposta em que se marcam 6 números de 60, sem que a ordem importe, é um caso de combinação.
-= C | Certo. A aposta é o conjunto dos números marcados. A ordem da marcação não a altera.
+Uma aposta em que se marcam 6 números de 60, sem que a ordem importe, é um caso de arranjo.
+= E | Errado. A aposta é o conjunto dos números marcados. A ordem da marcação não a altera: é combinação.
 :::
 
 :::cp me
@@ -189,8 +189,8 @@ e) 210.
 :::
 
 :::cp ce
-O número de arranjos de 5 elementos, 2 a 2, é o dobro do número de combinações correspondentes.
-= C | Certo. Cada dupla gera 2! = 2 ordens: são 20 arranjos e 10 combinações.
+O número de arranjos de 5 elementos, 2 a 2, é igual ao número de combinações correspondentes.
+= E | Errado. Cada dupla gera 2! = 2 ordens. São 20 arranjos e 10 combinações: o dobro.
 :::
 
 :::cp me

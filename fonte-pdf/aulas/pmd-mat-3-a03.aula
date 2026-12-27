@@ -1,0 +1,201 @@
+---
+id: pmd-mat-3-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Proporcionalidade
+etapa: 3
+total: 14
+rotulo: Aula
+titulo: Razão e proporção: problemas resolvidos
+tempo: 60
+objetivos: Resolver razões que mudam ; Tratar torneiras e trabalho conjunto ; Trabalhar misturas ; Comparar velocidades
+cobre: 2684-3:3
+---
+# Introdução
+
+Uma torneira enche o tanque em 3 horas, outra em 6. Juntas, quanto tempo levam? A resposta *"4 horas e meia, a média"* significa que a segunda torneira **atrapalha** a primeira. Encher junto só pode levar **menos** de 3 horas.
+
+Esta aula resolve os problemas que misturam razão, proporção e um pouco de bom senso. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Razão antes e depois:** escreva com **k** e mude só o que mudou.
+- **Trabalho conjunto:** some as **frações por hora**, nunca os tempos.
+- **Mistura:** acompanhe o componente que **não** mudou.
+- **Encontro:** velocidades opostas **somam**; no mesmo sentido, **subtraem**.
+:::
+
+# A razão que muda
+
+:::exemplo Chegam mais mulheres
+Em um curso, a razão entre homens e mulheres era de **5 para 3**. Chegaram **12 mulheres**, e a razão passou a **1 para 1**. Quantos homens há?
+
+Antes: 5k e 3k. Depois: 5k e 3k + 12. Iguais: 5k = 3k + 12, e k = 6. São **30** homens.
+:::
+
+:::exemplo Sai gente dos dois lados
+A razão entre viaturas e motos era de **3 para 4**. Foram recolhidas **2** de cada, e a razão ficou **2 para 3**.
+
+(3k − 2)/(4k − 2) = 2/3. Cruz: 9k − 6 = 8k − 4, e k = 2. Eram **6** viaturas e **8** motos. Conferindo: 4 e 6, que é 2 para 3.
+:::
+
+
+:::cp me
+Em uma caixa, a razão entre canetas azuis e pretas era de 7 para 4. Retiradas 9 azuis, a quantidade das duas cores ficou igual. O número de canetas pretas é
+a) 3.
+b) 9.
+c) 12.
+d) 21.
+e) 33.
+= C | 7k − 9 = 4k, e k = 3. São 4 × 3 = 12 pretas e 21 azuis no começo.
+:::
+
+# Trabalho em conjunto
+
+O segredo é a fração do serviço feita **em cada hora**.
+
+:::exemplo Duas torneiras
+A primeira enche em **3 h**: 1/3 por hora. A segunda, em **6 h**: 1/6 por hora. Juntas: 1/3 + 1/6 = 1/2 por hora. Enchem em **2 horas**.
+:::
+
+:::macete Atalho para dois
+**Produto ÷ soma:** 3 × 6 ÷ (3 + 6) = 18 ÷ 9 = **2**. Vale para **dois**. Com três, volte às frações.
+:::
+
+:::exemplo Com ralo aberto
+A torneira enche em **4 h**, e o ralo esvazia em **6 h**. Por hora: 1/4 − 1/6 = 1/12. Enche em **12 horas**.
+:::
+
+
+:::cp ce
+Se Ana digita um relatório em 6 horas e Beto digita o mesmo relatório em 12 horas, juntos eles o digitam em 4 horas.
+= C | Certo. 1/6 + 1/12 = 3/12 = 1/4 por hora. Pelo atalho, 72 ÷ 18 = 4.
+:::
+
+:::cp me
+Um agente analisa um lote de documentos em 10 horas. Com a ajuda de outro, os dois levam 6 horas. O segundo, sozinho, levaria
+a) 4 horas.
+b) 8 horas.
+c) 12 horas.
+d) 15 horas.
+e) 16 horas.
+= D | 1/6 − 1/10 = 5/30 − 3/30 = 1/15 por hora. Sozinho, 15 horas.
+:::
+
+# Misturas
+
+:::exemplo Combustível
+**40 litros** de mistura têm gasolina e etanol na razão de **3 para 1**. Quantos litros de etanol acrescentar para a razão ficar **1 para 1**?
+
+Gasolina: 30. Etanol: 10. A gasolina **não muda**: 30 = 10 + x, e x = **20 litros**.
+:::
+
+:::exemplo O percentual de sal
+**10 kg** de água salgada com **4%** de sal. Quanto de água **evaporar** para chegar a **5%**?
+
+O sal não evapora: 0,4 kg. Ele será 5% do novo total: 0,4 ÷ 0,05 = 8 kg. Evaporam **2 kg**.
+:::
+
+
+:::cp ce
+Em 20 litros de uma mistura com 30% de suco, há 6 litros de suco. Acrescentados 4 litros de água, o suco passa a representar 26% da mistura.
+= E | Errado. O suco continua em 6 litros, e o total sobe para 24: 6/24 = 0,25, ou 25%.
+:::
+
+# Encontros e perseguições
+
+:::exemplo Um ao encontro do outro
+Duas viaturas a **300 km** uma da outra partem ao mesmo tempo, em sentidos opostos, a **70** e a **80 km/h**. Aproximam-se a 150 km/h. Encontram-se em 300 ÷ 150 = **2 horas**.
+:::
+
+:::exemplo Uma atrás da outra
+Um carro foge a **80 km/h** com **30 km** de vantagem. A viatura vai a **100 km/h**. A distância diminui 20 km por hora. Alcança em 30 ÷ 20 = **1 h 30 min**.
+:::
+
+:::cp me
+Dois ciclistas saem juntos do mesmo ponto, em sentidos opostos, a 18 km/h e 22 km/h. Estarão a 60 km um do outro depois de
+a) 40 min.
+b) 1 h 20 min.
+c) 1 h 30 min.
+d) 2 h 45 min.
+e) 15 h.
+= C | Afastam-se a 18 + 22 = 40 km/h. 60 ÷ 40 = 1,5 hora.
+:::
+
+# Resumo em pontos-chave
+
+- Razão que muda: antes com k, depois com a alteração.
+- Trabalho: some frações por unidade de tempo.
+- Dois juntos: produto sobre soma.
+- Ralo aberto: subtraia.
+- Mistura: siga a parte que não mudou.
+- Sentidos opostos somam; mesmo sentido subtrai.
+- O tempo em conjunto é menor que o de quem é mais rápido.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Uma impressora faz um serviço em 20 minutos, e outra, em 30. Juntas, elas o fazem em
+a) 10 minutos.
+b) 12 minutos.
+c) 15 minutos.
+d) 25 minutos.
+e) 50 minutos.
+= B | Produto sobre soma: 600 ÷ 50 = 12.
+:::
+
+:::cp ce
+Se três torneiras iguais enchem um tanque em 4 horas, uma só o enche em 1 hora e 20 minutos.
+= E | Errado. Com menos torneiras, demora mais. Uma faz a terça parte do trabalho por hora: leva 12 horas.
+:::
+
+:::cp me
+A razão entre as idades de Lia e Rui é de 3 para 5. Daqui a 10 anos, será de 2 para 3. Hoje, Lia tem
+a) 12 anos.
+b) 20 anos.
+c) 40 anos.
+d) 50 anos.
+e) 30 anos.
+= E | (3k + 10)/(5k + 10) = 2/3. Então, 9k + 30 = 10k + 20, e k = 10. Lia tem 30, e Rui, 50.
+:::
+
+:::cp ce
+Uma liga com 200 g de cobre e 50 g de estanho tem 25% de estanho.
+= E | Errado. O total é 250 g, e 50 ÷ 250 = 0,2, ou 20%. Dividir 50 por 200 compara parte com parte.
+:::
+
+:::cp me
+Três servidores fazem uma tarefa, sozinhos, em 2, 3 e 6 horas. Juntos, levam
+a) 1 hora e 12 minutos.
+b) 1 hora.
+c) 1 hora e 30 minutos.
+d) 2 horas.
+e) 3 horas e 40 minutos.
+= B | 1/2 + 1/3 + 1/6 = 1 serviço por hora.
+:::
+
+:::cp ce
+Um trem a 90 km/h alcança outro, que vai a 60 km/h e está 45 km à frente, em 1 h 30 min.
+= C | Certo. Aproxima-se a 30 km/h, e 45 ÷ 30 = 1,5 hora.
+:::
+
+:::cp me
+Em 50 litros de uma mistura, há 10% de água. A quantidade de água a acrescentar para que ela passe a ser 25% é de
+a) 10 litros.
+b) 5 litros.
+c) 7,5 litros.
+d) 12,5 litros.
+e) 15 litros.
+= A | Os outros 45 litros não mudam e serão 75% do total: 45 ÷ 0,75 = 60. Acrescentam-se 10 litros.
+:::
+
+:::cp ce
+Se uma torneira enche um tanque em 5 horas e o ralo o esvazia em 5 horas, com os dois abertos o tanque vazio nunca enche.
+= C | Certo. O que entra é igual ao que sai: 1/5 − 1/5 = 0.
+:::

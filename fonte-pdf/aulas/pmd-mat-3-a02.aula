@@ -1,0 +1,213 @@
+---
+id: pmd-mat-3-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Proporcionalidade
+etapa: 2
+total: 14
+rotulo: Aula
+titulo: Proporção: propriedades e sistemas
+tempo: 60
+objetivos: Aplicar o produto em cruz ; Usar a propriedade da soma ; Resolver sistemas com proporção ; Reconhecer grandezas proporcionais
+cobre: 2684-3:2
+---
+# Introdução
+
+A foto ficou esticada, e o tio parece ter emagrecido dez quilos. O que se perdeu foi a **proporção**: a altura mudou de um jeito, e a largura, de outro. Quando duas razões são **iguais**, a imagem fica certa, e o tio volta ao peso normal.
+
+Proporção é a **igualdade entre duas razões**. Daí saem um produto em cruz, algumas propriedades úteis e um jeito rápido de resolver sistemas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **a/b = c/d** quer dizer **a × d = b × c**.
+- **x/3 = y/5** quer dizer **x = 3k** e **y = 5k**.
+- **2x = 3y** quer dizer x/3 = y/2. O número **troca** de letra.
+- Três razões seguidas: **o mesmo k** para todas.
+:::
+
+# A igualdade
+
+:::doc Propriedade fundamental
+Em **a/b = c/d**, o produto dos **meios** é igual ao dos **extremos**: **b × c = a × d**.
+:::
+
+:::exemplo Termo desconhecido
+**x/12 = 5/4.** Cruz: 4x = 60, e x = **15**.
+
+**(x + 1)/6 = 5/3.** Cruz: 3x + 3 = 30, e x = **9**.
+:::
+
+:::exemplo É proporção?
+**6/8 e 9/12:** 6 × 12 = 72 e 8 × 9 = 72. **Sim.** **4/6 e 6/8:** 32 e 36. **Não.** Somar 2 em cima e embaixo não mantém a razão.
+:::
+
+:::cp me
+Se x/8 = 15/20, o valor de x é
+a) 3.
+b) 5.
+c) 6.
+d) 7.
+e) 12.
+= C | 20 × x = 8 × 15 = 120, e x = 6.
+:::
+
+:::cp ce
+Os números 4, 6, 10 e 15, nessa ordem, formam uma proporção.
+= C | Certo. 4/6 = 10/15, porque 4 × 15 = 60 e 6 × 10 = 60.
+:::
+
+# A propriedade da soma
+
+:::doc Soma dos termos
+Se **a/b = c/d**, então as duas são iguais a **(a + c)/(b + d)**. Vale também com subtração, se o denominador não for zero.
+:::
+
+É a justificativa do **k**: se x/2 = y/3 e x + y = 40, então x/2 = y/3 = (x + y)/(2 + 3) = 40/5 = **8**. Logo, x = **16** e y = **24**.
+
+:::exemplo Com três
+x/2 = y/3 = z/5, com x + y + z = 90. k = 90/10 = **9**. x = 18, y = 27, z = 45.
+:::
+
+:::exemplo Com números multiplicando
+x/2 = y/3 = z/4, e **2x + y − z = 15**. Troque: 2(2k) + 3k − 4k = 3k = 15, e k = 5. x = **10**, y = **15**, z = **20**.
+:::
+
+:::cp me
+Se a/3 = b/4 e a + b = 84, então b vale
+a) 12.
+b) 21.
+c) 36.
+d) 48.
+e) 63.
+= D | 7k = 84, e k = 12. Então b = 4 × 12 = 48, e a = 36.
+:::
+
+:::cp ce
+Se x/5 = y/2 e x − y = 12, então x + y = 84.
+= E | Errado. 5k − 2k = 12, e k = 4. x = 20 e y = 8, com soma 28. O valor 84 toma k = 12, sem dividir por 3.
+:::
+
+# De igualdade a proporção
+
+*"O dobro de x é igual ao triplo de y."* 2x = 3y. Para achar x/y, o **3** vai para o x: x/y = **3/2**.
+
+:::pegadinha O número troca de lado
+De 2x = 3y, a resposta apressada é x/y = 2/3. Teste: com x = 3 e y = 2, 2 × 3 = 3 × 2. Certo. x/y é **3/2**.
+:::
+
+:::exemplo Uma razão com três nomes
+A razão entre A e B é 2/3, e a razão entre B e C é 4/5. Qual é a de A para C?
+
+**2/3 × 4/5 = 8/15.** O B se cancela. Ou iguale o B: A : B = 8 : 12 e B : C = 12 : 15. Então A : B : C = **8 : 12 : 15**.
+:::
+
+:::cp ce
+Se 3x = 5y, com x e y positivos, então x é menor que y.
+= E | Errado. x/y = 5/3, que é maior que 1. Exemplo: x = 5 e y = 3.
+:::
+
+# Grandezas proporcionais
+
+| | Diretamente | Inversamente |
+|---|---|---|
+| **Quando uma dobra** | a outra dobra | a outra cai à metade |
+| **O que é constante** | a **divisão** y/x | o **produto** x · y |
+| **Exemplo** | quilos e preço | velocidade e tempo |
+
+| x | 2 | 4 | 5 | 10 |
+|---|---|---|---|---|
+| **y direta** | 6 | 12 | 15 | 30 |
+| **z inversa** | 30 | 15 | 12 | 6 |
+
+Na linha do meio, y/x é sempre **3**. Na de baixo, x · z é sempre **60**.
+
+:::atencao Crescer junto não basta
+A idade e a altura de uma criança crescem juntas, mas **não** são proporcionais: ninguém tem, aos 20, o dobro da altura dos 10. É preciso que a razão seja **constante**.
+:::
+
+:::cp me
+As grandezas x e y são inversamente proporcionais. Quando x = 8, y = 15. Quando x = 20, y é igual a
+a) 3.
+b) 6.
+c) 12.
+d) 27.
+e) 37,5.
+= B | O produto é constante: 8 × 15 = 120. Então, y = 120 ÷ 20 = 6.
+:::
+
+# Resumo em pontos-chave
+
+- Proporção: duas razões iguais.
+- Multiplique em cruz.
+- Cada termo é o seu número vezes k.
+- Some ou subtraia para achar k.
+- De ax = by, x está para y como b para a.
+- Direta: divisão constante. Inversa: produto constante.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Se x/4 = y/7 e y − x = 18, o valor de x é
+a) 6.
+b) 18.
+c) 24.
+d) 42.
+e) 72.
+= C | 7k − 4k = 18, e k = 6. x = 24, e y = 42.
+:::
+
+:::cp ce
+Na proporção 3/5 = 12/20, o produto dos meios é 60.
+= C | Certo. Os meios são 5 e 12, e os extremos, 3 e 20. Os dois produtos valem 60.
+:::
+
+:::cp me
+Se x/2 = y/3 = z/7 e x + y + z = 144, o maior dos três números é
+a) 12.
+b) 24.
+c) 36.
+d) 84.
+e) 96.
+= D | 12k = 144, e k = 12. O maior é z = 7 × 12 = 84.
+:::
+
+:::cp ce
+Se a razão entre A e B é 1/2, e a razão entre B e C é 2/5, então a razão entre A e C é 9/10.
+= E | Errado. As razões se multiplicam, e não se somam: 1/2 × 2/5 = 1/5. O B se cancela.
+:::
+
+:::cp me
+Uma foto de 10 cm por 15 cm será ampliada, sem deformar, até que o lado menor tenha 24 cm. O lado maior terá
+a) 39 cm.
+b) 36 cm.
+c) 34 cm.
+d) 29 cm.
+e) 16 cm.
+= B | 10/15 = 24/x, e x = 36. Somar 14 aos dois lados daria 29 e deformaria a foto.
+:::
+
+:::cp ce
+Se o preço total de uma compra é diretamente proporcional ao número de unidades, então o preço total dividido pelo número de unidades é constante.
+= C | Certo. É a característica das grandezas diretamente proporcionais. Aqui, a constante é o preço unitário.
+:::
+
+:::cp me
+O dobro do número de motos de um pátio é igual ao quíntuplo do número de carros. A razão entre motos e carros é
+a) 2/5.
+b) 2/7.
+c) 5/7.
+d) 7/2.
+e) 5/2.
+= E | 2M = 5C, e M/C = 5/2. Com 5 motos e 2 carros, os dois lados valem 10.
+:::
+
+:::cp ce
+A área de um quadrado é diretamente proporcional ao seu lado.
+= E | Errado. Dobrado o lado, a área fica quatro vezes maior. A razão entre área e lado não é constante.
+:::

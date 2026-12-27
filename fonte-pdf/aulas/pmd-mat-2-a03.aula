@@ -101,8 +101,8 @@ Uma pizzaria tem 8 ingredientes, e o cliente escolhe quantos quiser, até nenhum
 :::
 
 :::cp ce
-Um conjunto com 5 elementos tem 32 subconjuntos, contado o conjunto vazio.
-= C | Certo. Cada elemento entra ou não entra: 2⁵ = 32.
+Um conjunto com 5 elementos tem 25 subconjuntos, contado o conjunto vazio.
+= E | Errado. Cada elemento entra ou não entra: 2⁵ = 32. O valor 25 é 5², conta que não corresponde ao problema.
 :::
 
 # Resultados de jogos e provas
@@ -164,8 +164,8 @@ e) 12.
 :::
 
 :::cp ce
-O número 72 tem 12 divisores positivos.
-= C | Certo. 72 = 2³ × 3². Somando 1 a cada expoente, 4 × 3 = 12.
+O número 72 tem 6 divisores positivos.
+= E | Errado. 72 = 2³ × 3². Soma-se 1 a cada expoente antes de multiplicar: 4 × 3 = 12. O valor 6 esquece o mais um.
 :::
 
 :::cp me
@@ -204,8 +204,8 @@ e) 64.
 :::
 
 :::cp ce
-Entre 7 candidatos, há 42 maneiras de escolher um presidente e um vice.
-= C | Certo. As funções são diferentes: 7 × 6 = 42.
+Entre 7 candidatos, há 21 maneiras de escolher um presidente e um vice.
+= E | Errado. As funções são diferentes, e trocar os dois cria outro resultado: 7 × 6 = 42. Seriam 21 se os cargos fossem iguais.
 :::
 
 :::cp me

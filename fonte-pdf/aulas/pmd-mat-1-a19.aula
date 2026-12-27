@@ -199,8 +199,8 @@ e) nada se conclui sobre o réu.
 :::
 
 :::cp ce
-De "Se é feriado, a loja fecha" e "A loja abriu", conclui-se que não é feriado.
-= C | Certo. Abriu é a negação de fecha. É modus tollens.
+De "Se é feriado, a loja fecha" e "A loja abriu", conclui-se que é feriado.
+= E | Errado. Abriu é a negação de fecha. Por modus tollens, conclui-se que não é feriado.
 :::
 
 :::cp me

@@ -1,0 +1,212 @@
+---
+id: pmd-mat-4-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Sistema de medidas
+etapa: 3
+total: 3
+rotulo: Aula
+titulo: Tempo, velocidade e problemas mistos
+tempo: 60
+objetivos: Operar com horas, minutos e segundos ; Converter tempo decimal ; Converter km/h e m/s ; Resolver problemas com várias unidades
+cobre: 2684-4:3
+---
+# Introdução
+
+O tempo é o rebelde das medidas. Tudo anda de dez em dez, e ele insiste em **sessenta**, herança dos babilônios, que não fizeram concurso e não tiveram de conviver com as consequências. Por isso, **1,5 hora não é 1 hora e 50 minutos**, embora muita conta apressada diga o contrário.
+
+A aula trata de tempo e velocidade e encerra o sistema de medidas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Decimal da hora × 60** = minutos.
+- **Passou de 60 minutos?** Vira 1 hora e desconta 60.
+- **km/h para m/s:** divida por **3,6**. O contrário: multiplique.
+- **Passou da meia-noite?** Desconte **24 horas**.
+:::
+
+# Unidades
+
+| Unidade | Equivale a |
+|---|---|
+| **1 minuto** | 60 segundos |
+| **1 hora** | 60 minutos = 3.600 segundos |
+| **1 dia** | 24 horas = 1.440 minutos |
+| **1 semana** | 7 dias |
+| **1 ano comercial** | 360 dias, de 12 meses de 30 |
+
+:::exemplo Decimal e minutos
+- **2,75 h:** 0,75 × 60 = 45. São **2 h 45 min**.
+- **3 h 24 min:** 24 ÷ 60 = 0,4. São **3,4 h**.
+- **0,1 h:** **6 minutos**.
+- **1,2 min:** **1 min 12 s**.
+:::
+
+:::cp me
+O intervalo de 1,35 hora corresponde a
+a) 1 hora e 13 minutos.
+b) 1 hora e 30 minutos.
+c) 1 hora e 35 minutos.
+d) 1 hora e 21 minutos.
+e) 1 hora e 45 minutos.
+= D | A parte decimal: 0,35 × 60 = 21 minutos.
+:::
+
+:::cp ce
+5.000 segundos correspondem a 1 hora, 23 minutos e 20 segundos.
+= C | Certo. 5.000 − 3.600 = 1.400. São 23 minutos, 1.380 segundos, e sobram 20.
+:::
+
+# Somar e subtrair horas
+
+:::exemplo Fim do plantão
+Começou às **21h40** e durou **9h35**. 21h40 + 9h35 = 30h75. 75 minutos são 1h15: **31h15**. Menos 24: **7h15** do dia seguinte.
+:::
+
+:::exemplo Duração
+Das **8h50** às **14h20**. Não dá para tirar 50 de 20: empreste uma hora: 13h80 − 8h50 = **5h30**.
+:::
+
+:::macete Pelo caminho das horas cheias
+De 8h50 a 9h: 10 min. De 9h a 14h: 5 h. De 14h a 14h20: 20 min. Total: **5h30**.
+:::
+
+:::cp me
+Um filme de 135 minutos que começa às 19h50 termina às
+a) 21h25.
+b) 22h05.
+c) 21h55.
+d) 22h15.
+e) 22h25.
+= B | 135 minutos são 2h15. 19h50 + 2h15 = 21h65 = 22h05.
+:::
+
+:::cp ce
+Uma ronda das 22h45 às 3h10 do dia seguinte dura 4 horas e 35 minutos.
+= E | Errado. De 22h45 à meia-noite, 1h15. Mais 3h10, 4h25.
+:::
+
+## Multiplicar e dividir
+
+**2 h 40 min × 3** = 6 h 120 min = **8 h**. **7 h 30 min ÷ 5:** passe a minutos, 450 ÷ 5 = 90 = **1 h 30 min**.
+
+# Velocidade
+
+:::doc Conversão
+**1 m/s = 3,6 km/h**, porque em 3.600 segundos se andam 3.600 m, ou 3,6 km.
+:::
+
+| km/h | 18 | 36 | 54 | 72 | 90 | 108 |
+|---|---|---|---|---|---|---|
+| **m/s** | 5 | 10 | 15 | 20 | 25 | 30 |
+
+:::exemplo A distância da distração
+A **90 km/h**, quem olha **2 segundos** para o celular anda 25 × 2 = **50 metros** sem ver a pista.
+:::
+
+:::cp me
+Uma viatura percorre 600 m em 40 segundos. A velocidade média foi de
+a) 15 km/h.
+b) 24 km/h.
+c) 36 km/h.
+d) 54 km/h.
+e) 90 km/h.
+= D | 600 ÷ 40 = 15 m/s, e 15 × 3,6 = 54.
+:::
+
+:::cp ce
+A velocidade de 25 m/s é menor que a de 80 km/h.
+= E | Errado. 25 × 3,6 = 90 km/h, que é maior que 80. Para comparar, as unidades têm de ser iguais.
+:::
+
+:::pegadinha O trem e a ponte
+Para **atravessar** uma ponte por completo, o trem percorre a ponte **mais o próprio comprimento**. Trem de 100 m, ponte de 200 m, a 20 m/s: 300 ÷ 20 = **15 s**.
+:::
+
+# Problemas mistos
+
+:::exemplo Consumo de uma viagem
+Uma viatura faz **12 km/L** e roda **1 h 30 min** a **80 km/h**. Distância: 80 × 1,5 = 120 km. Combustível: 120 ÷ 12 = **10 litros**.
+:::
+
+:::exemplo Passo a passo
+Um policial dá passos de **75 cm**, 100 por minuto. Em **1 h** de ronda: 6.000 passos × 0,75 m = 4.500 m = **4,5 km**.
+:::
+
+:::cp ce
+Quem caminha a 6 km/h percorre 100 metros em 1 minuto.
+= C | Certo. 6.000 metros em 60 minutos são 100 metros por minuto.
+:::
+
+# Resumo em pontos-chave
+
+- Decimal da hora vezes 60 dá os minutos.
+- Minutos divididos por 60 dão o decimal.
+- 60 minutos viram 1 hora na soma.
+- Na subtração, empreste 60 minutos.
+- km/h para m/s: divida por 3,6.
+- Trem e ponte: some os comprimentos.
+- Problemas mistos: unidades iguais antes de calcular.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um plantão de 12 horas que começa às 19h15, com duas pausas de 40 minutos incluídas no período, termina às
+a) 5h55 do dia seguinte.
+b) 6h35 do dia seguinte.
+c) 7h15 do dia seguinte.
+d) 7h55 do dia seguinte.
+e) 8h35 do dia seguinte.
+= C | As pausas estão dentro das 12 horas e não alteram o fim: 19h15 + 12h = 31h15, ou 7h15.
+:::
+
+:::cp ce
+2,3 horas correspondem a 2 horas e 30 minutos.
+= E | Errado. São 0,3 × 60 = 18 minutos: 2 horas e 18 minutos.
+:::
+
+:::cp me
+Um trem de 150 m, a 72 km/h, atravessa completamente um túnel de 450 m em
+a) 6 segundos.
+b) 8 segundos.
+c) 15 segundos.
+d) 22 segundos.
+e) 30 segundos.
+= E | 72 km/h são 20 m/s. Percorre 450 + 150 = 600 m: 600 ÷ 20 = 30.
+:::
+
+:::cp ce
+Três atendimentos seguidos de 1 hora e 25 minutos cada duram, juntos, 4 horas e 15 minutos.
+= C | Certo. 3 h e 75 min são 4 h e 15 min.
+:::
+
+:::cp me
+Um corredor faz 10 km em 50 minutos. O tempo médio por quilômetro é de 5 minutos, e a velocidade média é de
+a) 20 km/h.
+b) 12 km/h.
+c) 10 km/h.
+d) 8,3 km/h.
+e) 5 km/h.
+= B | 50 minutos são 5/6 de hora. 10 ÷ 5/6 = 12.
+:::
+
+:::cp ce
+Em 3 dias, 4 horas e 30 minutos há 76,5 horas.
+= C | Certo. 3 × 24 = 72, mais 4,5, totalizam 76,5.
+:::
+
+:::cp me
+Uma máquina faz uma peça a cada 45 segundos. Em 6 horas de trabalho sem parar, faz
+a) 480 peças.
+b) 270 peças.
+c) 360 peças.
+d) 450 peças.
+e) 800 peças.
+= A | 6 horas são 21.600 segundos, e 21.600 ÷ 45 = 480.
+:::
