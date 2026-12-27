@@ -1,0 +1,266 @@
+---
+id: pmd-lodf-1-a24
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Lei Orgânica do Distrito Federal
+materia_curta: Lei Orgânica do DF
+assunto: Fiscalização e Tribunal de Contas
+etapa: 24
+total: 39
+rotulo: Aula
+titulo: TCDF: composição, garantias e controle interno
+tempo: 60
+objetivos: Descrever a escolha dos sete Conselheiros ; Aplicar requisitos, garantias e vedações ; Explicar o papel do controle interno ; Reconhecer quem pode denunciar irregularidades
+cobre: 15962-1:24
+---
+# Introdução
+
+Para fiscalizar as contas dos outros, a Lei Orgânica quis gente com idade, currículo e ficha limpa. São **sete** Conselheiros, e a escolha é dividida para que ninguém monte a banca examinadora sozinho.
+
+Esta aula apresenta **quem compõe** o TCDF, com que **garantias**, e fecha com o **controle interno** e a **denúncia** do cidadão. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Sete Conselheiros:** **quatro** da Câmara e **três** do governador.
+- **Requisito de experiência:** mais de **10 anos**.
+- **Garantias e subsídio:** iguais aos dos **Desembargadores do TJDFT**.
+- **Julgamento** do Conselheiro: **STJ**.
+:::
+
+# Os sete Conselheiros
+
+:::doc Lei Orgânica do DF, art. 82, § 2º
+Os Conselheiros do Tribunal de Contas do Distrito Federal serão escolhidos: I – **três** pelo **Governador** do Distrito Federal, com a aprovação da **Câmara Legislativa**, sendo **um** de **livre escolha**, e **dois** alternadamente dentre **auditores** e membros do **Ministério Público junto ao Tribunal**, indicados em **lista tríplice** pelo Tribunal, segundo os critérios de **antigüidade e merecimento**; II – **quatro** pela **Câmara Legislativa**.
+:::
+
+| Vagas | Quem escolhe | De onde sai |
+|---|---|---|
+| **4** | **Câmara** | quem cumpra os requisitos |
+| **1** | **Governador**, com aprovação da Câmara | livre escolha |
+| **1** | **Governador**, com aprovação da Câmara | **auditores** do tribunal |
+| **1** | **Governador**, com aprovação da Câmara | **Ministério Público** de Contas |
+
+
+A **nomeação** é sempre ato do **governador**, inclusive a dos escolhidos pela Câmara (art. 100, XII). A **aprovação** dos nomes indicados por ele vem depois de **arguição pública**, em votação **aberta** (art. 60, XVIII).
+
+:::juris Quatro e três: Súmula 653 do STF
+No tribunal de contas com sete conselheiros, **quatro** devem ser escolhidos pela **Assembleia** e **três** pelo chefe do **Executivo**, que escolhe um entre auditores, um entre membros do Ministério Público e um terceiro **livremente**. A Lei Orgânica segue esse desenho.
+:::
+
+:::cp me
+Quanto à escolha dos Conselheiros do Tribunal de Contas do Distrito Federal, é correto afirmar que
+a) os sete são escolhidos livremente pelo governador.
+b) quatro são escolhidos pelo governador e três pela Câmara Legislativa.
+c) os sete são escolhidos por concurso público.
+d) cinco são escolhidos pelo Tribunal de Justiça e dois pelo governador.
+e) quatro são escolhidos pela Câmara Legislativa e três pelo governador.
+= E | É o art. 82, § 2º. As escolhas do governador ainda dependem de aprovação da Câmara.
+:::
+
+:::cp ce
+O governador escolhe livremente os três Conselheiros que lhe cabem.
+= E | Errado. Só um é de livre escolha. Os outros dois saem de listas tríplices, entre auditores e membros do Ministério Público junto ao tribunal.
+:::
+
+## Requisitos
+
+| Requisito | O que pede o art. 82, § 1º |
+|---|---|
+| **nacionalidade** | brasileiro |
+| **idade** | **mais de 35** e **menos de 65** anos |
+| **conduta** | **idoneidade moral** e **reputação ilibada** |
+| **conhecimento** | notáveis conhecimentos **jurídicos, contábeis, econômicos e financeiros** ou de **administração pública** |
+| **experiência** | mais de **10 anos** na área |
+
+:::atencao A idade máxima na Constituição mudou
+A Emenda Constitucional nº **122/2022** elevou para **menos de 70** anos a idade máxima de nomeação para o **Tribunal de Contas da União**. A Lei Orgânica **continua** com **65**. Siga o texto que o enunciado citar.
+:::
+
+O § 9º fecha a porta para quem praticou ato que a lei eleitoral define como causa de **inelegibilidade**. A regra se estende ao **Procurador-Geral** do Ministério Público de Contas (art. 85, parágrafo único).
+
+:::cp ce
+Segundo a Lei Orgânica, basta ter mais de cinco anos de experiência profissional para ser nomeado Conselheiro do Tribunal de Contas do Distrito Federal.
+= E | Errado. O art. 82, § 1º, IV, exige mais de dez anos de função ou de efetiva atividade profissional que demande os conhecimentos listados.
+:::
+
+# Garantias, foro e proibições
+
+## Garantias
+
+Os Conselheiros têm as mesmas **garantias, prerrogativas, impedimentos** e o mesmo **subsídio** dos **Desembargadores do TJDFT** (art. 82, § 4º). Entre as garantias estão:
+
+- **vitaliciedade:** a perda do cargo depende de decisão judicial definitiva;
+- **inamovibilidade**;
+- **irredutibilidade** do subsídio.
+
+## Foro
+
+Nos crimes **comuns** e nos de **responsabilidade**, o Conselheiro é julgado pelo **Superior Tribunal de Justiça** (§ 8º).
+
+## Substituição
+
+Nas **faltas** e nos **impedimentos**, quem substitui o Conselheiro é o **Auditor** (§ 5º). Na substituição, ele tem as garantias do **titular**. No restante do tempo, tem as de **Juiz de Direito** (§ 6º).
+
+:::pegadinha Auditor não é qualquer fiscal
+O **Auditor** do art. 82 é o **Conselheiro substituto**, cargo próprio do tribunal. Não se confunde com o servidor que faz **auditorias** nem com o auditor tributário da administração fazendária.
+:::
+
+## O que o Conselheiro não pode
+
+:::doc Lei Orgânica do DF, art. 83
+Os Conselheiros do Tribunal de Contas do Distrito Federal, **ainda que em disponibilidade**, não poderão exercer **outra função pública**, nem qualquer **profissão remunerada**, salvo **uma de magistério**, nem receber, a qualquer título ou pretexto, **participação nos processos**, bem como dedicar-se à **atividade político-partidária**, sob pena de **perda do cargo**.
+:::
+
+:::exemplo Professor pode, sócio advogado não
+Um Conselheiro dá aulas em **uma** faculdade: está dentro da exceção. Se também atua como advogado em um escritório, exerce **outra profissão remunerada** e fica sujeito à perda do cargo.
+:::
+
+:::cp me
+Conselheiro do Tribunal de Contas do Distrito Federal pode, sem violar o art. 83 da Lei Orgânica,
+a) exercer uma função de magistério.
+b) advogar em causas particulares.
+c) dirigir partido político.
+d) receber participação nos processos que julga.
+e) ocupar cargo de Secretário de Estado ao mesmo tempo.
+= A | Uma função de magistério é a única exceção. As demais condutas sujeitam o Conselheiro à perda do cargo.
+:::
+
+:::cp ce
+Os Conselheiros do Tribunal de Contas do Distrito Federal são julgados, nos crimes comuns, pelo Tribunal de Justiça do Distrito Federal e Territórios.
+= E | Errado. O art. 82, § 8º, atribui o julgamento originário ao Superior Tribunal de Justiça, nos crimes comuns e nos de responsabilidade.
+:::
+
+:::cp ce
+O Auditor, quando substitui o Conselheiro, tem as mesmas garantias, prerrogativas e impedimentos do titular.
+= C | Certo. É o art. 82, § 6º. Nas demais atribuições, ele tem as garantias de Juiz de Direito.
+:::
+
+# A autonomia do tribunal
+
+Pelo art. 84, cabe ao TCDF, com exclusividade:
+
+- elaborar o seu **regimento interno**;
+- organizar os **serviços auxiliares** e prover os cargos;
+- conceder **licenças** e férias a Conselheiros e Auditores;
+- **propor** à Câmara a criação de cargos e a fixação dos vencimentos;
+- elaborar a sua **proposta orçamentária**.
+
+A organização do tribunal vem em **lei complementar** (art. 86). A defesa em juízo cabe à **Procuradoria-Geral** do próprio tribunal, com ingresso por concurso de **provas e títulos** (art. 84-A).
+
+## Ministério Público de Contas
+
+Funciona **junto ao TCDF**, com os princípios da **unidade**, da **indivisibilidade** e da **independência funcional** (art. 85). A função é ser **guarda da lei** e fiscal da sua execução.
+
+:::pegadinha Dois Ministérios Públicos
+O **Ministério Público de Contas** atua dentro do **tribunal de contas**. O **Ministério Público do Distrito Federal e Territórios** atua na **Justiça** e é organizado e mantido pela **União**. São instituições **diferentes**.
+:::
+
+:::cp ce
+O Ministério Público que atua junto ao Tribunal de Contas do Distrito Federal tem como princípio institucional a independência funcional.
+= C | Certo. É o art. 85, que inclui ainda a unidade e a indivisibilidade.
+:::
+
+# Controle interno
+
+O art. 80 manda os Poderes **Legislativo** e **Executivo** manterem, de forma **integrada**, sistema de controle interno. As finalidades:
+
+- avaliar o cumprimento das **metas** e a execução dos **programas** e orçamentos;
+- comprovar a **legalidade** e avaliar **eficácia** e **eficiência**;
+- controlar **vantagens** e o cálculo da **remuneração**;
+- controlar **operações de crédito**, avais e garantias;
+- avaliar **custo e benefício** das renúncias de receita;
+- **apoiar** o controle externo.
+
+:::doc Lei Orgânica do DF, art. 80, § 1º
+Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer **irregularidade, ilegalidade** ou ofensa aos princípios do art. 37 da Constituição Federal, dela darão **ciência** ao Tribunal de Contas do Distrito Federal, sob pena de **responsabilidade solidária**.
+:::
+
+:::exemplo Quem viu e calou
+O chefe do controle interno descobre pagamento em dobro a um fornecedor e **não avisa** o TCDF. Ele passa a responder **junto** com quem pagou errado. É isso que quer dizer responsabilidade **solidária**.
+:::
+
+:::cp me
+O responsável pelo controle interno que toma conhecimento de irregularidade e não a comunica ao Tribunal de Contas
+a) não responde, porque não praticou o ato.
+b) responde apenas se tiver recebido vantagem.
+c) fica sujeito a responsabilidade solidária.
+d) deve comunicar somente ao seu chefe imediato.
+e) tem prazo de um ano para comunicar.
+= C | É o art. 80, § 1º. O dever é de dar ciência ao tribunal ao tomar conhecimento do fato.
+:::
+
+# O cidadão fiscaliza
+
+**Quem pode denunciar** irregularidades ao TCDF ou à Câmara, na forma da lei (§ 3º):
+
+- **qualquer cidadão**;
+- **partido político**;
+- **associação**;
+- **entidade sindical**.
+
+**Onde ver as contas** (§ 2º):
+
+| Onde | Por quanto tempo |
+|---|---|
+| **Câmara Legislativa**, em local próprio | **60 dias** por ano |
+| **internet**, nos sítios da Câmara, do Executivo e do TCDF | **permanente**, com atualização **mensal** |
+
+:::cp ce
+Associação de moradores é parte legítima para denunciar irregularidades ao Tribunal de Contas do Distrito Federal, na forma da lei.
+= C | Certo. O art. 80, § 3º, inclui cidadão, partido político, associação e entidade sindical.
+:::
+
+## Despesa não autorizada
+
+O art. 79 traz um rito com **dois** prazos:
+
+1. com **indícios** de despesa não autorizada, a Câmara ou a comissão pede explicação, em **5 dias**;
+2. sem resposta satisfatória, pede ao **TCDF** parecer **conclusivo**, em **30 dias**;
+3. se o gasto for irregular e puder causar **dano grave**, a comissão propõe a **sustação** ou, se já foi pago, o **reembolso** atualizado.
+
+:::cp ce
+Diante de indícios de despesa não autorizada, a autoridade governamental tem trinta dias para prestar esclarecimentos à Câmara Legislativa.
+= E | Errado. O prazo da autoridade é de cinco dias. Os trinta dias são do pronunciamento conclusivo do Tribunal de Contas, pelo art. 79, § 1º.
+:::
+
+# Resumo em pontos-chave
+
+- **Sete** Conselheiros: **4** da Câmara e **3** do governador, dos quais só **1** de livre escolha.
+- Requisitos: **mais de 35** e **menos de 65** anos, reputação ilibada, conhecimento notável e **mais de 10 anos** de experiência.
+- Garantias e subsídio de **Desembargador**. Julgamento no **STJ**.
+- Substituto: **Auditor**. Exceção à dedicação exclusiva: **uma** função de magistério.
+- **Ministério Público de Contas:** unidade, indivisibilidade e independência funcional.
+- **Controle interno:** integrado, apoia o externo; quem cala responde **solidariamente**.
+- **Denúncia:** cidadão, partido, associação ou sindicato.
+- Despesa não autorizada: **5 dias** para explicar, **30 dias** para o TCDF.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O subsídio dos Conselheiros do Tribunal de Contas do Distrito Federal é igual ao dos deputados distritais.
+= E | Errado. O art. 82, § 4º, equipara o subsídio ao dos Desembargadores do Tribunal de Justiça do Distrito Federal e Territórios.
+:::
+
+:::cp me
+A organização e o funcionamento do Tribunal de Contas do Distrito Federal são disciplinados por
+a) decreto do governador.
+b) lei ordinária federal.
+c) resolução do Senado Federal.
+d) lei complementar do Distrito Federal.
+e) portaria do Tribunal de Justiça.
+= D | É o art. 86, em sintonia com o art. 75, parágrafo único, I. A lei pode dividir o tribunal em câmaras e criar delegações.
+:::
+
+:::cp ce
+As contas públicas do Distrito Federal ficam à disposição de qualquer contribuinte, na Câmara Legislativa, durante sessenta dias por ano.
+= C | Certo. É o art. 80, § 2º. Na internet, a divulgação é permanente, com atualização mensal.
+:::
+
+:::cp ce
+Compete à Câmara Legislativa elaborar o regimento interno do Tribunal de Contas do Distrito Federal.
+= E | Errado. O art. 84, I, dá essa competência, com exclusividade, ao próprio tribunal.
+:::
