@@ -1,0 +1,203 @@
+---
+id: pmd-ing-1-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Língua Inglesa
+materia_curta: Inglês
+assunto: Compreensão de textos
+etapa: 02
+total: 27
+rotulo: Aula
+titulo: Itens de certo ou errado I: o que o texto diz e o que não diz
+tempo: 60
+objetivos: Julgar itens em inglês pelo texto ; Reconhecer troca, exagero e acréscimo ; Localizar a palavra que torna o item falso ; Decidir quando deixar em branco
+cobre: 278-1:2
+---
+# Introdução
+
+Um item de prova é um depoimento sobre o texto. Pode ser fiel, pode exagerar um pouco e pode inventar. O candidato faz o trabalho do investigador: volta ao local, confere e só então decide.
+
+A videoaula resolve questões do Cebraspe. Este PDF não reproduz aquelas questões. Traz **textos e itens próprios**, no mesmo formato, para você aplicar o método com material novo. O foco é **como um item fica errado**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Item certo** raramente copia o texto. Ele diz o mesmo com **outras palavras**.
+- **Item errado** muda, em geral, **uma** peça só.
+- **Palavras absolutas** (*only, all, never, always*) pedem conferência imediata.
+- **Item sem apoio no texto** é errado, ainda que verdadeiro no mundo.
+:::
+
+# Cinco maneiras de estragar um item
+
+| Defeito | O que acontece | Texto | Item |
+|---|---|---|---|
+| **troca** | muda quem, quando, onde | *The nurse called the doctor.* | *The doctor called the nurse.* |
+| **exagero** | *some* vira *all* | *Some drivers ignored the sign.* | *Drivers ignored the sign.* |
+| **contradição** | afirma o contrário | *The rule is optional.* | *The rule is mandatory.* |
+| **acréscimo** | informação que não existe | *The store closed.* | *The store closed due to lack of money.* |
+| **relação falsa** | junta dois fatos como causa e efeito | *It rained. The game was moved.* | depende: o texto liga os dois? |
+
+:::atencao O item sem sujeito definido
+*Drivers ignored the sign*, sem *some*, soa como afirmação sobre os motoristas em geral. Se o texto fala só de alguns, o item exagerou.
+:::
+
+# Palavras que decidem
+
+| Grupo | Palavras |
+|---|---|
+| **totais** | *all, every, always, never, only, none, entirely* |
+| **parciais** | *some, most, many, few, often, rarely, partly* |
+| **certeza** | *is, will, must, certainly* |
+| **possibilidade** | *may, might, could, perhaps, probably* |
+| **limite** | *at least* (no mínimo), *at most* (no máximo), *more than, less than, up to* (até) |
+
+**Few** e **a few** têm uma letra de diferença e sentido oposto na ênfase: ***few** people came* (poucos, quase ninguém); ***a few** people came* (alguns).
+
+:::cp ce
+"Up to forty people can use the room" means that the room always has forty people.
+= E | Errado. Up to forty indica limite máximo: até quarenta. O número pode ser menor.
+:::
+
+:::cp ce
+"At least ten officers took part in the course" allows the conclusion that twelve officers may have taken part.
+= C | Certo. At least ten é no mínimo dez. Doze respeita esse limite.
+:::
+
+# Método em três passos
+
+1. **Sublinhe** no item o que pode ser conferido: quem, quanto, quando, por quê.
+2. **Ache a frase** correspondente no texto. A ordem dos itens costuma acompanhar a ordem do texto.
+3. **Compare peça por peça.** Uma diferente já torna o item errado.
+
+**Se não achou a frase:** há duas possibilidades. Ou o item pede **inferência**, ou acrescentou o que não estava lá. Pergunte: *posso provar isso com uma frase do texto?*
+
+# Leitura guiada
+
+:::doc Text I · Cameras on the bridge
+In March, the city installed eight cameras on the old bridge, where bicycle theft had become common. Six months later, the number of stolen bicycles had fallen from forty to eleven.
+
+The mayor called the project a success. Some specialists, however, asked for caution. During the same period, the city also improved the lighting in the area and created a free parking area for bicycles, with a guard. "We cannot say that the cameras alone explain the result," said one researcher. "They probably helped, but so did the lights and the guard."
+
+The city now plans to install cameras in two other places. This time, no other changes will be made there during the first six months, so that the effect can be measured.
+:::
+
+**Vocabulário:** *theft*, furto; *stolen*, furtado; *mayor*, prefeito; *lighting*, iluminação; *guard*, vigia; *alone*, sozinhas; *so did*, também; *measured*, medido.
+
+:::cp ce
+The number of stolen bicycles decreased after the cameras were installed.
+= C | Certo. Caiu de quarenta para onze (had fallen from forty to eleven). Decreased retoma had fallen.
+:::
+
+:::cp ce
+According to the researcher, the cameras had no effect on bicycle theft.
+= E | Errado. O pesquisador diz que elas provavelmente ajudaram. O que nega é que expliquem sozinhas o resultado.
+:::
+
+:::cp ce
+The free parking area was created in the same period in which the cameras were in use.
+= C | Certo. During the same period. A área com vigia é uma das outras mudanças citadas.
+:::
+
+:::cp ce
+All the specialists disagreed with the installation of the cameras.
+= E | Errado. Dois defeitos: some virou all, e pedir cautela sobre a conclusão não é discordar da instalação.
+:::
+
+:::exemplo O item, peça por peça
+**Item:** *In the next stage, the city will install cameras and improve the lighting in two other places.*
+
+| Peça | No texto | Bate? |
+|---|---|---|
+| *install cameras* | *plans to install cameras* | sim |
+| *two other places* | *in two other places* | sim |
+| *improve the lighting* | *no other changes will be made there* | **não** |
+
+Duas peças certas e uma errada: item **errado**. E o motivo está no próprio texto: sem mudar mais nada, será possível medir o efeito das câmeras.
+:::
+
+# E se eu não tiver certeza
+
+No Cebraspe, é comum que uma resposta errada **anule** um acerto, conforme o edital. Antes de marcar, classifique:
+
+- **achei a frase:** marque;
+- **achei a frase, mas não entendi uma palavra decisiva:** tente o contexto e só marque se ele resolver;
+- **não achei nada:** o item provavelmente **acrescentou** informação. Releia uma vez o trecho e decida.
+
+A regra de pontuação só estará definida no edital do próximo concurso. Confira ali se há desconto por erro.
+
+# Resumo em pontos-chave
+
+- Item é paráfrase: procure o mesmo sentido, e não as mesmas palavras.
+- Troca, exagero, contradição, acréscimo e relação falsa.
+- All, only, never e always pedem conferência.
+- Few é quase ninguém; a few, alguns.
+- Uma peça diferente basta para o item cair.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::doc Text II · Learning to stop
+Driving schools spend many hours teaching people how to start a car, change gears and park. Very few of them teach drivers how to stop in an emergency. That is the opinion of Helena Prado, a former racing driver who now gives courses to ambulance drivers.
+
+In her classes, students first drive on a wet track at low speed. Then they repeat the exercise a little faster. Many are surprised to discover that, when the speed doubles, the distance needed to stop is much more than twice as long.
+
+Prado does not promise to turn anyone into an expert in one weekend. Her goal is more modest: she wants her students to be afraid at the right moment.
+:::
+
+:::cp ce
+Helena Prado used to be a racing driver.
+= C | Certo. Former racing driver é ex-piloto. Used to be indica o que ela foi e já não é.
+:::
+
+:::cp ce
+According to the text, no driving school teaches emergency braking.
+= E | Errado. O texto diz very few of them: muito poucas ensinam. Isso não é nenhuma.
+:::
+
+:::cp ce
+The students begin the course by driving fast on a dry track.
+= E | Errado. Começam devagar (at low speed) e em pista molhada (wet track). Duas peças foram trocadas.
+:::
+
+:::cp ce
+The text states that, if the speed doubles, the stopping distance also exactly doubles.
+= E | Errado. A distância é muito mais que o dobro (much more than twice as long).
+:::
+
+:::cp ce
+Prado recognizes the limits of a short course.
+= C | Certo. Ela não promete formar especialistas em um fim de semana e chama o próprio objetivo de mais modesto.
+:::
+
+:::cp me
+In the last sentence, "to be afraid at the right moment" suggests that students should
+a) stop driving forever.
+b) feel fear during the whole trip.
+c) recognize danger in time to act carefully.
+d) avoid ambulances.
+e) drive faster on wet roads.
+= C | O medo na hora certa funciona como alerta. Não é medo permanente nem abandono da direção.
+:::
+
+:::cp me
+O item "Ambulance drivers take courses with Prado because the law requires it" está errado porque
+a) troca o nome da professora.
+b) acrescenta um motivo que o texto não informa.
+c) contradiz a informação sobre a pista.
+d) usa um falso cognato.
+e) exagera o número de alunos.
+= B | O texto diz que ela dá cursos a motoristas de ambulância. Nada diz sobre exigência legal.
+:::
+
+:::cp me
+"Few students failed the test" and "A few students failed the test" differ because the first sentence
+a) means that all the students failed.
+b) means that no student took the test.
+c) emphasizes that the number was large.
+d) emphasizes that the number was very small.
+e) refers to the future.
+= D | Few destaca a escassez: quase ninguém. A few apenas informa que alguns foram reprovados.
+:::
