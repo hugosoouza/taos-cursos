@@ -1,0 +1,239 @@
+---
+id: pmd-const-1-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Teoria da Constituição
+etapa: 04
+total: 4
+rotulo: Aula
+titulo: Estrutura da Constituição: preâmbulo, parte permanente e ADCT
+tempo: 60
+objetivos: Identificar as três partes da Constituição de 1988 ; Explicar o valor jurídico do preâmbulo segundo o STF ; Reconhecer a natureza das normas do ADCT ; Localizar temas pelos títulos do texto
+cobre: 20838-1:4
+---
+# Introdução
+
+Abrir a Constituição pela primeira vez assusta. São centenas de dispositivos e uma dúvida: por onde começar. O mapa ajuda. Ela tem uma **abertura**, um **corpo** e um **anexo** de regras de transição.
+
+A abertura merece atenção especial. O **preâmbulo** é bonito, fala em Deus e, para o STF, **não** tem força de norma. Vamos ver por quê. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Preâmbulo:** não é norma e **não** serve de parâmetro de controle.
+- Estados **não** são obrigados a repetir a invocação a **Deus**.
+- **ADCT:** **é** norma constitucional, pode ser emendado e serve de parâmetro.
+- **Corpo permanente:** arts. **1º a 250**, em **nove** títulos.
+:::
+
+# As três partes
+
+| Parte | O que contém | Tem força de norma |
+|---|---|---|
+| **Preâmbulo** | declaração de **intenções** e valores | **não** |
+| **Parte dogmática** ou corpo permanente | arts. 1º a 250 | **sim** |
+| **ADCT** | regras **transitórias** | **sim** |
+
+:::pegadinha Transitório não é fraco
+O nome do ADCT, Ato das Disposições Constitucionais **Transitórias**, fala do **tempo**, e não da **força**. Suas normas têm a **mesma** hierarquia das normas do corpo permanente.
+:::
+
+:::cp ce
+As normas do ADCT têm hierarquia inferior à das normas do corpo permanente da Constituição.
+= E | Errado. Elas são normas constitucionais, com a mesma hierarquia. A diferença está na finalidade de regular a transição.
+:::
+
+# O preâmbulo
+
+:::doc Constituição de 1988, preâmbulo
+Nós, **representantes do povo brasileiro**, reunidos em Assembleia Nacional Constituinte para instituir um **Estado Democrático**, destinado a assegurar o exercício dos direitos **sociais e individuais**, a liberdade, a segurança, o bem-estar, o desenvolvimento, a igualdade e a justiça como valores supremos de uma sociedade **fraterna, pluralista e sem preconceitos**, fundada na harmonia social e comprometida, na ordem interna e internacional, com a **solução pacífica das controvérsias**, promulgamos, **sob a proteção de Deus**, a seguinte CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL.
+:::
+
+## Três teses sobre o valor jurídico
+
+| Tese | O que diz |
+|---|---|
+| **Irrelevância** jurídica | o preâmbulo está no domínio da **política**, fora do Direito |
+| Eficácia **idêntica** | vale tanto quanto os artigos |
+| Relevância **indireta** | integra o texto e ajuda a **interpretar**, sem criar direitos e deveres |
+
+:::juris STF, ADI 2.076
+O preâmbulo **não** constitui norma central da Constituição e **não** é de reprodução obrigatória nas Constituições estaduais. A invocação da proteção de **Deus** não tem força normativa.
+:::
+
+O caso veio do **Acre**. A Constituição daquele Estado não mencionava a proteção de Deus, e um partido alegou omissão. O STF rejeitou o pedido.
+
+Dessa decisão saem três consequências:
+
+1. O preâmbulo **não** serve de **parâmetro** para declarar lei inconstitucional.
+2. O Estado pode **deixar** de invocar Deus em sua Constituição.
+3. O preâmbulo **não** cria direitos nem deveres por si.
+
+:::pegadinha Estado laico e proteção de Deus
+A invocação a Deus **não** torna o Brasil um Estado religioso. A Constituição veda à União, aos Estados, ao DF e aos Municípios estabelecer cultos religiosos ou igrejas (art. **19, I**). O Estado é **laico**.
+:::
+
+:::exemplo O pedido apoiado só no preâmbulo
+Um advogado pede a anulação de uma lei porque ela contraria *"a sociedade fraterna"* citada no preâmbulo, sem apontar artigo algum. O pedido não se sustenta. Precisaria indicar um **artigo** violado, como o art. 3º, I, que fala em sociedade livre, justa e **solidária**.
+:::
+
+:::cp me
+Segundo o STF, o preâmbulo da Constituição de 1988
+a) é norma de observância obrigatória pelos Estados.
+b) não tem força normativa e não é de reprodução obrigatória nas Constituições estaduais.
+c) serve de parâmetro para a declaração de inconstitucionalidade.
+d) cria direitos subjetivos oponíveis ao Estado.
+e) estabelece religião oficial no Brasil.
+= B | Foi o que decidiu na ADI 2.076, em caso da Constituição do Acre. O Estado brasileiro é laico (art. 19, I).
+:::
+
+:::cp ce
+A Constituição estadual que não invoca a proteção de Deus em seu preâmbulo é inconstitucional.
+= E | Errado. O STF decidiu que a invocação não tem força normativa e não precisa ser reproduzida pelos Estados.
+:::
+
+:::cp ce
+O preâmbulo pode ser utilizado como elemento de interpretação do texto constitucional.
+= C | Certo. Ele revela valores e intenções do constituinte e orienta a leitura dos artigos, sem criar direitos por si.
+:::
+
+# O corpo permanente
+
+São **250** artigos, distribuídos em **nove** títulos:
+
+| Título | Tema | Artigos |
+|---|---|---|
+| **I** | Princípios **fundamentais** | 1º a 4º |
+| **II** | **Direitos** e garantias fundamentais | 5º a 17 |
+| **III** | Organização do **Estado** | 18 a 43 |
+| **IV** | Organização dos **Poderes** | 44 a 135 |
+| **V** | **Defesa** do Estado e das instituições democráticas | 136 a 144 |
+| **VI** | **Tributação** e orçamento | 145 a 169 |
+| **VII** | Ordem **econômica** e financeira | 170 a 192 |
+| **VIII** | Ordem **social** | 193 a 232 |
+| **IX** | Disposições constitucionais **gerais** | 233 a 250 |
+
+:::macete Onde mora a polícia militar
+Os militares dos Estados e do DF estão no art. **42**, no título da **organização do Estado**. A polícia militar como órgão de segurança está no art. **144**, no título da **defesa** do Estado e das instituições democráticas.
+:::
+
+:::pegadinha Gerais não são transitórias
+O Título **IX** traz as disposições constitucionais **gerais**, que fazem parte do corpo **permanente**. As **transitórias** estão no ADCT, que tem numeração **própria** e começa de novo no art. 1º.
+:::
+
+## Como ler um artigo
+
+- **Caput:** a cabeça, com a regra principal.
+- **Inciso:** número **romano**, que detalha o caput.
+- **Alínea:** **letra**, que detalha o inciso.
+- **Parágrafo:** símbolo §, que completa ou excepciona o caput.
+
+:::exemplo Lendo o endereço
+Art. **5º**, **XLVII**, **"a"**: artigo quinto, inciso quarenta e sete, alínea *a*. Ali está escrito que não haverá pena de morte, salvo em caso de guerra declarada.
+:::
+
+:::cp me
+As normas constitucionais sobre segurança pública, inclusive as polícias militares, estão no título que trata
+a) da defesa do Estado e das instituições democráticas.
+b) dos princípios fundamentais.
+c) da ordem social.
+d) da ordem econômica e financeira.
+e) das disposições transitórias.
+= A | O art. 144 fecha o Título V, junto com o estado de defesa, o estado de sítio e as Forças Armadas.
+:::
+
+:::cp ce
+As disposições constitucionais gerais integram o corpo permanente da Constituição.
+= C | Certo. Elas formam o Título IX, dos arts. 233 a 250. As disposições transitórias é que ficam em ato separado, o ADCT.
+:::
+
+# O ADCT
+
+O Ato das Disposições Constitucionais Transitórias tem duas funções:
+
+- **ligar** a ordem antiga à nova, sem quebra;
+- criar regras de **duração limitada**.
+
+Características que o STF e a doutrina reconhecem:
+
+| Característica | Significado |
+|---|---|
+| Norma **constitucional** | mesma hierarquia do corpo permanente |
+| **Parâmetro** de controle | lei que o contraria é inconstitucional |
+| Pode ser **emendado** | pelo processo do art. 60 |
+| Eficácia que se **esgota** | cumprida a finalidade, a norma se **exaure** |
+
+:::exemplo A regra que já cumpriu o papel
+O art. **2º** do ADCT mandou o eleitor escolher, por **plebiscito**, entre república e monarquia e entre presidencialismo e parlamentarismo. A consulta ocorreu em **1993**, e venceram a **república** e o **presidencialismo**. A norma continua no texto, com eficácia **exaurida**.
+:::
+
+:::exemplo A regra que criou um Estado
+O art. **13** do ADCT criou o Estado do **Tocantins**, por desmembramento de Goiás. Feito o Estado, a norma cumpriu o que tinha de cumprir.
+:::
+
+:::pegadinha Norma exaurida não serve de parâmetro
+Depois de **esgotada**, a norma do ADCT deixa de servir como parâmetro para novo controle de constitucionalidade. As que ainda produzem efeitos continuam servindo.
+:::
+
+:::cp ce
+O ADCT pode ser alterado por emenda à Constituição.
+= C | Certo. Ele tem natureza constitucional e segue o processo do art. 60. Várias emendas já lhe acrescentaram artigos.
+:::
+
+:::cp ce
+Lei contrária a norma vigente do ADCT não pode ser declarada inconstitucional.
+= E | Errado. As normas do ADCT que ainda produzem efeitos servem de parâmetro para o controle de constitucionalidade.
+:::
+
+# Partes que não confundem mais
+
+| Afirmação | Preâmbulo | Corpo | ADCT |
+|---|---|---|---|
+| É norma constitucional | não | **sim** | **sim** |
+| Serve de parâmetro de controle | não | **sim** | **sim**, enquanto eficaz |
+| Pode criar direitos | não | **sim** | **sim** |
+
+## O bloco de constitucionalidade
+
+Também servem de parâmetro os **tratados** de direitos humanos aprovados na forma do art. 5º, **§ 3º**, e os **princípios implícitos** do texto. O conjunto recebe o nome de **bloco de constitucionalidade**.
+
+:::exemplo Três pedidos, três respostas
+Lei que contraria a Convenção sobre os Direitos das Pessoas com Deficiência: **pode** ser declarada inconstitucional. Lei que contraria artigo vigente do ADCT: **pode**. Lei que contraria só o preâmbulo: **não pode**.
+:::
+
+# Resumo em pontos-chave
+
+- **Três partes:** preâmbulo, corpo permanente e ADCT.
+- **Preâmbulo:** valores e intenções, sem força de norma.
+- **ADI 2.076:** invocação a Deus não é obrigatória para os Estados.
+- **Corpo:** 250 artigos em nove títulos.
+- **ADCT:** norma constitucional de transição.
+- **Norma exaurida:** cumpriu sua finalidade.
+- **Bloco de constitucionalidade:** inclui tratados do art. 5º, § 3º.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Assinale a opção que indica partes da Constituição de 1988 dotadas de força normativa.
+a) Preâmbulo e corpo permanente, apenas
+b) Preâmbulo e ADCT, apenas
+c) Corpo permanente, apenas
+d) Preâmbulo, apenas
+e) Corpo permanente e ADCT
+= E | O preâmbulo não tem força normativa, segundo o STF. O ADCT é formado por normas constitucionais, ainda que transitórias.
+:::
+
+:::cp ce
+A invocação da proteção de Deus no preâmbulo faz do Brasil um Estado confessional.
+= E | Errado. O Estado brasileiro é laico. O art. 19, I, veda ao poder público estabelecer cultos religiosos ou igrejas.
+:::
+
+:::cp ce
+A norma do ADCT que previu o plebiscito sobre forma e sistema de governo tem eficácia exaurida.
+= C | Certo. A consulta foi realizada em 1993, com vitória da república e do presidencialismo. A norma já cumpriu sua finalidade.
+:::
