@@ -27,7 +27,7 @@ O gabarito comentado das questões está no fim da aula.
 - Improbidade: só **dolosa** (art. 1º, §§ 1º a 3º). Não basta voluntariedade; é preciso vontade de alcançar o resultado ilícito.
 - Três espécies: **enriquecimento ilícito** (art. 9º), **lesão ao erário** (art. 10) e **violação de princípios** (art. 11, rol **taxativo**).
 - Suspensão dos direitos políticos: até **14 anos** (art. 9º) e até **12 anos** (art. 10). No art. 11, **não há** suspensão de direitos nem perda da função.
-- Prescrição: **8 anos** do fato; intercorrente de **4 anos** entre marcos.
+- Prescrição: **8 anos** do fato. Depois de interrompida, recomeça por **8 anos**: o STF derrubou, em 1º/07/2026, a redução para 4 anos.
 - Lei nº 12.846: responsabilidade **objetiva** da pessoa jurídica; multa de **0,1% a 20%** do faturamento bruto.
 :::
 
@@ -39,7 +39,7 @@ O gabarito comentado das questões está no fim da aula.
 § 3º O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, afasta a responsabilidade por ato de improbidade administrativa.
 :::
 
-Outros pontos do art. 1º: aplicam-se ao sistema da improbidade os princípios do **direito administrativo sancionador** (§ 4º), e **não configura improbidade** a conduta baseada em **divergência interpretativa** da lei apoiada em jurisprudência, ainda que não pacificada (§ 8º).
+Outros pontos do art. 1º: aplicam-se ao sistema da improbidade os princípios do **direito administrativo sancionador** (§ 4º), e **não configura improbidade** a conduta baseada em **divergência interpretativa** da lei apoiada em jurisprudência, ainda que não pacificada (§ 8º). O STF manteve essa proteção, com ajustes, ao julgar as ADIs 7.156 e 7.236.
 
 ## Sujeitos
 
@@ -88,6 +88,8 @@ Art. 12. Independentemente do ressarcimento integral do dano patrimonial, se efe
 
 Outras regras do art. 12: as sanções podem ser aplicadas **isolada ou cumulativamente**; a multa pode ser aumentada **até o dobro** se ineficaz diante da situação econômica do réu (§ 2º); nos atos de **menor ofensa**, a sanção se limita à **multa** (§ 5º); e as sanções só podem ser **executadas após o trânsito em julgado** (§ 9º).
 
+Quanto à **perda da função**, o texto do § 1º limitava a sanção ao vínculo que o agente tinha na época do fato. O STF deu outra leitura ao dispositivo em 2026: a perda alcança, em regra, também os demais vínculos do agente com a Administração, e o juiz só pode afastar essa extensão por decisão fundamentada.
+
 :::pegadinha Ressarcimento não é sanção
 O ressarcimento do dano não está entre as "cominações" do art. 12: ele é **consequência** da lesão e é devido **independentemente** das sanções. Por isso a lei fala em "independentemente do ressarcimento integral do dano patrimonial".
 :::
@@ -95,16 +97,24 @@ O ressarcimento do dano não está entre as "cominações" do art. 12: ele é **
 # Processo, acordo e prescrição
 
 - **Legitimidade**: a lei reformada deu legitimidade exclusiva ao Ministério Público, mas o **STF** (ADIs 7.042 e 7.043) restabeleceu a legitimidade **concorrente** da **pessoa jurídica interessada**.
-- **Indisponibilidade de bens**: medida cautelar que exige demonstração de perigo de dano irreparável ou de risco ao resultado útil do processo (art. 16).
+- **Indisponibilidade de bens**: medida cautelar do art. 16. A reforma exigia a demonstração concreta do perigo de dano, mas o STF considerou inconstitucional essa exigência rígida. Bastam indícios robustos do ato, com decisão fundamentada, e a medida pode alcançar também o valor do enriquecimento ilícito.
 - **Acordo de não persecução civil (ANPC)**: o MP pode celebrá-lo desde que haja, no mínimo, **integral ressarcimento do dano** e **reversão da vantagem** indevida obtida (art. 17-B).
-- **Independência das instâncias**: a improbidade é apurada independentemente das esferas penal e administrativa, com os limites que a própria lei e a jurisprudência estabelecem.
+- **Independência das instâncias**: a improbidade é apurada independentemente das esferas penal e administrativa, com os limites que a própria lei e a jurisprudência estabelecem. O STF derrubou o § 4º do art. 21, que fazia qualquer absolvição criminal confirmada por órgão colegiado travar a ação de improbidade. A absolvição só repercute em hipóteses restritas, como a inexistência do fato ou a negativa de autoria, com trânsito em julgado.
 
-:::doc Lei nº 8.429/1992, art. 23, caput e § 5º
+:::doc Lei nº 8.429/1992, art. 23, caput e § 5º (texto da lei)
 Art. 23. A ação para a aplicação das sanções previstas nesta Lei prescreve em 8 (oito) anos, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência.
 § 5º Interrompida a prescrição, o prazo recomeça a correr do dia da interrupção, pela metade do prazo previsto no caput deste artigo.
 :::
 
-A instauração de inquérito civil ou processo administrativo **suspende** o prazo por no máximo **180 dias** (§ 1º). O ajuizamento da ação e as decisões condenatórias **interrompem** o prazo (§ 4º), que recomeça pela metade, ou seja, **4 anos**. Se esse prazo correr entre dois marcos, o juiz reconhece a **prescrição intercorrente** (§ 8º).
+A instauração de inquérito civil ou processo administrativo **suspende** o prazo por no máximo **180 dias** (§ 1º). O ajuizamento da ação e as decisões condenatórias **interrompem** o prazo (§ 4º), que então recomeça a correr. Se ele se completar entre dois marcos, o juiz reconhece a **prescrição intercorrente** (§ 8º).
+
+:::juris STF, ADIs 7.156 e 7.236 (julgamento concluído em 1º/07/2026)
+É inconstitucional a expressão "pela metade do prazo previsto no caput deste artigo", do § 5º do art. 23. Interrompida a prescrição, o prazo recomeça **por inteiro**, ou seja, por **8 anos**, e não por 4. Os marcos de interrupção do § 4º são constitucionais. O Tribunal fixou ainda o limite máximo de **20 anos**.
+:::
+
+:::pegadinha Letra da lei ou STF?
+O texto publicado da lei ainda traz a expressão "pela metade". Se o enunciado pedir a posição do STF, a resposta é 8 anos após cada interrupção. Uma questão antiga com gabarito de 4 anos está desatualizada.
+:::
 
 Lembre que a **ação de ressarcimento** por ato **doloso** de improbidade é **imprescritível** (art. 37, § 5º, da Constituição; Tema 897). O que prescreve em 8 anos é a aplicação das **sanções**.
 
@@ -167,7 +177,7 @@ e) é objetiva, e não exclui a responsabilidade individual dos dirigentes, que 
 - Particular responde se induzir ou concorrer com agente público.
 - Sanções: art. 9º (até 14 anos), art. 10 (até 12 anos), art. 11 (multa até 24 remunerações e proibição de contratar até 4 anos, sem perda da função nem suspensão de direitos políticos). Execução só após o trânsito em julgado.
 - Legitimidade: MP e pessoa jurídica interessada (STF). ANPC exige ressarcimento integral e reversão da vantagem.
-- Prescrição: 8 anos; suspensão de até 180 dias; intercorrente de 4 anos. Ressarcimento por ato doloso de improbidade é imprescritível.
+- Prescrição: 8 anos; suspensão de até 180 dias; após a interrupção, recomeça por 8 anos (STF, ADIs 7.156 e 7.236), com limite de 20 anos. Ressarcimento por ato doloso de improbidade é imprescritível.
 - Tema 1.199: dolo; revogação da culpa não alcança coisa julgada; prescrição nova irretroativa.
 - Lei nº 12.846: PJ responde objetivamente; multa de 0,1% a 20% do faturamento bruto; leniência reduz a multa em até 2/3 e não afasta a reparação.
 
@@ -220,7 +230,7 @@ b) 8 anos, contados da ocorrência do fato ou, nas infrações permanentes, da c
 c) 10 anos, contados da ciência do fato.
 d) 20 anos, contados do fato.
 e) nunca prescreve.
-= B | É o art. 23, caput. Interrompido o prazo, ele recomeça pela metade, quatro anos, e pode haver prescrição intercorrente.
+= B | É o art. 23, caput. Interrompido o prazo, ele recomeça por inteiro, porque o STF declarou inconstitucional a redução pela metade prevista no § 5º (ADIs 7.156 e 7.236).
 :::
 :::cp me
 Sobre o acordo de não persecução civil previsto na Lei de Improbidade, é correto afirmar que

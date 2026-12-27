@@ -17,7 +17,7 @@ cobre: 810-13:1-7
 ---
 # Introdução
 
-Imagine dois pedidos chegando ao mesmo tempo à Secretaria de Polícia Militar. O primeiro, de um jornalista, quer saber quantas viaturas foram compradas no ano e por quanto. O segundo, de um cidadão, quer a ficha funcional completa de um sargento, com endereço e dados de saúde. A **Lei de Acesso à Informação (LAI)** manda atender o primeiro; a proteção de **informações pessoais**, reforçada pela **LGPD**, impede atender o segundo.
+Imagine dois pedidos chegando ao mesmo tempo à PMDF. O primeiro, de um jornalista, quer saber quantas viaturas foram compradas no ano e por quanto. O segundo, de um cidadão, quer a ficha funcional completa de um sargento, com endereço e dados de saúde. A **Lei de Acesso à Informação (LAI)** manda atender o primeiro; a proteção de **informações pessoais**, reforçada pela **LGPD**, impede atender o segundo.
 
 Nesta aula você vai aprender a equilibrar **transparência** e **proteção de dados**, dois valores que a Constituição protege ao mesmo tempo (art. 5º, XXXIII e LXXIX).
 
@@ -67,7 +67,7 @@ Parágrafo único. O recurso será dirigido à autoridade hierarquicamente super
 No Executivo federal, ainda cabe recurso à **Controladoria-Geral da União** e, depois, à **Comissão Mista de Reavaliação de Informações**. Nos Estados, a regulamentação é local.
 
 :::cp me
-Um cidadão pediu à Secretaria de Polícia Militar informações sobre os contratos de manutenção de viaturas. O servidor exigiu que ele explicasse para que queria os dados. Segundo a LAI, essa exigência
+Um cidadão pediu à PMDF informações sobre os contratos de manutenção de viaturas. O servidor exigiu que ele explicasse para que queria os dados. Segundo a LAI, essa exigência
 a) só é vedada para jornalistas.
 b) depende de regulamento estadual.
 c) é válida, para evitar uso indevido.
@@ -139,7 +139,7 @@ A Lei Geral de Proteção de Dados (Lei nº 13.709/2018) disciplina o **tratamen
 | **Controlador** | quem toma as **decisões** sobre o tratamento |
 | **Operador** | quem **realiza** o tratamento em nome do controlador |
 | **Encarregado** | canal de comunicação entre controlador, titulares e a ANPD |
-| **ANPD** | Autoridade Nacional de Proteção de Dados, que fiscaliza e sanciona |
+| **ANPD** | Agência Nacional de Proteção de Dados (antes chamada Autoridade; transformada em agência pela Lei nº 15.352/2026), que fiscaliza e sanciona |
 
 ## Onde a LGPD não se aplica
 
