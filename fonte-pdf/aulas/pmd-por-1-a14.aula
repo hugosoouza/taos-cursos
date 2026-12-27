@@ -1,0 +1,312 @@
+---
+id: pmd-por-1-a14
+tema: militar
+banca: do último edital (Instituto AOCP)
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Língua Portuguesa
+materia_curta: Português
+assunto: Gramática normativa
+etapa: 14
+total: 57
+rotulo: Aula
+titulo: Sujeito: tipos, posição e armadilhas
+tempo: 55
+objetivos: Localizar o sujeito em qualquer posição ; Classificar os tipos de sujeito ; Reconhecer orações sem sujeito ; Distinguir as funções do pronome se
+cobre: 244-1:14
+---
+# Introdução
+
+"Faltavam, segundo o relatório da corregedoria, três páginas do processo." O que faltava? As três páginas. O sujeito está no fim da frase, longe do verbo, e com um trecho entre vírgulas no meio do caminho. É assim que ele aparece em prova: fora do lugar de costume.
+
+Achar o sujeito resolve muito mais do que uma questão de análise. Dele dependem a **concordância**, a **vírgula** proibida entre sujeito e verbo e a escolha entre *o* e *lhe*. Nesta aula, você aprende a localizá-lo com método e a classificar cada tipo. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Sujeito depois do verbo:** a banca quer que você o confunda com objeto.
+- **Haver x existir:** *haver* não tem sujeito; *existir* tem.
+- **Se:** com transitivo direto, há sujeito paciente. Com os demais, o sujeito é indeterminado.
+- **Oculto x indeterminado:** no oculto, o contexto diz quem é.
+:::
+
+# Como achar o sujeito
+
+Sujeito é o termo com o qual o verbo **concorda** e sobre o qual se declara algo. Siga três passos:
+
+1. localize o **verbo**;
+2. pergunte **antes dele**: *quem?* ou *o que?*;
+3. confirme pela **concordância**: mude o número do termo achado e veja se o verbo muda junto.
+
+Teste com "Bastam dois minutos". O que basta? *Dois minutos*. No singular, *Basta um minuto*. O verbo mudou, e o sujeito está confirmado.
+
+:::atencao Sujeito não é sempre quem age
+Em "O soldado levou um tiro", o sujeito é *o soldado*, que sofreu a ação. Em "A viatura foi lavada", o sujeito é *a viatura*, também paciente. Sujeito é função sintática, medida pela concordância, e não pelo papel no acontecimento.
+:::
+
+## O núcleo
+
+O núcleo é a palavra principal do sujeito, com a qual o verbo concorda. Ele **não vem com preposição**.
+
+- *O **resultado** das investigações **surpreendeu** a todos.* Núcleo: resultado.
+- *A **lista** dos aprovados **saiu**.* Núcleo: lista.
+
+O termo preposicionado que acompanha o núcleo é a armadilha favorita: *investigações* e *aprovados* estão mais perto do verbo, mas não mandam nele.
+
+:::cp me
+Em "Chegaram à delegacia, no fim da tarde, as testemunhas do acidente", o núcleo do sujeito é
+a) delegacia.
+b) tarde.
+c) fim.
+d) acidente.
+e) testemunhas.
+= E | Quem chegou? As testemunhas do acidente. O verbo no plural confirma o núcleo testemunhas.
+:::
+
+# Os tipos de sujeito determinado
+
+| Tipo | Característica | Exemplo |
+|---|---|---|
+| **Simples** | um núcleo | *Os **recrutas** correram.* |
+| **Composto** | dois ou mais núcleos | *O **cabo** e o **soldado** correram.* |
+| **Oculto** ou desinencial | não escrito, mas identificado | *Corremos cedo.* (nós) |
+
+Simples não quer dizer singular. *Os recrutas* tem um núcleo só, no plural, e continua sendo sujeito simples.
+
+O sujeito oculto pode ser recuperado pela **terminação** do verbo (*corremos*, nós) ou pelo **contexto**: "O perito chegou. **Examinou** a sala e saiu." Quem examinou? O perito, citado antes.
+
+## Sujeito em forma de oração
+
+O sujeito pode ser uma oração inteira. Troque-a por *isso*:
+
+- ***Que ele volte** é improvável.* Isso é improvável.
+- *Convém **que todos assinem**.* Isso convém.
+- ***Fumar** é proibido.* Isso é proibido.
+
+Nesse caso, o verbo principal fica na **terceira pessoa do singular**: *Falta entrevistar duas pessoas*, e não *faltam entrevistar*. O que falta? Entrevistar.
+
+## Sujeito que é pronome relativo
+
+Em "Prenderam o homem **que** fugiu", o sujeito de *fugiu* é o pronome **que**, que retoma *o homem*. A análise se faz dentro de cada oração.
+
+:::cp me
+Assinale a alternativa em que o sujeito é composto.
+a) Os três sargentos do pelotão saíram cedo.
+b) Os dois primeiros colocados tomaram posse.
+c) Comprei a chave e o cadeado.
+d) Sumiram do depósito a chave e o cadeado.
+e) Vimos o cabo e o soldado.
+= D | O que sumiu? A chave e o cadeado, dois núcleos. Nas letras A e B, há um núcleo só, ainda que no plural: sargentos e colocados. Nas letras C e E, os dois termos são objeto direto, e o sujeito é oculto.
+:::
+
+# Sujeito indeterminado
+
+A ação tem autor, mas a frase não o informa. Existem duas construções.
+
+**1. Verbo na terceira pessoa do plural, sem referência no contexto.**
+
+- *Arrombaram o cofre.*
+- *Dizem que o concurso sai este ano.*
+
+**2. Verbo na terceira pessoa do singular com *se*, quando o verbo não é transitivo direto.**
+
+- Intransitivo: *Vive-**se** bem aqui.*
+- Transitivo indireto: *Precisa-**se** de motoristas.*
+- De ligação: *Fica-**se** mais atento com a experiência.*
+
+Esse *se* é o **índice de indeterminação do sujeito**.
+
+:::pegadinha Oculto ou indeterminado
+"Os ladrões chegaram cedo. **Arrombaram** o cofre." Aqui o sujeito de *arrombaram* é **oculto**: os ladrões, da frase anterior. O mesmo verbo, sozinho, teria sujeito indeterminado. Leia o texto antes de responder.
+:::
+
+:::atencao Alguém e ninguém são sujeitos
+Em "**Alguém** arrombou o cofre", o sujeito é **simples**: o pronome *alguém*, que está escrito. A ideia é vaga, mas a função está preenchida. O mesmo vale para *ninguém* e *quem*.
+:::
+
+# O se apassivador
+
+Com verbo **transitivo direto**, o *se* forma a voz passiva sintética, e o termo que parece objeto é o **sujeito**:
+
+- *Alugam-se **quartos**.* Quartos são alugados.
+- *Investigou-se **o caso**.* O caso foi investigado.
+
+| | Se apassivador | Se índice de indeterminação |
+|---|---|---|
+| Verbo | transitivo direto (ou direto e indireto) | intransitivo, transitivo indireto, de ligação |
+| Vira *ser* + particípio? | sim | não |
+| Sujeito | expresso, paciente | indeterminado |
+| Verbo | concorda com o sujeito | sempre no singular |
+
+:::cp me
+O sujeito está corretamente indicado entre parênteses em
+a) Precisa-se de gritos de alerta. (gritos)
+b) Ouviram gritos no beco. (gritos)
+c) Ouviram-se gritos no beco. (gritos)
+d) Havia gritos no beco. (gritos)
+e) Gritou-se no beco. (beco)
+= C | Ouvir é transitivo direto, e gritos foram ouvidos. Nas letras A, B e E, o sujeito é indeterminado. Na letra D, haver é impessoal e não há sujeito.
+:::
+
+# Oração sem sujeito
+
+O verbo é **impessoal** e fica na terceira pessoa do singular.
+
+| Verbo | Sentido | Exemplo |
+|---|---|---|
+| chover, ventar, amanhecer | fenômeno natural | *Choveu forte.* |
+| **haver** | existir, ocorrer | ***Houve** muitos acidentes.* |
+| **haver, fazer** | tempo decorrido | ***Faz** dois anos; **há** dois anos* |
+| fazer, estar | clima | *Faz frio; está tarde* |
+| ser | hora, data, distância | *São duas horas; é tarde* |
+| bastar de, chegar de | cessar | *Chega de desculpas.* |
+
+O verbo *ser*, embora impessoal, concorda com o número: *São duas horas*.
+
+**A impessoalidade contagia o auxiliar:** *Deve haver muitos candidatos*, *Vai fazer três anos*. Nunca *devem haver* nem *vão fazer*.
+
+:::pegadinha Haver, existir, ocorrer e acontecer
+*Haver* não tem sujeito, e o termo que o acompanha é **objeto direto**: *Há vagas*. *Existir, ocorrer* e *acontecer* são pessoais, e o termo é **sujeito**: *Existem vagas*. Trocar um pelo outro muda a concordância e a análise: *Deve haver vagas*, mas *Devem existir vagas*.
+:::
+
+Em sentido figurado, o verbo de fenômeno natural ganha sujeito: *Choveram **críticas** ao projeto*.
+
+:::exemplo A mesma ideia, quatro análises
+- *Havia provas.* Oração sem sujeito; provas é objeto direto.
+- *Existiam provas.* Sujeito simples: provas.
+- *Encontraram provas.* Sujeito indeterminado; provas é objeto direto.
+- *Encontraram-se provas.* Sujeito simples e paciente: provas.
+:::
+
+:::cp me
+Assinale a alternativa em que há oração sem sujeito.
+a) Devem existir outras saídas no prédio.
+b) Deve haver outras saídas no prédio.
+c) Fecharam as outras saídas do prédio.
+d) Ninguém viu as outras saídas.
+e) Trata-se de outras saídas.
+= B | Haver, com sentido de existir, é impessoal e contagia o auxiliar. A letra A tem sujeito expresso, a D também (ninguém), e nas letras C e E ele é indeterminado.
+:::
+
+# Sujeito e pontuação
+
+Entre sujeito e verbo **não se usa vírgula**, por mais longo que seja o sujeito:
+
+- Errado: *Os candidatos aprovados na primeira fase do concurso, farão o teste físico.*
+- Certo: *Os candidatos aprovados na primeira fase do concurso farão o teste físico.*
+
+Uma intercalação, entre **duas** vírgulas, é permitida: *Os candidatos, segundo o edital, farão o teste físico*.
+
+# Resumo em pontos-chave
+
+- Sujeito é o termo com que o verbo concorda.
+- O núcleo não vem preposicionado.
+- Simples: um núcleo. Composto: dois ou mais.
+- Oculto: o contexto ou a terminação identifica.
+- Indeterminado: terceira do plural sem referência, ou se com verbo que não é transitivo direto.
+- Se com transitivo direto: o termo é sujeito paciente.
+- Haver (existir) e fazer (tempo): sem sujeito, sempre no singular.
+- Existir, ocorrer e acontecer têm sujeito.
+- Oração como sujeito: verbo no singular.
+- Nada de vírgula entre sujeito e verbo.
+
+# Bateria de questões
+
+:::cp me
+Em "É necessário que os moradores registrem a ocorrência", o sujeito de "É" é
+a) a oração "que os moradores registrem a ocorrência".
+b) os moradores.
+c) necessário.
+d) a ocorrência.
+e) indeterminado.
+= A | Isso é necessário. Os moradores é sujeito de registrem, na outra oração. Necessário é predicativo.
+:::
+
+:::cp me
+O sujeito da oração "Assaltaram a padaria ontem", sem contexto anterior, é
+a) oculto.
+b) indeterminado.
+c) inexistente.
+d) simples: a padaria.
+e) composto.
+= B | Verbo na terceira pessoa do plural sem referência. A padaria é objeto direto.
+:::
+
+:::cp me
+Assinale a alternativa em que o termo destacado exerce a função de sujeito.
+a) Ainda há **algumas dúvidas**.
+b) Ainda tenho **algumas dúvidas**.
+c) Ainda trato **de algumas dúvidas**.
+d) Ainda restam **algumas dúvidas**.
+e) Ainda surgiram, **com o tempo**, dúvidas.
+= D | Algumas dúvidas restam, e o verbo concorda com o termo. Na letra A e na B, é objeto direto. Na C, objeto indireto. Na E, adjunto adverbial.
+:::
+
+:::cp me
+Na frase "Choveram denúncias contra a empresa", a oração
+a) tem sujeito simples, porque o verbo está em sentido figurado.
+b) não tem sujeito, porque indica fenômeno da natureza.
+c) tem sujeito indeterminado.
+d) tem sujeito oculto.
+e) contém erro de concordância.
+= A | As denúncias choveram, isto é, vieram em grande número. O verbo concorda com o sujeito.
+:::
+
+:::cp me
+Está correta a concordância em
+a) Fazem cinco anos que ele se formou, e já houve dois concursos.
+b) Faz cinco anos que ele se formou, e já houveram dois concursos.
+c) Fazem cinco anos que ele se formou, e já houveram dois concursos.
+d) Vão fazer cinco anos que ele se formou, e já houve dois concursos.
+e) Faz cinco anos que ele se formou, e já houve dois concursos.
+= E | Fazer, de tempo, e haver, de ocorrer, são impessoais e ficam no singular, inclusive com auxiliar.
+:::
+
+:::cp me
+O pronome se é índice de indeterminação do sujeito em
+a) Cumprem-se ordens legais.
+b) Expediram-se ordens legais.
+c) Obedece-se a ordens legais.
+d) O preso feriu-se ao fugir.
+e) Os amigos se abraçaram.
+= C | Obedecer é transitivo indireto. Nas letras A e B, o se é apassivador. Na D, é reflexivo, e na E, recíproco.
+:::
+
+:::cp me
+No trecho "O delegado ouviu a vítima. Depois, determinou a perícia", o sujeito de "determinou" é
+a) indeterminado.
+b) inexistente.
+c) composto.
+d) a perícia.
+e) oculto.
+= E | O contexto informa: o delegado. A perícia é objeto direto.
+:::
+
+:::cp me
+O núcleo do sujeito em "A falta de iluminação nas ruas do bairro preocupa os moradores" é
+a) falta.
+b) iluminação.
+c) ruas.
+d) bairro.
+e) moradores.
+= A | O verbo no singular concorda com falta. Os termos com preposição são dependentes do núcleo.
+:::
+
+:::cp me
+Há erro de pontuação, por separar o sujeito do verbo, em
+a) A equipe, ao atender o chamado, voltou à base.
+b) A equipe, cansada, voltou à base.
+c) A equipe que atendeu o chamado, voltou à base.
+d) Ontem, a equipe voltou à base.
+e) A equipe voltou à base, mas saiu de novo.
+= C | Que atendeu o chamado faz parte do sujeito. Não se põe uma única vírgula entre ele e o verbo.
+:::
+
+:::cp me
+Trocando-se "existir" por "haver" em "Podem existir falhas no sistema", tem-se
+a) Podem haver falhas no sistema.
+b) Podem haverem falhas no sistema.
+c) Pode haverem falhas no sistema.
+d) Pode haver falhas no sistema.
+e) Pôde haverem falhas no sistema.
+= D | Haver é impessoal e deixa o auxiliar no singular.
+:::

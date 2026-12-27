@@ -114,7 +114,7 @@ b) 8.000 litros.
 c) 16.600 litros.
 d) 80.000 litros.
 e) 800.000 litros.
-= D | 80 m³.
+= D | O volume é 10 × 5 × 1,6 = 80 m³. Cada metro cúbico tem 1.000 litros, então são 80.000 litros.
 :::
 
 :::cp me
@@ -124,7 +124,7 @@ b) 60π cm³.
 c) 90π cm³.
 d) 180π cm³.
 e) 300π cm³.
-= C | π × 9 × 10.
+= C | O volume do cilindro é π × r² × h = π × 9 × 10 = 90π cm³. O raio entra ao quadrado, detalhe que gera a alternativa 30π.
 :::
 
 :::cp me
@@ -134,7 +134,7 @@ b) 13 cm.
 c) 15 cm.
 d) 17 cm.
 e) 19 cm.
-= B | 9 + 16 + 144 = 169.
+= B | A diagonal é a raiz da soma dos quadrados das três medidas: 9 + 16 + 144 = 169, e √169 = 13 cm.
 :::
 
 :::cp me
@@ -144,7 +144,7 @@ b) 6π m².
 c) 12π m².
 d) 16π m².
 e) 20π m².
-= C | 2 × π × 2 × 3.
+= C | A lateral aberta é um retângulo de base 2πr e altura h: 2 × π × 2 × 3 = 12π m². As bases não entram na conta.
 :::
 
 :::cp me
@@ -154,7 +154,7 @@ b) 3.
 c) 4.
 d) 6.
 e) 8.
-= E | A aresta dobra: 2³ = 8.
+= E | Aumentar 100% é dobrar. O volume depende da aresta ao cubo, então cresce 2³ = 8 vezes.
 :::
 
 :::cp me
@@ -184,5 +184,5 @@ b) 1.000 cm³.
 c) 1.500 cm³.
 d) 3.000 cm³.
 e) 30.000 cm³.
-= D | 50 × 20 × 3.
+= D | O volume do objeto é igual ao da água deslocada, um bloco de 50 × 20 × 3 = 3.000 cm³.
 :::

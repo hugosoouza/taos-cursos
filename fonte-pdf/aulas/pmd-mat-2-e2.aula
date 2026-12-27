@@ -74,7 +74,7 @@ b) 72%.
 c) 85%.
 d) 98%.
 e) 170%.
-= B | 0,9 × 0,8 = 0,72.
+= B | Eventos independentes ligados por "e" têm as probabilidades multiplicadas: 0,9 × 0,8 = 0,72, ou 72%.
 :::
 
 :::cp me
@@ -133,7 +133,7 @@ b) 35%.
 c) 37,5%.
 d) 60%.
 e) 62,5%.
-= C | 15 ÷ 40 = 0,375.
+= C | Não usam óculos 40 − 25 = 15 pessoas. A probabilidade é 15 ÷ 40 = 0,375, ou 37,5%. O valor 62,5% é a chance de sortear alguém que usa.
 :::
 
 :::cp me
@@ -143,7 +143,7 @@ b) 15/16.
 c) 1/2.
 d) 3/4.
 e) 4/16.
-= B | 1 − (1/2)⁴ = 1 − 1/16.
+= B | Calcula-se a chance de nenhuma coroa, isto é, quatro caras: (1/2)⁴ = 1/16. Pelo menos uma coroa é o complementar: 1 − 1/16 = 15/16.
 :::
 
 :::cp me
@@ -173,7 +173,7 @@ b) 1/6.
 c) 1/15.
 d) 2/15.
 e) 1/9.
-= C | 2/6 × 1/5 = 2/30 = 1/15.
+= C | Na primeira retirada, há 2 mulheres em 6 pessoas. Na segunda, resta 1 mulher em 5. Logo, 2/6 × 1/5 = 2/30 = 1/15.
 :::
 
 :::cp me
