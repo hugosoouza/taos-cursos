@@ -1,0 +1,191 @@
+---
+id: pmd-mat-1-e6
+tema: militar
+banca: do último edital (Instituto AOCP)
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Raciocínio lógico
+etapa: 6
+total: 6
+titulo: Verdades e mentiras, associação e casa dos pombos
+tempo: 50
+objetivos: Testar hipóteses em problemas de mentirosos ; Montar tabelas de associação ; Aplicar o princípio do pior caso
+cobre: 2684-1:27-32
+---
+# Introdução
+
+Estas questões não têm fórmula. Têm método: supor, conferir, descartar. Faça isso no papel, e não de cabeça. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+Procure primeiro duas falas que se contradizem. Se só há um mentiroso, ele é um dos dois, e todos os outros dizem a verdade.
+:::
+
+# Verdades e mentiras
+
+:::exemplo Um só culpado, um só mentiroso
+Quatro suspeitos falam. Só um cometeu o furto e só um mente.
+
+- Ari: "Foi Beto."
+- Beto: "Não fui eu."
+- Caio: "Não fui eu."
+- Davi: "Foi Beto."
+
+Ari e Beto se contradizem, e um dos dois mente. Se Beto fala a verdade, Ari e Davi mentem, o que dá dois mentirosos. Não pode. Então, Beto mente, e foi ele.
+:::
+
+Passos:
+
+- Encontre a contradição ou a coincidência entre falas.
+- Suponha uma hipótese e conte quantos mentem.
+- Se a conta não fechar com o enunciado, descarte.
+
+:::cp me
+Três amigos falam, e apenas um diz a verdade. Só um deles quebrou o vidro. Ana: "Fui eu." Bia: "Não fui eu." Cris: "Não foi Ana." Quem quebrou o vidro foi
+a) Ana.
+b) Bia.
+c) Cris.
+d) nenhum dos três.
+e) Ana ou Cris, sem ser possível decidir.
+= B | Se foi Bia: Ana mente, Bia mente e Cris diz a verdade. É uma só verdade. Se fosse Ana, ela e Bia diriam a verdade. Se fosse Cris, Bia e Cris diriam a verdade.
+:::
+
+# Associação lógica
+
+Monte uma tabela com pessoas nas linhas e características nas colunas. Marque S para sim e N para não. Cada S permite preencher com N o resto da linha e da coluna.
+
+:::exemplo Tabela de associação
+Lia, Rui e Eva são cabo, sargento e tenente, não nessa ordem. Lia não é tenente. Rui é sargento.
+
+| | cabo | sargento | tenente |
+|---|---|---|---|
+| Lia | S | N | N |
+| Rui | N | S | N |
+| Eva | N | N | S |
+
+Rui ocupa sargento. Lia não é tenente, então é cabo. Sobra tenente para Eva.
+:::
+
+:::cp me
+Paulo, Quirino e Raul têm um carro azul, um branco e um preto. Paulo não tem o branco. O carro de Raul não é o branco nem o azul. Então,
+a) Quirino tem o preto.
+b) Raul tem o azul.
+c) Quirino tem o branco.
+d) Paulo tem o branco.
+e) Paulo tem o preto.
+= C | Raul tem o preto. Paulo, que não tem o branco, tem o azul. Sobra o branco para Quirino.
+:::
+
+# Princípio da casa dos pombos
+
+Se há mais pombos do que casas, pelo menos uma casa tem dois pombos. Para ter certeza, imagine o pior caso: tudo dá errado até o último momento, e então mais um resolve.
+
+:::exemplo Meias na gaveta
+Uma gaveta tem 10 meias pretas e 10 brancas. Quantas é preciso retirar, sem olhar, para ter certeza de um par da mesma cor? No pior caso, sai uma preta e uma branca. A terceira repete alguma cor. Resposta: 3.
+:::
+
+## Pior caso com cor definida
+
+Com as mesmas 20 meias, quantas para ter certeza de duas pretas? No pior caso, saem primeiro as 10 brancas. Depois, mais duas: 12.
+
+:::cp me
+Em uma turma, a quantidade mínima de pessoas para garantir que ao menos duas façam aniversário no mesmo mês é
+a) 12.
+b) 13.
+c) 14.
+d) 24.
+e) 25.
+= B | Com 12, cada uma pode ser de um mês. A 13ª repete.
+:::
+
+# Resumo em pontos-chave
+
+- Contradição entre duas falas: uma é verdadeira, e a outra, falsa.
+- Teste cada hipótese e conte verdades e mentiras.
+- Associação: tabela com S e N; cada S elimina linha e coluna.
+- Casa dos pombos: pior caso mais um.
+- Para garantir k do mesmo grupo entre n grupos: n × (k − 1) + 1, se houver elementos suficientes.
+
+# Bateria de questões
+
+:::cp me
+Uma caixa tem 5 bolas vermelhas, 5 azuis e 5 verdes. Para garantir duas bolas da mesma cor, é preciso retirar no mínimo
+a) 2.
+b) 3.
+c) 4.
+d) 6.
+e) 11.
+= C | No pior caso, sai uma de cada cor. A quarta repete.
+:::
+
+:::cp me
+Na mesma caixa, com 5 bolas de cada uma das três cores, para garantir duas bolas vermelhas é preciso retirar no mínimo
+a) 4.
+b) 7.
+c) 10.
+d) 11.
+e) 12.
+= E | No pior caso, saem as 10 que não são vermelhas. Depois, mais duas.
+:::
+
+:::cp me
+Para garantir que ao menos 3 pessoas de um grupo tenham nascido no mesmo dia da semana, o grupo precisa ter no mínimo
+a) 8 pessoas.
+b) 14 pessoas.
+c) 15 pessoas.
+d) 21 pessoas.
+e) 22 pessoas.
+= C | 7 × 2 = 14 ainda permite duas em cada dia. A 15ª garante a terceira.
+:::
+
+:::cp me
+Ivo, Jô e Kátia moram no Gama, em Taguatinga e em Sobradinho, cada um em um lugar. Ivo não mora no Gama. Jô mora em Taguatinga. Então, Kátia mora
+a) em Taguatinga.
+b) em Sobradinho.
+c) no Gama ou em Sobradinho, sem definição.
+d) no Gama.
+e) no mesmo lugar que Ivo.
+= D | Taguatinga é de Jô. Ivo, que não mora no Gama, fica com Sobradinho.
+:::
+
+:::cp me
+Em uma ilha, há pessoas que só dizem a verdade e pessoas que só mentem. A frase "Eu sou mentiroso"
+a) só pode ser dita por quem diz a verdade.
+b) prova que quem fala é mentiroso.
+c) pode ser dita por ambos.
+d) só pode ser dita por mentirosos.
+e) não pode ser dita por nenhum deles.
+= E | O verdadeiro mentiria, e o mentiroso diria a verdade. Nenhum dos dois pode.
+:::
+
+:::cp me
+Dois suspeitos falam. Um: "O outro mente." Dois: "O primeiro mente." Conclui-se que
+a) exatamente um deles diz a verdade.
+b) os dois mentem.
+c) o primeiro mente com certeza.
+d) os dois dizem a verdade.
+e) o segundo mente com certeza.
+= A | As falas se opõem. Se um diz a verdade, o outro mente, mas não se sabe qual.
+:::
+
+:::cp me
+Rosa, Sílvia e Tânia são médica, juíza e professora, não nessa ordem. Rosa não é médica nem juíza. Sílvia não é médica. Então,
+a) Sílvia é professora.
+b) Sílvia é médica.
+c) Tânia é professora.
+d) Tânia é médica.
+e) Rosa é juíza.
+= D | Rosa é professora. Sílvia, que não é médica, é juíza. Tânia fica com médica.
+:::
+
+:::cp me
+Entre 40 candidatos de 6 cidades diferentes, pode-se garantir que há uma cidade com, no mínimo,
+a) 5 candidatos.
+b) 6 candidatos.
+c) 7 candidatos.
+d) 8 candidatos.
+e) 10 candidatos.
+= C | 6 × 6 = 36. Com 40, alguma cidade tem ao menos 7.
+:::

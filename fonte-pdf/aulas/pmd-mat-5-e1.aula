@@ -1,0 +1,209 @@
+---
+id: pmd-mat-5-e1
+tema: militar
+banca: do último edital (Instituto AOCP)
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 1
+total: 4
+titulo: Polígonos e triângulos
+tempo: 60
+objetivos: Calcular ângulos e diagonais de polígonos ; Aplicar o teorema de Pitágoras ; Resolver questões de semelhança e área
+cobre: 2684-5:11-17
+---
+# Introdução
+
+A Geometria plana é a base da espacial. Faça sempre um desenho e escreva nele as medidas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+Decore três trios de Pitágoras: 3, 4 e 5; 5, 12 e 13; 8, 15 e 17. Os múltiplos também valem: 6, 8 e 10; 9, 12 e 15.
+:::
+
+# Polígonos
+
+| Lados | Nome |
+|---|---|
+| 3 | triângulo |
+| 4 | quadrilátero |
+| 5 | pentágono |
+| 6 | hexágono |
+| 8 | octógono |
+| 10 | decágono |
+| 12 | dodecágono |
+
+- Soma dos ângulos internos: (n − 2) × 180°.
+- Soma dos ângulos externos: sempre 360°.
+- Número de diagonais: n × (n − 3) ÷ 2.
+- Polígono regular: lados iguais e ângulos iguais. Cada ângulo externo mede 360° ÷ n.
+
+:::exemplo Hexágono regular
+Soma interna: 4 × 180° = 720°. Cada ângulo interno: 120°. Diagonais: 6 × 3 ÷ 2 = 9.
+:::
+
+:::cp me
+A soma dos ângulos internos de um octógono é
+a) 720°.
+b) 900°.
+c) 1.080°.
+d) 1.260°.
+e) 1.440°.
+= C | (8 − 2) × 180 = 1.080.
+:::
+
+# Triângulos
+
+A soma dos ângulos internos é 180°. O ângulo externo é igual à soma dos dois internos não vizinhos.
+
+| Pelos lados | Pelos ângulos |
+|---|---|
+| Equilátero: três iguais, ângulos de 60° | Acutângulo: todos menores que 90° |
+| Isósceles: pelo menos dois iguais | Retângulo: um de 90° |
+| Escaleno: todos diferentes | Obtusângulo: um maior que 90° |
+
+Condição de existência: cada lado é menor do que a soma dos outros dois. Não existe triângulo de lados 2, 3 e 6.
+
+## Pitágoras
+
+No triângulo retângulo, a² = b² + c², sendo a a hipotenusa, o lado oposto ao ângulo reto.
+
+:::exemplo Escada
+Uma escada de 10 m apoia-se em um muro, com a base a 6 m da parede. Altura: h² = 100 − 36 = 64, então h = 8 m.
+:::
+
+:::cp me
+Uma viatura segue 9 km para o norte e depois 12 km para o leste. A distância em linha reta até o ponto de partida é
+a) 3 km.
+b) 13 km.
+c) 15 km.
+d) 18 km.
+e) 21 km.
+= C | 81 + 144 = 225, cuja raiz é 15.
+:::
+
+## Seno, cosseno e tangente
+
+| | 30° | 45° | 60° |
+|---|---|---|---|
+| Seno | 1/2 | √2/2 | √3/2 |
+| Cosseno | √3/2 | √2/2 | 1/2 |
+| Tangente | √3/3 | 1 | √3 |
+
+Seno é cateto oposto sobre hipotenusa. Cosseno é adjacente sobre hipotenusa. Tangente é oposto sobre adjacente.
+
+## Área
+
+- Geral: base × altura ÷ 2.
+- Equilátero de lado L: L² × √3 ÷ 4. Altura: L × √3 ÷ 2.
+
+## Semelhança
+
+Triângulos com ângulos iguais têm lados proporcionais.
+
+:::exemplo Sombra
+Uma pessoa de 1,80 m faz sombra de 1,20 m. No mesmo instante, um poste faz sombra de 6 m. x/1,80 = 6/1,20, então x = 9 m.
+:::
+
+:::cp me
+A área de um triângulo retângulo de catetos 10 cm e 14 cm é
+a) 24 cm².
+b) 48 cm².
+c) 70 cm².
+d) 140 cm².
+e) 196 cm².
+= C | Um cateto é a base, e o outro, a altura: 10 × 14 ÷ 2.
+:::
+
+# Resumo em pontos-chave
+
+- Soma interna: (n − 2) × 180°. Externa: 360°.
+- Diagonais: n(n − 3)/2.
+- Triângulo: 180° no total.
+- Pitágoras só vale no triângulo retângulo.
+- Área: base vezes altura sobre 2.
+- Semelhança: lados correspondentes proporcionais.
+
+# Bateria de questões
+
+:::cp me
+O número de diagonais de um decágono é
+a) 20.
+b) 35.
+c) 40.
+d) 45.
+e) 70.
+= B | 10 × 7 ÷ 2 = 35.
+:::
+
+:::cp me
+Dois ângulos de um triângulo medem 48° e 75°. O terceiro mede
+a) 47°.
+b) 57°.
+c) 60°.
+d) 67°.
+e) 123°.
+= B | 180 − 123 = 57.
+:::
+
+:::cp me
+Podem ser lados de um triângulo as medidas
+a) 2, 5 e 8.
+b) 3, 4 e 7.
+c) 4, 6 e 11.
+d) 5, 5 e 10.
+e) 7, 9 e 12.
+= E | Só em 7, 9 e 12 cada lado é menor do que a soma dos outros. Se a soma for igual, os pontos ficam alinhados.
+:::
+
+:::cp me
+Cada ângulo externo de um polígono regular mede 40°. O polígono tem
+a) 6 lados.
+b) 8 lados.
+c) 9 lados.
+d) 10 lados.
+e) 12 lados.
+= C | 360 ÷ 40 = 9.
+:::
+
+:::cp me
+A hipotenusa mede 26 cm, e um cateto, 10 cm. O outro cateto mede
+a) 16 cm.
+b) 18 cm.
+c) 20 cm.
+d) 24 cm.
+e) 28 cm.
+= D | 676 − 100 = 576, cuja raiz é 24. É o dobro do trio 5, 12 e 13.
+:::
+
+:::cp me
+Um triângulo equilátero tem perímetro de 24 cm. A sua altura é
+a) 4√3 cm.
+b) 8 cm.
+c) 4 cm.
+d) 8√3 cm.
+e) 16√3 cm.
+= A | Lado 8. Altura: 8√3 ÷ 2.
+:::
+
+:::cp me
+Um prédio projeta sombra de 15 m, no mesmo instante em que uma haste vertical de 2 m projeta sombra de 1,5 m. A altura do prédio é
+a) 11,25 m.
+b) 15,5 m.
+c) 20 m.
+d) 22,5 m.
+e) 30 m.
+= C | x/2 = 15/1,5, então x = 20.
+:::
+
+:::cp me
+Uma rampa de 12 m forma 30° com o solo. A altura alcançada é
+a) 12√3 m.
+b) 6 m.
+c) 4 m.
+d) 8 m.
+e) 6√3 m.
+= B | sen 30° = 1/2 = h/12.
+:::

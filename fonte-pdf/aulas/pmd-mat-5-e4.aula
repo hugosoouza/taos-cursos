@@ -1,0 +1,179 @@
+---
+id: pmd-mat-5-e4
+tema: militar
+banca: do último edital (Instituto AOCP)
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 4
+total: 4
+titulo: Cones, pirâmides e esfera
+tempo: 45
+objetivos: Calcular volume de sólidos com ponta ; Usar Pitágoras para achar a geratriz ; Aplicar as fórmulas da esfera
+cobre: 2684-5:7-10 ; 2684-5:24
+---
+# Introdução
+
+Cones e pirâmides ocupam um terço do cilindro ou do prisma de mesma base e mesma altura. Com essa ideia, há pouco para decorar. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+Terminou em ponta, divide por 3. A esfera é a exceção: quatro terços de π r ao cubo.
+:::
+
+# Pirâmides
+
+- Volume: área da base × altura ÷ 3.
+- Área lateral: soma das faces triangulares.
+- Área total: lateral + uma base.
+
+Apótema da pirâmide é a altura da face lateral. Em pirâmide regular, forma triângulo retângulo com a altura e com o apótema da base: ap² = h² + m².
+
+:::exemplo Pirâmide de base quadrada
+Base de 6 m de lado e altura de 4 m. Volume: 36 × 4 ÷ 3 = 48 m³. Apótema da base: 3 m. Apótema da pirâmide: √(16 + 9) = 5 m. Cada face: 6 × 5 ÷ 2 = 15. Lateral: 60 m². Total: 96 m².
+:::
+
+:::cp me
+Uma pirâmide de base quadrada de lado 9 cm tem altura de 10 cm. O volume é
+a) 90 cm³.
+b) 270 cm³.
+c) 300 cm³.
+d) 405 cm³.
+e) 810 cm³.
+= B | 81 × 10 ÷ 3.
+:::
+
+# Cones
+
+| Medida | Fórmula |
+|---|---|
+| Volume | π × r² × h ÷ 3 |
+| Geratriz | g² = h² + r² |
+| Área lateral | π × r × g |
+| Área total | π × r × (g + r) |
+
+:::exemplo Cone de sinalização
+Raio de 15 cm e altura de 36 cm. Geratriz: √(1.296 + 225) = √1.521 = 39 cm. Área lateral: π × 15 × 39 = 585π cm².
+:::
+
+:::cp me
+Um cone tem raio 6 cm e altura 8 cm. A geratriz mede
+a) 7 cm.
+b) 10 cm.
+c) 12 cm.
+d) 14 cm.
+e) 48 cm.
+= B | 36 + 64 = 100.
+:::
+
+:::cp me
+Um copo em forma de cone é usado para encher um cilindro de mesma base e mesma altura. O número de copos cheios necessários é
+a) 2.
+b) 3.
+c) 4.
+d) 6.
+e) 9.
+= B | O volume do cone é um terço do volume do cilindro.
+:::
+
+# Esfera
+
+- Volume: 4 × π × r³ ÷ 3.
+- Área da superfície: 4 × π × r².
+
+:::exemplo Esfera de raio 3
+Volume: 4 × π × 27 ÷ 3 = 36π. Área: 4 × π × 9 = 36π. Os números coincidem, mas as unidades são diferentes.
+:::
+
+# Resumo em pontos-chave
+
+- Pirâmide e cone: base vezes altura sobre 3.
+- Geratriz e apótema saem por Pitágoras.
+- Cone: lateral πrg.
+- Esfera: volume 4πr³/3, área 4πr².
+- Ao dobrar todas as medidas, a área fica 4 vezes maior, e o volume, 8.
+- Altura não é geratriz: a altura é perpendicular à base.
+
+# Bateria de questões
+
+:::cp me
+O volume de um cone de raio 3 cm e altura 7 cm é
+a) 7π cm³.
+b) 21π cm³.
+c) 42π cm³.
+d) 49π cm³.
+e) 63π cm³.
+= B | π × 9 × 7 ÷ 3.
+:::
+
+:::cp me
+A área da superfície de uma esfera de raio 5 cm é
+a) 20π cm².
+b) 25π cm².
+c) 50π cm².
+d) 100π cm².
+e) 125π cm².
+= D | 4 × π × 25.
+:::
+
+:::cp me
+O volume de uma esfera de raio 6 cm é
+a) 72π cm³.
+b) 144π cm³.
+c) 216π cm³.
+d) 288π cm³.
+e) 864π cm³.
+= D | 4 × 216 ÷ 3 = 288.
+:::
+
+:::cp me
+Um cone tem raio 5 cm e geratriz 13 cm. A altura é
+a) 8 cm.
+b) 10 cm.
+c) 12 cm.
+d) 14 cm.
+e) 18 cm.
+= C | 169 − 25 = 144.
+:::
+
+:::cp me
+A área lateral de um cone de raio 4 cm e geratriz 9 cm é
+a) 13π cm².
+b) 18π cm².
+c) 36π cm².
+d) 52π cm².
+e) 72π cm².
+= C | π × 4 × 9.
+:::
+
+:::cp me
+Uma pirâmide e um prisma têm a mesma base e a mesma altura. Se o prisma tem 450 cm³, a pirâmide tem
+a) 90 cm³.
+b) 150 cm³.
+c) 225 cm³.
+d) 300 cm³.
+e) 1.350 cm³.
+= B | Um terço de 450.
+:::
+
+:::cp me
+Dobrando-se o raio de uma esfera, o volume fica multiplicado por
+a) 2.
+b) 4.
+c) 6.
+d) 8.
+e) 16.
+= D | O raio está ao cubo: 2³.
+:::
+
+:::cp me
+Uma pirâmide regular de base quadrada tem lado da base 10 cm e apótema da pirâmide 13 cm. A altura é
+a) 5 cm.
+b) 8 cm.
+c) 10 cm.
+d) 11 cm.
+e) 12 cm.
+= E | Apótema da base: 5. Então, 169 − 25 = 144.
+:::

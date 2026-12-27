@@ -1,0 +1,189 @@
+---
+id: pmd-mat-5-e2
+tema: militar
+banca: do último edital (Instituto AOCP)
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Matemática
+materia_curta: Matemática
+assunto: Geometria
+etapa: 2
+total: 4
+titulo: Quadriláteros e circunferência
+tempo: 50
+objetivos: Calcular áreas e perímetros ; Diferenciar círculo e circunferência ; Reconhecer ângulos na circunferência
+cobre: 2684-5:18-23
+---
+# Introdução
+
+Áreas aparecem em problemas de piso, cerca, terreno e pista. O cuidado é separar perímetro, que é contorno, de área, que é superfície. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+Dobrou o lado, a área fica quatro vezes maior. Triplicou, nove vezes. O perímetro acompanha: dobra ou triplica.
+:::
+
+# Quadriláteros
+
+A soma dos ângulos internos é 360°.
+
+| Figura | Característica | Área |
+|---|---|---|
+| Quadrado | 4 lados iguais e 4 ângulos retos | L² |
+| Retângulo | 4 ângulos retos | base × altura |
+| Paralelogramo | lados opostos paralelos | base × altura |
+| Losango | 4 lados iguais | D × d ÷ 2 |
+| Trapézio | um par de lados paralelos | (B + b) × h ÷ 2 |
+
+- Diagonal do quadrado: L√2.
+- No losango, as diagonais se cruzam ao meio e formam ângulo reto.
+- Todo quadrado é retângulo e também losango. O contrário não vale.
+
+:::exemplo Trapézio
+Bases de 10 m e 6 m, altura de 4 m: (10 + 6) × 4 ÷ 2 = 32 m².
+:::
+
+:::cp me
+Um terreno retangular tem 60 m de perímetro, e o comprimento é o dobro da largura. A área é
+a) 100 m².
+b) 150 m².
+c) 200 m².
+d) 225 m².
+e) 450 m².
+= C | 2 × (2x + x) = 60, então x = 10. Área: 20 × 10.
+:::
+
+:::cp me
+Um losango tem diagonais de 16 cm e 12 cm. O lado mede
+a) 7 cm.
+b) 10 cm.
+c) 14 cm.
+d) 20 cm.
+e) 28 cm.
+= B | As metades, 8 e 6, são catetos. A hipotenusa é o lado: 10.
+:::
+
+# Circunferência e círculo
+
+Circunferência é a linha; círculo é a região de dentro. O diâmetro é o dobro do raio.
+
+| Medida | Fórmula |
+|---|---|
+| Comprimento | 2 × π × r |
+| Área do círculo | π × r² |
+| Setor de ângulo a | (a ÷ 360) × π × r² |
+| Arco de ângulo a | (a ÷ 360) × 2 × π × r |
+| Coroa circular | π × (R² − r²) |
+
+Use π = 3,14 ou 3 só quando o enunciado mandar.
+
+## Ângulos
+
+- Central: vértice no centro. Mede o mesmo que o arco.
+- Inscrito: vértice na circunferência. Mede a metade do arco.
+- Todo ângulo inscrito que enxerga o diâmetro mede 90°.
+
+:::exemplo Pista circular
+Raio de 50 m e π = 3,14. Uma volta tem 2 × 3,14 × 50 = 314 m. Para correr 3.140 m, são 10 voltas.
+:::
+
+:::cp me
+Um ângulo inscrito enxerga um arco de 110°. O ângulo mede
+a) 55°.
+b) 70°.
+c) 90°.
+d) 110°.
+e) 220°.
+= A | Inscrito é metade do arco.
+:::
+
+# Resumo em pontos-chave
+
+- Perímetro soma lados; área mede superfície.
+- Losango: D × d ÷ 2. Trapézio: soma das bases vezes altura sobre 2.
+- Diagonal do quadrado: L√2.
+- Círculo: πr². Circunferência: 2πr.
+- Setor e arco: fração do ângulo sobre 360.
+- Inscrito é metade do central.
+
+# Bateria de questões
+
+:::cp me
+Um quadrado tem área de 144 m². Para cercá-lo com 3 voltas de arame, são necessários
+a) 36 m.
+b) 48 m.
+c) 96 m.
+d) 144 m.
+e) 432 m.
+= D | Lado 12, perímetro 48. Três voltas: 144.
+:::
+
+:::cp me
+Um trapézio tem bases de 14 cm e 8 cm e altura de 5 cm. A área é
+a) 27 cm².
+b) 55 cm².
+c) 110 cm².
+d) 112 cm².
+e) 560 cm².
+= B | (14 + 8) × 5 ÷ 2.
+:::
+
+:::cp me
+Uma praça circular tem 20 m de diâmetro. Com π = 3,14, a área é
+a) 62,8 m².
+b) 125,6 m².
+c) 314 m².
+d) 628 m².
+e) 1.256 m².
+= C | Raio 10: 3,14 × 100.
+:::
+
+:::cp me
+O lado de um quadrado aumentou 10%. A área aumentou
+a) 10%.
+b) 11%.
+c) 20%.
+d) 21%.
+e) 100%.
+= D | 1,1 × 1,1 = 1,21.
+:::
+
+:::cp me
+A área de um setor de 90° em um círculo de raio 8 cm é
+a) 4π cm².
+b) 8π cm².
+c) 16π cm².
+d) 32π cm².
+e) 64π cm².
+= C | Um quarto de 64π.
+:::
+
+:::cp me
+Uma sala de 8 m por 5 m tem um tapete quadrado de 3 m de lado. A área descoberta é
+a) 9 m².
+b) 14 m².
+c) 28 m².
+d) 31 m².
+e) 37 m².
+= D | 40 − 9.
+:::
+
+:::cp me
+Uma roda de 30 cm de raio dá 500 voltas completas. Com π = 3,14, percorre
+a) 94,2 m.
+b) 471 m.
+c) 942 m.
+d) 1.413 m.
+e) 1.884 m.
+= C | 2 × 3,14 × 0,3 = 1,884 m por volta. Vezes 500.
+:::
+
+:::cp me
+A diagonal de um quadrado mede 10√2 cm. O perímetro é
+a) 100 cm.
+b) 40 cm.
+c) 20 cm.
+d) 80 cm.
+e) 40√2 cm.
+= B | L√2 = 10√2, então L = 10.
+:::

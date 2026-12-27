@@ -284,19 +284,6 @@ def atualizar_materiais_pmerj():
         out.write('window.TATICO_PDF = ' + json.dumps(lista, ensure_ascii=False, indent=1) + ';\n')
     print('materiais.js da PMERJ: %d PDFs' % sum(len(v) for v in lista.values()))
 
-# PDFs antigos da LODF (aulas 1 a 9), mantidos até as aulas novas da LODF ficarem prontas
-LODF_ANTIGOS = [
-    ('Aula 1 · Introdução: o que é a LODF, preâmbulo e emendas', 1),
-    ('Aula 2 · Autonomia do DF (art. 1º)', 2),
-    ('Aula 3 · Valores fundamentais (art. 2º)', 3),
-    ('Aula 4 · Objetivos prioritários (art. 3º)', 4),
-    ('Aula 5 · Direito de petição e representação (art. 4º)', 5),
-    ('Aula 6 · Soberania popular (art. 5º)', 6),
-    ('Aula 7 · Organização do DF: Brasília, símbolos, território (arts. 6º a 9º)', 7),
-    ('Aula 8 · Regiões Administrativas e Administrador Regional (arts. 10 e 11)', 8),
-    ('Aula 9 · Regiões Administrativas II: conselhos, criação e extinção (arts. 12 e 13)', 9),
-]
-
 def numeros(t):
     """'1-3,7' -> [1, 2, 3, 7]"""
     out = []
@@ -311,7 +298,7 @@ def atualizar_materiais_pmdf():
     import json
     pasta = os.path.join(AQUI, 'aulas')
     curso = os.path.join(RAIZ, 'qg', 'cursos', 'pmdf')
-    lista = {'15962-1': [{'n': n, 'f': 'lodf-aula-%02d.pdf' % a, 'a': [a]} for n, a in LODF_ANTIGOS]}
+    lista = {}
     ordem = lambda f: [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', f)]
     for f in sorted((x for x in os.listdir(pasta) if x.startswith('pmd-') and x.endswith('.aula')), key=ordem):
         if not os.path.exists(os.path.join(curso, f[:-5] + '.pdf')):
