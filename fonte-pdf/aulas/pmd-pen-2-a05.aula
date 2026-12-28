@@ -1,0 +1,210 @@
+---
+id: pmd-pen-2-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 05
+total: 53
+rotulo: Aula
+titulo: Teoria do crime: infração penal e conceito de crime
+tempo: 60
+objetivos: Separar crime e contravenção penal ; Conhecer as regras próprias da contravenção ; Definir crime nos sentidos formal, material e analítico ; Comparar as teorias tripartida e bipartida
+cobre: 975-2:5
+---
+# Introdução
+
+O jogo do bicho está nas ruas desde o século XIX e continua sendo tratado como infração menor. É **contravenção**. O furto de um pacote de biscoito, com pena de reclusão, é **crime**. Quem estranha a comparação está em boa companhia, mas a resposta não está no senso comum: está na **pena** que o legislador escolheu.
+
+Esta aula abre a teoria do crime pelo começo: o que é infração penal e o que significa dizer que algo é crime. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Infração penal** é o gênero. **Crime** (ou delito) e **contravenção** são as espécies.
+- **Crime**: reclusão ou detenção. **Contravenção**: prisão simples ou multa.
+- **Contravenção**: tentativa **não punível**, só no **Brasil**, ação **pública**, prisão de até **5 anos**, Justiça **Estadual**.
+- Conceito **analítico** dominante: fato **típico**, **ilícito** e **culpável** (**tripartido**).
+- **Punibilidade** **não** é elemento do crime. É **consequência**.
+:::
+
+# Crime e contravenção
+
+O Brasil adota o sistema **dicotômico**: duas espécies. "Crime" e "delito" são **sinônimos**.
+
+:::doc Lei de Introdução ao Código Penal (Decreto-Lei nº 3.914/1941), art. 1º
+Art 1º Considera-se **crime** a infração penal que a lei comina pena de **reclusão** ou de **detenção**, quer isoladamente, quer alternativa ou cumulativamente com a pena de multa; **contravenção**, a infração penal a que a lei comina, isoladamente, pena de **prisão simples** ou de **multa**, ou ambas, alternativa ou cumulativamente.
+:::
+
+:::macete Contravenção é crime anão
+Mesma família, estatura menor. A diferença entre os dois é de **grau**, por escolha do legislador. Não existe conduta que seja contravenção por natureza.
+:::
+
+| Ponto | **Crime** | **Contravenção** |
+|---|---|---|
+| Pena | reclusão ou detenção | prisão simples ou multa |
+| **Tentativa** | punível (CP, art. 14) | **não** punível (LCP, art. 4º) |
+| Praticada no **exterior** | pode ser alcançada (CP, art. 7º) | **nunca** (LCP, art. 2º) |
+| **Ação penal** | pública ou privada | **pública** (LCP, art. 17) |
+| **Limite** de cumprimento | **40** anos (CP, art. 75) | **5** anos (LCP, art. 10) |
+| **Justiça** | Estadual ou Federal | **Estadual** |
+
+:::juris Contravenção contra bem da União
+**Súmula 38 do STJ**: compete à Justiça **Estadual** Comum o processo por contravenção penal, **ainda que** praticada em detrimento de bens, serviços ou interesse da **União** ou de suas entidades. A própria Constituição exclui as contravenções da competência federal (art. 109, IV).
+:::
+
+:::exemplo Duas ocorrências na mesma praça
+**Cena 1**: um homem explora jogo de bicho numa banca. **Contravenção**. **Cena 2**: outro furta a bolsa de uma turista. **Crime**. As duas são infrações penais e exigem atuação da guarnição. A **primeira** é infração de menor potencial ofensivo e, em regra, termina em **termo circunstanciado** (Lei nº 9.099/1995, arts. 61 e 69).
+:::
+
+:::cp me
+Uma lei nova pune certa conduta com prisão simples de quinze dias a três meses, ou multa. A conduta é
+a) crime de menor potencial ofensivo.
+b) contravenção penal.
+c) crime punido com detenção.
+d) infração administrativa.
+e) ilícito civil.
+= B | Prisão simples é pena própria de contravenção (Lei de Introdução ao CP, art. 1º). O nome dado pelo artigo ou a gravidade aparente não mudam a conclusão.
+:::
+
+:::cp ce
+A tentativa de contravenção penal é punida com a pena da contravenção consumada, reduzida de um a dois terços.
+= E | Errado. O art. 4º da Lei das Contravenções Penais diz que a tentativa de contravenção não é punível.
+:::
+
+## Reincidência entre as duas
+
+| Condenação anterior definitiva | Nova infração | Reincidente? |
+|---|---|---|
+| crime | crime | **sim** (CP, art. 63) |
+| crime | contravenção | **sim** (LCP, art. 7º) |
+| contravenção, no Brasil | contravenção | **sim** (LCP, art. 7º) |
+| **contravenção** | **crime** | **não** |
+
+:::pegadinha A ordem importa
+Contravenção **antes** e crime **depois** não gera reincidência. A lei esqueceu essa combinação, e o silêncio favorece o réu.
+:::
+
+:::cp ce
+Quem foi condenado definitivamente por contravenção e depois comete crime é reincidente.
+= E | Errado. O art. 63 do CP exige condenação anterior por crime. A contravenção anterior só gera reincidência em relação a nova contravenção.
+:::
+
+# E o porte de drogas para consumo?
+
+O art. 28 da Lei de Drogas não prevê prisão nem multa inicial, e por isso não cabe na definição da Lei de Introdução. O STF já o tratou como crime de regime especial. Em 2024, no **Tema 506**, decidiu que o porte de **maconha** para consumo pessoal é ilícito **sem natureza penal**, com presunção de usuário até **40 gramas** ou **6 plantas fêmeas**. A presunção pode cair diante de indícios de tráfico.
+
+:::atencao Só maconha
+A decisão se limita à **maconha**. O porte de cocaína ou crack para consumo continua no regime do art. 28 da Lei nº 11.343/2006.
+:::
+
+# O que é crime: três respostas
+
+| Conceito | Pergunta que responde | Definição |
+|---|---|---|
+| **Formal** | o que a **lei** diz? | conduta que a lei proíbe sob ameaça de **pena** |
+| **Material** | por que é **proibido**? | conduta que **lesa** ou expõe a **perigo** bem jurídico relevante |
+| **Analítico** | de que é **feito**? | fato **típico**, **ilícito** e **culpável** |
+
+:::exemplo Três olhares sobre o furto
+**Formal**: está no art. 155, com pena. **Material**: atinge o **patrimônio**. **Analítico**: alguém subtraiu (típico), sem autorização do Direito (ilícito), podendo agir de outro modo (culpável).
+:::
+
+O conceito **analítico** é o que organiza o resto do curso. Funciona como uma escada: só se sobe para o segundo degrau depois de pisar no primeiro.
+
+| Degrau | Contém | Se faltar |
+|---|---|---|
+| **1. Fato típico** | conduta, resultado, nexo causal, tipicidade | não há crime |
+| **2. Ilicitude** | contrariedade ao Direito | não há crime |
+| **3. Culpabilidade** | imputabilidade, potencial consciência da ilicitude, exigibilidade de conduta diversa | na teoria tripartida, não há crime |
+
+:::cp me
+Dizer que crime é a conduta que lesa ou expõe a perigo bem jurídico relevante corresponde ao conceito
+a) formal.
+b) analítico tripartido.
+c) analítico bipartido.
+d) processual.
+e) material.
+= E | Ele explica a razão da proibição. O formal olha para a previsão em lei, e o analítico, para os elementos do crime.
+:::
+
+# Tripartida ou bipartida
+
+| Teoria | Crime é | Culpabilidade é |
+|---|---|---|
+| **Tripartida** (majoritária) | fato típico, ilícito e **culpável** | **elemento** do crime |
+| **Bipartida** | fato típico e ilícito | **pressuposto** da pena |
+
+:::exemplo O menor que atira
+Um adolescente de 15 anos mata alguém. Para a **bipartida**, praticou crime, e não recebe pena por falta de culpabilidade. Para a **tripartida**, falta um elemento, e não há crime. O Estatuto da Criança e do Adolescente chama o fato de **ato infracional**.
+:::
+
+:::pegadinha Punibilidade fica de fora
+Punibilidade é a possibilidade de o Estado **aplicar a pena**. Ela é **consequência** do crime. Se prescreve, o crime **existiu**, e só não será punido. A teoria que a inclui, chamada **quadripartida**, é minoritária.
+:::
+
+:::cp ce
+Pela teoria tripartida, a punibilidade é um dos três elementos do crime.
+= E | Errado. Os três elementos são fato típico, ilicitude e culpabilidade. A punibilidade é consequência do crime.
+:::
+
+# Resumo em pontos-chave
+
+- **Infração penal**: crime (reclusão ou detenção) e contravenção (prisão simples ou multa).
+- Contravenção: sem tentativa punível, só no Brasil, ação pública, até **5** anos, Justiça **Estadual** (Súmula 38 do STJ).
+- Contravenção anterior e crime posterior: **não** há reincidência.
+- Porte de **maconha** para consumo: sem natureza penal (Tema 506).
+- Conceitos: **formal** (lei), **material** (lesão), **analítico** (elementos).
+- **Tripartida**: típico, ilícito, culpável. **Bipartida**: culpabilidade é pressuposto da pena.
+- **Punibilidade**: consequência.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+No Brasil, crime e delito são espécies diferentes de infração penal.
+= E | Errado. São sinônimos. O sistema é dicotômico, e as espécies são crime e contravenção.
+:::
+
+:::cp me
+A contravenção penal praticada em prejuízo de bens de empresa pública federal será julgada
+a) pela Justiça Federal.
+b) pelo Superior Tribunal de Justiça.
+c) pela Justiça Militar da União.
+d) pela Justiça Estadual.
+e) por tribunal administrativo.
+= D | É a Súmula 38 do STJ, apoiada no art. 109, IV, da Constituição, que ressalva as contravenções.
+:::
+
+:::cp ce
+Para a teoria bipartida, a culpabilidade é pressuposto de aplicação da pena.
+= C | Certo. Nessa visão, o crime se completa com o fato típico e ilícito. A culpabilidade decide se haverá pena.
+:::
+
+:::cp me
+Prescrita a pretensão punitiva de um roubo comprovado, é correto afirmar que
+a) o fato deixou de ser típico.
+b) o fato passou a ser lícito.
+c) o crime existiu, mas o Estado perdeu o direito de punir.
+d) o agente se tornou inimputável.
+e) o roubo virou contravenção.
+= C | A prescrição extingue a punibilidade, que é consequência do crime. Os elementos do crime não são afetados.
+:::
+
+:::cp ce
+A prisão simples da contravenção penal tem duração máxima de cinco anos.
+= C | Certo. É o art. 10 da Lei das Contravenções Penais. Para os crimes, o limite é de quarenta anos (CP, art. 75).
+:::
+
+:::cp me
+Pelo conceito analítico majoritário, crime é
+a) fato típico, ilícito e culpável.
+b) fato típico e punível.
+c) fato ilícito e reprovado pela sociedade.
+d) toda conduta contrária à moral.
+e) fato típico, culpável e punível.
+= A | É a teoria tripartida. A contrariedade à moral, sem lei que a preveja, não interessa ao Direito Penal.
+:::

@@ -1,0 +1,230 @@
+---
+id: pmd-pen-2-a07
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 07
+total: 53
+rotulo: Aula
+titulo: Fato típico: conduta e resultado
+tempo: 60
+objetivos: Listar os elementos do fato típico ; Comparar as teorias da conduta ; Reconhecer as situações sem conduta ; Diferenciar resultado naturalístico e jurídico
+cobre: 975-2:7
+---
+# Introdução
+
+Um sonâmbulo levanta de madrugada, atravessa a sala e derruba a televisão do cunhado, que dormia no sofá. O cunhado quer polícia, delegacia e televisão nova. A televisão ele talvez consiga. O processo criminal, não: para o Direito Penal, naquela noite ninguém **agiu**.
+
+Tudo na teoria do crime começa pela **conduta**. Sem ela, o resto nem é examinado. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Fato típico**: conduta, resultado, nexo causal e tipicidade.
+- **Finalismo** (Welzel): conduta é ação **dirigida a um fim**. **Dolo e culpa** ficam na conduta.
+- **Causalismo**: dolo e culpa ficam na **culpabilidade**.
+- **Sem conduta**: coação **física** irresistível, **reflexo** e **inconsciência**.
+- Coação **moral** e **atos impulsivos** **não** excluem a conduta.
+- Todo crime tem resultado **jurídico**. Nem todo crime tem resultado **naturalístico**.
+:::
+
+# Os quatro elementos do fato típico
+
+| Elemento | Pergunta |
+|---|---|
+| **Conduta** | alguém **agiu** ou se omitiu, com vontade? |
+| **Resultado** | algo **mudou** no mundo? |
+| **Nexo causal** | a conduta **causou** o resultado? |
+| **Tipicidade** | o fato **se encaixa** na lei? |
+
+Os quatro aparecem juntos nos crimes **materiais** consumados, como o homicídio. Nos crimes de **mera conduta**, e na **tentativa**, bastam conduta e tipicidade, porque não há resultado naturalístico a ligar.
+
+# O que é conduta
+
+**Conduta** é o comportamento humano, **consciente** e **voluntário**, por **ação** ou **omissão**, dirigido a uma finalidade.
+
+| Parte da definição | Consequência |
+|---|---|
+| **Humano** | ataque de animal solto não é conduta; a do **dono** que o atiçou é |
+| **Voluntário** | movimento sem vontade não conta |
+| **Exteriorizado** | **pensamento** não é punido |
+| **Ação ou omissão** | deixar de fazer também é conduta |
+
+:::macete Ideia não paga pena
+Quem **planeja** mentalmente matar o chefe, e só isso, tem um problema com o chefe, e nenhum com a Justiça. A **cogitação** não é conduta punível.
+:::
+
+:::atencao Voluntário não é o mesmo que desejado
+O motorista que corre demais e atropela alguém **quis correr**, e não quis atropelar. A conduta dele é **voluntária**. Basta a vontade sobre o **comportamento**. A vontade sobre o **resultado** separa dolo de culpa.
+:::
+
+:::cp ce
+O pensamento criminoso, ainda que não exteriorizado, já constitui conduta penalmente relevante.
+= E | Errado. A conduta exige exteriorização, por ação ou omissão. A cogitação não é punida.
+:::
+
+# As teorias da conduta
+
+| Teoria | Conduta é | Dolo e culpa ficam |
+|---|---|---|
+| **Causalista** (clássica, naturalista) | movimento corporal voluntário que **causa** mudança no mundo | na **culpabilidade** |
+| **Neokantista** (neoclássica) | comportamento humano voluntário, analisado também por **valores** | na **culpabilidade** |
+| **Finalista** (Welzel) | comportamento **dirigido a um fim** | no **fato típico** |
+| **Social** | comportamento **socialmente relevante** | no fato típico, com reflexo na culpabilidade |
+
+:::macete Causal é cego, final enxerga
+A ação **causal** só olha o empurrão. A ação **final** olha para onde se queria ir. Por isso, no finalismo, a **intenção** já é examinada no **primeiro** degrau.
+:::
+
+A doutrina majoritária entende que a reforma de **1984** aproximou o Código do **finalismo**. A pista mais citada está no art. 20: o **erro sobre elemento do tipo** exclui o **dolo**. Isso só faz sentido se o dolo estiver no **tipo**.
+
+:::exemplo O casaco trocado
+Na saída da festa, Rita leva um casaco igual ao seu, achando que é o dela. Para o **finalismo**, falta **dolo**, e o fato já é **atípico**. Para o **causalismo**, o fato seria típico e ilícito, e a falta de dolo só apareceria no **terceiro** degrau. A solução final é a mesma. O caminho muda.
+:::
+
+:::cp me
+Para a teoria finalista da ação, o dolo e a culpa integram
+a) a culpabilidade, ao lado da imputabilidade.
+b) a ilicitude, como elementos subjetivos.
+c) a punibilidade.
+d) o resultado naturalístico.
+e) o fato típico, por fazerem parte da conduta.
+= E | Welzel deslocou o dolo e a culpa da culpabilidade para a conduta. A culpabilidade ficou com imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa.
+:::
+
+:::cp ce
+Na teoria causalista, o dolo e a culpa são examinados dentro do fato típico.
+= E | Errado. Para o causalismo, eles estão na culpabilidade. É o finalismo que os leva para a conduta.
+:::
+
+# Quando não há conduta
+
+| Hipótese | Exemplo |
+|---|---|
+| **Coação física** irresistível (*vis absoluta*) | alguém mais forte pressiona o dedo de outro contra o gatilho |
+| **Movimento reflexo** | o corpo reage a um choque elétrico e derruba uma pessoa |
+| **Estado de inconsciência** | sonambulismo, desmaio súbito, hipnose |
+| **Força maior** ou **caso fortuito** | a enchente arrasta uma pessoa sobre outra |
+
+:::exemplo O empurrão no metrô
+Na plataforma lotada, alguém empurra Iago, que cai sobre uma senhora e lhe quebra o braço. Iago foi **instrumento**, e não autor: sofreu coação **física**. Responde quem **empurrou**.
+:::
+
+:::pegadinha Física ou moral
+"Assine ou eu atiro no seu filho" é coação **moral**. A pessoa ainda **escolhe** assinar, embora sob pressão terrível. **Há** conduta. O que falta é a **exigibilidade** de conduta diversa (CP, art. 22), e a excluída é a **culpabilidade**.
+:::
+
+## O que parece falta de conduta, e não é
+
+| Situação | Por que há conduta |
+|---|---|
+| **Impulso** (ação em curto-circuito) | o soco dado no calor da raiva tem vontade, ainda que relâmpago |
+| **Automatismo** do hábito | trocar de marcha sem pensar ainda é comportamento controlável |
+| **Embriaguez** voluntária ou culposa | não exclui o crime (CP, art. 28, II) |
+| **Dormir** ao volante | a conduta relevante é **continuar dirigindo** com sono |
+
+:::exemplo Cochilo na BR
+Um caminhoneiro dorme ao volante e bate. No instante do cochilo, ele não agia com consciência. A imprudência veio **antes**, quando decidiu seguir viagem apesar do sono. É essa conduta, consciente, que se pune.
+:::
+
+:::cp me
+Exclui a própria conduta, e com ela o fato típico,
+a) o sonambulismo.
+b) a forte emoção.
+c) a embriaguez voluntária completa.
+d) a coação moral irresistível.
+e) a ordem de superior hierárquico.
+= A | Quem está em sonambulismo não tem consciência nem vontade. A emoção e a embriaguez voluntária não excluem o crime (CP, art. 28). A coação moral e a obediência hierárquica dizem respeito à culpabilidade.
+:::
+
+:::cp ce
+O soco desferido por impulso, no auge da raiva, não configura conduta para o Direito Penal.
+= E | Errado. O impulso ainda é movimento voluntário. O CP, art. 28, I, diz que emoção e paixão não excluem a imputabilidade. Reflexo, sem vontade alguma, é outra coisa.
+:::
+
+# Ação e omissão
+
+A conduta pode ser um **fazer** proibido ou um **não fazer** exigido.
+
+| Forma | Norma violada | Exemplo |
+|---|---|---|
+| **Ação** | **proibitiva**: "não mate" | disparar contra alguém |
+| **Omissão** | **mandamental**: "socorra" | ignorar o ferido na estrada |
+
+# Resultado
+
+| Espécie | O que é | Presente em |
+|---|---|---|
+| **Naturalístico** | mudança **perceptível** no mundo | crimes **materiais** |
+| **Jurídico** (normativo) | **lesão ou perigo** ao bem protegido | **todos** os crimes |
+
+:::exemplo Porta aberta, nada quebrado
+Um homem entra na casa da vizinha contra a vontade dela, olha em volta e sai. Nada mudou de lugar: **não** houve resultado naturalístico. Houve ofensa à **tranquilidade** do lar: resultado **jurídico**. O crime de violação de domicílio está completo.
+:::
+
+:::cp ce
+Não há crime sem resultado naturalístico.
+= E | Errado. Os crimes de mera conduta e os formais se consumam sem ele. O que todo crime tem é resultado jurídico, isto é, lesão ou perigo ao bem protegido.
+:::
+
+# Resumo em pontos-chave
+
+- **Fato típico**: conduta, resultado, nexo causal, tipicidade.
+- **Conduta**: humana, consciente, voluntária e exteriorizada. Ação ou omissão.
+- **Causalismo** e **neokantismo**: dolo e culpa na culpabilidade. **Finalismo**: na conduta.
+- Finalismo e CP: art. 20, erro de tipo exclui o dolo.
+- **Sem conduta**: coação **física**, reflexo, inconsciência, força maior.
+- **Com conduta**: impulso, automatismo, embriaguez voluntária, coação **moral**.
+- Resultado **naturalístico** só em parte dos crimes. **Jurídico**, em todos.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A coação física irresistível afasta a conduta do coagido, e responde pelo fato quem o coagiu.
+= C | Certo. O coagido atua como simples instrumento, sem vontade. A conduta é de quem o forçou.
+:::
+
+:::cp me
+Sob ameaça de ver a filha morta, um gerente abre o cofre do banco e entrega o dinheiro. Quanto ao gerente,
+a) não há conduta, por coação física.
+b) há conduta, mas se exclui a culpabilidade, por inexigibilidade de conduta diversa.
+c) há crime, com pena apenas atenuada.
+d) há legítima defesa, que exclui a ilicitude.
+e) não há resultado jurídico.
+= B | A coação é moral e irresistível (CP, art. 22). Ele escolheu abrir, embora não se pudesse exigir outra escolha. Só responde o autor da ameaça.
+:::
+
+:::cp ce
+O comportamento omissivo nunca pode constituir conduta em sentido penal.
+= E | Errado. A conduta abrange ação e omissão. O art. 135 do CP, por exemplo, pune a omissão de socorro.
+:::
+
+:::cp me
+São elementos do fato típico
+a) conduta, dolo, ilicitude e pena.
+b) imputabilidade, resultado e nexo causal.
+c) conduta, resultado, nexo causal e tipicidade.
+d) tipicidade, ilicitude e culpabilidade.
+e) conduta, consciência da ilicitude e resultado.
+= C | Tipicidade, ilicitude e culpabilidade estruturam o crime. O fato típico é só o primeiro desses elementos, com quatro partes próprias.
+:::
+
+:::cp ce
+O motorista que adormece ao volante não responde por eventual atropelamento, porque dormia no momento do fato.
+= E | Errado. A conduta imprudente foi continuar dirigindo com sono, decisão tomada quando estava acordado.
+:::
+
+:::cp me
+Tomado por convulsão repentina e imprevisível, um passageiro atinge com o braço o rosto de outro. O fato
+a) é típico, mas praticado em legítima defesa.
+b) constitui lesão corporal culposa.
+c) constitui lesão corporal dolosa.
+d) é atípico, por falta de conduta.
+e) é típico e ilícito, com pena reduzida.
+= D | O movimento não teve consciência nem vontade. Se a crise fosse previsível e ele estivesse, por exemplo, dirigindo, a análise da culpa seria outra.
+:::

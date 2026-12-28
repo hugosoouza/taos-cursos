@@ -1,0 +1,226 @@
+---
+id: pmd-pen-2-a12
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 12
+total: 53
+rotulo: Aula
+titulo: Crime qualificado pelo resultado e preterdoloso
+tempo: 60
+objetivos: Definir crime preterdoloso ; Combinar dolo e culpa nos crimes qualificados pelo resultado ; Aplicar o art. 19 do Código Penal ; Diferenciar lesão seguida de morte, homicídio doloso e culposo
+cobre: 975-2:12
+---
+# Introdução
+
+Discussão de bar, um soco, um tropeço, uma quina de mesa. Quem bateu queria encerrar a conversa, e encerrou uma vida. Não é homicídio doloso, porque não quis matar. Não é só homicídio culposo, porque o **soco** foi de propósito. O Código tem um nome para esse meio do caminho: **preterdolo**.
+
+Do latim *praeter dolum*, "além do dolo": o resultado foi **mais longe** que a intenção. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Preterdoloso**: **dolo** no começo, **culpa** no fim.
+- Exemplo clássico: **lesão corporal seguida de morte** (art. 129, § 3º).
+- **Art. 19**: pelo resultado mais grave só responde quem o causou **ao menos culposamente**.
+- Todo preterdoloso é **qualificado pelo resultado**. O contrário **não** é verdade.
+- Preterdoloso **não** admite tentativa.
+- **Latrocínio**: a morte pode ser **dolosa ou culposa**. Se dolosa, admite tentativa.
+:::
+
+# Qualificado pelo resultado
+
+São crimes em que a lei descreve um fato básico e prevê pena **maior** se dele decorre um **resultado** a mais. Há quatro combinações.
+
+| Fato básico | Resultado a mais | Exemplo |
+|---|---|---|
+| **Dolo** | **culpa** | **lesão corporal seguida de morte** (preterdolo) |
+| **Dolo** | **dolo** | roubo com morte **querida** (latrocínio) |
+| **Culpa** | **culpa** | incêndio **culposo** com morte culposa (art. 258) |
+| **Culpa** | **dolo** | ferir por descuido, numa obra, e **não socorrer** (art. 129, § 7º) |
+
+:::macete Gênero e espécie
+**Qualificado pelo resultado** é a família. **Preterdoloso** é um dos filhos: só o da linha **dolo mais culpa**.
+:::
+
+:::cp ce
+Todo crime qualificado pelo resultado é preterdoloso.
+= E | Errado. O preterdoloso é só a combinação de dolo no antecedente e culpa no consequente. Existem outras, como dolo e dolo no latrocínio com morte querida.
+:::
+
+# O preterdolo
+
+| Momento | Elemento | No exemplo do bar |
+|---|---|---|
+| **Antecedente** | **dolo** | quis bater e machucar |
+| **Consequente** | **culpa** | a morte era previsível e não foi querida |
+
+:::doc Código Penal, art. 129, § 3º
+§ 3º Se resulta **morte** e as circunstâncias evidenciam que o agente **não quis o resultado, nem assumiu o risco de produzi-lo**:[[br]]Pena - reclusão, de **quatro a doze** anos.
+:::
+
+O próprio texto afasta as duas formas de dolo quanto à morte. "Não quis" exclui o **direto**. "Nem assumiu o risco" exclui o **eventual**.
+
+## Qual crime de morte é esse
+
+| O agente | Crime | Pena |
+|---|---|---|
+| **quis** ou **aceitou** matar | **homicídio doloso** (art. 121) | 6 a 20 anos |
+| quis **ferir**, e a morte veio por **culpa** | **lesão seguida de morte** (art. 129, § 3º) | 4 a 12 anos |
+| **não quis** nem ferir, e causou a morte por descuido | **homicídio culposo** (art. 121, § 3º) | 1 a 3 anos |
+
+:::exemplo Um soco, três histórias
+1. Lutador soca a têmpora do rival caído, dizendo que vai matá-lo: **homicídio doloso**.
+2. Alguém dá um soco no rosto de outro, que cai, bate a cabeça no meio-fio e morre: **lesão seguida de morte**.
+3. Ao gesticular distraído numa escada, uma pessoa esbarra em outra, que cai e morre: **homicídio culposo**.
+:::
+
+:::pegadinha Vias de fato com morte
+Se o agente **nem queria ferir**, e deu só um empurrão sem intenção de lesionar, muitos autores enquadram a morte previsível como **homicídio culposo**. Para o art. 129, § 3º, é preciso **dolo de lesão**.
+:::
+
+:::cp me
+Com intenção de machucar, Saulo dá uma rasteira em Ciro, que cai, bate a nuca e morre. A morte era previsível, mas não foi desejada nem aceita. O crime é
+a) homicídio doloso simples.
+b) homicídio culposo.
+c) lesão corporal seguida de morte.
+d) tentativa de homicídio.
+e) lesão corporal leve em concurso com homicídio doloso.
+= C | Há dolo na lesão e culpa na morte, combinação do art. 129, § 3º, do CP. O homicídio culposo suporia ausência de dolo também quanto à lesão.
+:::
+
+# Art. 19: o limite da responsabilidade
+
+:::doc Código Penal, art. 19
+Art. 19 - Pelo resultado que **agrava especialmente a pena**, só responde o agente que o houver causado **ao menos culposamente**.
+:::
+
+O artigo proíbe a **responsabilidade objetiva**. Não basta que o resultado tenha acontecido. Se ele era **imprevisível**, o agente responde só pelo crime **básico**.
+
+:::exemplo A doença que ninguém conhecia
+Durante uma briga, Téo dá um tapa leve em Ugo, que tem um aneurisma raro, desconhecido até por ele. O aneurisma se rompe, e Ugo morre. A morte era **imprevisível**. Pelo art. 19, Téo não responde por ela: responde pela **agressão** que praticou.
+:::
+
+:::macete Ao menos culpa
+"Ao menos" significa: **culpa ou dolo**. Zero dos dois, zero responsabilidade pelo resultado agravador.
+:::
+
+O Código Penal **Militar** traz a mesma regra no art. **34**.
+
+:::cp ce
+O agente responde pelo resultado que agrava a pena ainda que ele fosse totalmente imprevisível.
+= E | Errado. O art. 19 do CP exige que o resultado tenha sido causado ao menos culposamente. Sem previsibilidade não há culpa.
+:::
+
+# Exemplos espalhados pelo Código
+
+| Crime | Resultado que agrava |
+|---|---|
+| **Abandono de incapaz** (art. 133, §§ 1º e 2º) | lesão grave ou morte |
+| **Maus-tratos** (art. 136, §§ 1º e 2º) | lesão grave ou morte |
+| **Omissão de socorro** (art. 135, parágrafo único) | lesão grave ou morte |
+| **Lesão grave** com perigo de vida (art. 129, § 1º, II) | o **perigo** não era querido |
+| **Aborto** com morte da gestante (art. 127) | lesão grave ou morte dela |
+
+:::atencao Perigo de vida só combina com culpa
+Na lesão grave por **perigo de vida**, se o agente **quis** ou **aceitou** o risco de matar, o caso já é de **tentativa de homicídio**. Por isso a figura do art. 129, § 1º, II, é sempre preterdolosa.
+:::
+
+:::cp me
+São crimes preterdolosos típicos aqueles em que
+a) o antecedente é culposo, e o resultado é doloso.
+b) os dois momentos são dolosos.
+c) os dois momentos são culposos.
+d) o antecedente é doloso, e o resultado que agrava a pena é culposo.
+e) não há dolo nem culpa em nenhum momento.
+= D | É a estrutura da lesão corporal seguida de morte. As outras combinações podem existir em crimes qualificados pelo resultado, sem serem preterdolo.
+:::
+
+# Tentativa: cabe ou não cabe
+
+No **preterdoloso**, não. O resultado mais grave **não é querido**, e não se tenta o que não se quer. Se ele não ocorre, sobra o crime antecedente.
+
+## Latrocínio, o caso especial
+
+O roubo com morte (art. 157, § 3º, II) aceita morte **dolosa** ou **culposa**. Quando a morte é **dolosa**, a **tentativa** é possível.
+
+| Subtração | Morte | Resultado |
+|---|---|---|
+| consumada | consumada | latrocínio **consumado** |
+| **tentada** | consumada | latrocínio **consumado** (Súmula **610** do STF) |
+| consumada | **tentada** | latrocínio **tentado** |
+| tentada | tentada | latrocínio **tentado** |
+
+:::macete Quem manda é a morte
+Morreu? **Consumado**, ainda que o ladrão saia de mãos vazias. Não morreu, embora ele quisesse matar? **Tentado**.
+:::
+
+:::exemplo Pena nova em 2026
+A Lei nº **15.397/2026**, em vigor desde 4 de maio de 2026, elevou o mínimo do latrocínio de **20** para **24** anos. A pena hoje é de **24 a 30** anos. Para fatos anteriores, vale a pena antiga.
+:::
+
+:::cp ce
+Há latrocínio consumado quando o agente mata a vítima, ainda que não consiga subtrair seus bens.
+= C | Certo. É a Súmula 610 do STF: o crime se consuma com o homicídio, mesmo sem a subtração.
+:::
+
+# Resumo em pontos-chave
+
+- **Preterdolo**: dolo no antecedente, culpa no consequente.
+- **Qualificado pelo resultado**: gênero, com quatro combinações.
+- **Lesão seguida de morte**: 4 a 12 anos. Exige **dolo de lesão** e **culpa** na morte.
+- **Art. 19**: resultado agravador exige **ao menos culpa**. Veda responsabilidade objetiva.
+- Preterdoloso: **sem tentativa**.
+- **Latrocínio**: morte dolosa ou culposa. **Súmula 610**. Pena de **24 a 30** anos desde 4/5/2026.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O crime preterdoloso não admite tentativa.
+= C | Certo. O resultado mais grave não é querido pelo agente. Se ele não ocorre, resta o crime doloso antecedente.
+:::
+
+:::cp me
+Um assaltante atira na vítima para matá-la e levar a moto. Ela sobrevive, e ele foge com o veículo. O crime é
+a) latrocínio consumado.
+b) roubo simples consumado.
+c) homicídio culposo.
+d) lesão corporal seguida de morte.
+e) latrocínio tentado.
+= E | A subtração se consumou, e a morte, querida, não. Quem define a consumação do latrocínio é a morte.
+:::
+
+:::cp ce
+O art. 19 do Código Penal afasta a responsabilidade objetiva nos crimes qualificados pelo resultado.
+= C | Certo. Ele exige pelo menos culpa quanto ao resultado que agrava a pena.
+:::
+
+:::cp me
+O que diferencia a lesão corporal seguida de morte do homicídio culposo é
+a) a ocorrência da morte da vítima.
+b) a presença de dolo de lesionar na conduta inicial.
+c) a previsibilidade do resultado.
+d) a primariedade do agente.
+e) o uso de arma de fogo.
+= B | Nos dois há morte culposa e previsível. Na lesão seguida de morte, o agente quis ferir. No homicídio culposo, não quis nem isso.
+:::
+
+:::cp ce
+Se o agente assumiu o risco de matar a vítima, responde por lesão corporal seguida de morte.
+= E | Errado. Assumir o risco é dolo eventual, e o crime é homicídio doloso. O art. 129, § 3º, exclui expressamente essa hipótese.
+:::
+
+:::cp me
+Ao dar um tapa em um colega, um homem provoca sua morte por rompimento de aneurisma que ninguém conhecia e que era impossível prever. Quanto à morte, ele
+a) não responde, porque não a causou nem culposamente.
+b) responde por homicídio doloso.
+c) responde por lesão corporal seguida de morte.
+d) responde por homicídio culposo.
+e) responde por latrocínio.
+= A | Faltou previsibilidade. Pelo art. 19 do CP, ele responde apenas pela agressão que quis praticar.
+:::

@@ -1,0 +1,221 @@
+---
+id: pmd-pen-2-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 03
+total: 53
+rotulo: Aula
+titulo: Classificação dos crimes: duração, conduta e número de atos
+tempo: 60
+objetivos: Diferenciar crime instantâneo, permanente e de efeitos permanentes ; Ligar a permanência ao flagrante ; Distinguir crime comissivo e omissivo ; Saber quais crimes não admitem tentativa
+cobre: 975-2:3
+---
+# Introdução
+
+A guarnição bate à porta de um cativeiro no décimo dia do sequestro. O advogado do sequestrador alega que o flagrante passou do prazo, porque o crime começou na semana anterior. Bela tentativa. O sequestro não começou e acabou: ele estava **acontecendo** quando a porta abriu.
+
+Esta aula organiza os crimes pelo **tempo** da consumação, pelo **modo** de agir e pelo **número de atos**. É a parte da classificação que mais mexe com o trabalho policial. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Instantâneo**: consuma num **momento**. **Permanente**: a consumação **se prolonga**.
+- **Permanente**: **flagrante** a qualquer hora, enquanto durar (CPP, art. 303).
+- **Instantâneo de efeitos permanentes**: só a **consequência** dura (homicídio).
+- **Omissivo próprio**: o tipo descreve o **não fazer**. **Impróprio**: responde pelo **resultado** quem tinha dever de agir.
+- **Unissubsistente**: um ato só, **sem** tentativa.
+- **Habitual**: exige **repetição**. Um ato isolado não é crime.
+:::
+
+# Quanto tempo dura a consumação
+
+| Espécie | Consumação | Exemplo |
+|---|---|---|
+| **Instantâneo** | num **momento** determinado | furto, lesão corporal |
+| **Permanente** | **prolonga-se** pela vontade do agente | sequestro, posse ilegal de arma, **ter droga em depósito** |
+| **Instantâneo de efeitos permanentes** | num momento, com **consequência** duradoura | homicídio, bigamia |
+
+:::macete Interruptor, torneira e tatuagem
+**Instantâneo** é **interruptor**: um clique e pronto. **Permanente** é **torneira aberta**: corre enquanto alguém não fecha. **De efeitos permanentes** é **tatuagem**: feita num dia, fica para sempre.
+:::
+
+A pergunta que separa os dois últimos é simples: **quem controla a duração?** No sequestro, o agente pode parar quando quiser. No homicídio, ninguém pode desfazer a morte.
+
+## O que muda na prática
+
+| Consequência do crime permanente | Base |
+|---|---|
+| **Flagrante** enquanto não cessar a permanência | CPP, art. **303** |
+| **Prescrição** só começa quando a permanência cessa | CP, art. **111, III** |
+| Aplica-se a lei nova **mais grave** que o alcança em andamento | **Súmula 711** do STF |
+
+:::exemplo Droga guardada em casa
+Um homem mantém 3 kg de cocaína no guarda-roupa há dois meses. "Ter em depósito" e "guardar" são condutas **permanentes**. Ele está em flagrante **agora**. O ingresso na casa sem mandado, porém, exige **fundadas razões**, justificadas depois, de que há crime lá dentro (STF, **Tema 280**).
+:::
+
+:::pegadinha Flagrante não é passe livre
+Crime permanente autoriza a **prisão** em flagrante. A **entrada** na casa é outra conversa: denúncia anônima sozinha, sem nenhuma verificação, não forma as fundadas razões exigidas pelos tribunais.
+:::
+
+:::cp ce
+Nas infrações permanentes, o agente está em flagrante delito enquanto não cessar a permanência.
+= C | Certo. É a letra do art. 303 do CPP. Vale para o sequestro, o cárcere privado e a guarda de drogas, entre outros.
+:::
+
+:::cp me
+Assinale a alternativa que traz crime instantâneo de efeitos permanentes.
+a) Sequestro.
+b) Cárcere privado.
+c) Guarda de droga para venda.
+d) Extorsão mediante sequestro.
+e) Homicídio.
+= E | A morte se consuma num momento, e a consequência não depende mais do agente. Nos demais, a consumação dura enquanto ele quiser.
+:::
+
+# Fazer e deixar de fazer
+
+| Espécie | Conduta | Exemplo |
+|---|---|---|
+| **Comissivo** | **ação** | furto, roubo |
+| **Omissivo próprio** (puro) | o tipo descreve uma **omissão** | **omissão de socorro** (art. 135) |
+| **Omissivo impróprio** (comissivo por omissão) | quem tinha **dever de agir** não evita o **resultado** | salva-vidas que assiste ao afogamento |
+
+No omissivo **próprio**, basta não agir. No **impróprio**, a pessoa ocupa a posição de **garantidor** (CP, art. 13, § 2º) e responde como se tivesse **causado** o resultado.
+
+| | Omissivo **próprio** | Omissivo **impróprio** |
+|---|---|---|
+| Quem pratica | **qualquer pessoa**, em regra | só o **garantidor** |
+| Resultado | não é exigido | **exigido** |
+| Tentativa | **não** admite | admite, se doloso |
+| Responde por | crime de **omissão** | crime de **resultado**, como homicídio |
+
+:::exemplo Dois que nada fizeram
+Uma criança se afoga na piscina do clube. O **salva-vidas** em serviço vê e continua no celular: responde por **homicídio**, porque tinha o dever de evitar o resultado. Um **frequentador** vê, sabe nadar, não corre risco e nada faz: responde por **omissão de socorro**, com pena aumentada pela morte.
+:::
+
+As aulas 17 e 18 voltam ao tema com calma.
+
+:::cp ce
+A omissão de socorro é crime omissivo impróprio, porque depende de resultado.
+= E | Errado. É omissivo próprio: o art. 135 do CP descreve o próprio não fazer. O impróprio envolve o garantidor e um resultado que ele devia evitar.
+:::
+
+# Um ato ou vários
+
+| Espécie | Execução | Tentativa |
+|---|---|---|
+| **Unissubsistente** | **um** só ato, que não se divide | **não** admite |
+| **Plurissubsistente** | **vários** atos | **admite** |
+
+:::exemplo A mesma ofensa por dois caminhos
+Injúria **falada**: uma palavra, e está feito. É **unissubsistente**. Injúria por **carta**: escrever, envelopar, enviar. Se a carta for interceptada antes de chegar, há **tentativa**. O mesmo crime muda de classe conforme a **forma** de execução.
+:::
+
+## Crime habitual
+
+Exige **repetição** de atos, que juntos revelam um **modo de vida**. Isolado, cada ato é indiferente para o tipo.
+
+| Crime | O que se repete |
+|---|---|
+| **Exercício ilegal da medicina** (art. 282) | atendimentos sem autorização |
+| **Curandeirismo** (art. 284) | práticas de cura |
+| **Perseguição** (art. 147-A) | atos de perseguir, "**reiteradamente**" |
+
+:::pegadinha Habitual não é continuado
+No **habitual**, a repetição **forma um único** crime. No **continuado** (art. 71), cada ato já é um **crime completo**, e a lei os trata como um só para fixar a pena.
+:::
+
+A maior parte da doutrina **não** admite tentativa em crime habitual: ou há repetição, e o crime está consumado, ou não há, e o fato é atípico.
+
+## Quem não admite tentativa
+
+:::macete CCHOUP
+**C**ulposos, **C**ontravenções (não se pune), **H**abituais, **O**missivos próprios, **U**nissubsistentes e **P**reterdolosos.
+:::
+
+:::cp me
+Não admite tentativa
+a) a omissão de socorro.
+b) o furto.
+c) o homicídio doloso.
+d) o estelionato.
+e) o roubo.
+= A | É omissivo próprio: ou a pessoa presta o socorro, e não há crime, ou deixa de prestar, e ele está consumado. Os demais são plurissubsistentes.
+:::
+
+:::cp ce
+O crime habitual e o crime continuado são sinônimos.
+= E | Errado. No habitual, os atos repetidos formam um só crime. No continuado, cada ato é crime completo, e o art. 71 do CP os unifica para a pena.
+:::
+
+# Forma livre e forma vinculada
+
+| Espécie | Meio de execução | Exemplo |
+|---|---|---|
+| **De forma livre** | **qualquer** meio | homicídio |
+| **De forma vinculada** | só os meios **descritos** na lei | **curandeirismo** (art. 284, I a III) |
+
+O **homicídio** pode ser cometido com faca, veneno ou empurrão. O **curandeirismo** só se realiza pelos modos listados nos incisos: ministrar substâncias com habitualidade, usar gestos e palavras ou fazer diagnósticos.
+
+# Resumo em pontos-chave
+
+- **Permanente**: consumação prolongada pela vontade do agente. Flagrante a todo tempo (CPP, art. 303).
+- **Instantâneo de efeitos permanentes**: só a consequência dura.
+- **Omissivo próprio**: tipo de omissão, sem resultado e sem tentativa. **Impróprio**: garantidor e resultado.
+- **Unissubsistente**: sem tentativa. **Plurissubsistente**: com.
+- **Habitual**: repetição forma o crime. **Continuado**: vários crimes tratados como um.
+- Sem tentativa: **CCHOUP**.
+- **Forma vinculada**: meios descritos na lei.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O sequestro é crime permanente, e a prescrição só começa a correr depois que cessa a privação da liberdade.
+= C | Certo. É a combinação da natureza do crime com o art. 111, III, do CP.
+:::
+
+:::cp me
+Policiais localizam um cativeiro no oitavo dia de uma extorsão mediante sequestro. A prisão em flagrante
+a) não é possível, pois já passaram vinte e quatro horas.
+b) só é possível se a família já pagou o resgate.
+c) é possível, porque o crime é permanente e ainda está em curso.
+d) depende de mandado judicial prévio.
+e) só é possível no primeiro dia do sequestro.
+= C | Enquanto a vítima estiver presa, a consumação continua (CPP, art. 303). Não existe prazo de vinte e quatro horas para o flagrante em crime permanente.
+:::
+
+:::cp ce
+Crime unissubsistente é o que exige a participação de um único agente.
+= E | Errado. O nome se refere ao número de atos, e não de pessoas. Unissubsistente realiza-se num só ato. Quanto aos agentes, o termo é unissubjetivo.
+:::
+
+:::cp me
+Uma babá, contratada para cuidar de um bebê, deixa-o sozinho na banheira para ver televisão, percebe que ele se afoga e nada faz, aceitando a morte. O crime dela é
+a) omissivo próprio.
+b) habitual.
+c) de forma vinculada.
+d) comissivo por omissão.
+e) unissubsistente.
+= D | Ela assumiu a responsabilidade de impedir o resultado e é garantidora (art. 13, § 2º, do CP). Responde pelo homicídio, e não por omissão de socorro.
+:::
+
+:::cp ce
+Uma única consulta dada por falso médico, sem qualquer repetição, basta para configurar o exercício ilegal da medicina, crime habitual.
+= E | Errado. O crime habitual exige reiteração de atos. A consulta isolada não o caracteriza, embora possa configurar outro crime, conforme o caso.
+:::
+
+:::cp me
+O curandeirismo, que só pode ser praticado pelos modos descritos na lei, é crime
+a) de forma livre.
+b) de forma vinculada.
+c) de mera suspeita.
+d) unissubjetivo próprio.
+e) de perigo concreto.
+= B | Os incisos do art. 284 do CP listam os modos de execução. No crime de forma livre, como o homicídio, qualquer meio serve.
+:::

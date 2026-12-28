@@ -1,0 +1,231 @@
+---
+id: pmd-pen-2-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 06
+total: 53
+rotulo: Aula
+titulo: Teoria do crime: sujeitos, objetos e elementos
+tempo: 60
+objetivos: Identificar sujeito ativo e sujeito passivo ; Distinguir objeto jurídico e objeto material ; Saber quando a pessoa jurídica responde ; Visualizar os elementos do crime e o que exclui cada um
+cobre: 975-2:6
+---
+# Introdução
+
+Num furto de celular, quem é a vítima? O dono, claro. A resposta de prova tem um segundo nome: o **Estado**, que também sofre o crime, porque teve a sua lei violada. Ele só não vai à delegacia registrar ocorrência.
+
+Esta aula apresenta o elenco do crime, quem age e quem sofre, separa o bem protegido da coisa atingida e monta o mapa que as próximas aulas vão percorrer. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Sujeito ativo**: quem pratica. **Pessoa jurídica**: só em crime **ambiental**, pela jurisprudência.
+- **Sujeito passivo formal**: o **Estado**, em **todo** crime. **Material**: o **titular** do bem.
+- **Objeto jurídico**: o **bem** protegido. **Objeto material**: a pessoa ou **coisa** atingida.
+- **Morto** e **animal** **não** são vítimas em sentido técnico.
+- Ninguém é autor e vítima do **mesmo** crime pela **mesma** conduta.
+- Cada elemento do crime tem a **sua** lista de excludentes.
+:::
+
+# Sujeito ativo
+
+É quem realiza a conduta ou concorre para ela: **autor**, **coautor** e **partícipe**. Em regra, é pessoa **física**, com **18 anos** ou mais.
+
+## Pessoa jurídica
+
+A Constituição prevê a responsabilidade penal da pessoa jurídica por condutas lesivas ao **meio ambiente** (art. 225, § 3º), regulada pela Lei nº **9.605/1998** (art. 3º).
+
+:::doc Lei nº 9.605/1998, art. 3º, caput
+Art. 3º As **pessoas jurídicas** serão responsabilizadas administrativa, civil e penalmente conforme o disposto nesta Lei, nos casos em que a infração seja cometida por **decisão** de seu representante legal ou contratual, ou de seu órgão colegiado, no **interesse ou benefício** da sua entidade.
+:::
+
+:::juris Empresa sozinha no processo
+O STF decidiu, no RE **548.181**, que a condenação da pessoa jurídica por crime ambiental **não depende** de se processar junto a pessoa física responsável. A antiga exigência da **dupla imputação** caiu.
+:::
+
+:::cp ce
+A pessoa jurídica só pode ser processada por crime ambiental se o seu diretor for acusado no mesmo processo.
+= E | Errado. O STF, no RE 548.181, afastou a dupla imputação obrigatória. A empresa pode responder sozinha.
+:::
+
+# Sujeito passivo
+
+| Espécie | Quem é | Aparece em |
+|---|---|---|
+| **Formal** (constante, geral) | o **Estado**, dono da norma violada | **todos** os crimes |
+| **Material** (eventual, particular) | o **titular** do bem atingido | conforme o crime |
+
+:::exemplo Uma facada, dois sujeitos passivos
+Num homicídio, o passivo **material** é a pessoa morta, e o **formal**, o Estado. No **peculato**, o Estado ocupa as **duas** posições: a lei violada e o patrimônio atingido são dele.
+:::
+
+## Quem não é vítima
+
+| Situação | Quem sofre o crime |
+|---|---|
+| **Vilipêndio a cadáver** (art. 212) | a **coletividade** e a família, e não o morto |
+| **Calúnia contra os mortos** (art. 138, § 2º) | os **parentes**, na honra deles |
+| **Maus-tratos a animais** (Lei nº 9.605/1998, art. 32) | a **coletividade** |
+
+:::pegadinha O animal é objeto, e não sujeito
+Na visão tradicional, o cão agredido é o **objeto material** do crime. O sujeito passivo é a **coletividade**, titular do meio ambiente equilibrado.
+:::
+
+## Autor e vítima ao mesmo tempo
+
+Ninguém é sujeito ativo e passivo da **mesma** conduta. A **autolesão**, por si só, não é punida. Se alguém se fere para receber **seguro**, o crime é contra a **seguradora**: fraude do art. 171, § 2º, V.
+
+:::cp ce
+Quem quebra o próprio dedo para receber indenização do seguro é sujeito passivo de lesão corporal.
+= E | Errado. A autolesão não é punida como lesão. O crime é a fraude para recebimento de seguro, e a vítima é a seguradora.
+:::
+
+:::cp me
+Num furto de bicicleta, o sujeito passivo formal e o material são, respectivamente,
+a) o dono da bicicleta e o Estado.
+b) a sociedade e a bicicleta.
+c) o ladrão e o dono da bicicleta.
+d) o Estado e a bicicleta.
+e) o Estado e o dono da bicicleta.
+= E | O formal é sempre o Estado, titular da norma. O material é o titular do bem atingido. A bicicleta é objeto material.
+:::
+
+# Objeto do crime
+
+| | **Objeto jurídico** | **Objeto material** |
+|---|---|---|
+| O que é | o **bem** ou interesse protegido | a **pessoa** ou **coisa** que recebe a conduta |
+| Existe em todo crime? | **sim** | **não** |
+| No **homicídio** | a **vida** | o **corpo** da vítima |
+| No **furto** | o **patrimônio** | a **coisa** subtraída |
+| No **ato obsceno** | o **pudor público** | **não** há |
+
+:::macete Protege x pega
+Objeto **jurídico**: o que a lei **protege**. Objeto **material**: o que o ladrão **pega**, ou onde a faca acerta.
+:::
+
+:::pegadinha Vítima e objeto material podem coincidir
+No homicídio, a mesma pessoa é **sujeito passivo** e **objeto material**. No furto, não: a vítima é o **dono**, e o objeto material, a **coisa**.
+:::
+
+:::cp me
+No crime de roubo de um relógio, o relógio é
+a) objeto material.
+b) objeto jurídico.
+c) sujeito passivo material.
+d) sujeito passivo formal.
+e) instrumento do crime.
+= A | É a coisa sobre a qual recai a subtração. O objeto jurídico é o patrimônio e, no roubo, também a liberdade e a integridade da vítima.
+:::
+
+:::cp ce
+Todo crime tem objeto jurídico, mas nem todo crime tem objeto material.
+= C | Certo. Não há crime sem bem protegido. Já o ato obsceno, por exemplo, não recai sobre pessoa ou coisa determinada.
+:::
+
+# O mapa do crime
+
+A teoria tripartida trabalha com três elementos. Cada um tem partes, e cada parte tem a sua **excludente**. Este quadro é o índice das próximas aulas.
+
+| Elemento | Partes |
+|---|---|
+| **Fato típico** | conduta, resultado, nexo causal, tipicidade |
+| **Ilicitude** | contrariedade ao Direito |
+| **Culpabilidade** | imputabilidade, potencial consciência da ilicitude, exigibilidade de conduta diversa |
+
+| Situação | O que exclui |
+|---|---|
+| **Coação física** irresistível, sonambulismo, reflexo | a **conduta**, e com ela o fato típico |
+| **Insignificância** | a **tipicidade** material |
+| **Erro de tipo** inevitável | **dolo e culpa**, e com eles o fato típico |
+| **Legítima defesa**, estado de necessidade, estrito cumprimento do dever legal, exercício regular de direito | a **ilicitude** |
+| **Doença mental** com incapacidade total, **menoridade** | a **imputabilidade** |
+| **Erro de proibição** inevitável | a potencial **consciência** da ilicitude |
+| **Coação moral** irresistível, **obediência hierárquica** | a **exigibilidade** de conduta diversa |
+
+:::macete Física no fato, moral na culpa
+Coação **física** tira o **corpo** do controle: não há **conduta**. Coação **moral** deixa o corpo e aperta a **vontade**: não há **culpabilidade**.
+:::
+
+:::exemplo Quatro policiais, quatro respostas
+1. Alguém **empurra** o policial, e a arma dispara contra um colega: não houve **conduta** dele.
+2. Ele atira em quem ia matar um refém: há fato típico **lícito**, por **legítima defesa**.
+3. Sob ameaça de morte da filha, apaga um registro: **coação moral**, sem **culpabilidade**.
+4. Atira por raiva em preso algemado: **crime**, com os três elementos.
+:::
+
+:::cp ce
+A legítima defesa exclui a culpabilidade do agente.
+= E | Errado. Ela exclui a ilicitude (CP, arts. 23, II, e 25). O fato é típico, mas permitido pelo Direito.
+:::
+
+## Por que a ordem importa
+
+O exame segue a sequência: primeiro o **fato típico**, depois a **ilicitude**, por fim a **culpabilidade**. Se o primeiro degrau falta, não se discute o segundo. Num acidente inevitável, sem dolo e sem culpa, ninguém precisa perguntar se havia legítima defesa.
+
+:::atencao O fato típico já é um indício
+Constatado o fato típico, **presume-se** que ele é ilícito, até que apareça uma causa de justificação. É a chamada função **indiciária** da tipicidade, da teoria da *ratio cognoscendi*.
+:::
+
+# Resumo em pontos-chave
+
+- **Sujeito ativo**: pessoa física e, em crime **ambiental**, também a jurídica (RE 548.181).
+- **Passivo formal**: Estado, sempre. **Passivo material**: titular do bem.
+- Morto e animal não são sujeitos passivos.
+- **Autolesão**: não punida em si. Para receber seguro: art. 171, § 2º, V.
+- **Objeto jurídico**: bem protegido. **Objeto material**: pessoa ou coisa atingida.
+- Coação **física** exclui a **conduta**. Coação **moral** irresistível exclui a **culpabilidade**.
+- Ordem: típico, ilícito, culpável.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Estado é sujeito passivo formal de todos os crimes.
+= C | Certo. Todo crime viola uma norma do Estado, que por isso é o sujeito passivo constante.
+:::
+
+:::cp me
+Na calúnia contra os mortos, o sujeito passivo é
+a) o próprio morto.
+b) a família do morto, atingida em sua honra.
+c) apenas o cemitério.
+d) a pessoa jurídica que registrou o óbito.
+e) ninguém, porque o crime não existe.
+= B | O art. 138, § 2º, do CP pune a calúnia contra os mortos. Eles não têm mais direitos a defender, e quem sofre são os parentes.
+:::
+
+:::cp ce
+Na coação moral irresistível, exclui-se a conduta, porque o agente não tem controle dos movimentos.
+= E | Errado. Essa é a coação física. Na moral, há conduta, mas não se pode exigir comportamento diverso, o que afasta a culpabilidade.
+:::
+
+:::cp me
+Um motorista agride um cão na rua. Quanto a esse crime ambiental, o cão e a coletividade são, respectivamente,
+a) sujeito passivo e objeto jurídico.
+b) objeto jurídico e sujeito ativo.
+c) sujeito ativo e sujeito passivo.
+d) objeto material e sujeito passivo.
+e) sujeito passivo formal e sujeito passivo material.
+= D | Na visão tradicional, o animal recebe a conduta, e a coletividade é titular do meio ambiente protegido.
+:::
+
+:::cp ce
+O estrito cumprimento do dever legal, no Código Penal, exclui a ilicitude.
+= C | Certo. Está no art. 23, III, ao lado do exercício regular de direito.
+:::
+
+:::cp me
+Relacione a causa ao elemento excluído e assinale a alternativa correta.
+a) Menoridade exclui a ilicitude.
+b) Estado de necessidade exclui a conduta.
+c) Insignificância exclui a tipicidade.
+d) Erro de proibição inevitável exclui o resultado.
+e) Sonambulismo exclui a ilicitude.
+= C | Falta lesão relevante ao bem, a chamada tipicidade material. A menoridade e o erro de proibição atingem a culpabilidade, o estado de necessidade, a ilicitude, e o sonambulismo, a conduta.
+:::

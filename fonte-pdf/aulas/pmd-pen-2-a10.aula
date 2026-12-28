@@ -1,0 +1,225 @@
+---
+id: pmd-pen-2-a10
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 10
+total: 53
+rotulo: Aula
+titulo: Crime culposo: elementos e modalidades
+tempo: 60
+objetivos: Listar os elementos do crime culposo ; Separar imprudência, negligência e imperícia ; Saber quais crimes admitem forma culposa ; Aplicar previsibilidade e dever de cuidado
+cobre: 975-2:10
+---
+# Introdução
+
+O motorista que manda figurinha no celular a 80 por hora não quer matar ninguém. Quer só que a figurinha chegue. O atropelamento que vem em seguida é um resultado que ele não desejou, não aceitou e que, com um mínimo de atenção, teria evitado. A isso o Direito chama **culpa**.
+
+Na linguagem comum, "culpado" é quem fez algo errado. No Penal, **culpa** é palavra técnica: descuido. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Culposo**: resultado por **imprudência**, **negligência** ou **imperícia** (CP, art. 18, II).
+- **Imprudência**: **fazer** o que não devia. **Negligência**: **não fazer** o que devia. **Imperícia**: não ter **técnica** na profissão.
+- Só há crime culposo com **previsão expressa** em lei.
+- **Previsibilidade objetiva**: a pessoa **comum** poderia prever.
+- Em regra, exige **resultado** e **não** admite tentativa.
+- **Não existe**: furto, roubo, estelionato ou **dano culposo** no Código Penal.
+:::
+
+# O que é culpa
+
+:::doc Código Penal, art. 18, II
+II - culposo, quando o agente deu causa ao resultado por **imprudência**, **negligência** ou **imperícia**.
+:::
+
+O Código Penal **Militar** é mais descritivo e serve de boa explicação:
+
+:::doc Código Penal Militar, art. 33, II
+II - culposo, quando o agente, **deixando de empregar a cautela, atenção, ou diligência** ordinária, ou especial, a que estava obrigado em face das circunstâncias, não prevê o resultado que podia prever ou, prevendo-o, supõe levianamente que não se realizaria ou que poderia evitá-lo.
+:::
+
+# Os seis elementos
+
+| Elemento | Em palavras simples |
+|---|---|
+| **Conduta voluntária** | quis o **comportamento**, e não o resultado |
+| **Violação do dever de cuidado** | fez menos do que uma pessoa **prudente** faria |
+| **Resultado involuntário** | aconteceu algo que ele **não queria** |
+| **Nexo causal** | o descuido **causou** o resultado |
+| **Previsibilidade objetiva** | uma pessoa **comum** poderia imaginar aquilo |
+| **Tipicidade** | a lei **prevê** a forma culposa daquele crime |
+
+:::macete Falta um, cai o crime
+Dirigir distraído e **não** atingir ninguém não é homicídio culposo nem tentativa dele: faltou o **resultado**. Pode ser infração de trânsito.
+:::
+
+:::exemplo Conferindo item por item
+Um pedreiro arremessa entulho do terceiro andar sem isolar a calçada e fere um pedestre. **Quis** arremessar. **Violou** o cuidado. **Feriu** sem querer. O arremesso **causou** a lesão. Era **previsível** que passasse alguém. A lei **pune** a lesão culposa (art. 129, § 6º). Crime completo.
+:::
+
+## Previsibilidade: a régua da pessoa comum
+
+A **objetiva** pergunta se uma pessoa de prudência média poderia prever. Sem ela, **não** há crime culposo. A **subjetiva**, ligada à capacidade daquele agente, é examinada, para a maioria dos autores, na **culpabilidade**.
+
+:::exemplo Queda da passarela
+Um carro respeita todas as regras quando uma pessoa se joga da passarela sobre ele. O motorista não violou cuidado algum, e o fato era **imprevisível**. **Não** há culpa. O fato é **atípico** para ele.
+:::
+
+:::cp ce
+Não há crime culposo quando o resultado era imprevisível para uma pessoa de prudência mediana.
+= C | Certo. A previsibilidade objetiva é elemento do tipo culposo. Sem ela, o resultado se deve ao acaso.
+:::
+
+:::cp me
+Não é elemento do crime culposo
+a) a conduta voluntária.
+b) a vontade de produzir o resultado.
+c) a violação do dever objetivo de cuidado.
+d) a previsibilidade objetiva.
+e) o nexo causal.
+= B | Querer o resultado é dolo. No crime culposo, a vontade alcança apenas a conduta, e o resultado é involuntário.
+:::
+
+# As três modalidades
+
+| Modalidade | Ideia | Exemplo |
+|---|---|---|
+| **Imprudência** | **ação** perigosa, ousadia | ultrapassar em curva |
+| **Negligência** | **omissão** de cautela, desleixo | não revisar o freio |
+| **Imperícia** | falta de **aptidão técnica** em arte, ofício ou profissão | cirurgião que não domina a técnica que executa |
+
+:::macete Um faz, outro esquece, o terceiro não sabe
+**Imprudente** **faz demais**. **Negligente** **deixa** de fazer. **Imperito** **não sabe** fazer o que a profissão exige.
+:::
+
+:::exemplo Três erros com a mesma arma
+1. Girar a pistola no dedo diante dos colegas, e ela dispara: **imprudência**.
+2. Deixá-la municiada sobre a mesa, e outro a derruba: **negligência**.
+3. Armeiro habilitado que monta mal o mecanismo por não dominar a técnica: **imperícia**.
+:::
+
+:::pegadinha Imperícia não é qualquer erro de profissional
+O médico que **opera bêbado** sabe operar. Foi **imprudente**. O que **esquece** a gaze dentro do paciente foi **negligente**. **Imperícia** é faltar o **conhecimento técnico**. A condição de profissional, sozinha, não define a modalidade.
+:::
+
+:::atencao Leigo que faz trabalho de técnico
+Quem não é eletricista e resolve refazer a fiação do prédio não age com imperícia, para boa parte da doutrina, e sim com **imprudência**. Imperícia pressupõe estar **no exercício** da arte ou profissão.
+:::
+
+:::cp me
+Um policial habilitado deixa a arma carregada no banco do carro aberto, e uma criança a dispara, ferindo-se. A modalidade de culpa é
+a) imperícia.
+b) imprudência com dolo eventual.
+c) negligência.
+d) culpa imprópria.
+e) caso fortuito.
+= C | Ele deixou de tomar a cautela de guardar a arma. Pode haver também o crime de omissão de cautela, do art. 13 do Estatuto do Desarmamento.
+:::
+
+:::cp ce
+O médico que realiza cirurgia sob efeito de álcool e causa lesão ao paciente age necessariamente com imperícia.
+= E | Errado. Ele tem a técnica e assumiu conduta arriscada: é imprudência. A imperícia supõe falta de aptidão técnica.
+:::
+
+# Só com previsão expressa
+
+| Admitem forma culposa | **Não** admitem no Código Penal |
+|---|---|
+| **homicídio** (art. 121, § 3º) | **furto** e **roubo** |
+| **lesão corporal** (art. 129, § 6º) | **dano** (art. 163) |
+| **receptação** (art. 180, § 3º) | **estelionato** |
+| **incêndio** (art. 250, § 2º) | **aborto** |
+| **peculato** (art. 312, § 2º) | **corrupção** e **prevaricação** |
+| facilitação de **fuga de preso** (art. 351, § 4º) | **sequestro** |
+
+:::pegadinha Aborto culposo
+Quem, por descuido, provoca acidente e faz a gestante abortar **não** responde por aborto, que não tem forma culposa. Pode responder pela **lesão corporal culposa** contra a gestante.
+:::
+
+:::exemplo Preso que escapa por descuido
+O agente responsável pela custódia deixa a cela mal trancada, e o preso foge. O art. 351, § 4º, pune a **culpa** do **funcionário** incumbido da guarda. Um visitante descuidado, sem esse dever, não responde pela forma culposa.
+:::
+
+Fora do Código, existem outros: homicídio e lesão culposos **ao volante** (CTB, arts. 302 e 303) e vários crimes **ambientais**.
+
+## Quase sempre com resultado
+
+A regra é que o crime culposo seja **material**. Há exceções na lei especial, como **prescrever** drogas culposamente (Lei nº 11.343/2006, art. 38) e a **omissão de cautela** com arma de fogo (Lei nº 10.826/2003, art. 13), que a doutrina trata como culposa.
+
+:::cp ce
+O dano causado por descuido a coisa alheia não configura o crime de dano do Código Penal.
+= C | Certo. O art. 163 não prevê forma culposa. Resta a obrigação de indenizar, no cível.
+:::
+
+# Por que não cabe tentativa
+
+Tentar é **querer** e não conseguir. Quem age com culpa **não quer** o resultado. Falta o que tentar. A única exceção apontada pela doutrina é a **culpa imprópria**, vista na próxima aula.
+
+:::cp ce
+Motorista que dirige de forma imprudente e por sorte não atinge ninguém responde por tentativa de homicídio culposo.
+= E | Errado. O crime culposo não admite tentativa, porque o agente não quer o resultado. Pode haver infração ou crime de trânsito autônomo, conforme o caso.
+:::
+
+# Resumo em pontos-chave
+
+- Elementos: conduta voluntária, violação do cuidado, resultado involuntário, nexo, previsibilidade objetiva, tipicidade.
+- **Imprudência**: ação. **Negligência**: omissão. **Imperícia**: falta de técnica profissional.
+- **Excepcionalidade**: só com previsão expressa (art. 18, parágrafo único).
+- Têm forma culposa: homicídio, lesão, receptação, incêndio, peculato, fuga de preso.
+- Não têm: furto, roubo, dano, estelionato, aborto.
+- Resultado **imprevisível**: sem culpa.
+- **Sem tentativa**, salvo culpa imprópria.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Imprudência é a culpa de quem age de forma arriscada, sem o cuidado exigido.
+= C | Certo. É a modalidade ativa. A negligência se revela na omissão da cautela.
+:::
+
+:::cp me
+Assinale a alternativa que traz crime do Código Penal com forma culposa prevista em lei.
+a) Peculato.
+b) Furto.
+c) Estelionato.
+d) Dano.
+e) Aborto.
+= A | O art. 312, § 2º, pune o funcionário que concorre culposamente para o crime de outrem. Os demais só existem na forma dolosa.
+:::
+
+:::cp ce
+No crime culposo, a conduta do agente é involuntária.
+= E | Errado. Involuntário é o resultado. A conduta, como dirigir depressa, é voluntária.
+:::
+
+:::cp me
+Durante instrução de tiro, um instrutor dispensa os óculos de proteção exigidos pela norma, e um aluno se fere no olho por estilhaço. A culpa do instrutor é, em primeiro lugar,
+a) imperícia, por ele ser profissional.
+b) dolo direto de segundo grau.
+c) culpa imprópria.
+d) negligência, por omitir a cautela devida.
+e) inexistente, porque o disparo foi do aluno.
+= D | Deixar de exigir o equipamento é omitir cuidado. A profissão, por si, não transforma o descuido em imperícia.
+:::
+
+:::cp ce
+A facilitação culposa da fuga de preso só pode ser praticada pelo funcionário incumbido de sua custódia ou guarda.
+= C | Certo. É o que diz o art. 351, § 4º, do CP. A forma dolosa, do caput, pode ser praticada por qualquer pessoa.
+:::
+
+:::cp me
+Um condutor respeita a velocidade e a sinalização, e uma pessoa se lança repentinamente sob o veículo, morrendo. O fato, para o condutor,
+a) é homicídio culposo por negligência.
+b) é homicídio culposo por imperícia.
+c) é homicídio com dolo eventual.
+d) é omissão de socorro, ainda que ele tenha socorrido.
+e) é atípico, por falta de violação do dever de cuidado e de previsibilidade.
+= E | Sem descuido e sem possibilidade de prever, não há culpa. Punir assim mesmo seria responsabilidade objetiva.
+:::
