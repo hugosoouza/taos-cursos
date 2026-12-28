@@ -1,0 +1,254 @@
+---
+id: pmd-const-8-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Executivo
+etapa: 01
+total: 04
+rotulo: Aula
+titulo: Introdução: eleição, posse e substituição do Presidente
+tempo: 60
+objetivos: Reconhecer as funções do Poder Executivo ; Aplicar as regras de eleição e posse ; Seguir a linha de substituição ; Distinguir vaga na primeira e na segunda metade do mandato
+cobre: 20838-8:1
+---
+# Introdução
+
+O Presidente tem avião, palácio e faixa, mas a Constituição lhe dá também uma lista de regras bem pouco glamourosas: quantos votos precisa, em que dia assume e quem senta na cadeira se ela ficar **vazia**.
+
+São os arts. **76 a 83**. Boa parte vale, com adaptações, para o **Governador do DF**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Eleição por **maioria absoluta**, sem contar **brancos e nulos**.
+- Posse do Presidente em **5 de janeiro**.
+- Linha de substituição: **Vice**, **Câmara**, **Senado** e **STF**.
+- Vaga dupla: **90 dias** (voto do povo) ou **30 dias** (Congresso, nos **dois últimos** anos).
+- Viagem por mais de **15 dias** precisa de **licença** do Congresso.
+:::
+
+# O que o Executivo faz
+
+:::doc Constituição, art. 76
+O Poder Executivo é exercido pelo **Presidente da República**, auxiliado pelos **Ministros de Estado**.
+:::
+
+| Função | Exemplo |
+|---|---|
+| **Típica: administrar** | executar políticas públicas, prestar serviços, manter a polícia |
+| **Atípica: legislar** | editar **medida provisória** e **lei delegada** |
+| **Atípica: julgar**, em sentido amplo | decidir **processo administrativo** disciplinar |
+
+No **presidencialismo**, uma só pessoa ocupa **dois** papéis:
+
+| Papel | O que faz | Exemplo |
+|---|---|---|
+| **Chefe de Estado** | **representa** o Brasil | celebrar **tratado**, declarar **guerra** |
+| **Chefe de Governo** | **conduz** a política interna e a administração | nomear **Ministro**, enviar o orçamento |
+
+:::macete Estado olha para fora, Governo olha para dentro
+Assunto com **outro país** ou que representa a nação: **chefe de Estado**. Assunto da **administração** e da política do dia a dia: **chefe de Governo**.
+:::
+
+:::pegadinha O Executivo é de uma pessoa só
+O Poder Executivo federal é **unipessoal**: quem o exerce é o **Presidente**. Os Ministros **auxiliam**, e não dividem com ele a chefia do Poder.
+:::
+
+:::cp ce
+No presidencialismo brasileiro, as chefias de Estado e de Governo são exercidas pela mesma autoridade.
+= C | Certo. O Presidente da República reúne as duas funções. No parlamentarismo, elas costumam caber a pessoas diferentes.
+:::
+
+# Quem pode ser e como se elege
+
+| Requisito | Base |
+|---|---|
+| Brasileiro **nato** | art. 12, § 3º |
+| **35** anos | art. 14, § 3º, VI, a |
+| **Filiação** partidária, direitos políticos, alistamento e domicílio eleitoral | art. 14, § 3º |
+| No máximo **uma** reeleição para o período seguinte | art. 14, § 5º |
+
+:::doc Constituição, art. 77, §§ 2º e 3º
+§ 2º Será considerado eleito Presidente o candidato que, registrado por partido político, obtiver a **maioria absoluta** de votos, **não computados os em branco e os nulos**. § 3º Se nenhum candidato alcançar maioria absoluta na primeira votação, far-se-á **nova eleição** [...], concorrendo os **dois candidatos mais votados** e considerando-se eleito aquele que obtiver a **maioria dos votos válidos**.
+:::
+
+| Turno | Data |
+|---|---|
+| **1º** | **primeiro** domingo de outubro |
+| **2º**, se houver | **último** domingo de outubro |
+
+- O voto no Presidente vale também para o **Vice** registrado com ele (§ 1º).
+- **Morte, desistência** ou impedimento legal de candidato **antes do segundo turno:** chama-se, entre os que sobraram, o de **maior votação** (§ 4º).
+- **Empate** no segundo lugar: vai o **mais idoso** (§ 5º).
+
+:::exemplo Conta de votos válidos
+Compareceram **100** eleitores. Houve **8** votos em branco e **12** nulos. Os **válidos** são **80**. A maioria absoluta é **mais de 40**. Com **41** votos, a candidata Dora está eleita no **primeiro** turno.
+:::
+
+
+:::pegadinha Voto nulo não anula eleição
+Votos em **branco** e **nulos** dados pelo eleitor ficam **fora** da conta. Por mais numerosos que sejam, eles **não** cancelam a eleição nem ajudam o líder.
+:::
+
+:::cp me
+Será considerado eleito Presidente da República, em primeiro turno, o candidato que obtiver
+a) a maioria absoluta dos votos, não computados os em branco e os nulos.
+b) a maioria absoluta dos votos, computados os em branco.
+c) a maioria simples dos votos de todos os eleitores inscritos.
+d) dois terços dos votos válidos.
+e) o maior número de votos, qualquer que seja o percentual.
+= A | É o art. 77, § 2º. Se ninguém atingir esse número, os dois mais votados disputam o segundo turno.
+:::
+
+:::cp ce
+Se um dos dois candidatos desistir antes do segundo turno, o outro é declarado eleito.
+= E | Errado. O art. 77, § 4º, manda convocar, entre os remanescentes, o de maior votação. O segundo turno continua a existir.
+:::
+
+# Posse e mandato
+
+:::doc Constituição, art. 82
+O mandato do Presidente da República é de **4 (quatro) anos** e terá início em **5 de janeiro** do ano seguinte ao de sua eleição.
+:::
+
+| Item | Regra |
+|---|---|
+| **Onde** | sessão do **Congresso Nacional** (art. 78) |
+| **O quê** | compromisso de manter, defender e cumprir a Constituição |
+| **Se não assumir** | passados **10 dias** da data, o cargo é declarado **vago**, salvo **força maior** |
+
+:::atencao Primeiro de janeiro é passado
+Até 2022, a posse era em **1º de janeiro**. A **Emenda Constitucional nº 111/2021** levou a data para **5 de janeiro**, no caso do Presidente, e **6 de janeiro**, no dos Governadores, para quem foi eleito a partir de **2026**.
+:::
+
+:::exemplo O eleito que não apareceu
+A posse é em **5 de janeiro**. O Presidente eleito passa por cirurgia de emergência e assume no dia **20**. Havia **força maior**: o cargo **não** ficou vago. Se tivesse faltado porque estava viajando a passeio, o cargo seria declarado **vago** depois de dez dias.
+:::
+
+:::cp ce
+O mandato do Presidente da República tem início em 1º de janeiro do ano seguinte ao da eleição.
+= E | Errado. A data atual é 5 de janeiro (art. 82), conforme a Emenda Constitucional nº 111/2021.
+:::
+
+# Substituir e suceder
+
+| | **Substituição** | **Sucessão** |
+|---|---|---|
+| Quando | **impedimento**: viagem, doença, suspensão | **vaga**: morte, renúncia, perda do cargo |
+| Duração | **temporária** | **definitiva** |
+| O **Vice** | pode | pode |
+| **Câmara, Senado e STF** | só **substituem** | **não** |
+
+A fila do art. **80**, depois do Vice:
+
+| Ordem | Quem |
+|---|---|
+| 1º | Presidente da **Câmara dos Deputados** |
+| 2º | Presidente do **Senado Federal** |
+| 3º | Presidente do **Supremo Tribunal Federal** |
+
+:::macete Povo, Estados, Justiça
+A Câmara vem **primeiro** porque representa o **povo**. Depois, o Senado, dos **Estados**. Por fim, o **STF**.
+:::
+
+:::juris STF, réu na linha de substituição
+Quem é **réu** em ação penal no STF **não** pode ocupar a Presidência da República em substituição. A pessoa **continua** a presidir a sua Casa: só fica fora da fila do art. 80.
+:::
+
+:::cp ce
+Em caso de impedimento do Presidente e do Vice, o primeiro chamado ao exercício da Presidência é o Presidente do Senado Federal.
+= E | Errado. O primeiro é o Presidente da Câmara dos Deputados. O do Senado vem em seguida, e o do STF, por último (art. 80).
+:::
+
+# A cadeira vazia
+
+Se **os dois** cargos ficarem vagos, faz-se nova eleição (art. 81):
+
+| Quando ocorreu a última vaga | Quem elege | Prazo |
+|---|---|---|
+| **Dois primeiros** anos | o **povo**, em eleição direta | **90 dias** |
+| **Dois últimos** anos | o **Congresso**, em eleição indireta | **30 dias** |
+
+- Nos dois casos, os eleitos apenas **completam** o período dos antecessores: é o **mandato-tampão**.
+
+:::pegadinha Exige vaga dupla
+Se vagar só o cargo de **Presidente**, o **Vice** sucede, e não há eleição. A regra do art. 81 pede a vaga dos **dois** cargos.
+:::
+
+:::exemplo Terceiro ano de mandato
+No **terceiro** ano, o Presidente renuncia, e o Vice assume. Seis meses depois, o Vice morre. Restava menos da metade do mandato. O **Congresso** elege os novos ocupantes, em **trinta dias**, e eles governam só até o fim daquele período.
+:::
+
+:::cp me
+Vagos os cargos de Presidente e de Vice-Presidente no último ano do período presidencial, haverá
+a) eleição direta, noventa dias depois da última vaga.
+b) eleição pelo Congresso Nacional, trinta dias depois da última vaga.
+c) posse definitiva do Presidente da Câmara dos Deputados.
+d) prorrogação do mandato do Presidente do Supremo Tribunal Federal.
+e) eleição pelo Senado Federal, sessenta dias depois da primeira vaga.
+= B | É o art. 81, § 1º. A eleição indireta é prevista para a vacância nos dois últimos anos do período.
+:::
+
+# Viagens e o modelo do Distrito Federal
+
+- Presidente e Vice precisam de **licença** do Congresso para se ausentar do País por **mais de quinze dias**, sob pena de **perda do cargo** (art. 83).
+
+| Tema | União | Distrito Federal (Lei Orgânica) |
+|---|---|---|
+| Chefe | Presidente | **Governador** |
+| Idade mínima | **35** anos | **30** anos |
+| Posse | **5** de janeiro, no Congresso | **6** de janeiro, na **CLDF** |
+| Substitutos, depois do Vice | Câmara, Senado e STF | Presidente da **CLDF** e Presidente do **TJDFT** (art. 93) |
+| Licença para ausência | mais de 15 dias, fora do **País** | mais de 15 dias, fora do **DF** (art. 96) |
+
+:::cp ce
+Na falta do Governador e do Vice-Governador do Distrito Federal, o primeiro chamado ao exercício do cargo é o Presidente da Câmara Legislativa.
+= C | Certo. É o art. 93 da Lei Orgânica. Em seguida, vem o Presidente do Tribunal de Justiça do Distrito Federal e dos Territórios.
+:::
+
+# Resumo em pontos-chave
+
+- **Chefia:** Estado e Governo na mesma pessoa.
+- **Eleição:** maioria absoluta dos válidos, em até dois turnos.
+- **Posse:** 5 de janeiro, no Congresso; 10 dias para assumir.
+- **Fila:** Vice, Câmara, Senado e STF.
+- **Vaga dupla:** 90 dias (povo) ou 30 dias (Congresso).
+- **Ausência:** licença se passar de 15 dias.
+- **DF:** posse em 6 de janeiro; fila com CLDF e TJDFT.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Vice-Presidente substitui o Presidente no caso de impedimento e lhe sucede no caso de vaga.
+= C | Certo. É o art. 79. Só o Vice pode suceder em definitivo. As demais autoridades da fila apenas substituem.
+:::
+
+:::cp ce
+Quem é eleito em razão de vaga dos cargos de Presidente e Vice inicia novo mandato de quatro anos.
+= E | Errado. O art. 81, § 2º, determina que os eleitos completem o período de seus antecessores.
+:::
+
+:::cp me
+O cargo de Presidente da República será declarado vago se, salvo motivo de força maior, o eleito não o assumir em
+a) quarenta e oito horas da data fixada para a posse.
+b) quinze dias da diplomação.
+c) dez dias da data fixada para a posse.
+d) trinta dias da proclamação do resultado.
+e) noventa dias da eleição.
+= C | É o art. 78, parágrafo único. Os quinze dias aparecem no art. 83, sobre a ausência do País sem licença.
+:::
+
+:::cp ce
+Presidente da República que se ausente do País por vinte dias, sem licença do Congresso Nacional, fica sujeito à perda do cargo.
+= C | Certo. É o art. 83. A licença é exigida para ausência superior a quinze dias e vale também para o Vice-Presidente.
+:::
+
+:::cp ce
+O brasileiro naturalizado pode ser eleito Vice-Presidente da República.
+= E | Errado. O art. 12, § 3º, I, reserva os cargos de Presidente e de Vice-Presidente ao brasileiro nato.
+:::
