@@ -1,0 +1,251 @@
+---
+id: pmd-pen-5-a27
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 27
+total: 30
+rotulo: Aula
+titulo: Outras fraudes (arts. 172 a 179)
+tempo: 60
+objetivos: Reconhecer cada fraude pela situação típica ; Comparar penas e ações penais ; Diferenciar as figuras especiais do estelionato
+cobre: 975-5:27
+---
+# Introdução
+
+O Código Penal reservou artigos próprios para fraudes que hoje parecem antiguidade, como o "warrant", e para outras que continuam na mesa ao lado, como comer a pizza e descobrir que a carteira **"ficou em casa"**.
+
+São oito artigos curtos. O segredo é ligar cada um a uma **cena**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **172**: duplicata que não corresponde à venda.
+- **173**: abuso de **incapaz**. **174**: induzir à especulação **ruinosa**.
+- **175**: engano no **comércio**.
+- **176**: refeição, hotel ou transporte **sem recursos**: **representação** e juiz pode deixar de aplicar a pena.
+- **179**: fraude à **execução**: **queixa**.
+:::
+
+# Quadro geral
+
+| Artigo | Crime | Pena |
+|---|---|---|
+| **172** | duplicata simulada | detenção, 2 a 4 anos, e multa |
+| **173** | abuso de incapazes | reclusão, 2 a 6 anos, e multa |
+| **174** | induzimento à especulação | reclusão, 1 a 3 anos, e multa |
+| **175** | fraude no comércio | detenção, 6 meses a 2 anos, **ou** multa |
+| **176** | outras fraudes | detenção, 15 dias a 2 meses, **ou** multa |
+| **177** | fraudes e abusos em sociedade por ações | reclusão, 1 a 4 anos, e multa |
+| **178** | emissão irregular de depósito ou warrant | reclusão, 1 a 4 anos, e multa |
+| **179** | fraude à execução | detenção, 6 meses a 2 anos, **ou** multa |
+
+# Duplicata simulada (172)
+
+:::doc Código Penal, art. 172
+Art. 172 - Emitir **fatura, duplicata ou nota de venda** que **não corresponda** à mercadoria vendida, em **quantidade ou qualidade**, ou ao **serviço prestado**: Pena - detenção, de 2 (dois) a 4 (quatro) anos, e multa. Parágrafo único. Nas mesmas penas incorrerá aquele que **falsificar ou adulterar** a escrituração do Livro de Registro de Duplicatas.
+:::
+
+A **duplicata** é o título que o vendedor emite contra o comprador, com base em uma venda ou um serviço. Com ela, consegue **antecipar** o dinheiro no banco.
+
+:::exemplo Dez mil parafusos
+**Durval** vende **mil** parafusos e emite duplicata de **dez mil** para descontar no banco. O papel não corresponde à venda: art. **172**. Se **nenhum** parafuso foi vendido, a duplicata é chamada de **fria**.
+:::
+
+E a duplicata sem venda **alguma**? Parte da doutrina lê o artigo ao pé da letra e nega o crime. STF e STJ já **reconheceram** o art. 172 também nessa hipótese (STF, HC 72.538; STJ, REsp 443.929). O crime é **formal**: não depende de alguém ter prejuízo.
+
+:::cp ce
+Segundo decisões do STF e do STJ, a emissão de duplicata sem nenhuma venda correspondente pode configurar duplicata simulada.
+= C | Certo. Os tribunais entenderam que a mudança de redação do art. 172 não retirou essa hipótese do tipo, embora haja doutrina em sentido contrário.
+:::
+
+# Abuso de incapazes (173) e induzimento à especulação (174)
+
+| | **173** | **174** |
+|---|---|---|
+| **Vítima** | menor, ou pessoa com alienação ou debilidade mental | pessoa inexperiente, simples ou com inferioridade mental |
+| **Abuso** | de necessidade, paixão ou inexperiência do menor, ou da condição mental de outrem | da inexperiência, simplicidade ou inferioridade mental |
+| **Leva a vítima a** | praticar **ato com efeito jurídico** prejudicial | **jogo, aposta** ou **especulação** ruinosa |
+| **Agente** | atua em proveito próprio ou alheio | **sabe ou deve saber** que a operação é ruinosa |
+| **Pena** | 2 a 6 anos | 1 a 3 anos |
+
+:::exemplo A moto do adolescente
+**Bianca** convence um adolescente de 16 anos, louco para comprar uma guitarra, a **assinar** a venda da moto herdada por valor irrisório. O ato tem efeito jurídico e o prejudica: art. **173**. Se ela o tivesse levado a **apostar** tudo em operação que sabia ruinosa, a figura lembrada seria a do art. **174**.
+:::
+
+:::pegadinha Não precisa de prejuízo efetivo
+No art. 173, basta induzir ao ato **suscetível** de produzir efeito jurídico em prejuízo da vítima ou de terceiro. O crime é tratado como **formal**.
+:::
+
+:::cp me
+Abusar da inexperiência de menor, em proveito próprio, induzindo-o a assinar contrato que o prejudica, configura
+a) induzimento à especulação.
+b) fraude no comércio.
+c) fraude à execução.
+d) furto mediante fraude.
+e) abuso de incapazes.
+= E | O art. 173 pune quem abusa de necessidade, paixão ou inexperiência de menor para levá-lo a ato com efeito jurídico. O induzimento à especulação trata de jogo, aposta e operações ruinosas.
+:::
+
+# Fraude no comércio (175)
+
+:::doc Código Penal, art. 175, caput
+Art. 175 - **Enganar**, no exercício de **atividade comercial**, o adquirente ou consumidor: I - **vendendo**, como verdadeira ou perfeita, mercadoria **falsificada ou deteriorada**; II - **entregando uma mercadoria por outra**: Pena - detenção, de seis meses a dois anos, ou multa.
+:::
+
+O § 1º trata de **metais e pedras preciosas**: alterar a qualidade ou o peso do metal em obra encomendada, trocar pedra verdadeira por falsa, vender pedra falsa como verdadeira. A pena sobe para reclusão de **1 a 5 anos** e multa. O § 2º admite o **privilégio** do art. 155, § 2º.
+
+:::exemplo O anel da avó
+**Everton**, joalheiro, recebe um anel para ajuste e troca o **diamante** por vidro bem lapidado. Art. 175, § **1º**. Um **particular** que vende o vidro como diamante responde, em princípio, por **estelionato**, pois lhe falta a atividade comercial.
+:::
+
+:::pegadinha Leis especiais no caminho
+Parte das fraudes contra o consumidor está na Lei **8.137/1990**, art. **7º**, com pena de detenção de **2 a 5 anos**, ou multa. Vender mercadoria **imprópria para o consumo** é o caso mais lembrado (inciso IX). O enunciado precisa dizer qual lei está em exame.
+:::
+
+:::cp ce
+A fraude no comércio do art. 175 pode ser praticada por qualquer pessoa em venda ocasional entre particulares.
+= E | Errado. O tipo exige o exercício de atividade comercial. Na venda ocasional entre particulares, a fraude leva ao exame do estelionato.
+:::
+
+# Refeição, hotel e transporte (176)
+
+:::doc Código Penal, art. 176
+Art. 176 - **Tomar refeição** em restaurante, **alojar-se** em hotel ou **utilizar-se de meio de transporte** **sem dispor de recursos** para efetuar o pagamento: Pena - detenção, de quinze dias a dois meses, ou multa. Parágrafo único - Somente se procede mediante **representação**, e o juiz pode, conforme as circunstâncias, **deixar de aplicar a pena**.
+:::
+
+O centro do crime é **não ter** dinheiro e usar o serviço como se tivesse.
+
+| Situação | Tratamento |
+|---|---|
+| come sem ter como pagar e **esconde** isso | art. **176** |
+| tem dinheiro e **se recusa** por achar a conta abusiva | discussão **civil** |
+| esqueceu a carteira, **avisa** e volta para pagar | **sem dolo**, não há crime |
+| leva a garrafa de vinho escondida na mochila | examina-se **furto** |
+
+:::exemplo Rodízio completo
+**Durval** come vinte fatias em um rodízio, pede sobremesa e só então revela que não tem **um centavo**, nem conta em banco. Ele já sabia ao sentar. O dono pode **representar**, e o juiz pode, conforme o caso, deixar de aplicar a pena.
+:::
+
+:::atencao Conta não paga no restaurante
+A ocorrência começa pela **mediação** e pela identificação das partes. Pergunte se a pessoa **tinha** recursos, o que disse ao pedir e se a cobrança é contestada. O crime é de **menor potencial ofensivo** e depende da **vontade** do ofendido.
+:::
+
+:::cp me
+No crime de tomar refeição em restaurante sem dispor de recursos para o pagamento, a ação penal
+a) depende de representação.
+b) é privada, mediante queixa.
+c) é incondicionada.
+d) depende de requisição do Ministro da Justiça.
+e) não existe, por ser contravenção.
+= A | O art. 176, parágrafo único, exige a representação e permite que o juiz, conforme as circunstâncias, deixe de aplicar a pena. A queixa é exigida na fraude à execução.
+:::
+
+# Sociedades por ações (177) e warrant (178)
+
+O art. **177** protege quem investe em sociedade anônima. Pune, entre outras condutas:
+
+- na **fundação** da companhia, fazer afirmação **falsa** ou ocultar fato em comunicação ao público;
+- na **administração**, publicar balanço falso, promover **falsa cotação** das ações ou distribuir **lucros fictícios**;
+- o **acionista** que **negocia o voto** em assembleia para obter vantagem: detenção, de 6 meses a 2 anos, e multa (§ 2º).
+
+A lei faz a ressalva: aplica-se o art. 177 **se** o fato não constitui crime contra a **economia popular**.
+
+O art. **178** pune quem emite **conhecimento de depósito** ou "warrant" em desacordo com a lei. São títulos ligados a mercadorias guardadas em **armazém geral**: um representa a mercadoria, e o outro serve para dá-la em garantia.
+
+# Fraude à execução (179)
+
+:::doc Código Penal, art. 179
+Art. 179 - **Fraudar execução**, **alienando, desviando, destruindo ou danificando** bens, ou **simulando dívidas**: Pena - detenção, de seis meses a dois anos, ou multa. Parágrafo único - Somente se procede mediante **queixa**.
+:::
+
+O devedor já responde a uma cobrança **judicial** e se desfaz dos bens para que o credor não encontre nada.
+
+:::exemplo O sítio do cunhado
+**Everton** é cobrado em juízo. Transfere o único sítio ao **cunhado**, no papel, e fica sem bens para pagar. Art. **179**. Se o crime lesar patrimônio da **União, de Estado ou de Município**, o art. 24, § 2º, do CPP torna a ação **pública**.
+:::
+
+:::pegadinha Parente do estelionato, mas com outra vítima
+Na alienação fraudulenta de coisa própria (171, § 2º, II), o enganado é o **comprador**. Na fraude à execução, o prejudicado é o **credor** que está cobrando em juízo.
+:::
+
+# Resumo em pontos-chave
+
+- **172**: papel não bate com a venda; crime formal.
+- **173**: incapaz e **ato jurídico**. **174**: jogo e especulação.
+- **175**: atividade **comercial**.
+- **176**: sem **recursos**; **representação**.
+- **177**: sociedade por ações. **178**: warrant.
+- **179**: execução em curso; **queixa**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O devedor, durante a execução judicial, simula dívidas para impedir que o credor receba. O crime e a ação penal são, em regra,
+a) estelionato e ação penal privada.
+b) fraude à execução e ação incondicionada.
+c) fraude à execução e ação penal privada.
+d) duplicata simulada e ação incondicionada.
+e) fraude no comércio e representação.
+= C | O art. 179 inclui a simulação de dívidas, e o parágrafo único exige queixa. A ação passa a ser pública se houver lesão ao patrimônio ou interesse dos entes indicados no art. 24, § 2º, do CPP.
+:::
+
+:::cp ce
+Cliente que tem dinheiro, mas se nega a pagar parte da conta por considerá-la abusiva, pratica o crime do art. 176.
+= E | Errado. O tipo exige que a pessoa utilize o serviço sem dispor de recursos. A divergência sobre o valor cobrado é resolvida, em regra, na esfera civil.
+:::
+
+:::cp ce
+O juiz pode deixar de aplicar a pena no crime de tomar refeição sem dispor de recursos, conforme as circunstâncias.
+= C | Certo. O art. 176, parágrafo único, traz essa autorização, ao lado da exigência de representação.
+:::
+
+:::cp me
+O joalheiro que substitui a pedra verdadeira por falsa, em obra que lhe foi encomendada, pratica
+a) fraude à execução.
+b) fraude no comércio, em sua forma mais grave.
+c) induzimento à especulação.
+d) receptação culposa.
+e) emissão irregular de warrant.
+= B | É a conduta do art. 175, § 1º, com pena de reclusão de um a cinco anos e multa, superior à do caput.
+:::
+
+:::cp ce
+No induzimento à especulação, basta que o agente deva saber que a operação é ruinosa.
+= C | Certo. O art. 174 usa a expressão "sabendo ou devendo saber que a operação é ruinosa".
+:::
+
+:::cp ce
+As fraudes e os abusos do art. 177 referem-se a qualquer tipo de empresa, inclusive o comerciante individual.
+= E | Errado. O artigo trata da sociedade por ações. Fraudes em outras atividades são examinadas em tipos diferentes.
+:::
+
+:::cp ce
+A fraude no comércio exige que a vítima sofra violência ou grave ameaça.
+= E | Errado. O meio é o engano do adquirente ou consumidor, no exercício de atividade comercial. Não há violência nem ameaça no tipo.
+:::
+
+:::cp me
+Usar meio de transporte sem dispor de recursos para pagar corresponde ao mesmo artigo do Código Penal que trata de
+a) emitir duplicata simulada.
+b) fraudar a execução.
+c) vender pedra falsa por verdadeira.
+d) tomar refeição em restaurante sem recursos.
+e) negociar o voto em assembleia geral.
+= D | O art. 176 reúne refeição, hospedagem e transporte utilizados por quem não tem como pagar. A pena é de detenção, de quinze dias a dois meses, ou multa.
+:::
+
+:::cp me
+Emitir duplicata que não corresponde, em quantidade, à mercadoria vendida é crime de
+a) fraude à execução.
+b) duplicata simulada.
+c) fraude no comércio.
+d) abuso de incapazes.
+e) receptação.
+= B | O art. 172 menciona a falta de correspondência em quantidade ou qualidade, ou com o serviço prestado. A pena é de detenção, de dois a quatro anos, e multa.
+:::

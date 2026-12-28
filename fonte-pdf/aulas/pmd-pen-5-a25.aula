@@ -1,0 +1,218 @@
+---
+id: pmd-pen-5-a25
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 25
+total: 30
+rotulo: Aula
+titulo: Estelionato IV: competência, falso, previdência e revisão (art. 171)
+tempo: 60
+objetivos: Definir o juízo competente em cada fraude ; Aplicar a absorção do falso ; Diferenciar o estelionato previdenciário do beneficiário e do terceiro ; Revisar as súmulas do tema
+cobre: 975-5:25
+---
+# Introdução
+
+Golpista em um Estado, vítima em outro, conta em um terceiro e servidor sabe-se lá onde. Antes de discutir a pena, alguém precisa responder: **quem julga?**
+
+A última aula de estelionato trata da **competência**, do uso de **documento falso** e do golpe contra a **previdência**. No fim, um quadro reúne as súmulas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Depósito, transferência ou cheque sem fundos: juízo do **domicílio da vítima** (CPP, art. 70, § 4º).
+- Demais casos: em regra, lugar da **consumação**.
+- Falso que se **esgota** no estelionato é **absorvido** (Súmula **17** do STJ).
+- Previdenciário do próprio **beneficiário**: crime **permanente**.
+- Fraude contra a administração pública: sem **insignificância**.
+:::
+
+# Quem julga
+
+:::doc Código de Processo Penal, art. 70, § 4º (Lei 14.155/2021)
+§ 4º Nos crimes previstos no art. 171 [...], quando praticados mediante **depósito**, mediante emissão de **cheques sem suficiente provisão de fundos** em poder do sacado ou com o **pagamento frustrado** ou mediante **transferência de valores**, a competência será definida pelo local do **domicílio da vítima**, e, em caso de **pluralidade de vítimas**, a competência firmar-se-á pela **prevenção**.
+:::
+
+| Forma do golpe | Juízo competente |
+|---|---|
+| Pix, TED ou **depósito** feito pela vítima | **domicílio** da vítima |
+| cheque **sem fundos** ou com pagamento **frustrado** | **domicílio** da vítima |
+| várias vítimas em cidades diferentes | **prevenção** |
+| **saque** com cheque **falsificado** | local da **agência** da vítima |
+| entrega **presencial** de bens ou serviços | regra geral: lugar da **consumação** |
+
+:::juris A regra tem limites
+No AgRg no CC 192.274, de 2023, o **STJ** afirmou que o § 4º **não** abarca todas as situações de estelionato. No CC 182.977, de 2022, sobre cheque **falsificado**, aplicou a regra geral e fixou o juízo da **agência** da vítima.
+:::
+
+:::pegadinha Súmulas que ficaram para trás
+A Súmula **244** do STJ e a **521** do STF indicavam, para o cheque sem fundos, o local da **recusa** do pagamento. A Lei 14.155/2021 passou a usar o **domicílio da vítima**. Em questão sobre a lei atual, siga o CPP.
+:::
+
+:::exemplo Golpe em três cidades
+**Conceição** mora em **Taguatinga**. Recebe ligação de um golpista de **outro Estado** e transfere dinheiro para conta aberta em um **terceiro**. Pela regra do § 4º, importa onde ela **mora**: a competência é da Justiça do **Distrito Federal**.
+:::
+
+:::cp me
+Moradora do Distrito Federal transfere, por Pix, dinheiro a estelionatário que vive em outro Estado. Pela regra do CPP, a competência é do juízo
+a) do domicílio do autor.
+b) da sede do banco recebedor.
+c) da capital federal, por envolver mais de um Estado.
+d) do domicílio da vítima.
+e) escolhido pela vítima.
+= D | O art. 70, § 4º, usa o domicílio da vítima para o estelionato mediante transferência de valores. A competência é da Justiça comum do Distrito Federal porque ela mora ali.
+:::
+
+## Justiça Federal ou Estadual?
+
+| Situação | Justiça |
+|---|---|
+| vítima **particular** | **comum** estadual ou do DF |
+| fraude contra autarquia **federal**, como o INSS | **Federal** |
+| falsificação de guias previdenciárias **sem lesão** à autarquia federal | **Estadual** (Súmula **107** do STJ) |
+| papel-moeda **grosseiramente** falsificado | estelionato, em tese, **Estadual** (Súmula **73** do STJ) |
+
+# Estelionato e documento falso
+
+:::juris STJ, Súmula 17
+Quando o falso **se exaure** no estelionato, **sem mais potencialidade lesiva**, é por este **absorvido**.
+:::
+
+| Pergunta | Resultado |
+|---|---|
+| O documento serviu **só** para aquele golpe? | o falso é **absorvido** |
+| O documento **ainda pode** ser usado em outras fraudes? | **concurso** de crimes |
+
+:::exemplo Comprovante e identidade
+**Bianca** forja um **comprovante de Pix** para levar pneus. O papel não serve para mais nada: **absorvido**. **Durval** usa uma **identidade falsa** para abrir crediário. O documento segue apto a novos golpes: responde pelo **falso** e pelo **estelionato**.
+:::
+
+:::pegadinha Nota falsa mal feita
+Se a falsificação é **boa**, o crime é de **moeda falsa** (art. 289), da Justiça Federal. Se é **grosseira** e ainda assim engana alguém, há, em tese, **estelionato**, da Justiça Estadual.
+:::
+
+:::cp ce
+O falso é sempre absorvido pelo estelionato, mesmo que o documento continue apto a enganar outras pessoas.
+= E | Errado. A Súmula 17 do STJ só admite a absorção quando o falso se esgota no estelionato. Se permanece a capacidade de lesar, há concurso de crimes.
+:::
+
+# Estelionato previdenciário
+
+| Quem pratica | Natureza | Prescrição corre |
+|---|---|---|
+| o próprio **beneficiário**, que recebe mês a mês | **permanente** | do **último** recebimento |
+| **terceiro** que frauda para **outra** pessoa receber | **instantâneo**, de efeitos permanentes | da **primeira** parcela |
+| quem saca o benefício do segurado **já morto**, com o cartão dele | **continuidade delitiva** entre os saques | regras do crime continuado |
+
+:::exemplo O cartão do avô
+O avô de **Everton** morre em janeiro. O neto **não comunica** o óbito e saca o benefício por **oito meses**. São saques sucessivos, em nome de quem já morreu: segundo o STJ, aplica-se a **continuidade delitiva**. A pena leva o aumento do § **3º**.
+:::
+
+:::juris Devolver para a previdência
+Segundo o STJ (Jurisprudência em Teses, edição 84), devolver a vantagem à Previdência **antes do recebimento da denúncia** **não** extingue a punibilidade. Pode configurar **arrependimento posterior**. A regra do art. 168-A **não** se transporta para o estelionato.
+:::
+
+:::cp ce
+No estelionato previdenciário praticado pelo próprio beneficiário, a prescrição corre do último recebimento indevido.
+= C | Certo. O STJ considera o crime permanente nessa hipótese. A consumação se prolonga enquanto o benefício é recebido em razão da fraude.
+:::
+
+# Outros entendimentos úteis
+
+| Tema | Posição |
+|---|---|
+| **Insignificância** contra a administração pública | **não** se aplica (STJ, JT edições 84 e 220) |
+| **Ressarcimento** no estelionato simples | **não** extingue a punibilidade |
+| **Consumação** | local do **prejuízo** da vítima, na regra geral |
+| **Boletim de ocorrência** como representação | aceito, quando a representação ainda é exigida (AgRg no HC 1.005.298, Sexta Turma, 3/9/2025) |
+
+O último ponto interessa aos fatos ocorridos **antes** da Lei 15.397/2026. A representação **não** pede forma especial: basta que a vítima mostre com clareza que quer a apuração, dentro do prazo.
+
+## E o "estelionato sentimental"?
+
+Alguém finge **amor** para obter dinheiro. O nome não está na lei. Se houve **fraude** para levar a vítima a entregar valores, com intenção desde o início, aplica-se o art. **171**. Se o relacionamento era real e acabou mal, os presentes não viram crime.
+
+:::exemplo Viúvo no aplicativo
+**Durval** cria um perfil com fotos de outro homem, namora **Conceição** pela internet e pede dinheiro para uma "liberação de bagagem" no aeroporto. O personagem **nunca existiu**. A fraude sentimental é também **eletrônica**, pelo meio usado.
+:::
+
+:::cp me
+O agente recebe a vantagem do estelionato simples e, arrependido, devolve tudo, de forma voluntária, antes do recebimento da denúncia. A consequência é
+a) a redução da pena pelo arrependimento posterior.
+b) a extinção automática da punibilidade.
+c) a transformação do crime em tentativa.
+d) nenhuma, em qualquer hipótese.
+e) a mudança para apropriação indébita.
+= A | O crime foi praticado sem violência ou grave ameaça, e a reparação foi voluntária e anterior ao recebimento da denúncia. Aplica-se o art. 16, com redução de um a dois terços.
+:::
+
+# Quadro de súmulas
+
+| Súmula | Conteúdo |
+|---|---|
+| **17** do STJ | absorção do falso que se esgota no estelionato |
+| **24** do STJ | aumento do § 3º no golpe contra a Previdência |
+| **73** do STJ | moeda grosseira: estelionato, em tese |
+| **107** do STJ | guias previdenciárias sem lesão à autarquia: Justiça Estadual |
+| **246** do STF | sem fraude, não há crime no cheque sem fundos |
+| **554** do STF | pagar o cheque depois do recebimento da denúncia não impede a ação |
+
+:::atencao Vítima de outro Estado
+Quem mora no DF e caiu em golpe de outro Estado pode **registrar aqui**. Não mande a vítima procurar a polícia do lugar da conta recebedora. Anote o **endereço** dela com cuidado: ele pode definir o juízo.
+:::
+
+# Resumo em pontos-chave
+
+- Transferência, depósito e cheque sem fundos: **domicílio da vítima**.
+- Várias vítimas: **prevenção**.
+- Falso esgotado: **absorvido**. Falso reutilizável: **concurso**.
+- INSS: beneficiário, **permanente**; terceiro, **instantâneo**.
+- Devolver **não** extingue; pode **reduzir**.
+- Moeda grosseira: **Súmula 73**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+No estelionato mediante transferência bancária com várias vítimas, a competência se firma pela prevenção.
+= C | Certo. É a parte final do art. 70, § 4º, do CPP. Com uma só vítima, vale o domicílio dela.
+:::
+
+:::cp me
+O uso de papel-moeda grosseiramente falsificado, que mesmo assim engana um comerciante, configura, em tese,
+a) moeda falsa, da competência da Justiça Federal.
+b) furto mediante fraude, da competência da Justiça Federal.
+c) estelionato, da competência da Justiça Estadual.
+d) contravenção penal.
+e) fato sempre atípico.
+= C | É a Súmula 73 do STJ. A falsificação sem qualidade para circular como moeda verdadeira não ofende a fé pública do mesmo modo que a moeda falsa.
+:::
+
+:::cp ce
+A devolução da vantagem à Previdência Social antes do recebimento da denúncia extingue a punibilidade do estelionato previdenciário.
+= E | Errado. Segundo o STJ, pode haver arrependimento posterior, que reduz a pena. A extinção pelo pagamento prevista para a apropriação previdenciária não se aplica ao estelionato.
+:::
+
+:::cp ce
+O boletim de ocorrência pode servir como representação, se mostrar com clareza a vontade da vítima de ver o fato apurado.
+= C | Certo. Foi o que decidiu a Sexta Turma do STJ no AgRg no HC 1.005.298. O tema tem relevância para fatos anteriores à volta da ação incondicionada.
+:::
+
+:::cp me
+Segundo o STJ, o estelionato previdenciário cometido por terceiro, para que outra pessoa receba o benefício, é crime
+a) permanente.
+b) instantâneo de efeitos permanentes.
+c) habitual.
+d) culposo.
+e) omissivo próprio.
+= B | Para o terceiro que implementa a fraude, a consumação ocorre com o primeiro pagamento indevido, e dali corre a prescrição. Para o beneficiário, o crime é permanente.
+:::
+
+:::cp ce
+A regra do domicílio da vítima, no art. 70, § 4º, do CPP, aplica-se a todas as formas de estelionato.
+= E | Errado. Ela alcança depósito, transferência de valores e cheque sem fundos ou com pagamento frustrado. O STJ já afirmou que as demais situações seguem a regra geral.
+:::

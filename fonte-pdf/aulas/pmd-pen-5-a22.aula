@@ -1,0 +1,231 @@
+---
+id: pmd-pen-5-a22
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 22
+total: 30
+rotulo: Aula
+titulo: Estelionato I: elementos, consumação e fronteiras (art. 171, caput)
+tempo: 60
+objetivos: Identificar os quatro elementos do estelionato ; Definir consumação e tentativa ; Separar estelionato de furto mediante fraude, apropriação e extorsão ; Aplicar a pena e a ação penal atuais
+cobre: 975-5:22
+---
+# Introdução
+
+O estelionatário é o único criminoso do patrimônio que costuma receber um **"obrigado"** da vítima. Ela entrega o dinheiro por vontade própria, só que com a cabeça cheia de uma história falsa.
+
+São **quatro** aulas sobre o art. 171. Esta monta a base: os elementos, o momento da consumação e as fronteiras com outros crimes. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Roteiro: **fraude**, **erro**, **vantagem ilícita** e **prejuízo alheio**.
+- Pena: reclusão de **1 a 5 anos** e multa.
+- Dolo **anterior** à entrega.
+- Vítima **entrega**: estelionato. Fraude só **distrai**: furto.
+- Ação penal: pública **incondicionada**, para fatos desde a Lei **15.397/2026**.
+:::
+
+# O tipo do art. 171
+
+:::doc Código Penal, art. 171, caput (pena da Lei 15.397/2026)
+Art. 171 - **Obter**, para si ou para outrem, **vantagem ilícita**, em **prejuízo alheio**, **induzindo ou mantendo** alguém em **erro**, mediante **artifício, ardil**, ou qualquer outro meio **fraudulento**: Pena – reclusão, de 1 (um) a 5 (cinco) anos, e multa.
+:::
+
+| Etapa | O que acontece |
+|---|---|
+| **fraude** | o agente usa artifício, ardil ou outro meio enganoso |
+| **erro** | a vítima acredita na falsidade ou continua acreditando |
+| **vantagem ilícita** | o agente ou terceiro recebe o benefício |
+| **prejuízo alheio** | alguém perde patrimônio por causa disso |
+
+| Termo | Sentido usual na doutrina |
+|---|---|
+| **artifício** | aparência material: disfarce, documento, cenário montado |
+| **ardil** | conversa, astúcia, história convincente |
+| **induzir** | **criar** o erro |
+| **manter** | aproveitar e **alimentar** o erro que já existe |
+
+:::exemplo Quatro pneus e um comprovante
+**Bianca** escolhe quatro pneus, mostra ao vendedor um **comprovante falso** de Pix e sai com a mercadoria. Fraude: o comprovante. Erro: o vendedor acredita que recebeu. Vantagem: os pneus. Prejuízo: o da loja. As quatro etapas estão completas.
+:::
+
+:::juris Comprovante falso no DF
+Em outubro de 2025 (processo 0722178-30.2024.8.07.0020), a Primeira Turma Criminal do **TJDFT** manteve a condenação por **estelionato** em caso de compra de pneus com comprovante falso de Pix.
+:::
+
+:::cp me
+Completa a sequência fraude, erro, vantagem ilícita e
+a) prejuízo alheio.
+b) grave ameaça.
+c) restrição da liberdade.
+d) abuso do cargo.
+e) subtração.
+= A | Os quatro elementos aparecem no caput do art. 171. Sem prejuízo de outra pessoa, o crime patrimonial não se completa.
+:::
+
+## Que fraude serve?
+
+O meio precisa ser **capaz** de enganar aquela vítima, nas circunstâncias do caso. Falha **grosseira**, incapaz de iludir, pode levar ao crime **impossível**.
+
+:::pegadinha A vítima que também foi esperta
+Há golpes em que a vítima queria uma vantagem **ilícita**, como comprar um "bilhete premiado" por preço baixo de quem parece ingênuo. É a **torpeza bilateral**. A posição majoritária mantém o **estelionato**: a má-fé da vítima não absolve o golpista.
+:::
+
+A vítima precisa ser **determinada** e capaz de ser enganada. Se o golpe atinge número **indeterminado** de pessoas, como balança adulterada no comércio, examina-se crime contra a **economia popular** ou contra as relações de consumo. Se a pessoa não tem discernimento, examina-se o **furto** ou o **abuso de incapazes** (173).
+
+# Dolo desde antes
+
+O golpista **já** quer enganar quando recebe a coisa. É o que separa o crime do negócio que deu errado.
+
+| Situação | Tratamento em regra |
+|---|---|
+| compra a prazo querendo pagar, perde o emprego e atrasa | dívida **civil** |
+| compra com **identidade falsa**, já sem intenção de pagar | **estelionato** |
+| recebe sinal por obra, começa e **abandona** por dificuldade | em princípio, **civil** |
+| recebe sinal de vinte clientes por **viagem que nunca existiu** | **estelionato**, com exame do número de vítimas e do concurso |
+
+:::macete A dívida e o golpe
+Quem não **conseguiu** pagar deve. Quem nunca **quis** pagar e mentiu para receber aplicou golpe.
+:::
+
+:::cp ce
+Todo descumprimento de contrato configura estelionato, pois causa prejuízo ao contratante.
+= E | Errado. O crime exige fraude e intenção de enganar anterior à obtenção da vantagem. O simples inadimplemento é resolvido, em regra, na esfera civil.
+:::
+
+# Consumação e tentativa
+
+O estelionato do caput é crime **material**: consuma-se com a **vantagem** obtida e o **prejuízo** da vítima.
+
+| Momento | Resultado |
+|---|---|
+| a vítima **desconfia** e não entrega nada | **tentativa**, se a fraude era capaz de enganar |
+| o valor **entra** na conta usada pelo golpista | **consumação** |
+| o banco **bloqueia** e devolve depois | crime já consumado, em regra; muda a **reparação** |
+| a vítima percebe **antes** de concluir a transferência | **tentativa** |
+
+:::exemplo A atendente curiosa
+**Bianca** tenta repetir o golpe em outra loja. A atendente abre o aplicativo do banco, **não vê** o dinheiro e segura os pneus no balcão. Não houve vantagem nem prejuízo: **tentativa**.
+:::
+
+# Fronteiras
+
+| Crime | Papel da vítima |
+|---|---|
+| **estelionato** | enganada, **entrega** a coisa ou a vantagem |
+| **furto mediante fraude** (155, § 4º, II) | enganada, **afrouxa a vigilância**, e o agente **retira** |
+| **apropriação indébita** (168) | entrega **sem** ter sido enganada; o dolo vem depois |
+| **extorsão** (158) | age por **medo**, sob violência ou grave ameaça |
+
+:::exemplo Dois falsos técnicos
+**Caso 1**: **Durval**, com crachá falso, entra na casa para "ver a internet" e, enquanto a moradora busca água, **pega** a joia da gaveta. **Furto** mediante fraude. **Caso 2**: ele diz que o aparelho dela precisa de conserto na oficina, e ela **entrega** o notebook, que nunca volta. **Estelionato**.
+:::
+
+:::juris Documento perdido e dinheiro exigido
+No AgRg no HC 1.066.889, a Quinta Turma do **STJ** (9/9/2026) tratou como **estelionato**, e não como extorsão, a cobrança para devolver **carteira e documentos** da vítima, com a ameaça de extraviá-los de novo. O incômodo de tirar a segunda via **não** foi considerado grave ameaça.
+:::
+
+:::juris Medidor de energia
+No AREsp 3.204.574, a Quinta Turma do **STJ** (19/8/2026) tratou a **adulteração do medidor** como estelionato: a concessionária é **enganada** e cobra a menos. A ligação direta na rede, o "gato", continua sendo **furto** de energia.
+:::
+
+:::cp me
+Fingindo ser funcionária de uma lavanderia, uma pessoa recebe das mãos do dono um terno caro, para lavar, e some com ele. O crime é de
+a) apropriação indébita com aumento de pena.
+b) roubo impróprio.
+c) extorsão indireta.
+d) estelionato.
+e) apropriação de coisa achada.
+= D | O próprio dono, enganado, entregou a coisa. O dolo existia antes da entrega, o que afasta a apropriação indébita, e não houve violência nem ameaça.
+:::
+
+# Pena, privilégio e ação penal
+
+| Tema | Regra atual |
+|---|---|
+| **Pena** do caput | reclusão de 1 a 5 anos e multa |
+| **Privilégio** (§ 1º) | primário e **pequeno prejuízo**: benefícios do art. 155, § 2º |
+| **Fiança** pelo delegado | **não**: a máxima passa de 4 anos |
+| **Suspensão condicional do processo** | **cabe**, em tese, no caput: mínima de 1 ano |
+| **Ação penal** | pública **incondicionada** |
+
+A ação penal mudou **duas** vezes em poucos anos.
+
+| Data do fato | Ação penal no estelionato |
+|---|---|
+| antes do Pacote Anticrime | **incondicionada** |
+| de **23/1/2020** até a Lei 15.397/2026 | **representação**, com exceções legais |
+| desde **4/5/2026** | **incondicionada** |
+
+A lei de 2026 é **mais severa** nesse ponto, porque retira da vítima uma condição para o processo. Para fatos **anteriores**, a doutrina mantém a exigência de representação e o prazo de decadência.
+
+:::pegadinha Prejuízo e coisa
+No furto privilegiado, olha-se a **coisa** de pequeno valor. No estelionato, a lei fala em pequeno valor do **prejuízo**.
+:::
+
+:::cp ce
+No estelionato praticado em outubro de 2026, a ação penal depende de representação da vítima.
+= E | Errado. A Lei 15.397/2026 revogou o art. 171, § 5º, que exigia a representação. Para fatos posteriores à mudança, a ação é pública incondicionada.
+:::
+
+:::atencao Primeiros minutos do golpe
+Oriente a vítima a **avisar o banco imediatamente**, pedir a contestação da transferência e guardar conversas, números, comprovantes e links. Registre a **história contada** pelo golpista: ela é a fraude que o processo terá de provar.
+:::
+
+# Resumo em pontos-chave
+
+- **Fraude**, **erro**, **vantagem**, **prejuízo**.
+- Dolo **antes** da entrega.
+- Crime **material**.
+- Vítima entrega: 171. Agente retira: 155.
+- **1 a 5 anos** e multa.
+- Ação **incondicionada** desde maio de 2026.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Enquanto a vítima se distrai com uma história falsa, o agente retira dinheiro da bolsa dela. O crime é de
+a) estelionato.
+b) furto mediante fraude.
+c) apropriação indébita.
+d) extorsão.
+e) roubo próprio.
+= B | A fraude serviu para diminuir a vigilância, e o próprio agente retirou a coisa. No estelionato, a vítima enganada faz a entrega.
+:::
+
+:::cp ce
+A intenção da vítima de obter vantagem ilícita afasta, segundo a posição majoritária, o crime de estelionato praticado contra ela.
+= E | Errado. É o tema da torpeza bilateral. Prevalece que a má-fé da vítima não elimina a fraude nem a obtenção de vantagem ilícita pelo agente.
+:::
+
+:::cp ce
+Quem mantém em erro a vítima que já estava enganada também pode praticar estelionato.
+= C | Certo. O tipo usa os verbos induzir e manter. No segundo, o agente se aproveita do erro existente e o alimenta para obter a vantagem.
+:::
+
+:::cp me
+A diferença entre a apropriação indébita e o estelionato está, principalmente,
+a) no valor da coisa.
+b) na idade da vítima.
+c) no momento em que surge o dolo.
+d) no uso de violência.
+e) na natureza imóvel do bem.
+= C | No estelionato, a intenção de enganar existe antes da entrega. Na apropriação, a posse é recebida regularmente, e a vontade de ficar com a coisa vem depois.
+:::
+
+:::cp ce
+O estelionato do caput consuma-se com a simples tentativa de enganar, ainda que não haja vantagem nem prejuízo.
+= E | Errado. O crime é material. Sem a vantagem ilícita e o prejuízo, pode haver tentativa, se a fraude era capaz de enganar.
+:::
+
+:::cp ce
+O pequeno valor do prejuízo e a primariedade podem permitir a aplicação do privilégio ao estelionato.
+= C | Certo. Está no art. 171, § 1º, que remete ao art. 155, § 2º, do Código Penal.
+:::

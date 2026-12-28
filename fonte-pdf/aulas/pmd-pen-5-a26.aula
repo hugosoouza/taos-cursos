@@ -1,0 +1,246 @@
+---
+id: pmd-pen-5-a26
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 26
+total: 30
+rotulo: Aula
+titulo: Fraude com ativos virtuais, valores mobiliários ou ativos financeiros (art. 171-A)
+tempo: 60
+objetivos: Conhecer os verbos do art. 171-A ; Entender o que é ativo virtual ; Diferenciar a fraude do estelionato e da pirâmide ; Definir competência e aumentos ligados ao tema
+cobre: 975-5:26
+---
+# Introdução
+
+"Rendimento garantido de 10% ao mês, sem risco." Quem oferece isso devia guardar o segredo só para si, e ficar rico em silêncio. Em vez disso, monta grupo de mensagens, aluga carro importado para a foto e pede que você **indique dois amigos**.
+
+A Lei **14.478/2022** criou um crime próprio para a fraude com **criptoativos** e outros investimentos. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Pena: reclusão de **4 a 8 anos** e multa.
+- Verbos: **organizar, gerir, ofertar, distribuir** carteiras ou **intermediar** operações.
+- Objeto: **ativos virtuais**, **valores mobiliários** ou **quaisquer ativos financeiros**.
+- Investir em criptoativo **não é crime**. O crime é a **fraude**.
+- Lavagem por meio de ativo virtual: aumento de **1/3 a 2/3**.
+:::
+
+# O tipo do art. 171-A
+
+:::doc Código Penal, art. 171-A (Lei 14.478/2022)
+Art. 171-A. **Organizar, gerir, ofertar ou distribuir** carteiras ou **intermediar** operações que envolvam **ativos virtuais, valores mobiliários ou quaisquer ativos financeiros** com o **fim** de obter vantagem ilícita, em prejuízo alheio, **induzindo ou mantendo alguém em erro**, mediante artifício, ardil ou qualquer outro meio fraudulento. Pena - reclusão, de 4 (quatro) a 8 (oito) anos, e multa.
+:::
+
+| Verbo | Exemplo de fraude |
+|---|---|
+| **organizar** | montar a falsa carteira de investimento |
+| **gerir** | administrar o dinheiro captado mentindo sobre os resultados |
+| **ofertar** | anunciar o produto que não existe |
+| **distribuir** | repassar cotas ou carteiras fictícias a investidores |
+| **intermediar** | fingir comprar e vender ativos em nome do cliente |
+
+São várias condutas no mesmo tipo. Quem organiza **e** oferta a mesma carteira, no mesmo contexto, responde em princípio por **um** crime.
+
+:::exemplo A carteira que só subia
+**Everton** cria um aplicativo com gráfico sempre **verde** e oferece "robô de criptoativos". Os depósitos vão direto para a conta dele. O gráfico é desenho. Ele **ofertou** e **geriu** carteira fictícia, com fraude e fim de vantagem ilícita: art. **171-A**.
+:::
+
+A lei foi publicada em 22/12/2022 e esperou **180 dias**. O crime passou a valer em **20 de junho de 2023**. Fato anterior segue as regras da época, como o estelionato e a economia popular.
+
+:::cp me
+Constitui conduta do art. 171-A do Código Penal, praticada com fraude e fim de vantagem ilícita,
+a) intermediar operações que envolvam valores mobiliários.
+b) guardar criptoativos em carteira própria.
+c) comprar ações na bolsa com risco de perda.
+d) perder dinheiro em investimento de risco.
+e) emitir duplicata sem venda.
+= A | Intermediar está entre os verbos do tipo, e os valores mobiliários estão entre os objetos. Guardar ou investir dinheiro próprio não é crime, e a duplicata simulada está no art. 172.
+:::
+
+# O que é ativo virtual
+
+:::doc Lei 14.478/2022, art. 3º
+[...] considera-se ativo virtual a **representação digital de valor** que pode ser **negociada ou transferida por meios eletrônicos** e utilizada para realização de **pagamentos** ou com propósito de **investimento** [...]
+:::
+
+| Fica **fora** do conceito | Exemplo |
+|---|---|
+| moeda **nacional** e moedas **estrangeiras** | real e dólar |
+| **moeda eletrônica** da Lei 12.865/2013 | saldo em reais em conta de pagamento |
+| acesso a **produtos, serviços ou benefícios** | pontos de programa de fidelidade |
+| ativos com emissão ou negociação já previstas em **lei ou regulamento** | valores mobiliários e ativos financeiros |
+
+:::pegadinha Fora do conceito não é fora do crime
+Ação de empresa **não** é ativo virtual. Mesmo assim, a fraude com ela pode entrar no art. 171-A, porque o tipo inclui também **valores mobiliários** e **ativos financeiros**.
+:::
+
+As empresas que prestam serviços com ativos virtuais dependem de **autorização** para funcionar. O Decreto **11.563/2023** deu ao **Banco Central** a tarefa de regular, autorizar e supervisionar. A competência da **CVM** sobre valores mobiliários ficou preservada.
+
+:::cp ce
+Os pontos de programa de fidelidade são expressamente excluídos do conceito legal de ativo virtual.
+= C | Certo. O art. 3º, III, da Lei 14.478/2022 exclui os instrumentos que dão acesso a produtos, serviços ou benefícios e cita os pontos e recompensas de programas de fidelidade.
+:::
+
+# Quando o crime se consuma?
+
+Compare as redações.
+
+| Artigo | Expressão usada | Consequência |
+|---|---|---|
+| **171** | "**obter** [...] vantagem ilícita" | crime **material** |
+| **171-A** | "com o **fim** de obter vantagem ilícita" | há **divergência** |
+
+- Uma corrente vê crime **formal**: basta ofertar ou gerir com fraude e com essa finalidade. Receber o dinheiro é **exaurimento**.
+- Outra vê crime **material**: o trecho "em prejuízo alheio, induzindo ou mantendo alguém em erro" pediria a lesão.
+
+A redação com "fim de obter" favorece a **primeira**. O tema é novo, e o enunciado deve indicar o que pede.
+
+# Fronteiras
+
+| Crime | Marca principal | Pena |
+|---|---|---|
+| **171-A** | carteira ou operação com **ativos** e fraude | 4 a 8 anos e multa |
+| **171**, caput | fraude em geral, com vantagem e prejuízo | 1 a 5 anos e multa |
+| **171, § 2º-A** | fraude pelos **meios** eletrônicos ou de contato | 4 a 8 anos e multa |
+| **pirâmide** (Lei 1.521/1951, art. 2º, IX) | ganho ilícito contra o **povo** ou número **indeterminado** de pessoas | detenção, 6 meses a 2 anos, e multa |
+| crimes contra o **sistema financeiro** (Lei 7.492/1986) | gestão ou operação de **instituição financeira** ou equiparada | conforme o artigo |
+
+## A pirâmide
+
+O dinheiro de quem **entra** paga quem **entrou antes**. Não há negócio real que sustente o rendimento. Quando faltam novatos, a base desaba.
+
+:::doc Lei 1.521/1951, art. 2º, IX
+IX - obter ou **tentar** obter ganhos ilícitos em detrimento do **povo** ou de número **indeterminado** de pessoas mediante especulações ou processos fraudulentos ("**bola de neve**", "**cadeias**", "pichardismo" e quaisquer outros equivalentes);
+:::
+
+:::exemplo Vassouras do futuro
+**Durval** vende "cotas" de uma fábrica de **vassouras** inteligentes. A fábrica não existe. Quem indica três pessoas recebe parte do valor delas. É a **pirâmide**. Se a oferta envolver **carteira de criptoativos**, entra em discussão o **171-A**, mais específico e mais grave.
+:::
+
+A relação entre a pirâmide e o art. 171-A ainda divide a doutrina: há quem veja a lei antiga **superada** nas fraudes com ativos e quem admita a aplicação conforme o caso. O **STJ** já admitiu, no RHC 161.635, processo por **economia popular e estelionato** ao mesmo tempo, quando também havia vítimas **específicas**.
+
+:::cp ce
+Na pirâmide financeira, os pagamentos aos participantes antigos dependem da entrada de dinheiro dos novos.
+= C | Certo. É a característica que torna o esquema insustentável. A Lei 1.521/1951 menciona a "bola de neve" e outros processos equivalentes.
+:::
+
+# Quem julga
+
+| Situação | Justiça, em regra |
+|---|---|
+| pirâmide, como crime contra a **economia popular** | **Estadual** ou do DF |
+| fraude **entre particulares**, sem interesse da União | **Estadual** ou do DF |
+| **captação** de recursos ou oferta de investimento com crime contra o **sistema financeiro** | **Federal** |
+
+:::juris O que o STJ já decidiu
+No CC 170.392 (Terceira Seção, 10/6/2020), a pirâmide foi tratada como crime contra a **economia popular**, da Justiça **Estadual**. No CC 187.976 (10/8/2022) e no AgRg no CC 189.304 (13/12/2023), a presença de indícios de crime contra o **sistema financeiro** levou à Justiça **Federal**.
+:::
+
+A Lei 14.478/2022 **equiparou** a instituição financeira, para os crimes da Lei 7.492/1986, a pessoa jurídica que oferece serviços com ativos virtuais. Isso reforça a competência federal quando o caso envolve essa atividade.
+
+:::cp me
+Investiga-se somente uma pirâmide financeira contra número indeterminado de pessoas, sem indício de crime contra o sistema financeiro nem lesão à União. Segundo o STJ, a competência é da
+a) Justiça Federal, em qualquer caso.
+b) Justiça Eleitoral.
+c) Justiça comum estadual, ou do Distrito Federal.
+d) Justiça Militar.
+e) Justiça do Trabalho.
+= C | O crime contra a economia popular é, em regra, da Justiça comum estadual ou do DF. A Justiça Federal entra se houver crime contra o sistema financeiro ou interesse da União.
+:::
+
+# Pena, processo e lavagem
+
+| Tema | Art. 171-A |
+|---|---|
+| **Pena** | 4 a 8 anos e multa |
+| **Ação penal** | pública **incondicionada** |
+| **Fiança** pelo delegado | não |
+| **Suspensão condicional do processo** | não |
+| **Acordo de não persecução** | não: a mínima **é** de 4 anos |
+| Aumento por vítima **idosa** do art. 171, § 4º | o artigo **não** o repete; há posição contra a aplicação por analogia |
+| **Hediondo** | não |
+
+:::doc Lei 9.613/1998, art. 1º, § 4º (redação da Lei 14.478/2022)
+§ 4º A pena será aumentada de **1/3 (um terço) a 2/3 (dois terços)** se os crimes definidos nesta Lei forem cometidos de forma **reiterada**, por intermédio de **organização criminosa** ou por meio da utilização de **ativo virtual**.
+:::
+
+:::pegadinha Duas funções do ativo virtual
+No **171-A**, o ativo é a **isca** do golpe. Na **lavagem**, é o **caminho** para esconder dinheiro sujo. O aumento de 1/3 a 2/3 está na lei de lavagem, e não no Código Penal.
+:::
+
+:::cp ce
+A lei de lavagem de dinheiro prevê aumento de pena quando o crime é cometido por meio da utilização de ativo virtual.
+= C | Certo. O aumento, de um terço a dois terços, está no art. 1º, § 4º, da Lei 9.613/1998, com redação da Lei 14.478/2022.
+:::
+
+:::atencao O que guardar em uma denúncia de investimento falso
+Peça o **contrato**, o endereço da plataforma, os comprovantes de depósito, o **nome de quem convidou** e o código da **carteira digital**, que é aquela sequência longa de letras e números. Transferência de criptoativo deixa registro, e uma letra errada na cópia estraga a busca.
+:::
+
+# Resumo em pontos-chave
+
+- Art. **171-A**: 4 a 8 anos e multa.
+- **Organizar, gerir, ofertar, distribuir, intermediar**.
+- Ativos **virtuais**, **valores mobiliários** ou **financeiros**.
+- Pirâmide: Lei **1.521/1951**, art. 2º, IX.
+- Sistema financeiro: Justiça **Federal**.
+- Lavagem com ativo virtual: **1/3 a 2/3**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Comprar criptoativos para investimento próprio configura o crime do art. 171-A.
+= E | Errado. Investir não é crime. O tipo exige fraude, erro de alguém e o fim de obter vantagem ilícita em prejuízo alheio.
+:::
+
+:::cp me
+A pena do art. 171-A do Código Penal é de reclusão, de
+a) 1 a 5 anos, e multa.
+b) 2 a 6 anos, e multa.
+c) 3 a 8 anos, e multa.
+d) 4 a 8 anos, e multa.
+e) 6 a 10 anos, e multa.
+= D | A faixa de um a cinco anos é a do estelionato simples. A de dois a seis é a da receptação, e a de três a oito, a da receptação qualificada.
+:::
+
+:::cp ce
+O art. 171-A alcança apenas as fraudes com criptomoedas, sem incluir valores mobiliários.
+= E | Errado. O tipo menciona ativos virtuais, valores mobiliários ou quaisquer ativos financeiros. As ações de empresas, por exemplo, são valores mobiliários.
+:::
+
+:::cp me
+Segundo a Lei 14.478/2022, não se considera ativo virtual
+a) a representação digital de valor usada para investimento.
+b) a moeda nacional.
+c) a representação digital de valor negociável por meio eletrônico.
+d) a representação digital de valor usada para pagamentos.
+e) a representação digital de valor transferível por meio eletrônico.
+= B | A lei exclui a moeda nacional e as estrangeiras. As demais descrições reúnem partes do próprio conceito legal.
+:::
+
+:::cp ce
+O acordo de não persecução penal é cabível no art. 171-A, porque a pena mínima é inferior a quatro anos.
+= E | Errado. A pena mínima é igual a quatro anos. O art. 28-A do CPP exige que seja inferior.
+:::
+
+:::cp ce
+O Banco Central recebeu, por decreto, a competência para supervisionar as prestadoras de serviços de ativos virtuais.
+= C | Certo. É o conteúdo do Decreto 11.563/2023, que também preservou as competências da Comissão de Valores Mobiliários.
+:::
+
+:::cp me
+O esquema conhecido como "bola de neve", contra número indeterminado de pessoas, é mencionado expressamente
+a) na Lei de Drogas.
+b) no art. 180 do Código Penal.
+c) na Lei de Abuso de Autoridade.
+d) na lei dos crimes contra a economia popular.
+e) no Estatuto do Desarmamento.
+= D | O art. 2º, IX, da Lei 1.521/1951 cita "bola de neve", "cadeias" e processos equivalentes. A pena é de detenção, de seis meses a dois anos, e multa.
+:::
