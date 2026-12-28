@@ -1,0 +1,252 @@
+---
+id: pmd-pen-4-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a pessoa
+etapa: 05
+total: 25
+rotulo: Aula
+titulo: Homicídio V: culposo, perdão judicial e causas de aumento
+tempo: 60
+objetivos: Aplicar a forma culposa e distingui-la da do trânsito ; Usar as causas de aumento do § 4º ; Reconhecer o perdão judicial ; Aplicar o aumento por milícia e grupo de extermínio
+cobre: 975-4:5
+---
+# Introdução
+
+Nem toda morte tem intenção por trás. Há a que nasce de um descuido: a arma limpa com munição na câmara, a grua sem manutenção, o remédio trocado. O Código responde com uma pena muito menor e, às vezes, com **perdão**.
+
+Esta aula fecha o art. 121 com o homicídio **culposo**, as causas de **aumento** e um quadro que junta tudo. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Culposo**: detenção de **1 a 3 anos**. Não vai a júri.
+- No **trânsito**, aplica-se o Código de Trânsito (art. **302**): detenção de **2 a 4 anos**.
+- **Perdão judicial**: só no **culposo** (§ 5º).
+- Aumento de **1/3** no culposo: regra técnica, falta de **socorro**, não diminuir as consequências, **fuga** do flagrante.
+- Aumento de **1/3** no doloso: vítima **menor de 14** ou **maior de 60** anos.
+- **Milícia** privada ou **grupo de extermínio**: **1/3 à metade** (§ 6º).
+:::
+
+# Homicídio culposo
+
+:::doc Código Penal, art. 121, § 3º
+§ 3º Se o homicídio é **culposo**: Pena - detenção, de **um a três anos**.
+:::
+
+| Modalidade | Ideia | Exemplo |
+|---|---|---|
+| **Imprudência** | **fazer** o que não devia | brincar de apontar arma carregada |
+| **Negligência** | **deixar de fazer** o que devia | não revisar a corda do andaime |
+| **Imperícia** | falta de **técnica** na profissão | operar equipamento sem domínio |
+
+:::exemplo A arma na mesa
+**Laércio** mostra a pistola a um amigo, garante que está vazia e não confere a câmara. O disparo mata o amigo. Ele não quis nem aceitou a morte. Descumpriu um cuidado básico: homicídio **culposo**, por **imprudência**.
+:::
+
+| Ponto | Regra no culposo |
+|---|---|
+| **Tentativa** | **não** existe |
+| **Culpa da vítima** | **não** compensa a do agente; pode reduzir a pena-base |
+| **Coautoria** | **possível**; **participação**, em regra, não |
+| **Hediondo** | **não** |
+| **Suspensão condicional do processo** | **cabível** na forma simples, com mínimo de 1 ano (Lei 9.099/1995, art. 89) |
+
+:::cp ce
+O homicídio culposo com pena mínima de um ano, sem causa de aumento, admite, em tese, a suspensão condicional do processo.
+= C | Certo. O art. 89 da Lei 9.099/1995 alcança crimes com pena mínima igual ou inferior a um ano. Os demais requisitos do artigo também precisam estar presentes.
+:::
+
+:::pegadinha Culpa consciente e dolo eventual
+Nos dois, o agente **prevê** a morte. Na **culpa consciente**, confia que ela **não** virá. No **dolo eventual**, **aceita** o risco e segue. A diferença leva o caso a **1 a 3 anos** ou a **6 a 20**.
+:::
+
+:::cp ce
+Se a vítima também foi imprudente, sua culpa se compensa com a do autor, e o homicídio culposo desaparece.
+= E | Errado. Não há compensação de culpas no Direito Penal. O comportamento da vítima influi na pena-base. Só a culpa exclusiva dela afasta o crime do agente.
+:::
+
+# No trânsito
+
+| | **Código Penal**, art. 121, § 3º | **Código de Trânsito**, art. 302 |
+|---|---|---|
+| Quando | qualquer situação **fora** da direção de veículo | **na direção** de veículo automotor |
+| Pena | detenção de **1 a 3** anos | detenção de **2 a 4** anos e **suspensão** da habilitação |
+| Com **álcool** ou droga | sem regra própria | reclusão de **5 a 8** anos (§ 3º) |
+
+:::exemplo Mesmo descuido, leis diferentes
+**Rute** atropela e mata um pedestre por estar no celular: **Código de Trânsito**. O mecânico **Josué** esquece o carro sem calço, o veículo desce a rampa e mata um cliente: **Código Penal**, pois ninguém **dirigia**.
+:::
+
+Racha, embriaguez e velocidade extrema podem, conforme as provas, indicar **dolo eventual**. Nesse caso, a acusação é de homicídio **doloso**, e o julgamento vai ao **júri**.
+
+:::cp me
+Motorista, sem álcool ou drogas, distrai-se e mata um ciclista. Aplica-se
+a) o art. 121, § 3º, do Código Penal.
+b) o art. 121, caput, do Código Penal.
+c) a lesão corporal seguida de morte.
+d) o art. 132 do Código Penal.
+e) o art. 302 do Código de Trânsito.
+= E | A lei especial cuida do homicídio culposo praticado na direção de veículo automotor, com detenção de dois a quatro anos.
+:::
+
+# Aumentos do § 4º
+
+:::doc Código Penal, art. 121, § 4º
+§ 4º No homicídio **culposo**, a pena é aumentada de **1/3**, se o crime resulta de inobservância de **regra técnica** de profissão, arte ou ofício, ou se o agente **deixa de prestar imediato socorro** à vítima, **não procura diminuir as conseqüências** do seu ato, ou **foge para evitar prisão em flagrante**. Sendo **doloso** o homicídio, a pena é aumentada de **1/3** se o crime é praticado contra pessoa **menor de 14** ou **maior de 60** anos.
+:::
+
+| Causa de aumento de 1/3 | Vale para o homicídio |
+|---|---|
+| descumprir **regra técnica** | **culposo** |
+| não prestar **socorro** imediato | **culposo** |
+| não procurar **diminuir** as consequências | **culposo** |
+| **fugir** para evitar o flagrante | **culposo** |
+| vítima **menor de 14** ou **maior de 60** anos | **doloso** |
+
+:::pegadinha Regra técnica e imperícia
+Na **imperícia**, o agente **não domina** a técnica. No aumento, ele **conhece** a regra e a **despreza**. O mesmo descuido não pode ser usado **duas vezes**. O **STF**, no HC 95.078 (Segunda Turma, 2009), afastou o aumento porque a única falha apontada já servia para caracterizar a culpa.
+:::
+
+:::juris Vítima morta na hora
+No HC 84.380 (2005), a Segunda Turma do **STF** manteve o aumento pela falta de socorro, embora a defesa alegasse morte **imediata**. Não cabe ao autor do fato **avaliar** se o socorro seria útil.
+:::
+
+## Menor de 14 anos: aumento ou qualificadora
+
+Desde a Lei 14.344/2022, a vítima menor de **14** anos **qualifica** o homicídio doloso (§ 2º, IX). A mesma idade não pode **qualificar** e **aumentar** ao mesmo tempo. Para a vítima maior de **60**, o aumento de 1/3 segue com espaço normal.
+
+
+:::exemplo Vítima de 72 anos
+**Ademir** mata, por **herança**, uma tia de **72 anos**. Qualificadora do motivo torpe: a partir de **12 anos**. Aumento de **1/3** pela idade: **16 anos**, partindo do mínimo. O autor precisa **saber** que a vítima tinha mais de 60 anos.
+:::
+
+:::cp ce
+No homicídio culposo, a pena aumenta em um terço se a vítima é maior de 60 anos.
+= E | Errado. O aumento pela idade da vítima vale para o homicídio doloso. No culposo, o § 4º trata de regra técnica, socorro, consequências e fuga.
+:::
+
+# Perdão judicial
+
+:::doc Código Penal, art. 121, § 5º
+§ 5º - Na hipótese de homicídio **culposo**, o juiz poderá deixar de aplicar a pena, se as **conseqüências da infração atingirem o próprio agente** de forma **tão grave** que a sanção penal se torne **desnecessária**.
+:::
+
+| Ponto | Regra |
+|---|---|
+| Cabe no **doloso**? | **não** |
+| Consequências | **físicas** ou **morais** |
+| Efeito | **extingue** a punibilidade (art. 107, IX) |
+| Natureza da sentença | **declaratória** (STJ, Súmula **18**) |
+| Gera reincidência? | **não** (art. 120) |
+
+:::exemplo O pai e a telha solta
+**Osmar** conserta o telhado de casa e deixa uma telha mal presa. Ela cai e mata o próprio filho, de **2 anos**. Houve culpa. A dor que ele carregará torna a pena **desnecessária**. O juiz pode conceder o **perdão**.
+:::
+
+:::juris Perdão no trânsito
+A jurisprudência também admite o perdão judicial no homicídio culposo do **Código de Trânsito**. O **STJ**, no REsp 1.444.699 (Sexta Turma, 1º/6/2017), lembrou que, com mais de uma vítima no mesmo acidente, o vínculo é examinado em relação a **cada uma**.
+:::
+
+:::atencao Vínculo e sofrimento
+Não basta conhecer a vítima. É preciso demonstrar **abalo** real e grave, como a morte de filho, cônjuge ou alguém de forte ligação com o agente, ou lesões sérias nele próprio.
+:::
+
+:::cp me
+O perdão judicial do art. 121, § 5º,
+a) cabe no homicídio doloso privilegiado.
+b) cabe no homicídio culposo e extingue a punibilidade.
+c) depende da aceitação da família da vítima.
+d) reduz a pena de um sexto a um terço.
+e) gera reincidência, mas afasta a prisão.
+= B | Ele exige consequências tão graves para o próprio agente que a pena se torne desnecessária. A punibilidade se extingue, conforme o art. 107, IX.
+:::
+
+# Milícia e grupo de extermínio
+
+:::doc Código Penal, art. 121, § 6º
+§ 6º A pena é aumentada de **1/3 (um terço) até a metade** se o crime for praticado por **milícia privada**, sob o pretexto de prestação de serviço de segurança, ou por **grupo de extermínio**.
+:::
+
+| Regra | Alcance |
+|---|---|
+| **§ 6º** (2012) | aumento para milícia "de segurança" e grupo de extermínio |
+| **§ 2º-D** (2026) | pena própria de **20 a 40 anos** para integrante de organização ultraviolenta, grupo paramilitar ou milícia privada, **no contexto** da Lei 15.358/2026 |
+
+:::exemplo Segurança cobrada à força
+Um grupo cobra "taxa de segurança" de comerciantes. Um deles se recusa e é morto. Há homicídio com aumento do **§ 6º**. Se a prova mostrar atuação nos termos da Lei **15.358/2026**, entra a pena própria do **§ 2º-D**.
+:::
+
+# O art. 121 em uma tabela
+
+| Forma | Pena | Hediondo? | Quem julga |
+|---|---|---|---|
+| **Simples** | 6 a 20 | não, salvo grupo de extermínio | júri |
+| **Privilegiado** | reduz 1/6 a 1/3 | não | júri |
+| **Qualificado** | 12 a 30 | **sim** | júri |
+| **Híbrido** | 12 a 30, com redução | não | júri |
+| **Culposo** | 1 a 3 (detenção) | não | juiz singular |
+
+:::macete A escada das penas
+**1 a 3** (culpa), **6 a 20** (simples), **12 a 30** (qualificado), **20 a 40** (feminicídio, vicaricídio e organização ultraviolenta).
+:::
+
+# Resumo em pontos-chave
+
+- Culposo: **1 a 3** anos, sem tentativa e sem compensação de culpas.
+- Na direção de veículo: **Código de Trânsito**.
+- **§ 4º**: 1/3 no culposo por falta de socorro, fuga e outros; 1/3 no doloso pela idade.
+- **Perdão judicial**: só no culposo. Extingue a punibilidade.
+- **§ 6º**: milícia e extermínio, 1/3 à metade.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um armeiro, por descuido, provoca disparo que mata um cliente e foge para não ser preso. O homicídio é
+a) doloso, porque a fuga demonstra a intenção de matar.
+b) culposo, sem nenhum aumento.
+c) culposo, com aumento de um terço pela fuga.
+d) qualificado pela conexão.
+e) privilegiado.
+= C | A fuga posterior não transforma culpa em dolo. Ela é causa de aumento prevista no § 4º, quando feita para evitar a prisão em flagrante.
+:::
+
+:::cp ce
+A tentativa de homicídio culposo é punida com redução de um a dois terços.
+= E | Errado. Não existe tentativa em crime culposo, pois o agente não quer o resultado. Se a vítima só se fere, há lesão corporal culposa.
+:::
+
+:::cp ce
+O perdão judicial pode alcançar quem mata culposamente o próprio filho.
+= C | Certo. O sofrimento do agente pode tornar a pena desnecessária. O juiz examina a gravidade das consequências no caso concreto.
+:::
+
+:::cp me
+Homicídio doloso praticado contra vítima de 65 anos, idade conhecida pelo autor. A pena
+a) não se altera pela idade.
+b) é aumentada de metade.
+c) é dobrada.
+d) é aumentada de um terço.
+e) é aumentada de dois terços.
+= D | O § 4º, na parte final, prevê o aumento de um terço quando a vítima é maior de sessenta anos.
+:::
+
+:::cp ce
+O homicídio culposo praticado por profissional que contrariou regra técnica é julgado pelo Tribunal do Júri.
+= E | Errado. O júri julga os crimes dolosos contra a vida. O homicídio culposo é julgado por juiz singular, ainda que haja causa de aumento.
+:::
+
+:::cp me
+O aumento de um terço até a metade previsto no § 6º se aplica ao homicídio praticado por
+a) milícia privada, sob pretexto de serviço de segurança.
+b) agente público em serviço.
+c) ascendente da vítima.
+d) motorista embriagado.
+e) profissional que descumpre regra técnica.
+= A | O parágrafo cita a milícia privada e o grupo de extermínio. As demais opções têm regras próprias ou nenhuma previsão nesse ponto.
+:::

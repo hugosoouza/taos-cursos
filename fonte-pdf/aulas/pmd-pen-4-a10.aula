@@ -1,0 +1,235 @@
+---
+id: pmd-pen-4-a10
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a pessoa
+etapa: 10
+total: 25
+rotulo: Aula
+titulo: Aborto II: hipóteses não punidas e jurisprudência
+tempo: 60
+objetivos: Aplicar as hipóteses do art. 128 ; Conhecer a ADPF 54 e as decisões recentes ; Resolver concursos entre aborto e outros crimes ; Entender o sigilo profissional
+cobre: 975-4:10
+---
+# Introdução
+
+A regra é punir. O Código e o STF abriram **três** portas de saída: risco para a **vida** da gestante, gravidez por **estupro** e feto com **anencefalia**.
+
+Em cada porta, há um porteiro com exigências próprias: quem pode fazer, se precisa de consentimento, se precisa de ordem judicial. A prova adora trocar os porteiros. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Aborto necessário** (art. 128, I): risco de **vida**, feito por **médico**. **Dispensa** consentimento.
+- **Gravidez por estupro** (art. 128, II): feito por **médico**, **com** consentimento.
+- **Anencefalia**: **ADPF 54**, STF, 2012.
+- **Nenhum** dos casos exige autorização **judicial**.
+- Doença grave do feto, sozinha, ou falta de dinheiro **não** estão na lista.
+:::
+
+# O art. 128
+
+:::doc Código Penal, art. 128
+Art. 128 - **Não se pune** o aborto praticado por **médico**: I - se **não há outro meio** de salvar a **vida** da gestante; II - se a gravidez resulta de **estupro** e o aborto é precedido de **consentimento** da gestante ou, quando incapaz, de seu **representante legal**.
+:::
+
+| | **Aborto necessário** (I) | **Gravidez por estupro** (II) |
+|---|---|---|
+| Outro nome | **terapêutico** | **humanitário** ou sentimental |
+| Motivo | salvar a **vida** | a gravidez veio de **estupro** |
+| Quem faz | **médico** | **médico** |
+| Consentimento | **dispensado** | **exigido** (gestante ou representante) |
+| Autorização judicial | **não** | **não** |
+
+:::macete Vida não pede assinatura
+Risco de **vida**: age-se já. **Estupro**: só com o **consentimento**.
+:::
+
+:::cp ce
+O aborto necessário, para salvar a vida da gestante, depende de autorização do juiz.
+= E | Errado. O art. 128, I, não exige autorização judicial nem consentimento. Basta que não haja outro meio de salvar a vida da gestante e que o ato seja praticado por médico.
+:::
+
+# Aborto necessário
+
+| Requisito | Explicação |
+|---|---|
+| perigo para a **vida** | risco só para a **saúde** não basta, pela letra da lei |
+| **único** meio | não há outro tratamento capaz de salvá-la |
+| **médico** | qualquer médico |
+
+:::exemplo Se não houver médico
+Em lugar isolado, a **enfermeira** é a única profissional presente, e a gestante vai **morrer** se nada for feito. A enfermeira **não** está no art. 128, que fala em médico. Ainda assim, pode estar amparada pelo **estado de necessidade** (arts. 23, I, e 24).
+:::
+
+# Gravidez resultante de estupro
+
+| Pergunta | Resposta |
+|---|---|
+| Precisa de **condenação** do estuprador? | **não** |
+| Precisa de **autorização judicial**? | **não** |
+| Vale para **estupro de vulnerável**? | **sim** |
+| O **Código Penal** exige boletim de ocorrência? | **não** |
+| O Código fixa **limite de semanas**? | **não** |
+
+O estupro de **vulnerável** (art. 217-A) alcança a menor de **14 anos**, mesmo que ela diga ter consentido com o ato. A gravidez de uma menina de 12 anos resulta, por lei, de **estupro**.
+
+:::exemplo A vítima procura o hospital
+**Marina**, vítima de estupro, procura um hospital e pede a interrupção da gravidez. O médico **pode** realizá-la com o consentimento dela. A Lei **12.845/2013** obriga os hospitais da rede do SUS ao atendimento imediato e integral da vítima de violência sexual.
+:::
+
+:::pegadinha O médico enganado
+A mulher **mente** que foi estuprada, e o médico, com base em elementos razoáveis, acredita. Ele agiu em **erro** plenamente justificado pelas circunstâncias (art. 20, § 1º) e fica **isento de pena**. **Ela** responde pelo art. **124**.
+:::
+
+:::cp me
+Para o aborto em gravidez resultante de estupro, o Código Penal exige
+a) sentença condenatória do estuprador.
+b) alvará judicial.
+c) médico e consentimento da gestante ou de seu representante legal.
+d) laudo de três peritos.
+e) autorização do Ministério Público.
+= C | São os requisitos do art. 128, II. As outras exigências não constam da lei penal.
+:::
+
+# Anencefalia
+
+:::juris STF, ADPF 54 (12/4/2012)
+O Plenário declarou **inconstitucional** interpretar como crime a interrupção da gravidez de feto **anencéfalo**. Sem cérebro e sem possibilidade de vida fora do útero, não há **vida** a ser protegida pelos arts. 124, 126 e 128.
+:::
+
+| Situação do feto | Conduta |
+|---|---|
+| **anencefalia** diagnosticada por médico | **não** é crime |
+| **outra** doença ou deficiência | **não** está no art. 128 nem na ADPF 54 |
+
+:::atencao Deficiência não autoriza
+O aborto por o feto ter **deficiência** ou doença tratável é **crime**. O Brasil não adota o chamado aborto **eugênico**. O **econômico**, por falta de recursos, também é crime.
+:::
+
+:::cp ce
+Segundo o STF, a interrupção da gravidez de feto anencéfalo não configura crime de aborto.
+= C | Certo. É o resultado da ADPF 54, julgada em 2012. O Tribunal entendeu que não há possibilidade de vida extrauterina a proteger.
+:::
+
+# O que mais o STF discute
+
+| Processo | Assunto | Situação |
+|---|---|---|
+| **HC 124.306** (2016) | Primeira Turma, caso concreto: afastou **prisão preventiva** e questionou a punição do aborto no **1º trimestre** | vale para **aquele** caso; não mudou a lei |
+| **ADPF 442** | descriminalização até a **12ª semana** | dois votos favoráveis; julgamento **suspenso** em outubro de 2025 por pedido de destaque |
+| **ADPF 1.207** | aborto legal realizado por **enfermeiros** | a liminar que permitia foi **derrubada** pelo Plenário em outubro de **2025** |
+| **ADPF 1.141** | resolução do Conselho Federal de Medicina sobre gestação acima de **22 semanas** | resolução **suspensa** por liminar desde maio de 2024 |
+
+:::pegadinha Lei em vigor
+Voto **não** é decisão final. Enquanto o julgamento da ADPF 442 não terminar, os arts. **124 e 126** continuam em vigor, para qualquer fase da gravidez.
+:::
+
+:::cp ce
+Em razão da ADPF 442, o aborto até a 12ª semana deixou de ser crime no Brasil.
+= E | Errado. O julgamento foi suspenso com dois votos, sem decisão final. Os arts. 124 e 126 do Código Penal continuam em vigor.
+:::
+
+# Sigilo do profissional de saúde
+
+:::juris STJ, HC 783.927/MG (Sexta Turma, 14/3/2023)
+O médico que atende paciente com sinais de aborto provocado **não** pode acionar a polícia contra ela. Ele é **confidente necessário** e está proibido de revelar o segredo. O processo iniciado com essa quebra de sigilo foi **trancado**.
+:::
+
+:::exemplo A chamada do hospital
+Um médico telefona e informa que uma paciente em atendimento teria provocado aborto. A guarnição **não** interroga a mulher no leito nem busca seu prontuário por conta própria. Registra o que recebeu e comunica à autoridade policial, que avaliará a **licitude** da informação. A prioridade é a **saúde** da paciente.
+:::
+
+:::exemplo O outro lado do sigilo
+Se a própria paciente **autoriza**, ou se a informação chega à polícia por **outra fonte** lícita, a discussão muda. O que o tribunal afastou foi o uso do **segredo** revelado por quem tinha o dever de guardá-lo.
+:::
+
+:::atencao Violência sexual é diferente
+Nos casos de **violência contra a mulher**, há regras de **notificação** e comunicação para proteger a **vítima**, e não para acusá-la.
+:::
+
+# Aborto e outros crimes
+
+| Conduta | Enquadramento |
+|---|---|
+| **matar** a gestante sabendo da gravidez | **homicídio** ou **feminicídio** em **concurso formal** com **aborto** sem consentimento |
+| **agredir** a gestante, sem saber da gravidez | lesão corporal, **sem** aborto |
+| **agredir** sabendo, **sem querer** o aborto, que ocorre por **culpa** | lesão **gravíssima** (art. 129, § 2º, V) |
+| **agredir** para interromper a gravidez | **aborto** do art. **125** |
+| provocar o aborto de **gêmeos**, sabendo que são dois | **dois** crimes, em concurso formal |
+| **anunciar** meio abortivo | contravenção penal (Decreto-Lei 3.688/1941, art. 20) |
+
+:::exemplo A mesma agressão, três respostas
+**Jorge** chuta a companheira grávida. **Situação 1**: ele **quer** que ela perca o bebê: **aborto** do art. 125. **Situação 2**: sabe da gravidez, quer apenas **ferir**, e a perda ocorre por **culpa**: **lesão gravíssima**. **Situação 3**: ninguém sabia da gravidez, nem ele poderia saber: **lesão corporal**, sem o resultado do aborto.
+:::
+
+:::cp me
+O agente agride a mulher que sabe estar grávida, querendo apenas feri-la, e causa, por culpa, a perda do bebê. Responde por
+a) aborto sem consentimento.
+b) aborto culposo.
+c) lesão corporal leve.
+d) lesão corporal gravíssima, qualificada pelo aborto.
+e) infanticídio.
+= D | O dolo foi de lesão, e o aborto veio por culpa. É o resultado previsto no art. 129, § 2º, V, do Código Penal.
+:::
+
+# Resumo em pontos-chave
+
+- **Risco de vida**: médico, sem consentimento, sem juiz.
+- **Estupro**: médico, **com** consentimento, sem juiz e sem condenação.
+- **Anencefalia**: ADPF 54.
+- **ADPF 442**: sem decisão final. A lei continua.
+- Médico **não** pode denunciar a paciente (STJ, HC 783.927).
+- Dolo de ferir com aborto **culposo**: lesão **gravíssima**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+**Não** depende do consentimento da gestante o aborto
+a) necessário para salvar a vida dela, sem outro meio.
+b) em gravidez resultante de estupro.
+c) por razões econômicas.
+d) de feto com deficiência.
+e) pedido pelo pai da criança.
+= A | O art. 128, I, não menciona o consentimento, por causa da urgência em salvar a vida. No inciso II, ele é exigido.
+:::
+
+:::cp ce
+O aborto em caso de estupro só pode ser realizado depois da condenação do agressor.
+= E | Errado. A lei não exige processo nem sentença. O médico deve ter elementos razoáveis sobre a origem da gravidez e obter o consentimento.
+:::
+
+:::cp ce
+O médico pode comunicar à polícia que a paciente atendida provocou aborto em si mesma, sem violar o sigilo.
+= E | Errado. A Sexta Turma do STJ, no HC 783.927, considerou o médico confidente necessário e ilícita a prova obtida com a quebra do sigilo.
+:::
+
+:::cp me
+A gestante descobre que o feto tem deficiência física e, por isso, consente no aborto feito por médico. O fato
+a) não é punível, com base na ADPF 54.
+b) é crime, porque a hipótese não está entre as não punidas.
+c) não é punível, por ser aborto necessário.
+d) é crime apenas para o médico.
+e) depende de autorização judicial para ser crime.
+= B | A ADPF 54 trata da anencefalia. A deficiência do feto não autoriza a interrupção. A gestante responde pelo art. 124, e o médico, pelo art. 126.
+:::
+
+:::cp ce
+Quem mata mulher que sabe estar grávida responde apenas pelo crime contra ela, pois o aborto fica absorvido.
+= E | Errado. Há dois bens jurídicos: a vida da mulher e a vida intrauterina. O agente responde também pelo aborto sem consentimento, em concurso.
+:::
+
+:::cp me
+Gravidez de menina de 12 anos. Quanto à hipótese do art. 128, II, do Código Penal, é correto afirmar que
+a) a hipótese não se aplica, se a menina disser que consentiu no ato sexual.
+b) a interrupção depende da condenação prévia do autor.
+c) somente o juiz pode consentir.
+d) a hipótese só vale para maiores de 14 anos.
+e) a gravidez resulta de estupro de vulnerável e exige consentimento do representante legal.
+= E | Relação sexual com menor de 14 anos é estupro de vulnerável, do art. 217-A. O inciso II menciona o representante legal da gestante incapaz.
+:::

@@ -1,0 +1,260 @@
+---
+id: pmd-pen-4-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a pessoa
+etapa: 01
+total: 25
+rotulo: Aula
+titulo: Homicídio I: elementos do crime, forma simples e competência
+tempo: 60
+objetivos: Identificar os elementos do homicídio ; Fixar quando a vida começa e termina para o Direito Penal ; Reconhecer consumação, tentativa e crime impossível ; Saber quem julga o homicídio
+cobre: 975-4:1
+---
+# Introdução
+
+O Código Penal tem artigos longos, cheios de vírgulas, incisos e exceções. E tem o art. 121, que começa com **duas palavras**: "matar alguém". O texto é curto, e o bem protegido é o mais valioso de todos: a vida.
+
+As duas palavras rendem **cinco aulas**. Nesta primeira estão a base do crime, a forma **simples** e quem julga. Privilégio, qualificadoras e a forma culposa vêm nas próximas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Homicídio **simples**: reclusão de **6 a 20 anos**.
+- **Alguém**: pessoa já nascida ou **em nascimento**. Antes do parto, o crime é **aborto**.
+- **Morte**: cessação da atividade **encefálica** (Lei 9.434/1997).
+- Homicídio **doloso** é julgado pelo **Tribunal do Júri**. **Culposo**, não.
+- Homicídio simples só é **hediondo** se praticado em atividade típica de **grupo de extermínio**.
+:::
+
+# O tipo penal
+
+:::doc Código Penal, art. 121, caput
+Art. 121. **Matar alguém**: Pena - reclusão, de **seis a vinte anos**.
+:::
+
+| Elemento | No homicídio |
+|---|---|
+| **Bem jurídico** | a **vida** humana fora do útero |
+| **Sujeito ativo** | **qualquer pessoa** (crime comum) |
+| **Sujeito passivo** | **qualquer pessoa** viva |
+| **Conduta** | **matar**, por qualquer meio (crime de forma livre) |
+| **Elemento subjetivo** | **dolo**, direto ou eventual; há forma **culposa** no § 3º |
+| **Consumação** | com a **morte** |
+| **Ação penal** | pública **incondicionada** |
+
+## Matar por qualquer meio
+
+| Meio | Exemplo |
+|---|---|
+| **direto** | disparo, facada |
+| **indireto** | atiçar um cão feroz contra a vítima |
+| **por omissão** | quem tem o dever de agir e deixa a vítima morrer (art. 13, § 2º) |
+| **psíquico** | provocar susto intenso em pessoa que se sabe cardíaca, com a intenção de matar |
+
+:::exemplo O salva-vidas de braços cruzados
+**Renan** é salva-vidas de um clube. Vê um banhista se afogar, reconhece um desafeto e decide não entrar na água. O banhista morre. **Renan** tinha o **dever de agir** e podia fazê-lo. Responde por **homicídio doloso**, praticado por omissão. Um frequentador qualquer que nada fizesse responderia por **omissão de socorro** (art. 135).
+:::
+
+:::cp me
+O homicídio é crime comum porque
+a) acontece com frequência.
+b) atinge somente civis.
+c) pode ser praticado por qualquer pessoa.
+d) é julgado pela Justiça Comum em todos os casos.
+e) só admite a forma dolosa.
+= C | Crime comum é o que não exige condição especial do sujeito ativo. A classificação nada tem com frequência ou com competência.
+:::
+
+# Quando a vida começa e termina
+
+A expressão "alguém" exige uma pessoa **viva**. As duas pontas da vida definem qual é o crime.
+
+| Momento | Crime de quem mata |
+|---|---|
+| **antes** do início do parto | **aborto** (arts. 124 a 126) |
+| **durante** o parto ou depois | **homicídio** |
+| durante o parto ou logo após, pela **mãe**, sob influência do **estado puerperal** | **infanticídio** (art. 123) |
+| **depois** da morte | não há homicídio; pode haver crime contra o **cadáver** (arts. 211 e 212) |
+
+A **morte** ocorre com o fim da atividade **encefálica**. É o critério da Lei 9.434/1997, art. 3º, que trata de transplantes.
+
+:::atencao Doente terminal também é alguém
+A lei protege a vida de quem tem **anos** ou **minutos** pela frente. Matar pessoa em estado terminal é homicídio. O **motivo** pode reduzir a pena, como você verá na próxima aula.
+:::
+
+:::exemplo O tiro no homem que já estava morto
+**Valter** entra no quarto do rival e atira três vezes. A perícia conclui que a vítima havia morrido de infarto **duas horas antes**. Não se mata quem já morreu: é **crime impossível**, por absoluta impropriedade do **objeto** (art. 17). **Valter** não responde por tentativa de homicídio.
+:::
+
+:::cp ce
+Quem mata o feto antes do início do parto pratica homicídio.
+= E | Errado. Antes do parto, a vida protegida é a intrauterina, e o crime é o aborto. O homicídio exige pessoa já nascida ou em processo de nascimento.
+:::
+
+# Dolo
+
+| Espécie | O agente |
+|---|---|
+| **Dolo direto** | **quer** a morte |
+| **Dolo eventual** | **assume o risco** de matar |
+
+A intenção de matar tem nome: ***animus necandi***. Ela separa crimes que por fora se parecem.
+
+| Intenção | Resultado | Crime |
+|---|---|---|
+| matar | morte | **homicídio** consumado |
+| matar | vítima sobrevive | **tentativa** de homicídio |
+| ferir | lesão | **lesão corporal** |
+| ferir | morte **não** querida nem aceita | **lesão corporal seguida de morte** (art. 129, § 3º) |
+| roubar | morte causada pela violência | **latrocínio** (art. 157, § 3º, II) |
+
+:::macete Como se descobre a intenção
+Ninguém lê pensamento. O dolo se conclui pelo que se vê: **arma** usada, **região** do corpo atingida, **número** de golpes, **distância**, frases ditas antes e **o que fez o agente parar**.
+:::
+
+:::exemplo Cinco facadas e uma ambulância
+**Otávio** dá cinco facadas no peito de um vizinho e foge ao ouvir a sirene. A vítima é operada e sobrevive. Golpes repetidos em região vital indicam intenção de **matar**. É **tentativa** de homicídio, e não lesão corporal grave.
+:::
+
+:::cp ce
+Se o agente queria apenas ferir e a vítima morre em razão das lesões, sem que ele quisesse ou aceitasse a morte, o crime é homicídio doloso.
+= E | Errado. É lesão corporal seguida de morte, do art. 129, § 3º. Há dolo na lesão e culpa na morte.
+:::
+
+# Consumação e tentativa
+
+O homicídio é crime **material** e **instantâneo de efeitos permanentes**. Consuma-se com a **morte**, mesmo que ela venha dias depois dos golpes.
+
+| Tentativa | O que acontece |
+|---|---|
+| **Branca** (incruenta) | a vítima **não** é atingida |
+| **Vermelha** (cruenta) | a vítima é **ferida** |
+| **Perfeita** (crime falho) | o agente fez **tudo** o que pretendia |
+| **Imperfeita** | o agente foi **interrompido** |
+
+A redução da tentativa vai de **1/3 a 2/3** e é maior quanto mais longe o agente ficou da morte.
+
+:::exemplo Desistência voluntária
+**Lauro**, querendo matar, acerta um tiro na perna da vítima. Tem mais cinco munições e a vítima caída à sua frente. Muda de ideia e vai embora. Houve **desistência voluntária** (art. 15): ele responde só pelos atos **já praticados**, isto é, a **lesão corporal**, e não por tentativa de homicídio.
+:::
+
+A prova da morte se faz pelo **exame de corpo de delito**. Se o corpo desapareceu, a prova **testemunhal** pode suprir a falta (Código de Processo Penal, art. 167).
+
+:::cp me
+O agente dispara contra a vítima com intenção de matar, erra todos os tiros e é preso. Houve
+a) crime impossível.
+b) tentativa branca de homicídio.
+c) lesão corporal tentada.
+d) desistência voluntária.
+e) fato sem relevância penal.
+= B | Na tentativa branca, a vítima não é atingida. A execução começou, e a morte não ocorreu por motivo alheio à vontade do agente.
+:::
+
+# Quem julga
+
+:::doc Constituição Federal, art. 5º, XXXVIII, d
+XXXVIII - é reconhecida a instituição do **júri** [...] assegurados: [...] d) a competência para o julgamento dos crimes **dolosos contra a vida**;
+:::
+
+| Situação | Quem julga |
+|---|---|
+| homicídio **doloso**, consumado ou tentado | **Tribunal do Júri** |
+| homicídio **culposo** | juiz **singular** |
+| **latrocínio** | juiz **singular** (STF, Súmula **603**) |
+| policial militar em serviço que mata **civil**, com dolo | **Tribunal do Júri** (Código Penal Militar, art. 9º, § 1º) |
+| policial militar da ativa que mata **outro militar** da ativa, com dolo | **Justiça Militar**, se houver ligação com o serviço ou a função |
+
+:::juris STF, Tema 1.068
+A soberania das decisões do júri autoriza a **execução imediata** da condenação imposta pelos jurados, **independentemente do total da pena** aplicada.
+:::
+
+:::juris STJ, CC 218.865/DF (Terceira Seção, 8/4/2026)
+O **feminicídio** praticado por militar contra militar, por motivo pessoal e de gênero, vai ao **Tribunal do Júri**, mesmo que tenha ocorrido dentro do quartel. A condição de militar e o local, sozinhos, não bastam para levar o caso à Justiça Militar.
+:::
+
+:::atencao Homicídio ligado a facção
+A **Lei 15.358/2026** (art. 2º, § 8º) mandou para **Varas Criminais Colegiadas** os homicídios praticados por membros de organização criminosa **ultraviolenta**, grupo paramilitar ou milícia privada, quando **conexos** aos crimes que ela criou. A validade dessa regra diante da competência constitucional do júri é objeto de debate.
+:::
+
+## Homicídio simples e hediondo
+
+Em regra, o homicídio **simples não** é hediondo. A Lei 8.072/1990 (art. 1º, I) abre uma exceção: quando praticado em **atividade típica de grupo de extermínio**, **ainda que por um só agente**.
+
+| Homicídio | Hediondo? |
+|---|---|
+| **simples** | **não**, salvo atividade típica de grupo de extermínio |
+| **qualificado** | **sim** |
+| **culposo** | **não** |
+
+:::cp ce
+O homicídio simples pode ser hediondo, se praticado em atividade típica de grupo de extermínio, mesmo por um só agente.
+= C | Certo. É a exceção prevista no art. 1º, I, da Lei 8.072/1990. Fora dela, a forma simples não é hedionda.
+:::
+
+# Na ocorrência
+
+:::exemplo Primeiro a chegar
+A guarnição encontra um homem caído, com ferimento de arma de fogo. **Primeiro**, verifica a segurança e aciona o **socorro**. Constatada a morte, **isola** o local e não mexe no corpo, na arma nem nos estojos até a chegada da perícia (Código de Processo Penal, art. 6º, I, e art. 169). Depois, identifica testemunhas e registra quem entrou na área.
+:::
+
+# Resumo em pontos-chave
+
+- **Matar alguém**: 6 a 20 anos, crime comum, material, de forma livre.
+- Antes do parto: **aborto**. Do parto em diante: **homicídio** ou **infanticídio**.
+- Morte: fim da atividade **encefálica**.
+- Quem quer só ferir e causa a morte: **lesão seguida de morte**.
+- Doloso: **júri**. Culposo e latrocínio: juiz singular.
+- Simples só é hediondo em atividade de **grupo de extermínio**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um homem atira contra o desafeto, que já estava morto havia horas, sem saber disso. O fato caracteriza, quanto ao homicídio,
+a) tentativa branca.
+b) homicídio consumado.
+c) homicídio culposo.
+d) arrependimento posterior.
+e) crime impossível, por absoluta impropriedade do objeto.
+= E | O homicídio exige vítima viva. Sem ela, a consumação era impossível desde o início, e o art. 17 afasta a tentativa.
+:::
+
+:::cp ce
+O latrocínio é julgado pelo Tribunal do Júri, porque resulta em morte.
+= E | Errado. A Súmula 603 do STF atribui o julgamento ao juiz singular. O latrocínio é crime contra o patrimônio, e o júri julga os dolosos contra a vida.
+:::
+
+:::cp ce
+A guarda do local e a preservação dos vestígios cabem à guarnição que chega primeiro, até a atuação da perícia.
+= C | Certo. O art. 169 do Código de Processo Penal exige que o estado das coisas não se altere até a chegada dos peritos. O isolamento garante essa preservação.
+:::
+
+:::cp me
+Policial militar da ativa, durante o serviço, mata um civil com dolo. O julgamento cabe
+a) à Justiça Militar da União.
+b) ao Conselho de Disciplina.
+c) ao Superior Tribunal de Justiça.
+d) ao Tribunal do Júri.
+e) ao juizado especial criminal.
+= D | O art. 9º, § 1º, do Código Penal Militar entrega ao júri os crimes dolosos contra a vida praticados por militares contra civil.
+:::
+
+:::cp ce
+A tentativa de homicídio exige que a vítima sofra algum ferimento.
+= E | Errado. Na tentativa branca, a vítima não é atingida, e o crime existe da mesma forma. O ferimento caracteriza a tentativa vermelha.
+:::
+
+:::cp me
+Uma babá, contratada para cuidar de uma criança, percebe que ela engasgou e, desejando sua morte, nada faz. A criança morre. A babá responde por
+a) homicídio doloso, por omissão.
+b) omissão de socorro.
+c) homicídio culposo.
+d) abandono de incapaz com resultado morte.
+e) fato atípico, porque não praticou ação.
+= A | Ela assumiu a responsabilidade de impedir o resultado, nos termos do art. 13, § 2º, b. A omissão, nesse caso, equivale a causar a morte.
+:::
