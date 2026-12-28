@@ -1,0 +1,231 @@
+---
+id: pmd-adm-4-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Atos administrativos
+etapa: 05
+total: 6
+rotulo: Aula
+titulo: Atos administrativos V: extinção e convalidação
+tempo: 60
+objetivos: Diferenciar anulação de revogação ; Reconhecer cassação, caducidade e contraposição ; Aplicar a decadência do art. 54 da Lei nº 9.784/1999 ; Identificar vícios que admitem convalidação
+cobre: 810-4:5
+---
+# Introdução
+
+Todo ato administrativo tem começo, meio e, às vezes, um memorando que explica o fim. Alguns terminam porque fizeram o que tinham de fazer. Outros são retirados por **ilegalidade**, por **inconveniência** ou porque o beneficiário aprontou.
+
+Cada causa tem um **nome**. Trocar os nomes é como usar extintor para regar a horta: há esforço, e o resultado preocupa. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Anulação**: ato **ilegal**, efeito **ex tunc**, por Administração ou Judiciário.
+- **Revogação**: ato **legal** e inconveniente, efeito **ex nunc**, só pela Administração.
+- **Cassação**: beneficiário **descumpriu** condição.
+- **Caducidade**: **lei nova** tornou a situação inadmissível.
+- **Contraposição**: ato novo com efeito **oposto**.
+- Decadência para anular ato favorável: **5 anos**, salvo **má-fé**.
+:::
+
+# Anulação e revogação
+
+:::doc Lei nº 9.784/1999, art. 53
+A Administração **deve anular** seus próprios atos, quando eivados de vício de **legalidade**, e **pode revogá-los** por motivo de **conveniência ou oportunidade**, respeitados os **direitos adquiridos**.
+:::
+
+| | Anulação | Revogação |
+|---|---|---|
+| **Causa** | **ilegalidade** | **inconveniência** |
+| **Ato atingido** | inválido | **válido** |
+| **Quem faz** | **Administração** ou **Judiciário** | só a **Administração** |
+| **Efeitos** | **ex tunc**: retroagem | **ex nunc**: daqui para a frente |
+| **Verbo da lei** | **deve** | **pode** |
+
+:::macete Testa e nuca
+Ex **T**unc: tapa na **T**esta, a cabeça vai para **trás**.[[br]]Ex **N**unc: tapa na **N**uca, a cabeça vai para a **frente**.
+:::
+
+:::exemplo Duas feiras canceladas
+A feira A foi autorizada por servidor que recebeu **propina**: ato ilegal, caso de **anulação**. A feira B estava regular, mas a praça passará por obra, e o órgão desiste da autorização: caso de **revogação**. Na feira B, os dias já realizados continuam valendo. Ninguém devolve o pastel.
+:::
+
+O **Judiciário** pode revogar os **próprios** atos administrativos, como a portaria que organiza seu expediente. O que ele não faz, ao julgar, é revogar ato de **outro Poder** por conveniência.
+
+:::doc Súmula 473 do STF
+A administração pode **anular** seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles **não se originam direitos**; ou **revogá-los**, por motivo de conveniência ou oportunidade, respeitados os **direitos adquiridos**, e ressalvada, em todos os casos, a **apreciação judicial**.
+:::
+
+:::cp ce
+O Judiciário, ao julgar uma ação, pode revogar ato do Executivo por considerá-lo inconveniente.
+= E | Errado. A revogação depende de juízo de conveniência da própria Administração. No exercício da função de julgar, o Judiciário anula ato ilegal.
+:::
+
+## O que não se revoga
+
+- ato **vinculado**, em regra, porque não há mérito a reavaliar;
+- ato **consumado**, que já produziu seus efeitos;
+- ato que gerou **direito adquirido**;
+- certidão, atestado e parecer, que apenas **declaram** ou opinam;
+- ato de procedimento em fase já **superada**.
+
+:::cp me
+Assinale o ato que não pode ser revogado.
+a) Autorização precária para evento futuro.
+b) Ordem interna sobre horário de reunião.
+c) Permissão de uso precária em vigor.
+d) Regulamento interno de estacionamento.
+e) Autorização para evento que já foi realizado.
+= E | O ato consumado já esgotou seus efeitos, e nada resta para retirar. Os outros exemplos admitem nova avaliação, com respeito à lei.
+:::
+
+# O prazo para anular
+
+:::doc Lei nº 9.784/1999, art. 54
+O direito da Administração de **anular** os atos administrativos de que decorram **efeitos favoráveis** para os destinatários decai em **cinco anos**, contados da data em que foram **praticados**, salvo comprovada **má-fé**. § 1º No caso de efeitos patrimoniais **contínuos**, o prazo de decadência contar-se-á da percepção do **primeiro pagamento**. § 2º Considera-se exercício do direito de anular **qualquer medida** de autoridade administrativa que importe impugnação à validade do ato.
+:::
+
+| Situação | Decai em cinco anos |
+|---|---|
+| Ato ilegal e **favorável**, com boa-fé | **sim** |
+| Beneficiário agiu de **má-fé** | **não** |
+| Situação **flagrantemente inconstitucional** | **não**, segundo o STF e o STJ |
+
+:::juris Defesa antes de desfazer
+No Tema **138**, o STF decidiu que o Estado pode desfazer ato ilegal, mas precisa de **processo administrativo** regular quando ele já produziu **efeitos concretos** para o cidadão. A pessoa deve poder se **defender**.
+:::
+
+:::exemplo A gratificação de seis anos
+Em 2020, **Valdir** começa a receber gratificação por erro de interpretação do órgão. Ele agiu de **boa-fé**. Em 2026, a Administração percebe o engano. Passaram mais de **cinco anos** do primeiro pagamento, e a regra do art. 54 impede a anulação. Se Valdir tivesse **falsificado** documento, o prazo não o protegeria.
+:::
+
+:::cp ce
+Comprovada a má-fé do beneficiário, o prazo de cinco anos do art. 54 da Lei nº 9.784/1999 não impede a anulação.
+= C | Certo. A própria lei traz a ressalva. O prazo protege a confiança de quem recebeu o ato favorável de boa-fé.
+:::
+
+# Outras formas de extinção
+
+| Forma | Causa | Exemplo |
+|---|---|---|
+| **Natural** | cumprimento dos **efeitos** ou fim do prazo | férias gozadas |
+| **Subjetiva** | desaparece o **sujeito** | morte do titular da licença |
+| **Objetiva** | desaparece o **objeto** | prédio destruído, que era objeto da permissão |
+| **Renúncia** | beneficiário **abre mão** | devolução de permissão de uso |
+| **Cassação** | beneficiário **descumpre** condição | licença de quem mudou a atividade permitida |
+| **Caducidade** | **norma nova** impede a situação | zoneamento passa a proibir o comércio |
+| **Contraposição** | **ato oposto** posterior | exoneração, que desfaz os efeitos da nomeação |
+
+:::macete Quem causou
+**CASSA**ção: culpa de quem recebeu, e a **casa** caiu.[[br]]**CADU**cidade: a lei nova deixou o ato **caduco**, velho.[[br]]**CONTRA**posição: ato **contrário**.
+:::
+
+:::pegadinha A mesma palavra em outra aula
+Na concessão de **serviço público**, caducidade é a extinção do contrato por **falha da concessionária** (Lei nº 8.987/1995, art. **38**). No ato administrativo, é efeito de **norma nova**. O contexto decide.
+:::
+
+:::cp me
+Hotel com licença regular passa a funcionar como depósito de produtos perigosos, contra as condições do ato. A Administração deve promover a
+a) caducidade.
+b) revogação por conveniência.
+c) contraposição.
+d) cassação.
+e) convalidação.
+= D | O beneficiário deixou de cumprir a condição que mantinha a licença. A caducidade dependeria de norma nova incompatível.
+:::
+
+:::cp me
+Lei nova proíbe, em determinada área, o comércio antes permitido por ato administrativo. A extinção do ato ocorre por
+a) cassação.
+b) renúncia.
+c) caducidade.
+d) anulação por vício de origem.
+e) contraposição.
+= C | O ato nasceu regular e se tornou incompatível com a norma posterior. O beneficiário não descumpriu condição alguma.
+:::
+
+# Convalidação
+
+**Convalidar** é corrigir o defeito e **preservar** o ato, com efeito **retroativo**.
+
+:::doc Lei nº 9.784/1999, art. 55
+Em decisão na qual se evidencie **não** acarretarem **lesão ao interesse público** nem **prejuízo a terceiros**, os atos que apresentarem **defeitos sanáveis** poderão ser convalidados pela própria Administração.
+:::
+
+| Vício | Admite convalidação |
+|---|---|
+| **Competência** | sim, se **não** for exclusiva |
+| **Forma** | sim, se **não** for essencial |
+| **Motivo** | **não** |
+| **Finalidade** | **não** |
+| **Objeto** | em regra, **não** |
+
+:::macete FOCO na convalidação
+**FO**rma e **CO**mpetência são os vícios que podem ter conserto.
+:::
+
+:::exemplo A assinatura do substituto errado
+A portaria deveria ser assinada pelo diretor, e a competência **não** é exclusiva. O chefe da seção assina por engano. O diretor confere o ato, confirma o conteúdo e o **ratifica**. Ninguém foi prejudicado, e a portaria fica preservada desde o início. Se a portaria fosse baseada em fato **falso**, a ratificação só acrescentaria mais uma assinatura ao problema.
+:::
+
+A decisão de anular, revogar ou convalidar precisa de **motivação** (Lei nº 9.784/1999, art. 50, VIII). A LINDB, no art. **21**, manda que a decisão que **invalida** um ato indique suas **consequências** jurídicas e administrativas.
+
+:::cp ce
+O vício de finalidade pode ser convalidado se houver concordância do superior.
+= E | Errado. O desvio de finalidade é insanável. A concordância não transforma um objetivo ilegal em interesse público.
+:::
+
+# Resumo em pontos-chave
+
+- Anular: **ilegal**, ex **tunc**.
+- Revogar: **inconveniente**, ex **nunc**.
+- Prazo para anular ato favorável: **5 anos**, salvo má-fé.
+- Cassação: **beneficiário**. Caducidade: **norma nova**.
+- Convalidar: **forma** e **competência**, se sanáveis.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A revogação produz, em regra, efeitos retroativos.
+= E | Errado. Ela atinge ato válido e opera para o futuro, com efeito ex nunc. A retroação é própria da anulação.
+:::
+
+:::cp me
+Conforme a Lei nº 9.784/1999, o prazo para anular ato que gera pagamentos mensais ao destinatário de boa-fé conta-se
+a) da percepção do primeiro pagamento.
+b) da aposentadoria do servidor.
+c) do último pagamento.
+d) da publicação da lei orçamentária.
+e) da ciência do Ministério Público.
+= A | A regra dos efeitos patrimoniais contínuos está no art. 54, § 1º. O prazo é de cinco anos, salvo comprovada má-fé.
+:::
+
+:::cp ce
+A Administração pode, sem processo, cancelar vantagem que o servidor já recebe há anos, desde que a considere ilegal.
+= E | Errado. O Tema 138 do STF exige processo administrativo regular quando o ato já produziu efeitos concretos. O interessado deve ter contraditório e ampla defesa.
+:::
+
+:::cp me
+Assinale o ato com vício que admite convalidação, sem prejuízo a terceiros e ao interesse público.
+a) Ato praticado por vingança.
+b) Ato assinado por agente incompetente, em matéria não exclusiva.
+c) Ato baseado em fato que não ocorreu.
+d) Ato cujo conteúdo é crime.
+e) Ato que nomeia pessoa já falecida.
+= B | A autoridade competente pode ratificar o ato quando a competência não é exclusiva. Os outros vícios atingem finalidade, motivo ou objeto.
+:::
+
+:::cp ce
+A exoneração extingue os efeitos da nomeação por contraposição.
+= C | Certo. O novo ato tem efeito oposto ao do anterior. Não há, por isso, ilegalidade na nomeação.
+:::
+
+:::cp ce
+O Judiciário pode anular ato discricionário ilegal praticado pelo Executivo.
+= C | Certo. A discricionariedade não afasta o controle de legalidade. O juiz pode invalidar o ato, sem reavaliar a conveniência de uma escolha legítima.
+:::

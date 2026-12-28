@@ -1,0 +1,231 @@
+---
+id: pmd-adm-4-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Atos administrativos
+etapa: 04
+total: 6
+rotulo: Aula
+titulo: Atos administrativos IV: classificação e espécies
+tempo: 60
+objetivos: Classificar atos quanto à liberdade, aos destinatários e à formação da vontade ; Separar ato complexo de ato composto ; Reconhecer as cinco espécies de atos ; Diferenciar licença, autorização e permissão
+cobre: 810-4:4
+---
+# Introdução
+
+Classificar é uma mania antiga: há quem separe meias por cor, temperos por ordem alfabética e atos administrativos por **formação da vontade**. A última mania, pelo menos, resolve questões.
+
+Um mesmo ato pode entrar em várias gavetas ao mesmo tempo. A nomeação de um soldado é ato **individual** e **externo**. Cada critério faz uma pergunta diferente. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Simples**: um órgão. **Complexo**: órgãos se somam em **um** ato. **Composto**: ato **principal** e ato **acessório**.
+- Aposentadoria de servidor: ato **complexo**, para o STF.
+- Espécies: **normativos, ordinatórios, negociais, enunciativos e punitivos**.
+- **Licença**: vinculada. **Autorização**: discricionária e precária.
+- **Parecer**: enunciativo.
+- Portaria interna: **ordinatória**.
+:::
+
+# Critérios de classificação
+
+| Critério | Tipos | Exemplo |
+|---|---|---|
+| **Liberdade** | **vinculado** ou **discricionário** | licença; autorização |
+| **Destinatário** | **geral** ou **individual** | regulamento; nomeação |
+| **Alcance** | **interno** ou **externo** | ordem de serviço; edital |
+| **Prerrogativas** | **império** ou **gestão** | interdição; aluguel de imóvel |
+| **Efeito** | **constitutivo** ou **declaratório** | nomeação; certidão |
+
+O ato **individual** pode alcançar **várias** pessoas. O que importa é que elas estejam **determinadas**. A portaria que nomeia 200 candidatos, com o nome de cada um, continua sendo individual, na modalidade **plúrima**.
+
+:::pegadinha Muita gente não faz ato geral
+O ato **geral** tem destinatários **indeterminados** e regra abstrata, como o regulamento de uso de um parque. A lista de aprovados nomeados tem nomes. É **individual**, ainda que ocupe várias páginas.
+:::
+
+Quando atos de efeitos gerais e individuais entram em conflito, a Administração deve cumprir a regra **geral** que ela mesma editou, enquanto essa regra existir.
+
+:::cp ce
+O ato que nomeia trinta candidatos identificados pelo nome é ato geral.
+= E | Errado. Os destinatários são determinados, o que caracteriza ato individual, na forma plúrima. O ato geral alcança pessoas indeterminadas.
+:::
+
+# Simples, complexo e composto
+
+| Tipo | Quantas vontades | Quantos atos |
+|---|---|---|
+| **Simples** | a de **um** órgão, singular ou **colegiado** | **um** |
+| **Complexo** | a de **dois ou mais** órgãos, que se juntam | **um** só |
+| **Composto** | uma **principal** e outra que a **aprova** ou confirma | **dois**: principal e acessório |
+
+:::exemplo Três jeitos de fazer um bolo
+**Simples**: uma confeiteira faz o bolo.[[br]]**Complexo**: duas confeiteiras fazem o **mesmo** bolo, e ele só fica pronto com o trabalho das duas.[[br]]**Composto**: uma faz o bolo, e outra **confere** e libera para a venda.
+:::
+
+:::juris Aposentadoria é ato complexo
+Para o STF, a aposentadoria do servidor só se completa com o **registro** pelo Tribunal de Contas. No Tema **445**, o tribunal fixou prazo de **cinco anos**, contado da **chegada** do processo ao Tribunal de Contas, para o exame da legalidade da concessão inicial.
+:::
+
+:::pegadinha O conselho com nove membros
+A decisão de um conselho de nove pessoas é ato **simples**. As nove pessoas formam a vontade de **um** órgão. Para ser complexo, o ato exige vontades de **órgãos diferentes**.
+:::
+
+:::cp me
+Ato que resulta da soma das vontades de dois órgãos independentes para formar um único ato é classificado como
+a) composto.
+b) complexo.
+c) simples.
+d) enunciativo.
+e) ordinatório.
+= B | As vontades se fundem em um só ato. No composto, existe um ato principal e outro acessório, que aprova ou confirma o primeiro.
+:::
+
+:::cp ce
+A decisão de órgão colegiado é ato complexo, porque vários membros votam.
+= E | Errado. O colegiado é um só órgão, e sua decisão forma ato simples. O número de votantes não muda a classificação.
+:::
+
+# Perfeição, validade e eficácia
+
+| Qualidade | Significado |
+|---|---|
+| **Perfeito** | completou as etapas de **formação** |
+| **Válido** | está de acordo com a **lei** |
+| **Eficaz** | está pronto para **produzir efeitos** |
+
+As três ideias são independentes. Um ato pode ser perfeito e **inválido**. Também pode ser perfeito, válido e ainda **ineficaz**, porque aguarda termo ou condição: é o ato **pendente**.
+
+:::exemplo A autorização para sábado
+Na segunda-feira, o DF publica autorização regular para uma feira no **sábado**. O ato está completo e segue a lei: é **perfeito** e **válido**. A barraca de pastel, porém, só pode abrir no sábado. Até lá, o ato está **pendente**. Depois da feira, ele fica **consumado**.
+:::
+
+# As cinco espécies
+
+| Espécie | O que faz | Exemplos |
+|---|---|---|
+| **Normativos** | trazem regra **geral** e abstrata | decreto regulamentar, resolução, regimento |
+| **Ordinatórios** | organizam o serviço **interno** | circular, ordem de serviço, portaria interna, memorando |
+| **Negociais** | atendem a **pedido** do particular | licença, autorização, permissão, homologação |
+| **Enunciativos** | **atestam** ou opinam | certidão, atestado, parecer, apostila |
+| **Punitivos** | aplicam **sanção** | multa, interdição, suspensão |
+
+:::macete NONEP
+**N**ormativos, **O**rdinatórios, **N**egociais, **E**nunciativos e **P**unitivos.
+:::
+
+O **nome** do papel não decide sozinho. Uma **portaria** pode organizar o expediente, nomear alguém ou abrir processo. O que importa é o **conteúdo**.
+
+:::exemplo A circular do café
+A chefia expede circular: "a copa será limpa às 9h; retirem as canecas". O ato organiza o serviço **interno**: é **ordinatório**. Ele não alcança o cidadão da fila, que não tem caneca na história.
+:::
+
+:::cp me
+Certidões, atestados e pareceres são exemplos de atos
+a) normativos.
+b) ordinatórios.
+c) punitivos.
+d) negociais.
+e) enunciativos.
+= E | Eles atestam um fato ou emitem opinião. Os negociais atendem a pedidos, como ocorre na licença.
+:::
+
+# Licença, autorização e permissão
+
+| | Licença | Autorização | Permissão de uso |
+|---|---|---|---|
+| **Liberdade** | **vinculada** | **discricionária** | **discricionária** |
+| **Estabilidade** | **definitiva**, em regra | **precária** | **precária** |
+| **Quem cumpre os requisitos** | tem **direito** ao ato | depende de avaliação | depende de avaliação |
+| **Exemplo** | habilitação para dirigir | uso de praça para evento | banca em espaço público |
+
+:::macete A letra R
+Auto**R**ização e pe**R**missão têm **R** de **R**evogável. Licença não tem **R**: é vinculada.
+:::
+
+:::atencao Permissão de serviço é outra história
+A permissão de **serviço público** é formalizada por contrato de **adesão** (Lei nº 8.987/1995, art. **40**). A permissão de **uso de bem** é tratada, na lição tradicional, como ato unilateral. A palavra é a mesma, e o regime muda.
+:::
+
+:::cp ce
+Preenchidos os requisitos legais, a Administração pode negar a licença por simples conveniência.
+= E | Errado. A licença é ato vinculado. Quem cumpre as exigências legais tem direito a ela, e a negativa por preferência do administrador é ilegal.
+:::
+
+## Certidão, atestado e apostila
+
+- **Certidão**: reproduz o que está em **registro** da repartição.
+- **Atestado**: comprova fato que a Administração **conhece**, e que pode não constar de registro.
+- **Apostila**: **acrescenta** informação a ato ou registro anterior.
+
+O **parecer** é opinião técnica ou jurídica. Pode ser **facultativo**, **obrigatório** ou **vinculante**. No vinculante, a autoridade não pode decidir contra a conclusão, conforme a lei.
+
+# Resumo em pontos-chave
+
+- Complexo: **um** ato, vontades de órgãos diferentes.
+- Composto: **principal** e **acessório**.
+- Colegiado: ato **simples**.
+- Espécies: **NONEP**.
+- Licença: **vinculada**. Autorização: **discricionária**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Ordem de serviço dirigida aos servidores de um setor é ato
+a) negocial.
+b) enunciativo.
+c) ordinatório.
+d) punitivo.
+e) político.
+= C | Ela organiza a atividade interna e decorre do poder hierárquico. O negocial atende a pedido do particular.
+:::
+
+:::cp ce
+Ato perfeito é, por definição, ato válido.
+= E | Errado. A perfeição se refere ao fim das etapas de formação. O ato pode estar completo e contrariar a lei, caso em que é perfeito e inválido.
+:::
+
+:::cp me
+Particular pede autorização para usar uma praça em evento de um dia. A decisão da Administração é, em regra,
+a) vinculada e definitiva.
+b) vinculada e contratual.
+c) enunciativa e irrevogável.
+d) discricionária e precária.
+e) normativa e geral.
+= D | A Administração avalia conveniência e oportunidade do uso do espaço. A precariedade permite rever a autorização, com respeito à lei e à motivação.
+:::
+
+:::cp ce
+Para o STF, a concessão inicial de aposentadoria de servidor é ato complexo.
+= C | Certo. O ato se completa com o registro pelo Tribunal de Contas. No Tema 445, o STF fixou cinco anos para esse exame, contados da chegada do processo ao tribunal.
+:::
+
+:::cp me
+Ato já concluído e conforme a lei, mas que só produzirá efeitos no mês seguinte, é
+a) perfeito, válido e pendente.
+b) imperfeito e nulo.
+c) consumado e inválido.
+d) inexistente e eficaz.
+e) revogado por decurso de prazo.
+= A | A formação terminou, e não há vício. Falta apenas a chegada do termo para o início dos efeitos.
+:::
+
+:::cp ce
+O regulamento é exemplo de ato normativo e geral.
+= C | Certo. Ele traz regra abstrata para destinatários indeterminados. A nomeação, ao contrário, tem destinatário identificado.
+:::
+
+:::cp me
+Um órgão pratica o ato principal, e outro órgão o aprova por ato acessório. Trata-se de ato
+a) complexo.
+b) composto.
+c) simples.
+d) colegiado.
+e) de gestão, em qualquer caso.
+= B | Existem duas manifestações com papéis diferentes: a principal e a que confirma. No complexo, as vontades formam um só ato.
+:::

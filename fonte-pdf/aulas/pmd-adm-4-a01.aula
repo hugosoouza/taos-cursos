@@ -1,0 +1,253 @@
+---
+id: pmd-adm-4-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Atos administrativos
+etapa: 01
+total: 6
+rotulo: Aula
+titulo: Atos administrativos I: conceito, competência e finalidade
+tempo: 60
+objetivos: Conceituar ato administrativo ; Separar ato, fato e contrato ; Conhecer os cinco elementos do ato ; Identificar vícios de competência e de finalidade
+cobre: 810-4:1
+---
+# Introdução
+
+A Administração não fala: ela **publica**. Nomeia, multa, autoriza, remove, interdita e, em dia inspirado, revoga o que assinou na semana passada. Cada uma dessas manifestações pode ser um **ato administrativo**.
+
+Como toda criatura jurídica, o ato tem peças. Se uma vem com defeito, o conjunto pode cair. Esta aula apresenta o conceito e examina as duas primeiras peças: **competência** e **finalidade**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Ato administrativo: manifestação **unilateral**, em regime de direito **público**.
+- Contrato: **bilateral**. Não é ato administrativo em sentido estrito.
+- Elementos: **competência, finalidade, forma, motivo e objeto**.
+- Sempre **vinculados**: competência, finalidade e forma.
+- Vício de competência: **excesso** de poder.
+- Vício de finalidade: **desvio** de poder.
+:::
+
+# O que é ato administrativo
+
+É a **manifestação unilateral de vontade** da Administração, ou de quem age em seu nome, sob regime de **direito público**, que produz **efeitos jurídicos** e se submete à **lei** e ao controle do **Judiciário**.
+
+| Parte do conceito | O que quer dizer |
+|---|---|
+| **Unilateral** | não depende de acordo com o destinatário |
+| Administração **ou quem age em seu nome** | concessionária também pode praticar ato, nos limites da delegação |
+| Regime de **direito público** | exclui o ato privado, como a venda de um produto por estatal |
+| **Efeitos jurídicos** | cria, modifica, extingue ou declara situações |
+
+Os **três Poderes** praticam atos administrativos. O tribunal que concede férias a um servidor e a Câmara Legislativa que abre licitação estão no exercício da função **administrativa**.
+
+:::exemplo Três gestos do mesmo dia
+A PMDF publica a **portaria** de movimentação de um policial: ato administrativo. Uma equipe **poda** a árvore em frente ao quartel: atividade material, também chamada de fato administrativo. O DF assina com uma empresa a manutenção de viaturas: **contrato**, porque há acordo de vontades.
+:::
+
+## Atos da Administração
+
+A expressão **atos da Administração** é mais ampla. Nela cabem:
+
+- os **atos administrativos** propriamente ditos;
+- os **atos materiais**, como pavimentar uma rua;
+- os **atos privados**, como alugar um imóvel particular para uso do órgão;
+- os **atos políticos**, como a sanção ou o veto a um projeto de lei.
+
+:::pegadinha Todo e nem todo
+Todo **ato administrativo** praticado por órgão público é ato da Administração. Nem todo **ato da Administração** é ato administrativo.
+:::
+
+:::cp ce
+O contrato administrativo é ato administrativo em sentido estrito, porque uma das partes é o poder público.
+= E | Errado. O ato administrativo é manifestação unilateral. O contrato nasce de acordo entre as partes, ainda que o poder público tenha prerrogativas.
+:::
+
+## Fato administrativo e silêncio
+
+O **fato administrativo** é um acontecimento que produz efeito no Direito Administrativo sem ser declaração de vontade. A morte do servidor, por exemplo, deixa o cargo vago.
+
+O **silêncio** da Administração, em regra, **não** é ato. Ele só tem efeito de aprovação ou de negativa quando a **lei** diz isso. Se a repartição não responde, o interessado pode buscar o Judiciário para que ela **decida**.
+
+:::exemplo O protocolo adormecido
+**Conceição** pede uma licença e recebe um número de protocolo. Seis meses depois, o pedido dorme profundamente. A demora não significa "sim". Sem lei que dê esse efeito ao silêncio, Conceição pode exigir a **decisão**, e não agir como se a licença existisse.
+:::
+
+:::cp me
+Quanto ao silêncio da Administração, assinale a afirmação correta.
+a) Equivale sempre ao deferimento do pedido.
+b) Equivale sempre ao indeferimento do pedido.
+c) É ato administrativo vinculado.
+d) Só produz efeito de aprovação ou de negativa quando a lei prevê.
+e) Impede o interessado de procurar o Judiciário.
+= D | O silêncio não é manifestação de vontade. A lei pode lhe atribuir efeito em casos determinados. Fora deles, cabe exigir que a Administração decida.
+:::
+
+# Os cinco elementos
+
+A lista vem da Lei da **Ação Popular**, que descreve os vícios capazes de tornar o ato nulo.
+
+:::doc Lei nº 4.717/1965, art. 2º
+São nulos os atos lesivos ao patrimônio das entidades mencionadas no artigo anterior, nos casos de: a) **incompetência**; b) vício de **forma**; c) ilegalidade do **objeto**; d) inexistência dos **motivos**; e) desvio de **finalidade**.
+:::
+
+| Elemento | Pergunta que responde | Vinculado ou discricionário |
+|---|---|---|
+| **Competência** | quem pratica | sempre **vinculado** |
+| **Finalidade** | para que serve | sempre **vinculado** |
+| **Forma** | como aparece | sempre **vinculado**, na lição tradicional |
+| **Motivo** | por que foi praticado | vinculado **ou** discricionário |
+| **Objeto** | o que determina | vinculado **ou** discricionário |
+
+:::macete COFIFOMOB
+**CO**mpetência, **FI**nalidade, **FO**rma, **M**otivo e **OB**jeto. As três primeiras sílabas são sempre **vinculadas**. O final, **MOB**, é onde pode morar a **escolha**.
+:::
+
+:::cp ce
+Competência, finalidade e forma são elementos vinculados até nos atos discricionários.
+= C | Certo. O espaço de escolha do ato discricionário fica no motivo e no objeto. A lei define quem age e qual interesse público deve ser atendido.
+:::
+
+# Competência
+
+**Competência** é o conjunto de atribuições que a lei confere ao agente ou ao órgão. Ela tem algumas marcas:
+
+- é **irrenunciável**: o agente não abre mão do dever;
+- é **imprescritível**: não some por falta de uso;
+- é **improrrogável**: o incompetente não vira competente só porque ninguém reclamou;
+- pode ser **delegada** ou **avocada**, nos casos admitidos em lei.
+
+:::doc Lei nº 9.784/1999, art. 13
+Não podem ser objeto de delegação: I - a edição de atos de caráter **normativo**; II - a decisão de **recursos administrativos**; III - as matérias de competência **exclusiva** do órgão ou autoridade.
+:::
+
+:::macete CENORA
+Não se delega **C**ompetência **E**xclusiva, ato **NOR**mativo nem decisão de recurso **A**dministrativo.
+:::
+
+## Os vícios
+
+| Situação | O que aconteceu | Consequência usual |
+|---|---|---|
+| **Excesso de poder** | agente competente vai além do limite | ato viciado; pode ser convalidado se o vício for sanável |
+| **Função de fato** | investidura irregular, com aparência de regular | efeitos podem ser mantidos para terceiro de **boa-fé** |
+| **Usurpação de função** | particular se passa por agente | conduta criminosa (CP, art. **328**) |
+
+:::exemplo Um degrau acima
+A norma permite ao chefe aplicar suspensão de até **15 dias**. Ele aplica **30**. O chefe tinha competência para punir, mas ultrapassou o limite: **excesso** de poder. Se um servidor sem qualquer poder disciplinar assina a punição, falta a própria **competência** para aquele ato.
+:::
+
+:::cp me
+O agente que tem competência para aplicar sanção de até dez dias aplica trinta. O vício é de
+a) excesso de poder.
+b) desvio de finalidade.
+c) usurpação de função.
+d) forma.
+e) motivo inexistente.
+= A | O agente é competente e extrapola o limite dado pela lei. O desvio de finalidade aparece quando o ato busca um fim diferente do previsto.
+:::
+
+# Finalidade
+
+Em sentido **amplo**, a finalidade de todo ato é o **interesse público**. Em sentido **estrito**, é o resultado específico que a lei ligou àquele ato.
+
+:::doc Lei nº 4.717/1965, art. 2º, parágrafo único, e
+o **desvio de finalidade** se verifica quando o agente pratica o ato visando a **fim diverso** daquele previsto, **explícita ou implicitamente**, na regra de competência.
+:::
+
+O desvio pode ocorrer de duas formas:
+
+- o agente busca interesse **particular**, como vingança ou favor;
+- o agente busca interesse público, mas usa o ato **errado** para isso.
+
+:::exemplo A remoção como castigo
+**Everton** discute com o chefe e, no dia seguinte, é removido para a unidade mais distante "por necessidade do serviço". O chefe tem competência para remover. A remoção existe para **organizar** a lotação, e não para punir. Se a intenção de castigo for provada, há **desvio de finalidade**. A lei tem outro caminho para a falta disciplinar: processo, defesa e sanção.
+:::
+
+:::pegadinha Boa intenção não corrige o ato
+Remover o servidor indisciplinado "para o bem do setor" também pode ser desvio. O fim parece público, mas a lei previu **outro instrumento** para apurar a falta.
+:::
+
+:::cp ce
+Há desvio de finalidade apenas quando o agente busca vantagem financeira para si.
+= E | Errado. O desvio também ocorre na vingança, no favorecimento e no uso do ato para fim público diferente do previsto em lei. Não é preciso haver ganho financeiro.
+:::
+
+# Excesso e desvio lado a lado
+
+Excesso e desvio são espécies do gênero **abuso de poder**.
+
+| | Excesso de poder | Desvio de poder |
+|---|---|---|
+| **Elemento atingido** | **competência** | **finalidade** |
+| **O agente** | passa do **limite** | muda o **alvo** |
+| **Pode ser corrigido** | em regra, sim, se a competência não for exclusiva | **não** |
+
+:::macete Letra que ajuda
+**EX**cesso: saiu da **C**ompetência. **D**esvio: saiu da **D**ireção, que é a finalidade.
+:::
+
+# Resumo em pontos-chave
+
+- Ato administrativo: **unilateral** e de direito **público**.
+- Elementos: **CO-FI-FO-M-OB**.
+- Silêncio: só vale como resposta se a **lei** disser.
+- Competência: **irrenunciável** e delegável nos limites da lei.
+- Desvio de finalidade: vício **insanável**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Assinale o exemplo de ato administrativo em sentido estrito.
+a) Pavimentação de uma avenida.
+b) Portaria que nomeia candidato aprovado em concurso.
+c) Contrato de manutenção de elevadores.
+d) Veto do Governador a projeto de lei.
+e) Morte de servidor em atividade.
+= B | A nomeação é manifestação unilateral, de direito público, com efeitos jurídicos. Os outros exemplos são ato material, contrato, ato político e fato.
+:::
+
+:::cp ce
+O Poder Judiciário pratica atos administrativos quando nomeia servidores de seu quadro.
+= C | Certo. O Judiciário e o Legislativo também exercem função administrativa, em caráter atípico. A nomeação de servidores é um exemplo.
+:::
+
+:::cp ce
+O agente pode renunciar à competência que considere trabalhosa demais.
+= E | Errado. A competência é irrenunciável e se exerce pelo órgão a que foi atribuída, salvo delegação e avocação admitidas em lei. A regra está no art. 11 da Lei nº 9.784/1999.
+:::
+
+:::cp me
+Autoridade desapropria imóvel de adversário político só para prejudicá-lo, sob a justificativa de construir uma creche que nunca pretendeu erguer. O vício principal está
+a) na forma.
+b) na publicidade.
+c) na finalidade.
+d) na falta de contrato.
+e) na autoexecutoriedade.
+= C | A desapropriação foi usada para perseguir, e não para atender à utilidade pública. O fim real difere do previsto na regra de competência.
+:::
+
+:::cp me
+Conforme a Lei nº 9.784/1999, pode ser delegada, se não houver impedimento legal,
+a) a edição de ato normativo.
+b) a decisão de recurso administrativo.
+c) a matéria de competência exclusiva.
+d) qualquer atribuição, sem limites.
+e) parte da competência do órgão, até para órgão não subordinado.
+= E | O art. 12 permite delegar parte da competência a outros órgãos ou titulares, mesmo sem subordinação. As proibições estão no art. 13.
+:::
+
+:::cp ce
+Concessionária de serviço público pode praticar ato administrativo no exercício da função delegada.
+= C | Certo. O conceito alcança quem age em nome da Administração. A concessionária continua sendo pessoa privada, e só recebe esse tratamento na atividade delegada.
+:::
+
+:::cp ce
+A competência administrativa não exercida por cinco anos deixa de existir.
+= E | Errado. A competência é imprescritível: a falta de uso não a extingue. Pode haver perda do prazo para praticar certo ato, o que é assunto diferente.
+:::

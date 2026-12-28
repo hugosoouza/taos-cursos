@@ -1,0 +1,243 @@
+---
+id: pmd-adm-4-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Atos administrativos
+etapa: 03
+total: 6
+rotulo: Aula
+titulo: Atos administrativos III: atributos
+tempo: 60
+objetivos: Explicar os atributos do ato administrativo ; Reconhecer quais atos têm cada atributo ; Distinguir exigibilidade de executoriedade ; Aplicar a presunção relativa de legitimidade
+cobre: 810-4:3
+---
+# Introdução
+
+O vizinho pode até deixar um bilhete no seu carro: "multa de cem reais por estacionar mal". O efeito é nulo, embora a caligrafia seja firme. Já o auto de infração do agente de trânsito produz consequências reais, mesmo com letra pior.
+
+A diferença está nos **atributos**, as qualidades especiais do ato administrativo. Eles dão força à Administração e, como toda força, têm limite. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **PATI**: **P**resunção, **A**utoexecutoriedade, **T**ipicidade e **I**mperatividade.
+- Presunção de legitimidade: em **todos** os atos, e é **relativa**.
+- Imperatividade: só em atos que impõem **obrigação**.
+- Autoexecutoriedade: quando a **lei** prevê ou há **urgência**.
+- Tipicidade: ato corresponde a figura prevista em **lei**.
+- Multa: pode ser **aplicada** pela Administração; a cobrança forçada passa pelo **Judiciário**.
+:::
+
+# Atributo não é elemento
+
+| | Elementos | Atributos |
+|---|---|---|
+| **O que são** | peças que **formam** o ato | qualidades que o **distinguem** do ato privado |
+| **Quais** | competência, finalidade, forma, motivo e objeto | presunção, autoexecutoriedade, tipicidade e imperatividade |
+| **Se falta** | pode haver **vício** | o ato pode ser válido, porque nem todos têm todos os atributos |
+
+:::exemplo O carro e a buzina
+Pense no carro. Motor e rodas são **peças** sem as quais ele não anda. Farol forte e buzina são **qualidades** que um modelo tem e outro não. A comparação é simples e tem defeito, como o carro da maioria dos exemplos, mas ajuda a separar as listas.
+:::
+
+# Presunção de legitimidade e veracidade
+
+O ato nasce com dupla confiança:
+
+- **legitimidade**: presume-se que ele **segue a lei**;
+- **veracidade**: presumem-se **verdadeiros** os fatos que ele afirma.
+
+A presunção é **relativa**: admite prova em contrário. Em regra, quem alega o defeito deve apresentar a **prova**.
+
+O efeito prático é imediato. O ato é **cumprido** enquanto não for suspenso ou invalidado, mesmo que alguém discorde dele.
+
+:::exemplo A placa e a fotografia
+**Bianca** recebe multa por estacionar em local proibido, às 10h. Ela tem recibo e imagens que mostram o carro em outra cidade, no mesmo horário. O auto tem presunção de veracidade, e Bianca pode **derrubá-la** com prova. "Eu não faria isso, sou organizada" é um argumento simpático e sem muita força probatória.
+:::
+
+:::atencao Presunção não substitui apuração
+A autoridade não pode usar a presunção para punir sem explicar o fato. O processo sancionador continua exigindo **motivação**, contraditório e **ampla defesa**.
+:::
+
+:::cp ce
+A presunção de legitimidade do ato administrativo é absoluta.
+= E | Errado. A presunção é relativa e admite prova em contrário. O interessado pode demonstrar que o fato não ocorreu ou que o ato contraria a lei.
+:::
+
+:::cp ce
+O ato ilegal pode produzir efeitos até que seja suspenso ou invalidado.
+= C | Certo. É consequência da presunção de legitimidade. O particular pode impugnar o ato e pedir a suspensão de seus efeitos.
+:::
+
+# Imperatividade
+
+É a capacidade de **impor obrigação** a terceiros, **sem** depender da concordância deles. Também é chamada de poder **extroverso** do Estado.
+
+| Tem imperatividade | Não tem imperatividade |
+|---|---|
+| ordem de **interdição** | **licença** pedida pelo particular |
+| aplicação de **multa** | **autorização** de uso |
+| ordem de **remoção** de veículo | **certidão** e **atestado** |
+| regulamento que cria **dever** com base em lei | **parecer** opinativo |
+
+O ato que **concede** o que alguém pediu não impõe obrigação. A certidão também não: ela informa.
+
+:::pegadinha Pedir não é obedecer
+**Durval** pede autorização para montar barraca em uma festa. A Administração defere. Falta **imperatividade**, porque o ato atende a um pedido. Se o fiscal ordena que a barraca saia da rota de ambulâncias, a **ordem** é imperativa.
+:::
+
+:::cp me
+Assinale o ato em que a imperatividade está presente.
+a) Certidão de tempo de serviço.
+b) Parecer opinativo.
+c) Licença para dirigir.
+d) Ordem de interdição de prédio com risco de desabamento.
+e) Autorização para uso de espaço público.
+= D | A interdição impõe obrigação ao destinatário, mesmo sem concordância. Os outros atos informam, opinam ou atendem a pedido.
+:::
+
+# Autoexecutoriedade
+
+É a possibilidade de a própria Administração **executar** o ato, sem pedir autorização **prévia** ao Judiciário. Ela existe em duas situações:
+
+- quando a **lei** prevê;
+- quando há **urgência** e a demora ameaça o interesse público.
+
+Parte da doutrina divide o atributo:
+
+| | Exigibilidade | Executoriedade |
+|---|---|---|
+| **Meio** | **indireto** | **direto** |
+| **Ideia** | pressionar para que cumpra | fazer cumprir com as próprias mãos |
+| **Exemplo** | multa por descumprimento | remoção do veículo, demolição urgente |
+
+:::exemplo O muro e a multa
+Um muro está prestes a cair sobre a calçada. A equipe isola a área e **demole** a parte perigosa: há urgência. A proprietária também recebe **multa**. Se não pagar, o poder público não entra na casa para levar a televisão. A cobrança **forçada** segue o caminho **judicial** da execução fiscal.
+:::
+
+:::atencao Controle depois
+Autoexecutoriedade dispensa a autorização **prévia**. O **controle posterior** permanece: quem sofreu abuso pode procurar o Judiciário e pedir indenização.
+:::
+
+:::cp me
+A cobrança forçada de multa administrativa não paga espontaneamente
+a) pode ser feita com penhora pelo próprio fiscal.
+b) é impossível em qualquer situação.
+c) depende, em regra, de execução judicial.
+d) autoriza prisão do devedor.
+e) depende de lei específica para cada infrator.
+= C | A Administração aplica a multa por decisão própria. A retirada forçada de bens para pagar a dívida exige, em regra, a via judicial.
+:::
+
+# Tipicidade
+
+O ato deve corresponder a uma **figura definida em lei**, própria para produzir certo resultado. A autoridade não inventa um ato novo para impor deveres.
+
+A tipicidade protege em duas direções:
+
+- **limita** a Administração, que precisa de previsão legal;
+- **orienta** o cidadão, que sabe o que esperar.
+
+O atributo é próprio dos atos **unilaterais**. Nos contratos, há acordo de vontades.
+
+:::exemplo Advertência com dança
+Um chefe cria a "advertência recreativa": o servidor atrasado apresenta uma coreografia no pátio. A lei prevê sanções, e nenhuma tem música. Falta **tipicidade**. Também há problemas com a legalidade e a dignidade.
+:::
+
+:::cp ce
+A tipicidade autoriza a Administração a criar sanção não prevista, se houver interesse público.
+= E | Errado. A tipicidade faz o contrário: exige correspondência com figura definida em lei. O interesse público não permite inventar sanções.
+:::
+
+# Qual ato tem o quê
+
+| Ato | Presunção | Imperatividade | Autoexecutoriedade |
+|---|---|---|---|
+| **Interdição** urgente | sim | sim | sim |
+| **Multa** | sim | sim | não na cobrança forçada |
+| **Licença** | sim | não | não é a questão |
+| **Certidão** | sim | não | não é a questão |
+
+A coluna da presunção é a única com "sim" em todas as linhas. É por isso que ela é chamada de atributo **universal**. A **tipicidade** aparece nos atos unilaterais e também está ligada à lei.
+
+:::macete P de presente em todos
+**P**resunção: **P**resente em todos os atos.[[br]]**I**mperatividade: **I**mpõe obrigação.[[br]]**A**utoexecutoriedade: **A**ge sem juiz antes.[[br]]**T**ipicidade: **T**em figura na lei.
+:::
+
+# Uma ocorrência, quatro atributos
+
+:::exemplo A festa no galpão
+Fiscais encontram uma festa com 800 pessoas em galpão sem saída de emergência. Lavram o auto, que descreve o local: **presunção de veracidade**. Ordenam a saída do público, com ou sem a aprovação do DJ: **imperatividade**. Fecham o galpão na hora, por urgência: **autoexecutoriedade**. A medida usada é a **interdição**, que está na lei: **tipicidade**.
+:::
+
+O mesmo caso mostra os **limites**. O auto precisa contar o que os fiscais viram. A força deve ser **proporcional**. O dono do galpão poderá se defender e contestar a interdição.
+
+# Resumo em pontos-chave
+
+- Presunção: **relativa** e em **todos** os atos.
+- Imperatividade: **impõe** obrigação unilateral.
+- Autoexecutoriedade: **lei** ou **urgência**.
+- Tipicidade: figura prevista em **lei**.
+- Controle judicial **posterior**: sempre possível.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O atributo presente em todos os atos administrativos é a
+a) imperatividade.
+b) autoexecutoriedade.
+c) coercibilidade física.
+d) discricionariedade.
+e) presunção de legitimidade.
+= E | Todo ato nasce com a presunção de conformidade com a lei. Certidões e licenças, por exemplo, não impõem obrigação nem exigem execução forçada.
+:::
+
+:::cp ce
+A autoexecutoriedade impede que o Judiciário examine o ato depois de executado.
+= E | Errado. Ela afasta a necessidade de autorização judicial prévia. O controle posterior permanece, com possibilidade de anulação e de indenização.
+:::
+
+:::cp ce
+O atestado emitido pela Administração é ato dotado de imperatividade.
+= E | Errado. O atestado informa um fato conhecido pela Administração. Ele não impõe obrigação ao destinatário.
+:::
+
+:::cp me
+A Administração impõe, sem concordância do destinatário, a obrigação de retirar material que bloqueia a calçada. O atributo descrito é a
+a) presunção absoluta.
+b) imperatividade.
+c) publicidade.
+d) convalidação.
+e) delegabilidade.
+= B | A imposição unilateral de obrigação caracteriza a imperatividade. A execução direta da retirada estaria ligada à autoexecutoriedade.
+:::
+
+:::cp ce
+Em situação de urgência, a Administração pode executar diretamente medida necessária para afastar risco à coletividade.
+= C | Certo. A urgência é uma das bases da autoexecutoriedade, ao lado da previsão legal. A medida deve ser proporcional e fica sujeita a controle posterior.
+:::
+
+:::cp me
+Particular afirma que o fato descrito em auto de infração não ocorreu. Pela regra da presunção de veracidade,
+a) ele pode produzir prova para afastar o que consta do auto.
+b) ele não pode contestar o documento.
+c) o auto perde efeito com a simples negativa.
+d) o fiscal deve pagar a multa.
+e) a Administração precisa de sentença para lavrar qualquer auto.
+= A | A presunção é relativa e pode ser vencida por prova. A negativa sem elementos, em regra, não basta para derrubá-la.
+:::
+
+:::cp me
+A multa imposta ao proprietário para pressioná-lo a cumprir uma ordem é exemplo de meio
+a) direto, ligado à executoriedade.
+b) contratual, por acordo entre as partes.
+c) indireto, ligado à exigibilidade.
+d) judicial, por depender de sentença para ser aplicada.
+e) consensual, por depender de aceitação.
+= C | A multa estimula o cumprimento sem realizar a obrigação no lugar do particular. A demolição feita pela própria Administração seria meio direto.
+:::

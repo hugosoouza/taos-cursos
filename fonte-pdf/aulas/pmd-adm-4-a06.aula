@@ -1,0 +1,237 @@
+---
+id: pmd-adm-4-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Atos administrativos
+etapa: 06
+total: 6
+rotulo: Aula
+titulo: Atos administrativos: aula resumo
+tempo: 60
+objetivos: Revisar elementos, atributos, espécies e extinção ; Resolver casos com mais de um vício ; Separar conceitos de nomes parecidos ; Fixar os quadros da unidade
+cobre: 810-4:6
+---
+# Introdução
+
+Cinco elementos, quatro atributos, cinco espécies e várias maneiras de extinguir um ato. A esta altura, a unidade parece uma lista de compras feita por jurista.
+
+A revisão organiza a lista em **quadros** e a coloca para trabalhar em **casos**. As situações e as questões foram escritas para o curso. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Quem, para quê, como, por quê, o quê**: os cinco elementos.
+- **PATI**: os quatro atributos.
+- **NONEP**: as cinco espécies.
+- **Ilegal**: anula. **Inconveniente**: revoga.
+- **FOCO**: forma e competência podem ser convalidadas.
+- **Motivo declarado**: precisa ser verdadeiro.
+:::
+
+# Os elementos e seus defeitos
+
+| Elemento | Pergunta | Defeito | Conserto |
+|---|---|---|---|
+| **Competência** | quem | **excesso** de poder | possível, se não exclusiva |
+| **Finalidade** | para quê | **desvio** de poder | não |
+| **Forma** | como | falta de formalidade | possível, se não essencial |
+| **Motivo** | por quê | fato **falso** ou inexistente | não |
+| **Objeto** | o quê | conteúdo **ilegal** | em regra, não |
+
+:::cp ce
+O ato praticado com finalidade diversa da legal pode ser salvo por convalidação.
+= E | Errado. O vício de finalidade não admite convalidação. O ato deve ser invalidado, com respeito às regras de processo e de prazo.
+:::
+
+# Pares que confundem
+
+| Par | Diferença |
+|---|---|
+| **Motivo** e **motivação** | razão que existe; exposição escrita |
+| **Excesso** e **desvio** | passou do limite; mudou o fim |
+| **Complexo** e **composto** | um ato de vários órgãos; ato principal e acessório |
+| **Anulação** e **revogação** | ilegalidade; inconveniência |
+| **Cassação** e **caducidade** | beneficiário descumpriu; norma nova |
+| **Licença** e **autorização** | vinculada; discricionária |
+| **Exigibilidade** e **executoriedade** | meio indireto; meio direto |
+
+:::cp me
+A pressão indireta para cumprir uma ordem, por meio de multa, e a remoção direta do obstáculo pela Administração correspondem, nessa ordem, a
+a) executoriedade e tipicidade.
+b) presunção e exigibilidade.
+c) imperatividade e convalidação.
+d) exigibilidade e executoriedade.
+e) tipicidade e revogação.
+= D | A multa pressiona o destinatário. Na executoriedade, a própria Administração realiza a medida.
+:::
+
+# Caso 1: a remoção relâmpago
+
+**Everton** denuncia irregularidade na segunda. Na terça, o chefe o remove "por excesso de pessoal". No setor de origem faltam servidores, e a vaga é preenchida na quarta.
+
+| Pergunta | Resposta |
+|---|---|
+| O chefe podia remover? | sim: **competência** presente |
+| O motivo declarado é verdadeiro? | **não**: faltava pessoal |
+| O fim era organizar o serviço? | os fatos indicam **represália** |
+| Resultado | vícios de **motivo** e de **finalidade** |
+
+A teoria dos **motivos determinantes** já basta para invalidar o ato. A prova da represália soma o **desvio de finalidade**.
+
+:::cp ce
+A falsidade do motivo declarado invalida o ato, ainda que a autoridade seja competente.
+= C | Certo. A competência correta não corrige um motivo inexistente. A validade do ato fica ligada ao motivo que a Administração expôs.
+:::
+
+# Caso 2: quatro alvarás e quatro finais
+
+| O que aconteceu | Forma de extinção |
+|---|---|
+| Alvará concedido com documento **falso** | **anulação** |
+| Dono transformou restaurante em oficina, contra o alvará | **cassação** |
+| Lei nova proibiu restaurante naquela zona | **caducidade** |
+| Dono desistiu do negócio e devolveu o alvará | **renúncia** |
+
+:::pegadinha Nem todo fim é revogação
+Na conversa comum, alguém diz que o alvará foi "revogado" nos quatro casos. No Direito, **nenhum** deles é revogação. Falta o juízo de **conveniência** da Administração sobre ato válido.
+:::
+
+:::cp me
+Descobre-se que uma licença foi concedida com base em documento falso apresentado pelo interessado. A medida adequada é a
+a) revogação, com efeito para o futuro.
+b) caducidade, por lei superveniente.
+c) convalidação, por economia processual.
+d) manutenção, por direito adquirido.
+e) anulação, sem que o prazo de cinco anos proteja a má-fé.
+= E | A ilegalidade está na origem do ato. O art. 54 da Lei nº 9.784/1999 ressalva a comprovada má-fé, e o interessado deve ter oportunidade de defesa.
+:::
+
+# Caso 3: o quiosque da praça
+
+**Célia** tem autorização **precária** para um quiosque. A Administração decide fechar a praça para reforma e **revoga** o ato, com motivação. Célia não descumpriu regra alguma, e o ato era legal.
+
+- A revogação é possível, porque a autorização é **discricionária**.
+- O efeito é **ex nunc**: o que ela vendeu antes continua regular.
+- O Judiciário pode conferir a **legalidade** da decisão, e não escolher outra praça.
+
+:::exemplo Se Célia tivesse uma licença
+Célia agora tem **licença** para dirigir, com todos os requisitos em dia. O servidor não pode retirá-la porque "há carros demais na rua". A licença é **vinculada**, e a simples conveniência não autoriza a revogação.
+:::
+
+:::cp ce
+A autorização de uso de bem público, por ser precária, pode ser revogada por razões de interesse público.
+= C | Certo. A autorização é ato discricionário e precário. A revogação deve ser motivada e produz efeitos para o futuro.
+:::
+
+# Caso 4: a escala do batalhão
+
+| Documento | Espécie | Atributo em destaque |
+|---|---|---|
+| Ordem de serviço com a escala | **ordinatório** | imperatividade perante os subordinados |
+| Certidão de tempo de serviço | **enunciativo** | presunção de veracidade |
+| Suspensão disciplinar | **punitivo** | imperatividade |
+| Regulamento de uso do estacionamento | **normativo** | imperatividade |
+| Autorização para evento no pátio | **negocial** | presunção de legitimidade |
+
+:::macete Pergunte ao verbo
+**Regula** para todos: normativo.[[br]]**Organiza** por dentro: ordinatório.[[br]]**Consente**: negocial.[[br]]**Declara**: enunciativo.[[br]]**Castiga**: punitivo.
+:::
+
+:::cp ce
+A certidão de tempo de serviço é ato negocial.
+= E | Errado. Ela declara o que consta dos registros e pertence aos atos enunciativos. O negocial atende a pretensão do particular, como a licença e a autorização.
+:::
+
+# Números e fontes da unidade
+
+| Regra | Fonte |
+|---|---|
+| Cinco vícios do ato | Lei nº **4.717/1965**, art. 2º |
+| Atos que exigem motivação | Lei nº **9.784/1999**, art. **50** |
+| Anular e revogar | art. **53** e Súmula **473** do STF |
+| Cinco anos para anular ato favorável | art. **54** |
+| Convalidação | art. **55** |
+| Processo antes de desfazer efeitos concretos | Tema **138** do STF |
+| Cinco anos para registro da aposentadoria | Tema **445** do STF |
+
+No Distrito Federal, a Lei nº **2.834/2001** mandou aplicar a Lei nº 9.784/1999 à Administração local.
+
+# Resumo em pontos-chave
+
+- Defeito primeiro, **nome** depois.
+- **Presunção** de legitimidade: em todos, e **relativa**.
+- Mérito: **motivo** e **objeto**.
+- Revogação: só ato **válido**.
+- Anulação de efeitos concretos: **com defesa**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Assinale a alternativa que reúne apenas atributos do ato administrativo.
+a) Competência, forma e motivo.
+b) Finalidade, tipicidade e objeto.
+c) Presunção de legitimidade, imperatividade e tipicidade.
+d) Autoexecutoriedade, motivo e forma.
+e) Motivação, mérito e competência.
+= C | Atributos são qualidades do ato. Competência, finalidade, forma, motivo e objeto são os seus elementos.
+:::
+
+:::cp ce
+A anulação e a revogação são privativas da própria Administração.
+= E | Errado. A anulação também pode ser feita pelo Judiciário, quando provocado. A revogação cabe à Administração que praticou o ato.
+:::
+
+:::cp me
+Conselho formado por sete servidores decide, por maioria, um recurso. Quanto à formação da vontade, o ato é
+a) complexo.
+b) simples.
+c) composto.
+d) normativo.
+e) pendente.
+= B | O conselho é um só órgão, e a maioria forma sua vontade. O ato complexo exigiria a soma das vontades de órgãos diferentes.
+:::
+
+:::cp me
+O diretor confirma ato praticado por subordinado sem competência, em matéria não exclusiva, e preserva seus efeitos desde o início. O diretor promoveu a
+a) convalidação.
+b) cassação.
+c) revogação.
+d) caducidade.
+e) avocação.
+= A | O vício de competência era sanável, e a confirmação teve efeito retroativo. A avocação ocorre antes da decisão, quando o superior chama para si a competência.
+:::
+
+:::cp me
+Assinale a correspondência correta entre a situação e o elemento com vício.
+a) Punição por fato inexistente: competência.
+b) Remoção por vingança: objeto.
+c) Sanção não prevista em lei: competência.
+d) Ato assinado por autoridade incompetente: motivo.
+e) Demissão de servidor estável sem processo: forma.
+= E | A forma, em sentido amplo, inclui o procedimento exigido por lei. Nos demais casos, os vícios estão, em ordem, no motivo, na finalidade, no objeto e na competência.
+:::
+
+:::cp ce
+O ato discricionário não está sujeito a controle judicial.
+= E | Errado. O controle alcança a legalidade, a finalidade, a existência do motivo e a proporcionalidade. O juiz não substitui a escolha legítima do administrador.
+:::
+
+:::cp ce
+Se a Administração anula ato que já produziu efeitos concretos para o cidadão, deve antes garantir processo com defesa.
+= C | Certo. É a orientação do Tema 138 do STF. O poder de autotutela convive com o contraditório e a ampla defesa.
+:::
+
+:::cp me
+O prazo de cinco anos do art. 54 da Lei nº 9.784/1999 limita a
+a) anulação de atos favoráveis ao destinatário de boa-fé.
+b) revogação de atos inconvenientes.
+c) apresentação de recurso administrativo.
+d) cassação por descumprimento de condição.
+e) edição de novos atos normativos.
+= A | A decadência atinge o direito de anular atos com efeitos favoráveis. A lei ressalva a comprovada má-fé do beneficiário.
+:::
