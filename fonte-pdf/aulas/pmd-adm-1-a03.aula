@@ -1,0 +1,216 @@
+---
+id: pmd-adm-1-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Regime jurídico e princípios
+etapa: 03
+total: 4
+rotulo: Aula
+titulo: Princípios II: moralidade, publicidade e eficiência
+tempo: 60
+objetivos: Aplicar a moralidade e a vedação ao nepotismo ; Relacionar publicidade, transparência e sigilo ; Explicar a eficiência e seus instrumentos ; Resolver casos em que os princípios se cruzam
+cobre: 810-1:3
+---
+# Introdução
+
+O diretor garante que a nomeação foi técnica. O currículo do nomeado tem duas linhas, e uma delas é "**sobrinho**". Ninguém precisa de lupa para notar o problema, mas a prova pede mais do que a careta: pede o **grau de parentesco**, o **tipo de cargo** e a **súmula**.
+
+Esta aula completa o **LIMPE** com **moralidade**, **publicidade** e **eficiência**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Nepotismo: até o **3º grau**, inclusive. **Primo** é 4º grau.
+- Vale para cargo em **comissão** e **função** de confiança, e não para cargo **efetivo** por concurso.
+- Nepotismo **cruzado**: também vedado.
+- Improbidade: **suspensão** dos direitos políticos, e não cassação.
+- Publicidade é regra. **Sigilo** é exceção.
+- Eficiência: incluída pela **EC nº 19/1998**.
+:::
+
+# Moralidade
+
+Moralidade administrativa exige **probidade, lealdade e boa-fé**. Não se confunde com o gosto ou a crença de quem julga. É um padrão **jurídico** de boa administração, e a Lei nº 9.784/1999 fala em "padrões éticos de probidade, decoro e boa-fé" (art. 2º, parágrafo único, IV).
+
+Um ato pode cumprir todas as formalidades e, ainda assim, ser **inválido** por imoralidade.
+
+:::exemplo A reunião das sete da manhã
+**Márcio** precisa escolher fornecedor. Marca a sessão para as sete da manhã de uma segunda-feira pós-feriado, com aviso mínimo, porque sabe que só a empresa do cunhado conseguirá comparecer. Os papéis estão em ordem. A **lealdade** com os demais interessados, não.
+:::
+
+| Instrumento de defesa | Quem usa | Base |
+|---|---|---|
+| **Ação popular** | qualquer **cidadão** | CF, art. **5º, LXXIII** |
+| **Ação de improbidade** | **Ministério Público** e pessoa jurídica interessada | CF, art. **37, § 4º**, e Lei nº 8.429/1992 |
+| **Autotutela** | a própria **Administração** | Súmula **473** do STF |
+
+:::doc Constituição Federal, art. 37, § 4º
+§ 4º Os atos de **improbidade administrativa** importarão a **suspensão** dos direitos políticos, a **perda** da função pública, a **indisponibilidade** dos bens e o **ressarcimento** ao erário, na forma e gradação previstas em lei, **sem prejuízo da ação penal** cabível.
+:::
+
+:::cp ce
+Os atos de improbidade administrativa importam, segundo a Constituição, a cassação dos direitos políticos.
+= E | Errado. O art. 37, § 4º, prevê a suspensão dos direitos políticos. A cassação é vedada pelo art. 15 da Constituição.
+:::
+
+:::cp ce
+Um ato que cumpre todas as formalidades legais pode ser anulado por ofensa à moralidade administrativa.
+= C | Certo. A moralidade é princípio autônomo. O exame da validade não se limita à conferência de formulários e assinaturas.
+:::
+
+# Nepotismo
+
+A **Súmula Vinculante 13** proíbe nomear **cônjuge**, **companheiro** ou **parente** até o **terceiro grau**, inclusive, em linha reta, colateral ou por afinidade, para cargo em **comissão**, de **confiança** ou função **gratificada**. Conta o parentesco com:
+
+- a **autoridade** que nomeia;
+- servidor da mesma pessoa jurídica em cargo de **direção, chefia ou assessoramento**.
+
+| Pessoa | Grau | Alcance da súmula |
+|---|---|---|
+| Filho, pai, mãe, sogro | **1º** | proibido |
+| Irmão, avô, neto, cunhado | **2º** | proibido |
+| Tio, sobrinho, bisneto | **3º** | proibido |
+| Primo, tio-avô | **4º** | fora do limite |
+
+:::macete Como contar
+Na linha **colateral**, suba até o antepassado **comum** e desça. Para o sobrinho: você, seu pai, seu irmão, seu sobrinho. São **três** passos.
+:::
+
+:::pegadinha Três dúvidas em uma súmula
+**Lei local:** não é necessária. A vedação sai direto da Constituição.[[br]]**Concurso:** parente **aprovado** pode assumir cargo **efetivo**.[[br]]**Troca de favores:** a súmula cita o ajuste por **designações recíprocas**.
+:::
+
+:::atencao Cargo político
+Para cargos como o de **secretário**, o STF tem afastado a súmula, salvo casos como **fraude** ou evidente falta de **qualificação**. O Tema **1.000** (RE **1.133.118**) já tinha maioria nesse sentido desde **outubro de 2025**. A tese final não havia sido fixada até a revisão desta aula, em dezembro de 2026.
+:::
+
+A Lei de Improbidade cita o nepotismo no art. **11, XI**, e exige **dolo**. A nulidade da nomeação, por sua vez, não depende de condenação por improbidade.
+
+:::cp me
+Diretora de autarquia do Distrito Federal nomeia o irmão de seu marido, sem concurso, para cargo em comissão na mesma entidade. A nomeação
+a) é válida, porque a afinidade não entra na súmula.
+b) é válida, porque a súmula só vale para a administração direta.
+c) viola a Súmula Vinculante 13, por parentesco por afinidade em segundo grau.
+d) viola a súmula somente se houver lei distrital sobre nepotismo.
+e) é válida, porque cunhado é parente de quarto grau.
+= C | O cunhado é afim em segundo grau, e a súmula alcança a afinidade até o terceiro. Ela vale para a administração direta e indireta, sem depender de lei local.
+:::
+
+:::cp ce
+A Súmula Vinculante 13 impede a posse, em cargo efetivo, do filho do dirigente aprovado em concurso público regular.
+= E | Errado. A súmula trata de cargo em comissão, de confiança e função gratificada. No cargo efetivo, a escolha decorre da classificação no concurso.
+:::
+
+# Publicidade
+
+A publicidade tem **duas** funções:
+
+| Função | Efeito prático |
+|---|---|
+| **Eficácia** | o ato que deve ser publicado passa a produzir efeitos **externos** |
+| **Transparência** | permite **controle** pela sociedade |
+
+O sigilo cabe quando for **imprescindível à segurança** da sociedade e do Estado (art. 5º, XXXIII) e, em atos processuais, para proteger **intimidade** ou **interesse social** (art. 5º, LX).
+
+| Direito do cidadão | Proteção |
+|---|---|
+| **Informação** de interesse particular ou coletivo | Lei nº **12.527/2011** |
+| **Certidão** para defesa de direito | sem taxa; negada, cabe em regra **mandado de segurança** |
+| Conhecer ou corrigir **dados pessoais** em registro público | ***habeas data*** |
+
+:::juris Remuneração na internet
+No Tema **483** (ARE **652.777**), o STF considerou legítima a publicação do **nome** do servidor e do valor de seus **vencimentos**. Em dezembro de **2026**, a **EC nº 143** incluiu no art. 37 o inciso **X-A**: todo valor recebido em razão do cargo deve ser divulgado de forma **individualizada**, no portal do ente e em portal **nacional**.
+:::
+
+:::exemplo Operação de amanhã, operação do ano passado
+Um cidadão pede o plano de uma operação que ocorrerá **amanhã**. A divulgação antecipada pode colocar pessoas em risco, e o sigilo é cabível. Outro pede o **custo** de uma operação encerrada há um ano. O motivo do sigilo, em princípio, não existe mais.
+:::
+
+:::cp ce
+O nome do servidor e o valor de sua remuneração só podem ser divulgados na internet com autorização do interessado.
+= E | Errado. O STF reconheceu a legitimidade da divulgação no Tema 483. A EC nº 143/2026 reforçou o dever de transparência individualizada.
+:::
+
+:::cp me
+Um órgão nega, sem justificativa, certidão pedida para a defesa de direito do requerente. O instrumento constitucional adequado, em regra, para obter a certidão é
+a) o habeas corpus.
+b) o habeas data.
+c) o mandado de injunção.
+d) a reclamação trabalhista.
+e) o mandado de segurança.
+= E | Há direito líquido e certo à certidão, garantido no art. 5º, XXXIV, b. O habeas data protege o acesso e a correção de dados sobre a própria pessoa.
+:::
+
+# Eficiência
+
+Eficiência é buscar **qualidade**, em **tempo** razoável e com o **menor custo** compatível com o serviço. Ela entrou no caput com a **EC nº 19/1998**, na reforma que valorizou a administração **gerencial**.
+
+| Aplicação | Base constitucional |
+|---|---|
+| **Avaliação especial** para adquirir estabilidade | art. 41, § 4º |
+| Perda do cargo por **avaliação periódica**, com ampla defesa e lei complementar | art. 41, § 1º, III |
+| **Escolas de governo** | art. 39, § 2º |
+| **Duração razoável** do processo | art. 5º, LXXVIII |
+| **Avaliação** de políticas públicas | art. 37, § 16 |
+
+:::pegadinha O atalho ilegal
+"Era mais rápido sem licitação" não salva o contrato. A eficiência orienta a escolha **dentro** das opções legais. Ela não prevalece sobre a **legalidade**.
+:::
+
+:::exemplo O formulário de cinco carimbos
+Um pedido de lanterna passa por cinco setores e demora quarenta dias. **Renata** propõe, conforme as normas internas, um fluxo com dois setores e registro eletrônico. O prazo cai para seis dias, e o controle continua. É eficiência **sem** perda de legalidade.
+:::
+
+:::cp ce
+O princípio da eficiência constava do texto original da Constituição de 1988.
+= E | Errado. Ele foi incluído pela Emenda Constitucional nº 19/1998. O texto original do caput trazia os outros quatro princípios.
+:::
+
+# Resumo em pontos-chave
+- Moralidade: **probidade, lealdade e boa-fé**.
+- Nepotismo: **3º grau**, inclusive afinidade.
+- Improbidade: direitos políticos **suspensos**.
+- Publicidade: **eficácia** e **transparência**.
+- Eficiência: melhor resultado, **dentro** da lei.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O ajuste entre duas autoridades para que cada uma nomeie o filho da outra em cargo comissionado é alcançado pela vedação ao nepotismo.
+= C | Certo. A Súmula Vinculante 13 menciona o ajuste mediante designações recíprocas, conhecido como nepotismo cruzado.
+:::
+
+:::cp me
+Para propor ação popular em defesa da moralidade administrativa, tem legitimidade
+a) somente o Ministério Público.
+b) qualquer pessoa jurídica.
+c) apenas o servidor do órgão envolvido.
+d) qualquer cidadão.
+e) somente partido com representação no Congresso.
+= D | É a regra do art. 5º, LXXIII, da Constituição. A condição de cidadão se liga ao gozo dos direitos políticos. Pessoa jurídica não propõe ação popular, conforme a Súmula 365 do STF.
+:::
+
+:::cp me
+Repartição passa a medir o tempo de resposta e elimina etapas repetidas, sem descumprir norma alguma. A medida concretiza, de forma mais direta, o princípio da
+a) eficiência.
+b) publicidade.
+c) impessoalidade.
+d) autotutela.
+e) segurança jurídica.
+= A | O ganho de tempo e qualidade dentro da lei corresponde à eficiência. A autotutela trata da revisão dos próprios atos.
+:::
+
+:::cp ce
+A nomeação de primo da autoridade para cargo em comissão está abrangida pelo limite de grau da Súmula Vinculante 13.
+= E | Errado. Primo é parente colateral de quarto grau, e a súmula vai até o terceiro. A nomeação ainda pode ser examinada por outros vícios, como fraude ou troca de favores.
+:::
+
+:::cp ce
+A publicidade dos atos administrativos admite exceções previstas na Constituição.
+= C | Certo. O sigilo é possível, por exemplo, quando imprescindível à segurança da sociedade e do Estado. A exceção precisa de motivo.
+:::

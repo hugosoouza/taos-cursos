@@ -1,0 +1,221 @@
+---
+id: pmd-adm-2-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Poderes e deveres da Administração
+etapa: 02
+total: 5
+rotulo: Aula
+titulo: Poderes administrativos II: poder hierárquico, delegação e avocação
+tempo: 60
+objetivos: Explicar o que nasce da hierarquia ; Aplicar os limites da delegação e da avocação ; Separar subordinação e vinculação ; Avaliar o dever de obediência
+cobre: 810-2:2
+---
+# Introdução
+
+"Quem mandou?" é uma pergunta de cinco segundos e de muitos capítulos. Se a resposta for "o chefe", vem outra: ele **podia** mandar? Se for "o chefe passou a tarefa para mim", vem a terceira: ele **podia passar**?
+
+A hierarquia organiza essas respostas. Esta aula explica ordem, revisão, **delegação** e **avocação**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Hierarquia existe **dentro** da mesma pessoa jurídica.
+- Entre Distrito Federal e autarquia: **vinculação**, sem subordinação.
+- Delegar **não** exige subordinação. Avocar **exige**.
+- Não se delega: ato **normativo**, decisão de **recurso** e competência **exclusiva**.
+- Ato delegado: considera-se editado pelo **delegado**.
+- Avocação: **excepcional**, **temporária** e **justificada**.
+:::
+
+# O que nasce da hierarquia
+
+O **poder hierárquico** permite **distribuir** funções, **ordenar** a atuação e **rever** atos dentro de uma estrutura.
+
+| Poder do superior | Exemplo |
+|---|---|
+| **Ordenar** | definir a escala de serviço |
+| **Fiscalizar** | conferir o relatório da equipe |
+| **Rever** | corrigir ato ilegal do subordinado |
+| **Delegar** e **avocar** | deslocar o exercício de competência |
+| **Resolver conflitos** | definir qual setor atua no caso |
+
+Nas instituições **militares**, a hierarquia tem peso constitucional: os membros das Polícias Militares e dos Corpos de Bombeiros Militares pertencem a "instituições organizadas com base na **hierarquia e disciplina**" (CF, art. **42**). O poder hierárquico, porém, existe em **toda** a Administração.
+
+:::cp ce
+O poder hierárquico é exclusivo das instituições militares.
+= E | Errado. Ele está presente onde houver órgãos e agentes escalonados na Administração. Nas instituições militares, a hierarquia recebe destaque constitucional próprio.
+:::
+
+# Onde não há hierarquia
+
+| Relação | O que existe |
+|---|---|
+| Distrito Federal e **autarquia** distrital | **vinculação** e controle finalístico |
+| União, Estados, DF e Municípios, entre si | **autonomia** |
+| Tribunal e juiz, na decisão da **causa** | **independência** funcional |
+| Administração e **empresa contratada** | relação **contratual** |
+
+:::pegadinha Função típica e função administrativa
+Um tribunal pode dar ordens sobre **expediente** e férias dos servidores, pois isso é administração. Não pode mandar o juiz **condenar** alguém. No julgamento não existe subordinação hierárquica.
+:::
+
+## Os dois recursos hierárquicos
+
+| Recurso | Quem decide | Quando cabe |
+|---|---|---|
+| **Próprio** | autoridade superior da **mesma** estrutura | decorre da hierarquia |
+| **Impróprio** | autoridade de **outra** estrutura, sem hierarquia | só com previsão **legal** |
+
+:::exemplo A autarquia e a secretaria
+**Bianca** tem um pedido negado por autarquia. Recorrer ao superior dentro da autarquia é recurso **próprio**. Recorrer ao secretário a que a autarquia está vinculada é recurso **impróprio** e precisa de lei que o autorize.
+:::
+
+:::cp me
+Recurso contra decisão de autarquia, dirigido à secretaria à qual ela está vinculada, é chamado de recurso hierárquico
+a) próprio, e decorre da subordinação da autarquia.
+b) impróprio, e cabe mesmo sem lei.
+c) próprio, e só pode ser julgado por juiz.
+d) disciplinar, e exige falta funcional.
+e) impróprio, e depende de previsão legal.
+= E | Entre a autarquia e o ente que a criou há vinculação. Como não existe hierarquia, o recurso para fora da entidade precisa de base legal.
+:::
+
+# Delegação
+
+Delegar é transferir, por certo tempo e em certos limites, o **exercício** de parte da competência. A **titularidade** fica com quem delegou.
+
+:::doc Lei nº 9.784/1999, art. 12, caput
+Art. 12. Um órgão administrativo e seu titular poderão, se não houver impedimento legal, delegar **parte** da sua competência a outros órgãos ou titulares, **ainda que estes não lhe sejam hierarquicamente subordinados**, quando for conveniente, em razão de circunstâncias de índole **técnica, social, econômica, jurídica ou territorial**.
+:::
+
+:::doc Lei nº 9.784/1999, art. 13
+Art. 13. **Não** podem ser objeto de delegação:
+I - a edição de atos de caráter **normativo**;
+II - a decisão de **recursos** administrativos;
+III - as matérias de competência **exclusiva** do órgão ou autoridade.
+:::
+
+:::macete CENORA
+**CE**: competência **exclusiva**.[[br]]**NO**: atos **normativos**.[[br]]**RA**: **recursos administrativos**.
+:::
+
+As regras do ato de delegação estão no art. **14**:
+
+- **publicação**, inclusive da revogação;
+- indicação das **matérias**, dos **limites**, da **duração** e dos **objetivos**;
+- **revogação** a qualquer tempo;
+- menção expressa à delegação na decisão, que se considera editada pelo **delegado**.
+
+:::exemplo Quem responde pelo ato
+O diretor delega a **Márcio** a assinatura de certo tipo de autorização. Márcio nega um pedido e o interessado impetra mandado de segurança. A autoridade a ser indicada é **Márcio**, que praticou o ato. É a linha da Súmula **510** do STF.
+:::
+
+:::cp ce
+A delegação de competência só é possível entre superior e subordinado.
+= E | Errado. O art. 12 da Lei nº 9.784/1999 admite delegação a órgão ou titular sem subordinação hierárquica, se não houver impedimento legal.
+:::
+
+:::cp me
+Conforme a Lei nº 9.784/1999, pode ser delegada, preenchidos os requisitos legais, a
+a) decisão de recurso administrativo.
+b) edição de ato normativo.
+c) assinatura de autorizações rotineiras, sem competência exclusiva.
+d) matéria de competência exclusiva da autoridade.
+e) totalidade das competências do órgão.
+= C | A lei permite delegar parte da competência. Ficam de fora os três casos do art. 13, e o art. 12 não fala em transferência total.
+:::
+
+# Avocação
+
+Avocar é **chamar para si**, por tempo limitado, o exercício de competência do órgão **inferior**.
+
+| | Delegação | Avocação |
+|---|---|---|
+| **Movimento** | envia o exercício a **outro** | **traz** o exercício para si |
+| **Subordinação** | não é necessária | é **necessária** |
+| **Frequência** | medida comum de gestão | medida **excepcional** |
+| **Exigência** | publicação e limites | motivo **relevante** e justificado |
+
+:::doc Lei nº 9.784/1999, art. 15
+Art. 15. Será permitida, em caráter **excepcional** e por motivos **relevantes** devidamente **justificados**, a avocação **temporária** de competência atribuída a órgão hierarquicamente **inferior**.
+:::
+
+:::cp ce
+A avocação pode ser permanente, desde que o superior seja mais experiente que o subordinado.
+= E | Errado. O art. 15 exige caráter excepcional, motivo relevante justificado e duração temporária. A experiência do superior não basta para esvaziar a competência do inferior.
+:::
+
+# Ordem e obediência
+
+O subordinado deve cumprir as ordens **legais**. Ordem **manifestamente ilegal** não obriga. No Direito Penal, quem deu a ordem responde, e o subordinado só fica protegido se a ilegalidade **não** era manifesta (CP, art. **22**).
+
+:::exemplo Uma ordem que não deixa dúvida
+O chefe manda **Everton** apagar o registro de uma apreensão para "evitar papelada". A ilegalidade salta aos olhos. Everton deve **recusar** e comunicar o fato pelos canais próprios. "Só cumpri ordem" não resolve o problema.
+:::
+
+O superior que rever ato do subordinado também segue limites. Se a revisão atingir direito de alguém, entram em cena o **contraditório**, a motivação e o prazo legal de anulação.
+
+# Resumo em pontos-chave
+- Hierarquia: **ordenar, fiscalizar, rever, delegar e avocar**.
+- Autarquia: **vinculada**, não subordinada.
+- Delegação: **parte** da competência, com publicação.
+- Vedações: **exclusiva, normativo e recurso**.
+- Avocação: do **inferior**, excepcional e temporária.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A autoridade superior quer exercer, por vinte dias, competência atribuída a setor subordinado, por causa de motivo relevante. A medida adequada é a
+a) delegação, sem publicação.
+b) tutela, porque o setor tem personalidade jurídica própria.
+c) revogação da lei que criou o setor.
+d) avocação, com justificativa.
+e) desconcentração definitiva do órgão superior.
+= D | A avocação traz para o superior, de forma temporária e excepcional, o exercício de competência do órgão inferior. A tutela envolve pessoas jurídicas distintas.
+:::
+
+:::cp ce
+As decisões adotadas por delegação consideram-se editadas pelo delegado.
+= C | Certo. A regra está no art. 14, § 3º, da Lei nº 9.784/1999. A decisão também deve mencionar que foi tomada nessa qualidade.
+:::
+
+:::cp me
+Assinale a relação em que existe hierarquia administrativa.
+a) Diretor de departamento e chefe de seção do mesmo órgão.
+b) Distrito Federal e empresa pública distrital.
+c) União e Município.
+d) Tribunal e juiz, no julgamento de uma ação.
+e) Órgão público e empresa contratada para reforma.
+= A | Diretor e chefe pertencem à mesma estrutura escalonada. Nas outras relações há vinculação, autonomia, independência ou contrato.
+:::
+
+:::cp me
+Subordinado recebe ordem para inserir informação que sabe ser falsa em relatório oficial. Ele deve
+a) cumprir a ordem, porque a hierarquia afasta sua responsabilidade.
+b) recusar o cumprimento, porque a ordem é manifestamente ilegal.
+c) cumprir a ordem e pedir ressarcimento depois.
+d) cumprir a ordem somente se ela for verbal.
+e) avocar a competência do superior.
+= B | A falsidade é evidente, e o dever de obediência se limita às ordens legais. O superior que deu a ordem também responde.
+:::
+
+:::cp ce
+O ato de delegação pode ser revogado a qualquer tempo pela autoridade delegante.
+= C | Certo. É o que dispõe o art. 14, § 2º, da Lei nº 9.784/1999. A revogação também deve ser publicada no meio oficial.
+:::
+
+:::cp me
+O superior recebe recurso contra decisão de seu subordinado, percebe ilegalidade e corrige o ato. Essa atuação decorre, de modo mais direto, do poder
+a) de polícia.
+b) regulamentar.
+c) hierárquico.
+d) constituinte.
+e) jurisdicional.
+= C | A revisão dos atos do subordinado é consequência da hierarquia. Ela deve respeitar o contraditório quando puder piorar a situação do interessado.
+:::

@@ -1,0 +1,217 @@
+---
+id: pmd-adm-2-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Poderes e deveres da Administração
+etapa: 03
+total: 5
+rotulo: Aula
+titulo: Poderes administrativos III: poder disciplinar e poder regulamentar
+tempo: 60
+objetivos: Identificar quem está sujeito ao poder disciplinar ; Aplicar as garantias do processo disciplinar ; Diferenciar decreto regulamentar e autônomo ; Explicar a sustação de ato normativo
+cobre: 810-2:3
+---
+# Introdução
+
+O aluno de escola pública risca a parede, o policial falta ao serviço, a empresa entrega metade das cadeiras e o motorista estaciona sobre a calçada. Quatro problemas, e a tentação de chamar tudo de "poder disciplinar". Três casos têm **vínculo especial**. O motorista tem só pressa.
+
+A segunda parte da aula trata do decreto: quando ele explica a lei e quando tenta tomar o lugar dela. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Disciplinar**: quem tem **vínculo especial** com a Administração.
+- **Polícia**: qualquer pessoa, pelo vínculo **geral**.
+- Punição exige **processo** e **defesa**.
+- Falta de **advogado** no processo disciplinar não o anula por si só.
+- Decreto **regulamentar**: fiel execução da lei.
+- Congresso **susta** o ato normativo que exorbita. Não revoga.
+:::
+
+# Poder disciplinar
+
+É o poder de **apurar infrações** e **aplicar sanções** a servidores e a outras pessoas sujeitas à disciplina interna da Administração.
+
+| Pessoa | Conduta | Poder |
+|---|---|---|
+| Policial | falta injustificada ao serviço | **disciplinar** |
+| Aluno de escola pública | agressão a colega | **disciplinar** |
+| Empresa contratada | descumprimento do contrato | **disciplinar**, para boa parte da doutrina |
+| Motorista particular | estacionamento proibido | **polícia** |
+
+:::macete A chave é o vínculo
+Vínculo **especial**: poder **disciplinar**.[[br]]Sujeição **geral** às leis: poder de **polícia**.
+:::
+
+A hierarquia ajuda a punir o servidor, mas não se confunde com a disciplina. A empresa contratada, por exemplo, não é **subordinada** do órgão.
+
+:::cp me
+Restaurante particular recebe multa da vigilância sanitária por armazenar alimento estragado. A multa decorre do poder
+a) disciplinar.
+b) hierárquico.
+c) de polícia.
+d) regulamentar.
+e) constituinte.
+= C | O restaurante está sujeito às normas gerais da atividade. Não há vínculo interno que atraia o poder disciplinar.
+:::
+
+## Apurar é dever
+
+Quem toma conhecimento da irregularidade precisa **apurar**. A escolha existe, quando a lei permite, na **gradação** da sanção.
+
+:::juris Quando a lei fixa a pena
+A Súmula **650** do STJ afirma que a autoridade não tem discricionariedade para aplicar pena **diversa da demissão** quando estiver caracterizada hipótese do art. **132** da Lei nº **8.112/1990**. A escolha entre penas depende do que a lei deixou aberto.
+:::
+
+:::exemplo A faixa de escolha
+Uma norma permite advertência ou suspensão de até trinta dias. **Valdir** cometeu falta média, sem dano, e tem bons antecedentes. A autoridade pode escolher a sanção **dentro** da faixa, com motivação. O que ela não pode é ignorar o fato por amizade nem criar a pena de "lavar as viaturas por um mês".
+:::
+
+O processo disciplinar também não depende do resultado da ação **penal**. As esferas são, em regra, **independentes**. A absolvição criminal que reconhece a **inexistência do fato** ou a **negativa de autoria** repercute na esfera administrativa. A absolvição por **falta de provas** não impede, por si, a punição disciplinar.
+
+## Garantias
+
+| Regra | Fonte |
+|---|---|
+| **Contraditório** e **ampla defesa** | CF, art. 5º, **LV** |
+| Defesa técnica por **advogado** não é obrigatória no processo disciplinar | Súmula Vinculante **5** |
+| **Prova emprestada** pode ser usada, com autorização do juízo competente e respeito ao contraditório | Súmula **591** do STJ |
+| **Excesso de prazo** só anula com prova de **prejuízo** à defesa | Súmula **592** do STJ |
+| **Denúncia anônima** pode levar a processo, se houver motivação e apuração prévia | Súmula **611** do STJ |
+
+:::exemplo Oito linhas sem assinatura
+A corregedoria recebe denúncia anônima contra **Everton**. Antes de abrir o processo, confere escalas e registros. Os dados confirmam parte do relato, e a decisão de instaurar explica o que foi encontrado. A denúncia **iniciou** a verificação. Ela não vale, sozinha, como condenação.
+:::
+
+:::cp ce
+A falta de defesa técnica por advogado no processo administrativo disciplinar ofende, por si só, a Constituição.
+= E | Errado. A Súmula Vinculante 5 afirma o contrário. O servidor pode constituir advogado, e continuam obrigatórios o contraditório e a ampla defesa.
+:::
+
+:::atencao Disciplina militar
+O art. **142, § 2º**, da Constituição diz que não cabe ***habeas corpus*** em relação a punições disciplinares **militares**. A jurisprudência admite o exame da **legalidade**, como competência e devido processo. O **mérito** da punição não é reavaliado por essa via.
+:::
+
+:::cp ce
+A punição de aluno de escola pública, após processo com defesa, é exemplo de poder disciplinar.
+= C | Certo. O aluno mantém vínculo especial com a instituição e se sujeita às suas regras internas. A situação não depende de hierarquia funcional.
+:::
+
+# Poder regulamentar
+
+É a competência do chefe do **Executivo** para expedir decretos que permitam a **fiel execução** das leis. Em sentido mais amplo, fala-se em **poder normativo**, que inclui resoluções e instruções de outras autoridades.
+
+:::doc Constituição Federal, art. 84, IV
+IV - sancionar, promulgar e fazer publicar as leis, bem como expedir **decretos e regulamentos** para sua **fiel execução**;
+:::
+
+| | Decreto regulamentar | Decreto autônomo |
+|---|---|---|
+| **Base** | CF, 84, **IV** | CF, 84, **VI** |
+| **Depende de lei** | **sim** | **não**, nas matérias indicadas |
+| **Serve para** | detalhar a execução | organizar a administração, com limites, e extinguir cargo **vago** |
+| **Delegação** | não prevista | possível a **Ministro**, **PGR** e **AGU** |
+
+O decreto autônomo sobre organização **não** pode aumentar despesa nem criar ou extinguir **órgão**.
+
+:::exemplo O decreto que quis ser lei
+A lei cria um benefício para quem comprovar **renda** até certo valor. O decreto pode dizer **quais documentos** servem de prova. Se exigir também que a pessoa saiba nadar, criou requisito **novo**. Nem a melhor braçada salva esse artigo.
+:::
+
+:::cp me
+Decreto do chefe do Executivo, a pretexto de regulamentar uma lei, cria multa que ela não previu. Nessa parte, o decreto
+a) é válido, por ser decreto autônomo.
+b) é válido, se a multa tiver valor baixo.
+c) é válido, porque o Executivo pode suprir qualquer lacuna com sanção.
+d) é ilegal, por exorbitar do poder regulamentar.
+e) converte-se em medida provisória.
+= D | A sanção depende de lei. O decreto autônomo só alcança as matérias do art. 84, VI, e multa não está entre elas.
+:::
+
+## Quem freia o excesso
+
+:::doc Constituição Federal, art. 49, V
+Art. 49. É da competência exclusiva do **Congresso Nacional**:
+V - **sustar** os atos **normativos** do Poder Executivo que **exorbitem** do poder regulamentar ou dos limites de delegação legislativa;
+:::
+
+| Quem | O que pode fazer |
+|---|---|
+| **Congresso Nacional** | **sustar** o ato normativo que exorbita |
+| **Judiciário** | reconhecer a **ilegalidade** ou inconstitucionalidade |
+| **Executivo** | **revogar** ou anular o próprio decreto |
+
+No Distrito Federal, a **Câmara Legislativa** exerce papel equivalente em relação aos atos normativos do Executivo local.
+
+:::pegadinha Discordar não basta
+O Congresso não pode sustar decreto só porque prefere outra política. O texto exige que o ato **normativo exorbite**.
+:::
+
+:::cp ce
+O Congresso Nacional pode sustar decreto regulamentar por mera discordância com sua conveniência.
+= E | Errado. O art. 49, V, exige que o ato normativo exorbite do poder regulamentar ou dos limites da delegação legislativa.
+:::
+
+# Resumo em pontos-chave
+- Disciplinar: vínculo **especial**.
+- Apurar é **dever**. Punir exige **defesa**.
+- Decreto regulamentar: **detalha** a lei.
+- Decreto autônomo: só no art. **84, VI**.
+- Congresso: **susta** o que exorbita.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O excesso de prazo para a conclusão do processo administrativo disciplinar, conforme a Súmula 592 do STJ, causa nulidade
+a) sempre, de forma automática.
+b) somente se houver prejuízo comprovado à defesa.
+c) apenas se o servidor não tiver advogado.
+d) somente se a pena for de advertência.
+e) em nenhuma hipótese.
+= B | A demora, sozinha, não anula o processo. É preciso demonstrar o prejuízo concreto que ela trouxe à defesa.
+:::
+
+:::cp me
+Servidor foi absolvido no processo criminal por falta de provas. Quanto ao processo disciplinar sobre o mesmo fato, a absolvição
+a) não impede, por si, a apuração e a punição administrativas.
+b) encerra obrigatoriamente o processo disciplinar.
+c) obriga a Administração a aplicar demissão.
+d) transfere a decisão disciplinar para o juiz criminal.
+e) só produz efeito se o servidor for militar.
+= A | As instâncias são independentes. A repercussão obrigatória ocorre quando a decisão penal reconhece que o fato não existiu ou que o servidor não foi o autor.
+:::
+
+:::cp me
+Corregedoria recebe denúncia anônima com detalhes sobre falta funcional. Conforme a Súmula 611 do STJ, ela
+a) deve arquivar a denúncia, por falta de identificação.
+b) pode condenar o servidor só com base no relato.
+c) deve remeter o caso ao Congresso Nacional.
+d) precisa de autorização do denunciado para investigar.
+e) pode instaurar processo, com motivação e apuração prévia.
+= E | A denúncia anônima serve de ponto de partida. A apuração preliminar confere se há elementos para o processo, no qual a defesa será assegurada.
+:::
+
+:::cp ce
+O decreto autônomo pode extinguir função ou cargo público federal vago.
+= C | Certo. A autorização está no art. 84, VI, b, da Constituição. Se o cargo estiver ocupado, o decreto não pode extingui-lo.
+:::
+
+:::cp ce
+A competência para editar decreto regulamentar de execução das leis pode ser delegada pelo Presidente com base no parágrafo único do art. 84.
+= E | Errado. O parágrafo único menciona os incisos VI, XII e XXV, primeira parte. O inciso IV, da regulamentação das leis, ficou fora.
+:::
+
+:::cp me
+Assinale a situação ligada ao poder disciplinar.
+a) Multa a motorista particular por avanço de sinal.
+b) Suspensão de servidor por falta funcional, após processo com defesa.
+c) Interdição de fábrica que polui o rio.
+d) Edição de decreto para detalhar uma lei.
+e) Desapropriação de terreno para abrir uma avenida.
+= B | A sanção recai sobre pessoa com vínculo especial. A multa de trânsito e a interdição são manifestações do poder de polícia.
+:::
