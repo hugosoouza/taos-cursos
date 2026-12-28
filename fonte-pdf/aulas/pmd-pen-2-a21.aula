@@ -1,0 +1,215 @@
+---
+id: pmd-pen-2-a21
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 21
+total: 53
+rotulo: Aula
+titulo: Iter criminis
+tempo: 60
+objetivos: Ordenar as fases do crime ; Definir quando cada fase é punível ; Comparar as teorias sobre o início da execução ; Aplicar a jurisprudência do STJ sobre rompimento de obstáculo
+cobre: 975-2:21
+---
+# Introdução
+
+Todo crime doloso começa como uma ideia ruim que parecia boa. Primeiro ela passeia pela cabeça. Depois compra uma corda, estuda o muro, escolhe a roupa escura. Só então pula. O Direito Penal acompanha esse passeio com paciência e, a partir de certo ponto, com algemas.
+
+Esse caminho se chama ***iter criminis***, expressão latina para "caminho do crime". Descobrir **em que ponto** o agente foi parado define se há crime e qual. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Fases: **cogitação**, **preparação**, **execução**, **consumação**.
+- **Exaurimento** vem **depois** da consumação e, para a maioria, **não** integra o iter.
+- **Cogitação**: **nunca** punida.
+- **Preparação**: em regra, impune. **Exceção**: ato que a lei transformou em **crime autônomo**.
+- **Execução**: a partir dela, já existe **tentativa**.
+- Só há iter criminis nos crimes **dolosos**.
+:::
+
+# As fases
+
+| Fase | O que acontece | Punível? |
+|---|---|---|
+| **1. Cogitação** | a ideia, o plano mental | **nunca** |
+| **2. Preparação** | conseguir os meios, estudar o alvo | **em regra, não** |
+| **3. Execução** | o ataque ao bem protegido **começa** | **sim** |
+| **4. Consumação** | o tipo se realiza **por inteiro** | **sim** |
+
+:::macete CoPrECo
+**Co**gitação, **Pr**eparação, **E**xecução, **Co**nsumação. As duas primeiras são a fase **interna** e a de **ensaio**. As duas últimas já são o espetáculo, e o Estado comparece.
+:::
+
+:::exemplo O mesmo furto, quatro momentos
+**Cogitação**: Nilo decide furtar a joalheria. **Preparação**: compra pé de cabra e fotografa a fachada. **Execução**: arromba a vitrine e avança sobre as joias. **Consumação**: toma posse delas. Vendê-las no dia seguinte já é **exaurimento**.
+:::
+
+## A cogitação
+
+Pensamento não ofende ninguém. Contar o plano a um amigo, só isso, também **não** é crime, salvo se a fala já constituir outro, como a **ameaça**.
+
+:::cp ce
+A cogitação de um crime muito grave, como o homicídio, é excepcionalmente punida.
+= E | Errado. Ela nunca é punida, seja qual for a gravidade do plano. Falta conduta exteriorizada e lesão a bem jurídico.
+:::
+
+# A preparação e suas exceções
+
+:::doc Código Penal, art. 31
+Art. 31 - O **ajuste**, a determinação ou instigação e o **auxílio**, salvo disposição expressa em contrário, **não são puníveis**, se o crime não chega, pelo menos, a ser **tentado**.
+:::
+
+Combinar um roubo em uma lanchonete e desistir antes de começar não gera punição pelo roubo. A lei, porém, elegeu alguns atos preparatórios e fez deles **crimes próprios**:
+
+| Ato que seria mera preparação | Crime autônomo |
+|---|---|
+| **reunir-se** de forma estável para cometer crimes | associação criminosa (CP, art. **288**) |
+| guardar **instrumento** destinado a falsificar **moeda** | petrechos para falsificação (CP, art. **291**) |
+| ter **explosivo** sem licença | CP, art. **253**, ou Estatuto do Desarmamento, conforme o caso |
+| **portar** ilegalmente a arma que seria usada | Lei nº **10.826/2003** |
+| preparar ato **terrorista** com propósito inequívoco | Lei nº **13.260/2016**, art. **5º** |
+
+:::exemplo A arma no porta-luvas
+Dois homens são abordados a três quadras de um banco com planta da agência, toucas e uma pistola **sem** autorização. O **roubo** não começou. O **porte ilegal** da arma já é crime consumado, e é por ele que serão presos.
+:::
+
+:::atencao A punição especial da Lei nº 15.358/2026
+A lei contra facções também pune, por regra expressa, os **atos preparatórios** do crime de domínio social estruturado, com propósito inequívoco, com pena reduzida de **um terço à metade** (art. 2º, § 5º). É exceção escrita à regra da impunidade da preparação.
+:::
+
+:::cp me
+Os atos preparatórios
+a) são sempre puníveis com a pena da tentativa.
+b) são, em regra, impuníveis, salvo quando a lei os prevê como crime autônomo.
+c) nunca podem constituir crime.
+d) são punidos somente nos crimes culposos.
+e) correspondem à fase posterior à consumação.
+= B | A regra decorre dos arts. 14, II, e 31 do CP, que exigem início de execução. Os petrechos para falsificação de moeda (art. 291) são exemplo da exceção.
+:::
+
+# Quando começa a execução
+
+É a fronteira mais disputada da matéria. O Código diz "**iniciada a execução**" (art. 14, II) e **não** explica quando ela se inicia.
+
+| Teoria | A execução começa quando |
+|---|---|
+| **Subjetiva** | o agente demonstra a **vontade** criminosa, em qualquer fase |
+| **Objetivo-formal** | começa a praticar o **verbo** do tipo |
+| **Objetivo-material** | pratica atos **imediatamente anteriores** ao verbo, na visão de terceiro |
+| **Objetivo-individual** | pratica atos imediatamente anteriores, segundo o **plano do autor** |
+| **Hostilidade ao bem jurídico** | **ataca** o bem protegido |
+
+:::exemplo Em cima do muro
+Ladrão no muro da casa, mão na janela, saco vazio. Pela teoria **objetivo-formal** pura, ainda não **subtraiu** nada: preparação. Pela **objetivo-individual**, seguindo o plano dele, o próximo passo era pegar os bens: **execução** iniciada.
+:::
+
+## O que o STJ tem decidido
+
+| Julgado | Caso | Decisão |
+|---|---|---|
+| **AREsp 974.254** (5ª Turma, 2021) | romperam cadeado e fechadura da casa, para **roubar** | **ato preparatório**, sem tentativa de roubo |
+| **AgRg no REsp 2.255.737** (5ª Turma, abril de 2026) | arrombavam a porta da loja, para **furtar** | **tentativa** de furto qualificado |
+
+:::juris A posição mais recente
+Em **2026** (Informativo 887), a Quinta Turma adotou a teoria objetivo-formal de forma **temperada**. Atos ao redor do verbo já podem ser **tentativa** quando, à luz do **plano concreto** do agente, revelam de forma **inequívoca** o começo da agressão ao bem, com risco **imediato** e relevante.
+:::
+
+:::pegadinha Cuidado com o crime planejado
+Nos dois casos havia arrombamento. No **furto qualificado**, romper o obstáculo **faz parte** do modo de execução (art. 155, § 4º, I). No **roubo**, a violência que importa é contra a **pessoa**, e ela ainda não havia começado.
+:::
+
+:::cp me
+Segundo a teoria objetivo-formal, em sua versão tradicional, a execução começa quando o agente
+a) decide cometer o crime.
+b) adquire os instrumentos.
+c) comenta o plano com terceiros.
+d) alcança o proveito econômico.
+e) inicia a prática do verbo descrito no tipo.
+= E | Matar, subtrair, constranger: é preciso começar a realizar a conduta do tipo. As demais fases ficam antes ou depois da execução.
+:::
+
+:::cp ce
+Em 2026, a Quinta Turma do STJ reconheceu tentativa de furto qualificado quando os agentes, com o cadeado já destruído, foram surpreendidos arrombando a porta da loja.
+= C | Certo. É o AgRg no REsp 2.255.737. O tribunal considerou o plano concreto e o risco imediato ao patrimônio.
+:::
+
+# O exaurimento
+
+É o que vem **depois** de o crime já estar completo: gastar o dinheiro, receber o resgate, vender o carro furtado.
+
+| Efeito possível | Exemplo |
+|---|---|
+| **Pesar** na pena | consequências do crime (art. 59) |
+| **Aumentar** a pena, por lei | corrupção passiva em que o funcionário **deixa de praticar** o ato (art. 317, § 1º) |
+| **Qualificar** o crime | resistência em que o ato **não se executa** tem pena maior (art. 329, § 1º) |
+
+:::exemplo O resgate que não chegou
+Na **extorsão mediante sequestro**, a consumação ocorre com a **privação da liberdade** para obter vantagem. Se a polícia estoura o cativeiro antes do pagamento, o crime está **consumado**. O resgate seria só exaurimento.
+:::
+
+:::cp ce
+O recebimento da vantagem na extorsão mediante sequestro é indispensável à consumação do crime.
+= E | Errado. O crime é formal e se consuma com o sequestro feito para obter a vantagem. O recebimento é exaurimento.
+:::
+
+# Resumo em pontos-chave
+
+- **Cogitação** (nunca), **preparação** (em regra não), **execução** (sim), **consumação** (sim).
+- **Art. 31**: ajuste e auxílio impunes se o crime **não** chega a ser tentado.
+- Preparação punida: arts. **288** e **291** do CP, porte de arma, terrorismo.
+- Início da execução: **objetivo-formal**, com **temperamentos** no STJ.
+- STJ, 2026: arrombar para **furtar** é **tentativa**.
+- **Exaurimento**: depois da consumação.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O crime culposo percorre as fases do iter criminis, da cogitação à consumação.
+= E | Errado. O iter criminis pressupõe vontade dirigida ao resultado. No crime culposo, o resultado não é querido.
+:::
+
+:::cp me
+Três pessoas combinam um único roubo, compram luvas e desistem na véspera. Quanto ao roubo, o fato é
+a) impunível, pois a execução não começou.
+b) tentado, pela compra das luvas.
+c) consumado, pelo ajuste.
+d) tentado, com redução máxima.
+e) crime impossível.
+= A | É a regra do art. 31 do CP. Tampouco há associação criminosa, que exige vínculo estável para cometer crimes, no plural.
+:::
+
+:::cp ce
+Quem é preso com maquinismo especialmente destinado a falsificar moeda só responde se tiver fabricado alguma cédula.
+= E | Errado. A guarda do maquinismo já é crime autônomo (CP, art. 291), embora anteceda a falsificação.
+:::
+
+:::cp me
+É fase que sucede a consumação do crime
+a) a cogitação.
+b) a preparação.
+c) a execução.
+d) o exaurimento.
+e) o ajuste entre os agentes.
+= D | Ele reúne efeitos posteriores a um crime que já se completou. Pode influir na pena e, para a maioria, não compõe o iter criminis.
+:::
+
+:::cp ce
+A teoria objetivo-individual leva em conta o plano do autor para fixar o início da execução.
+= C | Certo. Ela considera executórios os atos imediatamente anteriores à conduta típica, segundo o que o agente planejou.
+:::
+
+:::cp me
+Um homem compra veneno para matar o sócio e o guarda na gaveta. É descoberto antes de usá-lo. Em relação ao homicídio, ele
+a) responde por tentativa branca.
+b) responde por tentativa perfeita.
+c) não responde, por se tratar de ato preparatório.
+d) responde por crime consumado.
+e) responde por homicídio culposo.
+= C | Comprar e guardar o veneno antecede a execução. Nenhum ato colocou em marcha o ataque à vida.
+:::

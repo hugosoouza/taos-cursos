@@ -1,0 +1,225 @@
+---
+id: pmd-pen-2-a25
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 25
+total: 53
+rotulo: Aula
+titulo: Arrependimento posterior
+tempo: 60
+objetivos: Listar os requisitos do art. 16 do Código Penal ; Diferenciar arrependimento eficaz e posterior ; Aplicar a jurisprudência sobre reparação e coautores ; Reconhecer regras especiais de reparação
+cobre: 975-2:25
+---
+# Introdução
+
+O bilhete dizia: "desculpa, moço, era para o aluguel, agora deu para devolver". Junto, a bicicleta, limpa e com corrente nova. O dono ficou comovido. O Direito Penal também se comove, com moderação: **um a dois terços**.
+
+O crime já aconteceu, e nada o desfaz. A lei premia quem repara o estrago **cedo**. É o **arrependimento posterior**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Crime **sem violência** ou **grave ameaça à pessoa**.
+- **Reparar** o dano ou **restituir** a coisa.
+- **Até o recebimento** da denúncia ou da queixa. **Recebimento**, e não oferecimento.
+- Ato **voluntário** do agente.
+- Efeito: **redução** de um a dois terços. O crime **continua** existindo.
+- Depois do recebimento: só **atenuante** (art. 65, III, b).
+:::
+
+# O texto e os requisitos
+
+:::doc Código Penal, art. 16
+Art. 16 - Nos crimes cometidos **sem violência ou grave ameaça à pessoa**, **reparado o dano ou restituída a coisa**, **até o recebimento da denúncia ou da queixa**, por **ato voluntário** do agente, a pena será reduzida de **um a dois terços**.
+:::
+
+| Requisito | Detalhe | Se faltar |
+|---|---|---|
+| **Sem violência** ou ameaça à **pessoa** | violência contra a **coisa** não impede | **não** há redução |
+| **Reparação** ou **restituição** | o STJ exige que seja **integral** | possível atenuante |
+| **Prazo** | até o **recebimento** da denúncia ou queixa | **atenuante** |
+| **Voluntariedade** | não precisa ser **espontânea** | polícia apreendeu? **não** vale |
+
+:::pegadinha Receber não é oferecer
+O Ministério Público **oferece** a denúncia. O **juiz** a **recebe**. Entre um ato e outro, ainda há tempo. Item que diz "até o **oferecimento**" está errado.
+:::
+
+:::exemplo Vidro quebrado
+Um homem quebra a janela do carro e furta o som. Depois devolve o aparelho e paga o vidro, antes do recebimento da denúncia. A violência foi contra a **coisa**. O art. 16 **cabe**, mesmo no furto **qualificado**.
+:::
+
+:::cp ce
+O arrependimento posterior é possível até o oferecimento da denúncia pelo Ministério Público.
+= E | Errado. O limite é o recebimento da denúncia ou da queixa pelo juiz, que ocorre depois do oferecimento.
+:::
+
+:::cp ce
+O furto praticado com rompimento de obstáculo admite o arrependimento posterior.
+= C | Certo. A lei afasta o benefício quando há violência ou grave ameaça à pessoa. O rompimento de obstáculo atinge a coisa.
+:::
+
+# Eficaz ou posterior
+
+| | **Eficaz** (art. 15) | **Posterior** (art. 16) |
+|---|---|---|
+| Momento | **antes** da consumação | **depois** da consumação |
+| O que faz | **impede** o resultado | **repara** o dano |
+| Efeito | não responde pela tentativa; só pelos **atos praticados** | **redução** de 1/3 a 2/3 |
+| Violência à pessoa | **não** impede | **impede** |
+| Limite no tempo | até evitar o resultado | até o **recebimento** da denúncia |
+
+:::macete A linha é a consumação
+Antes dela, **eficaz**. Depois dela, **posterior**. O nome entrega: **posterior** à consumação.
+:::
+
+:::exemplo A carteira devolvida
+Júlio furta uma carteira num vestiário e, em casa, se arrepende. Devolve tudo no dia seguinte. O furto **já** estava consumado. É arrependimento **posterior**: ele responde pelo furto, com pena reduzida.
+:::
+
+:::cp me
+Depois de furtar um notebook, o agente o devolve voluntariamente, em perfeito estado, antes do recebimento da denúncia. Ele
+a) não responde por crime, por arrependimento eficaz.
+b) responde por tentativa de furto.
+c) tem apenas a atenuante genérica.
+d) responde por furto, com a pena reduzida de um a dois terços.
+e) tem extinta a punibilidade.
+= D | O crime estava consumado, e a devolução atende ao art. 16. A redução é obrigatória, e o juiz escolhe a fração.
+:::
+
+# O que dizem os tribunais
+
+| Tema | Entendimento | Julgado |
+|---|---|---|
+| **Coautores** | a reparação feita por **um** beneficia os **demais** | STJ, REsp **1.187.976** |
+| Reparação **parcial** | o STJ exige que seja **integral** | STJ, AgRg no AREsp **1.399.240** |
+| **Juros e correção** pagos depois | não impedem, se o **principal** foi pago a tempo | STF, HC **165.312** |
+| **Moeda falsa** | **incompatível** com o instituto | STJ, REsp **1.242.294** |
+| **Homicídio culposo** no trânsito | **não** cabe: o crime precisa ser patrimonial ou ter efeitos patrimoniais | STJ, REsp **1.561.276** |
+
+:::juris Integral ou parcial
+O **STJ** exige reparação **integral**. A Primeira Turma do **STF** já admitiu a **parcial** (HC **98.658**) e, no HC **165.312**, considerou suficiente o pagamento da **parte principal** antes da denúncia, com juros e correção quitados depois. O comando da questão costuma indicar o tribunal.
+:::
+
+:::exemplo Um devolve, dois ganham
+Dois amigos furtam uma loja. Só **um** paga todo o prejuízo, a tempo. A redução alcança o **outro**, porque a reparação é circunstância **objetiva** e se comunica (CP, art. 30). A **fração** de cada um pode variar conforme sua participação no gesto.
+:::
+
+A fração costuma levar em conta a **rapidez** e a **voluntariedade** da reparação. Quem devolve no dia seguinte merece mais que quem espera um ano.
+
+:::cp me
+Dois agentes praticam furto. Apenas um deles repara integralmente o dano, antes do recebimento da denúncia. Segundo o STJ, a causa de diminuição
+a) beneficia somente quem reparou.
+b) não beneficia nenhum, por haver concurso de pessoas.
+c) pode beneficiar também o outro.
+d) extingue a punibilidade dos dois.
+e) transforma o furto em tentativa.
+= C | A reparação tem natureza objetiva e se comunica aos coautores e partícipes, conforme o REsp 1.187.976.
+:::
+
+# Quando não cabe
+
+| Situação | Motivo |
+|---|---|
+| **Roubo** e **extorsão** | há violência ou ameaça à pessoa |
+| Coisa **apreendida** pela polícia | falta ato **voluntário** |
+| **Lesão corporal dolosa** | há violência à pessoa |
+| **Tráfico** de drogas | não há dano a reparar ou coisa a restituir |
+
+:::pegadinha Devolveu porque foi pego
+O ladrão alcançado na rua que "devolve" o celular aos policiais **não** restituiu nada por vontade própria. A coisa foi **recuperada**.
+:::
+
+:::exemplo Roubo com devolução
+Um assaltante ameaça a vítima com faca, leva a bolsa e a devolve intacta no dia seguinte, com flores. As flores não ajudam: houve **grave ameaça**. O art. 16 **não** se aplica. Resta a **atenuante** do art. 65, III, b.
+:::
+
+:::cp ce
+O roubo praticado com simulação de arma admite arrependimento posterior, se a coisa for devolvida no mesmo dia.
+= E | Errado. Há grave ameaça à pessoa, o que afasta o art. 16. A devolução pode ser considerada como atenuante.
+:::
+
+# Quando reparar vale mais
+
+Em alguns crimes, a lei ou a jurisprudência dá **outro** efeito à reparação.
+
+| Caso | Efeito da reparação |
+|---|---|
+| **Peculato culposo** (art. 312, § 3º) | **antes** da sentença irrecorrível: **extingue** a punibilidade. **Depois**: reduz a pena pela **metade** |
+| **Cheque sem fundos** (Súmula 554 do STF) | pago **antes** do recebimento da denúncia: impede a ação penal |
+| **Pequenas infrações** (Lei nº 9.099/1995, art. 74) | o acordo civil homologado gera **renúncia**, na ação privada ou condicionada |
+
+:::juris Energia elétrica
+O pagamento da dívida **não** extingue a punibilidade do **furto de energia** mediante fraude, decidiu a Terceira Seção do **STJ** (RHC **101.299**, Informativo 645). A energia é paga por **tarifa**, e não se aplica a regra dos crimes **tributários**. Preenchidos os requisitos, sobra a redução do art. 16.
+:::
+
+:::atencao Peculato doloso é outra conversa
+A extinção da punibilidade é só do peculato **culposo**. No **doloso**, a devolução voluntária antes do recebimento da denúncia pode levar à **redução** do art. 16.
+:::
+
+:::cp ce
+No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade.
+= C | Certo. É o art. 312, § 3º, do CP. Se a reparação for posterior, a pena é reduzida pela metade.
+:::
+
+# Resumo em pontos-chave
+
+- **Art. 16**: sem violência à pessoa, reparação ou restituição, até o **recebimento**, ato voluntário.
+- Efeito: **redução** de 1/3 a 2/3, na **terceira** fase da pena.
+- **Eficaz**: antes da consumação. **Posterior**: depois.
+- **STJ**: reparação **integral**. Comunica-se aos **coautores**.
+- **Não** cabe: roubo, extorsão, moeda falsa, homicídio culposo no trânsito.
+- Depois do prazo: **atenuante**.
+- **Peculato culposo**: extingue ou reduz à metade.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O arrependimento posterior é causa de diminuição de pena, e não de exclusão do crime.
+= C | Certo. O crime está consumado. O art. 16 apenas determina a redução de um a dois terços.
+:::
+
+:::cp me
+A reparação voluntária do dano feita depois do recebimento da denúncia e antes do julgamento, em crime de furto,
+a) reduz a pena de um a dois terços.
+b) extingue a punibilidade.
+c) afasta a tipicidade.
+d) não tem qualquer efeito.
+e) pode ser considerada circunstância atenuante.
+= E | Passou o prazo do art. 16. Aplica-se o art. 65, III, b, do CP, que beneficia quem repara o dano antes do julgamento.
+:::
+
+:::cp ce
+A apreensão do bem furtado pela polícia, na casa do agente, equivale à restituição voluntária.
+= E | Errado. Falta o ato voluntário do agente. A recuperação ocorreu por ação do Estado.
+:::
+
+:::cp me
+Assinale a alternativa em que cabe, em tese, o arrependimento posterior.
+a) Roubo, com devolução do bem no mesmo dia.
+b) Apropriação indébita, com devolução voluntária do bem antes da denúncia.
+c) Extorsão, com devolução do dinheiro.
+d) Lesão corporal dolosa, com pagamento do tratamento.
+e) Moeda falsa, com pagamento a quem a recebeu.
+= B | A apropriação indébita não tem violência à pessoa e admite restituição. O STJ considera a moeda falsa incompatível com o instituto.
+:::
+
+:::cp ce
+Para o STJ, o arrependimento posterior exige, em regra, reparação integral do dano.
+= C | Certo. É a posição reiterada no AgRg no AREsp 1.399.240. A Primeira Turma do STF tem decisões mais flexíveis.
+:::
+
+:::cp me
+Arrependimento eficaz e arrependimento posterior se diferenciam porque
+a) o primeiro impede a consumação, e o segundo ocorre depois dela.
+b) o primeiro exige reparação, e o segundo a dispensa.
+c) o primeiro só cabe em contravenções.
+d) o segundo exclui o crime, e o primeiro só reduz a pena.
+e) os dois exigem ausência de violência à pessoa.
+= A | A consumação é a linha divisória. O eficaz leva a responder só pelos atos praticados, e o posterior reduz a pena.
+:::

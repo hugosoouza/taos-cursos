@@ -1,0 +1,232 @@
+---
+id: pmd-pen-2-a24
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 24
+total: 53
+rotulo: Aula
+titulo: Desistência voluntária e arrependimento eficaz
+tempo: 60
+objetivos: Diferenciar desistência voluntária e arrependimento eficaz ; Aplicar a fórmula de Frank ; Separar voluntariedade e espontaneidade ; Definir por que crime responde quem recua
+cobre: 975-2:24
+---
+# Introdução
+
+O arrependimento é bem-visto em quase toda parte: na religião, no casamento, na compra pela internet. No Direito Penal, ele também tem valor, com uma exigência de credor: precisa **funcionar** e precisa ser **a tempo**.
+
+Quem começa a execução e recua por vontade própria recebe da lei uma "**ponte de ouro**", expressão de **Franz von Liszt**. Esta aula ensina a atravessá-la, em teoria. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Desistência voluntária**: **para** no meio da execução.
+- **Arrependimento eficaz**: já fez **tudo**, e **age** para impedir o resultado.
+- Efeito dos dois: responde **só pelos atos já praticados** (art. 15).
+- **Voluntário** não precisa ser **espontâneo**.
+- Se o resultado **ocorre**, não há arrependimento **eficaz**.
+- **Não** é tentativa: falta a circunstância **alheia** à vontade.
+:::
+
+# O texto
+
+:::doc Código Penal, art. 15
+Art. 15 - O agente que, **voluntariamente**, **desiste de prosseguir** na execução ou **impede que o resultado se produza**, só responde pelos **atos já praticados**.
+:::
+
+| | **Desistência voluntária** | **Arrependimento eficaz** |
+|---|---|---|
+| Execução | **em andamento** | **encerrada** |
+| Atitude | **parar** (não fazer) | **agir** para salvar (fazer) |
+| Lembra a | tentativa **imperfeita** | tentativa **perfeita** |
+| Cabe em | crimes materiais, formais e de mera conduta com execução **fracionável** | crimes **materiais** |
+
+:::macete Parar ou consertar
+Na **desistência**, basta **parar**. No **arrependimento**, parar não adianta mais: é preciso **consertar**.
+:::
+
+:::exemplo O mesmo homem, dois finais
+**Desistência**: Gil tem cinco balas. Atira uma vez, erra, vê a vítima chorar e **guarda** a arma, embora pudesse continuar. **Arrependimento**: Gil dispara as cinco, acerta duas, arrepende-se, leva a vítima ao hospital, e ela **sobrevive** graças ao socorro.
+:::
+
+:::cp ce
+Na desistência voluntária, o agente já esgotou os atos de execução e age para evitar o resultado.
+= E | Errado. Essa é a descrição do arrependimento eficaz. Na desistência, a execução ainda está em curso, e o agente a interrompe.
+:::
+
+# Voluntário, ainda que aconselhado
+
+| | **Voluntário** | **Espontâneo** |
+|---|---|---|
+| Significa | **sem coação**: podia continuar e escolheu parar | a ideia **partiu dele** |
+| A lei exige? | **sim** | **não** |
+
+:::exemplo Conselho de mãe
+Dentro da casa que ia furtar, o rapaz atende o telefone. É a mãe, que descobriu o plano e implora para ele sair. Ele sai, sem levar nada. A ideia foi **dela**, e a decisão, **dele**. A desistência é **voluntária**.
+:::
+
+A **fórmula de Frank** ajuda a decidir:
+
+| O agente diz | Resultado |
+|---|---|
+| "**Posso** prosseguir, mas **não quero**" | **desistência voluntária** |
+| "**Quero** prosseguir, mas **não posso**" | **tentativa** |
+
+:::pegadinha A sirene
+Se o ladrão foge porque ouviu a **sirene** ou porque o **alarme** disparou, parou por causa **externa**. É **tentativa**. A sirene não aconselha: impede.
+:::
+
+:::atencao E o motivo da desistência
+A lei **não** exige motivo nobre. Desistir por **medo da pena** em geral, por cansaço ou por achar que o lucro não compensa ainda é desistência, desde que o agente **pudesse** continuar.
+:::
+
+:::cp me
+Durante um furto, o agente ouve a chegada da polícia, larga os objetos e foge. Ele responde por
+a) nenhum crime, por desistência voluntária.
+b) tentativa de furto.
+c) violação de domicílio, apenas, por arrependimento eficaz.
+d) furto consumado com arrependimento posterior.
+e) ato preparatório.
+= B | Ele parou por circunstância alheia à sua vontade. Na fórmula de Frank, queria prosseguir e não podia.
+:::
+
+# Responde pelo quê
+
+Quem recua **não** responde pela tentativa do crime planejado. Responde pelo que **já fez**, se isso for crime por si.
+
+| Queria | Fez, antes de recuar | Responde por |
+|---|---|---|
+| **matar** | feriu a vítima, e desistiu | **lesão corporal** |
+| **matar** | atirou e errou, e desistiu | **disparo** de arma, conforme o local (Lei nº 10.826/2003, art. 15), ou porte ilegal, se for o caso |
+| **furtar** a casa | entrou, e desistiu | **violação de domicílio** (art. 150) |
+| **furtar** a loja | quebrou a vitrine, e desistiu | **dano** (art. 163) |
+
+:::macete Zere o plano, some os estragos
+Esqueça o que ele **pretendia**. Olhe só o que ele **já tinha feito**. É essa a conta do art. 15.
+:::
+
+:::exemplo Tentativa qualificada
+A doutrina chama de **tentativa qualificada** (ou abandonada) a situação em que os atos já praticados constituem **outro** crime consumado. Quem quis matar, feriu e desistiu tem, dentro da tentativa abandonada, uma **lesão** completa. Responde por ela.
+:::
+
+:::cp me
+Querendo matar, Sônia esfaqueia o braço de Vera. Com a vítima caída e sem defesa, decide não continuar e vai embora. Vera sobrevive. Sônia responde por
+a) tentativa de homicídio.
+b) homicídio consumado.
+c) lesão corporal.
+d) nenhum crime.
+e) lesão corporal culposa.
+= C | Ela podia prosseguir e não quis. Pelo art. 15, responde pelos atos já praticados, que configuram lesão corporal dolosa.
+:::
+
+:::cp ce
+Quem desiste voluntariamente de prosseguir na execução responde pela tentativa, com a redução máxima.
+= E | Errado. A desistência exclui a tentativa. O agente responde apenas pelos atos já praticados, se forem crime.
+:::
+
+# Precisa ser eficaz
+
+:::pegadinha Boa intenção não basta
+Se o agente leva a vítima ao hospital, chora no corredor, paga a cirurgia, e ela **morre** mesmo assim, o crime está **consumado**. O arrependimento foi sincero e **ineficaz**. Pode render, no máximo, uma **atenuante** (arts. 65, III, b, e 66).
+:::
+
+| Situação | Resultado |
+|---|---|
+| agiu, e a vítima **sobreviveu** por causa da ação dele, ou com a sua ajuda | **arrependimento eficaz** |
+| agiu, e a vítima **morreu** | crime **consumado** |
+| **nada fez**, e um terceiro salvou a vítima | **tentativa** |
+
+:::exemplo Chamou a ambulância
+Depois de envenenar o irmão, Davi se arrepende e **liga** para o socorro, informando o veneno usado. Os médicos salvam a vítima. Ele não precisa aplicar o antídoto com as próprias mãos: contar com ajuda de **terceiros** não retira a eficácia.
+:::
+
+# Comparsas e crimes formais
+
+## Se um desiste, e o outro não
+
+A posição mais aceita diz que o coautor que quer se beneficiar precisa **neutralizar** a própria contribuição ou **impedir** o crime. Quem só vai para casa, enquanto os outros usam a arma que **ele** forneceu, pode continuar responsável.
+
+## Crimes formais e de mera conduta
+
+O **arrependimento eficaz** exige um **resultado** a evitar. Nos crimes formais já consumados com a conduta, não há mais o que impedir.
+
+:::exemplo Ameaça enviada
+Uma pessoa manda por mensagem uma ameaça de morte, e a vítima a lê. Dois minutos depois, o autor apaga o texto e pede desculpas. A ameaça já se **consumou**. O pedido pode pesar na pena e na convivência, sem apagar o crime.
+:::
+
+:::cp ce
+Se a vítima morre, apesar de todos os esforços do agente para salvá-la, ainda se reconhece o arrependimento eficaz.
+= E | Errado. A eficácia é requisito. Com a morte, o homicídio está consumado, e resta a possibilidade de atenuante (arts. 65, III, b, e 66).
+:::
+
+# Por que a lei perdoa a tentativa
+
+| Explicação | Ideia |
+|---|---|
+| **Política criminal** (ponte de ouro) | incentivar o recuo, em benefício da vítima |
+| **Atipicidade** da tentativa | falta a "circunstância alheia" do art. 14, II |
+| **Exclusão da punibilidade** | há tentativa, e a lei deixa de puni-la |
+
+A natureza jurídica é **discutida**. Há duas correntes fortes, a da exclusão da **tipicidade** e a da exclusão da **punibilidade**. O efeito prático é o do art. 15 nas duas.
+
+# Resumo em pontos-chave
+
+- **Desistência**: para durante. **Arrependimento eficaz**: conserta depois.
+- **Art. 15**: responde **só** pelos atos já praticados.
+- **Voluntário**, e não necessariamente **espontâneo**.
+- **Frank**: posso e não quero (desistência). Quero e não posso (tentativa).
+- Resultado ocorreu: **consumado**, com possível **atenuante**.
+- Ajuda de terceiros **não** impede a eficácia.
+- **Ponte de ouro**: von Liszt.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A desistência sugerida por terceiro não é considerada voluntária.
+= E | Errado. Basta que o agente possa continuar e escolha parar. A lei exige voluntariedade, e não espontaneidade.
+:::
+
+:::cp me
+Um homem envenena a esposa, arrepende-se, dá a ela o antídoto e a salva. Quanto ao homicídio, ele
+a) responde por tentativa, com redução de um terço.
+b) responde por crime consumado.
+c) tem a pena reduzida, por arrependimento posterior.
+d) não responde por tentativa, por arrependimento eficaz.
+e) responde por crime impossível.
+= D | Encerrada a execução, ele agiu e impediu o resultado. Responde pelos atos já praticados, como eventual lesão corporal.
+:::
+
+:::cp ce
+Na fórmula de Frank, a desistência voluntária corresponde a "posso prosseguir, mas não quero".
+= C | Certo. A frase oposta, "quero prosseguir, mas não posso", descreve a tentativa.
+:::
+
+:::cp me
+O agente pula o muro de uma casa para furtar, entra na sala, muda de ideia sem nenhuma interferência e vai embora sem nada. Ele responde por
+a) violação de domicílio.
+b) tentativa de furto.
+c) furto consumado.
+d) tentativa de roubo.
+e) nenhum crime, em qualquer hipótese.
+= A | Pela desistência voluntária, sobram os atos já praticados. Entrar em casa alheia sem consentimento é crime do art. 150 do CP.
+:::
+
+:::cp ce
+O arrependimento eficaz é compatível com crimes materiais, em que há resultado a ser evitado.
+= C | Certo. O agente precisa impedir que o resultado se produza. Em crime já consumado pela simples conduta, não há o que evitar.
+:::
+
+:::cp me
+Depois de ferir gravemente a vítima com intenção de matar, o agente foge. Um vizinho a socorre e a salva. O agente responde por
+a) lesão corporal, por desistência voluntária.
+b) lesão corporal, por arrependimento eficaz.
+c) homicídio consumado.
+d) omissão de socorro, apenas.
+e) tentativa de homicídio.
+= E | A morte foi evitada por terceiro, sem iniciativa do agente. A circunstância é alheia à sua vontade.
+:::
