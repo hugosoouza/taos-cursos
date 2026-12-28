@@ -1,0 +1,223 @@
+---
+id: pmd-const-5-a12
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Organização do Estado
+etapa: 12
+total: 13
+rotulo: Aula
+titulo: Repartição de Competências V: Estados, Municípios, DF e casos do STF
+tempo: 60
+objetivos: Aplicar a competência residual dos Estados ; Dominar o interesse local dos Municípios ; Reconhecer as súmulas vinculantes do tema ; Resolver casos concretos de invasão de competência
+cobre: 20838-5:12
+---
+# Introdução
+
+Chegou a hora de tirar o mapa da parede e andar com ele na rua. Horário de farmácia, fila de banco, estacionamento de shopping e bloqueador de celular em presídio têm algo em comum: já foram parar no **STF** para saber **quem podia fazer a lei**.
+
+Esta aula fecha o tema com o art. **30**, a sobra dos Estados e uma coleção de casos. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Interesse local:** Município.
+- **Horário do comércio:** Município. **Horário bancário:** União.
+- **Transporte coletivo** urbano: Município, com caráter **essencial**.
+- **Residual:** Estado, inclusive o ônibus **intermunicipal**.
+- Lei estadual de **telecomunicações** ou de **direito civil:** inconstitucional.
+:::
+
+# A competência dos Municípios
+
+:::doc Constituição, art. 30
+Compete aos Municípios: I - legislar sobre assuntos de **interesse local**; II - **suplementar** a legislação federal e a estadual **no que couber**; III - instituir e arrecadar os **tributos** de sua competência [...]; IV - criar, organizar e suprimir **distritos**, observada a legislação **estadual**; V - organizar e prestar, diretamente ou sob regime de **concessão ou permissão**, os serviços públicos de **interesse local**, incluído o de **transporte coletivo**, que tem caráter **essencial**; VI - manter, com a **cooperação técnica e financeira** da União e do Estado, programas de **educação infantil** e de **ensino fundamental**; VII - prestar, com a mesma cooperação, serviços de atendimento à **saúde**; VIII - promover, no que couber, adequado **ordenamento territorial** [...] do solo urbano; IX - promover a proteção do patrimônio **histórico-cultural local** [...]
+:::
+
+| Assunto | De quem é | Fonte |
+|---|---|---|
+| **Horário** de funcionamento do **comércio** | **Município** | Súmula Vinculante 38 |
+| **Horário** dos **bancos** | **União** | Súmula 19 do STJ |
+| Tempo de espera na **fila** do banco | **Município** | Tema 272 do STF |
+| **Distritos** | **Município**, observada a lei **estadual** | art. 30, IV |
+| **Transporte** coletivo urbano | **Município** | art. 30, V |
+
+:::macete O banco abre com a União e atende com o Município
+A **hora de abrir** o banco envolve o sistema financeiro nacional: **União**. O **tempo na fila** é conforto do cidadão da cidade: **Município**.
+:::
+
+:::pegadinha Interesse local tem limite
+O Município pode fixar o **horário** da farmácia. **Não** pode impedir que se instale **outra** farmácia por perto: isso ofende a **livre concorrência** (**Súmula Vinculante 49**).
+:::
+
+:::juris Tema 145 do STF
+O Município é competente para legislar sobre **meio ambiente** com a União e o Estado, no limite de seu **interesse local** e desde que o regramento seja **harmônico** com a disciplina dos demais entes.
+:::
+
+:::cp ce
+É competente o Município para fixar o horário de funcionamento de estabelecimento comercial.
+= C | Certo. É a Súmula Vinculante 38, baseada no interesse local do art. 30, I.
+:::
+
+:::cp ce
+Lei municipal pode proibir a instalação de estabelecimentos comerciais do mesmo ramo em determinada área.
+= E | Errado. A Súmula Vinculante 49 considera que essa lei ofende o princípio da livre concorrência.
+:::
+
+:::cp me
+O serviço de transporte coletivo de passageiros dentro da cidade é
+a) de interesse regional, e cabe ao Estado.
+b) de interesse nacional, e cabe à União.
+c) de competência comum, e cabe a todos os entes.
+d) atividade privada livre, sem participação do Poder Público.
+e) de interesse local, com caráter essencial, e cabe ao Município.
+= E | É o art. 30, V, que permite a prestação direta ou por concessão ou permissão.
+:::
+
+# A guarda e a polícia municipal
+
+O Município tem papel na segurança. A base está no art. 144, §§ 8º e 8º-A:
+
+| | **Guarda municipal** | **Polícia municipal** |
+|---|---|---|
+| Base | art. 144, **§ 8º** | art. 144, **§ 8º-A** (EC nº 142/2026) |
+| Função | proteção de **bens, serviços e instalações** | policiamento **ostensivo e comunitário** |
+| Natureza | civil | **civil**, em carreira |
+
+- Antes da emenda, o STF já tinha decidido, no **Tema 656**, que as guardas podem fazer **policiamento ostensivo e comunitário**, sem atividade de **polícia judiciária** e com **controle externo** do Ministério Público.
+- É **vedado** ter, no mesmo Município, dois órgãos com atribuições **sobrepostas** (§ 8º-A, III).
+
+:::pegadinha No DF não há guarda municipal
+O DF **não** se divide em Municípios. Quem faz o policiamento ostensivo é a **PMDF**. Item que fale em *"guarda municipal de Taguatinga"* está errado.
+:::
+
+:::cp ce
+As polícias municipais previstas na Constituição têm natureza militar.
+= E | Errado. O art. 144, § 8º-A, dá a elas natureza civil, com organização em carreira.
+:::
+
+# O que sobra para os Estados
+
+- **Residual:** o que a Constituição **não vedou** (art. 25, § 1º). Exemplo: transporte **intermunicipal**.
+- **Expressas:** gás canalizado, regiões metropolitanas e criação de Municípios.
+- **Suplementar** e **plena**, no campo concorrente (art. 24).
+- **Delegadas** por lei complementar (art. 22, parágrafo único).
+
+:::exemplo O ônibus de Luziânia
+A linha entre **Luziânia** e **Valparaíso**, as duas em Goiás, é **intermunicipal**: competência **residual** do **Estado**. A linha entre **Luziânia** e **Brasília** cruza a divisa: é **interestadual**, da **União**.
+:::
+
+# O Distrito Federal nos dois papéis
+
+O DF exerce a competência **estadual** e a **municipal** (art. 32, § 1º). Na prática:
+
+| Lei distrital sobre | O DF atua como | Observação |
+|---|---|---|
+| Horário do **comércio** | **Município** | interesse local |
+| **Transporte** entre as Regiões Administrativas | **Município** | serviço local |
+| Proteção do **meio ambiente** | **Estado** | competência concorrente |
+| **ICMS** e **ISS** | **os dois** | impostos estadual e municipal |
+| **Organização** da PMDF | **nenhum** | cabe à **União** (art. 21, XIV) |
+
+:::pegadinha O limite do dois em um
+Somar as competências de Estado e Município **não** dá ao DF tudo o que um Estado tem. A organização da **polícia militar**, do **Judiciário** e do **Ministério Público** ficou com a **União**.
+:::
+
+:::cp ce
+Por acumular competências estaduais e municipais, o Distrito Federal organiza e mantém a própria polícia militar.
+= E | Errado. Essa tarefa é da União, no art. 21, XIV. O Governador exerce o comando, conforme o art. 144, § 6º.
+:::
+
+# Casos que o STF resolveu
+
+| Lei | Resultado | Motivo |
+|---|---|---|
+| Lei **estadual** que obriga as operadoras a instalar **bloqueador de celular** em presídio (ADI 3.835) | **inconstitucional** | **telecomunicações** é da União |
+| Lei **estadual** sobre cobrança em **estacionamento** particular (ADI 4.862) | **inconstitucional** | invade **direito civil** ou ofende a livre-iniciativa |
+| Lei **estadual** de **meia-entrada** para estudantes (ADI 1.950) | **constitucional** | direito **econômico**, educação e cultura: **concorrente** |
+| Lei **estadual** que facilita **porte de arma** a atirador (ADI 7.188) | **inconstitucional** | **material bélico** e direito penal: União |
+| Lei **estadual** ou **municipal** que define **crime de responsabilidade** | **inconstitucional** | Súmula Vinculante 46 |
+| Lei **distrital** sobre **vencimentos** da PMDF | **inconstitucional** | Súmula Vinculante 39 |
+
+:::macete Três perguntas para qualquer caso
+**1.** Qual é o **assunto** da lei? **2.** Em que **artigo** ele está: 22, 24 ou 30? **3.** Quem **fez** a lei está nesse artigo? Se a última resposta for *não*, a lei é inconstitucional.
+:::
+
+:::exemplo Aplicando as três perguntas
+Uma lei **estadual** proíbe as empresas de telefone de cobrar **assinatura mensal**. Assunto: **telecomunicações**. Artigo: **22, IV**. Quem fez: o **Estado**, que não está lá. Resultado: **inconstitucional**.
+:::
+
+:::pegadinha O assunto verdadeiro da lei
+O presídio é do Estado, e o direito **penitenciário** é concorrente. Ainda assim, a lei dos bloqueadores caiu: o que ela regulava, na prática, era a obrigação das empresas de **telecomunicações**. Olhe para **quem a lei obriga** e **a quê**.
+:::
+
+:::cp ce
+Segundo o STF, lei estadual pode obrigar operadoras de telefonia a instalar bloqueadores de sinal em presídios.
+= E | Errado. Na ADI 3.835, o STF entendeu que a obrigação invade a competência privativa da União para legislar sobre telecomunicações (art. 22, IV).
+:::
+
+:::cp me
+Assinale a alternativa que apresenta lei considerada constitucional quanto à competência.
+a) Lei distrital que reajusta os vencimentos da Polícia Militar do Distrito Federal.
+b) Lei estadual que tipifica crime de trânsito.
+c) Lei municipal que fixa o horário de funcionamento dos bancos.
+d) Lei estadual que assegura meia-entrada a estudantes em eventos culturais.
+e) Lei municipal que define crime de responsabilidade do Prefeito.
+= D | Na ADI 1.950, o STF aceitou a meia-entrada como tema de competência concorrente. As outras invadem matéria da União.
+:::
+
+# Resumo em pontos-chave
+
+- **Art. 30:** interesse local e suplementar.
+- **Comércio:** horário do Município. **Banco:** horário da União; fila, Município.
+- **Transporte:** urbano, Município; intermunicipal, Estado; interestadual, União.
+- **Polícia municipal:** natureza civil, desde a EC nº 142/2026.
+- **Súmulas Vinculantes:** 2, 38, 39, 46 e 49.
+- **Telecomunicações e direito civil:** só a União.
+- **Meia-entrada:** concorrente.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Compete aos Municípios criar, organizar e suprimir distritos, observada a legislação estadual.
+= C | Certo. É o art. 30, IV. O distrito é divisão administrativa do Município, sem autonomia política.
+:::
+
+:::cp ce
+O horário de funcionamento das agências bancárias é fixado por lei municipal.
+= E | Errado. A fixação do horário bancário é da competência da União, segundo a Súmula 19 do STJ. O Município pode legislar sobre o tempo de espera na fila.
+:::
+
+:::cp me
+O serviço de transporte de passageiros entre dois Municípios do mesmo Estado é de competência
+a) do Estado, pela via residual.
+b) da União, por ser intermunicipal.
+c) do Município de origem.
+d) comum aos dois Municípios e à União.
+e) da região metropolitana, em qualquer caso.
+= A | A Constituição reservou à União o interestadual e o internacional, e ao Município, o local. O que sobra é do Estado (art. 25, § 1º).
+:::
+
+:::cp ce
+O Município pode legislar sobre meio ambiente, no limite do interesse local e em harmonia com as normas da União e do Estado.
+= C | Certo. É a tese fixada pelo STF no Tema 145 da repercussão geral.
+:::
+
+:::cp me
+Lei estadual disciplina a cobrança em estacionamentos de shopping centers. Segundo decidiu o STF na ADI 4.862, a lei é
+a) constitucional, por tratar de interesse local.
+b) inconstitucional.
+c) constitucional, por tratar de segurança pública.
+d) constitucional, desde que o Município concorde.
+e) válida apenas nas capitais.
+= B | Entre os fundamentos estão a competência privativa da União para o direito civil e a livre-iniciativa. O Estado não pode impor a regra por lei própria.
+:::
+
+:::cp ce
+Lei distrital pode regular o horário de funcionamento do comércio no Distrito Federal.
+= C | Certo. O tema é de interesse local (Súmula Vinculante 38), e o Distrito Federal exerce também a competência dos Municípios (art. 32, § 1º).
+:::

@@ -1,0 +1,244 @@
+---
+id: pmd-const-5-a10
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Organização do Estado
+etapa: 10
+total: 13
+rotulo: Aula
+titulo: Repartição de Competências III: a competência privativa da União
+tempo: 60
+objetivos: Memorizar as matérias do art. 22 ; Entender a delegação aos Estados ; Separar matérias privativas das concorrentes parecidas ; Fixar os incisos sobre polícias militares e segurança
+cobre: 20838-5:10
+---
+# Introdução
+
+Imagine um Código Penal por Estado: o mesmo ato seria crime em Goiás e passeio no Distrito Federal, e o motorista precisaria de um advogado a cada divisa. O art. **22** evita essa confusão e reserva à União as leis que precisam ser **iguais** no país todo.
+
+A aula percorre a lista e mostra a **delegação**, que é a porta de saída dela. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **CAPACETE DE PMS** e os seus parentes: civil, agrário, penal, trabalho...
+- **Trânsito e transporte:** União.
+- **Polícias militares:** União faz as **normas gerais**.
+- **Delegação:** lei **complementar**, **Estados**, questões **específicas**.
+- **Processual** é privativa. **Procedimento** é concorrente.
+:::
+
+# Os ramos do direito
+
+:::doc Constituição, art. 22, I
+Compete **privativamente** à União **legislar** sobre: I - direito **civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho** [...]
+:::
+
+:::macete CAPACETE DE PMS
+| Letra | Matéria | Letra | Matéria |
+|---|---|---|---|
+| **C** | Civil | **T** | Trabalho |
+| **A** | Agrário | **E** | Espacial |
+| **P** | Penal | **DE** | **DE**sapropriação (inciso II) |
+| **A** | Aeronáutico | **P** | Processual |
+| **C** | Comercial | **M** | Marítimo |
+| **E** | Eleitoral | **S** | Seguridade social (inciso XXIII) |
+:::
+
+O outro grupo, o da competência **concorrente** (art. 24, I), tem cinco ramos:
+
+| **Privativa** da União | **Concorrente** |
+|---|---|
+| Penal | **Penitenciário** |
+| Comercial, civil | **Tributário** e **financeiro** |
+| Trabalho, eleitoral | **Econômico** |
+| Agrário | **Urbanístico** |
+
+:::pegadinha Penal não é penitenciário
+Dizer o que é **crime** e qual a **pena** é direito **penal**: só a União. Regras sobre o funcionamento do **presídio** são de direito **penitenciário**: União, Estados e DF.
+:::
+
+:::pegadinha Processo não é procedimento
+**Direito processual** é **privativo** da União (art. 22, I). **Procedimentos** em matéria processual são **concorrentes** (art. 24, XI). Prazo para recorrer é processo. A rotina de protocolo e de distribuição é procedimento.
+:::
+
+:::cp me
+Compete privativamente à União legislar sobre direito
+a) penitenciário.
+b) tributário.
+c) urbanístico.
+d) penal.
+e) financeiro.
+= D | O direito penal está no art. 22, I. Os outros quatro ramos são de competência concorrente, no art. 24, I.
+:::
+
+:::cp ce
+Os Estados podem legislar sobre direito processual, por se tratar de competência concorrente.
+= E | Errado. Direito processual é competência privativa da União (art. 22, I). Concorrente é a competência sobre procedimentos em matéria processual (art. 24, XI).
+:::
+
+# Segurança pública e forças militares
+
+| Matéria privativa | Inciso |
+|---|---|
+| **Requisições** civis e militares, em caso de iminente perigo e em tempo de guerra | III |
+| **Trânsito** e transporte | XI |
+| **Normas gerais** sobre polícias e bombeiros **militares** | XXI |
+| Competência da **polícia federal** e da **polícia rodoviária federal** | XXII |
+| Defesa territorial, aeroespacial, marítima, **civil** e **mobilização nacional** | XXVIII |
+| **Normas gerais** da atividade de **inteligência** | XXXI |
+
+:::doc Constituição, art. 22, XXI
+XXI - **normas gerais** de organização, efetivos, material bélico, garantias, convocação, mobilização, **inatividades e pensões** das **polícias militares** e dos **corpos de bombeiros militares** [...]
+:::
+
+- Foi com base nesse inciso que a União editou a **Lei nº 14.751/2023**, a Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares.
+- A parte de **inatividades e pensões** entrou com a **EC nº 103/2019**, a da reforma da Previdência.
+
+| Assunto | Competência |
+|---|---|
+| Normas gerais das polícias **militares** | **privativa** da União (22, XXI) |
+| Organização, garantias, direitos e deveres das polícias **civis** | **concorrente** (24, XVI) |
+| Organização das polícias e guardas **municipais** | **concorrente** (24, XIX) |
+| **Segurança pública** e defesa social | **concorrente** (24, XVII) |
+
+:::atencao O que mudou em dezembro de 2026
+A **EC nº 142/2026** trocou a redação do inciso **XXII**, que perdeu a menção à polícia **ferroviária** federal, criou o inciso **XXXI**, sobre **inteligência**, e acrescentou ao art. 24 os incisos **XVII a XX**. Material antigo não traz esses pontos.
+:::
+
+:::pegadinha Militar, privativa. Civil, concorrente
+Para a polícia **militar**, a União faz as **normas gerais** por competência **privativa**. Para a polícia **civil**, o tema é **concorrente**. É fácil confundir uma com a outra.
+:::
+
+:::exemplo A multa criada na cidade
+Uma lei **municipal** cria uma infração de trânsito nova, com **pontos na carteira**, para quem buzina perto de escola. A lei é **inconstitucional**: **trânsito** é da União (art. 22, XI), que editou o Código de Trânsito Brasileiro.
+:::
+
+:::cp ce
+Compete privativamente à União legislar sobre normas gerais de organização das polícias militares.
+= C | Certo. É o art. 22, XXI, que alcança também efetivos, material bélico, garantias, convocação, mobilização, inatividades e pensões.
+:::
+
+:::cp ce
+Os Estados podem criar infrações de trânsito, desde que mais rigorosas que as federais.
+= E | Errado. Trânsito e transporte são matérias privativas da União (art. 22, XI). Sem lei complementar que delegue questão específica, o Estado não pode legislar.
+:::
+
+:::cp me
+Segundo a Constituição, é concorrente, e não privativa, a competência para legislar sobre
+a) normas gerais de organização das polícias militares.
+b) organização, garantias, direitos e deveres das polícias civis.
+c) competência da polícia federal.
+d) requisições militares em tempo de guerra.
+e) trânsito e transporte.
+= B | É o art. 24, XVI. Os demais temas estão no art. 22, incisos XXI, XXII, III e XI.
+:::
+
+# As outras matérias
+
+| Grupo | Matérias do art. 22 |
+|---|---|
+| **Energia e comunicação** | águas, energia, informática, **telecomunicações**, radiodifusão, serviço postal |
+| **Economia** | sistema monetário, crédito, câmbio, **seguros**, comércio **exterior e interestadual**, **consórcios e sorteios**, propaganda comercial |
+| **Pessoas** | nacionalidade, cidadania, naturalização, populações indígenas, emigração, imigração, extradição |
+| **Trabalho e profissão** | sistema nacional de emprego e **condições para o exercício de profissões** |
+| **Políticas nacionais** | diretrizes e bases da **educação**, **seguridade social**, registros públicos |
+| **Contratação pública** | **normas gerais** de licitação e contratação |
+| **Tecnologia e proteção** | **dados pessoais**, atividades nucleares |
+
+Alguns assuntos vizinhos ficaram em artigos diferentes:
+
+| **Privativa** (22) | **Concorrente** (24) |
+|---|---|
+| **Diretrizes e bases** da educação nacional | **Educação**, cultura, ensino e desporto |
+| **Seguridade social** | **Previdência social**, proteção e defesa da **saúde** |
+| **Águas**, energia | Florestas, pesca, **meio ambiente** |
+| **Propaganda comercial** | Produção e **consumo** |
+
+:::macete Palavra grande, União
+**Diretrizes e bases**, **seguridade** e **sistema nacional** são expressões de **moldura**. A moldura é da União. O recheio (*educação*, *previdência*, *saúde*) é concorrente.
+:::
+
+:::juris Súmula Vinculante 2
+É **inconstitucional** a lei ou ato normativo **estadual ou distrital** que disponha sobre sistemas de **consórcios e sorteios**, inclusive **bingos** e **loterias**.
+:::
+
+:::atencao Legislar não é explorar
+Em 2020, o STF decidiu (ADPFs 492 e 493 e ADI 4.986) que a União tem competência privativa para **legislar** sobre loterias, mas **não** tem monopólio para **explorá-las**. Os Estados podem prestar o serviço, dentro das regras federais.
+:::
+
+:::cp ce
+Legislar sobre diretrizes e bases da educação nacional é competência concorrente.
+= E | Errado. É competência privativa da União (art. 22, XXIV). Concorrente é a competência sobre educação e ensino, no art. 24, IX.
+:::
+
+# A delegação aos Estados
+
+:::doc Constituição, art. 22, parágrafo único
+**Lei complementar** poderá autorizar os **Estados** a legislar sobre **questões específicas** das matérias relacionadas neste artigo.
+:::
+
+| Requisito | Conteúdo |
+|---|---|
+| **Formal** | **lei complementar** da União |
+| **Material** | **questão específica**, e não a matéria inteira |
+| **Destinatários** | os **Estados** e o **DF**, em pé de igualdade |
+
+:::exemplo O piso regional
+A **Lei Complementar nº 103/2000** autorizou os Estados e o DF a fixarem **piso salarial** para categorias sem piso definido em lei federal, convenção ou acordo coletivo. É uma **questão específica** de direito do **trabalho**.
+:::
+
+:::pegadinha Município fica de fora
+A delegação do parágrafo único é aos **Estados**, e alcança o DF, que tem competência estadual. O texto **não** autoriza delegar ao **Município**.
+:::
+
+:::cp me
+A União pode autorizar os Estados a legislar sobre matéria de sua competência privativa por meio de
+a) lei ordinária, sobre a matéria inteira.
+b) medida provisória, em caso de urgência.
+c) lei complementar, restrita a questões específicas.
+d) decreto do Presidente da República.
+e) resolução do Senado Federal.
+= C | São os dois requisitos do art. 22, parágrafo único: a forma de lei complementar e a limitação a questões específicas.
+:::
+
+# Resumo em pontos-chave
+
+- **Art. 22:** legislar, privativa da União.
+- **CAPACETE DE PMS:** os ramos do direito.
+- **Concorrentes:** penitenciário, tributário, financeiro, econômico e urbanístico.
+- **Trânsito:** União.
+- **Polícia militar:** normas gerais da União. **Polícia civil:** concorrente.
+- **Processo:** privativa. **Procedimento:** concorrente.
+- **Delegação:** lei complementar, Estados, questão específica.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Compete privativamente à União legislar sobre desapropriação.
+= C | Certo. É o art. 22, II. O ato de desapropriar um imóvel pode ser praticado pelos demais entes, na forma da lei federal.
+:::
+
+:::cp ce
+Lei distrital pode instituir e disciplinar sistema próprio de consórcios e sorteios.
+= E | Errado. A Súmula Vinculante 2 considera inconstitucional a lei estadual ou distrital sobre o tema, que é privativo da União (art. 22, XX).
+:::
+
+:::cp me
+Um Estado edita lei que exige curso próprio para o exercício de determinada profissão em seu território. A lei é
+a) constitucional, porque o trabalho é competência comum.
+b) constitucional, porque se trata de competência residual.
+c) inconstitucional, porque o tema é de interesse local dos Municípios.
+d) constitucional, desde que aprovada por lei complementar estadual.
+e) inconstitucional, porque as condições para o exercício de profissões são matéria privativa da União.
+= E | É o art. 22, XVI. Só uma lei complementar da União poderia autorizar o Estado a tratar de questão específica do assunto.
+:::
+
+:::cp ce
+As normas gerais da atividade de inteligência passaram a ser matéria privativa da União.
+= C | Certo. O inciso XXXI do art. 22 foi incluído pela Emenda Constitucional nº 142/2026.
+:::

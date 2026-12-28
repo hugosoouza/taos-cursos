@@ -1,0 +1,262 @@
+---
+id: pmd-const-5-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Organização do Estado
+etapa: 06
+total: 13
+rotulo: Aula
+titulo: Municípios II: Vereadores, despesas da Câmara e fiscalização
+tempo: 60
+objetivos: Aplicar os limites de número de Vereadores ; Entender a imunidade do Vereador ; Conhecer os tetos de gasto da Câmara Municipal ; Explicar o controle externo do Município
+cobre: 20838-5:6
+---
+# Introdução
+
+A Câmara Municipal é a casa em que se discute desde o orçamento da cidade até o nome da praça. A Constituição deixou o nome da praça em paz e concentrou a atenção no que pesa: **quantos** Vereadores, **quanto** se gasta e **quem** confere a conta.
+
+A aula fecha o estudo do Município com os arts. **29, 29-A e 31**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Número de Vereadores: de **9** a **55**, conforme os **habitantes**.
+- Vereador: imunidade só **material**, e na **circunscrição** do Município.
+- Subsídio de uma legislatura para a **seguinte**.
+- Parecer do Tribunal de Contas: cai por **2/3** da Câmara.
+- **Vedada** a criação de Tribunal de Contas **municipal**.
+:::
+
+# Quantos Vereadores
+
+O art. 29, IV, traz **limites máximos**. Cada Município fixa o seu número na **lei orgânica**, sem ultrapassar o teto da faixa.
+
+| População | Limite de Vereadores |
+|---|---|
+| até **15 mil** habitantes | **9** |
+| mais de 15 mil até 30 mil | **11** |
+| mais de 30 mil até 50 mil | **13** |
+| mais de 50 mil até 80 mil | **15** |
+| [...] de dois em dois, faixa por faixa | [...] |
+| mais de 8 milhões | **55** |
+
+:::macete Do 9 ao 55, pulando de dois em dois
+O número é sempre **ímpar**, o que ajuda a evitar empate. Guarde as pontas: **9** no menor e **55** no maior.
+:::
+
+:::pegadinha Habitantes aqui, eleitores lá
+O número de **Vereadores** olha os **habitantes**. O **segundo turno** para Prefeito olha os **eleitores**. O item que troca uma palavra pela outra está errado.
+:::
+
+:::pegadinha É teto, não número obrigatório
+Um Município de 12 mil habitantes pode ter **até 9** Vereadores. A Constituição diz *limite máximo*. Uma lei orgânica que fixe **11** nessa cidade é inconstitucional.
+:::
+
+:::cp ce
+Um Município de quatorze mil habitantes pode ter, no máximo, nove Vereadores.
+= C | Certo. É o art. 29, IV, a, que vale para Municípios de até quinze mil habitantes.
+:::
+
+:::cp ce
+O número de Vereadores é definido conforme a quantidade de eleitores do Município.
+= E | Errado. O critério do art. 29, IV, é o número de habitantes. O número de eleitores importa para o segundo turno da eleição do Prefeito.
+:::
+
+# A imunidade do Vereador
+
+:::doc Constituição, art. 29, VIII
+VIII - **inviolabilidade** dos Vereadores por suas **opiniões, palavras e votos** no **exercício do mandato** e na **circunscrição do Município** [...]
+:::
+
+| Imunidade | Deputado e Senador | Vereador |
+|---|---|---|
+| **Material** (opiniões, palavras e votos) | **sim**, em todo o país | **sim**, na **circunscrição** do Município |
+| **Formal** quanto à **prisão** | **sim** | **não** |
+| **Formal** quanto ao **processo** | **sim** | **não** |
+
+:::juris Tema 469 do STF
+Nos limites da **circunscrição** do Município e havendo **pertinência com o exercício do mandato**, os vereadores são **imunes** judicialmente por suas palavras, opiniões e votos.
+:::
+
+:::exemplo Da tribuna e do boteco
+Na sessão, a vereadora Dalva critica com dureza um contrato da prefeitura: está **coberta**. No domingo, xinga o vizinho por causa de uma vaga de garagem: **não** está, porque a fala nada tem a ver com o mandato.
+:::
+
+:::exemplo Vereador ao volante
+Um vereador de outra cidade é flagrado dirigindo **embriagado** em Taguatinga e mostra a carteira da Câmara. A prisão em **flagrante** segue o caminho comum. O Vereador **não** tem imunidade quanto à prisão.
+:::
+
+- Valem para ele **proibições e incompatibilidades** parecidas com as dos membros do Congresso e da Assembleia Legislativa (IX).
+
+:::cp me
+A Constituição garante ao Vereador
+a) inviolabilidade por opiniões, palavras e votos em todo o território nacional.
+b) proibição de ser preso, salvo em flagrante de crime inafiançável.
+c) inviolabilidade por opiniões, palavras e votos, no exercício do mandato e na circunscrição do Município.
+d) suspensão do processo criminal por decisão da Câmara Municipal.
+e) julgamento por crime comum perante o Superior Tribunal de Justiça.
+= C | É o art. 29, VIII, e o Tema 469 do STF. A Constituição Federal não estendeu ao Vereador as imunidades relativas à prisão e ao processo.
+:::
+
+# Quanto a Câmara pode gastar
+
+O subsídio do **Vereador** é fixado pela **própria Câmara**, em cada legislatura **para a subsequente** (VI). O teto depende da população e do subsídio do **Deputado Estadual**:
+
+| População | Teto (sobre o subsídio do Deputado Estadual) |
+|---|---|
+| até **10 mil** | **20%** |
+| de 10.001 a 50 mil | **30%** |
+| de 50.001 a 100 mil | **40%** |
+| de 100.001 a 300 mil | **50%** |
+| de 300.001 a 500 mil | **60%** |
+| mais de **500 mil** | **75%** |
+
+:::pegadinha Prefeito por lei, Vereador para a próxima
+O subsídio do **Prefeito**, do Vice e dos **Secretários** é fixado por **lei** de iniciativa da Câmara (V). O do **Vereador** é fixado pela Câmara e só vale para a **legislatura seguinte** (VI). Aumento para a própria legislatura viola a regra.
+:::
+
+Há ainda três freios na despesa:
+
+| Freio | Medida |
+|---|---|
+| Total da **remuneração dos Vereadores** | até **5%** da **receita do Município** (art. 29, VII) |
+| Despesa total do **Legislativo** municipal | de **7%** a **3,5%** da receita tributária e de transferências, conforme a população (art. 29-A) |
+| **Folha de pagamento** da Câmara | até **70%** da receita da própria Câmara (art. 29-A, § 1º) |
+
+:::macete 5 - 7 - 70
+**5%** da receita da cidade para os subsídios. No máximo **7%** para a Câmara das cidades menores. No máximo **70%** disso com folha.
+:::
+
+Descumprir tem consequência. É **crime de responsabilidade**:
+
+- do **Prefeito**, repassar **acima** do limite, não repassar até o dia **20** de cada mês ou repassar **a menor** do que manda a lei orçamentária (§ 2º);
+- do **Presidente da Câmara**, desrespeitar os **70%** da folha (§ 3º).
+
+:::cp ce
+Os Vereadores podem aumentar o próprio subsídio para vigorar na mesma legislatura.
+= E | Errado. O art. 29, VI, manda fixar o subsídio em cada legislatura para a subsequente, dentro dos limites ligados à população do Município.
+:::
+
+:::cp ce
+A Câmara Municipal não pode gastar mais de setenta por cento de sua receita com folha de pagamento.
+= C | Certo. É o art. 29-A, § 1º. O descumprimento é crime de responsabilidade do Presidente da Câmara Municipal.
+:::
+
+# Quem fiscaliza o Município
+
+:::doc Constituição, art. 31
+A fiscalização do Município será exercida pelo **Poder Legislativo Municipal**, mediante **controle externo**, e pelos sistemas de **controle interno** do Poder Executivo Municipal, na forma da lei.
+[[br]]§ 1º O controle externo da Câmara Municipal será exercido com o **auxílio** dos **Tribunais de Contas** dos Estados ou do Município ou dos Conselhos ou Tribunais de Contas dos Municípios, **onde houver**, vedada sua **extinção, criação ou instalação**.
+[[br]]§ 2º O **parecer prévio**, emitido pelo órgão competente sobre as contas que o Prefeito deve anualmente prestar, só deixará de prevalecer por decisão de **dois terços** dos membros da Câmara Municipal.
+[...]
+[[br]]§ 4º É **vedada** a criação de Tribunais, Conselhos ou órgãos de Contas **Municipais**.
+:::
+
+:::atencao Redação de 2026
+A parte final do § 1º veio da **Emenda Constitucional nº 139/2026**. Os Tribunais de Contas que já existem não podem ser **extintos**, e não se criam outros. Só **São Paulo** e **Rio de Janeiro** têm Tribunal de Contas do próprio **Município**, anterior a 1988.
+:::
+
+| Papel | Quem exerce |
+|---|---|
+| **Controle externo** | **Câmara Municipal** |
+| **Auxílio** | Tribunal de Contas competente |
+| **Controle interno** | sistemas do **Executivo** municipal |
+| **Parecer** sobre as contas | Tribunal de Contas |
+| **Julgamento** das contas anuais do Prefeito | **Câmara Municipal** |
+
+:::juris Tema 157 do STF
+O parecer do Tribunal de Contas é **opinativo**. Julgar as contas anuais do chefe do Executivo municipal cabe **exclusivamente** à **Câmara Municipal**, e **não** existe julgamento **automático** porque o prazo passou.
+:::
+
+:::pegadinha Dois terços para derrubar
+O parecer **vale**, salvo se **2/3** da Câmara decidirem o contrário. Item que fale em **maioria absoluta** está errado.
+:::
+
+- As contas ficam **sessenta dias** por ano à disposição de **qualquer contribuinte**, que pode questionar a **legitimidade** delas (§ 3º).
+
+:::exemplo A conta da dona Neide
+Dona Neide, costureira e contribuinte, vai à Câmara e pede para ver as contas da prefeitura. Não precisa de advogado nem de justificativa: a Constituição garante o **exame** durante os sessenta dias.
+:::
+
+:::cp me
+O parecer prévio do Tribunal de Contas sobre as contas anuais do Prefeito deixa de prevalecer por decisão de
+a) maioria simples da Câmara Municipal.
+b) maioria absoluta da Câmara Municipal.
+c) três quintos da Assembleia Legislativa.
+d) maioria absoluta do Tribunal de Justiça.
+e) dois terços dos membros da Câmara Municipal.
+= E | É o art. 31, § 2º. O julgamento das contas é da Câmara, e o parecer tem caráter opinativo, embora só caia com esse quórum.
+:::
+
+# Resumo em pontos-chave
+
+- **Vereadores:** de 9 a 55, por habitantes.
+- **Imunidade:** só material, na circunscrição do Município.
+- **Subsídio:** fixado para a legislatura seguinte.
+- **Folha da Câmara:** até 70% da receita dela.
+- **Controle externo:** Câmara, com auxílio do Tribunal de Contas.
+- **Parecer:** cai por 2/3.
+- **Contas:** 60 dias à disposição do contribuinte.
+- **Tribunal de Contas municipal:** vedada a criação.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O controle externo do Município é exercido pela Câmara Municipal, com o auxílio do Tribunal de Contas competente.
+= C | Certo. É o art. 31, caput e § 1º. O Tribunal de Contas auxilia, e a titularidade do controle é do Legislativo municipal.
+:::
+
+:::cp ce
+Os Municípios com mais de um milhão de habitantes podem criar o próprio Tribunal de Contas.
+= E | Errado. O art. 31, § 4º, veda a criação de Tribunais, Conselhos ou órgãos de Contas municipais, qualquer que seja a população.
+:::
+
+:::cp me
+O número de Vereadores previsto na Constituição para cada faixa de população é
+a) o número mínimo obrigatório.
+b) o número exato, que não admite redução.
+c) uma sugestão, que pode ser ultrapassada pela lei orgânica.
+d) o limite máximo, cabendo ao Município fixar o seu número.
+e) aplicável apenas às capitais.
+= D | O art. 29, IV, usa a expressão limite máximo. O Município pode ter menos Vereadores, e nunca mais.
+:::
+
+:::cp ce
+As contas do Município ficam à disposição de qualquer contribuinte durante sessenta dias, anualmente.
+= C | Certo. É o art. 31, § 3º. O contribuinte pode questionar a legitimidade delas, nos termos da lei.
+:::
+
+:::cp ce
+Se a Câmara Municipal não julgar as contas do Prefeito no prazo, elas são consideradas rejeitadas de forma automática.
+= E | Errado. O STF, no Tema 157, afastou o julgamento ficto por decurso de prazo. A decisão da Câmara tem de ser expressa.
+:::
+
+:::cp me
+Não repassar os recursos da Câmara Municipal até o dia vinte de cada mês constitui
+a) crime de responsabilidade do Prefeito.
+b) crime de responsabilidade do Presidente da Câmara Municipal.
+c) crime de responsabilidade do Governador.
+d) infração disciplinar do Secretário de Fazenda.
+e) causa de intervenção federal no Município.
+= A | É o art. 29-A, § 2º, II. Ao Presidente da Câmara cabe responder pelo desrespeito ao limite de setenta por cento com folha.
+:::
+
+:::cp ce
+O Vereador que ofende alguém em discussão particular, sem relação com o mandato, está protegido pela inviolabilidade.
+= E | Errado. O Tema 469 do STF exige pertinência com o exercício do mandato, além do limite da circunscrição do Município.
+:::
+
+:::cp me
+Em Município com mais de quinhentos mil habitantes, o subsídio do Vereador corresponde a, no máximo,
+a) setenta e cinco por cento do subsídio do Prefeito.
+b) setenta e cinco por cento do subsídio dos Deputados Estaduais.
+c) cinquenta por cento do subsídio dos Deputados Federais.
+d) noventa por cento do subsídio dos Deputados Estaduais.
+e) vinte por cento do subsídio do Governador.
+= B | É o art. 29, VI, f, o maior dos percentuais. O menor é de vinte por cento, para Municípios de até dez mil habitantes.
+:::

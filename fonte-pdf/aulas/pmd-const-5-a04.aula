@@ -1,0 +1,230 @@
+---
+id: pmd-const-5-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Organização do Estado
+etapa: 04
+total: 13
+rotulo: Aula
+titulo: Estados: autonomia, formação, bens, Assembleia e Governador
+tempo: 60
+objetivos: Identificar a competência residual e os bens dos Estados ; Conhecer as etapas de criação de um Estado ; Calcular o número de Deputados Estaduais ; Dominar as regras sobre o Governador
+cobre: 20838-5:4
+---
+# Introdução
+
+De vez em quando alguém propõe dividir um Estado ao meio. O papel aceita, mas a Constituição exige **plebiscito**, **Congresso** e **lei complementar**. No caminho, muita ideia de Estado novo descobre que nasceu para ser só assunto de churrasco.
+
+A aula reúne os arts. **25 a 28** e o § 3º do art. **18**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Estado novo: **plebiscito** e **lei complementar federal**.
+- Competência dos Estados: a que **não lhes seja vedada** (**residual**).
+- **Gás canalizado:** Estado, e **sem medida provisória**.
+- Deputados Estaduais: o **triplo** até **36**, depois **um por um**.
+- Posse do Governador: **6 de janeiro**.
+:::
+
+# A autonomia estadual
+
+:::doc Constituição, art. 25
+Os Estados organizam-se e regem-se pelas **Constituições** e **leis** que adotarem, observados os **princípios desta Constituição**.
+[[br]]§ 1º São **reservadas** aos Estados as competências que **não lhes sejam vedadas** por esta Constituição.
+[[br]]§ 2º Cabe aos Estados explorar diretamente, ou mediante concessão, os serviços locais de **gás canalizado**, na forma da lei, **vedada** a edição de **medida provisória** para a sua regulamentação.
+[[br]]§ 3º Os Estados poderão, mediante **lei complementar**, instituir **regiões metropolitanas**, aglomerações urbanas e microrregiões, constituídas por agrupamentos de municípios **limítrofes**, para integrar a organização, o planejamento e a execução de **funções públicas de interesse comum**.
+:::
+
+- O poder que o Estado tem de fazer a **própria Constituição** chama-se **poder constituinte derivado decorrente**. Ele é **limitado** pela Constituição Federal.
+- Regras federais que os Estados têm de **copiar** são normas de **reprodução obrigatória**, pelo princípio da **simetria**.
+
+:::pegadinha Residual é do Estado
+A Constituição **lista** o que cabe à União (arts. 21 e 22) e dá ao Município o **interesse local**. O que **sobra** é do **Estado**. No Direito Tributário a sobra troca de mão: impostos **residuais** são da **União** (art. 154, I).
+:::
+
+:::atencao Região metropolitana
+O STF decidiu, na **ADI 1.842**, que a participação dos Municípios na região metropolitana é **obrigatória** e que a gestão deve ser **compartilhada** entre eles e o Estado, sem que o poder fique concentrado em um só.
+:::
+
+:::macete Gás não aceita MP
+**G**ás **canalizado** é do **Estado** e não admite **medida provisória**. O gás de **botijão** não entra na regra.
+:::
+
+:::cp ce
+Compete aos Estados explorar, diretamente ou mediante concessão, os serviços locais de gás canalizado, admitida medida provisória para regulamentá-los.
+= E | Errado. A competência é estadual, mas o art. 25, § 2º, veda a edição de medida provisória para a regulamentação.
+:::
+
+:::cp me
+As regiões metropolitanas são instituídas por
+a) lei ordinária federal.
+b) lei complementar federal.
+c) decreto do Governador.
+d) lei complementar estadual.
+e) lei orgânica dos Municípios envolvidos.
+= D | É o art. 25, § 3º. Os Municípios reunidos devem ser limítrofes, e o objetivo é integrar funções públicas de interesse comum.
+:::
+
+# Como nasce um Estado
+
+:::doc Constituição, art. 18, § 3º
+Os Estados podem **incorporar-se** entre si, **subdividir-se** ou **desmembrar-se** para se anexarem a outros, ou formarem novos Estados ou **Territórios Federais**, mediante aprovação da **população diretamente interessada**, através de **plebiscito**, e do **Congresso Nacional**, por **lei complementar**.
+:::
+
+| Movimento | O que ocorre com o Estado original |
+|---|---|
+| **Incorporação** (fusão) | dois ou mais se juntam e formam **outro** |
+| **Subdivisão** (cisão) | o Estado se divide todo e **desaparece** |
+| **Desmembramento** | perde uma **parte** e **continua** existindo |
+
+| Etapa | Quem atua | Efeito |
+|---|---|---|
+| **1. Plebiscito** | população diretamente interessada | o **não** encerra o processo |
+| **2. Assembleias Legislativas** | são **ouvidas** pelo Congresso (art. 48, VI) | a manifestação **não obriga** o Congresso |
+| **3. Congresso Nacional** | vota **lei complementar** | pode **recusar**, mesmo com o sim do plebiscito |
+
+:::pegadinha Quem é a população interessada
+Votam **todos** os eleitores do Estado: os da parte que quer sair **e** os da parte que fica. É a regra do art. 7º da **Lei nº 9.709/1998**, que o STF considerou válida na **ADI 2.650**.
+:::
+
+:::exemplo Carajás e Tapajós
+Em **dezembro de 2011**, os eleitores de **todo** o Pará votaram sobre a criação de dois Estados. Venceu o **não**, e o processo parou ali: sem a aprovação no plebiscito, o Congresso nem chega a votar a lei complementar.
+:::
+
+:::cp ce
+Aprovado o plebiscito, o Congresso Nacional fica obrigado a editar a lei complementar que cria o novo Estado.
+= E | Errado. O plebiscito favorável é condição para o processo seguir, mas o Congresso conserva a liberdade de aprovar ou não a lei complementar.
+:::
+
+:::cp ce
+Na consulta sobre o desmembramento de um Estado, votam os eleitores da área que se quer separar e os da área remanescente.
+= C | Certo. É o sentido de população diretamente interessada dado pelo art. 7º da Lei nº 9.709/1998 e aceito pelo STF na ADI 2.650.
+:::
+
+# Os bens dos Estados
+
+:::doc Constituição, art. 26
+Incluem-se entre os bens dos Estados: I - as **águas superficiais ou subterrâneas**, fluentes, emergentes e em depósito, ressalvadas, neste caso, na forma da lei, as decorrentes de **obras da União**; II - as áreas, nas ilhas **oceânicas** e **costeiras**, que estiverem no **seu domínio** [...]; III - as ilhas **fluviais e lacustres não** pertencentes à União; IV - as **terras devolutas** não compreendidas entre as da União.
+:::
+
+:::macete Estado fica com o que sobra
+Águas, ilhas e terras devolutas seguem a mesma lógica: é do **Estado** o que **não** estiver na lista da **União**.
+:::
+
+# A Assembleia Legislativa
+
+:::doc Constituição, art. 27, caput
+O número de Deputados à Assembleia Legislativa corresponderá ao **triplo** da representação do Estado na Câmara dos Deputados e, atingido o número de **trinta e seis**, será acrescido de tantos quantos forem os Deputados Federais **acima de doze**.
+:::
+
+| Deputados Federais | Conta | Deputados Estaduais |
+|---|---|---|
+| **8** (mínimo) | 8 × 3 | **24** |
+| **12** | 12 × 3 | **36** |
+| **17** | 36 + (17 − 12) | **41** |
+| **70** (máximo) | 36 + (70 − 12) | **94** |
+
+
+:::macete Até 12, vezes 3. Depois, mais 24
+Acima de doze federais, basta **somar 24**: 17 + 24 = **41**; 70 + 24 = **94**. O resultado é o mesmo da fórmula.
+:::
+
+
+- **Mandato:** **quatro** anos. Valem as regras federais de **inviolabilidade**, **imunidades**, perda de mandato e impedimentos (§ 1º).
+- **Subsídio:** fixado por **lei** de iniciativa da **Assembleia**, em no máximo **75%** do que recebem os Deputados **Federais** (§ 2º).
+
+:::cp me
+Um Estado que tem vinte Deputados Federais terá, na Assembleia Legislativa,
+a) sessenta Deputados.
+b) trinta e seis Deputados.
+c) cinquenta e seis Deputados.
+d) vinte e quatro Deputados.
+e) quarenta e quatro Deputados.
+= E | Doze federais correspondem a trinta e seis estaduais. Somam-se os oito que passam de doze: trinta e seis mais oito.
+:::
+
+# O Governador
+
+:::doc Constituição, art. 28, caput
+A eleição do Governador e do Vice-Governador de Estado, para mandato de **4 (quatro) anos**, realizar-se-á no **primeiro domingo de outubro**, em primeiro turno, e no **último domingo de outubro**, em segundo turno, se houver, do ano anterior ao do término do mandato de seus antecessores, e a **posse** ocorrerá em **6 de janeiro** do ano subsequente [...]
+:::
+
+| Autoridade | Posse |
+|---|---|
+| **Presidente** da República | **5** de janeiro |
+| **Governador**, inclusive o do **DF** | **6** de janeiro |
+| **Prefeito** | **1º** de janeiro |
+
+:::atencao Datas novas
+As datas de **5 e 6 de janeiro** vieram da **Emenda Constitucional nº 111/2021** e valem para os eleitos **a partir de 2026**. Antes, as três posses eram em 1º de janeiro.
+:::
+
+- O Governador **perde** o mandato se assumir **outro cargo ou função** na administração pública. A ressalva é a **posse** em virtude de **concurso público**, com afastamento (art. 28, § 1º).
+- É julgado pelo **Superior Tribunal de Justiça** nos **crimes comuns** (art. 105, I, a).
+
+:::pegadinha Sem licença da Assembleia
+O STF decidiu, na **ADI 5.540**, que **não** é preciso autorização da **Assembleia Legislativa** para o STJ receber a denúncia contra o **Governador**. A Constituição estadual não pode criar essa exigência. A licença da Câmara dos Deputados vale para o **Presidente** (art. 51, I).
+:::
+
+:::cp ce
+O Governador de Estado toma posse em 1º de janeiro do ano seguinte ao da eleição.
+= E | Errado. Desde a EC nº 111/2021, a posse do Governador é em 6 de janeiro, regra aplicada aos eleitos a partir de 2026. Em 1º de janeiro toma posse o Prefeito.
+:::
+
+# Resumo em pontos-chave
+
+- **Competência:** residual, o que não for vedado.
+- **Gás canalizado:** Estado, sem medida provisória.
+- **Região metropolitana:** lei complementar estadual.
+- **Estado novo:** plebiscito e lei complementar federal; Assembleias são ouvidas.
+- **Deputados Estaduais:** triplo até 36; depois, um por um.
+- **Subsídio:** até 75% do federal.
+- **Governador:** posse em 6 de janeiro; crime comum no STJ.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+São reservadas aos Estados as competências que não lhes sejam vedadas pela Constituição Federal.
+= C | Certo. É a competência residual ou remanescente do art. 25, § 1º.
+:::
+
+:::cp me
+A criação de um novo Estado por desmembramento exige
+a) referendo nacional e emenda à Constituição.
+b) plebiscito nacional e lei ordinária federal.
+c) plebiscito com a população diretamente interessada e lei complementar do Congresso Nacional.
+d) aprovação das Assembleias Legislativas e decreto do Presidente.
+e) lei complementar estadual e aprovação do STF.
+= C | É o art. 18, § 3º. As Assembleias são ouvidas pelo Congresso, mas a sua manifestação não o vincula (art. 48, VI).
+:::
+
+:::cp ce
+Constituição estadual pode condicionar a instauração de ação penal contra o Governador à autorização da Assembleia Legislativa.
+= E | Errado. O STF afastou essa exigência na ADI 5.540. O STJ pode receber a denúncia sem licença do Legislativo estadual.
+:::
+
+:::cp ce
+Um Estado com oito Deputados Federais terá vinte e quatro Deputados Estaduais.
+= C | Certo. Até doze federais, aplica-se o triplo do art. 27: três vezes oito.
+:::
+
+:::cp me
+O subsídio dos Deputados Estaduais corresponde a, no máximo,
+a) setenta e cinco por cento do subsídio dos Deputados Federais.
+b) noventa por cento do subsídio dos Deputados Federais.
+c) setenta e cinco por cento do subsídio do Governador.
+d) cinquenta por cento do subsídio dos Senadores.
+e) cem por cento do subsídio dos Desembargadores.
+= A | O limite está no art. 27, § 2º, que também exige lei de iniciativa da Assembleia Legislativa.
+:::
+
+:::cp ce
+O Governador perde o mandato se assumir outro cargo na administração pública, ressalvada a posse em virtude de concurso público.
+= C | Certo. É o art. 28, § 1º, da Constituição. Quem passa no concurso toma posse e fica afastado do cargo efetivo enquanto durar o mandato.
+:::
