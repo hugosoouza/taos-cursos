@@ -1,0 +1,259 @@
+---
+id: pmd-pen-3-a28
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 28
+total: 44
+rotulo: Aula
+titulo: Medidas de segurança II: espécies, prazos e cessação da periculosidade
+tempo: 60
+objetivos: Distinguir internação e tratamento ambulatorial ; Aplicar o prazo mínimo e o limite máximo ; Entender a perícia de cessação da periculosidade ; Explicar a desinternação condicional
+cobre: 975-3:28
+---
+# Introdução
+
+O juiz concluiu que o caso é de medida de segurança. Faltam duas decisões: **onde** o tratamento acontece e **por quanto tempo**. O Código escreveu "tempo indeterminado", e os tribunais trataram de colocar um relógio na parede, porque nem hospital combina com prisão perpétua.
+
+Vamos às **espécies**, aos **prazos** e à **saída**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Espécies: **internação** e **tratamento ambulatorial**.
+- Prazo **mínimo**: **1 a 3 anos**.
+- Prazo **máximo** (STJ, Súmula **527**): a pena **máxima em abstrato** do crime.
+- Perícia no fim do prazo mínimo e, depois, **de ano em ano**.
+- Desinternação **condicional**: volta se, em **1 ano**, praticar fato que indique perigo.
+:::
+
+# As duas espécies
+
+:::doc Código Penal, art. 96, I e II
+Art. 96. As medidas de segurança são:
+
+I - **Internação** em hospital de custódia e tratamento psiquiátrico ou, à falta, em outro estabelecimento adequado;
+
+II - sujeição a **tratamento ambulatorial**.
+:::
+
+| | **Internação** | **Tratamento ambulatorial** |
+|---|---|---|
+| Tipo | medida **detentiva** | medida **restritiva** |
+| Onde a pessoa dorme | no **estabelecimento** de saúde | em **casa** |
+| Como funciona | cuidado em tempo integral | consultas e acompanhamento periódicos |
+
+:::doc Código Penal, art. 99
+Art. 99 - O internado será recolhido a estabelecimento dotado de **características hospitalares** e será submetido a **tratamento**.
+:::
+
+:::atencao Penitenciária não é hospital
+Manter em cela comum quem recebeu **internação** é ilegal. A falta de vaga é problema do **Estado**. Se não há estabelecimento adequado, o juiz deve buscar outra solução de **tratamento**, e não o presídio.
+:::
+
+:::cp ce
+Na falta de vaga em estabelecimento de saúde, o inimputável pode cumprir a internação em cela comum de penitenciária.
+= E | Errado. O art. 99 exige estabelecimento com características hospitalares e tratamento. A falta de vaga não autoriza a prisão comum.
+:::
+
+# Como o juiz escolhe
+
+:::doc Código Penal, art. 97, caput
+Art. 97 - Se o agente for inimputável, o juiz determinará sua **internação** (art. 26). Se, todavia, o fato previsto como crime for punível com **detenção**, poderá o juiz submetê-lo a **tratamento ambulatorial**.
+:::
+
+| Leitura | Reclusão | Detenção |
+|---|---|---|
+| **Texto do art. 97** | internação | internação ou **ambulatorial** |
+| **STJ** | internação ou **ambulatorial**, conforme o caso | internação ou **ambulatorial**, conforme o caso |
+
+:::juris STJ, EREsp 998.128
+Em **27/11/2019**, a **Terceira Seção** decidiu que o critério é a **periculosidade** do agente, e não a natureza da pena prevista. O juiz pode escolher o tratamento **mais adequado**, mesmo que o crime seja punido com **reclusão**.
+:::
+
+:::exemplo Reclusão com tratamento em casa
+**Jonas**, inimputável, furtou objetos de uma loja. O furto é punido com **reclusão**. O laudo mostra baixo risco, família presente e boa resposta ao remédio. Pela orientação do STJ, o juiz pode escolher o **tratamento ambulatorial**.
+:::
+
+:::pegadinha Leia o comando da questão
+Se o enunciado disser "**segundo o Código Penal**", a resposta segue o texto: reclusão leva à internação. Se disser "**segundo o STJ**", vale a periculosidade.
+:::
+
+## Mudança durante o tratamento
+
+:::doc Código Penal, art. 97, § 4º
+§ 4º - Em qualquer fase do **tratamento ambulatorial**, poderá o juiz determinar a **internação** do agente, se essa providência for necessária para **fins curativos**.
+:::
+
+A mudança precisa de motivo de **saúde**. Ela não serve de castigo por faltar a uma consulta.
+
+:::cp me
+Para o STJ, na escolha entre internação e tratamento ambulatorial, o juiz deve considerar
+a) a periculosidade do agente e o tratamento mais adequado.
+b) apenas o tipo de pena previsto para o crime.
+c) a vontade da vítima.
+d) a existência de antecedentes criminais, somente.
+e) o valor da multa.
+= A | A Terceira Seção, no EREsp 998.128, afastou a escolha automática baseada em reclusão ou detenção.
+:::
+
+# Prazo mínimo
+
+:::doc Código Penal, art. 97, § 1º
+§ 1º - A internação, ou tratamento ambulatorial, será por **tempo indeterminado**, perdurando enquanto não for averiguada, mediante **perícia médica**, a **cessação de periculosidade**. O prazo **mínimo** deverá ser de **1 (um) a 3 (três) anos**.
+:::
+
+O juiz fixa o mínimo na sentença. Esse prazo marca a data da **primeira perícia** obrigatória.
+
+| Pergunta | Resposta |
+|---|---|
+| Quem fixa o mínimo? | o **juiz**, entre **1 e 3 anos** |
+| Terminado o mínimo, a pessoa sai? | só se a perícia indicar o **fim da periculosidade** |
+| O exame pode ser antecipado? | **sim**, por ordem do juiz da execução (Lei de Execução Penal, art. 176) |
+| O tempo de internação ou prisão **antes** da sentença conta? | **sim**, por **detração** (art. 42) |
+
+# Prazo máximo
+
+A Constituição proíbe penas de caráter **perpétuo**. O "tempo indeterminado" do Código não pode virar para sempre.
+
+:::juris STJ, Súmula 527
+O tempo de duração da medida de segurança **não deve ultrapassar** o limite **máximo da pena abstratamente cominada** ao delito praticado.
+:::
+
+| Fonte | Limite |
+|---|---|
+| **Código Penal** | tempo **indeterminado** |
+| **STJ** (Súmula 527) | pena **máxima** prevista para o crime |
+| **STF** | decisões que usam o teto do **art. 75**, hoje de **40 anos** |
+
+:::exemplo Fazendo a conta
+**Nair**, inimputável, praticou lesão corporal leve, punida com detenção de **3 meses a 1 ano**. Pela Súmula 527, a medida não pode passar de **1 ano**. **Otto** praticou roubo simples, com pena de **6 a 10 anos**: o limite é de **10 anos**.
+:::
+
+:::macete Olhe para o teto da lei
+A Súmula 527 usa a pena **máxima** e **em abstrato**. Não usa a mínima nem a que o juiz teria aplicado.
+:::
+
+E se o limite chega e a pessoa ainda precisa de cuidados? A medida **penal** termina. O atendimento continua pela rede de **saúde** e, em caso extremo, uma internação pode ser discutida na área **cível**, pelas regras da **Lei 10.216/2001**.
+
+:::cp ce
+Segundo o STJ, a medida de segurança pode durar enquanto persistir a periculosidade, sem nenhum limite.
+= E | Errado. A Súmula 527 limita a duração ao máximo da pena abstratamente cominada ao crime praticado.
+:::
+
+# A perícia
+
+:::doc Código Penal, art. 97, § 2º
+§ 2º - A perícia médica realizar-se-á ao **termo do prazo mínimo** fixado e deverá ser repetida **de ano em ano**, ou a **qualquer tempo**, se o determinar o juiz da execução.
+:::
+
+| Momento | Exame |
+|---|---|
+| durante o prazo mínimo | possível, com **pedido fundamentado** |
+| **fim** do prazo mínimo | **obrigatório** |
+| depois dele | **a cada ano** |
+| a qualquer tempo | se o **juiz da execução** determinar |
+
+O juiz recebe o relatório e o **laudo psiquiátrico**, ouve o **Ministério Público** e a **defesa** e decide (Lei de Execução Penal, art. 175).
+
+:::exemplo Linha do tempo
+A internação de **Rui** começou em **março de 2024**, com prazo mínimo de **2 anos**. A primeira perícia obrigatória ocorre em **março de 2026**. Se o laudo indicar que o risco continua, a seguinte será em **março de 2027**.
+:::
+
+
+:::cp me
+A perícia de cessação da periculosidade deve ser realizada
+a) somente uma vez, no fim da medida.
+b) ao fim do prazo mínimo e repetida todos os anos.
+c) a cada cinco anos.
+d) apenas se a vítima pedir.
+e) somente quando o hospital não tiver mais vagas.
+= B | É a regra do art. 97, § 2º, que permite ainda o exame a qualquer tempo, por determinação do juiz da execução.
+:::
+
+# A saída é condicional
+
+:::doc Código Penal, art. 97, § 3º
+§ 3º - A **desinternação**, ou a **liberação**, será sempre **condicional** devendo ser restabelecida a situação anterior se o agente, antes do decurso de **1 (um) ano**, pratica **fato indicativo de persistência de sua periculosidade**.
+:::
+
+| Palavra | Usada para |
+|---|---|
+| **Desinternação** | quem estava **internado** |
+| **Liberação** | quem estava em tratamento **ambulatorial** |
+
+:::pegadinha Não precisa ser crime
+Para voltar à medida, basta **fato** que indique a persistência da **periculosidade**. A lei não exige **crime** nem condenação.
+:::
+
+:::exemplo Duas saídas
+**Olga** deixou a internação em janeiro. Em agosto, voltou a ameaçar vizinhos com uma faca, em nova crise: o juiz pode **restabelecer** a internação. **Pedro** passou **1 ano** inteiro sem nenhum fato desse tipo: a medida se **encerra**.
+:::
+
+Durante esse ano, valem condições como as do **livramento condicional** (Lei de Execução Penal, art. 178).
+
+:::cp ce
+Para restabelecer a internação depois da desinternação condicional, é preciso condenação definitiva por novo crime.
+= E | Errado. O art. 97, § 3º, exige fato indicativo de persistência da periculosidade, ocorrido antes de completar um ano. Não fala em crime nem em condenação.
+:::
+
+# Resumo em pontos-chave
+
+- **Internação** (detentiva) e **ambulatorial** (restritiva).
+- Código: reclusão, internação; detenção, pode ser ambulatorial. **STJ**: decide a **periculosidade**.
+- Mínimo: **1 a 3 anos**. Máximo: pena **máxima em abstrato** (Súmula **527**).
+- Perícia no fim do mínimo e **de ano em ano**.
+- Saída sempre **condicional**, por **1 ano**.
+- Local com **características hospitalares**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O prazo mínimo da medida de segurança, conforme o Código Penal, é de
+a) 6 meses a 1 ano.
+b) 1 a 2 anos.
+c) 2 a 4 anos.
+d) 3 a 5 anos.
+e) 1 a 3 anos.
+= E | Está no art. 97, § 1º, e também vale para a substituição do art. 98.
+:::
+
+:::cp ce
+A desinternação é sempre condicional.
+= C | Certo. O art. 97, § 3º, prevê o restabelecimento da situação anterior, se houver fato indicativo de periculosidade antes de um ano.
+:::
+
+:::cp ce
+Pela Súmula 527 do STJ, o limite da medida de segurança é a pena mínima prevista para o crime.
+= E | Errado. O limite é o máximo da pena abstratamente cominada ao delito.
+:::
+
+:::cp me
+Um inimputável praticou fato previsto como crime com pena de reclusão de 2 a 8 anos. Segundo a Súmula 527 do STJ, a medida de segurança pode durar, no máximo,
+a) 2 anos.
+b) 3 anos.
+c) 5 anos.
+d) 8 anos.
+e) 40 anos.
+= D | Considera-se a pena máxima em abstrato do crime, que é de oito anos.
+:::
+
+:::cp ce
+O juiz pode converter o tratamento ambulatorial em internação, se isso for necessário para fins curativos.
+= C | Certo. É a previsão do art. 97, § 4º, que vale em qualquer fase do tratamento.
+:::
+
+:::cp me
+Depois da desinternação condicional, a internação pode ser restabelecida se o agente
+a) mudar de emprego.
+b) completar o prazo de um ano sem incidentes.
+c) praticar, antes de um ano, fato que indique a persistência da periculosidade.
+d) for condenado a pagar pensão alimentícia.
+e) deixar de votar.
+= C | É a condição do art. 97, § 3º. Passado um ano sem esse tipo de fato, a medida se encerra.
+:::

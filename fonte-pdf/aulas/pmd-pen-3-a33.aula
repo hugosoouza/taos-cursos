@@ -1,0 +1,244 @@
+---
+id: pmd-pen-3-a33
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 33
+total: 44
+rotulo: Aula
+titulo: Ação penal IV: decadência, renúncia, perdão e perempção
+tempo: 60
+objetivos: Contar o prazo de decadência ; Diferenciar renúncia e perdão ; Listar as causas de perempção ; Resolver questões sobre todas as espécies de ação
+cobre: 975-3:33
+---
+# Introdução
+
+O direito de acusar também se perde. Por **demora**, por **desistência**, por **perdão** ou por puro **desleixo**, a ação privada pode morrer no meio do caminho. São quatro nomes parecidos, e a prova adora trocar a etiqueta de um pela do outro.
+
+Esta aula separa os quatro e fecha o assunto da ação penal. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Decadência**: perdeu o **prazo**.
+- **Renúncia**: desistiu **antes** da ação. Não depende de aceitação.
+- **Perdão**: desistiu **durante** a ação. **Depende** de aceitação.
+- **Perempção**: **abandono** pelo querelante, durante a ação.
+- Todos levam à **extinção da punibilidade** (art. **107**, IV e V).
+:::
+
+# Linha do tempo
+
+| Momento | Instituto | Quem age |
+|---|---|---|
+| **antes** da queixa | **decadência** | ninguém: o tempo passou |
+| **antes** da queixa | **renúncia** | a **vítima**, sozinha |
+| **depois** de iniciada | **perdão** | a vítima oferece e o **querelado** aceita |
+| **depois** de iniciada | **perempção** | o querelante **abandona** |
+
+# Decadência
+
+:::doc Código Penal, art. 103, caput
+Art. 103 - Salvo disposição expressa em contrário, o ofendido **decai** do direito de queixa ou de representação se não o exerce dentro do prazo de **6 (seis) meses**, contado do dia em que veio a saber **quem é o autor** do crime, ou, no caso do § 3º do art. 100 deste Código, do dia em que se esgota o prazo para oferecimento da denúncia.
+:::
+
+| Característica | Regra |
+|---|---|
+| **Prazo** | **6 meses**; **12 meses** na violência doméstica e familiar contra a **mulher** |
+| **Início** | conhecimento da **autoria** |
+| **Contagem** | prazo **penal**: inclui o **primeiro** dia e exclui o último (art. 10) |
+| **Suspende ou interrompe?** | **não** |
+| Cai em **domingo**? | **não** se prorroga |
+
+:::exemplo Contando os seis meses
+**Priscila** descobriu em **15 de março** quem a caluniou. O dia 15 de março já conta. O prazo termina em **14 de setembro**, ainda que caia em um domingo. No dia **15**, o direito já não existe.
+:::
+
+:::pegadinha Inquérito não segura o relógio
+Pedir a abertura de **inquérito** em crime de ação privada **não** interrompe a decadência. A **queixa** precisa chegar ao juiz dentro dos 6 meses, com ou sem inquérito terminado.
+:::
+
+:::cp ce
+O pedido de instauração de inquérito interrompe o prazo de decadência na ação privada.
+= E | Errado. O prazo decadencial não se suspende nem se interrompe. O que evita a decadência é o oferecimento da queixa em juízo.
+:::
+
+# Renúncia
+
+:::doc Código Penal, art. 104
+Art. 104 - O direito de queixa não pode ser exercido quando **renunciado** expressa ou tacitamente.
+
+Parágrafo único - Importa renúncia **tácita** ao direito de queixa a prática de **ato incompatível** com a vontade de exercê-lo; **não a implica**, todavia, o fato de receber o ofendido a **indenização** do dano causado pelo crime.
+:::
+
+| Forma | Exemplo |
+|---|---|
+| **Expressa** | declaração **assinada** pelo ofendido ou por procurador com poderes especiais |
+| **Tácita** | convidar o ofensor para ser **padrinho** de casamento, depois de conhecer a autoria |
+
+:::doc Código de Processo Penal, art. 49
+Art. 49. A renúncia ao exercício do direito de queixa, em relação a **um** dos autores do crime, a **todos** se estenderá.
+:::
+
+:::atencao Indenização tem duas regras
+**Código Penal**: receber a indenização **não** significa renúncia. **Lei 9.099/1995**, art. 74: no juizado especial, o **acordo** de reparação **homologado** pelo juiz **vale** como renúncia ao direito de queixa ou de representação.
+:::
+
+:::cp me
+Uma vítima de difamação recebeu do ofensor o valor do prejuízo, em acordo particular, fora do juizado especial. Segundo o Código Penal, esse recebimento
+a) não implica, por si, renúncia ao direito de queixa.
+b) implica renúncia tácita.
+c) implica perdão tácito.
+d) gera perempção.
+e) extingue a punibilidade de imediato.
+= A | O art. 104, parágrafo único, afasta a renúncia pelo simples recebimento da indenização. A regra diferente do art. 74 da Lei 9.099/1995 exige acordo homologado.
+:::
+
+# Perdão
+
+:::doc Código Penal, arts. 105 e 106
+Art. 105 - O **perdão do ofendido**, nos crimes em que somente se procede mediante **queixa**, obsta ao prosseguimento da ação.
+
+Art. 106 - O perdão, no processo ou fora dele, expresso ou tácito: I - se concedido a **qualquer** dos querelados, a **todos** aproveita; II - se concedido por **um** dos ofendidos, **não prejudica** o direito dos outros; III - se o querelado o **recusa**, não produz efeito.
+:::
+
+| Pergunta | Resposta |
+|---|---|
+| Até quando? | até o **trânsito em julgado** da condenação (§ 2º) |
+| O querelado precisa aceitar? | **sim** |
+| Ficou em silêncio por **3 dias**, depois de intimado? | vale como **aceitação** (Código de Processo Penal, art. 58) |
+| Perdoou só um dos dois querelados? | aproveita aos **dois**, menos a quem **recusar** |
+
+:::exemplo Quem recusa segue no processo
+**Elisa** processa **Marcos** e **Nívea** por injúria e perdoa **Marcos**. O perdão alcança **Nívea** também. **Marcos** aceita: a punibilidade dele se extingue. **Nívea** quer provar que não disse nada e **recusa**: contra ela, o processo **continua**.
+:::
+
+:::pegadinha Perdão do ofendido não é perdão judicial
+O **perdão do ofendido** vem da **vítima**, na ação privada. O **perdão judicial** vem do **juiz**, só nos casos previstos em lei, como no homicídio culposo em que o autor já sofreu o suficiente.
+:::
+
+:::cp ce
+O perdão concedido a um dos querelados aproveita aos demais, salvo àquele que o recusar.
+= C | Certo. É a combinação do art. 106, I e III, do Código Penal com o art. 51 do Código de Processo Penal.
+:::
+
+# Renúncia e perdão, lado a lado
+
+| | **Renúncia** | **Perdão** |
+|---|---|---|
+| Quando | **antes** da ação | **depois** de iniciada |
+| Vontade | só da **vítima** (unilateral) | vítima **e** querelado (bilateral) |
+| Aceitação | **dispensa** | **exige** |
+| Vários autores | estende-se a **todos** | estende-se a todos, menos a quem **recusar** |
+| Limite | oferecimento da **queixa** | **trânsito em julgado** |
+
+:::macete Renuncia quem não começou
+**Renúncia**: nem começou. **Perdão**: começou e parou. Para dançar o **perdão**, são precisos **dois**.
+:::
+
+# Perempção
+
+É a punição ao querelante **desleixado**, na ação privada (Código de Processo Penal, art. 60).
+
+| Causa | Prazo ou situação |
+|---|---|
+| deixar de **movimentar** o processo | **30 dias** seguidos |
+| querelante **morre** ou fica **incapaz**, e ninguém assume | **60 dias** |
+| **faltar**, sem motivo, a ato em que devia estar presente | imediata |
+| não pedir a **condenação** nas alegações finais | imediata |
+| querelante **pessoa jurídica** se extingue sem **sucessor** | imediata |
+
+:::exemplo Esqueceu de pedir
+Nas alegações finais, o advogado do querelante elogia o juiz, resume as provas e pede "**justiça**", sem pedir a **condenação**. A lei pune essa omissão com a **perempção**. Antes de declará-la, o juiz avalia se o pedido não ficou claro no conjunto do texto.
+:::
+
+:::atencao Não existe perempção na ação pública
+A perempção só atinge a ação **privada** exclusiva e a personalíssima. Na **subsidiária da pública**, a negligência faz o Ministério Público **retomar** a causa.
+:::
+
+:::cp me
+Na ação penal privada, o querelante deixa o processo parado, por sua culpa, durante 30 dias seguidos. Ocorre
+a) decadência.
+b) renúncia tácita.
+c) perempção.
+d) perdão tácito.
+e) prescrição.
+= C | É a hipótese do art. 60, I, do Código de Processo Penal. A decadência e a renúncia acontecem antes do início da ação.
+:::
+
+# Quadro para revisar a ação penal
+
+| Crime | Ação |
+|---|---|
+| roubo, furto, tráfico, homicídio, estelionato (Lei 15.397/2026) | **incondicionada** |
+| lesão leve em violência doméstica contra a mulher | **incondicionada** |
+| ameaça, em regra | **representação** |
+| lesão leve e lesão culposa, em regra | **representação** |
+| calúnia, difamação e injúria simples | **queixa** |
+| dano simples | **queixa** |
+
+:::cp ce
+A renúncia ao direito de queixa depende da aceitação do autor do crime.
+= E | Errado. A renúncia é ato unilateral do ofendido, praticado antes da ação. O perdão é que depende da aceitação do querelado.
+:::
+
+# Resumo em pontos-chave
+
+- **Decadência**: 6 meses da autoria (12 na violência doméstica contra a mulher). Não para nem recomeça.
+- **Renúncia**: antes da ação, unilateral, alcança **todos** os autores.
+- **Perdão**: durante a ação, precisa ser **aceito**, até o trânsito em julgado.
+- **Perempção**: abandono pelo querelante. **30** e **60** dias.
+- Indenização: no Código Penal, **não** é renúncia. No juizado, acordo **homologado** é.
+- Os quatro **extinguem a punibilidade**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O perdão do ofendido é possível
+a) somente antes da queixa.
+b) em crimes de ação pública incondicionada.
+c) depois do trânsito em julgado.
+d) sem a participação do querelado, em qualquer caso.
+e) até o trânsito em julgado da condenação, na ação privada.
+= E | O art. 105 restringe o perdão aos crimes de queixa, e o art. 106, § 2º, fixa o limite no trânsito em julgado.
+:::
+
+:::cp ce
+Se um dos ofendidos perdoa o querelado, os demais perdem o direito de prosseguir na ação.
+= E | Errado. O art. 106, II, diz o contrário: o perdão de um dos ofendidos não prejudica o direito dos outros.
+:::
+
+:::cp ce
+O silêncio do querelado, intimado sobre o perdão, por três dias, vale como aceitação.
+= C | Certo. É o que estabelece o art. 58 do Código de Processo Penal.
+:::
+
+:::cp me
+Uma vítima soube em 10 de janeiro quem a injuriou. O último dia para oferecer a queixa é
+a) 10 de junho.
+b) 9 de julho.
+c) 8 de julho.
+d) 10 de julho.
+e) 11 de julho.
+= B | O prazo de seis meses é penal: o dia 10 de janeiro entra na contagem. Por isso, termina em 9 de julho.
+:::
+
+:::cp ce
+Falecido o querelante, ocorre perempção se nenhum sucessor se apresentar em 60 dias.
+= C | Certo. É a causa do art. 60, II, do Código de Processo Penal, que também alcança a incapacidade do querelante.
+:::
+
+:::cp me
+O ofendido, antes de qualquer ação, assina declaração afirmando que não processará um dos dois autores da difamação. Essa declaração
+a) é perdão e só vale se for aceita.
+b) é perempção.
+c) não tem valor algum.
+d) é renúncia e se estende aos dois autores.
+e) é representação.
+= D | Houve renúncia expressa, anterior à ação. Pelo art. 49 do Código de Processo Penal, ela se estende a todos os autores.
+:::

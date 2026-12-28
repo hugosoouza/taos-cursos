@@ -1,0 +1,253 @@
+---
+id: pmd-pen-3-a31
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 31
+total: 44
+rotulo: Aula
+titulo: Ação penal II: ação pública incondicionada e condicionada
+tempo: 60
+objetivos: Reconhecer a ação pública incondicionada ; Explicar a representação e a requisição ; Aplicar as regras de retratação ; Identificar os crimes que mudaram de regra nos últimos anos
+cobre: 975-3:31
+---
+# Introdução
+
+Na ação pública, quem acusa é sempre o **Ministério Público**. A diferença está na chave de ignição. Na **incondicionada**, o motor liga sozinho. Na **condicionada**, alguém precisa girar a chave: a vítima, com a **representação**, ou o Ministro da Justiça, com a **requisição**.
+
+Este tema mudou bastante nos últimos anos, e o **estelionato** é o melhor exemplo. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Representação**: autorização da vítima, sem forma rígida.
+- Prazo: **6 meses** do dia em que se conhece o **autor**. Violência doméstica contra a mulher: **12 meses**.
+- Retratação: até o **oferecimento** da denúncia. Lei Maria da Penha: até o **recebimento**, em **audiência**.
+- **Estelionato**: voltou a ser **incondicionado** em 2026.
+- **Crimes sexuais**: **incondicionados** desde 2018.
+:::
+
+# Pública incondicionada
+
+O Ministério Público age **por dever**, sem pedir licença à vítima.
+
+| Exemplo | Base |
+|---|---|
+| **homicídio**, **roubo**, **furto**, **tráfico** | silêncio da lei |
+| **crimes contra a dignidade sexual** dos Capítulos I e II | art. 225, na redação da Lei 13.718/2018 |
+| **lesão corporal** contra a mulher, em violência doméstica, mesmo leve | Súmula 542 do STJ |
+| **ameaça** contra a mulher por razões do sexo feminino | art. 147, § 2º |
+| **estelionato** | Lei 15.397/2026, que revogou o art. 171, § 5º |
+
+:::exemplo A vítima não quer "dar parte"
+A guarnição encontra uma mulher com o braço machucado pelo companheiro. Ela diz que não quer prejudicar ninguém. A **lesão** nesse contexto é de ação **incondicionada**: a equipe adota as providências, apresenta a ocorrência e protege a vítima, sem depender da vontade dela.
+:::
+
+:::juris STJ, Súmula 542
+A ação penal relativa ao crime de **lesão corporal** resultante de **violência doméstica contra a mulher** é **pública incondicionada**.
+:::
+
+:::cp ce
+A lesão corporal leve praticada contra a mulher em violência doméstica depende de representação.
+= E | Errado. É de ação pública incondicionada, conforme a Súmula 542 do STJ. O art. 41 da Lei Maria da Penha afasta a Lei 9.099/1995, que exigia a representação.
+:::
+
+# Pública condicionada à representação
+
+A **representação** é a manifestação de vontade da vítima: "quero que o autor seja investigado e processado".
+
+| Pergunta | Resposta |
+|---|---|
+| Quem pode fazer? | o **ofendido** ou seu **representante legal** |
+| A vítima morreu ou está ausente? | **cônjuge, ascendente, descendente ou irmão** |
+| A quem se dirige? | ao **juiz**, ao **Ministério Público** ou à **autoridade policial** |
+| Exige forma especial? | **não**: vale escrita ou oral, reduzida a termo |
+| Obriga o Ministério Público? | **não**: ele ainda avalia se há elementos |
+
+:::juris Sem formalismo
+Os tribunais superiores aceitam como representação qualquer ato que mostre, de modo claro, a **vontade** de ver o autor processado, como o registro da ocorrência acompanhado de pedido de providências.
+:::
+
+## Crimes que dependem de representação
+
+| Crime | Base |
+|---|---|
+| **ameaça**, em regra | art. 147, § 2º |
+| **perseguição** (*stalking*) | art. 147-A, § 3º |
+| **lesão corporal leve** e **lesão culposa**, em regra | Lei 9.099/1995, art. 88 |
+| **perigo de contágio venéreo** | art. 130, § 2º |
+| **violação de segredo profissional** | art. 154, parágrafo único |
+| **invasão de dispositivo informático**, em regra | art. 154-B |
+| **furto de coisa comum** | art. 156, § 1º |
+| **injúria** contra **funcionário público**, em razão da função | art. 145, parágrafo único |
+
+:::exemplo Ameaça entre vizinhos
+Um homem ameaça de morte o **vizinho** por causa do som alto. A guarnição separa os dois e registra. Como a ameaça, nesse caso, depende de **representação**, a equipe informa a vítima sobre o direito e o **prazo de 6 meses** e anota se ela quer que o autor responda.
+:::
+
+:::pegadinha Mesma palavra, regra diferente
+**Ameaça** contra um vizinho: **condicionada**. **Ameaça** contra a **mulher** por razões da condição do sexo feminino: **incondicionada**, com pena em **dobro** (art. 147, §§ 1º e 2º, incluídos pela Lei 14.994/2024).
+:::
+
+:::cp me
+Entre os crimes a seguir, depende de representação da vítima
+a) o roubo.
+b) o homicídio culposo.
+c) a lesão corporal culposa, em regra.
+d) o estupro.
+e) o tráfico de drogas.
+= C | O art. 88 da Lei 9.099/1995 exige a representação na lesão leve e na lesão culposa. Os demais são de ação pública incondicionada.
+:::
+
+# O vaivém do estelionato
+
+| Período | Ação no estelionato |
+|---|---|
+| até a **Lei 13.964/2019** | **incondicionada** |
+| do início de **2020** até a **Lei 15.397/2026** | **condicionada** à representação, com exceções |
+| depois da **Lei 15.397/2026** | **incondicionada** outra vez |
+
+A regra mais severa não volta no tempo. Quem praticou estelionato quando a representação era exigida continua com essa **garantia**, porque a condição de procedibilidade também afeta a punibilidade.
+
+:::atencao Material desatualizado
+Apostilas e questões de **2020 a 2025** tratam o estelionato como crime de ação **condicionada**. Para fatos posteriores à **Lei 15.397/2026**, a resposta é **incondicionada**.
+:::
+
+:::cp ce
+Para fatos praticados depois da Lei 15.397/2026, o estelionato é crime de ação penal pública incondicionada.
+= C | Certo. A lei revogou o § 5º do art. 171, que exigia a representação. Com o silêncio do tipo, vale a regra geral do art. 100.
+:::
+
+# Prazo para representar
+
+:::doc Código Penal, art. 103
+Art. 103 - Salvo disposição expressa em contrário, o ofendido **decai** do direito de queixa ou de representação se não o exerce dentro do prazo de **6 (seis) meses**, contado do dia em que veio a saber quem é o **autor** do crime [...]
+
+Parágrafo único. Nos crimes praticados no âmbito de **violência doméstica e familiar contra a mulher**, [...] no prazo de **12 (doze) meses** [...]
+:::
+
+O prazo de **12 meses** foi criado pela **Lei 15.438/2026**. A contagem parte do conhecimento da **autoria**, e não da data do crime.
+
+:::exemplo Quando o prazo começa
+**Davi** recebeu ameaças anônimas em **2 de fevereiro**. Só em **10 de maio** descobriu que o autor era um ex-colega. O prazo de 6 meses começa em **10 de maio**. Como é prazo penal, o **primeiro dia conta**: o último dia é **9 de novembro**.
+:::
+
+# Mudar de ideia
+
+:::doc Código Penal, art. 102
+Art. 102 - A representação será **irretratável** depois de **oferecida** a denúncia.
+:::
+
+Na **Lei Maria da Penha**, a regra é outra, para proteger a mulher de pressões.
+
+| | **Regra geral** | **Lei Maria da Penha** (art. 16) |
+|---|---|---|
+| Até quando pode voltar atrás | antes do **oferecimento** da denúncia | antes do **recebimento** da denúncia |
+| Onde | na delegacia, no Ministério Público ou em juízo | só diante do **juiz**, em **audiência** própria |
+| Quem é ouvido | não há exigência especial | o **Ministério Público** |
+
+:::juris A audiência depende da vítima
+No **Tema 1.167** (março de 2023), o **STJ** decidiu que a audiência do art. 16 serve para confirmar a **retratação**, e não a representação. O juiz **não** pode marcá-la por conta própria. O parágrafo único do art. 16 traz hoje a mesma orientação.
+:::
+
+:::macete Oferecer vem antes de receber
+O promotor **oferece**, o juiz **recebe**. A regra geral fecha a porta no **primeiro** ato. A Lei Maria da Penha deixa a porta aberta até o **segundo**, com a proteção da audiência.
+:::
+
+:::cp me
+Fora da violência doméstica, a vítima que representou pode voltar atrás
+a) até a sentença.
+b) até o trânsito em julgado.
+c) somente no dia da representação.
+d) até o interrogatório do réu.
+e) até o oferecimento da denúncia.
+= E | O art. 102 do Código Penal torna a representação irretratável depois de oferecida a denúncia.
+:::
+
+# Requisição do Ministro da Justiça
+
+Em poucos crimes, a lei exige uma avaliação **política**.
+
+| Ponto | Regra |
+|---|---|
+| **Exemplo** | crimes contra a **honra** do **Presidente da República** ou de chefe de governo estrangeiro (art. 145, parágrafo único) |
+| **Prazo** | a lei **não** fixa; pode ser feita enquanto o crime não **prescrever** |
+| **Vincula** o Ministério Público? | **não** |
+
+:::cp ce
+A requisição do Ministro da Justiça obriga o Ministério Público a oferecer denúncia.
+= E | Errado. Ela é condição para agir. O Ministério Público continua livre para avaliar se existem elementos suficientes.
+:::
+
+# Honra do funcionário público
+
+Quando a ofensa atinge **funcionário público**, em razão da **função**, há duas portas abertas.
+
+:::juris STF, Súmula 714
+É **concorrente** a legitimidade do **ofendido**, mediante **queixa**, e do **Ministério Público**, condicionada à **representação** do ofendido, para a ação penal por crime contra a **honra de servidor público** em razão do exercício de suas funções.
+:::
+
+:::exemplo Ofensa durante a abordagem
+Um motorista publica um vídeo acusando falsamente um **soldado** de cobrar propina durante o serviço. O policial pode contratar advogado e oferecer **queixa** ou **representar** ao Ministério Público, que avaliará a denúncia. Escolhido um caminho, ele segue por ali.
+:::
+
+# Resumo em pontos-chave
+
+- **Incondicionada**: o Ministério Público age sozinho. É a regra.
+- **Representação**: sem forma rígida, não obriga o Ministério Público.
+- Prazo: **6 meses** da autoria. Violência doméstica contra a mulher: **12 meses**.
+- Retratação: até **oferecer**. Maria da Penha: até **receber**, em **audiência**.
+- **Estelionato**: incondicionado de novo, pela Lei **15.397/2026**.
+- **Honra de servidor**: queixa **ou** representação (Súmula **714**).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Nos crimes de violência doméstica e familiar contra a mulher que dependem de representação, o prazo para exercê-la é de
+a) 3 meses.
+b) 6 meses.
+c) 12 meses.
+d) 18 meses.
+e) 24 meses.
+= C | É o prazo do art. 103, parágrafo único, incluído pela Lei 15.438/2026, contado do conhecimento da autoria.
+:::
+
+:::cp ce
+O prazo da representação é contado da data do crime, ainda que a vítima não conheça o autor.
+= E | Errado. A contagem começa no dia em que a vítima vem a saber quem é o autor do crime.
+:::
+
+:::cp ce
+O estupro é crime de ação penal pública incondicionada.
+= C | Certo. O art. 225, com a redação da Lei 13.718/2018, adotou essa regra para os crimes dos Capítulos I e II do título.
+:::
+
+:::cp me
+Na Lei Maria da Penha, a retratação da representação
+a) é proibida em qualquer hipótese.
+b) ocorre em audiência com o juiz, antes do recebimento da denúncia.
+c) é feita por telefone à delegacia.
+d) pode ocorrer depois da sentença.
+e) depende da concordância do agressor.
+= B | É o que prevê o art. 16 da lei, com a participação do Ministério Público.
+:::
+
+:::cp ce
+A morte da vítima impede a representação por outra pessoa.
+= E | Errado. O direito passa ao cônjuge, ascendente, descendente ou irmão, conforme o art. 24, § 1º, do Código de Processo Penal.
+:::
+
+:::cp me
+Um policial militar é caluniado por causa do serviço. Segundo a Súmula 714 do STF,
+a) só o Ministério Público pode agir, sem ouvir o policial.
+b) só cabe ação cível.
+c) a ação depende de requisição do comandante.
+d) ele pode oferecer queixa ou representar ao Ministério Público.
+e) o crime prescreve em seis meses.
+= D | A legitimidade é concorrente entre o ofendido, por queixa, e o Ministério Público, com a representação.
+:::

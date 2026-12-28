@@ -1,0 +1,240 @@
+---
+id: pmd-pen-3-a32
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 32
+total: 44
+rotulo: Aula
+titulo: Ação penal III: ação privada e subsidiária da pública
+tempo: 60
+objetivos: Distinguir as espécies de ação privada ; Indicar quem pode oferecer a queixa ; Explicar a ação subsidiária da pública ; Reconhecer os crimes de ação privada
+cobre: 975-3:32
+---
+# Introdução
+
+Alguns crimes ferem tanto a intimidade da vítima que levar o caso ao tribunal pode doer mais do que a ofensa. Um processo público sobre um insulto de família vira plateia. Nesses casos, a lei entrega a decisão ao **ofendido**: ele acusa, por advogado, **se quiser**.
+
+Há ainda uma versão de emergência, para quando o Ministério Público **perde o prazo**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Exclusiva**: ofendido, representante ou **CADI** (cônjuge, ascendente, descendente, irmão).
+- **Personalíssima**: só o próprio ofendido. Exemplo: art. **236**.
+- **Subsidiária**: Ministério Público **inerte**, no prazo. Pedido de arquivamento **não** é inércia.
+- Prazo: **6 meses**, em regra.
+- Crimes contra a **honra**: em regra, ação **privada**.
+:::
+
+# As três espécies
+
+| | **Exclusiva** | **Personalíssima** | **Subsidiária da pública** |
+|---|---|---|---|
+| Crime | de ação **privada** | de ação **privada** | de ação **pública** |
+| Quem oferece | ofendido, representante ou **sucessores** | **só** o ofendido | ofendido, representante ou sucessores |
+| Se o ofendido morre | passa ao **CADI** | **extingue** a punibilidade | passa ao **CADI** |
+| Exemplo | **calúnia** contra particular | **induzimento a erro essencial** no casamento (art. 236) | **roubo** sem denúncia no prazo |
+
+:::macete CADI
+A ordem da lei: **C**ônjuge, **A**scendente, **D**escendente e **I**rmão. Tio, sobrinho e primo **não** entram.
+:::
+
+:::cp ce
+Na ação penal privada personalíssima, a morte do ofendido transfere o direito de queixa aos descendentes.
+= E | Errado. Só o próprio ofendido pode agir. Com a morte, não há sucessão, e a punibilidade se extingue.
+:::
+
+# Ação privada exclusiva
+
+:::doc Código Penal, art. 100, § 4º
+§ 4º - No caso de **morte** do ofendido ou de ter sido declarado **ausente** por decisão judicial, o direito de oferecer queixa ou de prosseguir na ação passa ao **cônjuge, ascendente, descendente ou irmão**.
+:::
+
+## Quem age pela vítima
+
+| Vítima | Quem oferece a queixa |
+|---|---|
+| **maior** e capaz | ela mesma, por **advogado** |
+| **menor de 18** anos | o **representante legal** |
+| menor **sem** representante, ou com interesses **em conflito** | **curador especial**, nomeado pelo juiz (Código de Processo Penal, art. 33) |
+| **pessoa jurídica** | quem o contrato ou o estatuto indicar (art. 37) |
+| **sem dinheiro** para advogado | o juiz nomeia, ou atua a **Defensoria Pública** (art. 32) |
+
+:::exemplo Pai contra filha
+Uma adolescente de **15 anos** é caluniada pelo **próprio pai**, que é seu único representante legal. Os interesses estão em **conflito**. O juiz nomeia **curador especial**, que decide sobre a queixa.
+:::
+
+## Procuração especial
+
+A queixa pode ser assinada por advogado com **poderes especiais**. O instrumento deve mencionar o **nome do querelado** e o **fato criminoso** (Código de Processo Penal, art. 44).
+
+:::pegadinha O texto diz querelante
+O art. 44 fala no nome do "**querelante**". A doutrina aponta que o sentido é indicar também o **querelado**, a pessoa que será acusada. Se a questão copiar a lei, siga a **literalidade**.
+:::
+
+## Crimes de ação privada
+
+| Crime | Base |
+|---|---|
+| **calúnia**, **difamação** e **injúria** simples | art. 145 |
+| **dano** simples e dano por motivo **egoístico** ou com prejuízo considerável | art. 167 |
+| **introdução de animais** em propriedade alheia | art. 167 |
+| **esbulho possessório**, em propriedade particular e sem violência | art. 161, § 3º |
+| **fraude à execução** | art. 179 |
+| **exercício arbitrário das próprias razões**, sem violência | art. 345 |
+| **violação de direito autoral** simples | art. 186, I |
+
+:::exemplo Vidro quebrado
+Um vizinho quebra de propósito a janela do outro com uma pedra: **dano simples**, de ação **privada**. Se ele quebra o vidro da **viatura**, há dano **qualificado** contra o patrimônio público, e a ação é **pública incondicionada**.
+:::
+
+:::cp me
+É crime de ação penal privada
+a) o dano contra o patrimônio público.
+b) o furto simples.
+c) a lesão corporal grave.
+d) o dano simples.
+e) a receptação.
+= D | O art. 167 exige queixa para o dano simples. O dano contra patrimônio público e os demais crimes citados são de ação pública incondicionada.
+:::
+
+# Honra: a regra e as exceções
+
+| Situação | Ação |
+|---|---|
+| **regra** | **privada** |
+| **injúria com violência** e lesão corporal | **pública** (art. 145, *caput*) |
+| contra **Presidente da República** ou chefe de governo estrangeiro | **requisição** do Ministro da Justiça |
+| contra **funcionário público**, em razão da função | **representação** ou **queixa** (Súmula 714) |
+| injúria por **religião** ou por condição de pessoa **idosa** ou com **deficiência** (art. 140, § 3º) | **representação** |
+| **injúria racial** (Lei 7.716/1989, art. 2º-A) | **incondicionada** |
+
+:::atencao Injúria racial mudou de endereço
+Desde a **Lei 14.532/2023**, ofender alguém por **raça, cor, etnia ou procedência nacional** é crime da **Lei do Racismo**. A ação é pública **incondicionada**, e o crime é **inafiançável** e **imprescritível**.
+:::
+
+:::cp ce
+A injúria racial depende de queixa do ofendido.
+= E | Errado. Com a Lei 14.532/2023, ela passou à Lei do Racismo, sem exigência de queixa ou representação. A ação é pública incondicionada.
+:::
+
+# Ação privada subsidiária da pública
+
+:::doc Constituição Federal, art. 5º, LIX
+LIX - será admitida **ação privada nos crimes de ação pública**, se esta **não for intentada no prazo legal**;
+:::
+
+É a garantia contra a **inércia**. O crime é de ação pública, o Ministério Público deixou passar o prazo e a vítima pode oferecer a queixa.
+
+| O que o Ministério Público fez no prazo | Cabe a subsidiária? |
+|---|---|
+| **nada** | **sim** |
+| ofereceu **denúncia** | **não** |
+| pediu ou promoveu o **arquivamento** | **não** |
+| requisitou **novas diligências** necessárias | **não** |
+
+:::exemplo Dezesseis dias de silêncio
+O inquérito sobre um **furto** chegou ao promotor em **1º de abril**, com o investigado **solto**. Passaram-se os **15 dias**, e nada foi feito. A vítima tem **6 meses**, contados do **fim** desse prazo, para oferecer a **queixa subsidiária**.
+:::
+
+## O papel do Ministério Público
+
+:::doc Código de Processo Penal, art. 29
+Art. 29. Será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal, cabendo ao Ministério Público **aditar** a queixa, **repudiá-la** e oferecer **denúncia substitutiva**, **intervir** em todos os termos do processo, fornecer elementos de prova, interpor recurso e, a todo tempo, no caso de **negligência** do querelante, **retomar** a ação como parte principal.
+:::
+
+| | **Privada exclusiva** | **Subsidiária** |
+|---|---|---|
+| Natureza do crime | ação privada | ação **pública** |
+| Desleixo do querelante | **perempção**: extingue a punibilidade | o Ministério Público **retoma** |
+| **Perdão** do ofendido | possível | **não** extingue a punibilidade |
+| Perdeu os 6 meses | **decadência**, com extinção da punibilidade | a vítima perde a queixa, e o Ministério Público **ainda pode** denunciar |
+
+:::macete O crime não muda de dono
+Na subsidiária, a vítima só pega o volante **emprestado**. O carro continua sendo do **Ministério Público**.
+:::
+
+:::cp me
+O promotor promoveu o arquivamento do inquérito, dentro do prazo. A vítima, inconformada, oferece queixa subsidiária. Essa queixa
+a) é cabível, porque a vítima discordou.
+b) é cabível, se o crime for grave.
+c) é cabível, com autorização da polícia.
+d) transforma o crime em ação privada exclusiva.
+e) não é cabível, porque não houve inércia.
+= E | A ação subsidiária exige que o Ministério Público tenha deixado o prazo passar sem agir. Promover o arquivamento é agir.
+:::
+
+:::atencao Vítima pode pedir revisão
+Se não concorda com o arquivamento, a vítima pode, em **30 dias** do recebimento da comunicação, pedir a **revisão** ao órgão superior do Ministério Público (Código de Processo Penal, art. 28, § 1º).
+:::
+
+# Peça bem feita
+
+A queixa segue os mesmos requisitos da denúncia (Código de Processo Penal, art. 41): **exposição do fato** com todas as circunstâncias, **qualificação** do acusado, **classificação** do crime e **rol de testemunhas**, quando necessário.
+
+:::cp ce
+Na ação subsidiária, o Ministério Público pode retomar a ação como parte principal, se o querelante for negligente.
+= C | Certo. É o que prevê o art. 29 do Código de Processo Penal. O crime continua sendo de ação pública.
+:::
+
+# Resumo em pontos-chave
+
+- **Exclusiva**: ofendido, representante ou **CADI**.
+- **Personalíssima**: só o ofendido (art. **236**).
+- **Subsidiária**: crime de ação **pública** com Ministério Público **inerte**. Arquivar não é inércia.
+- Na subsidiária, o Ministério Público **adita, repudia e retoma**.
+- **Honra**: privada, com exceções. **Injúria racial**: incondicionada.
+- Vítima sem representante ou em conflito: **curador especial**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Morto o ofendido, o direito de oferecer queixa na ação privada exclusiva passa, conforme a lei,
+a) ao cônjuge, ascendente, descendente ou irmão.
+b) ao primo.
+c) ao sobrinho.
+d) ao delegado.
+e) ao Ministério Público.
+= A | É a sucessão do art. 100, § 4º, do Código Penal, também prevista no art. 31 do Código de Processo Penal.
+:::
+
+:::cp ce
+O crime de induzimento a erro essencial no casamento é exemplo de ação penal privada personalíssima.
+= C | Certo. O art. 236, parágrafo único, reserva a queixa ao contraente enganado.
+:::
+
+:::cp ce
+A calúnia contra particular é, em regra, crime de ação penal pública incondicionada.
+= E | Errado. O art. 145 do Código Penal exige queixa para os crimes contra a honra, com as exceções que ele mesmo traz.
+:::
+
+:::cp me
+Na ação subsidiária da pública, se a vítima deixa passar os seis meses, o Ministério Público
+a) perde o direito de denunciar.
+b) ainda pode oferecer denúncia, enquanto não houver prescrição.
+c) precisa de representação.
+d) deve pedir desculpas à vítima.
+e) só pode atuar como assistente.
+= B | A decadência atinge apenas a queixa subsidiária. O crime é de ação pública, e o dever do Ministério Público continua.
+:::
+
+:::cp ce
+A vítima menor de 18 anos sem representante legal pode ter a queixa oferecida por curador especial.
+= C | Certo. É a solução do art. 33 do Código de Processo Penal, que também vale quando há conflito de interesses.
+:::
+
+:::cp me
+O prazo da queixa subsidiária começa
+a) na data do crime.
+b) na data da prisão.
+c) no fim do prazo do Ministério Público para a denúncia.
+d) na data da ocorrência policial.
+e) no trânsito em julgado.
+= C | Conforme o art. 103 do Código Penal, contam-se seis meses do dia em que se esgota o prazo para oferecimento da denúncia.
+:::

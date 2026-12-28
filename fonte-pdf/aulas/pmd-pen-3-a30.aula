@@ -1,0 +1,251 @@
+---
+id: pmd-pen-3-a30
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 30
+total: 44
+rotulo: Aula
+titulo: Ação penal I: conceito, condições, espécies e princípios
+tempo: 60
+objetivos: Definir a ação penal ; Listar as condições da ação ; Classificar as espécies de ação ; Relacionar os princípios a cada espécie
+cobre: 975-3:30
+---
+# Introdução
+
+O crime aconteceu, a polícia investigou e alguém precisa **pedir** ao juiz que aplique a lei. O juiz não sai de casa procurando processo. Ele espera ser **provocado**. Esse pedido é a **ação penal**, e a lei define **quem** pode fazê-lo em cada crime.
+
+A resposta muda o trabalho de quem está na rua: em alguns casos a guarnição age de imediato, em outros a **vontade da vítima** conta. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Regra**: ação penal **pública incondicionada**.
+- **Pública**: **denúncia** do Ministério Público. **Privada**: **queixa** do ofendido.
+- **Condicionada**: precisa de **representação** ou de **requisição** do Ministro da Justiça.
+- Pública: **obrigatoriedade** e **indisponibilidade**. Privada: **oportunidade** e **disponibilidade**.
+- Se a lei **nada diz**, a ação é pública **incondicionada**.
+:::
+
+# O que é a ação penal
+
+É o **direito de pedir** ao Estado-juiz que aplique a lei penal a um caso concreto. Quem acusa apresenta uma **peça inicial**, e o juiz decide se a recebe.
+
+| Palavra | Significado |
+|---|---|
+| **Denúncia** | peça do **Ministério Público**, na ação pública |
+| **Queixa-crime** | peça do **ofendido**, por advogado, na ação privada |
+| **Querelante** | quem **oferece** a queixa |
+| **Querelado** | quem **responde** à queixa |
+
+:::pegadinha "Vou dar queixa na delegacia"
+No dia a dia, "dar queixa" quer dizer registrar **ocorrência**. No Direito Penal, **queixa** é a peça que **inicia** a ação privada em juízo. Registrar a ocorrência não inicia ação penal nenhuma.
+:::
+
+:::cp ce
+O registro de ocorrência na delegacia equivale à queixa-crime.
+= E | Errado. O registro comunica o fato à polícia. A queixa-crime é a peça apresentada ao juiz, por advogado, que dá início à ação penal privada.
+:::
+
+# Quem pode o quê
+
+:::doc Código Penal, art. 100, caput e §§ 1º e 2º
+Art. 100 - A ação penal é **pública**, salvo quando a lei **expressamente** a declara **privativa do ofendido**.
+
+§ 1º - A ação pública é promovida pelo **Ministério Público**, dependendo, quando a lei o exige, de **representação** do ofendido ou de **requisição** do Ministro da Justiça.
+
+§ 2º - A ação de iniciativa privada é promovida mediante **queixa** do ofendido ou de quem tenha qualidade para representá-lo.
+:::
+
+| Espécie | Subespécie | Quem inicia |
+|---|---|---|
+| **Pública** | **incondicionada** | Ministério Público, sem depender de ninguém |
+| **Pública** | **condicionada** | Ministério Público, depois de **representação** ou **requisição** |
+| **Privada** | **exclusiva** | ofendido, representante ou sucessores |
+| **Privada** | **personalíssima** | só o **próprio** ofendido |
+| **Privada** | **subsidiária da pública** | ofendido, se o Ministério Público **perder o prazo** |
+
+## Como descobrir a espécie
+
+A lei penal avisa quando sai da regra. As frases são quase sempre as mesmas.
+
+| O que está escrito no crime | Ação |
+|---|---|
+| **nada** | pública **incondicionada** |
+| "somente se procede mediante **representação**" | pública **condicionada** |
+| "somente se procede mediante **queixa**" | **privada** |
+| "mediante **requisição** do Ministro da Justiça" | pública **condicionada** à requisição |
+
+:::macete O silêncio fala
+Leu o crime, os parágrafos e o fim do capítulo e não encontrou nada sobre ação? O **silêncio** da lei significa **pública incondicionada**.
+:::
+
+:::exemplo Três artigos
+O **roubo** (art. 157) não menciona ação: pública **incondicionada**. A **invasão de dispositivo informático** traz, no art. 154-B, a expressão "**mediante representação**": **condicionada**, em regra. O **dano simples** depende de "**queixa**", pelo art. 167: **privada**.
+:::
+
+:::cp me
+O tipo penal e o capítulo em que ele está não trazem nenhuma regra sobre a ação penal. Nesse caso, a ação é
+a) pública condicionada à representação.
+b) privada exclusiva.
+c) privada personalíssima.
+d) pública incondicionada.
+e) escolhida pelo juiz.
+= D | O art. 100 do Código Penal estabelece a ação pública como regra. As exceções dependem de previsão expressa.
+:::
+
+# Condições da ação
+
+A denúncia ou queixa pode ser **rejeitada** se faltar alguma condição (Código de Processo Penal, art. 395).
+
+| Condição | O que se verifica |
+|---|---|
+| **Possibilidade jurídica** | o fato narrado é, em tese, **crime** |
+| **Interesse de agir** | o processo ainda é **útil**; não há, por exemplo, prescrição |
+| **Legitimidade** | acusa quem a **lei** autoriza; responde quem se aponta como **autor** |
+| **Justa causa** | há **prova mínima** do crime e indícios de autoria |
+
+Além das gerais, alguns crimes exigem condições **específicas** de procedibilidade: a **representação** da vítima e a **requisição** do Ministro da Justiça são as mais lembradas.
+
+:::exemplo Denúncia sem base
+Uma denúncia afirma que **Lucas** praticou furto porque "tem cara de suspeito". Não há testemunha, imagem ou objeto. Falta **justa causa**, e o juiz deve **rejeitar** a acusação. O registro policial completo evita esse vazio: horário, câmera, testemunha e objeto apreendido fazem diferença.
+:::
+
+:::cp ce
+A justa causa corresponde à existência de prova mínima do crime e de indícios de autoria.
+= C | Certo. É o lastro mínimo que torna a acusação viável. A falta dela leva à rejeição, conforme o art. 395, III, do Código de Processo Penal.
+:::
+
+# Princípios
+
+As duas espécies andam por caminhos quase opostos.
+
+| Pergunta | **Ação pública** | **Ação privada** |
+|---|---|---|
+| É obrigatório acusar? | **sim**, havendo elementos (**obrigatoriedade**) | **não** (**oportunidade**) |
+| Dá para desistir? | **não** (**indisponibilidade**) | **sim** (**disponibilidade**) |
+| Precisa acusar todos os autores? | o STF e o STJ admitem **acusação em etapas** (**divisibilidade**) | **sim** (**indivisibilidade**) |
+| A acusação passa para parentes? | **não** (**intranscendência**) | **não** (**intranscendência**) |
+
+:::doc Código de Processo Penal, arts. 42 e 48
+Art. 42. O **Ministério Público** não poderá **desistir** da ação penal.
+
+Art. 48. A **queixa** contra qualquer dos autores do crime obrigará ao processo de **todos**, e o Ministério Público velará pela sua **indivisibilidade**.
+:::
+
+:::exemplo Escolher um só não pode
+**Renata** foi caluniada por **dois** colegas. Ela quer processar apenas o que não gosta e perdoar o amigo. Na ação **privada**, não pode: a queixa deve incluir **todos** os autores conhecidos. Deixar um de fora, por vontade própria, vale como **renúncia**, que alcança os dois.
+:::
+
+:::macete OI contra OD
+**Pública**: **O**brigatoriedade e **I**ndisponibilidade. **Privada**: **O**portunidade e **D**isponibilidade.
+:::
+
+:::atencao Obrigatoriedade com exceções
+A lei permite acordos que evitam ou suspendem a acusação: a **transação penal** (Lei 9.099/1995), a **suspensão condicional do processo** e o **acordo de não persecução penal** (Código de Processo Penal, art. 28-A). Por isso se fala em obrigatoriedade **mitigada**.
+:::
+
+:::cp me
+Depois de oferecer a denúncia por roubo, o Ministério Público
+a) pode desistir, se a vítima pedir.
+b) não pode desistir da ação penal.
+c) pode desistir, se o réu confessar.
+d) pode desistir em qualquer momento.
+e) pode transferir a acusação à vítima.
+= B | É a indisponibilidade, prevista no art. 42 do Código de Processo Penal. O promotor pode até pedir absolvição, e isso não é desistir da ação.
+:::
+
+# Crime complexo
+
+:::doc Código Penal, art. 101
+Art. 101 - Quando a lei considera como **elemento** ou **circunstâncias** do tipo legal fatos que, por si mesmos, constituem crimes, cabe **ação pública** em relação àquele, desde que, em relação a **qualquer destes**, se deva proceder por iniciativa do **Ministério Público**.
+:::
+
+Traduzindo: se um crime é a **soma** de outros e **um** deles é de ação pública, o conjunto é de ação **pública**.
+
+:::exemplo A injúria com lesão
+A **injúria** é, em regra, de ação **privada**. Se for praticada com **violência** e dela resultar **lesão corporal**, a própria lei afasta a exigência de queixa (art. 145).
+:::
+
+# Prazo do Ministério Público
+
+| Investigado | Prazo para a denúncia |
+|---|---|
+| **preso** | **5 dias** |
+| **solto** ou afiançado | **15 dias** |
+
+Os prazos são da regra **geral** do Código de Processo Penal (art. 46). Leis especiais trazem outros. Na **Lei de Drogas**, por exemplo, são **10 dias** (Lei 11.343/2006, art. 54).
+
+:::exemplo Investigado preso
+Um homem foi preso em flagrante por **roubo**, e o juiz converteu a prisão em preventiva. Depois de concluído, o inquérito chega ao promotor, que tem **5 dias** para oferecer a denúncia. Se o prazo passar sem ação, a defesa pode pedir o **relaxamento** da prisão, e a vítima pode oferecer a **queixa subsidiária**, tema da aula 32.
+:::
+
+:::pegadinha Perder o prazo não perde o crime
+O atraso do Ministério Público **não** extingue a punibilidade. A denúncia ainda pode ser oferecida enquanto não houver **prescrição**.
+:::
+
+:::cp ce
+Na ação penal privada, o ofendido pode escolher contra qual dos autores conhecidos do crime oferecerá a queixa.
+= E | Errado. O princípio da indivisibilidade, do art. 48 do Código de Processo Penal, obriga ao processo de todos.
+:::
+
+# Resumo em pontos-chave
+
+- **Regra**: pública incondicionada. **Exceção** precisa estar na lei.
+- **Denúncia**: Ministério Público. **Queixa**: ofendido.
+- Condições: possibilidade, interesse, legitimidade e **justa causa**.
+- **Pública**: obrigatoriedade e indisponibilidade. **Privada**: oportunidade, disponibilidade e **indivisibilidade**.
+- **Crime complexo**: basta uma parte ser de ação pública.
+- Denúncia: **5 dias** se preso, **15** se solto.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A peça que inicia a ação penal pública é
+a) a denúncia.
+b) a queixa-crime.
+c) o boletim de ocorrência.
+d) a representação.
+e) o relatório do inquérito.
+= A | A denúncia é oferecida pelo Ministério Público. A queixa-crime inicia a ação privada, e a representação apenas autoriza a ação pública condicionada.
+:::
+
+:::cp ce
+A ação penal privada é regida pelo princípio da oportunidade.
+= C | Certo. O ofendido decide se quer ou não acusar. A obrigatoriedade é própria da ação pública.
+:::
+
+:::cp ce
+Se a lei silencia sobre a ação penal, entende-se que o crime depende de representação.
+= E | Errado. O silêncio leva à regra do art. 100, que é a ação pública incondicionada.
+:::
+
+:::cp me
+Com o investigado preso, o prazo geral para o Ministério Público oferecer a denúncia é de
+a) 3 dias.
+b) 5 dias.
+c) 10 dias.
+d) 15 dias.
+e) 30 dias.
+= B | É o prazo do art. 46 do Código de Processo Penal. Com o investigado solto, são quinze dias.
+:::
+
+:::cp ce
+Na ação privada, chama-se querelante quem oferece a queixa.
+= C | Certo. O acusado, por sua vez, é chamado de querelado.
+:::
+
+:::cp me
+Princípio exclusivo da ação penal privada, entre os listados, é o da
+a) intranscendência.
+b) obrigatoriedade.
+c) disponibilidade.
+d) indisponibilidade.
+e) oficialidade.
+= C | O querelante pode desistir, perdoar ou abandonar a causa. Na ação pública, vale a indisponibilidade, e a intranscendência é comum às duas.
+:::

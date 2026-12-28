@@ -1,0 +1,256 @@
+---
+id: pmd-pen-3-a27
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 27
+total: 44
+rotulo: Aula
+titulo: Medidas de segurança I: conceito, pressupostos e sistema vicariante
+tempo: 60
+objetivos: Diferenciar pena e medida de segurança ; Identificar os pressupostos da medida ; Separar inimputável e semi-imputável ; Explicar o sistema vicariante
+cobre: 975-3:27
+---
+# Introdução
+
+Há situações em que a pena não faz sentido. Quem agiu sem **nenhuma** capacidade de entender o que fazia, por causa de doença mental, não aprende nada atrás das grades, e o risco de novo fato continua ali. Para esses casos existe a **medida de segurança**, em que a resposta sai do presídio e vai para o consultório.
+
+Nesta aula ficam o conceito, os pressupostos e a diferença entre **inimputável** e **semi-imputável**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Pena**: culpabilidade. **Medida de segurança**: **periculosidade**.
+- **Inimputável**: **absolvido**, com medida de segurança (absolvição **imprópria**).
+- **Semi-imputável**: **condenado**, com pena **reduzida** de 1/3 a 2/3 **ou** medida.
+- Sistema **vicariante**: uma **ou** outra, nunca as duas pelo mesmo fato.
+- Punibilidade extinta: **não** há medida de segurança.
+:::
+
+# Pena e medida de segurança
+
+As duas são **sanções penais** e dependem de decisão do **juiz criminal**. O fundamento e a finalidade mudam.
+
+| | **Pena** | **Medida de segurança** |
+|---|---|---|
+| Fundamento | **culpabilidade** | **periculosidade** |
+| Finalidade | reprovar e prevenir | **tratar** e prevenir |
+| Olha para | o **fato** praticado | o **risco** de novos fatos |
+| Prazo | **determinado** | mínimo de **1 a 3 anos**, com exame periódico |
+| Quem recebe | imputável e semi-imputável | **inimputável** e semi-imputável que precise de tratamento |
+
+:::macete Culpa ou perigo
+Pena responde à **culpa**. Medida de segurança responde ao **perigo**.
+:::
+
+:::cp ce
+O fundamento da medida de segurança é a periculosidade do agente.
+= C | Certo. A pena se apoia na culpabilidade. A medida de segurança, no risco de que o agente volte a praticar fatos previstos como crime.
+:::
+
+# Pressupostos
+
+A medida de segurança só pode ser aplicada quando estão presentes **três** pressupostos.
+
+| Pressuposto | O que exige |
+|---|---|
+| **Fato típico e ilícito** | prova de que o agente praticou um fato que a lei prevê como crime, sem excludente de ilicitude |
+| **Periculosidade** | inimputável: **presumida** pela lei; semi-imputável: **demonstrada** no caso |
+| **Punibilidade** existente | sem prescrição nem outra causa de extinção |
+
+:::exemplo Legítima defesa vale para todos
+**Ivo** tem doença mental grave e foi atacado com uma faca. Empurrou o agressor, que caiu e se machucou. Houve **legítima defesa**: o fato é **lícito**. Ele será absolvido **sem** medida de segurança. A doença, sozinha, não autoriza internação penal.
+:::
+
+:::doc Código Penal, art. 96, parágrafo único
+Parágrafo único - **Extinta a punibilidade**, não se impõe medida de segurança nem subsiste a que tenha sido imposta.
+:::
+
+:::cp ce
+A pessoa com doença mental que age em legítima defesa deve receber medida de segurança, em razão do risco que oferece.
+= E | Errado. Falta um pressuposto: o fato ilícito. Amparado por excludente de ilicitude, o agente é absolvido sem nenhuma medida.
+:::
+
+# Quem é inimputável
+
+:::doc Código Penal, art. 26, caput
+Art. 26 - É **isento de pena** o agente que, por **doença mental** ou **desenvolvimento mental incompleto ou retardado**, era, ao **tempo da ação ou da omissão**, **inteiramente incapaz** de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
+:::
+
+O critério é **biopsicológico**, e pede três respostas do perito.
+
+| Pergunta | Precisa ser |
+|---|---|
+| Existe doença ou desenvolvimento mental incompleto ou retardado? | **sim** |
+| Isso existia no **momento do fato**? | **sim** |
+| Tirou **inteiramente** a capacidade de entender ou de se controlar? | **sim** |
+
+:::exemplo Diagnóstico não resolve sozinho
+**Laura** tem esquizofrenia, faz tratamento e estava **estável** quando aplicou um golpe planejado durante semanas. O laudo concluiu que ela **entendia** o que fazia. Ela é **imputável**, apesar do diagnóstico, e responde com **pena**.
+:::
+
+:::atencao Menor de 18 anos é outra história
+O menor de **18** anos também é inimputável, por critério de **idade**. Ele não recebe medida de segurança. Responde conforme o **Estatuto da Criança e do Adolescente**, com medidas **socioeducativas** ou de **proteção**.
+:::
+
+# Absolvição imprópria
+
+Reconhecida a inimputabilidade do art. 26, *caput*, o juiz **absolve** o réu e aplica a **medida de segurança**. A absolvição ganha o apelido de **imprópria** porque vem acompanhada de uma sanção.
+
+| | **Absolvição própria** | **Absolvição imprópria** |
+|---|---|---|
+| Motivo | não há prova, não há crime ou há excludente | há fato típico e ilícito, e o agente é **inimputável** |
+| Consequência | o réu sai **livre** de sanção | aplica-se **medida de segurança** |
+| Gera reincidência? | **não** | **não** |
+
+:::juris STF, Súmula 422
+A absolvição criminal **não prejudica** a medida de segurança, quando couber, ainda que importe privação da liberdade.
+:::
+
+:::cp me
+Provado que um réu praticou fato típico e ilícito, e que era inteiramente incapaz de entender o que fazia por causa de doença mental, o juiz deve
+a) condená-lo e aplicar pena reduzida.
+b) absolvê-lo e aplicar medida de segurança.
+c) condená-lo e aplicar pena com medida de segurança.
+d) arquivar o processo, sem outra providência.
+e) aplicar medida socioeducativa.
+= B | É a absolvição imprópria. O inimputável do art. 26, caput, é isento de pena e recebe a medida adequada ao tratamento.
+:::
+
+# O semi-imputável
+
+:::doc Código Penal, art. 26, parágrafo único
+Parágrafo único - A pena pode ser **reduzida de um a dois terços**, se o agente, em virtude de **perturbação de saúde mental** ou por desenvolvimento mental incompleto ou retardado **não era inteiramente capaz** de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
+:::
+
+Uma palavra separa os dois casos.
+
+| | **Inimputável** | **Semi-imputável** |
+|---|---|---|
+| Texto da lei | **inteiramente incapaz** | **não** era **inteiramente capaz** |
+| Capacidade | **nenhuma** | **reduzida** |
+| Sentença | **absolutória** imprópria | **condenatória** |
+| Consequência | **medida de segurança** | pena **reduzida** ou **medida de segurança** |
+
+:::pegadinha A ordem das palavras
+"**Inteiramente incapaz**" indica incapacidade total. "**Não inteiramente capaz**" indica capacidade parcial. Ler rápido demais troca um pelo outro.
+:::
+
+## A substituição
+
+:::doc Código Penal, art. 98
+Art. 98 - Na hipótese do parágrafo único do art. 26 deste Código e necessitando o condenado de **especial tratamento curativo**, a pena privativa de liberdade **pode ser substituída** pela internação, ou tratamento ambulatorial, pelo prazo mínimo de **1 (um) a 3 (três) anos** [...]
+:::
+
+O juiz primeiro **condena** e calcula a pena reduzida. Só depois, se o laudo indicar a necessidade de tratamento, **substitui** a pena pela medida.
+
+:::exemplo Mesma perturbação, duas soluções
+**Beatriz** e **Caíque** são semi-imputáveis, condenados a **3 anos**. O juiz reduziu a pena de cada um em **1/3**, para **2 anos**. **Beatriz** não precisa de tratamento especial: cumpre a **pena**. O laudo de **Caíque** recomenda cuidado psiquiátrico contínuo: a pena é **trocada** por medida de segurança.
+:::
+
+
+:::cp ce
+O semi-imputável é absolvido, pois sua capacidade estava reduzida no momento do fato.
+= E | Errado. Ele é condenado, com pena que pode ser reduzida de um a dois terços ou substituída por medida de segurança, se precisar de especial tratamento curativo.
+:::
+
+# Sistema vicariante
+
+Antes de 1984, o Código permitia aplicar **pena e medida de segurança** à mesma pessoa, pelo mesmo fato. Era o sistema do **duplo binário**. A reforma da **Lei 7.209/1984** adotou o sistema **vicariante**.
+
+| Sistema | Regra | Vale hoje? |
+|---|---|---|
+| **Duplo binário** | pena **e** medida, somadas | **não** |
+| **Vicariante** | pena **ou** medida | **sim** |
+
+:::macete Binário soma, vicariante escolhe
+Duplo **bi**nário: **duas** sanções. **Vicariante** lembra "vigário", o substituto: uma **substitui** a outra.
+:::
+
+:::atencao Fatos diferentes, sanções diferentes
+A proibição vale para o **mesmo fato**. Uma pessoa pode ter **pena** por um crime cometido quando era imputável e **medida de segurança** por **outro** fato, praticado quando já não tinha capacidade.
+:::
+
+:::cp me
+Sobre o sistema vicariante, adotado pelo Código Penal, é correto afirmar que
+a) o inimputável cumpre primeiro a pena e depois a medida.
+b) o semi-imputável cumpre sempre as duas sanções.
+c) o juiz só pode aplicar pena.
+d) a escolha da sanção cabe ao diretor do hospital.
+e) não se aplicam pena e medida de segurança ao mesmo agente, pelo mesmo fato.
+= E | O sistema do duplo binário, que somava as sanções, foi abandonado na reforma de 1984.
+:::
+
+# Embriaguez e drogas
+
+| Situação | Consequência |
+|---|---|
+| embriaguez **voluntária** ou **culposa** | **não** exclui a imputabilidade (art. 28, II) |
+| embriaguez completa por **caso fortuito** ou **força maior**, com incapacidade total | **isento** de pena, **sem** medida de segurança (art. 28, § 1º) |
+| **dependência** de drogas com incapacidade total | **isento**; a **Lei 11.343/2006** (art. 45) prevê o encaminhamento a **tratamento médico** |
+| dependência **patológica** de álcool, com diagnóstico de doença mental | pode cair no **art. 26** |
+
+:::exemplo Ocorrência com pessoa em surto
+Uma guarnição atende a um chamado: um homem em surto quebra vidros de um comércio. A equipe **protege** quem está perto, contém com o mínimo de força necessário, aciona o **serviço de saúde** e registra os fatos. Ela não decide se ele é inimputável. Essa conclusão depende de **perícia**, no processo.
+:::
+
+# Resumo em pontos-chave
+
+- **Pena**: culpabilidade. **Medida**: periculosidade.
+- Pressupostos: fato **típico e ilícito**, **periculosidade** e **punibilidade** existente.
+- **Inimputável**: inteiramente incapaz, **absolvição imprópria** e medida de segurança.
+- **Semi-imputável**: condenado, com pena reduzida de **1/3 a 2/3** ou medida.
+- **Vicariante**: uma sanção **ou** outra.
+- Menor de 18: **ECA**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+É pressuposto da medida de segurança
+a) a reincidência.
+b) a culpabilidade plena do agente.
+c) a prática de fato típico e ilícito.
+d) a condenação anterior a multa.
+e) a confissão do acusado.
+= C | Ao lado da periculosidade e da punibilidade, exige-se que o fato seja típico e ilícito. O inimputável não tem culpabilidade.
+:::
+
+:::cp ce
+O juiz pode aplicar ao semi-imputável, pelo mesmo fato, pena reduzida e internação cumulativas.
+= E | Errado. O sistema vicariante proíbe a cumulação. A internação só entra no lugar da pena.
+:::
+
+:::cp ce
+A absolvição imprópria gera reincidência, se o agente voltar a delinquir.
+= E | Errado. A reincidência exige condenação anterior definitiva. Na absolvição imprópria, não há condenação.
+:::
+
+:::cp me
+No semi-imputável, a pena pode ser
+a) extinta.
+b) aumentada de um terço.
+c) aplicada em dobro.
+d) reduzida de um a dois terços.
+e) reduzida de um sexto a um terço.
+= D | É a redução do art. 26, parágrafo único, do Código Penal.
+:::
+
+:::cp ce
+O diagnóstico de doença mental não basta para afastar a imputabilidade.
+= C | Certo. O critério é biopsicológico. É preciso que a doença tenha retirado, no momento do fato, a capacidade de entender ou de se determinar.
+:::
+
+:::cp me
+Prescrito o crime atribuído a um inimputável, o juiz
+a) não pode impor medida de segurança.
+b) pode impor apenas internação.
+c) pode impor apenas tratamento ambulatorial.
+d) deve impor pena reduzida.
+e) deve impor multa.
+= A | O art. 96, parágrafo único, impede a medida quando a punibilidade está extinta.
+:::
