@@ -1,0 +1,226 @@
+---
+id: pmd-pen-2-a29
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 29
+total: 53
+rotulo: Aula
+titulo: Estado de necessidade: espécies e teorias
+tempo: 60
+objetivos: Classificar o estado de necessidade ; Comparar as teorias unitária e diferenciadora ; Diferenciar o tratamento do CP e do CPM ; Analisar o furto famélico
+cobre: 975-2:29
+---
+# Introdução
+
+O Código Penal comum e o Código Penal Militar moram no mesmo prédio jurídico e não concordam em tudo. Num ponto, a divergência é famosa: quando alguém sacrifica um bem **maior** para salvar um **menor**, por amor ou desespero, um só reduz a pena, e o outro admite até dizer "não é culpado".
+
+Para quem vai vestir farda, vale saber os **dois**. Esta aula trata das espécies, das teorias e do furto por fome. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Unitária** (CP): estado de necessidade **só** exclui a **ilicitude**.
+- **Diferenciadora** (CPM): **justificante** (ilicitude) e **exculpante** (culpabilidade).
+- **Defensivo**: atinge bem de quem **causou** o perigo. **Agressivo**: atinge **inocente**.
+- No agressivo, há dever de **indenizar** no cível.
+- **Putativo**: perigo **imaginado** (art. 20, § 1º).
+- **Furto famélico**: estado de necessidade, com requisitos rígidos.
+:::
+
+# As duas teorias
+
+| | **Unitária** | **Diferenciadora** |
+|---|---|---|
+| Adotada por | **Código Penal** (art. 24) | **Código Penal Militar** (arts. 39 e 43) |
+| Bem salvo **maior** que o sacrificado | exclui a **ilicitude** | exclui a **ilicitude** |
+| Bens de valor **igual** | exclui a **ilicitude** | pode excluir a **culpabilidade** |
+| Bem salvo **menor** | **não** exclui: possível **redução** | pode excluir a **culpabilidade** |
+
+:::macete Um caminho ou dois
+**Unitária**: um só efeito, a ilicitude. **Diferenciadora**: faz **diferença** entre justificar o **fato** e desculpar a **pessoa**.
+:::
+
+## No Código Penal Militar
+
+:::doc CPM, art. 43 (justificante)
+Art. 43. Considera-se em estado de necessidade quem pratica o fato para preservar direito seu ou alheio, de **perigo certo e atual**, que não provocou, nem podia de outro modo evitar, desde que o mal causado, por sua natureza e importância, é **consideravelmente inferior** ao mal evitado, e o agente não era legalmente obrigado a arrostar o perigo.
+:::
+
+:::doc CPM, art. 39 (exculpante)
+Art. 39. Não é igualmente **culpado** quem, para proteger direito próprio ou de pessoa a quem está ligado por **estreitas relações de parentesco ou afeição**, contra perigo certo e atual, que não provocou, nem podia de outro modo evitar, sacrifica direito alheio, **ainda quando superior** ao direito protegido, desde que não lhe era razoavelmente **exigível conduta diversa**.
+:::
+
+| | **Art. 43** | **Art. 39** |
+|---|---|---|
+| Exclui | a **ilicitude** ("não há crime", art. 42) | a **culpabilidade** ("não é culpado") |
+| Valor do bem sacrificado | **consideravelmente inferior** | igual ou até **superior** |
+| Protege direito de | **qualquer** pessoa | próprio ou de **parente** ou **afeto** |
+
+:::exemplo O filho e o desconhecido
+Um militar, na situação do CPM, só consegue salvar o próprio filho sacrificando **outra** vida. As vidas têm o mesmo valor, e o mal não é "consideravelmente inferior": o art. 43 **não** serve. O art. **39** pode afastar a **culpabilidade**, se não era exigível conduta diversa.
+:::
+
+:::cp me
+Sobre as teorias do estado de necessidade, é correto afirmar que
+a) o Código Penal adota a diferenciadora, e o Código Penal Militar, a unitária.
+b) os dois adotam a unitária.
+c) os dois adotam a diferenciadora.
+d) o Código Penal adota a unitária, e o Código Penal Militar, a diferenciadora.
+e) nenhum deles trata do assunto.
+= D | No CP, o instituto só exclui a ilicitude, e o caso do bem maior sacrificado gera redução de pena. O CPM separa o justificante, no art. 43, e o exculpante, no art. 39.
+:::
+
+:::cp ce
+No Código Penal comum, o estado de necessidade pode excluir a culpabilidade, por previsão expressa do art. 24.
+= E | Errado. O art. 24 trata apenas de exclusão da ilicitude. O sacrifício de bem mais valioso leva à possível redução da pena, no § 2º.
+:::
+
+# Espécies
+
+| Critério | Espécies |
+|---|---|
+| **Quem é salvo** | **próprio** ou de **terceiro** |
+| **Quem é atingido** | **defensivo** ou **agressivo** |
+| **O perigo existe?** | **real** ou **putativo** |
+
+## Defensivo ou agressivo
+
+:::exemplo Dois carros, duas contas
+**Defensivo**: o caminhão de Rômulo, sem freio, desce na direção de uma escola, e alguém o desvia com um trator, destruindo-o. O bem atingido é a **origem** do perigo. **Agressivo**: para desviar de uma criança que surgiu na pista, Vera joga o carro contra o muro de um **vizinho** que nada tinha com isso.
+:::
+
+| | **Defensivo** | **Agressivo** |
+|---|---|---|
+| Atinge bem de | quem **gerou** o perigo | um **inocente** |
+| Crime? | **não** | **não** |
+| Indenização | em regra, **não** | **sim** ao dono (Código Civil, arts. **929** e **930**), com direito de **cobrar** do causador do perigo |
+
+:::pegadinha Lícito e caro
+O item dirá que, sendo lícito o fato, nada se paga. No estado de necessidade **agressivo**, o fato é **lícito** no Penal, e o dono **inocente** é indenizado no **cível**.
+:::
+
+:::cp ce
+Quem, em estado de necessidade, danifica bem de pessoa que não causou o perigo pode ter de indenizá-la.
+= C | Certo. É o que resulta dos arts. 929 e 930 do Código Civil. A licitude penal não afasta essa indenização.
+:::
+
+## Real ou putativo
+
+No **putativo**, o perigo só existe na **cabeça** do agente.
+
+:::exemplo Fumaça de cinema
+Num teatro, a máquina de fumaça exagera. Um espectador, certo de que há incêndio, derruba pessoas para sair. O perigo era **imaginário**. Aplica-se o art. 20, § 1º: se o erro era **justificável**, há isenção de pena. Se era **evitável**, responde por **culpa**, quando prevista.
+:::
+
+:::cp me
+No estado de necessidade putativo,
+a) o perigo é real, e o bem atingido é de um inocente.
+b) o agente supõe, por erro, um perigo que não existe.
+c) o agente provocou o perigo de propósito.
+d) o bem salvo é de terceiro.
+e) o agente tinha dever legal de enfrentar o perigo.
+= B | Putativo quer dizer imaginário. A solução está nas descriminantes putativas do art. 20, § 1º, do CP.
+:::
+
+# Furto famélico
+
+É a subtração feita por quem tem **fome**, sem outra saída. Pode configurar estado de necessidade.
+
+| Requisito | Por quê |
+|---|---|
+| subtração para **saciar a fome**, com urgência | perigo **atual** à saúde ou à vida |
+| coisa capaz de **matar a fome** já | ligação direta com o perigo |
+| **nenhum** outro meio de conseguir alimento | **inevitabilidade** |
+| **necessidade extrema**, e não só pobreza | a dificuldade financeira, sozinha, **não** basta |
+
+:::exemplo Pão e uísque
+Uma mãe sem comida em casa, depois de buscar ajuda sem sucesso, leva do mercado pão e leite para os filhos. É hipótese de **furto famélico**. No corredor ao lado, um homem leva três garrafas de **uísque** e alega fome. A fome dele tem gosto refinado, e o argumento não serve.
+:::
+
+:::atencao Famélico e insignificante não são a mesma coisa
+O furto **famélico** afasta a **ilicitude**, pela **necessidade**. A **insignificância** afasta a **tipicidade**, pela lesão **mínima**. O mesmo fato pode permitir as duas discussões, por caminhos **diferentes**.
+:::
+
+:::pegadinha Desemprego não é excludente
+A situação econômica difícil pode pesar na **pena**. Sozinha, sem perigo atual e sem prova de que não havia outra saída, **não** exclui o crime.
+:::
+
+:::cp ce
+Basta a comprovação de desemprego para que o furto seja considerado famélico.
+= E | Errado. É preciso perigo atual, ligado à fome, e a falta de outro meio de evitá-lo. O desemprego, por si só, não demonstra isso.
+:::
+
+# Casos que confundem
+
+| Caso | Solução |
+|---|---|
+| **matar** animal silvestre para saciar a **fome** da família | **não** é crime (Lei nº 9.605/1998, art. 37, I) |
+| motorista **sem habilitação** leva ferido grave ao hospital, sem outro meio | **estado de necessidade** |
+| médico entre dois pacientes graves e um só aparelho | **conflito de deveres**: a escolha técnica não é crime |
+| preso **quebra** a porta da cela para escapar de um incêndio | **estado de necessidade**, em tese |
+
+:::exemplo O carona do desespero
+Sem ambulância e sem outro motorista, Leandro, que não tem habilitação, dirige com cuidado até o hospital, com o vizinho infartado. O crime do art. 309 do CTB exige gerar **perigo de dano**. Ainda que houvesse algum, a **vida** do vizinho justificaria a conduta.
+:::
+
+# Resumo em pontos-chave
+
+- **CP**: teoria **unitária**. **CPM**: **diferenciadora** (arts. 39 e 43).
+- **CPM, art. 43**: mal causado **consideravelmente inferior**. **Art. 39**: exclui a **culpabilidade**, por parentesco ou afeição.
+- **Defensivo**: atinge o causador. **Agressivo**: atinge inocente, e se **indeniza**.
+- **Putativo**: art. 20, § 1º.
+- **Furto famélico**: necessidade extrema e atual. Pobreza, sozinha, não basta.
+- **Famélico** (ilicitude) x **insignificância** (tipicidade).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O estado de necessidade exculpante do Código Penal Militar exclui a culpabilidade.
+= C | Certo. É o art. 39 do CPM, que usa a expressão "não é igualmente culpado". O justificante está no art. 43.
+:::
+
+:::cp me
+O estado de necessidade agressivo é aquele em que
+a) se atinge bem de pessoa que não provocou o perigo.
+b) o agente reage a uma agressão injusta.
+c) se atinge bem de quem provocou o perigo.
+d) o agente usa violência contra a polícia.
+e) o perigo é apenas imaginado.
+= A | A palavra não se refere à agressividade do agente, e sim ao fato de alcançar um terceiro inocente.
+:::
+
+:::cp ce
+Pela teoria unitária, o sacrifício de um bem de valor muito superior ao bem salvo exclui a ilicitude.
+= E | Errado. Nesse caso, era razoável exigir o sacrifício do direito ameaçado. Há crime, e a pena pode ser reduzida de um a dois terços.
+:::
+
+:::cp me
+No CPM, o estado de necessidade que exclui o crime exige que o mal causado seja
+a) igual ao mal evitado.
+b) superior ao mal evitado.
+c) consideravelmente inferior ao mal evitado.
+d) irrelevante, qualquer que seja o mal evitado.
+e) autorizado previamente pelo comandante.
+= C | É a exigência do art. 43 do CPM. Se o bem sacrificado for igual ou superior, examina-se o art. 39.
+:::
+
+:::cp ce
+O furto famélico e a insignificância atuam no mesmo elemento do crime.
+= E | Errado. O famélico é estado de necessidade, que afasta a ilicitude. A insignificância afasta a tipicidade material.
+:::
+
+:::cp me
+Para não atropelar uma criança, um motorista prudente desvia e destrói a banca de um jornaleiro. Quanto ao dano,
+a) há crime de dano, com redução de pena.
+b) não há crime, e fica proibida qualquer indenização.
+c) há crime de dano culposo.
+d) há legítima defesa contra o jornaleiro.
+e) não há crime, e o jornaleiro pode ser indenizado no cível.
+= E | É estado de necessidade agressivo. A conduta é lícita no Penal, e o Código Civil protege quem não causou o perigo.
+:::
