@@ -1,0 +1,213 @@
+---
+id: pmd-pen-5-a23
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 23
+total: 30
+rotulo: Aula
+titulo: Estelionato II: condutas equiparadas e cheque (art. 171, § 2º, I a VI)
+tempo: 60
+objetivos: Reconhecer as figuras equiparadas ao estelionato ; Aplicar as súmulas sobre cheque ; Diferenciar as fraudes na venda, no penhor e no seguro
+cobre: 975-5:23
+---
+# Introdução
+
+O § 2º do art. 171 é uma galeria de golpes clássicos. Tem quem vende o que **não é seu**, quem vende o que **não podia**, quem entrega **outra coisa** e quem quebra o próprio braço pensando no **seguro**.
+
+O cheque aparece no fim da lista e rende mais súmulas que folhas. A cessão de **conta laranja**, novidade de 2026, fica para a próxima aula. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Vender coisa **alheia** como própria: inciso **I**.
+- Vender coisa **própria** com restrição, em **silêncio**: inciso **II**.
+- Seguro: o crime é **formal**, basta o **intuito**.
+- Cheque dado como **garantia**: sem fraude, **não** há crime.
+- Pagar o cheque **antes** do recebimento da denúncia impede a ação (Súmula **554** do STF).
+:::
+
+# As seis figuras
+
+:::doc Código Penal, art. 171, § 2º, I a III
+§ 2º - Nas mesmas penas incorre quem: I - vende, permuta, dá em pagamento, em locação ou em garantia coisa **alheia como própria**; II - vende, permuta, dá em pagamento ou em garantia coisa **própria** inalienável, gravada de ônus ou litigiosa, ou imóvel que prometeu vender a terceiro, mediante pagamento em prestações, **silenciando** sobre qualquer dessas circunstâncias; III - **defrauda**, mediante alienação não consentida pelo credor ou por outro modo, a garantia **pignoratícia**, quando tem a **posse** do objeto empenhado.
+:::
+
+:::doc Código Penal, art. 171, § 2º, IV a VI
+IV - defrauda **substância, qualidade ou quantidade** de coisa que **deve entregar** a alguém; V - **destrói**, total ou parcialmente, ou **oculta** coisa própria, ou **lesa** o próprio corpo ou a saúde, ou **agrava** as consequências da lesão ou doença, com o **intuito** de haver indenização ou valor de **seguro**; VI - emite **cheque**, sem suficiente provisão de fundos em poder do sacado, ou lhe **frustra** o pagamento.
+:::
+
+| Inciso | Nome | Em poucas palavras |
+|---|---|---|
+| **I** | disposição de coisa alheia como própria | "vendo", e a coisa é de outro |
+| **II** | alienação fraudulenta de coisa própria | "vendo", e calo sobre o problema |
+| **III** | defraudação de penhor | dispõe do bem dado em garantia |
+| **IV** | fraude na entrega de coisa | entrega pior, menos ou diferente |
+| **V** | fraude para receber seguro | simula ou provoca o prejuízo |
+| **VI** | fraude por meio de cheque | sem fundos ou com pagamento frustrado |
+
+# Coisa alheia e coisa própria
+
+:::exemplo O apartamento da praia
+**Caso 1**: **Durval** aluga por temporada um apartamento que **não é dele**, usando fotos da internet. Inciso **I**. **Caso 2**: ele vende um apartamento **seu**, disputado em processo judicial, e **não conta** ao comprador. Inciso **II**.
+:::
+
+| Pergunta | Inciso I | Inciso II |
+|---|---|---|
+| De quem é a coisa? | de **outra** pessoa | do **próprio** agente |
+| Onde está a fraude? | apresentar-se como **dono** | **silenciar** sobre a restrição |
+| **Locação** está na lista? | **sim** | **não** |
+
+:::pegadinha Contar o problema afasta o crime
+No inciso II, a fraude é o **silêncio**. Quem informa ao comprador que o imóvel está em litígio, e ele aceita o risco, **não** engana ninguém.
+:::
+
+E o ladrão que vende a coisa furtada como sua a um comprador de boa-fé? A doutrina se divide entre punir só o **furto**, tratando a venda como fato posterior, e reconhecer também o **inciso I**, por haver uma nova vítima. Leia o enunciado com atenção.
+
+:::cp me
+O proprietário vende imóvel que é objeto de disputa judicial e esconde essa informação do comprador. A conduta corresponde
+a) à alienação fraudulenta de coisa própria.
+b) à disposição de coisa alheia como própria.
+c) à defraudação de penhor.
+d) à fraude à execução, necessariamente.
+e) a fato atípico, por ser ele o dono.
+= A | O inciso II pune quem dispõe de coisa própria litigiosa, inalienável ou onerada, silenciando sobre a circunstância. Ser dono não autoriza enganar o comprador.
+:::
+
+# Penhor e entrega
+
+No **penhor**, a coisa móvel garante a dívida e costuma ficar com o credor. Há casos em que ela permanece com o **devedor**, como máquinas e colheitas. Se ele as vende **sem** consentimento do credor, pratica o inciso **III**.
+
+| Fraude na entrega (IV) | Exemplo |
+|---|---|
+| **substância** | anel prometido em ouro, entregue em metal dourado |
+| **qualidade** | café de primeira trocado por sobra |
+| **quantidade** | mil tijolos vendidos, oitocentos entregues |
+
+Se o engano parte de **comerciante** contra o consumidor, no exercício da atividade, há figura própria: a **fraude no comércio** (art. **175**).
+
+:::cp ce
+Pratica defraudação de penhor o devedor que, tendo a posse do bem empenhado, vende-o sem o consentimento do credor.
+= C | Certo. É a conduta do art. 171, § 2º, III. A lei exige que o agente tenha a posse do objeto dado em garantia.
+:::
+
+# Fraude contra o seguro
+
+Três condutas, uma finalidade.
+
+- **destruir** ou **ocultar** coisa própria;
+- **lesar** o próprio corpo ou a saúde;
+- **agravar** as consequências de lesão ou doença.
+
+:::exemplo O carro no barranco
+**Durval** empurra o **próprio** carro em um barranco e comunica à seguradora que foi furtado. Destruir o que é seu não seria crime. Com o **intuito** de receber o seguro, passa a ser. O crime se consuma com a destruição feita com esse fim, ainda que a seguradora **negue** o pagamento.
+:::
+
+:::pegadinha A comunicação falsa
+Quem ainda registra na polícia um **furto que não houve** pode responder, conforme o caso, por **falsa comunicação de crime** (art. 340). Se terceiro é ferido na encenação, há outro crime contra essa pessoa.
+:::
+
+:::cp me
+Para receber o valor do seguro, uma pessoa provoca de propósito uma fratura no próprio braço. A seguradora descobre e nada paga. Há
+a) fato atípico, porque a autolesão nunca interessa ao Direito Penal.
+b) tentativa impossível.
+c) lesão corporal grave.
+d) crime consumado de fraude para recebimento de seguro.
+e) apropriação indébita.
+= D | A autolesão, sozinha, não é punida. O art. 171, § 2º, V, pune quem lesa o próprio corpo com o intuito de receber indenização ou seguro, e o recebimento é dispensável.
+:::
+
+# Cheque
+
+São duas condutas: **emitir** sem provisão suficiente e **frustrar** o pagamento, por exemplo sustando o cheque sem motivo ou retirando o dinheiro antes da apresentação.
+
+O cheque é ordem de pagamento **à vista**. A fraude desaparece quando as partes combinam que ele será **garantia** ou será apresentado no futuro.
+
+:::juris Súmula 246 do STF
+Comprovado **não ter havido fraude**, não se configura o crime de emissão de cheque sem fundos.
+:::
+
+:::juris Súmula 554 do STF
+O pagamento de cheque emitido sem provisão de fundos, **após o recebimento da denúncia**, **não** obsta ao prosseguimento da ação penal.
+:::
+
+| Situação | Consequência |
+|---|---|
+| cheque **pós-datado** ou dado em **garantia**, sem fraude | não há o crime do inciso VI |
+| pagamento **antes** do recebimento da denúncia | **impede** a ação penal (leitura inversa da Súmula 554) |
+| pagamento **depois** do recebimento | a ação **continua**; vale como atenuante |
+| cheque **furtado** ou com assinatura **falsificada** | não é o inciso VI: examina-se o **caput** e o falso |
+| conta **já encerrada** | a posição usual leva ao **caput** |
+
+:::exemplo O cheque do dia 30
+**Bianca** compra um sofá e entrega cheque combinado para o **dia 30**. O vendedor deposita no dia 5, e ele volta. Ela não enganou ninguém: o vendedor **sabia** que não havia fundos naquele momento. Discussão **civil**.
+:::
+
+:::pegadinha O benefício é só do cheque
+A regra da Súmula 554 vale para o cheque **sem fundos** do inciso VI. No estelionato do **caput**, devolver o valor antes da denúncia **não** extingue a punibilidade, segundo o STJ. Pode haver **arrependimento posterior** (art. 16).
+:::
+
+:::cp ce
+O pagamento do cheque sem fundos depois do recebimento da denúncia extingue a punibilidade.
+= E | Errado. A Súmula 554 do STF diz que esse pagamento não impede o prosseguimento da ação penal. O efeito mais favorável depende de o pagamento vir antes do recebimento.
+:::
+
+:::atencao Dados que resolvem a ocorrência com cheque
+Pergunte se houve **combinação de data**, se o cheque era **garantia**, quem o **assinou**, se a conta estava **ativa** e qual foi o **motivo** da devolução. Copie ou fotografe o título, frente e verso.
+:::
+
+# Resumo em pontos-chave
+
+- **I**: coisa de outro. **II**: coisa própria e silêncio.
+- **III**: penhor na posse do devedor.
+- **IV**: substância, qualidade ou quantidade.
+- **V**: basta o **intuito** de receber o seguro.
+- **VI**: cheque sem fundos ou frustrado, com **fraude**.
+- Súmulas **246** e **554** do STF.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Uma pessoa aluga como seu um imóvel que pertence a outra e recebe o sinal de um interessado de boa-fé. A figura equiparada é a
+a) alienação fraudulenta de coisa própria.
+b) fraude na entrega de coisa.
+c) defraudação de penhor.
+d) fraude no comércio.
+e) disposição de coisa alheia como própria.
+= E | O art. 171, § 2º, I, inclui a locação. A fraude está em se apresentar como dono ou como quem poderia dispor do imóvel.
+:::
+
+:::cp ce
+O cheque dado como garantia de dívida, sem fraude, não configura o crime de emissão de cheque sem fundos.
+= C | Certo. É a aplicação da Súmula 246 do STF. Quem recebe sabe que o título não é ordem de pagamento imediato.
+:::
+
+:::cp ce
+Na fraude para recebimento de seguro, o crime depende do efetivo pagamento pela seguradora.
+= E | Errado. A lei usa a expressão "com o intuito de haver indenização ou valor de seguro". O pagamento, se vier, é exaurimento.
+:::
+
+:::cp me
+O comprador susta, sem motivo e para não pagar, o cheque que entregou à vista por mercadoria recebida. A conduta se ajusta
+a) à defraudação de penhor.
+b) à frustração do pagamento de cheque.
+c) à fraude na entrega de coisa.
+d) à apropriação de coisa achada.
+e) ao exercício regular de direito, em qualquer caso.
+= B | O inciso VI traz duas condutas: emitir sem fundos e frustrar o pagamento. A sustação fraudulenta é exemplo da segunda.
+:::
+
+:::cp ce
+Vender coisa própria litigiosa é crime ainda que o comprador tenha sido claramente informado do processo.
+= E | Errado. O tipo exige que o agente silencie sobre a circunstância. Se ela foi informada, falta a fraude.
+:::
+
+:::cp ce
+Quem entrega ao comprador quantidade menor do que a devida, usando fraude, pode praticar figura equiparada ao estelionato.
+= C | Certo. O art. 171, § 2º, IV, menciona substância, qualidade ou quantidade da coisa que o agente deve entregar.
+:::

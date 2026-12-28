@@ -1,0 +1,262 @@
+---
+id: pmd-pen-5-a24
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 24
+total: 30
+rotulo: Aula
+titulo: Estelionato III: conta laranja, fraude eletrônica e aumentos (art. 171, §§ 2º a 4º)
+tempo: 60
+objetivos: Aplicar a cessão de conta laranja ; Reconhecer a fraude eletrônica ; Separar golpe por aplicativo de furto eletrônico ; Calcular as causas de aumento
+cobre: 975-5:24
+---
+# Introdução
+
+O golpe do bilhete premiado precisava de rua, banco e sapato. O de hoje precisa de **sinal de internet**. O dinheiro viaja em segundos e pousa na conta de alguém que diz: "Só **emprestei** a conta, nem sabia de nada".
+
+A Lei **15.397/2026** cuidou dos dois lados: ampliou a **fraude eletrônica** e criou figura própria para quem **cede a conta**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Conta laranja**: art. 171, § 2º, **VII**, pena de **1 a 5 anos** e multa.
+- **Fraude eletrônica**: **4 a 8 anos** e multa.
+- Servidor **fora do país**: + **1/3 a 2/3**.
+- Entidade pública ou assistencial: + **1/3** (§ 3º).
+- **Idoso ou vulnerável**: + **1/3 ao dobro** (§ 4º).
+:::
+
+# Conta laranja
+
+:::doc Código Penal, art. 171, § 2º, VII (Lei 15.397/2026)
+VII – **cede**, **gratuita ou onerosamente**, **conta bancária** para que nela transitem recursos **destinados** ao financiamento de atividade criminosa ou que dela sejam **fruto**.
+:::
+
+| Elemento | Leitura |
+|---|---|
+| **ceder** | permitir que outra pessoa use a conta |
+| **gratuita ou onerosamente** | receber comissão **não** é exigido |
+| **conta bancária** | a conta por onde o dinheiro passa |
+| **destino ou origem** | recurso que **financia** crime ou que **veio** de crime |
+| **dolo** | o agente precisa **saber** ou assumir o risco dessa finalidade |
+
+:::exemplo Cem reais por semana
+**Everton** entrega cartão, senha e acesso ao aplicativo do banco a um conhecido, que paga **R$ 100** por semana e avisa: "vai cair um dinheiro de uns golpes". Ele aceita. Inciso **VII**. Se fizesse isso **de graça**, para ajudar o primo, a figura seria a mesma.
+:::
+
+:::pegadinha Quem foi enganado não é laranja criminoso
+A pessoa que teve a conta aberta com seus **documentos furtados**, ou que emprestou os dados por acreditar em uma vaga de emprego falsa, pode ser **vítima**. Sem dolo, não há o crime.
+:::
+
+O inciso vale para fatos desde **4 de maio de 2026**. Antes, quem cedia a conta podia responder como **participante** do golpe ou por **lavagem de dinheiro**, conforme a prova.
+
+:::cp ce
+A cessão de conta bancária para receber dinheiro que o cedente sabe ser fruto de crime só é punida se ele receber pagamento.
+= E | Errado. O art. 171, § 2º, VII, inclui a cessão gratuita ou onerosa. O pagamento ajuda a provar o acordo, mas não é elemento do crime.
+:::
+
+## Laranja, participante ou lavador?
+
+O inciso VII tem **um** alvo: quem entrega a conta. Outras condutas pedem outros artigos.
+
+| O que a pessoa fez | Caminho do enquadramento |
+|---|---|
+| só **cedeu** a conta, sabendo da finalidade | art. 171, § 2º, **VII** |
+| **combinou** o golpe e dividiu tarefas | **coautoria** no estelionato |
+| recebeu e passou adiante para **ocultar** a origem do dinheiro | examina-se **lavagem** (Lei 9.613/1998) |
+| **vendeu** contas abertas com documentos de terceiros | examinam-se os crimes de **falso** e a participação nas fraudes |
+
+:::exemplo Três pessoas e um golpe
+**Everton** cede a conta. **Bianca** liga para as vítimas. **Durval** compra joias em nome de um parente para esconder a origem do dinheiro. As condutas são **diferentes**, e cada uma pede prova própria. Se os três atuavam em grupo estável, examina-se ainda a **associação criminosa** (art. 288).
+:::
+
+# Fraude eletrônica
+
+:::doc Código Penal, art. 171, § 2º-A (redação da Lei 15.397/2026)
+§ 2º-A. A pena é de reclusão, de **4 (quatro) a 8 (oito) anos**, e multa, se a fraude é cometida com a utilização de **informações fornecidas pela vítima** ou por terceiro **induzido a erro** por meio de redes sociais, contatos telefônicos, envio de correio eletrônico fraudulento, **duplicação de dispositivo eletrônico** ou **aplicação de internet**, ou por qualquer outro meio fraudulento análogo.
+:::
+
+Dois pontos trabalham juntos: a **informação** vem da vítima ou de terceiro enganado, e o engano ocorre pelos **meios** da lista ou por meio análogo.
+
+| Golpe | Por que se encaixa |
+|---|---|
+| "filho" que trocou de número e pede Pix | contato por **aplicativo** e vítima enganada |
+| falsa central do banco que obtém dados | **contato telefônico** e informação fornecida |
+| página de loja falsa que recebe pagamento | **aplicação de internet** |
+| falso leilão divulgado em **rede social** | indução a erro pela rede |
+
+:::exemplo "Mãe, mudei de número"
+**Everton** usa a foto da filha de **Conceição** em um número novo e pede transferência urgente. **Conceição** acredita e envia **R$ 2.000**. Fraude **eletrônica**, 4 a 8 anos. Se ela tiver **60 anos ou mais**, examina-se ainda o aumento do § **4º**.
+:::
+
+:::cp me
+Por aplicativo de mensagens, o agente se passa pelo filho da vítima, que transfere dinheiro acreditando ajudá-lo. O crime é de
+a) furto mediante fraude eletrônica.
+b) apropriação de coisa havida por erro.
+c) extorsão.
+d) estelionato na forma de fraude eletrônica.
+e) invasão de dispositivo informático, apenas.
+= D | A própria vítima, enganada por contato em aplicativo, fez a transferência. É a forma do art. 171, § 2º-A, com pena de quatro a oito anos.
+:::
+
+## Furto eletrônico ou estelionato eletrônico?
+
+| | **Furto** (155, § 4º-B) | **Estelionato** (171, § 2º-A) |
+|---|---|---|
+| **Quem** movimenta o dinheiro | o **agente**, sem que a vítima perceba | a **vítima**, enganada, ou o agente com vantagem entregue por ela |
+| **Uso da fraude** | **burlar** a proteção da conta | fazer a vítima **colaborar** |
+| **Exemplo** | programa malicioso que esvazia a conta | falsa venda paga por Pix |
+| **Pena** | 4 a 10 anos e multa | 4 a 8 anos e multa |
+
+:::pegadinha O dado foi dado, o dinheiro foi tirado
+Há casos de fronteira: a vítima **informa** a senha na página falsa, e o golpista **acessa** a conta e retira o valor sozinho. Muitas decisões veem **furto** mediante fraude, porque a vítima não entregou o **dinheiro**. O § 2º-A, por outro lado, fala em usar **informações** fornecidas por ela. Procure no enunciado **quem fez a transferência**.
+:::
+
+:::cp ce
+Se um programa malicioso transfere valores da conta sem que a vítima participe, a tendência é o enquadramento como furto mediante fraude eletrônica.
+= C | Certo. A retirada ocorreu sem entrega pela vítima, o que se ajusta ao art. 155, § 4º-B. No estelionato, a vítima é levada a colaborar.
+:::
+
+# Causas de aumento
+
+| Parágrafo | Situação | Aumento |
+|---|---|---|
+| **2º-B** | fraude eletrônica com **servidor** mantido **fora** do território nacional | **1/3 a 2/3**, conforme a gravidade do resultado |
+| **3º** | contra entidade de **direito público**, economia popular, assistência social ou beneficência | **1/3** |
+| **4º** | contra **idoso** ou **vulnerável** | **1/3 ao dobro**, conforme a gravidade do resultado |
+
+:::juris STJ, Súmula 24
+Aplica-se ao crime de estelionato, em que figure como vítima entidade autárquica da **Previdência Social**, a **qualificadora do § 3º** do art. 171 do Código Penal.
+:::
+
+A súmula usa a palavra "qualificadora", mas o § 3º é, tecnicamente, **causa de aumento** de um terço.
+
+## Pessoa idosa ou vulnerável
+
+O § 4º **não** traz a lista de quem é vulnerável. O enunciado costuma resolver, descrevendo pessoa sem condições de compreender o negócio. A idade, ao contrário, é objetiva.
+
+Idosa é a pessoa com **60 anos ou mais**. O juiz escolhe a fração entre **um terço** e o **dobro**, olhando a relevância do resultado.
+
+:::juris Falso advogado no DF
+No processo 0711275-32.2025.8.07.0009, noticiado em dezembro de 2025, a Primeira Turma Criminal do **TJDFT** manteve a condenação de homem que se passou por advogado, obteve a **biometria facial** de um idoso e contratou empréstimos em nome dele. Segundo a tese do julgamento, o **elevado prejuízo**, de R$ 52,8 mil no caso, autoriza fixar o aumento no **dobro**.
+:::
+
+:::exemplo Conta do aumento
+No estelionato do caput, com pena de **1 ano**, o aumento mínimo por vítima idosa leva a **1 ano e 4 meses**. O máximo, o **dobro**, leva a **2 anos**. Na fraude eletrônica, com pena de **4 anos**, o mínimo passa a **5 anos e 4 meses**.
+:::
+
+
+:::cp me
+O estelionato cometido contra pessoa de 72 anos tem a pena aumentada de
+a) um sexto a um terço.
+b) um terço, em fração fixa.
+c) metade, em fração fixa.
+d) dois terços ao triplo.
+e) um terço ao dobro.
+= E | É a regra do art. 171, § 4º, que considera a relevância do resultado gravoso. A fração fixa de um terço é a do § 3º.
+:::
+
+# O que muda na prática
+
+| Tema | Caput e conta laranja | Fraude eletrônica |
+|---|---|---|
+| **Pena** | 1 a 5 anos e multa | 4 a 8 anos e multa |
+| **Fiança** pelo delegado | não | não |
+| **Suspensão condicional do processo** | em tese, **cabe** | **não** |
+| **Acordo de não persecução** | em tese, **cabe** | **não**, pela mínima de 4 anos |
+
+:::atencao Golpe em andamento
+Registre **banco, agência, conta, chave Pix, titular, horário e valor**. Peça à vítima que acione o banco e conteste a operação. Salve a tela inteira com o **número** e o **link**. O nome do titular é pista: pode ser o laranja, e pode ser outra vítima.
+:::
+
+# Resumo em pontos-chave
+
+- **Conta laranja**: ceder, de graça ou não, com **dolo**.
+- **Fraude eletrônica**: **4 a 8 anos**.
+- Vítima **transfere**: 171. Agente **retira**: 155, § 4º-B.
+- Servidor no exterior: **1/3 a 2/3**.
+- Previdência: § 3º, Súmula **24**.
+- Idoso ou vulnerável: **1/3 ao dobro**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A cessão de conta laranja foi incluída entre as condutas equiparadas ao estelionato pela Lei 15.397/2026.
+= C | Certo. Está no art. 171, § 2º, VII. A pena é a mesma do caput, de um a cinco anos de reclusão e multa.
+:::
+
+:::cp me
+A fraude eletrônica do art. 171, § 2º-A, tem pena de
+a) reclusão de 1 a 5 anos e multa.
+b) reclusão de 4 a 10 anos e multa.
+c) reclusão de 4 a 8 anos e multa.
+d) reclusão de 6 a 10 anos e multa.
+e) detenção de 6 meses a 2 anos.
+= C | A faixa de um a cinco anos é a do caput. A de quatro a dez anos aparece no furto mediante fraude eletrônica.
+:::
+
+:::cp ce
+O uso de servidor mantido fora do Brasil é elemento indispensável da fraude eletrônica.
+= E | Errado. A circunstância está no § 2º-B e funciona como causa de aumento, de um terço a dois terços. A fraude eletrônica existe sem ela.
+:::
+
+:::cp ce
+A pessoa cujos documentos furtados foram usados por terceiros para abrir conta responde pela cessão de conta laranja.
+= E | Errado. Falta a conduta de ceder a conta e falta o dolo. Ela é vítima do uso indevido de seus dados.
+:::
+
+:::cp me
+No estelionato praticado contra autarquia da Previdência Social, segundo a Súmula 24 do STJ, aplica-se
+a) o privilégio do art. 155, § 2º, obrigatoriamente.
+b) o art. 171, § 3º.
+c) o aumento por vítima idosa.
+d) a fraude eletrônica, em qualquer caso.
+e) a pena do peculato.
+= B | O § 3º aumenta a pena de um terço quando o crime atinge entidade de direito público ou instituto de assistência social, economia popular ou beneficência.
+:::
+
+:::cp ce
+Quem compra joias em nome de parente para esconder a origem do dinheiro obtido com golpes responde apenas pela cessão de conta laranja.
+= E | Errado. A cessão de conta pune quem entrega a conta bancária. A ocultação da origem do dinheiro leva ao exame do crime de lavagem, da Lei 9.613/1998.
+:::
+
+:::cp me
+No estelionato do caput praticado contra pessoa idosa, partindo da pena de um ano, o aumento mínimo do § 4º leva a
+a) um ano e quatro meses.
+b) um ano e dois meses.
+c) um ano e seis meses.
+d) dois anos.
+e) três anos.
+= A | O aumento mínimo é de um terço. Um terço de doze meses são quatro meses. O dobro, que levaria a dois anos, é o limite máximo.
+:::
+
+:::cp ce
+A fraude eletrônica com pena mínima de quatro anos não admite acordo de não persecução penal.
+= C | Certo. O art. 28-A do CPP exige pena mínima inferior a quatro anos. A do art. 171, § 2º-A, é exatamente de quatro.
+:::
+
+:::cp me
+Diante de uma transferência fraudulenta por aplicativo, o dado que mais ajuda a separar o furto eletrônico da fraude eletrônica do art. 171 é
+a) a marca do celular da vítima.
+b) a cidade em que o autor nasceu.
+c) o horário do registro da ocorrência.
+d) saber quem realizou a transferência e como.
+e) o banco em que a conta foi aberta.
+= D | Se o agente retira o dinheiro burlando a proteção da conta, examina-se o furto. Se a vítima, enganada, faz a transferência, a hipótese é de estelionato.
+:::
+
+:::cp ce
+O estelionato contra entidade de direito público tem a pena aumentada de um terço.
+= C | Certo. É a regra do art. 171, § 3º, que inclui também institutos de economia popular, assistência social ou beneficência.
+:::
+
+:::cp ce
+A nova redação do § 2º-A menciona a duplicação de dispositivo eletrônico e a aplicação de internet.
+= C | Certo. As duas expressões foram incluídas pela Lei 15.397/2026, ao lado das redes sociais, dos contatos telefônicos e do correio eletrônico fraudulento.
+:::

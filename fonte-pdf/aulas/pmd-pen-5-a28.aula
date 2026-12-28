@@ -1,0 +1,223 @@
+---
+id: pmd-pen-5-a28
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 28
+total: 30
+rotulo: Aula
+titulo: Receptação I: elementos, dolo e autonomia (art. 180, caput e § 4º)
+tempo: 60
+objetivos: Identificar as formas própria e imprópria ; Comprovar a ciência da origem criminosa ; Aplicar a autonomia do § 4º ; Conhecer a pena e os efeitos das leis de 2026
+cobre: 975-5:28
+---
+# Introdução
+
+Todo celular furtado precisa de alguém disposto a acreditar que um aparelho de R$ 5.000 custa **R$ 400** porque "é de uma tia que viajou". Sem comprador, o furto perde metade da graça. Por isso, quem alimenta esse mercado responde por um crime **separado** do furto.
+
+Esta aula trata da receptação **dolosa simples**. As formas qualificada e culposa ficam para a próxima. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Pena: reclusão de **2 a 6 anos** e multa (Lei 15.397/2026).
+- Caput: o agente **sabe** que a coisa é produto de **crime**.
+- **Transportar, conduzir** e **ocultar**: crime **permanente**.
+- Autor do crime anterior **desconhecido** ou **isento** de pena: a receptação **continua punível**.
+- O § 5º, com perdão judicial e privilégio, foi **revogado** em 2026.
+:::
+
+# O tipo
+
+:::doc Código Penal, art. 180, caput (pena da Lei 15.397/2026)
+Art. 180 - **Adquirir, receber, transportar, conduzir ou ocultar**, em proveito próprio ou alheio, coisa que **sabe** ser **produto de crime**, ou **influir** para que terceiro, de **boa-fé**, a adquira, receba ou oculte: Pena – reclusão, de 2 (dois) a 6 (seis) anos, e multa.
+:::
+
+| Forma | Conduta | Quem sabe da origem |
+|---|---|---|
+| **própria** | adquirir, receber, transportar, conduzir, ocultar | o **próprio** agente |
+| **imprópria** | **influir** para que outro adquira, receba ou oculte | quem **influi**; o terceiro está de **boa-fé** |
+
+:::exemplo O amigo do bom negócio
+**Everton** sabe que a bicicleta foi furtada e a **compra**: receptação **própria**. **Bianca** sabe da mesma origem e convence **Conceição**, que de nada desconfia, a comprá-la: **Bianca** pratica a **imprópria**, e **Conceição** não comete crime doloso.
+:::
+
+:::pegadinha Se o terceiro também sabe
+A forma imprópria exige terceiro de **boa-fé**. Se o comprador **conhece** a origem, ele é **receptador**, e quem o convenceu responde como **partícipe** da receptação própria.
+:::
+
+:::cp me
+Uma pessoa, sabendo que o notebook foi roubado, convence um colega de boa-fé a comprá-lo. Ela pratica
+a) receptação culposa.
+b) favorecimento pessoal.
+c) roubo, como coautora.
+d) receptação imprópria.
+e) fato atípico, por não ter ficado com a coisa.
+= D | Influir para que terceiro de boa-fé adquira a coisa é a segunda parte do art. 180, caput. Não é preciso que o agente tenha a posse do bem.
+:::
+
+# Produto de crime
+
+A coisa precisa vir de um **crime anterior**.
+
+| Origem da coisa | Há receptação? |
+|---|---|
+| **furto, roubo, estelionato, apropriação** | sim, se presente o dolo |
+| outra **receptação** | sim, em cadeia, enquanto quem recebe conhece a origem |
+| **ato infracional** de adolescente | prevalece que sim: o § 4º pune ainda que o autor seja isento de pena |
+| **contravenção** penal | **não**: a lei fala em produto de **crime** |
+| perda **sem** crime, como o achado devolvido | **não** |
+
+O crime anterior **não** precisa ser contra o patrimônio. O produto de um **peculato**, por exemplo, também serve.
+
+:::doc Código Penal, art. 180, § 4º
+§ 4º - A receptação é punível, ainda que **desconhecido** ou **isento de pena** o autor do crime de que proveio a coisa.
+:::
+
+É a **autonomia** da receptação. Não se exige condenação, nem mesmo identificação do ladrão. Exige-se **prova** de que houve o crime anterior, como a ocorrência de furto do aparelho.
+
+:::pegadinha E o próprio ladrão?
+Quem **furtou** e depois esconde a coisa **não** responde também por receptação: guardar o produto é consequência do furto dele. Já quem ajudou **antes** ou **durante** o furto é **coautor ou partícipe do furto**. O receptador entra **depois**, sem ajuste prévio.
+:::
+
+:::cp ce
+Não é possível punir a receptação se o autor do furto anterior nunca foi identificado.
+= E | Errado. O art. 180, § 4º, admite a punição ainda que desconhecido o autor do crime anterior. É necessária, porém, a prova de que a coisa é produto de crime.
+:::
+
+# O dolo e a prova
+
+No caput, o agente **sabe**. É o dolo **direto**. Quem apenas **desconfia** deve ser examinado em outras figuras, que veremos na próxima aula.
+
+Como provar o que está na cabeça de alguém? Pelas **circunstâncias**.
+
+| Indício | O que sugere |
+|---|---|
+| preço **muito** abaixo do mercado | que a pessoa percebeu a origem |
+| compra na rua, de **desconhecido**, sem nota | que não havia intenção de documentar |
+| sinais **adulterados** ou numeração raspada | que havia algo a esconder |
+| versões que **mudam** a cada pergunta | que falta explicação verdadeira |
+| **fuga** ao ver a equipe | que havia consciência da irregularidade |
+
+:::juris STJ, Jurisprudência em Teses, edição 87
+Se o bem de origem criminosa é apreendido **em poder** do acusado, cabe à **defesa** apresentar prova da **origem lícita** ou de conduta **culposa**. O tribunal entende que isso **não** inverte o ônus da prova.
+:::
+
+:::exemplo Duas motos
+**Durval** conduz moto **furtada**. Diz que comprou por R$ 1.000 de "um cara do parque", sem recibo, e a placa é de outro veículo. As circunstâncias apontam o **dolo**. **Conceição** conduz moto também furtada. Apresenta **contrato, transferência bancária** pelo preço de mercado e conversas com o vendedor. Ela pode ser mais uma **vítima**.
+:::
+
+:::cp me
+O acusado é encontrado conduzindo veículo roubado e não explica como o recebeu. Segundo o entendimento do STJ, cabe à defesa
+a) provar quem praticou o roubo.
+b) devolver o bem para extinguir a punibilidade.
+c) apresentar prova da origem lícita do bem ou de conduta culposa.
+d) nada, pois a condenação é automática.
+e) nada, pois a posse do bem nunca tem valor de prova.
+= C | A apreensão do bem em poder do acusado é elemento relevante. O STJ entende que exigir a prova da alegação de origem lícita não representa inversão do ônus.
+:::
+
+# Consumação e flagrante
+
+| Verbo | Natureza |
+|---|---|
+| **adquirir, receber** | **instantâneo** |
+| **transportar, conduzir, ocultar** | **permanente**: o flagrante cabe enquanto durar a conduta |
+| **influir** (imprópria) | em geral tratada como **formal**: consuma-se com a influência apta a convencer |
+
+:::pegadinha Permanente não é passe livre
+Ocultar coisa furtada em casa é crime **permanente**, o que admite o flagrante. O ingresso sem mandado ainda exige **fundadas razões**, anteriores à entrada e justificadas depois (STF, Tema **280**).
+:::
+
+:::cp ce
+Quem conduz veículo que sabe ser roubado pode ser preso em flagrante enquanto mantém a conduta.
+= C | Certo. O STJ considera a receptação crime permanente nas modalidades transportar, conduzir e ocultar. Nos crimes permanentes, a flagrância dura enquanto não cessa a permanência.
+:::
+
+# Pena e mudanças de 2026
+
+| Tema | Antes | Fatos novos |
+|---|---|---|
+| **Pena do caput** | 1 a 4 anos e multa | **2 a 6 anos** e multa, desde 4/5/2026 |
+| **Suspensão condicional do processo** | cabia, em tese | **não** cabe: a mínima passou de 1 ano |
+| **Fiança** pelo delegado | cabia | **não**: a máxima passou de 4 anos |
+| **Perdão judicial e privilégio** (§ 5º) | previstos | **revogados** pela Lei 15.358, desde 25/3/2026 |
+
+O § 5º permitia ao juiz deixar de aplicar a pena na receptação **culposa** do primário e usar o privilégio do **furto** na dolosa. A revogação é **prejudicial** ao réu: para fatos **anteriores**, o benefício continua aplicável.
+
+:::pegadinha Celular furtado e pena do comprador
+A Lei 15.397/2026 elevou a pena do **furto** de celular para **4 a 10 anos**. O **receptador** do aparelho, sem outra circunstância, fica na pena do caput: **2 a 6**.
+:::
+
+# Crimes vizinhos
+
+| Crime | Diferença |
+|---|---|
+| **Favorecimento real** (349) | ajuda o **criminoso** a tornar seguro o proveito, **sem** buscar vantagem econômica própria ou de terceiro |
+| **Veículo com sinal adulterado** (311, § 2º, III) | basta que o agente **devesse saber** da adulteração; pena de 3 a 6 anos e multa |
+| **Coautoria no furto** | ajuste **antes** ou **durante** a subtração |
+| **Porte ilegal de arma** | arma de origem criminosa: os crimes são **autônomos**, com concurso (STJ, JT 87) |
+
+:::exemplo A guarda por amizade
+O amigo de **Bianca** furta um relógio e pede: "guarda para mim, só até a polícia esquecer". Ela aceita **só para ajudá-lo**, sem ganhar nada: **favorecimento real**. Se ela **fica** com o relógio para usar ou lucrar, **receptação**.
+:::
+
+:::atencao Aparelho com suspeita de furto
+Consulte o **IMEI**, o número de identificação do celular, que costuma aparecer na caixa e nas configurações do aparelho. Pergunte de quem comprou, quando, por quanto e como pagou, e registre as respostas **com as palavras** da pessoa. A versão dada no primeiro contato costuma ser decisiva para examinar o dolo.
+:::
+
+# Resumo em pontos-chave
+
+- Caput: **sabe** que é produto de **crime**.
+- **2 a 6 anos** e multa.
+- Própria: atua sobre a coisa. Imprópria: **influi** em terceiro de boa-fé.
+- **Autônoma**: ladrão pode ser desconhecido ou isento.
+- Transportar, conduzir, ocultar: **permanente**.
+- § 5º **revogado** em 2026.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A pena da receptação dolosa simples, para fatos posteriores à Lei 15.397/2026, é de reclusão, de
+a) 1 a 4 anos, e multa.
+b) 2 a 6 anos, e multa.
+c) 3 a 8 anos, e multa.
+d) 4 a 10 anos, e multa.
+e) 1 a 5 anos, e multa.
+= B | A faixa de um a quatro anos era a anterior. A de três a oito é a da receptação qualificada, a de quatro a dez aparece no furto de celular, e a de um a cinco é a do estelionato.
+:::
+
+:::cp ce
+Quem pratica o furto e depois oculta a coisa em casa responde por furto e por receptação da mesma coisa.
+= E | Errado. O autor do crime anterior não é receptador do próprio produto. A ocultação é desdobramento do furto que ele cometeu.
+:::
+
+:::cp ce
+A receptação de coisa proveniente apenas de contravenção penal não se ajusta ao art. 180.
+= C | Certo. O tipo exige que a coisa seja produto de crime. A lei penal não pode ser ampliada em prejuízo do acusado.
+:::
+
+:::cp me
+Uma pessoa guarda a coisa furtada por um amigo só para ajudá-lo a manter o proveito do crime, sem ajuste anterior nem interesse econômico. A conduta corresponde a
+a) receptação qualificada.
+b) furto em concurso de pessoas.
+c) favorecimento pessoal.
+d) estelionato.
+e) favorecimento real.
+= E | O art. 349 pune o auxílio destinado a tornar seguro o proveito do crime, fora dos casos de coautoria ou de receptação. O favorecimento pessoal protege a pessoa do criminoso, e não a coisa.
+:::
+
+:::cp ce
+A receptação é punível mesmo que o autor do crime anterior seja isento de pena.
+= C | Certo. É a regra expressa do art. 180, § 4º, do Código Penal.
+:::
+
+:::cp ce
+O perdão judicial do antigo art. 180, § 5º, não pode ser aplicado nem a fatos anteriores à sua revogação.
+= E | Errado. A revogação prejudicou o réu e não retroage. Para fatos ocorridos quando o benefício existia, ele continua aplicável, se presentes os requisitos.
+:::
