@@ -1,0 +1,205 @@
+---
+id: pmd-pen-14-a11
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)
+etapa: 11
+total: 14
+rotulo: Aula
+titulo: Infiltração policial virtual (arts. 190-A a 190-E)
+tempo: 60
+objetivos: Listar os crimes que admitem a infiltração ; Aplicar os requisitos e os prazos ; Diferenciar infiltração e flagrante preparado ; Comparar o ECA e a Lei nº 12.850/2013
+cobre: 975-14:11
+---
+# Introdução
+
+O criminoso que usa perfil falso conta com uma vantagem: ninguém sabe quem ele é. A lei permitiu que a investigação jogasse no mesmo tabuleiro. Com **ordem judicial**, um policial pode criar uma identidade fictícia e entrar no ambiente em que o crime acontece.
+
+É a **infiltração policial virtual**, incluída no ECA pela Lei nº **13.441/2017** e atualizada pela Lei nº **15.487/2026**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Depende de **autorização judicial**, com o Ministério Público **ouvido**.
+- Quem pede: **Ministério Público** ou **delegado**.
+- Prazo: **90 dias**, renovável, com total de até **720 dias**.
+- É **subsidiária**: não cabe se a prova puder ser obtida por **outros meios**.
+- Ocultar a identidade **não é crime**. O **excesso** é punido.
+- Ao final: todos os atos **gravados** e **relatório** ao juiz e ao Ministério Público.
+:::
+
+# Quais crimes admitem a medida
+
+O art. **190-A** traz uma lista **fechada**:
+
+| Lei | Crimes |
+|---|---|
+| **ECA** | arts. **240, 241, 241-A, 241-B, 241-C, 241-D** e **244-A** |
+| **Código Penal** | arts. **154-A** (invasão de dispositivo informático), **217-A** (estupro de vulnerável), **218**, **218-A**, **218-B** e **218-C** |
+
+A Lei nº 15.487/2026 **acrescentou** o art. **244-A**, da exploração sexual, à lista do ECA.
+
+:::pegadinha O 244-B não está na lista
+A **corrupção de menores** (244-B) não aparece no art. 190-A, ainda que cometida pela internet. O mesmo vale para o fornecimento de **bebida** (243).
+:::
+
+:::cp ce
+A infiltração policial virtual do ECA pode ser autorizada para investigar o crime de invasão de dispositivo informático, previsto no Código Penal.
+= C | Certo. O art. 154-A do Código Penal consta expressamente do rol do art. 190-A do ECA.
+:::
+
+# Os requisitos
+
+:::doc ECA, art. 190-A, incisos I a III e § 3º
+I – será precedida de **autorização judicial** devidamente circunstanciada e fundamentada, que estabelecerá os **limites** da infiltração para obtenção de prova, **ouvido o Ministério Público**;
+II – dar-se-á mediante **requerimento do Ministério Público** ou **representação de delegado de polícia** e conterá a demonstração de sua **necessidade**, o alcance das tarefas dos policiais, os nomes ou apelidos das pessoas investigadas e, quando possível, os dados de conexão ou cadastrais que permitam a identificação dessas pessoas;
+III – não poderá exceder o prazo de **90 (noventa) dias**, sem prejuízo de eventuais renovações, desde que o total não exceda a **720 (setecentos e vinte) dias** e seja demonstrada sua efetiva necessidade, a critério da autoridade judicial.
+§ 3º A infiltração de agentes de polícia na internet **não será admitida** se a prova puder ser obtida por **outros meios**.
+:::
+
+O pedido deve responder a quatro perguntas: **por que** é necessária, **até onde** o policial pode ir, **quem** é investigado e, **quando possível**, quais dados ajudam a identificá-lo. O apelido usado na rede serve, pois o nome verdadeiro costuma ser justamente o que se procura.
+
+:::exemplo Quantas renovações cabem
+Se cada período durar os **90 dias** completos, o total de **720 dias** equivale a **8 períodos**: o inicial e mais **7** renovações. Cada uma exige nova demonstração de **necessidade**.
+:::
+
+
+Antes do fim, o juiz e o Ministério Público podem requisitar **relatórios parciais** (§ 1º).
+
+:::cp me
+A infiltração de agentes de polícia na internet, segundo o ECA, tem prazo de
+a) 6 meses, sem possibilidade de renovação.
+b) 15 dias, até o total de 90 dias.
+c) 30 dias, prorrogável uma única vez.
+d) 90 dias, com renovações possíveis, até o total de 720 dias.
+e) 180 dias, até o total de 360 dias.
+= D | É a regra do art. 190-A, III. O prazo de até 6 meses por autorização é o da infiltração virtual da Lei nº 12.850/2013.
+:::
+
+:::cp ce
+A infiltração virtual pode ser autorizada ainda que a prova esteja disponível por outro meio menos invasivo.
+= E | Errado. O art. 190-A, § 3º, proíbe a medida quando a prova puder ser obtida por outros meios. É o caráter subsidiário da infiltração.
+:::
+
+## Dados de conexão e dados cadastrais
+
+| Tipo | O que informa |
+|---|---|
+| **Dados de conexão** | hora, data, início, término, duração, endereço **IP** e terminal de origem |
+| **Dados cadastrais** | **nome e endereço** do assinante ou usuário vinculado ao IP, à identificação ou ao código de acesso |
+
+# Sigilo e identidade fictícia
+
+As informações vão **direto ao juiz** que autorizou a medida, responsável por zelar pelo sigilo (art. 190-B). Até o fim da operação, só têm acesso aos autos:
+
+- o **juiz**;
+- o **Ministério Público**;
+- o **delegado** responsável pela operação.
+
+Os órgãos de registro e cadastro público podem incluir em seus bancos as informações da **identidade fictícia**, por procedimento **sigiloso** e **requisição do juiz** (art. 190-D).
+
+:::cp me
+Antes da conclusão da operação de infiltração, o acesso aos autos é reservado
+a) ao juiz e ao advogado do investigado.
+b) a todos os policiais da unidade.
+c) ao juiz, ao Ministério Público e ao delegado responsável pela operação.
+d) ao Conselho Tutelar e à família da vítima.
+e) ao provedor de internet e ao Ministério Público.
+= C | O art. 190-B, parágrafo único, restringe o acesso para garantir o sigilo das investigações.
+:::
+
+# Até onde o agente pode ir
+
+Pelo art. **190-C**, **não comete crime** o policial que **oculta a identidade** para colher, pela internet, indícios de autoria e materialidade dos crimes da lista. O parágrafo único traz o limite: quem deixar de observar a **estrita finalidade** da investigação responde pelos **excessos**.
+
+| Conduta do agente infiltrado | Situação |
+|---|---|
+| Usar nome e foto fictícios autorizados | **protegida** pelo art. 190-C |
+| Conversar para identificar quem oferece o material | **dentro** da finalidade, nos limites da decisão |
+| Guardar para si arquivos que nada têm com o caso | **excesso** |
+| Usar o acesso para vigiar a vida de um desafeto | **excesso** |
+
+## Infiltrar não é provocar o crime
+
+A **Súmula 145 do STF** diz que não há crime quando a **preparação do flagrante** pela polícia torna **impossível** a sua consumação. O infiltrado deve **revelar** um crime que já existe, e não **criar** a vontade em quem não a tinha.
+
+:::exemplo Dois agentes, dois resultados
+Márcio, infiltrado com ordem judicial, entra num fórum e registra um usuário que **já oferecia** material ilícito. A prova documenta crime **existente**.
+Em outra situação, um agente insiste durante semanas até convencer uma pessoa **sem qualquer indício** anterior. A defesa poderá alegar **provocação**, e a prova corre risco.
+:::
+
+:::cp ce
+O policial infiltrado que se desvia da finalidade da investigação não responde por seus atos, porque a ordem judicial o protege.
+= E | Errado. O art. 190-C, parágrafo único, prevê a responsabilidade pelos excessos praticados.
+:::
+
+# O encerramento
+
+Concluída a investigação, **todos os atos eletrônicos** são registrados, gravados, armazenados e enviados ao **juiz** e ao **Ministério Público**, com **relatório circunstanciado** (art. 190-E). Os registros formam **autos apartados**, apensados ao processo com o inquérito, preservadas a **identidade do agente** e a **intimidade** das crianças e dos adolescentes.
+
+# ECA e Lei das Organizações Criminosas
+
+A Lei nº **12.850/2013** também prevê infiltração **virtual** (art. 10-A), incluída em 2019.
+
+| Ponto | ECA, art. 190-A | Lei nº 12.850/2013, art. 10-A |
+|---|---|---|
+| **Crimes** | lista **fechada** do ECA e do CP | crimes de **organização criminosa** e conexos |
+| **Prazo** | **90 dias** | até **6 meses** |
+| **Total** | **720 dias** | **720 dias** |
+| **Ordem judicial** | **sim** | **sim** |
+| **Outros meios bastam?** | não cabe a medida | não cabe a medida |
+
+O STJ reúne em tese a mesma ideia: agentes infiltrados podem atuar nos crimes praticados pela internet, desde que respeitadas a **proporcionalidade** e a **subsidiariedade** (Jurisprudência em Teses, edição 279, abril de 2026, com destaque para o AgRg no AREsp 2.318.334/MG).
+
+:::atencao Ronda virtual é outra coisa
+Usar programa para localizar arquivos em ambiente digital **público** não é infiltração e **dispensa** ordem judicial. O tema tem artigo próprio, o **190-F**, estudado na última aula desta unidade.
+:::
+
+E o policial **militar**? A representação cabe ao **delegado**, porque a medida integra a investigação criminal. A patrulha que recebe a denúncia de um perfil suspeito deve **preservar** as informações e encaminhá-las, **sem** criar perfil falso por conta própria.
+
+# Resumo em pontos-chave
+
+- **Ordem judicial**, Ministério Público ouvido, **necessidade** demonstrada.
+- Lista **fechada**, com o **244-A** desde 2026.
+- **90 dias**, até **720** no total.
+- **Subsidiária**.
+- Identidade oculta é lícita. **Excesso** é punido.
+- Registro integral e **autos apartados**.
+- Lei nº 12.850: autorização de até **6 meses**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A infiltração policial virtual prevista no ECA pode ser iniciada mediante
+a) representação de delegado de polícia, com autorização judicial.
+b) determinação direta do comandante da Polícia Militar.
+c) pedido do Conselho Tutelar ao provedor.
+d) decisão do próprio agente, com comunicação posterior ao juiz.
+e) autorização escrita dos pais da vítima.
+= A | O art. 190-A, II, prevê o requerimento do Ministério Público ou a representação do delegado. A autorização judicial deve vir antes da medida.
+:::
+
+:::cp ce
+O crime de corrupção de menores, do art. 244-B do ECA, integra a lista de crimes que admitem a infiltração do art. 190-A.
+= E | Errado. O rol menciona os arts. 240, 241, 241-A, 241-B, 241-C, 241-D e 244-A do ECA, além de crimes do Código Penal. O art. 244-B não foi incluído.
+:::
+
+:::cp me
+O policial civil infiltrado com autorização judicial que oculta a identidade para colher, pela internet, indícios de crime do rol do art. 190-A
+a) comete falsa identidade, ainda que autorizado.
+b) fica livre de responsabilidade por qualquer ato durante a operação.
+c) só pode agir usando o nome verdadeiro.
+d) não comete crime por essa ocultação, mas responde pelos excessos.
+e) precisa da concordância do provedor de internet.
+= D | É a combinação do art. 190-C, caput, que protege a ocultação da identidade, com o parágrafo único, que pune o desvio da estrita finalidade da investigação.
+:::
+
+:::cp ce
+Ao fim da operação, os atos eletrônicos devem ser gravados e encaminhados ao juiz e ao Ministério Público, com relatório circunstanciado.
+= C | Certo. É o que determina o art. 190-E, com reunião dos registros em autos apartados.
+:::

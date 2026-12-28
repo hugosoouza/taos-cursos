@@ -1,0 +1,215 @@
+---
+id: pmd-pen-14-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)
+etapa: 04
+total: 14
+rotulo: Aula
+titulo: Crimes contra a criança e o adolescente I: regras gerais e arts. 228 e 229
+tempo: 60
+objetivos: Aplicar as regras dos arts. 225 a 227-C ; Reconhecer a causa de aumento do art. 226-A ; Explicar a perda do cargo no ECA ; Identificar os crimes ligados ao nascimento
+cobre: 975-14:4
+---
+# Introdução
+
+Antes de abrir a caixa de ferramentas, convém ler o manual. Nos crimes do ECA, o manual são os arts. **225 a 227-C**: eles valem para **todos** os crimes que vêm depois e receberam três artigos novos em **agosto de 2026**.
+
+A aula começa pelas regras gerais e termina nos dois primeiros crimes da lista, ligados ao **nascimento**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Todos os crimes do ECA: ação penal **pública incondicionada**.
+- **Lei nº 9.099/1995** afastada, **qualquer** que seja a pena (art. 226, § 1º).
+- Violência doméstica contra criança: sem **cesta básica**, sem prestação pecuniária e sem **multa isolada**.
+- **Art. 226-A**: esconder IP ou identidade digital aumenta de **1/3 a 2/3**.
+- **Art. 227-A**: perda do cargo depende de **reincidência**.
+- Arts. **228 e 229**: únicos crimes do ECA com forma **culposa**.
+:::
+
+# Crimes por ação ou omissão
+
+O art. **225** avisa que o capítulo trata de crimes praticados contra criança e adolescente, por **ação ou omissão**, **sem prejuízo** da legislação penal. O ECA **soma-se** ao Código Penal, e não o substitui. Estupro de vulnerável, maus-tratos e homicídio continuam no Código.
+
+O art. **226** manda aplicar a **Parte Geral do Código Penal** e, no processo, o **Código de Processo Penal**.
+
+:::exemplo Cadê o crime no ECA?
+Um adulto agride criança e causa lesão. O ECA não tem crime chamado **lesão corporal contra criança**. O fato vai para o Código Penal, com as regras de proteção aplicáveis. Procurar tudo no ECA é erro de endereço.
+:::
+
+# Sem Juizado Especial
+
+:::doc ECA, art. 226, §§ 1º e 2º
+§ 1º Aos crimes cometidos **contra a criança e o adolescente**, **independentemente da pena prevista**, não se aplica a **Lei nº 9.099**, de 26 de setembro de 1995.
+§ 2º Nos casos de **violência doméstica e familiar** contra a criança e o adolescente, é vedada a aplicação de penas de **cesta básica** ou de outras de **prestação pecuniária**, bem como a substituição de pena que implique o **pagamento isolado de multa**.
+:::
+
+Os parágrafos vieram com a Lei nº **14.344/2022**, a **Lei Henry Borel**. O § 1º fala em crimes cometidos **contra a criança e o adolescente**, o que inclui também os do **Código Penal**.
+
+| Com a Lei nº 9.099 afastada | Consequência |
+|---|---|
+| **Termo circunstanciado** | dá lugar ao **flagrante** ou ao **inquérito** |
+| **Transação penal** | não cabe |
+| **Composição civil** com efeito de encerrar o caso | não cabe |
+| **Suspensão condicional do processo** | não cabe |
+
+:::pegadinha Pena pequena, procedimento comum
+O crime do art. **232** tem pena máxima de **2 anos**, medida típica de menor potencial ofensivo. Mesmo assim, **não** se lavra termo circunstanciado. A pena não importa: o § 1º diz **independentemente**.
+:::
+
+:::cp ce
+O crime de submeter adolescente a vexame, por ter pena máxima de dois anos, é processado no Juizado Especial Criminal.
+= E | Errado. O art. 226, § 1º, afasta a Lei nº 9.099/1995 nos crimes contra criança e adolescente, independentemente da pena prevista.
+:::
+
+:::cp me
+Em condenação por violência doméstica e familiar contra criança, o ECA veda
+a) a aplicação de pena de cesta básica.
+b) a aplicação de pena privativa de liberdade.
+c) a oitiva de testemunhas.
+d) a prisão em flagrante.
+e) a participação do Ministério Público.
+= A | O art. 226, § 2º, proíbe cesta básica, outras prestações pecuniárias e a substituição que implique pagamento isolado de multa.
+:::
+
+# Quem se esconde responde mais
+
+:::doc ECA, art. 226-A
+Art. 226-A. Aumenta-se a pena de **1/3 (um terço) a 2/3 (dois terços)** se o agente comete crime previsto neste Capítulo mediante utilização de modulador de **proxy** ou técnica de **mascaramento, ocultação, falsificação, alteração ou anonimização de endereço IP** ou de qualquer outro identificador digital [...] **com o objetivo de impedir ou dificultar sua identificação**.
+Parágrafo único. O disposto neste artigo **não se aplica** ao **uso legítimo** de tecnologias de privacidade e segurança digital quando empregadas para **fins lícitos** [...].
+:::
+
+A causa de aumento, de **2026**, exige dois elementos: a **técnica** de ocultação e o **objetivo** de não ser identificado. Usar VPN para proteger a senha do banco é lícito. Usá-la para esconder um crime contra criança aumenta a pena.
+
+O artigo vale para os crimes **deste Capítulo**, isto é, os do próprio ECA.
+
+:::cp ce
+O simples uso de VPN por qualquer pessoa caracteriza a causa de aumento do art. 226-A do ECA.
+= E | Errado. O aumento exige a prática de crime do capítulo e o objetivo de impedir ou dificultar a identificação. O parágrafo único preserva o uso legítimo de ferramentas de privacidade.
+:::
+
+# Ação penal e perda do cargo
+
+O art. **227** é curto: os crimes do ECA são de ação penal **pública incondicionada**. A família não precisa autorizar e **não pode** impedir o processo.
+
+:::exemplo A mãe que pede para deixar pra lá
+O policial flagra a venda de bebida alcoólica a adolescente. A mãe chega e diz que não quer problema com o comerciante. O pedido **não encerra** a ocorrência. O crime independe da vontade da família.
+:::
+
+O art. **227-A** cuida da **perda do cargo**, mandato ou função do servidor que comete crime do ECA **com abuso de autoridade**:
+
+| Pergunta | Resposta |
+|---|---|
+| Basta uma condenação? | Não. Depende de **reincidência**. |
+| Exige pena mínima? | Não. **Independe da pena** aplicada na reincidência. |
+| Vale para todo servidor condenado? | Refere-se aos crimes do ECA praticados **com abuso de autoridade**. |
+
+:::cp me
+Segundo o art. 227-A do ECA, a perda do cargo do servidor que comete crime do Estatuto com abuso de autoridade
+a) é automática na primeira condenação.
+b) está condicionada à reincidência e independe da pena aplicada nela.
+c) só ocorre se a pena superar oito anos.
+d) depende de pedido da vítima.
+e) não é admitida em nenhuma hipótese.
+= B | O artigo foi incluído pela Lei nº 13.869/2019. O caput exige reincidência, e o parágrafo único dispensa exame da quantidade da pena.
+:::
+
+# Atendimento e ressarcimento
+
+A Lei nº **15.487/2026** acrescentou dois artigos voltados à vítima:
+
+- **Art. 227-B**: atendimento **psicológico e psicossocial** individual, especializado, contínuo e integral à vítima ou testemunha de **violência sexual**, com local que garanta **privacidade**. Considera também a dor causada pela **circulação** do material na internet.
+- **Art. 227-C**: o agressor deve cobrir **integralmente os custos do tratamento** da vítima, incluído o **ressarcimento ao SUS**. O dinheiro vai para o **Fundo de Saúde** do ente que prestou o atendimento.
+
+O art. 227-C alcança quem causar **lesão corporal** ou praticar violência **física, sexual ou psicológica**.
+
+:::cp ce
+O agente que pratica violência física contra criança deve ressarcir ao SUS os serviços de saúde prestados à vítima.
+= C | Certo. O art. 227-C, incluído pela Lei nº 15.487/2026, obriga a cobrir integralmente os custos do tratamento, inclusive os do SUS.
+:::
+
+# Os crimes ligados ao nascimento
+
+| Art. | Quem responde | Conduta omitida | Pena dolosa | Pena culposa |
+|---|---|---|---|---|
+| **228** | **encarregado do serviço** ou **dirigente** de estabelecimento de saúde de gestante | manter **registro** das atividades ou fornecer a **declaração de nascimento** na alta | detenção, **6 meses a 2 anos** | detenção, **2 a 6 meses**, ou multa |
+| **229** | **médico, enfermeiro** ou **dirigente** | **identificar** corretamente bebê e parturiente ou fazer os **exames** do art. 10 | detenção, **6 meses a 2 anos** | detenção, **2 a 6 meses**, ou multa |
+
+São crimes **próprios** e **omissivos**. Protegem a identidade do recém-nascido e evitam a **troca de bebês**. Os exames do art. 10 permitem descobrir cedo anormalidades no metabolismo do bebê, como faz o conhecido **teste do pezinho**.
+
+:::macete Culpa só no berçário
+Entre os crimes do ECA, a forma **culposa** aparece apenas nos arts. **228** e **229**. Os demais exigem **dolo**.
+:::
+
+:::cp me
+Por descuido, o enfermeiro deixa de identificar corretamente o recém-nascido na maternidade. Segundo o ECA, a conduta
+a) é atípica, pois o ECA só pune condutas dolosas.
+b) é mera falta ética.
+c) é crime hediondo.
+d) é crime, pois o art. 229 prevê a forma culposa.
+e) é infração punida com fechamento do hospital.
+= D | O art. 229, parágrafo único, pune a forma culposa com detenção de dois a seis meses, ou multa. O art. 228 traz regra semelhante.
+:::
+
+# Resumo em pontos-chave
+
+- ECA **soma-se** ao Código Penal.
+- **Sem Lei nº 9.099**, seja qual for a pena.
+- Violência doméstica: sem cesta básica e sem multa isolada.
+- **226-A**: ocultação digital, **1/3 a 2/3**.
+- **227**: ação **incondicionada**.
+- **227-A**: reincidência para a perda do cargo.
+- **228 e 229**: crimes próprios, omissivos, com forma culposa.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O autor de crime do ECA utiliza técnica de anonimização de endereço IP para dificultar sua identificação. A pena é
+a) aumentada da metade ao dobro.
+b) aplicada em triplo.
+c) aumentada de um terço a dois terços.
+d) reduzida, por ausência de violência.
+e) mantida, por falta de previsão legal.
+= C | É a causa de aumento do art. 226-A, incluída pela Lei nº 15.487/2026.
+:::
+
+:::cp ce
+Os crimes definidos no ECA são de ação penal pública condicionada à representação dos pais.
+= E | Errado. O art. 227 define a ação como pública incondicionada. O processo não depende da vontade da família.
+:::
+
+:::cp ce
+A Lei nº 9.099/1995 não se aplica aos crimes cometidos contra criança, ainda que previstos no Código Penal.
+= C | Certo. O art. 226, § 1º, refere-se aos crimes cometidos contra a criança e o adolescente, independentemente da pena, sem limitar a regra aos do próprio ECA.
+:::
+
+:::cp me
+Deixar o dirigente de maternidade de fornecer, na alta, a declaração de nascimento com as intercorrências do parto é
+a) infração administrativa do art. 245.
+b) crime de falsidade ideológica, em qualquer caso.
+c) conduta sem previsão legal.
+d) contravenção penal.
+e) crime do art. 228 do ECA.
+= E | O art. 228 pune a falta de registro das atividades e a omissão da declaração de nascimento, com detenção de seis meses a dois anos na forma dolosa.
+:::
+
+:::cp ce
+Os crimes dos arts. 228 e 229 do ECA admitem a forma culposa.
+= C | Certo. Os parágrafos únicos dos dois artigos preveem detenção de dois a seis meses, ou multa, quando o crime é culposo.
+:::
+
+:::cp me
+O atendimento psicológico previsto no art. 227-B do ECA à vítima de violência sexual deve ser
+a) coletivo e limitado a uma sessão.
+b) individual, especializado, contínuo e integral.
+c) condicionado à condenação do agressor.
+d) prestado na presença do agressor.
+e) pago pela família da vítima.
+= B | O artigo, incluído em 2026, também garante privacidade e restrição do acesso de terceiros não autorizados, especialmente do agressor.
+:::

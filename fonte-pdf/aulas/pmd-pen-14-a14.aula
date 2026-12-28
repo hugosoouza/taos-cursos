@@ -1,0 +1,200 @@
+---
+id: pmd-pen-14-a14
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Estatuto da Criança e do Adolescente (Lei nº 8.069/1990)
+etapa: 14
+total: 14
+rotulo: Aula
+titulo: Investigação digital II: ronda virtual, dados e prova (art. 190-F)
+tempo: 60
+objetivos: Definir a ronda virtual e seus limites ; Saber quando é preciso ordem judicial ; Diferenciar os tipos de dados na internet ; Preservar a prova digital na ocorrência
+cobre: 975-14:14
+---
+# Introdução
+
+O policial que caminha pela praça vê o que **qualquer pessoa** pode ver. Não precisa de mandado para isso. Para entrar numa casa, a história é outra.
+
+A lei levou essa comparação para a internet. A **ronda virtual** é a caminhada pela praça digital. A **infiltração**, estudada na aula 11, é a entrada autorizada em ambiente fechado. Esta aula fecha a unidade com a diferença entre as duas e com o cuidado da **prova digital**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Ronda virtual** (190-F): software, ambiente **público**, **sem** ordem judicial.
+- **Infiltração** (190-A): agente com identidade oculta, **com** ordem judicial.
+- **Flagrante ou risco** à vida ou à integridade: requisição **direta** ao provedor, com comunicação ao juiz em **48 horas**.
+- Coleta segue a **cadeia de custódia** do CPP.
+- **Conteúdo** de conversa privada: **sempre** ordem judicial, na regra do Marco Civil.
+:::
+
+# A ronda virtual
+
+:::doc ECA, art. 190-F, caput e §§ 1º e 4º
+Art. 190-F. É **lícita a ronda virtual** realizada por **órgão de persecução penal** mediante utilização de **software** estritamente destinado à **identificação e à coleta** de arquivos disponibilizados em **ambientes digitais públicos** e relacionados a crimes de violência sexual contra criança ou adolescente.
+§ 1º Consideram-se ambientes digitais públicos aqueles em que **qualquer pessoa, com ou sem realização de cadastro**, visualize conteúdo disponibilizado ao público em geral, em redes peer-to-peer (P2P), fóruns, sites, canais, redes sociais ou outros ambientes cibernéticos correlatos, desde que acessíveis **sem mecanismos especiais de ingresso**, como autorização individual ou permissão prévia.
+§ 4º A atividade prevista neste artigo [...] **não configurando** a interceptação de comunicações [...] nem a infiltração policial prevista no art. 190-A desta Lei, e **dispensa autorização judicial prévia**.
+:::
+
+| Ambiente | É público para a lei? |
+|---|---|
+| Rede de troca de arquivos aberta (**P2P**) | **sim** |
+| Site que exige apenas **cadastro** comum | **sim** |
+| Rede social com publicação **aberta** | **sim** |
+| Grupo que depende de **aprovação** do administrador | **não** |
+| **Conversa privada** entre duas pessoas | **não** |
+
+:::pegadinha Cadastro não fecha a porta
+Criar usuário e senha, por si só, **não** torna o ambiente privado. O que muda a natureza é o **mecanismo especial de ingresso**: convite, autorização **individual** ou permissão **prévia**.
+:::
+
+:::cp me
+Um fórum exige que cada novo participante seja aprovado individualmente pelo administrador. Para os fins do art. 190-F do ECA, esse ambiente
+a) não é considerado público, pois tem mecanismo especial de ingresso.
+b) é público, porque está na internet.
+c) é público, se tiver mais de cem participantes.
+d) só é privado se cobrar mensalidade.
+e) pode ser acessado por identidade fictícia sem ordem judicial.
+= A | O § 1º exclui os ambientes que dependem de autorização individual ou permissão prévia. A atuação encoberta ali exige os requisitos da infiltração.
+:::
+
+# O caminho até a lei
+
+A regra de **agosto de 2026** veio depois de decisões do STJ. No **RHC 199.047/MS** (6ª Turma, relator ministro Rogerio Schietti Cruz, publicado em **27/10/2025**), a polícia havia usado um programa para rastrear endereços IP ligados à troca de arquivos ilícitos em redes **P2P**. Com os dados, obteve **mandado de busca** e encontrou o material na casa do investigado.
+
+A defesa alegou infiltração **sem** autorização. O tribunal respondeu com três pontos:
+
+- o programa faz varredura **contínua**, sem mirar **pessoa determinada**;
+- os dados estavam em rede **aberta**, visíveis a qualquer usuário;
+- os **dados cadastrais** do titular do IP podem ser requisitados **diretamente** pela polícia, com base no art. **10, § 3º**, do Marco Civil da Internet.
+
+A tese foi reunida na **Jurisprudência em Teses**, edição **279**, de abril de 2026: a ronda virtual **não se confunde** com a infiltração e **não depende** de autorização judicial prévia.
+
+:::cp ce
+A ronda virtual em ambiente digital público é espécie de infiltração policial e exige autorização judicial.
+= E | Errado. O art. 190-F, § 4º, afirma que a atividade não configura infiltração nem interceptação e dispensa autorização judicial prévia.
+:::
+
+# Ronda e infiltração, lado a lado
+
+| Ponto | **Ronda virtual** (190-F) | **Infiltração** (190-A) |
+|---|---|---|
+| **Ambiente** | **público** | também o de acesso **restrito** |
+| **Ferramenta** | **software** de identificação e coleta | **agente** com identidade oculta |
+| **Alvo** | sem pessoa determinada | investigados indicados, ao menos por **apelido** |
+| **Ordem judicial** | **dispensada** | **obrigatória** |
+| **Prazo** | não fixado na lei | **90 dias**, até **720** |
+| **Interação** | não há conversa com o suspeito | há contato, nos **limites** da decisão |
+
+:::exemplo Uma investigação, duas etapas
+Um programa policial encontra, em rede aberta, um usuário que compartilha material ilícito: **ronda virtual**. Descobre-se que ele convida pessoas para um grupo **fechado**. Para entrar com perfil fictício, o delegado representa ao juiz: **infiltração**.
+:::
+
+# Os dados e a ordem do juiz
+
+A internet guarda informações de naturezas diferentes. O **Marco Civil** (Lei nº 12.965/2014) trata cada uma de um jeito.
+
+| Dado | Exemplo | Regra geral |
+|---|---|---|
+| **Cadastral** | nome, filiação, endereço | requisição por **autoridade com competência legal** (art. 10, § 3º) |
+| **Registro de conexão** | data, hora, duração e **IP** | **ordem judicial** (art. 13, § 5º) |
+| **Registro de acesso a aplicações** | data e hora de uso de uma rede social | **ordem judicial** (art. 15, § 3º) |
+| **Conteúdo** de comunicação privada | mensagens e fotos trocadas | **ordem judicial** (art. 10, § 2º) |
+
+O art. **190-F, §§ 2º e 3º**, abriu uma **exceção**. Em caso de **flagrante**, de **risco à vida** ou de **risco à integridade física** de criança ou adolescente identificado **durante a ronda virtual**:
+
+- a **autoridade policial** ou o **Ministério Público** requisita **diretamente** ao provedor;
+- o pedido alcança os **registros de conexão** ou os **dados cadastrais**;
+- o órgão **comunica o juiz** em até **48 horas**, para controle da legalidade;
+- os dados **não** podem ser usados para **outra** finalidade.
+
+:::atencao A exceção não abre as mensagens
+A requisição direta do art. 190-F trata de **registros de conexão** e **dados cadastrais**. O **conteúdo** das conversas privadas ficou fora e continua dependente de **ordem judicial**.
+:::
+
+:::cp me
+Durante ronda virtual, a polícia identifica transmissão ao vivo de violência contra criança. Quanto aos registros de conexão, a autoridade policial
+a) deve aguardar ordem judicial prévia, sem exceção.
+b) pode requisitá-los sem necessidade de comunicar o juiz.
+c) deve pedir autorização ao Conselho Tutelar.
+d) só pode requisitá-los depois da sentença.
+e) pode requisitá-los diretamente ao provedor e deve comunicar o juiz em até 48 horas.
+= E | O art. 190-F, §§ 2º e 3º, permite a requisição direta em flagrante ou risco à vida ou à integridade, com controle judicial posterior.
+:::
+
+## Quanto tempo o provedor guarda
+
+| Provedor | Registro | Prazo mínimo |
+|---|---|---|
+| De **conexão** | conexão à internet | **1 ano** (art. 13) |
+| De **aplicações**, empresa com fins econômicos | acesso à aplicação | **6 meses** (art. 15) |
+
+A autoridade policial ou o Ministério Público pode pedir, por **cautela**, que os registros sejam guardados por **mais tempo**. Por isso, a rapidez no registro da ocorrência importa: prova digital **vence**.
+
+:::cp ce
+O provedor de conexão à internet deve guardar os registros de conexão pelo prazo de um ano.
+= C | Certo. É o que determina o art. 13 do Marco Civil da Internet. O prazo de seis meses vale para os registros de acesso a aplicações.
+:::
+
+# A prova digital não pode se perder
+
+O art. **190-F, § 5º**, manda seguir a **cadeia de custódia** do Código de Processo Penal: o conjunto de procedimentos que documenta a **história** do vestígio, do reconhecimento ao descarte (CPP, arts. 158-A e 158-B).
+
+Na rua, o primeiro elo costuma ser o **policial militar**. O agente que reconhece um elemento de interesse para a perícia fica **responsável** por sua preservação (art. 158-A, § 2º).
+
+| Situação | O que fazer |
+|---|---|
+| Celular **ligado** e à vista no flagrante | apreender e proteger de alteração, sem **vasculhar** o conteúdo |
+| Senha oferecida pelo dono | registrar a informação no relatório e deixar o exame para a **perícia** |
+| Vítima mostra conversa no **próprio** aparelho | orientar a **não apagar** nada e anotar perfil, data e hora |
+| Página ainda no ar | registrar o **endereço completo** e o horário e comunicar logo à polícia judiciária |
+| Material com criança | **não copiar** nem repassar |
+
+O acesso aos **dados** do celular apreendido, em regra, depende de **ordem judicial** ou de consentimento válido do titular. A apreensão do **aparelho** e o exame do **conteúdo** são passos diferentes.
+
+:::exemplo A captura que ajuda
+Conceição procura a patrulha: um perfil desconhecido pede fotos íntimas à filha de 12 anos. A equipe orienta a **não** apagar a conversa e **não** responder ao agressor, anota o **nome de usuário**, o **endereço do perfil** e os **horários**, e conduz a família à delegacia. Com isso, a polícia judiciária pode pedir a preservação dos registros **antes** que o perfil desapareça.
+:::
+
+A criança **não** deve ser interrogada várias vezes. O relato sobre a violência é colhido por **escuta especializada** e **depoimento especial**, conforme a Lei nº **13.431/2017**.
+
+:::cp ce
+A coleta de arquivos na ronda virtual dispensa a observância das regras da cadeia de custódia, por ocorrer em ambiente público.
+= E | Errado. O art. 190-F, § 5º, manda observar as disposições do Código de Processo Penal relativas à cadeia de custódia.
+:::
+
+# Resumo em pontos-chave
+
+- Ronda virtual: **público**, **software**, **sem** ordem judicial.
+- Infiltração: **identidade oculta**, **com** ordem judicial.
+- Cadastro comum **não** torna o ambiente privado.
+- Flagrante ou risco: requisição direta e juiz avisado em **48 horas**.
+- **Conteúdo** de conversa: ordem judicial.
+- Guarda mínima: **1 ano** (conexão) e **6 meses** (aplicações).
+- Prova digital: preservar, **sem copiar** nem repassar.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A respeito da ronda virtual prevista no ECA, é correto afirmar que ela
+a) permite a leitura de conversas privadas sem ordem judicial.
+b) depende de prazo de 90 dias fixado pelo juiz.
+c) utiliza software para identificar e coletar arquivos em ambientes digitais públicos.
+d) só pode ser feita com autorização dos pais.
+e) exige agente com identidade fictícia.
+= C | É a definição do art. 190-F. O prazo de noventa dias e a identidade fictícia pertencem à infiltração do art. 190-A.
+:::
+
+:::cp ce
+Os dados obtidos por requisição direta durante a ronda virtual podem ser usados em qualquer outra investigação, sem restrição.
+= E | Errado. O art. 190-F, § 3º, proíbe a utilização dos dados para fins diversos daqueles da investigação que os originou.
+:::
+
+:::cp ce
+Segundo o Marco Civil da Internet, o conteúdo das comunicações privadas somente pode ser disponibilizado mediante ordem judicial.
+= C | Certo. É a regra do art. 10, § 2º, da Lei nº 12.965/2014.
+:::
