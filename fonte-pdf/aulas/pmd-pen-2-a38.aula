@@ -1,0 +1,232 @@
+---
+id: pmd-pen-2-a38
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 38
+total: 53
+rotulo: Aula
+titulo: Imputabilidade III: embriaguez e drogas
+tempo: 60
+objetivos: Classificar a embriaguez por origem e intensidade ; Aplicar o art. 28 do Código Penal ; Explicar a actio libera in causa ; Relacionar o tema com drogas e trânsito
+cobre: 975-2:38
+---
+# Introdução
+
+"Foi a bebida." A garrafa já foi acusada de tudo: de brigas, batidas, declarações de amor às três da manhã. Em juízo, ela não ocupa o banco dos réus. Quem se senta ali é o dono do braço que a levantou.
+
+A regra é simples: quem bebeu porque **quis** responde pelo que fez. As exceções são poucas, e a prova mora nelas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Voluntária** ou **culposa**: **não** exclui a imputabilidade, mesmo **completa**.
+- **Acidental completa** (caso fortuito ou força maior): **isenta** de pena.
+- **Acidental incompleta**: reduz de **1/3 a 2/3**.
+- **Preordenada**: **agravante** (art. 61, II, l).
+- **Patológica**: tratada como **doença** (art. 26).
+- Fundamento: teoria da ***actio libera in causa***.
+:::
+
+# O texto
+
+:::doc Código Penal, art. 28, II, §§ 1º e 2º
+Art. 28 - **Não excluem** a imputabilidade penal: [...][[br]]II - a embriaguez, **voluntária** ou **culposa**, pelo álcool ou substância de efeitos análogos.[[br]]§ 1º - É **isento de pena** o agente que, por embriaguez **completa**, proveniente de **caso fortuito** ou **força maior**, era, ao tempo da ação ou da omissão, **inteiramente incapaz** de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.[[br]]§ 2º - A pena **pode ser reduzida** de **um a dois terços**, se o agente, por embriaguez, proveniente de caso fortuito ou força maior, **não possuía**, ao tempo da ação ou da omissão, a **plena capacidade** [...].
+:::
+
+# As espécies
+
+| Espécie | Como aconteceu | Efeito |
+|---|---|---|
+| **Voluntária** | **quis** se embriagar | **responde** |
+| **Culposa** | quis beber, e **passou** do ponto sem querer | **responde** |
+| **Preordenada** | bebeu **para** cometer o crime | **responde**, com **agravante** |
+| **Acidental completa** | **sem** escolha: caso fortuito ou força maior | **isento** |
+| **Acidental incompleta** | idem, com **alguma** capacidade | redução de **1/3 a 2/3** |
+| **Patológica** | doença | art. **26** |
+
+:::macete Duas perguntas
+**Primeira**: ele **escolheu** beber? Se sim, **responde**, e a segunda pergunta nem é feita. **Segunda**, só se foi **acidente**: ficou **inteiramente** incapaz? Se sim, **isento**. Se em parte, **redução**.
+:::
+
+:::pegadinha Completa não basta
+"A embriaguez completa isenta de pena." Falta metade da frase. Só a completa **e acidental**. Quem tomou um porre completo por vontade própria responde **por inteiro**.
+:::
+
+:::cp ce
+A embriaguez voluntária completa isenta o agente de pena.
+= E | Errado. A isenção do art. 28, § 1º, exige embriaguez completa proveniente de caso fortuito ou força maior. A voluntária não exclui a imputabilidade.
+:::
+
+# Caso fortuito e força maior
+
+| | **Caso fortuito** | **Força maior** |
+|---|---|---|
+| O agente | **não sabe** que ingere a substância ou desconhece o efeito | **sabe**, e é **obrigado** |
+| Exemplo | bebida "batizada"; remédio com efeito imprevisível | trote com violência em que o forçam a beber |
+
+:::exemplo O suco da festa
+Numa festa, alguém coloca droga no suco de Elaine, que não bebe. Sem noção do que faz, ela quebra o carro de um convidado. Embriaguez **acidental completa**, por caso **fortuito**: **isenta** de pena. Se ainda conservava **parte** da lucidez, a pena poderia ser **reduzida**.
+:::
+
+:::exemplo Bebeu com o remédio
+Adauto toma um calmante e, apesar do aviso claro na bula e do médico, bebe cerveja. O efeito dobra, e ele agride um vizinho. **Não** é caso fortuito: ele **podia** prever. É embriaguez **culposa**, e ele responde.
+:::
+
+:::cp me
+Durante um trote violento, calouro é forçado a ingerir grande quantidade de álcool e, inteiramente incapaz de entender o que faz, danifica um carro. Ele
+a) responde pelo dano, com agravante.
+b) responde pelo dano, com pena reduzida obrigatoriamente.
+c) agiu em legítima defesa.
+d) responde, pois a embriaguez nunca exclui a imputabilidade.
+e) é isento de pena, por embriaguez completa decorrente de força maior.
+= E | Ele não escolheu beber e perdeu por inteiro a capacidade. É a hipótese do art. 28, § 1º. Quem o obrigou responde pelo que fez.
+:::
+
+# Por que o bêbado responde
+
+No momento do crime, o embriagado talvez não entendesse nada. Como puni-lo? Pela teoria da ***actio libera in causa***, a "ação **livre na causa**": a responsabilidade se liga ao momento em que ele era **livre** para decidir beber ou não.
+
+:::macete Volte o filme
+A lei rebobina a cena até o **primeiro gole**. Ali havia escolha? Então há responsabilidade.
+:::
+
+:::atencao Cuidado com o automático
+A teoria explica por que ele é **imputável**. Ela **não** cria **dolo**. Se o embriagado, ao dirigir, mata alguém, ainda é preciso perguntar se agiu com **dolo** ou **culpa**. O simples fato de estar alcoolizado não transforma o homicídio de trânsito em **doloso**.
+:::
+
+:::cp ce
+Pela teoria da actio libera in causa, a análise da responsabilidade considera o momento em que o agente, livre, colocou-se em estado de embriaguez.
+= C | Certo. A liberdade existia na causa. Por isso a embriaguez voluntária ou culposa não afasta a imputabilidade.
+:::
+
+# Preordenada: coragem de garrafa
+
+:::doc Código Penal, art. 61, II, l
+Art. 61 - São circunstâncias que sempre **agravam** a pena [...]:[[br]]II - ter o agente cometido o crime: [...][[br]]l) em estado de **embriaguez preordenada**.
+:::
+
+O agente **decide** o crime primeiro e bebe **depois**, para ganhar coragem ou preparar uma desculpa.
+
+| | **Voluntária** | **Preordenada** |
+|---|---|---|
+| Queria beber? | **sim** | **sim** |
+| Já planejava o crime? | **não** | **sim** |
+| Efeito | **nenhum** benefício | pena **agravada** |
+
+:::pegadinha Voluntária não agrava
+O item dirá que "a embriaguez voluntária é circunstância agravante". Só a **preordenada** agrava. A voluntária comum é neutra: não ajuda nem piora, por si só.
+:::
+
+:::cp me
+A embriaguez preordenada
+a) isenta de pena.
+b) reduz a pena de um a dois terços.
+c) agrava a pena.
+d) exclui o dolo.
+e) exclui a ilicitude.
+= C | Está no art. 61, II, l, do CP. O agente se embriagou justamente para cometer o crime.
+:::
+
+# Drogas
+
+O art. 28 fala em "álcool ou **substância de efeitos análogos**". Para drogas, há regra própria.
+
+:::doc Lei nº 11.343/2006, art. 45
+Art. 45. É **isento de pena** o agente que, em razão da **dependência**, ou sob o efeito, proveniente de **caso fortuito** ou **força maior**, de droga, era, ao tempo da ação ou da omissão, **qualquer que tenha sido a infração** penal praticada, **inteiramente incapaz** de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento.
+:::
+
+| Situação | Efeito |
+|---|---|
+| **dependência** que retira **toda** a capacidade | **isento** (art. 45) |
+| efeito **acidental** da droga, com incapacidade total | **isento** (art. 45) |
+| capacidade apenas **diminuída**, pelas mesmas causas | redução de **1/3 a 2/3** (art. **46**) |
+| uso **voluntário**, sem dependência incapacitante | **responde** |
+
+:::atencao Dependência não é passe livre
+Ser dependente **não** basta. É preciso a **perícia** mostrar que, naquele momento, a dependência retirou **inteiramente** a capacidade. A regra vale para **qualquer** infração penal, e não só para as da Lei de Drogas.
+:::
+
+:::cp ce
+O dependente de drogas é isento de pena em qualquer situação.
+= E | Errado. O art. 45 da Lei nº 11.343/2006 exige que, em razão da dependência, ele fosse inteiramente incapaz de entender ou de se determinar no momento do fato.
+:::
+
+# Na rua e ao volante
+
+No **trânsito**, a embriaguez é **parte** do próprio crime.
+
+| Dispositivo do CTB | Conteúdo |
+|---|---|
+| art. **306** | dirigir com capacidade psicomotora **alterada** por álcool ou outra substância: crime |
+| art. **302**, § 3º | homicídio culposo com influência de álcool: reclusão de **5 a 8 anos** |
+
+:::exemplo O que anotar
+Homem embriagado quebra um bar e fere o garçom. Para o processo, interessam: **sinais** de embriaguez, o **que** e **quando** bebeu, **quem** ofereceu, se já havia **ameaçado** a vítima antes. Os dois primeiros não o livram. O último pode indicar embriaguez **preordenada**.
+:::
+
+:::pegadinha Não lembra de nada
+**Amnésia** não é inimputabilidade. O "apagão" do dia seguinte não prova que, na hora, faltava capacidade. E, se a embriaguez foi voluntária, essa discussão nem é necessária para a imputabilidade.
+:::
+
+# Resumo em pontos-chave
+
+- **Voluntária** e **culposa**: respondem.
+- **Acidental completa**: isenta. **Incompleta**: reduz de 1/3 a 2/3.
+- **Fortuito**: não sabia. **Força maior**: foi obrigado.
+- **Preordenada**: agrava.
+- **Patológica**: art. 26.
+- ***Actio libera in causa***: livre no primeiro gole. Não cria **dolo**.
+- **Drogas**: Lei 11.343, arts. **45** e **46**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A embriaguez culposa não exclui a imputabilidade penal.
+= C | Certo. É o texto do art. 28, II, do CP. Ocorre quando a pessoa quer beber, mas não quer se embriagar, e exagera por descuido.
+:::
+
+:::cp me
+A pena pode ser reduzida de um a dois terços quando a embriaguez for
+a) voluntária e completa.
+b) culposa e incompleta.
+c) preordenada.
+d) acidental e incompleta.
+e) voluntária e incompleta.
+= D | É a regra do art. 28, § 2º. A redução exige origem em caso fortuito ou força maior, com perda parcial da capacidade.
+:::
+
+:::cp ce
+Quem bebe para criar coragem e praticar um crime já decidido tem a pena atenuada.
+= E | Errado. É embriaguez preordenada, que agrava a pena (art. 61, II, l).
+:::
+
+:::cp me
+Depois de beber por vontade própria até perder o controle, um homem agride o garçom. Ele
+a) responde pela lesão, pois a embriaguez voluntária não exclui a imputabilidade.
+b) é isento de pena, por embriaguez completa.
+c) tem a pena reduzida, por semi-imputabilidade.
+d) responde com a agravante da embriaguez preordenada.
+e) pratica fato atípico, por falta de vontade.
+= A | Ele escolheu beber. Sem plano anterior de agredir, também não se aplica a agravante da embriaguez preordenada.
+:::
+
+:::cp ce
+A regra do art. 45 da Lei de Drogas se aplica apenas aos crimes previstos naquela lei.
+= E | Errado. O artigo alcança o agente "qualquer que tenha sido a infração penal praticada".
+:::
+
+:::cp me
+O alcoolismo crônico que caracteriza doença mental é examinado conforme
+a) a agravante da embriaguez preordenada.
+b) o art. 26 do Código Penal.
+c) a excludente da legítima defesa.
+d) a regra da embriaguez culposa.
+e) o crime impossível.
+= B | É a chamada embriaguez patológica. Conforme o grau de incapacidade apurado em perícia, o agente será inimputável ou semi-imputável.
+:::
