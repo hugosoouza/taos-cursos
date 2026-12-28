@@ -1,0 +1,229 @@
+---
+id: pmd-pen-2-a43
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 43
+total: 53
+rotulo: Aula
+titulo: Erro de tipo essencial II: terceiros e situações especiais
+tempo: 60
+objetivos: Aplicar o erro determinado por terceiro ; Relacionar erro e autoria mediata ; Diferenciar erro de tipo, delito putativo e crime impossível ; Comparar com o CPM
+cobre: 975-2:43
+---
+# Introdução
+
+Um enfermeiro aplica a injeção que o médico preparou. O paciente morre, porque a seringa tinha veneno. O enfermeiro fez o gesto, empurrou o êmbolo, foi filmado pela câmera do corredor. E o **assassino** é quem estava na sala ao lado, lavando as mãos.
+
+Quando alguém **fabrica** o erro do outro, a conta muda de endereço. Esta aula trata disso e de alguns vizinhos do erro de tipo que a prova gosta de confundir. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Erro determinado por terceiro** (art. 20, § 2º): responde **quem o provocou**.
+- Provocou de **propósito**: crime **doloso**. Por **descuido**: **culposo**.
+- O **enganado**: isento, se o erro era inevitável. Se evitável, **culpa**.
+- Usar o enganado como instrumento é **autoria mediata**.
+- **Delito putativo** é o **contrário** do erro de tipo.
+- **CPM**: "erro de **fato**" (art. **36**).
+:::
+
+# Erro determinado por terceiro
+
+:::doc Código Penal, art. 20, § 2º
+§ 2º - **Responde pelo crime o terceiro** que **determina** o erro.
+:::
+
+| O terceiro agiu com | Responde por |
+|---|---|
+| **dolo** | crime **doloso** |
+| **culpa** | crime **culposo**, se previsto |
+
+| O enganado | Responde por |
+|---|---|
+| erro **inevitável** | **nada** |
+| erro **evitável** | crime **culposo**, se previsto |
+| **percebeu** e seguiu | crime **doloso**, junto com o terceiro |
+
+:::exemplo A seringa trocada
+**Dolo**: o médico troca o remédio por veneno para matar o paciente. Responde por homicídio **doloso**, e o enfermeiro, que não podia perceber, por **nada**.[[br]]**Culpa**: o médico, distraído, prescreve dose dez vezes maior. Responde por homicídio **culposo**. Se a dose era **absurda** a olhos vistos e o enfermeiro nem estranhou, ele também pode responder por **culpa**.
+:::
+
+:::macete Quem soprou o erro paga
+Provocou o engano com intenção: **dolo**. Provocou por descuido: **culpa**. E o enganado só paga se foi **descuidado** também.
+:::
+
+:::cp me
+Uma pessoa entrega ao garçom um copo com veneno e pede que o sirva a determinado cliente, dizendo ser um presente. O garçom, sem ter como saber, serve, e o cliente morre. Responde por homicídio doloso
+a) apenas o garçom.
+b) apenas quem entregou o copo.
+c) os dois, em coautoria.
+d) o garçom, com pena reduzida.
+e) ninguém, por erro de tipo.
+= B | É erro determinado por terceiro, com autoria mediata. O garçom foi instrumento, sem dolo nem culpa (CP, art. 20, § 2º).
+:::
+
+# O enganado como instrumento
+
+Quem usa outra pessoa, que age **sem dolo**, para praticar o crime é **autor mediato**. Não é partícipe: ele **domina** o fato por meio do engano.
+
+| | **Autor mediato** | **Partícipe** |
+|---|---|---|
+| O executor | é **enganado**, coagido ou incapaz | **sabe** o que faz |
+| Quem domina | o de **trás** | o da **frente** |
+| Há concurso de pessoas? | **não**, em regra: falta o vínculo de vontades | **sim** |
+
+:::exemplo O carregador do hotel
+Uma hóspede aponta uma mala no saguão e diz ao carregador: "leve a **minha** até o táxi". A mala é de outra pessoa. O carregador subtrai coisa alheia **sem saber**. A hóspede é **autora mediata** do furto.
+:::
+
+:::cp ce
+No erro determinado por terceiro, o executor enganado, que não podia perceber o erro, responde em coautoria com quem o enganou.
+= E | Errado. Ele não tem dolo nem culpa. Responde apenas o terceiro que determinou o erro, como autor mediato, quando agiu com dolo.
+:::
+
+# Vizinhos parecidos
+
+| Figura | O agente pensa | A realidade |
+|---|---|---|
+| **Erro de tipo** | "**não** estou cometendo crime" | **está** realizando o tipo |
+| **Delito putativo** por erro de **tipo** | "**estou** cometendo crime" | falta um elemento do tipo |
+| **Delito putativo** por erro de **proibição** | "isto é **crime**" | a lei **não** prevê esse crime |
+
+:::macete Erro ao contrário
+No **erro de tipo**, a pessoa comete e **não sabe**. No **delito putativo**, ela acha que comete e **não comete**. São espelhos.
+:::
+
+:::exemplo Três enganos
+**Erro de tipo**: leva a mala alheia, pensando ser **sua**.[[br]]**Putativo por erro de tipo**: "furta" a mala que é **sua**, pensando ser alheia.[[br]]**Putativo por erro de proibição**: tem um caso extraconjugal e se esconde da polícia, pensando que **adultério** ainda é crime. Deixou de ser em **2005**, pela Lei nº 11.106.
+:::
+
+:::atencao Relação com o crime impossível
+O delito putativo por erro de tipo costuma aparecer junto do **crime impossível** (art. 17), por **impropriedade** do objeto: atirar em quem já morreu, "furtar" a própria coisa. Em todos esses casos, **não** há punição.
+:::
+
+:::cp me
+Um homem pega de volta, às escondidas, sua própria bicicleta, pensando que pertence ao vizinho. Quanto ao furto,
+a) há furto consumado.
+b) há tentativa de furto.
+c) não há crime, pois a coisa não era alheia.
+d) há furto culposo.
+e) há erro de tipo inevitável, com isenção de pena.
+= C | É delito putativo por erro de tipo. A intenção existia, e o fato real não corresponde à descrição do art. 155.
+:::
+
+:::cp ce
+No delito putativo por erro de proibição, o agente pratica fato que não é crime, acreditando que seja.
+= C | Certo. A lei não pune aquilo que ele supõe ser crime. A crença equivocada do agente não cria infração penal.
+:::
+
+# Erro sobre elemento normativo
+
+Alguns elementos exigem **interpretação**: "**alheia**", "**documento**", "**funcionário público**", "**sem autorização**". O erro sobre eles gera dúvida entre os arts. 20 e 21.
+
+| O engano foi sobre | Tratamento mais aceito |
+|---|---|
+| o **fato** que preenche o elemento | erro de **tipo** |
+| o **alcance jurídico** da proibição | erro de **proibição** |
+
+:::exemplo A licença
+Um lojista vende produto controlado com uma licença que ele **não sabe** ser falsa: pensava **ter** autorização. Erro sobre o **fato** "sem autorização": erro de **tipo**. Se ele sabe que **não tem** licença e acha que a lei **não exige**: erro de **proibição**.
+:::
+
+# Como se avalia a alegação
+
+O erro é uma **versão dos fatos**. O juiz a confronta com as provas.
+
+| Pesa **a favor** do erro | Pesa **contra** |
+|---|---|
+| comportamento **aberto**, sem esconder | **ocultação**, disfarce, fundo falso |
+| reação de **surpresa**, colaboração | fuga, versões que mudam |
+| **preço** e condições normais | preço **vil**, sem nota, entrega em local estranho |
+| **experiência** pequena no assunto | profissional do ramo |
+
+:::exemplo O celular da promoção
+Um celular de quatro mil reais é vendido por trezentos, sem caixa e sem nota, no banco de uma praça. O comprador diz que não sabia ser furtado. O crime de **receptação** tem forma **culposa** (CP, art. 180, § 3º): mesmo aceita a versão, a **desproporção** entre valor e preço ainda pode levar à punição por **culpa**.
+:::
+
+:::cp ce
+O preço muito abaixo do valor de mercado é irrelevante para avaliar a alegação de quem diz desconhecer a origem ilícita do produto.
+= E | Errado. A desproporção entre valor e preço é um dos dados que o art. 180, § 3º, do CP menciona para a receptação culposa. Ela também ajuda a avaliar se houve dolo.
+:::
+
+# No Código Penal Militar
+
+:::doc CPM, art. 36 (erro de fato)
+Art. 36. É **isento de pena** quem, ao praticar o crime, supõe, por erro **plenamente escusável**, a **inexistência** de circunstância de fato que o constitui ou a **existência** de situação de fato que tornaria a ação legítima.[[br]]§ 1º Se o erro deriva de **culpa**, a este título responde o agente, se o fato é punível como crime **culposo**.[[br]]§ 2º Se o erro é **provocado por terceiro**, responderá este pelo crime, a título de **dolo ou culpa**, conforme o caso.
+:::
+
+| | **Código Penal** | **Código Penal Militar** |
+|---|---|---|
+| Nome | erro sobre **elemento do tipo** | erro de **fato** |
+| Consequência no texto | **exclui o dolo** | **isento de pena** |
+| Provocado por terceiro | responde o terceiro | responde, por **dolo ou culpa** |
+
+:::cp ce
+O Código Penal Militar prevê que o terceiro que provoca o erro responde pelo crime a título de dolo ou de culpa, conforme o caso.
+= C | Certo. É o art. 36, § 2º. No Código Penal comum, a doutrina chega à mesma solução a partir do art. 20, § 2º.
+:::
+
+# Resumo em pontos-chave
+
+- **Art. 20, § 2º**: responde o **terceiro** que determina o erro, por dolo ou culpa.
+- Enganado **sem** culpa: não responde. É **instrumento** do autor mediato.
+- **Delito putativo**: acha que comete, e não comete.
+- **Adultério**: deixou de ser crime em 2005.
+- **Receptação** tem forma culposa.
+- **CPM, art. 36**: erro de **fato**, isento de pena.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O terceiro que provoca o erro por descuido pode responder por crime culposo.
+= C | Certo. A determinação do erro pode ser dolosa ou culposa. No segundo caso, a punição depende de previsão legal da forma culposa.
+:::
+
+:::cp me
+O delito putativo por erro de tipo se caracteriza quando o agente
+a) acredita praticar um crime, mas falta um elemento do tipo.
+b) pratica um crime sem saber.
+c) é coagido a praticar um crime.
+d) desiste da execução.
+e) erra o alvo e atinge outra pessoa.
+= A | É o inverso do erro de tipo. A intenção criminosa existe e não encontra correspondência na realidade.
+:::
+
+:::cp ce
+Quem usa pessoa enganada, sem dolo, para executar um crime é considerado partícipe.
+= E | Errado. É autor mediato, porque tem o domínio do fato por meio do engano. O executor funciona como instrumento.
+:::
+
+:::cp me
+O enfermeiro percebe que a substância entregue pelo médico é veneno e, ainda assim, a aplica no paciente, que morre. Ele
+a) não responde, por erro determinado por terceiro.
+b) responde apenas por culpa.
+c) responde por omissão de socorro.
+d) é isento de pena, por obediência hierárquica.
+e) responde por homicídio doloso, junto com o médico.
+= E | Quem percebe a verdade não está em erro. Aderiu ao plano, com dolo, e concorre para o crime.
+:::
+
+:::cp ce
+Quem pratica adultério, supondo tratar-se de crime, comete delito putativo por erro de proibição.
+= C | Certo. A conduta deixou de ser crime com a Lei nº 11.106/2005. A crença do agente não torna punível o que a lei não pune.
+:::
+
+:::cp me
+No CPM, quem supõe, por erro plenamente escusável, situação de fato que tornaria a ação legítima
+a) tem a pena apenas atenuada.
+b) responde por crime culposo.
+c) responde por crime doloso.
+d) é isento de pena.
+e) pratica crime impossível.
+= D | É o art. 36 do CPM. Se o erro derivar de culpa, o agente responde a esse título, quando houver previsão legal.
+:::
