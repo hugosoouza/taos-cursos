@@ -1,0 +1,223 @@
+---
+id: pmd-const-4-a23
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 23
+total: 27
+rotulo: Aula
+titulo: Direitos Sociais III: sindicato, greve e representação
+tempo: 60
+objetivos: Aplicar a liberdade e a unicidade sindical ; Reconhecer a estabilidade do dirigente sindical ; Diferenciar as contribuições ; Explicar por que o militar não faz greve nem se sindicaliza
+cobre: 20838-4:23
+---
+# Introdução
+
+Um trabalhador sozinho pede. Uma categoria inteira **negocia**. Os arts. **8º** a **11** tratam dos direitos **coletivos** do trabalho: sindicato, greve e representação.
+
+Para quem vai vestir farda, a aula traz uma porta fechada: **sindicalização** e **greve** são proibidas ao militar. Entender a regra geral ajuda a entender a exceção. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Unicidade:** um sindicato por categoria na mesma **base**, nunca menor que um **Município**.
+- **Filiação** livre: ninguém é obrigado a entrar ou ficar.
+- **Dirigente:** estável do **registro da candidatura** até **1 ano** após o mandato.
+- **Militar:** sem **sindicato** e sem **greve**.
+:::
+
+# Liberdade sindical
+
+:::doc Constituição, art. 8º, I e II
+I - a lei **não poderá exigir autorização** do Estado para a fundação de sindicato, ressalvado o **registro** no órgão competente, **vedadas** ao Poder Público a **interferência** e a **intervenção** na organização sindical;
+[[br]]II - é **vedada** a criação de **mais de uma** organização sindical, em qualquer grau, representativa de categoria profissional ou econômica, na **mesma base territorial**, que será definida pelos trabalhadores ou empregadores interessados, não podendo ser inferior à área de um **Município**;
+:::
+
+| Princípio | Significa |
+|---|---|
+| **Liberdade** de fundação | sem autorização; só **registro** |
+| **Não intervenção** | o governo não manda no sindicato |
+| **Unicidade** | **um** por categoria em cada base territorial |
+
+:::pegadinha Registro não é autorização
+O Estado **registra** para controlar a **unicidade**. Não escolhe quem pode existir. A Súmula **677** do STF atribui o registro ao **Ministério do Trabalho**.
+:::
+
+:::pegadinha Unicidade e pluralidade
+O Brasil adota a **unicidade**, um só por base. O item troca por **pluralidade**, em que vários disputam a mesma categoria. Troca também o **Município** por *bairro* ou *distrito*.
+:::
+
+:::exemplo Dois sindicatos dos padeiros
+Já existe sindicato dos padeiros em uma cidade. Um grupo insatisfeito quer fundar **outro**, da mesma categoria e na mesma cidade. Não pode: a base é a **mesma**. Pode disputar a eleição do que existe.
+:::
+
+:::cp ce
+É permitida a criação de mais de um sindicato da mesma categoria na mesma base territorial, em respeito à liberdade sindical.
+= E | Errado. O inciso II veda a duplicidade. A liberdade de fundação convive com a unicidade na mesma base territorial.
+:::
+
+:::cp ce
+A base territorial do sindicato não pode ser inferior à área de um Município.
+= C | Certo. É o limite do art. 8º, II. Os próprios interessados definem a base, respeitado esse mínimo.
+:::
+
+# O que o sindicato faz e quem pode entrar
+
+- Defende direitos **coletivos** e **individuais** da categoria, em juízo ou fora dele (III).
+- Participa **obrigatoriamente** das negociações coletivas (VI).
+- **Ninguém** é obrigado a filiar-se ou a manter-se filiado (V).
+- O **aposentado filiado** vota e **pode ser votado** (VII).
+
+:::juris STF, RE 883.642 (Tema 823)
+Os sindicatos possuem **ampla legitimidade** extraordinária para defender em juízo os direitos e interesses coletivos ou individuais dos integrantes da **categoria** que representam, inclusive nas liquidações e execuções de sentença, **independentemente de autorização** dos substituídos.
+:::
+
+:::pegadinha Sindicato e associação
+O **sindicato** defende a **categoria** sem precisar de autorização (art. 8º, III). A **associação** comum, em ação ordinária, precisa de autorização **expressa** (art. 5º, XXI).
+:::
+
+:::cp ce
+O aposentado filiado ao sindicato tem direito a votar, mas não pode ser votado.
+= E | Errado. O art. 8º, VII, assegura os dois direitos: votar e ser votado nas organizações sindicais.
+:::
+
+# Quem paga a conta
+
+| Contribuição | Origem | Quem paga |
+|---|---|---|
+| **Confederativa** (IV) | **assembleia geral** | só os **filiados** (Súmula Vinculante **40**) |
+| **Sindical**, o antigo imposto | **lei** | quem **autorizar** de forma prévia e expressa, desde a reforma de **2017** |
+| **Assistencial** | **acordo ou convenção** coletiva | toda a categoria, com direito de **oposição** (Tema **935** do STF) |
+
+:::macete Três contribuições, três respostas
+**Confederativa:** com **ficha** de filiação. **Sindical:** com **autorização**. **Assistencial:** com direito de dizer **não**.
+:::
+
+:::atencao Limites da assistencial
+Em decisão complementar no Tema 935, publicada em dezembro de 2025, o STF proibiu a cobrança **retroativa**, a **interferência** de terceiros no direito de oposição e exigiu valor **razoável**.
+:::
+
+:::cp ce
+A contribuição confederativa só é exigível dos filiados ao sindicato respectivo.
+= C | Certo. É a Súmula Vinculante 40. A liberdade de não se filiar impede que se cobre essa contribuição de quem está de fora.
+:::
+
+# A estabilidade do dirigente
+
+:::doc Constituição, art. 8º, VIII
+É **vedada** a dispensa do empregado **sindicalizado** a partir do **registro da candidatura** a cargo de **direção ou representação** sindical e, se **eleito**, ainda que **suplente**, até **um ano** após o final do mandato, **salvo** se cometer **falta grave** nos termos da lei.
+:::
+
+| Momento | Protegido |
+|---|---|
+| Antes do **registro** da candidatura | **não** |
+| Do registro até a eleição | **sim** |
+| **Eleito**, titular ou **suplente** | **sim**, até **1 ano** após o mandato |
+| **Falta grave** apurada | **não** |
+
+:::pegadinha Candidatura, não eleição
+A proteção começa no **registro da candidatura**. Item que a inicia na **posse** ou na **eleição** está errado. E o **suplente** também tem.
+:::
+
+:::exemplo Linha do tempo
+Edu registra a candidatura em maio, é eleito suplente em junho e encerra o mandato em junho de 2029. A empresa não pode dispensá-lo, sem falta grave, de maio até **junho de 2030**.
+:::
+
+
+:::cp me
+A garantia de emprego do dirigente sindical eleito
+a) começa na posse e termina com o mandato.
+b) começa no registro da candidatura e vai até um ano após o final do mandato.
+c) alcança apenas os titulares.
+d) subsiste mesmo em caso de falta grave.
+e) começa na filiação ao sindicato.
+= B | É o art. 8º, VIII. A proteção inclui o suplente e cessa se for cometida falta grave, nos termos da lei.
+:::
+
+# Greve
+
+:::doc Constituição, art. 9º
+É assegurado o direito de **greve**, competindo aos **trabalhadores** decidir sobre a **oportunidade** de exercê-lo e sobre os **interesses** que devam por meio dele defender.
+:::
+
+- A **lei** define os serviços **essenciais** e o atendimento das necessidades **inadiáveis** (§ 1º).
+- Os **abusos** sujeitam os responsáveis às penas da lei (§ 2º).
+
+| Quem | Pode fazer greve |
+|---|---|
+| Trabalhador da iniciativa **privada** | **sim**, inclusive em serviço essencial, com limites |
+| **Servidor civil** em geral | **sim**, nos limites de lei específica (art. 37, VII) |
+| **Policial civil** e servidores que atuam **diretamente** na segurança pública | **não**, segundo o STF |
+| **Militar** | **não**: vedação **expressa** (art. 142, § 3º, IV) |
+
+:::juris STF, ARE 654.432 (Tema 541)
+O exercício do direito de greve, sob qualquer forma ou modalidade, é **vedado** aos **policiais civis** e a todos os servidores públicos que atuem **diretamente** na área de **segurança pública**. É obrigatória a participação do Poder Público em **mediação** instaurada pelos órgãos classistas das carreiras de segurança pública.
+:::
+
+:::doc Constituição, art. 142, § 3º, IV
+Ao militar são **proibidas** a **sindicalização** e a **greve**;
+:::
+
+:::macete Militar: SIN-GRE não
+**SIN**dicato e **GRE**ve, nenhum dos dois. **Associação** pode: a Constituição não proíbe as associações de militares, desde que não funcionem como sindicato.
+:::
+
+:::exemplo Operação padrão no quartel
+Um grupo combina cumprir o serviço em marcha lenta para pressionar por aumento. O nome é outro, mas o efeito é de **greve**. A tese do STF fala em *"qualquer forma ou modalidade"*, e o militar pode responder nas esferas **disciplinar** e **penal militar**.
+:::
+
+:::cp ce
+O militar pode sindicalizar-se, mas não pode fazer greve.
+= E | Errado. O art. 142, § 3º, IV, proíbe as duas condutas. Pelo art. 42, § 1º, a regra alcança os militares dos Estados e do DF.
+:::
+
+:::cp ce
+Segundo o STF, é vedado o exercício do direito de greve aos policiais civis.
+= C | Certo. É a tese do Tema 541, que abrange todos os servidores que atuam diretamente na segurança pública.
+:::
+
+# Participação e representação
+
+- Trabalhadores e empregadores participam dos **colegiados** de órgãos públicos em que se discutam seus interesses **profissionais ou previdenciários** (art. 10).
+- Nas empresas com **mais de 200** empregados, é assegurada a eleição de **um representante** para o entendimento **direto** com os empregadores (art. 11).
+
+:::pegadinha Mais de duzentos
+O número é **mais de duzentos** empregados. Com exatamente duzentos, a regra constitucional não se aplica. O representante não substitui o **sindicato**.
+:::
+
+:::cp ce
+Nas empresas com mais de duzentos empregados, é assegurada a eleição de um representante destes para promover o entendimento direto com os empregadores.
+= C | Certo. É o art. 11 da Constituição. A finalidade é exclusiva: o entendimento direto com a empresa.
+:::
+
+# Resumo em pontos-chave
+
+- **Fundar sindicato:** sem autorização, com registro.
+- **Unicidade:** um por base; mínimo de um Município.
+- **Filiar-se:** livre.
+- **Confederativa:** só filiados.
+- **Dirigente:** da candidatura até 1 ano depois do mandato.
+- **Greve:** direito do trabalhador; vedada a militares e policiais.
+- **Art. 11:** mais de 200 empregados, um representante.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Segundo o art. 8º da Constituição, é correto afirmar que
+a) o trabalhador é obrigado a filiar-se ao sindicato de sua categoria.
+b) a fundação de sindicato depende de autorização do Estado.
+c) o Poder Público pode intervir na organização sindical.
+d) a dispensa do suplente eleito é livre.
+e) é obrigatória a participação dos sindicatos nas negociações coletivas de trabalho.
+= E | É o inciso VI. Os outros enunciados contrariam os incisos V, I e VIII do mesmo artigo.
+:::
+
+:::cp ce
+A lei pode exigir autorização do Estado para a fundação de sindicato.
+= E | Errado. O art. 8º, I, proíbe a exigência. O registro no órgão competente é ressalvado e serve ao controle da unicidade.
+:::
