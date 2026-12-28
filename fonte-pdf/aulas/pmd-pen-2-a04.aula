@@ -1,0 +1,231 @@
+---
+id: pmd-pen-2-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 04
+total: 53
+rotulo: Aula
+titulo: Classificação dos crimes: estrutura do tipo e outras espécies
+tempo: 60
+objetivos: Diferenciar crime simples, qualificado e privilegiado ; Reconhecer crime complexo e acessório ; Entender crime progressivo e progressão criminosa ; Fechar o quadro geral das classificações
+cobre: 975-2:4
+---
+# Introdução
+
+Sobraram as etiquetas do fundo da gaveta. São as que parecem inventadas para concurso, com nomes como **transeunte**, **plurilocal** e **de atentado**. O crime transeunte, para frustração geral, não tem relação com pedestres.
+
+A boa notícia é que quase todas se explicam em uma linha. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Simples**: forma básica. **Qualificado**: nova pena, **maior**. **Privilegiado**: situação **mais branda**.
+- **Complexo**: **fusão** de crimes (roubo, latrocínio).
+- **Acessório**: **depende** de outro crime (receptação).
+- **Ação múltipla**: vários **verbos**, e praticar mais de um no mesmo contexto é **um** crime só.
+- **Transeunte**: não deixa **vestígios**. **Não transeunte**: deixa, e a **perícia** é obrigatória.
+- **De atentado**: tentar já é **consumar**.
+:::
+
+# Simples, qualificado e privilegiado
+
+| Espécie | O que é | Exemplo |
+|---|---|---|
+| **Simples** | a forma **básica**, no caput | homicídio, 6 a 20 anos |
+| **Qualificado** | novos limites de pena, **mais altos** | homicídio por motivo torpe, 12 a 30 anos |
+| **Privilegiado** | circunstância que torna a pena **mais branda** | homicídio por relevante valor moral, redução de 1/6 a 1/3 |
+
+:::pegadinha Qualificadora x causa de aumento
+**Qualificadora** troca a **faixa** de pena: de 6 a 20 para 12 a 30. **Causa de aumento** aplica uma **fração**: "aumenta-se de um terço". Se a lei traz números novos de mínimo e máximo, é qualificadora.
+:::
+
+O homicídio "privilegiado" (art. 121, § 1º) é, tecnicamente, uma **causa de diminuição**. O nome pegou, e a prova o usa.
+
+:::cp ce
+A causa de aumento de pena estabelece novos limites mínimo e máximo, e a qualificadora aplica uma fração sobre a pena.
+= E | Errado. Os conceitos estão trocados. A qualificadora traz nova faixa de pena, e a causa de aumento, uma fração.
+:::
+
+# Complexo e acessório
+
+| Espécie | Ideia | Exemplo |
+|---|---|---|
+| **Complexo** | **soma** de crimes num tipo só | **roubo**: furto mais ameaça ou violência |
+| **Principal** | existe **sozinho** | furto |
+| **Acessório** (parasitário) | **pressupõe** outro crime | **receptação**, lavagem de dinheiro |
+
+:::exemplo Anatomia do latrocínio
+**Latrocínio** é roubo com resultado **morte** (art. 157, § 3º, II). Junta patrimônio e vida num só artigo. É **complexo** e está entre os crimes contra o **patrimônio**.
+:::
+
+:::doc Código Penal, art. 180, § 4º
+§ 4º - A receptação é punível, **ainda que desconhecido ou isento de pena** o autor do crime de que proveio a coisa.
+:::
+
+O acessório **depende** do crime anterior para existir, e **não** depende da **punição** de quem o cometeu. No mesmo sentido, se a punibilidade do crime **pressuposto** se extinguir, isso **não** se estende ao outro (CP, art. 108).
+
+:::exemplo Celular sem ladrão
+A guarnição encontra um homem com oito celulares furtados, que ele sabia terem essa origem. Ninguém descobriu quem os furtou. A **receptação** é punível assim mesmo.
+:::
+
+:::cp me
+Quem compra moto que sabe ser furtada pratica receptação, ainda que o autor do furto nunca seja identificado. Quanto à dependência de outro delito, a receptação é crime
+a) principal.
+b) complexo.
+c) habitual.
+d) acessório.
+e) vago.
+= D | Ela pressupõe um crime anterior. O art. 180, § 4º, do CP dispensa a identificação e a punição de quem o cometeu.
+:::
+
+# Um verbo ou vários
+
+| Espécie | Verbos no tipo | Exemplo |
+|---|---|---|
+| **De ação única** | **um** | homicídio ("matar") |
+| **De ação múltipla** (conteúdo variado) | **vários** | **tráfico** (18 verbos), **receptação** |
+
+:::exemplo Quatro verbos, um tráfico
+Num mesmo contexto, um homem **adquire**, **transporta**, **guarda** e **vende** a mesma droga. Praticou quatro verbos do art. 33 e **um só** crime de tráfico. A variedade de condutas pode pesar na **pena**.
+:::
+
+:::cp ce
+Quem transporta e depois guarda a mesma droga, no mesmo contexto, comete dois crimes de tráfico em concurso material.
+= E | Errado. O art. 33 da Lei de Drogas é tipo misto alternativo. Realizar mais de um verbo, no mesmo contexto, é crime único.
+:::
+
+# Quando um crime passa pelo outro
+
+| Figura | Vontade do agente | Resultado |
+|---|---|---|
+| **Crime progressivo** | quer o crime **maior** desde o **início** e passa pelo menor | responde só pelo **maior** |
+| **Progressão criminosa** | queria o **menor** e, no caminho, **muda** para o maior | responde só pelo **maior** |
+
+:::exemplo Mesmo final, começos diferentes
+**Progressivo**: Ivo quer **matar** e dá várias facadas. As lesões são o caminho. **Progressão**: Ivo quer só **ferir**; depois de duas facadas, **resolve matar** e mata. Nos dois casos, responde por **homicídio**. As lesões são absorvidas.
+:::
+
+:::macete Plano ou mudança de plano
+Crime **progressivo**: o plano já nasceu **completo**. **Progressão** criminosa: o plano **mudou** no meio.
+:::
+
+:::cp me
+Com intenção apenas de ferir, Nilo agride um rival. Ao vê-lo caído, decide matá-lo e o mata. Ocorreu
+a) crime progressivo, e ele responde pela lesão e pelo homicídio.
+b) concurso material de lesão e homicídio.
+c) progressão criminosa, e ele responde pelo homicídio.
+d) crime habitual.
+e) lesão corporal seguida de morte.
+= C | A vontade mudou no curso da ação, o que caracteriza a progressão. A lesão é absorvida. A lesão seguida de morte exigiria morte culposa.
+:::
+
+# As etiquetas de uma linha
+
+| Espécie | Definição | Exemplo |
+|---|---|---|
+| **Transeunte** | **não** deixa vestígios | injúria falada |
+| **Não transeunte** | **deixa** vestígios | homicídio, lesão corporal, dano |
+| **À distância** | envolve **dois países** | carta-bomba enviada do exterior |
+| **Plurilocal** | envolve **duas comarcas** do Brasil | ação em Luziânia, resultado em Brasília |
+| **De atentado** (de empreendimento) | a lei pune a **tentativa** com a pena do crime **consumado** | evasão mediante violência (art. 352) |
+| **Funcional próprio** | sem o funcionário, o fato **não é crime** | prevaricação |
+| **Funcional impróprio** | sem o funcionário, vira **outro** crime | peculato-furto, que viraria furto |
+| **A prazo** | depende de um **tempo** previsto na lei | apropriação de coisa achada: **15 dias** (art. 169, p. único, II) |
+| **Multitudinário** | praticado por **multidão** em tumulto | saque coletivo |
+
+:::doc Código Penal, art. 352
+Art. 352 - **Evadir-se ou tentar evadir-se** o preso ou o indivíduo submetido a medida de segurança detentiva, usando de **violência contra a pessoa**:
+:::
+
+:::atencao Por que os vestígios importam
+Se a infração **deixa vestígios**, o exame de corpo de delito é **indispensável**, e nem a **confissão** o substitui (CPP, art. 158). Daí o cuidado da guarnição em **preservar o local**.
+:::
+
+:::pegadinha Sem violência, fuga não é crime do preso
+O art. 352 exige **violência contra a pessoa**. O preso que foge pela porta esquecida aberta não comete esse crime. Comete **falta grave** na execução da pena.
+:::
+
+:::cp ce
+Crime não transeunte é o que deixa vestígios e exige exame de corpo de delito.
+= C | Certo. É o caso do homicídio e da lesão corporal. O art. 158 do CPP torna o exame indispensável, e a confissão não o substitui.
+:::
+
+# O quadro geral em uma página
+
+| Pergunta | Classes |
+|---|---|
+| **Quem** pratica? | comum, próprio, mão própria |
+| **Quantos** praticam? | unissubjetivo, plurissubjetivo |
+| **Quem sofre**? | vago, dupla subjetividade passiva |
+| Exige **resultado**? | material, formal, mera conduta |
+| **Lesa** ou **arrisca**? | dano, perigo concreto, perigo abstrato |
+| **Quanto dura**? | instantâneo, permanente, de efeitos permanentes |
+| **Faz** ou **deixa** de fazer? | comissivo, omissivo próprio, omissivo impróprio |
+| **Quantos atos**? | unissubsistente, plurissubsistente, habitual |
+
+:::exemplo Uma ficha completa
+**Furto**: comum, unissubjetivo, material, de dano, em regra instantâneo, comissivo, plurissubsistente. **Extorsão mediante sequestro**: comum, unissubjetivo, **formal**, **permanente**, complexo.
+:::
+
+# Resumo em pontos-chave
+
+- **Qualificadora**: nova faixa de pena. **Causa de aumento**: fração.
+- **Complexo**: fusão (roubo, latrocínio). **Acessório**: pressupõe outro (receptação).
+- Receptação é punível com autor desconhecido ou isento de pena (art. 180, § 4º).
+- **Ação múltipla**: vários verbos no mesmo contexto, **um** crime.
+- **Progressivo**: plano desde o início. **Progressão**: plano muda. Nos dois, só o crime maior.
+- **Não transeunte**: vestígios e perícia obrigatória (CPP, art. 158).
+- **De atentado**: tentar equivale a consumar (art. 352).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O roubo é crime complexo, porque reúne a subtração e a violência ou grave ameaça.
+= C | Certo. O tipo do art. 157 do CP funde condutas que, separadas, seriam crimes: a subtração e o constrangimento ou a lesão.
+:::
+
+:::cp me
+O crime em que a lei pune a tentativa com a mesma pena do consumado, como a evasão mediante violência contra a pessoa, chama-se
+a) crime à distância.
+b) crime acessório.
+c) crime vago.
+d) crime habitual.
+e) crime de atentado.
+= E | Também se diz crime de empreendimento. O art. 352 do CP equipara "evadir-se" e "tentar evadir-se".
+:::
+
+:::cp ce
+Extinta a punibilidade do furto pela prescrição, extingue-se também a da receptação da mesma coisa.
+= E | Errado. O art. 108 do CP impede a extensão. A extinção da punibilidade do crime pressuposto não alcança o outro.
+:::
+
+:::cp me
+A prevaricação, que não seria crime se praticada por particular, é classificada como crime funcional
+a) próprio.
+b) impróprio.
+c) complexo.
+d) transeunte.
+e) plurilocal.
+= A | Retirada a qualidade de funcionário, o fato deixa de ser crime. No impróprio, como o peculato-furto, restaria outro delito.
+:::
+
+:::cp ce
+Crime plurilocal é aquele cuja conduta e cujo resultado ocorrem em países diferentes.
+= E | Errado. Essa é a definição de crime à distância. O plurilocal se passa em lugares diferentes do mesmo país.
+:::
+
+:::cp me
+Ao encontrar uma vítima de lesão corporal grave, a guarnição preserva o local e a encaminha para exame. O cuidado se explica porque a lesão é crime
+a) transeunte, que não deixa vestígios.
+b) não transeunte, que deixa vestígios.
+c) formal, sem resultado.
+d) de mera conduta.
+e) acessório.
+= B | Havendo vestígios, o exame de corpo de delito é indispensável, e a confissão não o substitui (CPP, art. 158).
+:::

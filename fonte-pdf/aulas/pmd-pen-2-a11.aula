@@ -1,0 +1,223 @@
+---
+id: pmd-pen-2-a11
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 11
+total: 53
+rotulo: Aula
+titulo: Crime culposo: espécies de culpa e dolo eventual
+tempo: 60
+objetivos: Diferenciar culpa consciente e inconsciente ; Separar culpa consciente de dolo eventual ; Entender a culpa imprópria ; Aplicar concorrência de culpas e perdão judicial
+cobre: 975-2:11
+---
+# Introdução
+
+O atirador de facas do circo mira ao redor da assistente há vinte anos e nunca errou. Hoje errou. Ele sabia que podia acertá-la? Sabia. Aceitou isso? De jeito nenhum: confiava no próprio braço. Entre "confiei que não" e "tanto faz" existe um muro, e do outro lado dele mora o dolo eventual.
+
+Esta aula trata das **espécies** de culpa e desse muro, que é um dos pontos mais cobrados da teoria do crime. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Inconsciente**: **não previu** o que era previsível.
+- **Consciente**: **previu** e **confiou** que não aconteceria.
+- **Dolo eventual**: **previu** e **aceitou**.
+- **Imprópria**: age com **vontade**, por **erro evitável**, e responde por culpa (art. 20, § 1º). Única que admite **tentativa**.
+- **Não há compensação** de culpas no Direito Penal.
+- **Perdão judicial**: homicídio e lesão culposos, quando a consequência já castigou o agente.
+:::
+
+# Consciente e inconsciente
+
+| | **Inconsciente** | **Consciente** |
+|---|---|---|
+| Outro nome | culpa **sem** previsão, culpa comum | culpa **com** previsão |
+| O resultado era previsível? | sim | sim |
+| O agente **previu**? | **não** | **sim** |
+| O que pensou | nem passou pela cabeça | "vai dar tudo certo, eu garanto" |
+
+:::exemplo Duas panelas no fogo
+**Inconsciente**: Rosa esquece a panela no fogo e sai. Nem pensou em incêndio. **Consciente**: Jair vê a panela acesa, pensa "pode pegar fogo" e sai assim mesmo, **certo** de que volta em cinco minutos. Os dois queimam a cozinha do prédio. Os dois respondem por **culpa**.
+:::
+
+A lei comina a **mesma** pena às duas. O grau de descuido pode influenciar a **dosagem**.
+
+:::cp ce
+Na culpa inconsciente, o agente prevê o resultado, mas acredita que poderá evitá-lo.
+= E | Errado. Essa é a culpa consciente. Na inconsciente, ele não prevê o que era previsível.
+:::
+
+# Culpa consciente ou dolo eventual
+
+| | **Culpa consciente** | **Dolo eventual** |
+|---|---|---|
+| Previu o resultado? | **sim** | **sim** |
+| Atitude interna | **rejeita**: confia que não ocorrerá | **aceita**: é indiferente |
+| Frase típica | "**ih, deu errado**" | "**dane-se**" |
+| Responde por | crime **culposo**, se previsto | crime **doloso** |
+
+:::macete A pergunta de Frank
+Se o agente tivesse **certeza** de que o resultado aconteceria, ele **pararia**? Se **sim**, culpa consciente. Se **não**, dolo eventual.
+:::
+
+:::exemplo Mesmo cruzamento, duas cabeças
+Os dois avançam o sinal vermelho de madrugada. **Otávio** olha para os lados, freia um pouco e se convence de que não vem ninguém: **culpa consciente**. **Régis** apaga os faróis, acelera e diz ao passageiro "quem estiver na frente que se vire": indício de **dolo eventual**.
+:::
+
+:::pegadinha Os dois previram
+Item que diferencia culpa consciente e dolo eventual pela **previsão** do resultado está errado. Ela existe nos **dois**. O que muda é a **aceitação**.
+:::
+
+## A escada completa
+
+| Situação | Previu? | Quis ou aceitou? |
+|---|---|---|
+| **Caso fortuito** | nem podia prever | não |
+| **Culpa inconsciente** | não, mas podia | não |
+| **Culpa consciente** | sim | **não** |
+| **Dolo eventual** | sim | **aceitou** |
+| **Dolo direto** | sim | **quis** |
+
+:::cp me
+Um motociclista empina a moto em avenida movimentada. Percebe que pode ferir alguém, mas confia na própria habilidade, que considera excelente. Perde o controle e fere um pedestre. Agiu com
+a) dolo eventual.
+b) culpa inconsciente.
+c) dolo direto de segundo grau.
+d) culpa imprópria.
+e) culpa consciente.
+= E | Ele previu o resultado e confiou sinceramente que não ocorreria. Se fosse indiferente à lesão, haveria dolo eventual.
+:::
+
+:::cp ce
+O que diferencia a culpa consciente do dolo eventual é a previsão do resultado, presente apenas no dolo.
+= E | Errado. A previsão está nas duas figuras. No dolo eventual o agente aceita o resultado, e na culpa consciente o rejeita.
+:::
+
+# Culpa imprópria
+
+Aqui o agente **quer** o resultado, e o quer por **engano**. Ele imagina uma situação que, se fosse real, tornaria a ação legítima. Se o erro era **evitável**, a lei pune com a pena do crime **culposo**.
+
+:::doc Código Penal, art. 20, § 1º
+§ 1º - É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima. **Não há isenção de pena quando o erro deriva de culpa e o fato é punível como crime culposo.**
+:::
+
+:::exemplo O filho que chegou mais cedo
+De madrugada, um homem ouve barulho na cozinha. Sem acender a luz e sem perguntar nada, atira no vulto. Era o **filho**, que voltou antes da viagem. Ele **quis** atirar e matar, supondo **legítima defesa**. Bastava acender a luz. Erro **evitável**: responde por homicídio **culposo**.
+:::
+
+Também chamada de culpa por **extensão**, **equiparação** ou **assimilação**. Como há vontade de atingir a vítima, a doutrina admite **tentativa**: se o filho sobrevive, fala-se em tentativa com a pena do crime culposo.
+
+:::cp ce
+A culpa imprópria é a única espécie de culpa em que a doutrina admite a tentativa.
+= C | Certo. Nela, a conduta é dolosa na estrutura e punida como culposa por causa do erro evitável. Por isso é possível querer e não alcançar o resultado.
+:::
+
+# Quando mais de um erra
+
+| Situação | Solução |
+|---|---|
+| **Culpa da vítima** e do agente | **não** se compensam: o agente **responde** |
+| **Culpa exclusiva da vítima** | o agente **não** responde |
+| **Concorrência de culpas** entre dois agentes | **cada um** responde pelo resultado |
+
+:::exemplo Pedestre distraído, motorista também
+Um pedestre atravessa fora da faixa olhando o celular. O motorista vinha a 90 km/h numa via de 50. O pedestre morre. A imprudência dele **não** apaga a do motorista, que responde por homicídio culposo. O comportamento da vítima pode ser considerado na **pena** (CP, art. 59).
+:::
+
+:::pegadinha Penal não é balança de culpas
+**Compensação** existe na indenização **cível**, que pode ser reduzida se a vítima contribuiu. No **Penal**, não.
+:::
+
+:::cp ce
+Provado que a vítima também agiu com culpa, o motorista imprudente fica isento de responsabilidade penal.
+= E | Errado. Não há compensação de culpas. Só a culpa exclusiva da vítima afasta a responsabilidade do motorista.
+:::
+
+# Perdão judicial
+
+:::doc Código Penal, art. 121, § 5º
+§ 5º - Na hipótese de homicídio **culposo**, o juiz poderá deixar de aplicar a pena, se as **consequências da infração atingirem o próprio agente** de forma tão grave que a sanção penal se torne **desnecessária**.
+:::
+
+:::exemplo O pior castigo já veio
+Ao dar marcha a ré na garagem, um pai atropela e mata o filho pequeno. Nenhuma pena acrescentaria algo ao que ele vive. O juiz pode conceder o **perdão judicial**.
+:::
+
+| Ponto | Regra |
+|---|---|
+| Cabe em | homicídio e lesão corporal **culposos** (arts. 121, § 5º, e 129, § 8º), além de outros casos que a lei indique |
+| Efeito | extingue a **punibilidade** (art. 107, IX) |
+| **Reincidência** | a sentença **não** é considerada (art. 120) |
+| Natureza | sentença **declaratória** da extinção (Súmula **18** do STJ) |
+
+:::cp me
+A sentença que concede o perdão judicial, segundo o STJ,
+a) é condenatória e gera reincidência.
+b) é absolutória, por falta de provas.
+c) é declaratória da extinção da punibilidade, sem qualquer efeito condenatório.
+d) só produz efeito após indulto do Presidente.
+e) transforma o crime em contravenção.
+= C | É a Súmula 18 do STJ. O art. 120 do CP completa: a sentença não é considerada para efeito de reincidência.
+:::
+
+# Resumo em pontos-chave
+
+- **Inconsciente**: não previu. **Consciente**: previu e confiou.
+- **Dolo eventual**: previu e **aceitou**.
+- **Imprópria**: erro evitável sobre situação de fato (art. 20, § 1º). Admite tentativa.
+- **Sem compensação** de culpas. Culpa **exclusiva** da vítima afasta o crime.
+- **Concorrência**: cada um responde.
+- **Perdão judicial**: homicídio e lesão culposos. Extingue a punibilidade, sem reincidência (Súmula 18 do STJ).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Na culpa consciente, o agente prevê o resultado e confia que ele não ocorrerá.
+= C | Certo. É a culpa com previsão. A confiança sincera a separa do dolo eventual.
+:::
+
+:::cp me
+Dois motoristas, cada um com sua imprudência, colidem e matam uma pedestre. Pelo homicídio culposo,
+a) responde só quem dirigia mais rápido.
+b) não responde nenhum, pois as culpas se compensam.
+c) responde só quem confessar.
+d) respondem os dois, pela concorrência de culpas.
+e) responde apenas o Estado, dono da via.
+= D | As duas condutas imprudentes contribuíram para o resultado. Cada um responde pelo crime culposo.
+:::
+
+:::cp ce
+A culpa imprópria ocorre quando o agente, por erro evitável, supõe situação que tornaria legítima a sua ação.
+= C | Certo. É a parte final do art. 20, § 1º, do CP. Se o erro fosse inevitável, haveria isenção de pena.
+:::
+
+:::cp me
+Cabe perdão judicial, conforme o Código Penal,
+a) no homicídio doloso privilegiado.
+b) na lesão corporal culposa em que a própria irmã do agente fica gravemente ferida, com enorme sofrimento para ele.
+c) em qualquer crime, a critério do juiz.
+d) na lesão dolosa contra desconhecido.
+e) no roubo com arrependimento sincero.
+= B | O art. 129, § 8º, estende à lesão culposa a regra do art. 121, § 5º. A lei limita o benefício aos casos previstos.
+:::
+
+:::cp ce
+Entre a culpa consciente e o dolo eventual, só o segundo pode levar a julgamento pelo Tribunal do Júri no caso de morte.
+= C | Certo. O júri julga crimes dolosos contra a vida (CF, art. 5º, XXXVIII, d). O homicídio culposo é julgado por juiz singular.
+:::
+
+:::cp me
+Um vigilante ouve passos, vê um vulto e atira imediatamente, sem se identificar nem verificar. Era o colega de turno, que morre. Reconhecido que o erro era evitável, o vigilante responde por
+a) homicídio culposo.
+b) homicídio doloso qualificado.
+c) nenhum crime, por legítima defesa real.
+d) lesão corporal seguida de morte.
+e) tentativa de homicídio.
+= A | Ele supôs agressão inexistente, por falta de cuidado. É a culpa imprópria do art. 20, § 1º, parte final.
+:::

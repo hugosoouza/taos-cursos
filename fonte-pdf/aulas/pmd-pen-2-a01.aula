@@ -1,0 +1,236 @@
+---
+id: pmd-pen-2-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 01
+total: 53
+rotulo: Aula
+titulo: Classificação dos crimes: quem pratica e quem sofre
+tempo: 60
+objetivos: Distinguir crime comum, próprio e de mão própria ; Reconhecer o concurso necessário de pessoas ; Identificar crime vago e de dupla subjetividade passiva ; Resolver casos de coautoria e participação
+cobre: 975-2:1
+---
+# Introdução
+
+Todo professor de Penal tem uma gaveta cheia de etiquetas: crime próprio, vago, formal, permanente, habitual. À primeira vista, parece mania de organização. Na prática, cada etiqueta responde a uma pergunta séria: quem pode ser autor, quando dá para prender em flagrante, se cabe tentativa.
+
+São quatro aulas de classificação. Esta cuida das **pessoas**: quem pratica, quantos praticam e quem sofre. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Comum**: qualquer pessoa pratica. **Próprio**: exige **qualidade** do autor. **Mão própria**: só o autor **em pessoa**.
+- Crime **próprio** admite **coautoria** e **participação**.
+- **Mão própria**: em regra, só **participação**.
+- **Plurissubjetivo**: o tipo **exige** mais de um agente.
+- Números: rixa e associação criminosa, **3**; organização criminosa, **4**; associação para o tráfico, **2**.
+- **Crime vago**: a vítima é uma **coletividade** sem personalidade jurídica.
+:::
+
+# Quem pode ser autor
+
+| Espécie | Quem pratica | Exemplo |
+|---|---|---|
+| **Comum** | **qualquer** pessoa | homicídio, furto, roubo |
+| **Próprio** | quem tem a **qualidade** pedida pelo tipo | **peculato** (funcionário público) |
+| **De mão própria** | o autor **pessoalmente**, sem poder mandar outro no lugar | **falso testemunho** |
+
+:::macete Crachá e assinatura
+O crime **próprio** pede **crachá**: quem não tem a função não é autor sozinho. O de **mão própria** pede **assinatura**: ninguém assina por você.
+:::
+
+## Crime próprio
+
+A qualidade pode ser um cargo, um parentesco ou uma condição física.
+
+| Crime | Qualidade exigida |
+|---|---|
+| **Peculato** (art. 312) | funcionário público |
+| **Infanticídio** (art. 123) | mãe, sob influência do estado puerperal |
+| **Abandono material** (art. 244) | quem tem o dever de sustentar |
+
+Quem **não** tem a qualidade pode responder junto, se sabia da condição do outro. A regra está no art. **30** do Código: a condição pessoal se comunica quando é **elementar** do crime.
+
+:::exemplo O cunhado do almoxarife
+Um servidor combina com o cunhado, que é **pedreiro**, o desvio de computadores da repartição. O cunhado sabe que ele é funcionário público e carrega as caixas. Os **dois** respondem por **peculato**. A condição de funcionário é elementar do crime e se comunica (art. 30).
+:::
+
+:::cp ce
+O particular nunca responde por crime próprio de funcionário público, por lhe faltar a qualidade exigida.
+= E | Errado. Ele responde quando concorre para o crime conhecendo a condição do funcionário. Sendo elementar, ela se comunica, conforme o art. 30 do CP.
+:::
+
+## Crime de mão própria
+
+Também chamado de crime de **atuação pessoal** ou de **conduta infungível**. O ato só pode ser feito pela própria pessoa.
+
+:::exemplo Mentira não se terceiriza
+Ana é testemunha num processo por homicídio. Só **ela** pode mentir no depoimento **dela**. O amigo que a convence a mentir não é autor do falso testemunho: é **partícipe**.
+:::
+
+| | **Próprio** | **Mão própria** |
+|---|---|---|
+| Exige qualidade do agente | sim | sim, e atuação **pessoal** |
+| **Coautoria** | admite | em regra, **não** |
+| **Participação** | admite | **admite** |
+| Exemplo | peculato | falso testemunho |
+
+:::atencao "Em regra" faz diferença
+A falsa **perícia** está no mesmo artigo do falso testemunho (art. 342) e costuma ser lembrada como exceção: dois peritos que assinam juntos um laudo mentiroso agem em **coautoria**. No próprio falso testemunho, há decisões antigas do STF (RHC **81.327**) e do STJ (REsp **402.783**) que admitiram como coautor o **advogado** que instruiu a testemunha a mentir.
+:::
+
+:::cp me
+O crime que exige do autor uma qualidade especial, mas admite coautoria e participação, é classificado como
+a) comum.
+b) próprio.
+c) de mão própria.
+d) vago.
+e) plurissubjetivo.
+= B | O peculato é o exemplo clássico. O de mão própria exige atuação pessoal e, em regra, afasta a coautoria. O comum não pede qualidade alguma.
+:::
+
+:::cp ce
+O crime de mão própria não admite participação.
+= E | Errado. Ele admite a participação de quem induz, instiga ou auxilia. O que se afasta, em regra, é a coautoria.
+:::
+
+# Quantos agentes o tipo exige
+
+| Espécie | O que é | Exemplo |
+|---|---|---|
+| **Unissubjetivo** (monossubjetivo) | **um** basta; mais de um é possível | furto, homicídio |
+| **Plurissubjetivo** (concurso necessário) | o tipo **exige** vários | associação criminosa, rixa |
+
+No unissubjetivo, a reunião de pessoas é **eventual**. No plurissubjetivo, ela faz **parte** do crime: sem o número mínimo, o crime nem existe.
+
+## Os três desenhos do plurissubjetivo
+
+| Conduta dos agentes | Como agem | Exemplo |
+|---|---|---|
+| **Paralela** | lado a lado, com o **mesmo objetivo** | **associação criminosa** (art. 288) |
+| **Convergente** | uma vai ao **encontro** da outra | **bigamia** (art. 235) |
+| **Contraposta** | uns **contra** os outros | **rixa** (art. 137) |
+
+## Números que valem ponto
+
+| Crime | Mínimo de pessoas | Fonte |
+|---|---|---|
+| **Associação para o tráfico** | **2** | Lei nº 11.343/2006, art. 35 |
+| **Associação criminosa** | **3** | CP, art. 288 |
+| **Rixa** | **3** | construção da doutrina |
+| **Organização criminosa** | **4** | Lei nº 12.850/2013, art. 1º, § 1º |
+
+:::macete 2, 3, 4 em ordem de tamanho
+**2** no tráfico, **3** na associação criminosa, **4** na organização. Quanto mais **estruturado** o nome, maior o número.
+:::
+
+:::pegadinha Dois não brigam em rixa
+Briga entre **duas** pessoas não é rixa: são lesões corporais recíprocas ou vias de fato. A rixa pede tumulto de, no mínimo, **três**, em que ninguém sabe direito quem bate em quem.
+:::
+
+:::doc Código Penal, art. 288, caput
+Art. 288. Associarem-se **3 (três) ou mais pessoas**, para o fim específico de cometer **crimes**:
+:::
+
+:::cp ce
+Dois amigos que se unem de forma estável para cometer furtos praticam o crime de associação criminosa.
+= E | Errado. O art. 288 do CP exige três ou mais pessoas. Duas bastam apenas na associação para o tráfico, da Lei de Drogas.
+:::
+
+:::cp me
+Assinale a alternativa que traz crime plurissubjetivo de condutas contrapostas.
+a) Rixa.
+b) Associação criminosa.
+c) Bigamia.
+d) Furto em concurso de pessoas.
+e) Organização criminosa.
+= A | Na rixa, uns agem contra os outros. A associação e a organização têm condutas paralelas, a bigamia, convergentes, e o furto é unissubjetivo.
+:::
+
+# Quem sofre o crime
+
+| Espécie | Vítima | Exemplo |
+|---|---|---|
+| **De subjetividade passiva única** | uma vítima descrita no tipo | lesão corporal |
+| **De dupla subjetividade passiva** | **duas** ou mais vítimas obrigatórias | **violação de correspondência** (remetente e destinatário) |
+| **Vago** | **coletividade** sem personalidade jurídica | **tráfico de drogas** (sociedade) |
+
+:::macete Vago não é vazio
+Crime vago **tem** vítima. Ela só não tem CPF nem CNPJ: é a **coletividade**, a família, a segurança pública.
+:::
+
+:::exemplo Quem é a vítima do tráfico
+A guarnição prende um homem que vendia crack numa praça. Não há uma pessoa determinada para assinar como vítima na ocorrência. O ofendido é a **sociedade**, cuja saúde a lei protege. É crime **vago**.
+:::
+
+## Quando os dois lados têm qualidade
+
+Alguns crimes pedem qualidade do **autor** e da **vítima**. São chamados de **bipróprios**. No **infanticídio**, a autora é a mãe, e a vítima, o próprio filho. No crime de **maus-tratos** (art. 136), o autor tem a guarda ou a autoridade, e a vítima está sob ela.
+
+:::cp ce
+Crime vago é aquele em que não existe sujeito passivo.
+= E | Errado. Existe sujeito passivo, que é uma coletividade sem personalidade jurídica, como a sociedade ou a família.
+:::
+
+# Resumo em pontos-chave
+
+- **Comum**: qualquer um. **Próprio**: qualidade especial. **Mão própria**: atuação pessoal.
+- Próprio: coautoria e participação. Mão própria: em regra, só **participação**.
+- Condição pessoal **elementar** se comunica (art. 30).
+- **Plurissubjetivo**: paralelo (associação), convergente (bigamia), contraposto (rixa).
+- Mínimos: tráfico **2**, associação criminosa **3**, rixa **3**, organização **4**.
+- **Crime vago**: vítima é a coletividade.
+- **Dupla subjetividade passiva**: violação de correspondência.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O falso testemunho é crime de mão própria.
+= C | Certo. Só a testemunha pode mentir no próprio depoimento. Quem a convence responde como partícipe.
+:::
+
+:::cp me
+Uma servidora pública desvia dinheiro da repartição com ajuda do marido, comerciante, que conhecia o cargo dela. O marido
+a) não responde por crime algum, por ser particular.
+b) responde apenas por furto simples.
+c) responde por receptação, em qualquer hipótese.
+d) responde por peculato, porque a condição de funcionária se comunica a ele.
+e) só responde se também recebeu dinheiro.
+= D | A qualidade de funcionário é elementar do peculato e se comunica ao particular que a conhece (art. 30 do CP). O proveito pessoal não é condição.
+:::
+
+:::cp ce
+A organização criminosa da Lei nº 12.850/2013 exige a associação de quatro ou mais pessoas.
+= C | Certo. É o art. 1º, § 1º, da lei. Exige ainda estrutura ordenada, divisão de tarefas, objetivo de vantagem e infrações de pena máxima superior a quatro anos ou de caráter transnacional.
+:::
+
+:::cp me
+No crime de violação de correspondência, o remetente e o destinatário são atingidos pela mesma conduta. Quanto ao sujeito passivo, trata-se de crime
+a) vago.
+b) de mão própria.
+c) de dupla subjetividade passiva.
+d) plurissubjetivo.
+e) sem sujeito passivo.
+= C | O tipo atinge duas vítimas necessárias. Plurissubjetivo se refere ao número de autores, e vago, à coletividade como vítima.
+:::
+
+:::cp ce
+O homicídio é crime plurissubjetivo quando cometido por três pessoas em conjunto.
+= E | Errado. Continua unissubjetivo, porque o tipo pode ser realizado por uma só pessoa. O concurso, no caso, é eventual.
+:::
+
+:::cp me
+Assinale a alternativa em que o crime e a sua classificação estão corretos.
+a) Peculato, crime comum.
+b) Furto, crime de mão própria.
+c) Associação criminosa, crime unissubjetivo.
+d) Falso testemunho, crime que qualquer pessoa pratica por meio de outra.
+e) Tráfico de drogas, crime vago.
+= E | A vítima do tráfico é a coletividade. Peculato é próprio, furto é comum, a associação é plurissubjetiva, e o falso testemunho exige atuação pessoal.
+:::

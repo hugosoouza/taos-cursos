@@ -1,0 +1,228 @@
+---
+id: pmd-pen-2-a08
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 08
+total: 53
+rotulo: Aula
+titulo: Crime doloso: conceito, teorias e dolo eventual
+tempo: 60
+objetivos: Definir dolo e seus dois elementos ; Relacionar as teorias do dolo ao art. 18, I ; Separar dolo direto e dolo eventual ; Reconhecer dolo de primeiro e de segundo grau
+cobre: 975-2:8
+---
+# Introdução
+
+"Eu não queria matar ninguém", diz o homem que esvaziou o carregador contra a porta de um bar lotado. Talvez não quisesse mesmo. A lei, porém, não pergunta só o que ele queria. Pergunta também o que ele **aceitou** que acontecesse.
+
+O dolo tem duas portas de entrada: **querer** e **assumir o risco**. Esta aula abre as duas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Dolo**: **consciência** (saber) mais **vontade** (querer ou aceitar).
+- CP, art. 18, I: **quis** o resultado (dolo **direto**) ou **assumiu o risco** (dolo **eventual**).
+- Teorias adotadas: **vontade**, no direto, e **assentimento**, no eventual.
+- **Primeiro grau**: o alvo. **Segundo grau**: o efeito **certo** que vem junto.
+- O dolo é a **regra**. A culpa depende de previsão expressa.
+- O dolo do CP é **natural**: não exige saber que a conduta é ilícita.
+:::
+
+# O que é dolo
+
+:::doc Código Penal, art. 18, I
+Art. 18 - Diz-se o crime:[[br]]I - doloso, quando o agente **quis o resultado** ou **assumiu o risco de produzi-lo**;
+:::
+
+| Elemento | Conteúdo | Se faltar |
+|---|---|---|
+| **Cognitivo** (consciência) | **saber** o que faz | **erro de tipo**, sem dolo |
+| **Volitivo** (vontade) | **querer** ou **aceitar** | pode restar **culpa** |
+
+:::exemplo O caçador e o arbusto
+Um caçador atira num vulto que julga ser um animal e mata um colega. Ele **queria** atirar, e **não sabia** que ali havia uma pessoa. Faltou o elemento **cognitivo**. Não há dolo de homicídio. Se foi descuidado, responde por **culpa**.
+:::
+
+## Dolo natural e dolo normativo
+
+| | **Natural** (incolor) | **Normativo** (colorido) |
+|---|---|---|
+| Teoria | **finalista** | **causalista** e neokantista |
+| Exige | consciência e vontade | consciência, vontade e **consciência da ilicitude** |
+| Fica em | **fato típico** | **culpabilidade** |
+
+No Código atual, quem não sabe que a conduta é **proibida** age com **dolo**. O problema é resolvido na culpabilidade, pelo **erro de proibição** (art. 21).
+
+:::cp ce
+No finalismo, age sem dolo quem desconhece que sua conduta é proibida por lei.
+= E | Errado. O dolo é natural: basta saber o que se faz e querer fazê-lo. O desconhecimento da proibição é examinado na culpabilidade, como erro de proibição.
+:::
+
+# As teorias do dolo
+
+| Teoria | Há dolo quando o agente | Adotada? |
+|---|---|---|
+| **Da vontade** | **quer** o resultado | **sim**, no dolo **direto** |
+| **Do assentimento** (consentimento) | prevê e **aceita** o resultado | **sim**, no dolo **eventual** |
+| **Da representação** | apenas **prevê** o resultado | **não** |
+
+:::pegadinha Prever não basta
+Se bastasse **prever**, toda **culpa consciente** viraria dolo. O Código não aceitou a teoria da **representação**. É preciso querer ou, ao menos, **assentir**.
+:::
+
+:::cp me
+Ao definir o crime doloso, o Código Penal adotou as teorias
+a) da representação, para as duas espécies.
+b) da vontade, para o dolo eventual, e da representação, para o direto.
+c) da vontade, para o dolo direto, e do assentimento, para o dolo eventual.
+d) causal, para o dolo direto, e social, para o eventual.
+e) da atividade e da ubiquidade.
+= C | "Quis o resultado" corresponde à vontade. "Assumiu o risco de produzi-lo" corresponde ao assentimento. A representação, sozinha, não gera dolo.
+:::
+
+# Dolo direto
+
+O agente **quer** o resultado. Divide-se em graus.
+
+| Grau | O que o agente faz | Exemplo |
+|---|---|---|
+| **Primeiro** | busca o resultado como **objetivo** | atira para matar o rival |
+| **Segundo** | aceita como **certo** o efeito colateral do meio escolhido | põe uma bomba no avião para matar **um** passageiro |
+
+:::exemplo A bomba no avião
+Quem explode a aeronave para matar um desafeto age, em relação a **ele**, com dolo de **primeiro** grau. Em relação aos **demais** passageiros, com dolo de **segundo** grau: não eram o alvo, e a morte deles era consequência **necessária**.
+:::
+
+:::macete Certo ou talvez
+Efeito colateral **certo**: segundo grau. Efeito colateral **possível**: dolo **eventual**. A bomba no **avião** mata todos com certeza. O **tiro** no meio da multidão talvez atinja outro.
+:::
+
+:::cp ce
+No dolo direto de segundo grau, o agente tem como apenas possível o efeito colateral do meio que escolheu.
+= E | Errado. No segundo grau, ele o tem por certo ou necessário. Sendo apenas possível e aceito, o dolo é eventual.
+:::
+
+# Dolo eventual
+
+O agente **prevê** o resultado como possível, não o busca, e segue em frente **aceitando** que aconteça.
+
+:::macete A frase que o denuncia
+Dolo eventual: "**dane-se** se acontecer". Culpa consciente: "isso **não** vai acontecer".
+:::
+
+:::exemplo Tiro só para assustar
+Um homem dispara na direção de um grupo para "assustar". Sabe que pode acertar alguém e atira assim mesmo. Uma pessoa morre. Ele **assumiu o risco**: homicídio **doloso**, com dolo eventual.
+:::
+
+| Critério | Dolo **direto** | Dolo **eventual** |
+|---|---|---|
+| Previsão | sim | sim |
+| Vontade | **quer** | **aceita** |
+| Teoria | vontade | assentimento |
+| Pena em abstrato | a do crime doloso | **a mesma** |
+
+:::pegadinha Eventual não é meio dolo
+O Código **equipara** as duas formas. O crime é doloso do mesmo jeito, com a **mesma** faixa de pena. A diferença pode aparecer só na dosagem feita pelo juiz.
+:::
+
+## Dolo se descobre por fora
+
+Ninguém lê pensamento. O juiz deduz o dolo de sinais **externos**: arma usada, número de disparos, parte do corpo atingida, distância, frases ditas antes, conduta depois.
+
+:::exemplo O que a guarnição anota
+"Três disparos, dois no tórax, a menos de dois metros. Testemunhas ouviram: vou te matar." O registro cuidadoso dessas circunstâncias ajuda a separar tentativa de **homicídio** de **lesão corporal**. A dúvida será resolvida com esses dados.
+:::
+
+:::cp me
+Um homem incendeia o próprio galpão para receber o seguro. Sabe que um vigia talvez durma lá dentro e, pensando "problema dele", ateia fogo. O vigia morre. Quanto à morte, houve
+a) dolo direto de primeiro grau.
+b) culpa consciente.
+c) culpa inconsciente.
+d) dolo eventual.
+e) caso fortuito.
+= D | Ele previu a morte como possível e a aceitou. Na culpa consciente, confiaria sinceramente que ela não ocorreria.
+:::
+
+:::cp ce
+A pena prevista para o homicídio cometido com dolo eventual é menor que a do cometido com dolo direto.
+= E | Errado. O art. 18, I, equipara as duas formas, e a faixa de pena é a mesma. O juiz pode apenas considerar as circunstâncias ao fixá-la.
+:::
+
+# Dolo é regra, culpa é exceção
+
+:::doc Código Penal, art. 18, parágrafo único
+Parágrafo único - **Salvo os casos expressos em lei**, ninguém pode ser punido por fato previsto como crime, senão quando o pratica **dolosamente**.
+:::
+
+Todo tipo penal é **doloso**, mesmo que não escreva a palavra. Para punir a forma **culposa**, a lei precisa dizer expressamente.
+
+:::exemplo Vitrine quebrada sem querer
+Ao manobrar uma escada, um pintor quebra a vitrine da loja. O art. 163 do Código pune o **dano**, e nada fala de culpa. O fato é **atípico** no Código Penal. Ele paga a vitrine no **cível**.
+:::
+
+:::cp ce
+Se o tipo penal nada diz sobre a forma culposa, o fato praticado por imprudência não é punido como aquele crime.
+= C | Certo. É a excepcionalidade do crime culposo, do art. 18, parágrafo único, do CP.
+:::
+
+# Resumo em pontos-chave
+
+- **Dolo**: consciência e vontade. CP, art. **18, I**.
+- **Natural**: sem exigir consciência da ilicitude, que fica na culpabilidade.
+- **Vontade** (direto) e **assentimento** (eventual). **Representação**: rejeitada.
+- **Primeiro grau**: objetivo. **Segundo grau**: efeito colateral **certo**.
+- **Eventual**: efeito **possível** e aceito.
+- Direto e eventual: **mesma** faixa de pena.
+- Sem previsão expressa, **não** há crime culposo.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O dolo é composto de um elemento cognitivo e de um elemento volitivo.
+= C | Certo. São a consciência do que se faz e a vontade de fazê-lo, ou a aceitação do resultado.
+:::
+
+:::cp me
+Para matar um político, um homem derruba o helicóptero em que ele viajava, sabendo que o piloto também morreria. Em relação ao piloto, houve
+a) dolo eventual.
+b) dolo direto de segundo grau.
+c) culpa consciente.
+d) culpa imprópria.
+e) ausência de dolo, porque ele não era o alvo.
+= B | A morte do piloto era consequência necessária do meio escolhido. Não era o objetivo, e era certa.
+:::
+
+:::cp ce
+O Código Penal considera doloso o crime quando o agente apenas prevê o resultado, ainda que não o aceite.
+= E | Errado. Essa seria a teoria da representação, não adotada. O art. 18, I, exige querer o resultado ou assumir o risco de produzi-lo.
+:::
+
+:::cp me
+Assinale a alternativa que indica dolo eventual.
+a) Dispara contra veículo ocupado, aceitando a possibilidade de matar alguém.
+b) Dispara contra a cabeça do rival, com o objetivo de matá-lo.
+c) Dirige rápido, certo de que sua perícia evitará acidentes.
+d) Deixa de revisar o freio, sem imaginar que falharia.
+e) Atropela pedestre que se lança de repente sob o carro.
+= A | Há previsão e aceitação. Os outros casos trazem dolo direto, culpa consciente, culpa inconsciente e ausência de dolo e de culpa.
+:::
+
+:::cp ce
+Quem subtrai coisa alheia por descuido, sem perceber que não era sua, responde por furto culposo.
+= E | Errado. Não existe furto culposo no Código Penal. Sem dolo e sem previsão da forma culposa, o fato é atípico.
+:::
+
+:::cp me
+Em relação ao dolo natural, próprio do finalismo, é correto afirmar que ele
+a) exige a consciência da ilicitude.
+b) integra a culpabilidade.
+c) só existe nos crimes contra a vida.
+d) depende de confissão do agente.
+e) se contenta com a consciência e a vontade de realizar a conduta típica.
+= E | A consciência da ilicitude, em sua forma potencial, passou a integrar a culpabilidade. No dolo normativo, das teorias anteriores, ela fazia parte do próprio dolo.
+:::

@@ -1,0 +1,217 @@
+---
+id: pmd-pen-2-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 02
+total: 53
+rotulo: Aula
+titulo: Classificação dos crimes: resultado, dano e perigo
+tempo: 60
+objetivos: Separar crime material, formal e de mera conduta ; Diferenciar crime de dano e de perigo ; Distinguir perigo concreto e abstrato ; Aplicar as Súmulas 96, 500, 575 e 582 do STJ
+cobre: 975-2:2
+---
+# Introdução
+
+Um assaltante aponta a arma, exige a senha do cartão e recebe um "não lembro" sincero. Foi embora de mãos vazias, frustrado, achando que nem crime houve. Houve, e **consumado**. Na extorsão, a lei não espera o dinheiro cair na conta.
+
+Esta aula responde a uma pergunta que decide entre crime consumado e tentado: o tipo **exige** que algo aconteça no mundo? O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Material**: a consumação **exige** o resultado (homicídio, furto).
+- **Formal**: o resultado está **previsto**, mas **não é exigido** (extorsão, concussão).
+- **Mera conduta**: o tipo **nem menciona** resultado (violação de domicílio).
+- **Dano**: lesa o bem. **Perigo**: basta expor a risco.
+- **Perigo concreto**: precisa ser **provado**. **Abstrato**: a lei o **presume**.
+- Súmulas do STJ: **96** (extorsão), **500** (corrupção de menores), **575** (entrega de direção), **582** (roubo).
+:::
+
+# Material, formal e de mera conduta
+
+**Resultado naturalístico** é a mudança no mundo que se pode **ver ou medir**: a morte, a coisa subtraída, o osso quebrado.
+
+| Espécie | O tipo menciona resultado? | Exige para consumar? | Exemplo |
+|---|---|---|---|
+| **Material** | sim | **sim** | homicídio, furto, estelionato |
+| **Formal** | sim | **não** | extorsão, concussão, ameaça |
+| **De mera conduta** | **não** | não há o que exigir | violação de domicílio, porte ilegal de arma |
+
+:::macete O pedido no restaurante
+**Material**: só paga se o prato **chegar**. **Formal**: pagou no **pedido**, e se o prato chegar é outra história. **Mera conduta**: pagou para **entrar**, e nem prato tem.
+:::
+
+O crime formal também é chamado de crime de **consumação antecipada**. O resultado posterior, quando acontece, recebe o nome de **exaurimento**. Ele não muda a consumação, mas pode pesar na pena.
+
+:::exemplo A propina que não veio
+Um fiscal **exige** R$ 5 mil para não multar uma loja. O comerciante filma tudo e não paga nada. A **concussão** (art. 316) se **consumou** na **exigência**. Se o dinheiro tivesse sido entregue, seria exaurimento.
+:::
+
+:::pegadinha Prisão na hora da entrega
+Na concussão, o flagrante cabe no momento da **exigência**. Dias depois, a polícia que acompanha a **entrega** do dinheiro já encontra o crime consumado antes. A entrega é exaurimento, e não nova consumação.
+:::
+
+:::cp ce
+No crime formal, o tipo penal descreve um resultado que não precisa ocorrer para a consumação.
+= C | Certo. É a marca do crime de consumação antecipada. Se o resultado ocorrer, fala-se em exaurimento.
+:::
+
+:::cp me
+Um funcionário público solicita dinheiro para acelerar um processo. O interessado recusa e o denuncia. A corrupção passiva
+a) ficou na tentativa, porque o dinheiro não foi pago.
+b) não existiu, porque o particular recusou.
+c) consumou-se com a solicitação, por ser crime formal.
+d) só se consumaria se o processo fosse acelerado.
+e) transformou-se em concussão com a denúncia.
+= C | O art. 317 do CP traz o verbo "solicitar". Feito o pedido, o crime está completo. O pagamento seria exaurimento.
+:::
+
+## Formais que mais aparecem
+
+| Crime | Consuma-se com | O que seria exaurimento |
+|---|---|---|
+| **Concussão** (art. 316) | a **exigência** | receber a vantagem |
+| **Corrupção passiva** (art. 317) | **solicitar**, receber ou **aceitar promessa** | praticar ou retardar o ato |
+| **Extorsão mediante sequestro** (art. 159) | a **privação da liberdade** com fim de resgate | receber o resgate |
+| **Ameaça** (art. 147) | o **conhecimento** da ameaça pela vítima | cumprir o mal prometido |
+
+:::atencao Exaurimento pode custar caro
+Na corrupção passiva, se o funcionário, por causa da vantagem ou promessa, **retarda** ou **deixa de praticar** o ato, ou o pratica infringindo o dever, a pena **aumenta de um terço** (art. 317, § 1º). O crime já estava consumado, e o que veio depois pesou.
+:::
+
+# As súmulas que decidem a consumação
+
+| Súmula do STJ | O que diz |
+|---|---|
+| **96** | a **extorsão** consuma-se **independentemente** da obtenção da vantagem indevida |
+| **500** | a **corrupção de menores** (ECA, art. 244-B) **independe** da prova da efetiva corrupção, por ser delito **formal** |
+| **582** | o **roubo** consuma-se com a **inversão da posse** mediante violência ou grave ameaça, ainda que por **breve tempo** e com recuperação imediata |
+
+:::exemplo Adulto, adolescente e um carro
+Um homem de 30 anos chama um adolescente, já conhecido da polícia, para roubar um carro. A defesa diz que o rapaz "já era corrompido". Pela **Súmula 500**, isso não importa: a corrupção de menores é **formal**, e basta a prática do crime com ele.
+:::
+
+:::atencao Roubo é material, e consuma cedo
+O roubo **exige** resultado: a posse da coisa precisa passar para o agente. O que a Súmula **582** esclarece é o **momento**: não é preciso posse **mansa e pacífica** nem que a coisa saia da vista da vítima.
+:::
+
+:::juris No furto, a mesma lógica
+No **Tema 934**, o STJ fixou que o **furto** se consuma com a **posse de fato** da coisa, ainda que por **breve** espaço de tempo e seguida de **perseguição**. Também aqui se dispensa a posse mansa e pacífica.
+:::
+
+:::cp ce
+Ladrão que toma a bolsa com grave ameaça e é preso cinquenta metros adiante, após perseguição imediata, responde por roubo tentado.
+= E | Errado. Houve inversão da posse. Pela Súmula 582 do STJ, o roubo se consumou, ainda que a bolsa tenha sido recuperada logo depois.
+:::
+
+# Dano e perigo
+
+| Espécie | O que consuma | Exemplo |
+|---|---|---|
+| **De dano** | a **lesão** ao bem | homicídio, lesão corporal, furto |
+| **De perigo** | a **exposição** a risco | perigo para a vida de outrem (art. 132) |
+
+O perigo se divide em dois tipos. A diferença está na **prova**.
+
+| Perigo | Quem acusa precisa provar o risco? | Exemplo |
+|---|---|---|
+| **Concreto** | **sim**, naquele caso | dirigir **sem habilitação**, gerando perigo de dano (CTB, art. **309**) |
+| **Abstrato** (presumido) | **não**, basta a conduta | **embriaguez** ao volante (CTB, art. **306**), porte ilegal de arma |
+
+:::macete A pista está no texto
+O artigo diz "**gerando perigo**" ou "**expondo a perigo**"? É **concreto**. Descreve só a **conduta** proibida? Tende a ser **abstrato**.
+:::
+
+:::exemplo Dois condutores sem habilitação
+**Bia** dirige sem habilitação, devagar e sem expor ninguém. Falta o perigo de dano do art. 309 do CTB: há **infração administrativa**, e não crime. **Caio**, também sem habilitação, avança o sinal e quase atropela uma família. Aí o perigo é **concreto**, e o crime existe.
+:::
+
+:::exemplo Um condutor alcoolizado
+**Davi** é parado com **0,40 mg** de álcool por litro de ar alveolar. Não ziguezagueava. O crime do art. 306 existe do mesmo jeito: a lei fixou o limite de **0,3 mg** e **presume** o perigo.
+:::
+
+:::juris Entregar o carro também é perigo abstrato
+**Súmula 575 do STJ**: constitui crime permitir, confiar ou entregar a direção a pessoa não habilitada, ou nas demais situações do art. **310** do CTB, **independentemente** da ocorrência de lesão ou de perigo de dano concreto.
+:::
+
+:::cp ce
+O crime de embriaguez ao volante exige prova de que o condutor expôs alguém a perigo concreto.
+= E | Errado. É crime de perigo abstrato. O art. 306 do CTB não pede manobra perigosa nem vítima em risco.
+:::
+
+:::cp me
+É crime de perigo concreto
+a) portar arma de fogo de uso permitido sem autorização.
+b) dirigir veículo sem habilitação, em via pública, gerando perigo de dano.
+c) conduzir veículo com capacidade alterada pelo álcool.
+d) entregar veículo a pessoa não habilitada.
+e) cometer homicídio simples.
+= B | A expressão "gerando perigo de dano", do art. 309 do CTB, obriga a provar o risco. O homicídio é de dano, e os demais são de perigo abstrato.
+:::
+
+## Perigo individual e perigo comum
+
+O perigo pode atingir **pessoas determinadas**, como no art. 132 do Código, ou um **número indeterminado** delas, como no **incêndio** (art. 250). No segundo caso, chama-se **perigo comum**, e o crime fica no título da **incolumidade pública**.
+
+# Resumo em pontos-chave
+
+- **Material**: exige resultado. **Formal**: dispensa. **Mera conduta**: não menciona.
+- Resultado depois da consumação do formal: **exaurimento**.
+- Concussão, corrupção passiva, extorsão e ameaça: **formais**.
+- STJ: Súmula **96** (extorsão), **500** (corrupção de menores), **582** (roubo e inversão da posse).
+- **Dano**: lesão. **Perigo**: risco.
+- **Concreto**: prova do risco (CTB, art. 309). **Abstrato**: presumido (CTB, arts. 306 e 310; porte de arma).
+- **Súmula 575**: entrega de direção dispensa perigo concreto.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A extorsão só se consuma quando o agente obtém a vantagem econômica indevida.
+= E | Errado. A Súmula 96 do STJ afirma que a consumação independe da obtenção da vantagem. É crime formal.
+:::
+
+:::cp me
+A violação de domicílio, cujo tipo descreve apenas o entrar ou permanecer em casa alheia contra a vontade de quem de direito, é crime
+a) de mera conduta.
+b) material.
+c) formal, com resultado dispensado.
+d) de dano ao patrimônio.
+e) de perigo comum.
+= A | O art. 150 do CP não menciona resultado naturalístico algum. No formal, o resultado aparece no texto, embora não seja exigido.
+:::
+
+:::cp ce
+Para configurar a corrupção de menores do art. 244-B do ECA, é preciso provar que o adolescente ainda não era corrompido.
+= E | Errado. A Súmula 500 do STJ define o crime como formal e dispensa a prova da efetiva corrupção.
+:::
+
+:::cp me
+Quanto ao resultado, o homicídio e a concussão são, respectivamente, crimes
+a) formal e material.
+b) de mera conduta e formal.
+c) material e de mera conduta.
+d) formal e de perigo.
+e) material e formal.
+= E | O homicídio exige a morte. A concussão se consuma com a exigência da vantagem, paga ou não.
+:::
+
+:::cp ce
+O porte ilegal de arma de fogo é tratado pela jurisprudência como crime de perigo abstrato.
+= C | Certo. Basta portar a arma sem autorização. Não se exige que alguém tenha sido ameaçado ou colocado em risco.
+:::
+
+:::cp me
+Sobre a consumação, assinale a alternativa correta.
+a) No roubo, exige-se posse mansa e pacífica da coisa.
+b) Na concussão, exige-se o recebimento do dinheiro.
+c) No homicídio, basta o disparo contra a vítima.
+d) No roubo, basta a inversão da posse, ainda que por breve tempo.
+e) Na ameaça, exige-se que o mal prometido aconteça.
+= D | É a Súmula 582 do STJ. A concussão e a ameaça são formais. No homicídio, crime material, sem morte há apenas tentativa.
+:::

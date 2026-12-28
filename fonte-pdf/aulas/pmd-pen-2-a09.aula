@@ -1,0 +1,216 @@
+---
+id: pmd-pen-2-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 09
+total: 53
+rotulo: Aula
+titulo: Crime doloso: espécies de dolo e casos de trânsito
+tempo: 60
+objetivos: Diferenciar dolo alternativo, cumulativo e geral ; Identificar o elemento subjetivo especial do tipo ; Separar dolo de dano e dolo de perigo ; Analisar dolo eventual nos crimes de trânsito
+cobre: 975-2:9
+---
+# Introdução
+
+O furto de uso é o drama do vizinho que "pegou emprestada" a bicicleta sem avisar e devolveu no fim da tarde, com o pneu cheio e um pedido de desculpas. Ele subtraiu? Pegou. Era alheia? Era. Faltou uma coisa pequena no texto da lei e enorme no resultado: querer a bicicleta **para si**.
+
+Esta aula completa o estudo do dolo com as suas **espécies**, a intenção especial que alguns tipos pedem e os casos de trânsito. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Alternativo**: quer **um ou outro** resultado. **Cumulativo**: quer **um depois do outro**.
+- **Geral**: pensa que já consumou, faz **outra coisa**, e só então o resultado ocorre.
+- **Elemento subjetivo especial** (dolo **específico**): "**para si ou para outrem**", "**com o fim de**".
+- **Dolo de dano** x **dolo de perigo**: lesar x arriscar.
+- **Embriaguez** ao volante, **sozinha**, não prova dolo eventual.
+- Dolo **antes** ou **depois** do fato não conta: vale o **do momento** da conduta.
+:::
+
+# Alternativo, cumulativo e geral
+
+| Espécie | O agente | Exemplo |
+|---|---|---|
+| **Alternativo** objetivo | quer um **resultado ou outro**, contra a mesma pessoa | atira para ferir **ou** matar, tanto faz |
+| **Alternativo** subjetivo | quer atingir **uma pessoa ou outra** | atira contra dois rivais, qualquer um serve |
+| **Cumulativo** | quer **mais de um** resultado, em sequência | bate para machucar e, depois, decide matar |
+| **Geral** (erro sucessivo) | acredita ter consumado e pratica **novo ato**, que é o que causa o resultado | atira, julga morta a vítima e a joga no rio, onde ela morre **afogada** |
+
+No dolo **alternativo** com pessoas, quem atinge uma responde pelo crime consumado contra ela e, para boa parte da doutrina, pela **tentativa** contra a outra.
+
+:::exemplo Enterrado vivo
+Beto estrangula Caio, acha que ele morreu e o enterra para esconder o corpo. A perícia mostra que Caio morreu por **asfixia na terra**. A maioria dos autores vê **um só** homicídio doloso **consumado**. O plano era matar, e a vítima morreu pela ação dele, ainda que em outro momento.
+:::
+
+:::macete Geral é o crime em dois tempos
+**Primeiro** ato: quer matar, e não mata. **Segundo** ato: quer esconder, e mata. O dolo do primeiro **cobre** o segundo.
+:::
+
+:::cp me
+Convencida de que o marido já estava morto pelo veneno, Lia joga o corpo num poço. O laudo aponta que ele ainda vivia e morreu afogado. Segundo o entendimento dominante, Lia responde por
+a) homicídio culposo, apenas.
+b) homicídio doloso consumado.
+c) tentativa de homicídio, apenas.
+d) ocultação de cadáver, apenas.
+e) lesão corporal seguida de morte.
+= B | É o dolo geral, ou erro sucessivo. A intenção de matar abrange o conjunto dos atos, e o resultado pretendido aconteceu por obra dela.
+:::
+
+# A intenção especial de alguns tipos
+
+Alguns crimes pedem algo **além** do dolo: uma **finalidade**. É o **elemento subjetivo especial do tipo**, antes chamado de **dolo específico**.
+
+| Crime | Finalidade exigida |
+|---|---|
+| **Furto** (art. 155) | subtrair "**para si ou para outrem**" |
+| **Extorsão mediante sequestro** (art. 159) | obter vantagem "**como condição ou preço do resgate**" |
+| **Prevaricação** (art. 319) | satisfazer **interesse ou sentimento pessoal** |
+| **Associação criminosa** (art. 288) | o "**fim específico de cometer crimes**" |
+
+:::exemplo A mesma ação, três crimes
+Alguém tranca uma pessoa num quarto. **Sem** finalidade especial: **sequestro** (art. 148). Para exigir **resgate**: **extorsão mediante sequestro** (art. 159). Para obter **confissão**, com intenso sofrimento: **tortura** (Lei nº 9.455/1997). O que muda é o **para quê**.
+:::
+
+## Furto de uso
+
+Quem subtrai coisa infungível só para **usar** por pouco tempo e a **devolve** logo, no mesmo lugar e estado, não age "para si". O fato é **atípico** como furto. A figura é da doutrina e da jurisprudência, não está escrita no Código.
+
+:::pegadinha No Código Penal Militar existe
+O **CPM** tem crime próprio de **furto de uso** (art. 241). O que é atípico no Código comum pode ser crime militar. Já o **roubo de uso** não é aceito pelos tribunais: houve violência ou ameaça, e o crime existe.
+:::
+
+:::cp ce
+O elemento subjetivo especial do tipo é uma finalidade exigida por alguns crimes, além do dolo de realizar a conduta.
+= C | Certo. O furto, por exemplo, pede que a subtração seja "para si ou para outrem". Sem esse fim, não há o crime do art. 155.
+:::
+
+# Outras classificações do dolo
+
+| Classificação | Diferença |
+|---|---|
+| **De dano** x **de perigo** | quer **lesar** o bem x quer apenas **arriscá-lo** |
+| **Determinado** x **indeterminado** | visa a resultado certo x abrange o alternativo e o eventual |
+| **De ímpeto** x **de propósito** (refletido) | surge na hora x é planejado |
+| **Genérico** x **específico** | sem finalidade especial x com ela |
+
+:::exemplo Arriscar não é o mesmo que ferir
+Quem sabe que tem doença venérea e mantém relação **expondo** o parceiro ao contágio, sem querer transmiti-la, responde pelo **perigo** (art. 130, caput). Se a **intenção é transmitir**, a pena é maior (art. 130, § 1º). O ato é o mesmo, e o dolo mudou de tamanho.
+:::
+
+:::cp ce
+No dolo de perigo, a vontade do agente se dirige à efetiva lesão do bem jurídico.
+= E | Errado. Essa é a descrição do dolo de dano. No dolo de perigo, ele quer ou aceita apenas expor o bem a risco, como no abandono de incapaz (art. 133 do CP).
+:::
+
+A **premeditação**, sozinha, **não** é qualificadora do homicídio. Pode pesar na fixação da **pena-base**, entre as circunstâncias do art. 59.
+
+## O dolo tem hora
+
+Dolo **anterior**, abandonado antes do ato, e dolo **posterior**, que surge depois, não transformam o fato. Interessa o dolo **no momento da conduta**.
+
+:::exemplo Aprovou depois
+Rogério atropela por acidente, sem culpa, uma pessoa. Ao descer, reconhece um antigo inimigo e comemora. A alegria é feia e **posterior**. Não transforma o acidente em homicídio. Se ele, em seguida, **deixar de socorrer**, isso já será outra conduta.
+:::
+
+:::cp ce
+A premeditação está prevista no Código Penal como qualificadora do homicídio.
+= E | Errado. Ela não aparece no art. 121, § 2º. Pode ser considerada pelo juiz na pena-base, conforme o art. 59.
+:::
+
+# Dolo eventual no trânsito
+
+Motorista bebe, dirige e mata. A pergunta vale o processo inteiro: **júri**, com homicídio doloso, ou **juiz singular**, com o crime culposo do CTB?
+
+| Enquadramento | Pena | Quem julga |
+|---|---|---|
+| Homicídio **culposo** ao volante (CTB, art. 302) | detenção, **2 a 4** anos | juiz singular |
+| O mesmo, **sob influência de álcool** (art. 302, § 3º) | reclusão, **5 a 8** anos | juiz singular |
+| Homicídio com **dolo eventual** (CP, art. 121) | reclusão, **6 a 20** anos | **Tribunal do Júri** |
+
+:::juris Embriaguez não presume dolo
+O **STF** (HC **107.801**) e o **STJ** (REsp **1.689.173**) decidiram que a embriaguez, **por si só**, não autoriza concluir pelo dolo eventual. É preciso que **outras circunstâncias** do caso mostrem a aceitação do resultado.
+:::
+
+Entre as circunstâncias que os tribunais examinam estão a **velocidade** muito acima do limite, a direção na **contramão**, o avanço de vários **sinais** e a **disputa** em via pública.
+
+:::doc CTB, art. 308, § 2º
+§ 2º Se da prática do crime previsto no caput resultar **morte**, e as circunstâncias demonstrarem que o agente **não quis o resultado nem assumiu o risco de produzi-lo**, a pena privativa de liberdade é de reclusão de **5 (cinco) a 10 (dez) anos**, sem prejuízo das outras penas previstas neste artigo.
+:::
+
+O artigo trata do **racha**. A ressalva é importante: se o agente **assumiu o risco**, sai do § 2º e responde por **homicídio doloso**.
+
+:::exemplo Dois embriagados
+**Nei** bebeu, dirigia a 50 km/h numa via de 60 e se distraiu num cruzamento: morte **culposa**, com a pena maior do art. 302, § 3º. **Leo** bebeu, entrou na **contramão** a 140 km/h, ouviu os pedidos do passageiro para parar e respondeu "se bater, bateu". Aí há elementos concretos de **dolo eventual**.
+:::
+
+:::atencao Consequência para a ocorrência
+O enquadramento final cabe ao Ministério Público e ao juiz. O policial ajuda registrando o que **viu**: marcas de frenagem, velocidade indicada por testemunhas, sinais de embriaguez, falas do condutor, se ele socorreu ou fugiu. São esses dados que depois separam a culpa do dolo.
+:::
+
+:::cp ce
+Provado que o motorista estava embriagado, presume-se o dolo eventual no homicídio cometido na direção do veículo.
+= E | Errado. O STF e o STJ rejeitam essa presunção. A embriaguez precisa vir acompanhada de circunstâncias que demonstrem a aceitação do resultado.
+:::
+
+# Resumo em pontos-chave
+
+- **Alternativo**: um ou outro. **Cumulativo**: um e depois outro. **Geral**: resultado vem no segundo ato.
+- **Especial fim de agir**: furto, art. 159, prevaricação, art. 288.
+- **Furto de uso**: atípico no CP, crime no **CPM** (art. 241).
+- **Premeditação** não qualifica o homicídio.
+- Vale o dolo do **momento** da conduta.
+- Trânsito: CTB, art. **302, § 3º** (álcool): 5 a 8 anos. Dolo eventual: **júri**.
+- Embriaguez **isolada** não presume dolo eventual.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+No dolo alternativo, o agente quer indistintamente um ou outro resultado.
+= C | Certo. Pode ser entre resultados, como ferir ou matar, ou entre pessoas, como atingir um rival ou outro.
+:::
+
+:::cp me
+Um jovem pega o carro do pai de um amigo sem autorização, dá uma volta de vinte minutos e o devolve intacto na mesma vaga, com o tanque cheio. Para a doutrina, o fato
+a) é furto consumado, pois houve subtração.
+b) é furto tentado, por causa da devolução.
+c) não é furto, porque falta a intenção de ter a coisa para si ou para outrem.
+d) é roubo de uso.
+e) é apropriação indébita.
+= C | É o furto de uso, atípico no Código Penal comum. Entre os requisitos estão o uso breve e a devolução espontânea e integral.
+:::
+
+:::cp ce
+O homicídio culposo na direção de veículo, cometido sob influência de álcool, tem pena de reclusão de cinco a oito anos.
+= C | Certo. É o art. 302, § 3º, do CTB, incluído pela Lei nº 13.546/2017.
+:::
+
+:::cp me
+Em relação ao racha em via pública com resultado morte, assinale a alternativa correta.
+a) O agente sempre responde apenas por infração administrativa.
+b) O CTB impede, em qualquer caso, o reconhecimento do dolo eventual.
+c) A pena é a do homicídio culposo simples do Código Penal.
+d) Se o agente assumiu o risco de matar, responde por homicídio doloso.
+e) A morte é tratada como contravenção penal.
+= D | O art. 308, § 2º, do CTB só se aplica se o agente não quis o resultado nem assumiu o risco. Havendo dolo eventual, a competência é do júri.
+:::
+
+:::cp ce
+O dolo que surge depois de um fato acidental transforma esse fato em crime doloso.
+= E | Errado. O dolo deve existir no momento da conduta. O posterior não modifica o que já aconteceu, embora uma nova conduta possa constituir outro crime.
+:::
+
+:::cp me
+No crime de associação criminosa, a expressão "para o fim específico de cometer crimes" representa
+a) elemento subjetivo especial do tipo.
+b) dolo eventual.
+c) elemento normativo da ilicitude.
+d) condição de punibilidade.
+e) culpa consciente.
+= A | É a finalidade que a lei exige além da vontade de se associar. Sem ela, a reunião de pessoas não configura o art. 288 do CP.
+:::
