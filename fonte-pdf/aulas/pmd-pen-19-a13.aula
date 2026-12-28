@@ -1,0 +1,209 @@
+---
+id: pmd-pen-19-a13
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Lei de Drogas (Lei nº 11.343/2006)
+etapa: 13
+total: 17
+rotulo: Aula
+titulo: Lei de Drogas XIII: flagrante, laudo, cadeia de custódia e destruição
+tempo: 60
+objetivos: Conhecer as providências do flagrante ; Diferenciar laudo provisório e definitivo ; Preservar a droga como prova ; Memorizar os prazos de destruição
+cobre: 975-19:13
+---
+# Introdução
+
+Droga apreendida é uma prova com vocação para problema: tem peso, tem cheiro, tem valor e desperta interesse demais. Por isso a lei acompanha o material desde o saco plástico da ocorrência até o forno. Entre um e outro há laudo, lacre, juiz, promotor e muito relógio.
+
+Esta aula organiza o caminho da **prova**: flagrante, laudos, custódia e destruição. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Comunicação ao juiz: **imediata**. Vista ao MP em **24 horas**.
+- Flagrante: basta o laudo de **constatação**.
+- Perito do laudo provisório **pode** fazer o definitivo.
+- Juiz determina a destruição em **10 dias**.
+- Delegado executa em **15 dias**, com **MP** e autoridade **sanitária**.
+- **Sem** flagrante: incineração em até **30 dias**.
+:::
+
+# As primeiras providências
+
+:::doc Lei nº 11.343/2006, art. 50, caput
+Art. 50. Ocorrendo prisão em flagrante, a autoridade de polícia judiciária fará, **imediatamente**, comunicação ao **juiz** competente, remetendo-lhe cópia do auto lavrado, do qual será dada vista ao órgão do **Ministério Público**, em **24 (vinte e quatro) horas**.
+:::
+
+Essa regra convive com o art. **306** do CPP: a comunicação alcança também a **família** ou pessoa indicada pelo preso, e a cópia do auto segue à **Defensoria Pública** se ele não informar advogado. O preso passa pela **audiência de custódia**.
+
+| Quem | O que faz |
+|---|---|
+| **Policial militar** | aborda, preserva, descreve e apresenta a ocorrência |
+| **Delegado** | lavra o auto e comunica o juiz |
+| **Perito** | examina a substância |
+| **Juiz** | analisa a prisão e o laudo provisório |
+
+:::cp ce
+Na prisão em flagrante por tráfico, o juiz competente deve ser comunicado imediatamente, e a vista ao Ministério Público ocorre em 24 horas.
+= C | Certo. São as regras do art. 50, caput, da Lei nº 11.343/2006.
+:::
+
+# Dois laudos, duas funções
+
+:::doc Lei nº 11.343/2006, art. 50, §§ 1º e 2º
+§ 1º Para efeito da lavratura do auto de prisão em flagrante e estabelecimento da materialidade do delito, é suficiente o **laudo de constatação** da natureza e quantidade da droga, firmado por **perito oficial** ou, na falta deste, por **pessoa idônea**.
+§ 2º O perito que subscrever o laudo a que se refere o § 1º deste artigo **não ficará impedido** de participar da elaboração do **laudo definitivo**.
+:::
+
+| | Laudo de **constatação** | Laudo **definitivo** |
+|---|---|---|
+| **Momento** | no flagrante | durante o processo |
+| **Serve para** | prender e denunciar | sustentar a condenação |
+| **Quem assina** | perito oficial ou, na falta, pessoa idônea | perito, conforme o CPP |
+
+Para o STJ, o laudo de constatação é **condição de procedibilidade**: sem ele, a acusação não tem base para começar (Jurisprudência em Teses, edição 131).
+
+:::atencao Questão aberta no STJ
+Se a droga foi apreendida, mas falta o laudo **definitivo**, a condenação é possível em algum caso? A 3ª Seção vai responder no Tema **1.437**, afetado em **20 de maio de 2026**. Até dezembro de 2026, a tese não havia sido fixada.
+:::
+
+:::cp me
+O laudo de constatação da natureza e da quantidade da droga
+a) só pode ser assinado por dois peritos oficiais.
+b) impede que o mesmo perito participe do laudo definitivo.
+c) é dispensável para oferecer a denúncia por tráfico.
+d) é suficiente para o auto de prisão em flagrante e pode ser firmado por pessoa idônea, na falta de perito oficial.
+e) deve ser feito pelo promotor de Justiça.
+= D | Os §§ 1º e 2º do art. 50 trazem essas regras. O perito que assina o provisório não fica impedido de elaborar o definitivo.
+:::
+
+# Cadeia de custódia
+
+O **CPP** define a cadeia de custódia como o conjunto de procedimentos que documenta a **história** do vestígio, do reconhecimento ao **descarte** (art. **158-A**). O agente público que reconhece o vestígio fica **responsável** por preservá-lo.
+
+O art. **158-D** exige recipientes **selados com lacres** de numeração **individualizada**. Se o lacre for rompido, a ficha registra **quem**, **quando**, **onde** e **por quê**, e o lacre antigo vai para dentro do novo recipiente.
+
+:::exemplo O saco que mudou de peso
+A equipe apreende três porções de cocaína, que constam como **32 gramas** no boletim. Na perícia chega um saco **sem lacre**, com **41 gramas**. Ninguém sabe explicar a diferença. O problema não é um detalhe de formulário: não há certeza de que o material examinado seja o **mesmo**.
+:::
+
+:::juris Falta de lacre tem consequência?
+No HC **653.515/RJ**, a 6ª Turma do STJ decidiu, em **2021**, que a irregularidade não anula a prova de forma **automática**. O juiz a confronta com as outras provas. No caso, a droga chegou à perícia **sem lacre**, em sacos de supermercado fechados com um nó, e o conjunto era fraco. O réu foi **absolvido** do tráfico, mantida a condenação por associação (Informativo 720).
+:::
+
+Regras práticas para a guarnição:
+
+- separar as porções por **local** onde foram encontradas;
+- fotografar **antes** de recolher, quando possível;
+- lacrar, anotar o **número** e quem entregou a quem;
+- evitar manusear sem **luva**;
+- descrever o que se **vê**: cor, forma, embalagem e quantidade aparente.
+
+:::cp ce
+Segundo o STJ, qualquer falha na cadeia de custódia torna a prova nula de forma automática.
+= E | Errado. A 6ª Turma, no HC 653.515/RJ, afirmou que a irregularidade deve ser avaliada com os demais elementos. Ela pode levar à absolvição, conforme o caso.
+:::
+
+:::cp ce
+O recipiente que guarda a droga apreendida deve ser selado com lacre de numeração individualizada.
+= C | Certo. É a exigência do art. 158-D, § 1º, do Código de Processo Penal, para garantir a inviolabilidade e a idoneidade do vestígio.
+:::
+
+# Destruição da droga
+
+A sequência depende de ter havido **flagrante**:
+
+| Situação | Quem determina ou executa | Prazo |
+|---|---|---|
+| **Com** flagrante | **juiz** certifica o laudo e **determina** | **10 dias** do recebimento do auto |
+| **Com** flagrante | **delegado** **executa** | **15 dias** |
+| **Sem** flagrante | destruição por **incineração** | até **30 dias** da apreensão |
+| **Plantação** ilícita | **delegado** destrói | **imediatamente** |
+
+Em todos os casos, guarda-se **amostra** para o laudo definitivo.
+
+:::doc Lei nº 11.343/2006, art. 50, §§ 4º e 5º
+§ 4º A destruição das drogas será executada pelo **delegado de polícia** competente no prazo de **15 (quinze) dias** na presença do **Ministério Público** e da **autoridade sanitária**.
+§ 5º O local será **vistoriado antes e depois** de efetivada a destruição das drogas referida no § 3º, sendo lavrado auto circunstanciado pelo delegado de polícia, certificando-se neste a destruição total delas.
+:::
+
+:::macete 10, 15, 30
+**Dez** para o juiz mandar.[[br]]**Quinze** para o delegado cumprir.[[br]]**Trinta** quando não houve flagrante.
+:::
+
+As **amostras** guardadas para contraprova são destruídas depois do fim do processo ou do arquivamento do inquérito, por decisão do juiz (art. **72**).
+
+:::cp me
+Em prisão em flagrante por tráfico, recebida a cópia do auto, o juiz certificará a regularidade formal do laudo de constatação e determinará a destruição da droga, com reserva de amostra, no prazo de
+a) 5 dias.
+b) 10 dias.
+c) 15 dias.
+d) 24 horas.
+e) 30 dias.
+= B | É o prazo do art. 50, § 3º. Os quinze dias pertencem à execução pelo delegado. Os trinta, à apreensão sem flagrante.
+:::
+
+:::cp ce
+A destruição da droga apreendida em flagrante é executada pelo delegado, na presença do Ministério Público e da autoridade sanitária.
+= C | Certo. É o que determina o art. 50, § 4º. O prazo para a execução é de quinze dias.
+:::
+
+# Plantações
+
+O art. **32** manda destruir as plantações ilícitas **imediatamente**, com recolhimento de quantidade para perícia e auto que descreva as condições e **delimite** o local. Se for usada **queimada**, há cuidados ambientais, mas a autorização **prévia** do órgão do Sisnama é **dispensada**. A terra pode ser **expropriada** (CF, art. 243).
+
+Quem primeiro localiza a plantação **não** deve arrancar tudo. Deve **isolar**, registrar e acionar a polícia judiciária.
+
+:::cp ce
+Encontrada plantação ilícita, sua destruição depende de sentença condenatória transitada em julgado.
+= E | Errado. O art. 32 determina a destruição imediata pelo delegado de polícia, com recolhimento de material suficiente para o exame pericial.
+:::
+
+# Resumo em pontos-chave
+- Flagrante: juiz **imediatamente**, MP em **24 horas**.
+- Laudo provisório: perito ou pessoa **idônea**.
+- Vestígio: **lacre** numerado e registro de cada passo.
+- Destruição: **10**, **15** e **30** dias.
+- Plantação: destruição **imediata**, com amostra.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A droga foi apreendida em terreno baldio, sem prisão em flagrante. Conforme a Lei nº 11.343/2006, a destruição será feita por
+a) enterramento, em 24 horas, sem amostra.
+b) incineração, em 15 dias, somente após a sentença.
+c) incineração, no prazo máximo de 30 dias contados da apreensão, com guarda de amostra.
+d) qualquer meio, em 90 dias.
+e) decisão exclusiva da Anvisa, em 60 dias.
+= C | A regra está no art. 50-A. A amostra permite o laudo definitivo e eventual contraprova.
+:::
+
+:::cp me
+Policial militar recolhe porções de droga em dois cômodos de uma casa. Para preservar a prova, a conduta adequada é
+a) misturar tudo em um só saco, para facilitar a pesagem.
+b) separar as porções por local, acondicioná-las em recipientes lacrados e numerados e registrar a entrega.
+c) guardar o material na viatura até o fim da semana.
+d) experimentar a substância para confirmar a natureza.
+e) entregar o material a um vizinho até a chegada da perícia.
+= B | A separação e o lacre numerado permitem identificar cada vestígio e rastrear quem teve sua posse, como pede a cadeia de custódia do CPP.
+:::
+
+:::cp ce
+A lei dispensa a guarda de amostra quando a droga apreendida em flagrante é destruída antes da sentença.
+= E | Errado. O art. 50, § 3º, determina a reserva da amostra necessária ao laudo definitivo. Sem ela, a prova da materialidade ficaria comprometida.
+:::
+
+:::cp ce
+O perito que assinou o laudo de constatação fica impedido de elaborar o laudo definitivo.
+= E | Errado. O art. 50, § 2º, afirma expressamente que não há impedimento.
+:::
+
+:::cp ce
+As amostras guardadas para contraprova podem ser destruídas depois de encerrado o processo criminal ou arquivado o inquérito policial, por determinação do juiz.
+= C | Certo. A previsão está no art. 72 da Lei nº 11.343/2006. O juiz age de ofício, por representação ou a requerimento do Ministério Público.
+:::

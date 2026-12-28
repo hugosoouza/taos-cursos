@@ -1,0 +1,219 @@
+---
+id: pmd-pen-19-a16
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Lei de Drogas (Lei nº 11.343/2006)
+etapa: 16
+total: 17
+rotulo: Aula
+titulo: Lei de Drogas XVI: abordagem, busca pessoal, busca domiciliar e competência
+tempo: 60
+objetivos: Aplicar a regra da fundada suspeita na busca pessoal ; Reconhecer quando a entrada em casa sem mandado é lícita ; Documentar a ocorrência com fatos objetivos ; Definir a Justiça competente para o tráfico
+cobre: 975-19:16
+---
+# Introdução
+
+"Ele estava em atitude suspeita" é uma frase curta, prática e péssima. Não conta o que a pessoa fez, não conta o que o policial viu e deixa o juiz com a tarefa de adivinhar. Em ocorrência de droga, a apreensão pode ser enorme e a prova, inútil, porque o problema estava no primeiro minuto.
+
+Esta aula trata da **abordagem**, da **busca pessoal**, da **busca domiciliar** e, no fim, de **quem julga** o tráfico. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Busca pessoal sem mandado: **fundada suspeita**, com dados **objetivos**.
+- Cor da pele, sexo, orientação sexual e aparência física **não** fundamentam busca.
+- Entrada em casa sem mandado: **fundadas razões** de flagrante, justificadas **depois**.
+- Achar a droga **não** conserta a entrada ilegal.
+- Consentimento do morador: quem prova é o **Estado**.
+- Tráfico **transnacional**: Justiça **Federal**.
+:::
+
+# Busca pessoal
+
+:::doc Código de Processo Penal, art. 244
+Art. 244. A busca pessoal **independerá de mandado**, no caso de **prisão** ou quando houver **fundada suspeita** de que a pessoa esteja na posse de **arma proibida** ou de **objetos ou papéis que constituam corpo de delito**, ou quando a medida for determinada **no curso de busca domiciliar**.
+:::
+
+O artigo traz **três** hipóteses de busca sem mandado:
+
+| Hipótese | Exemplo |
+|---|---|
+| **Prisão** | capturado em flagrante é revistado |
+| **Fundada suspeita** | pessoa entrega um pacote, recebe dinheiro e esconde outro na cintura |
+| Durante **busca domiciliar** | morador tenta guardar algo no bolso durante o mandado |
+
+A suspeita deve existir **antes** da revista. O resultado positivo não serve de justificativa para o que o policial ainda não sabia.
+
+:::juris Suspeita com motivo
+No RHC **158.580/BA**, julgado em **19 de abril de 2022**, a 6ª Turma do STJ considerou ilícita a busca baseada só na alegação genérica de "**atitude suspeita**", embora houvesse droga na mochila (Informativo 735).[[br]]No HC **208.240/SP**, julgado em **2024**, o Plenário do STF fixou que a busca sem mandado exige **elementos indiciários objetivos**. Ela **não** é lícita se motivada por raça, sexo, orientação sexual, cor da pele ou aparência física (Informativo 1.132).
+:::
+
+## Fuga ao ver a polícia
+
+No HC **877.943/MS**, de **18 de abril de 2024**, a 3ª Seção do STJ decidiu que **fugir correndo** ao avistar a guarnição, em via pública, é dado objetivo que **autoriza** a busca **pessoal** (Informativo 818). A conclusão depende de um relato **confiável** da fuga: quem correu, para onde e em que momento.
+
+:::atencao Tema pendente no STJ
+O Tema **1.441**, afetado em **29 de maio de 2026**, vai definir parâmetros para a fundada suspeita, inclusive em caso de denúncia anônima e de comportamento da pessoa abordada. Até dezembro de 2026, não havia tese.
+:::
+
+:::cp me
+Conforme o Código de Processo Penal e o STF, a busca pessoal sem mandado pode ser justificada por
+a) aparência física do abordado, se ele estiver em área com registro de tráfico.
+b) dados objetivos que indiquem a posse de arma proibida ou de objeto que constitua corpo de delito.
+c) alegação genérica de atitude suspeita, se a droga for encontrada em seguida.
+d) cor da pele, desde que somada ao horário noturno.
+e) ordem do comandante, ainda que sem motivo indicado.
+= B | O art. 244 do CPP exige fundada suspeita, e o HC 208.240 do STF pede elementos indiciários objetivos. A apreensão posterior não supre a falta de motivo anterior.
+:::
+
+:::cp ce
+Segundo a 3ª Seção do STJ, a fuga ao avistar a guarnição em via pública pode justificar a busca pessoal.
+= C | Certo. É o entendimento do HC 877.943/MS. O fato precisa ser descrito com clareza, porque é ele que sustenta a legalidade da revista.
+:::
+
+## Busca em mulher
+
+O art. **249** do CPP diz que a busca em mulher será feita por **outra mulher**, se isso não importar **retardamento** ou **prejuízo** da diligência. É a regra, com uma exceção estreita. A equipe deve chamar policial feminina sempre que possível e registrar o motivo quando não for.
+
+# Entrada em domicílio
+
+A Constituição protege a casa e abre exceções contadas (art. 5º, XI):
+
+| Situação | Horário |
+|---|---|
+| **Consentimento** do morador | qualquer |
+| **Flagrante delito** | dia ou noite |
+| **Desastre** ou **socorro** | dia ou noite |
+| **Determinação judicial** | durante o **dia** |
+
+Guardar droga para venda é crime **permanente**: o flagrante dura enquanto durar o depósito. Isso, porém, não libera a porta de qualquer casa.
+
+:::juris Fundadas razões
+No Tema **280** (RE **603.616**), de **2015**, o STF decidiu que a entrada forçada sem mandado só é lícita, **mesmo à noite**, se amparada em **fundadas razões**, justificadas **depois** do ato, que indiquem **flagrante** dentro da casa. O descumprimento pode gerar responsabilidade **disciplinar**, **civil** e **penal** do agente, além da **nulidade** dos atos.
+:::
+
+"Justificadas depois" significa que o controle vem depois. As razões precisam existir **antes** de a porta ser aberta.
+
+| Situação | O que decidiram os tribunais |
+|---|---|
+| Só **denúncia anônima** | exige averiguação antes: sozinha, não demonstra o flagrante |
+| **Fuga para dentro** de casa ao ver a guarnição | fundadas razões, para o Plenário do STF no RE **1.492.256** (2025) e para a 6ª Turma do STJ no HC **1.035.519/SP** (2026) |
+| **Consentimento** contestado | ônus da prova é do **Estado** (STJ, HC **598.051/SP**) |
+| Consentimento para **um** fim | não abre a casa a uma busca **irrestrita** (STJ, HC **924.393/SP**) |
+
+:::exemplo A geladeira que ninguém autorizou
+No HC **924.393/SP**, policiais entraram com permissão do morador para ver se havia uma pessoa em **cárcere privado**. Ela não estava lá. A equipe, então, abriu a **geladeira** e achou arma e munições. Houve **empate** na 6ª Turma do STJ, e prevaleceu a posição favorável ao acusado: a permissão valia só para conferir a denúncia, e a prova foi considerada **ilícita**.
+:::
+
+:::macete Consentimento que se sustenta
+Registre **quem** autorizou, **para quê** e **em que condições**. Sempre que possível, colha a autorização por **escrito**, com **testemunhas** e **gravação**. Pessoa algemada e cercada que "convidou a equipe a entrar" é uma história difícil de provar.
+:::
+
+:::cp ce
+A apreensão de grande quantidade de droga torna válida a entrada em domicílio feita sem mandado e sem indícios anteriores de flagrante.
+= E | Errado. Pelo Tema 280, as fundadas razões devem existir antes do ingresso. O sucesso da busca não corrige a falta delas.
+:::
+
+:::cp me
+Morador nega ter autorizado a entrada da guarnição em sua casa. Segundo o STJ, no HC 598.051/SP, a prova do consentimento cabe
+a) ao morador, que deve provar que disse não.
+b) ao vizinho mais próximo, como testemunha obrigatória.
+c) ao Estado, que deve demonstrar que a autorização foi livre e voluntária.
+d) ao defensor, no prazo de 24 horas.
+e) a ninguém, pois a palavra escrita no boletim é prova absoluta.
+= C | A 6ª Turma atribuiu o ônus ao Estado. A documentação da autorização protege o morador e também o policial.
+:::
+
+:::cp ce
+O mandado de busca domiciliar deve ser cumprido durante o dia, mas a entrada em caso de flagrante delito pode ocorrer à noite.
+= C | Certo. É a distinção do art. 5º, XI, da Constituição. No flagrante sem mandado, permanecem exigidas as fundadas razões do Tema 280.
+:::
+
+# Celular apreendido
+
+Apreender o aparelho **não** autoriza a guarnição a abrir conversas. O acesso aos dados pede **autorização judicial** ou **consentimento** válido do titular. A equipe deve preservar o aparelho, registrar **estado**, **lugar** e **hora** da apreensão e encaminhá-lo à polícia judiciária.
+
+:::cp ce
+Preso em flagrante por tráfico, o suspeito perde a proteção sobre os dados do celular, e o policial pode ler as conversas no local sem autorização.
+= E | Errado. A prisão não elimina a proteção dos dados. O acesso depende de decisão judicial ou de consentimento válido.
+:::
+
+# Quem julga o tráfico
+
+:::doc Lei nº 11.343/2006, art. 70
+Art. 70. O processo e o julgamento dos crimes previstos nos arts. **33 a 37** desta Lei, se caracterizado ilícito **transnacional**, são da competência da **Justiça Federal**.
+Parágrafo único. Os crimes praticados nos Municípios que **não sejam sede de vara federal** serão processados e julgados na **vara federal da circunscrição** respectiva.
+:::
+
+| Caso | Competência |
+|---|---|
+| Tráfico **dentro** do DF | Justiça do **Distrito Federal** |
+| Tráfico **entre Estados** ou com o DF | Justiça **estadual** ou do **DF** |
+| Tráfico **transnacional** | Justiça **Federal** |
+| Droga em lugar sob **administração militar**, art. 290 do CPM | Justiça **Militar** |
+
+Droga que chega do exterior pelos **correios** também vai para a Justiça Federal. A 3ª Seção do STJ, no CC **177.882/PR**, julgado em **26 de maio de 2021**, fixou a competência do juízo do **destino** da remessa, quando o endereço é conhecido (Informativo 698). A antiga Súmula **528**, que indicava o local da apreensão, foi **cancelada**.
+
+:::pegadinha Cruzou a divisa ou a fronteira
+**Divisa** entre Estados: aumento do art. **40, V**, e Justiça **estadual**.[[br]]**Fronteira** com outro país: aumento do art. **40, I**, e Justiça **Federal**.[[br]]A participação da Polícia Federal na investigação, sozinha, não muda quem julga.
+:::
+
+:::cp ce
+O tráfico de drogas entre Goiás e o Distrito Federal é da competência da Justiça Federal, por ultrapassar os limites de uma unidade da Federação.
+= E | Errado. O art. 70 reserva à Justiça Federal o tráfico transnacional. O interestadual segue na Justiça comum estadual ou do DF, com o aumento do art. 40, V.
+:::
+
+# O relato que sustenta a ocorrência
+
+| Frase fraca | Relato útil |
+|---|---|
+| "Atitude suspeita" | "às 21h10, entregou um invólucro a um ciclista e recebeu uma cédula" |
+| "Local conhecido pelo tráfico" | "a equipe observou três trocas em doze minutos, do outro lado da rua" |
+| "Entrada franqueada" | "Conceição, moradora, leu e assinou a autorização, na presença de duas testemunhas" |
+| "Tentou se evadir" | "ao ver a viatura, correu 40 metros e lançou uma sacola no telhado" |
+
+O relato só vale se for **verdadeiro**. Enfeitar a ocorrência troca uma falha de abordagem por um crime do próprio agente.
+
+# Resumo em pontos-chave
+- Busca pessoal: fundada suspeita **anterior** e **objetiva**.
+- Domicílio: fundadas razões de **flagrante**, com controle posterior.
+- Consentimento: ônus do **Estado** e limite na **finalidade**.
+- Celular: apreender é uma coisa, **acessar** é outra.
+- Transnacional: Justiça **Federal**. Interestadual: Justiça **estadual** ou do DF.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Encomenda com droga é enviada de outro país, pelos correios, a endereço conhecido no Brasil, e é apreendida durante o trajeto. Segundo o CC 177.882/PR, do STJ, a competência é do juízo
+a) federal do local de destino da remessa.
+b) estadual do local da apreensão.
+c) federal do Distrito Federal, em qualquer caso.
+d) militar do Estado de destino.
+e) escolhido pelo delegado que preside o inquérito.
+= A | O envio do exterior caracteriza transnacionalidade. A 3ª Seção escolheu o destino, porque ali a investigação encontra com mais facilidade os envolvidos.
+:::
+
+:::cp ce
+Uma denúncia anônima, sem qualquer averiguação, basta para a entrada sem mandado na casa apontada.
+= E | Errado. A informação anônima pode iniciar diligências. Sozinha, não demonstra as fundadas razões de flagrante exigidas no Tema 280.
+:::
+
+:::cp ce
+A busca pessoal pode ocorrer sem mandado quando for determinada no curso de busca domiciliar.
+= C | Certo. É uma das hipóteses expressas do art. 244 do Código de Processo Penal, ao lado da prisão e da fundada suspeita.
+:::
+
+:::cp me
+Durval vê a guarnição na calçada, corre para dentro de casa e tranca a porta. Conforme decisões recentes do Plenário do STF e da 6ª Turma do STJ, a fuga
+a) impede qualquer ação policial até a manhã seguinte.
+b) equivale a consentimento expresso do morador.
+c) transfere a competência para a Justiça Federal.
+d) dispensa o registro dos fatos no boletim.
+e) pode constituir fundadas razões para o ingresso sem mandado.
+= E | Foi o que decidiram o STF, no RE 1.492.256, e a 6ª Turma do STJ, no HC 1.035.519/SP. O controle posterior continua, e o relato precisa mostrar a sequência dos fatos.
+:::
