@@ -1,0 +1,228 @@
+---
+id: pmd-const-4-a26
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 26
+total: 27
+rotulo: Aula
+titulo: Direitos Políticos II: inelegibilidades, perda e suspensão
+tempo: 60
+objetivos: Diferenciar inelegibilidade absoluta e relativa ; Aplicar as regras de reeleição, renúncia e parentesco ; Conhecer a situação do militar candidato ; Distinguir perda e suspensão dos direitos políticos
+cobre: 20838-4:26
+---
+# Introdução
+
+O governador quer concorrer de novo, a esposa quer ser deputada, o cunhado quer ser prefeito e o sargento da escolta quer ser vereador. O almoço de domingo dessa família dá uma prova inteira de **inelegibilidades**.
+
+Depois delas, a aula trata do que **tira** os direitos políticos de alguém, com um inciso **novo** de dezembro de 2026. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Reeleição:** chefe do Executivo, por **um único** período seguido.
+- **Outro cargo:** o chefe do Executivo **renuncia** até **6 meses** antes.
+- **Militar:** menos de **10** anos, **afasta-se**; mais de **10**, é **agregado**.
+- **Cassação** de direitos políticos é **proibida**. Há **perda** e **suspensão**.
+:::
+
+# Inelegibilidade absoluta e relativa
+
+:::doc Constituição, art. 14, § 4º
+São inelegíveis os **inalistáveis** e os **analfabetos**.
+:::
+
+| Tipo | Alcance | Quem |
+|---|---|---|
+| **Absoluta** | para **qualquer** cargo | inalistáveis (**estrangeiros** e **conscritos**) e **analfabetos** |
+| **Relativa** | para **certos** cargos ou situações | chefes do Executivo, parentes, casos da lei complementar |
+
+:::pegadinha Outros casos só por lei complementar
+A Constituição permite criar **outras** inelegibilidades, mas por **lei complementar** (§ 9º). É a LC nº **64/1990**, alterada pela LC nº **135/2010**, a **Lei da Ficha Limpa**, e pela LC nº **219/2025**. Lei **ordinária** não serve.
+:::
+
+:::cp ce
+Lei ordinária pode estabelecer novos casos de inelegibilidade para proteger a probidade administrativa.
+= E | Errado. O art. 14, § 9º, exige lei complementar. A matéria está na Lei Complementar nº 64/1990 e em suas alterações.
+:::
+
+# O chefe do Executivo
+
+| Situação | Regra |
+|---|---|
+| Mesmo cargo | **uma** reeleição para o período **seguinte** (§ 5º) |
+| **Outro** cargo | **renúncia** até **6 meses** antes (§ 6º) |
+| Quem o **sucedeu ou substituiu** no curso do mandato | também só **uma** reeleição |
+
+:::macete Mesmo lugar fica, outro lugar larga
+Para o **mesmo** cargo, continua no posto. Para **outro**, **renuncia** seis meses antes.
+:::
+
+:::exemplo Governador com planos
+Governador em **primeiro** mandato quer a reeleição: disputa **sem** renunciar. Se preferir o **Senado**, deve **renunciar** até seis meses antes. No fim do **segundo** mandato seguido, não pode disputar o **terceiro**.
+:::
+
+:::pegadinha Prefeito que muda de cidade
+Depois de dois mandatos seguidos, o prefeito não pode disputar a prefeitura do **município vizinho**. O STF proibiu a figura do prefeito **itinerante** (**RE 637.485**).
+:::
+
+:::pegadinha Só o Executivo
+Limite de reeleição existe para **chefe do Executivo**. **Deputado, senador e vereador** podem reeleger-se sem limite e não precisam renunciar para disputar outro cargo.
+:::
+
+:::cp ce
+O Governador que pretenda concorrer à reeleição deve renunciar ao mandato até seis meses antes do pleito.
+= E | Errado. A renúncia é exigida para concorrer a outros cargos (art. 14, § 6º). Para a reeleição, ele permanece no cargo.
+:::
+
+# Os parentes
+
+:::doc Constituição, art. 14, § 7º
+São inelegíveis, no **território de jurisdição** do titular, o **cônjuge** e os **parentes** consanguíneos ou afins, até o **segundo grau** ou por adoção, do Presidente da República, de Governador de Estado ou Território, do Distrito Federal, de Prefeito ou de quem os haja **substituído** dentro dos **seis meses** anteriores ao pleito, **salvo** se já **titular de mandato eletivo** e candidato à **reeleição**.
+:::
+
+| Parente | Grau | Atingido |
+|---|---|---|
+| Pais, filhos, sogros, enteados | **1º** | **sim** |
+| Avós, netos, **irmãos**, **cunhados** | **2º** | **sim** |
+| **Tios, sobrinhos** | 3º | **não** |
+| **Primos** | 4º | **não** |
+
+:::pegadinha Território é a chave
+A inelegibilidade vale no **território** do titular. Parente de **prefeito** fica impedido no **município**. De **governador**, no **Estado inteiro**, inclusive para prefeito e vereador. Do **Presidente**, no **país**.
+:::
+
+:::pegadinha Divórcio de conveniência
+A separação ou o divórcio **no curso do mandato** **não** afasta a inelegibilidade (**Súmula Vinculante 18**). No caso de **morte** do titular, o STF entende que a súmula não se aplica (**RE 758.461**).
+:::
+
+:::exemplo O almoço de domingo
+Governador do Estado X. A **esposa**, sem mandato, quer ser deputada estadual em X: **inelegível**. O **irmão**, que já é deputado estadual, quer a **reeleição**: **pode**. O **primo** quer ser prefeito: **pode**. A **filha** quer ser vereadora em outro Estado: **pode**.
+:::
+
+:::cp me
+Irmã de governador, sem mandato eletivo, pretende candidatar-se a prefeita de município do mesmo Estado. Ela é
+a) inelegível, pois é parente de segundo grau do governador e o município está no território dele.
+b) elegível, pois a restrição alcança apenas cônjuge e filhos.
+c) elegível, pois o cargo é municipal.
+d) inelegível em todo o território nacional.
+e) elegível, se o governador se licenciar.
+= A | O art. 14, § 7º, vai até o segundo grau e se limita ao território de jurisdição do titular, que inclui todos os municípios do Estado.
+:::
+
+:::cp ce
+O primo do prefeito é inelegível no município em que este exerce o mandato.
+= E | Errado. O primo é parente de quarto grau. A inelegibilidade reflexa alcança os parentes até o segundo grau.
+:::
+
+# O militar candidato
+
+:::doc Constituição, art. 14, § 8º
+O militar **alistável** é **elegível**, atendidas as seguintes condições: I - se contar **menos de dez anos** de serviço, deverá **afastar-se da atividade**; II - se contar **mais de dez anos** de serviço, será **agregado** pela autoridade superior e, se **eleito**, passará automaticamente, no ato da **diplomação**, para a **inatividade**.
+:::
+
+| Tempo de serviço | Para concorrer | Se perder | Se vencer |
+|---|---|---|---|
+| **Menos de 10** anos | **afasta-se** em definitivo | não volta | assume o mandato, já fora |
+| **Mais de 10** anos | é **agregado** | **volta** à atividade | vai para a **inatividade** na **diplomação** |
+
+:::macete Menos de dez, dá adeus; mais de dez, dá um tempo
+Com **menos** de dez anos, a saída é **definitiva**. Com **mais** de dez, a agregação é **temporária** e só vira inatividade com a vitória.
+:::
+
+:::pegadinha Militar e partido
+O militar **em serviço ativo** não pode estar **filiado** a partido (art. 142, § 3º, V). Para concorrer, a Justiça Eleitoral aceita o registro da candidatura pelo partido após a escolha em **convenção**, sem a filiação **prévia**.
+:::
+
+:::pegadinha Diplomação, e não posse
+A passagem à inatividade ocorre na **diplomação**. Item que diz *"na posse"* ou *"no registro da candidatura"* está errado.
+:::
+
+:::cp ce
+O militar com mais de dez anos de serviço que se candidata é agregado e, se eleito, passa para a inatividade no ato da diplomação.
+= C | Certo. É o art. 14, § 8º, II. Se não for eleito, a agregação termina e ele retorna à atividade.
+:::
+
+:::cp ce
+O militar com cinco anos de serviço que se candidata e perde a eleição retorna automaticamente à atividade.
+= E | Errado. Com menos de dez anos, o afastamento é definitivo, segundo o STF. O retorno é próprio de quem foi agregado.
+:::
+
+# Perda e suspensão
+
+:::doc Constituição, art. 15
+É **vedada a cassação** de direitos políticos, cuja **perda ou suspensão** só se dará nos casos de: I - **cancelamento da naturalização** por sentença transitada em julgado; II - **incapacidade civil absoluta**; III - **condenação criminal** transitada em julgado, enquanto durarem seus efeitos; **III-A** - **prisão provisória**, durante o período de recolhimento; IV - **recusa** de cumprir obrigação a todos imposta ou prestação alternativa, nos termos do art. 5º, VIII; V - **improbidade administrativa**, nos termos do art. 37, § 4º.
+:::
+
+| Hipótese | Classificação |
+|---|---|
+| Cancelamento da **naturalização** | **perda** |
+| **Recusa** de obrigação e da prestação alternativa | **perda** para parte da doutrina; **suspensão** na Lei nº 8.239/1991 |
+| **Incapacidade** civil absoluta | **suspensão** |
+| **Condenação criminal** definitiva | **suspensão** |
+| **Prisão provisória** | **suspensão** |
+| **Improbidade** | **suspensão** |
+
+:::atencao O preso provisório não vota mais
+Até 2026, o preso **sem** condenação definitiva conservava os direitos políticos e podia votar. A Emenda nº **142/2026** incluiu o inciso **III-A**: durante o **recolhimento**, os direitos ficam **suspensos**. Solto, volta a tê-los.
+:::
+
+:::macete Cassar nunca
+**Cassação** lembra regime de força: é **proibida**. **Perda** não tem prazo. **Suspensão** tem fim.
+:::
+
+:::pegadinha Condenado em regime aberto
+A suspensão dura **enquanto durarem os efeitos** da condenação, qualquer que seja o regime. Mesmo quem cumpre pena **restritiva de direitos** fica com os direitos políticos suspensos (**Tema 370** do STF).
+:::
+
+:::cp ce
+Durante o período de recolhimento, a prisão provisória suspende os direitos políticos.
+= C | Certo. É o art. 15, III-A, incluído pela Emenda nº 142/2026. Cessado o recolhimento, os direitos são restabelecidos.
+:::
+
+:::cp ce
+Os direitos políticos podem ser cassados em caso de improbidade administrativa.
+= E | Errado. A cassação é vedada pelo art. 15. A improbidade leva à suspensão, na forma do art. 37, § 4º.
+:::
+
+# A lei eleitoral espera um ano
+
+:::doc Constituição, art. 16
+A lei que alterar o **processo eleitoral** entrará em **vigor** na data de sua **publicação**, **não se aplicando** à eleição que ocorra até **um ano** da data de sua **vigência**.
+:::
+
+:::pegadinha Vigora já, aplica-se depois
+A lei entra em vigor **na hora**. O que espera **um ano** é a **aplicação** à eleição. O item troca os dois verbos.
+:::
+
+# Resumo em pontos-chave
+
+- **Absoluta:** inalistáveis e analfabetos.
+- **Reeleição:** uma, sem renúncia. **Outro cargo:** renúncia em 6 meses.
+- **Parentes:** até o 2º grau, no território.
+- **Militar:** menos de 10 afasta-se; mais de 10, agregação.
+- **Cassação:** proibida.
+- **Preso provisório:** direitos suspensos durante o recolhimento.
+- **Anualidade:** vigora já, aplica-se após um ano.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Constitui hipótese de perda dos direitos políticos
+a) a condenação criminal transitada em julgado.
+b) a prisão provisória.
+c) a condenação por improbidade administrativa.
+d) o cancelamento da naturalização por sentença transitada em julgado.
+e) a incapacidade civil absoluta.
+= D | Sem a nacionalidade, desaparece a base dos direitos políticos. As demais hipóteses são de suspensão, porque cessam com o fim da causa.
+:::
+
+:::cp ce
+A lei que alterar o processo eleitoral só entra em vigor um ano após a publicação.
+= E | Errado. Entra em vigor na data da publicação. Apenas não se aplica à eleição que ocorra até um ano da vigência.
+:::
