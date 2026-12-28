@@ -1,0 +1,212 @@
+---
+id: pmd-dh-13-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direitos Humanos
+materia_curta: Direitos Humanos
+assunto: Direitos Humanos na Constituição
+etapa: 03
+total: 5
+rotulo: Aula
+titulo: Bloco de constitucionalidade, controle de convencionalidade e federalização
+tempo: 60
+objetivos: Explicar o bloco de constitucionalidade ; Diferenciar controle de constitucionalidade e de convencionalidade ; Saber quando o caso vai à Justiça Federal ; Conhecer a relação com o Tribunal Penal Internacional
+cobre: 20838-13:3
+---
+# Introdução
+
+Uma lei brasileira pode passar no teste da Constituição e ser reprovada em outro, o dos **tratados**. É como o carro que está com o licenciamento em dia e não passa na vistoria de freios. Os dois exames existem, são diferentes e podem barrar a mesma lei.
+
+A aula reúne quatro ideias de nome comprido e lógica simples. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Bloco de constitucionalidade:** tudo o que serve de **parâmetro** com força constitucional.
+- **Controle de convencionalidade:** lei comparada com **tratado** de direitos humanos.
+- **Federalização:** só o **PGR** pede, só o **STJ** decide.
+- **TPI:** o Brasil se **submete** à sua jurisdição (art. 5º, § 4º).
+:::
+
+# Bloco de constitucionalidade
+
+É o conjunto de normas que, somado ao texto da Constituição, serve de **medida** para julgar as leis.
+
+| Faz parte do bloco | Fica fora |
+|---|---|
+| **Texto** da Constituição, inclusive o ADCT | leis comuns |
+| **Princípios** implícitos | tratados sobre comércio |
+| Tratados de direitos humanos aprovados com **rito de emenda** | tratados de direitos humanos **supralegais**, na posição do STF |
+
+:::exemplo A régua que cresceu
+Antes, a régua do juiz constitucional tinha só o texto de 1988. Com a Convenção sobre os Direitos das Pessoas com **Deficiência**, a régua ficou **maior**: o STF usou a Convenção para confirmar que escolas particulares devem **incluir** alunos com deficiência sem cobrança adicional (ADI **5.357**).
+:::
+
+:::macete Bloco é mala
+Na mala da Constituição só viaja o que tem **bilhete de emenda**: o rito do art. 5º, § 3º. O tratado supralegal viaja no assento ao lado.
+:::
+
+:::cp ce
+Os tratados de direitos humanos aprovados pelo rito do art. 5º, § 3º, integram o bloco de constitucionalidade.
+= C | Certo. Eles equivalem a emendas constitucionais. Podem servir de parâmetro no controle de constitucionalidade das leis.
+:::
+
+# Controle de convencionalidade
+
+É a verificação da compatibilidade entre uma norma interna e os **tratados de direitos humanos** em vigor no País.
+
+| | **Constitucionalidade** | **Convencionalidade** |
+|---|---|---|
+| Parâmetro | **Constituição** e bloco | **tratado** de direitos humanos |
+| Quem faz | juízes e tribunais | juízes e tribunais **internos** e a **Corte Interamericana** |
+| Efeito | norma **inválida** | norma **sem aplicação**, paralisada |
+| Origem | direito constitucional | jurisprudência da Corte Interamericana; caso **Almonacid Arellano**, **2006** |
+
+- **Controle interno**, também chamado de **difuso**: qualquer juiz deve deixar de aplicar a lei contrária ao tratado.
+- **Controle internacional**: a palavra final sobre a Convenção Americana é da **Corte Interamericana**.
+
+:::pegadinha A lei precisa passar nos dois
+**Dupla compatibilidade:** a lei deve respeitar a Constituição **e** os tratados. Passar em um teste não dispensa o outro.
+:::
+
+:::exemplo Audiência de custódia
+O Pacto de São José manda conduzir a pessoa presa, **sem demora**, à presença de um juiz (art. 7º, item 5). A lei brasileira nada dizia. Com base nesse tratado, o Judiciário implantou as audiências em **2015**. Só depois, em **2019**, elas entraram no Código de Processo Penal.
+:::
+
+:::cp me
+A verificação da compatibilidade entre uma lei interna e a Convenção Americana sobre Direitos Humanos denomina-se controle de
+a) convencionalidade.
+b) constitucionalidade concentrado.
+c) legalidade estrita.
+d) recepção constitucional.
+e) admissibilidade recursal.
+= A | O parâmetro é o tratado de direitos humanos. Quando o parâmetro é a Constituição, o controle é de constitucionalidade.
+:::
+
+:::cp ce
+Somente a Corte Interamericana pode realizar o controle de convencionalidade.
+= E | Errado. Os juízes e tribunais nacionais também devem fazê-lo, deixando de aplicar normas internas contrárias aos tratados de direitos humanos.
+:::
+
+# Dois casos para comparar
+
+| Tema | Argumento do tratado | O que se decidiu |
+|---|---|---|
+| **Desacato** | liberdade de expressão, art. 13 do Pacto | continua **crime**: STF, ADPF **496** (2020) |
+| **Diploma** de jornalista | liberdade de expressão, art. 13 | exigência **afastada**: STF, RE **511.961** (2009) |
+
+:::pegadinha Desacato segue no Código Penal
+A Comissão Interamericana critica o crime. Mesmo assim, o STF considerou o art. **331** do Código Penal **compatível** com a Constituição. Crítica **dura** ao serviço não é desacato. O crime exige **ofensa** ao funcionário no exercício da função ou em razão dela.
+:::
+
+:::exemplo Reclamar não é desacatar
+*Essa blitz só atrapalha quem trabalha!* é **crítica**, ainda que ríspida. Xingar o policial com palavra ofensiva, por causa da função, pode configurar **desacato**. A diferença está na intenção de **menosprezar** a função.
+:::
+
+:::cp ce
+O STF considerou o crime de desacato incompatível com a Constituição.
+= E | Errado. Na ADPF 496, o tribunal decidiu que o art. 331 do Código Penal foi recebido pela Constituição de 1988.
+:::
+
+# Federalização de graves violações
+
+:::doc Constituição, art. 109, § 5º
+Nas hipóteses de **grave violação de direitos humanos**, o **Procurador-Geral da República**, com a finalidade de assegurar o cumprimento de obrigações decorrentes de **tratados internacionais** de direitos humanos dos quais o Brasil seja parte, poderá suscitar, perante o **Superior Tribunal de Justiça**, em **qualquer fase** do inquérito ou processo, **incidente de deslocamento de competência** para a **Justiça Federal**.
+:::
+
+| Pergunta | Resposta |
+|---|---|
+| Quem pede? | **só** o **PGR** |
+| Quem decide? | **STJ** |
+| Quando? | **qualquer fase** do inquérito ou do processo |
+| Para onde vai? | **Justiça Federal** |
+| O que se exige, segundo o STJ? | **grave violação**, risco de **responsabilização internacional** e **incapacidade** das instâncias locais |
+
+:::macete PGR pede, STJ decide, JF julga
+Três siglas em ordem. Trocar o **STJ** pelo **STF** é a alteração mais simples de fazer no item.
+:::
+
+:::exemplo O primeiro caso aceito
+O advogado **Manoel Mattos**, que denunciava grupos de extermínio na divisa entre a Paraíba e Pernambuco, foi morto em **2009**. Em **2010**, o STJ aceitou o deslocamento para a Justiça Federal (IDC **2**). Antes, no caso da missionária **Dorothy Stang** (IDC **1**), o pedido foi **negado**, porque as autoridades locais estavam atuando.
+:::
+
+:::cp me
+O incidente de deslocamento de competência por grave violação de direitos humanos é
+a) suscitado pela Defensoria Pública perante o STF.
+b) decretado de ofício pelo juiz estadual.
+c) suscitado pelo Governador perante o TRF.
+d) suscitado pelo Procurador-Geral da República perante o STJ.
+e) requerido pela vítima perante a Corte Interamericana.
+= D | É o art. 109, § 5º. O deslocamento leva o caso à Justiça Federal e pode ocorrer em qualquer fase do inquérito ou processo.
+:::
+
+:::cp ce
+O deslocamento de competência só pode ser pedido depois da sentença de primeiro grau.
+= E | Errado. A Constituição permite o pedido em qualquer fase do inquérito ou do processo.
+:::
+
+# Tribunal Penal Internacional
+
+| Item | Regra |
+|---|---|
+| Criação | **Estatuto de Roma**, 1998; no Brasil, Decreto nº **4.388/2002** |
+| Sede | **Haia**, Países Baixos |
+| Julga | **pessoas**, e não Estados |
+| Crimes | genocídio, contra a humanidade, de guerra e agressão |
+| Atuação | **complementar** à Justiça nacional |
+| Idade | não julga quem tinha menos de **18** anos no fato |
+
+- **Entrega** não é **extradição**. Entrega-se a pessoa ao **Tribunal**. Extradita-se para outro **Estado**.
+
+:::pegadinha Corte e Tribunal
+**Corte Interamericana:** julga **Estados**, na Costa Rica. **Tribunal Penal Internacional:** julga **pessoas**, em Haia.
+:::
+
+:::cp ce
+O Tribunal Penal Internacional julga Estados que violam a Convenção Americana sobre Direitos Humanos.
+= E | Errado. Ele julga pessoas, por crimes como genocídio. Os Estados respondem perante a Corte Interamericana.
+:::
+
+# Resumo em pontos-chave
+
+- **Bloco:** Constituição mais tratados com rito de emenda.
+- **Convencionalidade:** lei contra tratado de direitos humanos.
+- **Dupla compatibilidade:** Constituição e tratados.
+- **Desacato:** continua crime, segundo o STF.
+- **Federalização:** PGR pede, STJ decide, Justiça Federal julga.
+- **TPI:** pessoas, Haia, atuação complementar.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Uma lei pode ser compatível com a Constituição e, ainda assim, contrariar tratado de direitos humanos.
+= C | Certo. São dois exames distintos. A lei reprovada no controle de convencionalidade deixa de ser aplicada.
+:::
+
+:::cp me
+Julga pessoas acusadas de genocídio, de forma complementar à Justiça de cada país,
+a) a Corte Interamericana de Direitos Humanos.
+b) a Comissão Interamericana de Direitos Humanos.
+c) o Conselho de Direitos Humanos da ONU.
+d) a Corte Internacional de Justiça.
+e) o Tribunal Penal Internacional.
+= E | A competência vem do Estatuto de Roma. A Corte Internacional de Justiça, também em Haia, julga disputas entre Estados.
+:::
+
+:::cp ce
+O juiz de primeiro grau pode deixar de aplicar lei contrária ao Pacto de São José da Costa Rica.
+= C | Certo. É o controle difuso de convencionalidade, dever de todos os juízes, segundo a Corte Interamericana.
+:::
+
+:::cp ce
+O Governador do Distrito Federal pode suscitar o incidente de deslocamento de competência ao STJ.
+= E | Errado. A iniciativa é exclusiva do Procurador-Geral da República, conforme o art. 109, § 5º, da Constituição.
+:::
+
+:::cp ce
+A entrega de uma pessoa ao Tribunal Penal Internacional distingue-se da extradição.
+= C | Certo. A extradição ocorre entre Estados. A entrega é feita ao próprio Tribunal, a cuja jurisdição o Brasil se submete.
+:::

@@ -1,0 +1,212 @@
+---
+id: pmd-dh-13-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direitos Humanos
+materia_curta: Direitos Humanos
+assunto: Direitos Humanos na Constituição
+etapa: 05
+total: 5
+rotulo: Aula
+titulo: Tratados e controle de convencionalidade: questões comentadas
+tempo: 60
+objetivos: Resolver casos de conflito entre lei e tratado ; Fixar bloco de constitucionalidade ; Treinar a federalização ; Diferenciar Corte, Comissão e TPI
+cobre: 20838-13:5
+---
+# Introdução
+
+A aula anterior testou a **memória**. Esta testa o **raciocínio**: situações em que uma lei bate de frente com um tratado, um caso muda de Justiça e alguém precisa ser julgado em Haia. São histórias curtas, com a mesma lógica das questões mais longas.
+
+Os itens foram escritos para este curso e **não** reproduzem prova anterior. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Identifique o **tratado**: é de direitos humanos?
+- Identifique o **rito**: teve 2 turnos e 3/5?
+- Identifique o **órgão**: STJ, STF, Corte ou TPI?
+- Só depois leia as alternativas.
+:::
+
+# Parte 1: lei contra tratado
+
+| Conflito | Resultado |
+|---|---|
+| Lei e tratado com **força de emenda** | lei **inconstitucional** |
+| Lei e tratado **supralegal** | lei **paralisada** (inconvencional) |
+| Lei e tratado **comum** | resolve-se, em regra, por **data** e **especialidade** |
+| **Constituição** e tratado supralegal | prevalece a **Constituição**; as **leis** é que podem ficar paralisadas |
+
+:::exemplo Caso da escola
+Uma lei estadual autoriza escolas particulares a **recusar** alunos com deficiência. A Convenção sobre os Direitos das Pessoas com Deficiência, com força de **emenda**, proíbe. A lei é **inconstitucional**.
+:::
+
+:::cp ce
+A lei que contraria tratado de direitos humanos aprovado com rito de emenda pode ser declarada inconstitucional.
+= C | Certo. O tratado equivale a emenda e integra o bloco de constitucionalidade. Serve de parâmetro inclusive no controle concentrado.
+:::
+
+:::cp ce
+A incompatibilidade entre lei e tratado supralegal provoca a revogação da Constituição no ponto.
+= E | Errado. A Constituição permanece no topo. O tratado supralegal apenas impede a aplicação das leis que lhe sejam contrárias.
+:::
+
+:::cp me
+Um juiz deixa de aplicar lei ordinária por contrariar a Convenção Americana sobre Direitos Humanos. Ele realizou controle
+a) concentrado de constitucionalidade.
+b) difuso de convencionalidade.
+c) preventivo de legalidade.
+d) político de conveniência.
+e) administrativo de mérito.
+= B | Qualquer juiz pode realizá-lo no caso concreto. O parâmetro usado foi um tratado, e não o texto da Constituição.
+:::
+
+# Parte 2: bloco de constitucionalidade
+
+| Norma | No bloco? |
+|---|---|
+| Preâmbulo | **não** tem força normativa, segundo o STF |
+| Corpo permanente e ADCT | **sim** |
+| Convenção sobre Pessoas com Deficiência | **sim** |
+| Pacto de São José | **não**, na posição do STF |
+| Código Penal | **não** |
+
+:::cp ce
+O preâmbulo da Constituição tem força normativa e serve de parâmetro para declarar leis inconstitucionais.
+= E | Errado. O STF, na ADI 2.076, afirmou que o preâmbulo não tem força normativa. Ele indica valores e a orientação política do texto.
+:::
+
+:::cp ce
+A Convenção Interamericana contra o Racismo foi aprovada pelo rito do art. 5º, § 3º.
+= C | Certo. Ela foi promulgada pelo Decreto nº 10.932/2022, com força equivalente à de emenda constitucional.
+:::
+
+:::cp me
+Integra o bloco de constitucionalidade brasileiro
+a) o Código de Processo Penal.
+b) a Lei de Execução Penal.
+c) o tratado bilateral de comércio.
+d) o Tratado de Marraqueche.
+e) o regimento interno do STF.
+= D | Ele foi aprovado pelo rito das emendas. As demais normas são infraconstitucionais e não servem de parâmetro.
+:::
+
+:::pegadinha Supralegal tem prestígio, mas fica fora do bloco
+Parte da doutrina defende que **todo** tratado de direitos humanos tem nível constitucional, com base no art. 5º, **§ 2º**. A posição do **STF** é outra. Em item sobre a **jurisprudência**, siga o STF.
+:::
+
+# Parte 3: federalização
+
+:::exemplo Caso da investigação parada
+Defensores de direitos humanos são mortos em série. O inquérito estadual não anda, e um organismo internacional cobra providências. O **PGR** pede ao **STJ** o deslocamento. Se aceito, o caso vai para a **Justiça Federal**, e a investigação passa à **Polícia Federal**.
+:::
+
+:::cp ce
+O deslocamento de competência exige grave violação de direitos humanos.
+= C | Certo. O STJ também exige risco de responsabilização internacional do Brasil e demonstração da incapacidade das instâncias locais.
+:::
+
+:::cp ce
+A competência para decidir sobre o incidente de deslocamento é do Supremo Tribunal Federal.
+= E | Errado. O art. 109, § 5º, atribui a decisão ao Superior Tribunal de Justiça. A iniciativa cabe ao Procurador-Geral da República.
+:::
+
+:::cp me
+Aceito o incidente de deslocamento de competência, o processo passa a tramitar
+a) na Justiça Militar da União.
+b) na Corte Interamericana.
+c) no Tribunal Penal Internacional.
+d) no Conselho Nacional de Justiça.
+e) na Justiça Federal.
+= E | O objetivo é assegurar o cumprimento de obrigações internacionais assumidas pelo Brasil, com atuação do Ministério Público Federal.
+:::
+
+# Parte 4: cada órgão no seu lugar
+
+| Órgão | Sistema | Quem é julgado ou avaliado |
+|---|---|---|
+| **Comissão** Interamericana | OEA, **Washington** | recebe **petições** contra Estados |
+| **Corte** Interamericana | OEA, **San José** | **Estados** |
+| **Corte Internacional de Justiça** | ONU, **Haia** | disputas entre **Estados** |
+| **Tribunal Penal Internacional** | independente, **Haia** | **pessoas** |
+
+:::macete Haia tem dois endereços
+Na mesma cidade: a Corte Internacional de **Justiça**, para **países**, e o Tribunal **Penal**, para **gente**.
+:::
+
+:::cp ce
+Uma pessoa pode apresentar petição à Comissão Interamericana de Direitos Humanos.
+= C | Certo. O art. 44 do Pacto de São José admite petições de qualquer pessoa, grupo ou entidade não governamental reconhecida.
+:::
+
+:::cp ce
+Qualquer pessoa pode submeter diretamente um caso à Corte Interamericana.
+= E | Errado. Pelo art. 61 do Pacto, somente os Estados Partes e a Comissão podem submeter casos à decisão da Corte.
+:::
+
+:::cp me
+Um ex-dirigente acusado de crimes contra a humanidade, sem que o seu país queira julgá-lo, pode responder perante
+a) o Tribunal Penal Internacional.
+b) a Comissão Interamericana.
+c) a Corte Internacional de Justiça.
+d) o Conselho de Segurança da ONU.
+e) o Superior Tribunal de Justiça do Brasil.
+= A | O TPI atua quando o Estado não quer ou não pode julgar. Essa atuação subsidiária é chamada de princípio da complementaridade.
+:::
+
+# Roteiro para casos longos
+
+| Passo | Pergunta |
+|---|---|
+| **1** | Há **tratado**? É de direitos humanos? |
+| **2** | Qual foi o **rito** de aprovação? |
+| **3** | Quem está sendo julgado: **lei**, **Estado** ou **pessoa**? |
+| **4** | Quem pode **pedir**? Quem **decide**? |
+
+:::macete Lei, Estado, pessoa
+**Lei:** juiz nacional ou STF. **Estado:** Corte Interamericana. **Pessoa:** Justiça nacional e, em último caso, TPI.
+:::
+
+# Resumo em pontos-chave
+
+- **Força de emenda:** lei contrária é inconstitucional.
+- **Supralegal:** lei contrária fica paralisada.
+- **Preâmbulo:** sem força normativa.
+- **Federalização:** PGR, STJ, Justiça Federal.
+- **Comissão recebe petição; Corte julga Estado.**
+- **TPI:** pessoas, de forma complementar.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O controle de convencionalidade tem como parâmetro os tratados internacionais de direitos humanos.
+= C | Certo. Ele verifica se a norma interna respeita os compromissos assumidos pelo Brasil e pode ser feito por juízes nacionais.
+:::
+
+:::cp ce
+O Pacto de São José da Costa Rica, segundo o STF, integra o bloco de constitucionalidade.
+= E | Errado. O tribunal lhe atribui natureza supralegal. Só os tratados aprovados com o rito do § 3º equivalem a emendas.
+:::
+
+:::cp me
+Quanto à Corte Interamericana de Direitos Humanos, é correto afirmar que
+a) aplica pena privativa de liberdade a pessoas.
+b) integra a estrutura do Poder Judiciário brasileiro.
+c) julga a responsabilidade internacional dos Estados.
+d) substitui o STF no controle de constitucionalidade.
+e) tem sede em Washington.
+= C | A sede da Corte fica em San José, na Costa Rica. Em Washington fica a Comissão. Penas a pessoas cabem à Justiça nacional ou ao TPI.
+:::
+
+:::cp ce
+A decisão da Corte Interamericana pode impor ao Estado o dever de reparar a vítima.
+= C | Certo. O art. 63 do Pacto prevê a garantia do direito violado, a reparação das consequências e o pagamento de indenização justa.
+:::
+
+:::cp ce
+O Tribunal Penal Internacional pode julgar pessoa que tinha dezesseis anos na data do crime.
+= E | Errado. O Estatuto de Roma exclui da sua jurisdição quem tinha menos de dezoito anos na data do fato.
+:::
