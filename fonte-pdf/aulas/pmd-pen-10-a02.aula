@@ -1,0 +1,251 @@
+---
+id: pmd-pen-10-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 02
+total: 28
+rotulo: Aula
+titulo: Conceitos introdutórios II: aumento de pena, efeitos e processo
+tempo: 60
+objetivos: Aplicar o aumento do art. 327, § 2º ; Usar a Súmula 599 do STJ ; Conhecer a perda do cargo e a progressão condicionada ; Definir procedimento e competência
+cobre: 975-10:2
+---
+# Introdução
+
+A caneta da repartição tem o dom de aparecer na mochila errada. O servidor pergunta se um objeto de poucos reais dá cadeia. A resposta curta é que a **insignificância** encontra porta quase sempre fechada aqui. A resposta longa é esta aula.
+
+Já sabemos **quem** é funcionário público. Faltam as regras que valem para **todos** os crimes funcionais. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **+1/3** para cargo em **comissão** ou função de **direção ou assessoramento** (art. 327, § **2º**). **Autarquia** não está na lista.
+- **Insignificância**: inaplicável, em regra (Súmula **599** do STJ).
+- **Perda do cargo**: pena de **1 ano ou mais**, com abuso de poder ou violação de dever. **Não** é automática, em regra.
+- **Progressão** depende da **reparação do dano** (art. 33, § **4º**).
+- **Resposta preliminar** em **15 dias** (CPP, art. **514**), dispensada se há **inquérito** (Súmula **330** do STJ).
+:::
+
+# O aumento de um terço
+
+:::doc Código Penal, art. 327, § 2º
+§ 2º - A pena será aumentada da **terça parte** quando os autores dos crimes previstos **neste Capítulo** forem ocupantes de **cargos em comissão** ou de **função de direção ou assessoramento** de órgão da **administração direta**, **sociedade de economia mista**, **empresa pública** ou **fundação** instituída pelo poder público.
+:::
+
+O aumento tem **três** filtros:
+
+| Filtro | Conteúdo |
+|---|---|
+| **crime** | os do capítulo **I**, arts. 312 a 326 |
+| **posição** | cargo em comissão, direção ou assessoramento |
+| **entidade** | administração direta, economia mista, empresa pública, fundação |
+
+Falta a **autarquia**. O texto não a menciona, e a lei penal não pode ser ampliada por analogia contra o réu.
+
+:::juris Diretor de autarquia
+No Inq 2.606, de Mato Grosso, julgado em 4/9/2014, o Plenário do **STF** decidiu que o aumento **não** se aplica a dirigente de **autarquia**, por falta de previsão no § 2º.
+:::
+
+:::juris Mandato eletivo com função de direção
+No RHC 110.513, do Rio de Janeiro, julgado em 29/5/2012, a Segunda Turma do **STF** aplicou o aumento a **presidente de câmara de vereadores** condenado por peculato, porque exercia também funções **administrativas**.
+:::
+
+:::pegadinha Funcionário comum não tem o aumento
+O servidor **efetivo**, sem função de direção ou assessoramento, responde pela pena **normal**. A condição de funcionário já está no tipo. O aumento alcança quem tinha **posição de confiança**.
+:::
+
+:::exemplo Conta do terço
+**Renata**, chefe de gabinete em cargo em comissão de uma secretaria, é condenada por peculato. A pena estava em **3 anos**, ou 36 meses. Um terço corresponde a 12 meses. Resultado: **4 anos**.
+:::
+
+
+:::cp me
+O aumento de um terço do art. 327, § 2º, do Código Penal, segundo o Plenário do STF, não se aplica ao dirigente de
+a) empresa pública.
+b) autarquia.
+c) sociedade de economia mista.
+d) fundação instituída pelo poder público.
+e) órgão da administração direta.
+= B | O dispositivo lista as entidades de forma fechada e não inclui a autarquia. No Inq 2.606, a Corte recusou a ampliação por analogia, que prejudicaria o réu.
+:::
+
+# Valor pequeno
+
+:::juris Súmula 599 do STJ
+"O princípio da insignificância é **inaplicável** aos crimes contra a administração pública."
+:::
+
+A razão é que o crime atinge também a **moralidade** administrativa e a confiança no serviço. O valor do bem não mede sozinho a ofensa.
+
+A regra tem exceções na jurisprudência:
+
+| Caso | Posição |
+|---|---|
+| **descaminho** (334) | admite, até **R$ 20 mil** de tributo, sem reiteração (Temas **157** e **1.218** do STJ) |
+| dano a **cone** de trânsito de menos de R$ 20,00 | a Sexta Turma do STJ afastou a súmula no RHC 85.272, em 2018, por causa das circunstâncias |
+
+:::pegadinha O enunciado manda
+Se o item pergunta segundo a **Súmula 599**, a resposta é a inaplicabilidade. Se menciona **descaminho** ou o caso do **cone**, examine a exceção. O caso do cone envolvia réu primário de 83 anos e prejuízo ínfimo. Não é regra geral.
+:::
+
+:::cp ce
+Segundo a Súmula 599 do STJ, o princípio da insignificância é inaplicável aos crimes contra a administração pública.
+= C | Certo. O bem protegido vai além do patrimônio e inclui a moralidade administrativa. O descaminho recebe tratamento próprio, por sua natureza tributária.
+:::
+
+# Efeitos da condenação
+
+## Perda do cargo
+
+:::doc Código Penal, art. 92, I
+Art. 92 - São também efeitos da condenação: I - a **perda de cargo, função pública ou mandato eletivo**: a) quando aplicada pena privativa de liberdade por tempo **igual ou superior a um ano**, nos crimes praticados com **abuso de poder ou violação de dever** para com a Administração Pública; b) quando for aplicada pena privativa de liberdade por tempo **superior a 4 (quatro) anos** nos demais casos.
+:::
+
+| Crime | Pena aplicada que permite a perda |
+|---|---|
+| com **abuso de poder** ou **violação de dever** | **1 ano ou mais** |
+| **demais** crimes | **mais de 4 anos** |
+
+Em regra, o efeito **não** é automático: o juiz precisa declará-lo com **motivação** na sentença (art. 92, § **1º**). A exceção mais lembrada é a do crime contra a **mulher** por razões da condição do sexo feminino, em que ele é **automático** (art. 92, § 2º).
+
+:::pegadinha Limite de um ano e limite de quatro
+Os números trocam de lugar nas alternativas. **Um ano**, incluído o próprio ano, para o crime ligado à **função**. **Mais de quatro** para os outros. Pena de **exatos quatro anos**, em crime sem ligação com o cargo, não atinge o limite.
+:::
+
+## Progressão condicionada
+
+O art. **33, § 4º**, do Código condiciona a **progressão de regime** do condenado por crime contra a administração pública à **reparação do dano** ou à **devolução do produto** do ilícito, com os acréscimos legais.
+
+:::exemplo O diretor e o regime semiaberto
+**Valdir** foi condenado por desviar R$ 200 mil. Cumprido o tempo de pena exigido, pede a **progressão**. Se nada devolveu, falta a condição do § 4º. A impossibilidade real de pagar e o parcelamento são pontos para o juiz da execução examinar.
+:::
+
+:::cp me
+Servidor é condenado a dois anos de reclusão por crime praticado com violação de dever para com a Administração. Quanto à perda do cargo, o juiz
+a) não pode decretá-la, pois a pena não passou de quatro anos.
+b) deve aguardar pedido da vítima.
+c) só pode decretá-la se o réu for reincidente.
+d) não precisa motivá-la, pois ela é sempre automática.
+e) pode decretá-la, com motivação expressa na sentença.
+= E | O art. 92, I, a, exige pena igual ou superior a um ano nesse tipo de crime. O § 1º exige declaração motivada e dispensa pedido expresso da acusação.
+:::
+
+# O processo
+
+O CPP tem rito especial para os crimes de **responsabilidade dos funcionários públicos** (arts. **513 a 518**). A diferença está antes do recebimento da denúncia.
+
+:::doc Código de Processo Penal, art. 514, caput
+Art. 514. Nos crimes **afiançáveis**, estando a denúncia ou queixa em devida forma, o juiz mandará autuá-la e ordenará a **notificação** do acusado, para responder **por escrito**, dentro do prazo de **quinze dias**.
+:::
+
+A lógica é proteger o serviço de acusação sem base. O funcionário responde **antes** de virar réu.
+
+:::juris Súmula 330 do STJ
+"É **desnecessária** a resposta preliminar de que trata o artigo 514 do Código de Processo Penal, na ação penal **instruída por inquérito policial**."
+:::
+
+A resposta preliminar beneficia o **funcionário**. O particular denunciado junto não tem direito próprio a ela, segundo a orientação tradicional.
+
+## Instâncias independentes
+
+O mesmo fato pode gerar processo **penal**, **administrativo disciplinar** e de **improbidade**. Em regra, um não espera o outro.
+
+| Decisão penal | Efeito no processo administrativo |
+|---|---|
+| absolvição por **inexistência do fato** ou por **não ser o autor** | **vincula** (Lei 8.112/1990, art. **126**) |
+| absolvição por **falta de prova** | **não** vincula |
+
+A aprovação das contas pelo **Tribunal de Contas** também não impede a ação penal, segundo o STJ (Jurisprudência em Teses, edição 57).
+
+:::cp ce
+A absolvição penal por falta de provas impede a punição do servidor em processo administrativo disciplinar.
+= E | Errado. As instâncias são independentes. Só vincula a esfera administrativa a absolvição que nega a existência do fato ou a autoria.
+:::
+
+# Quem julga
+
+| Situação | Competência |
+|---|---|
+| crime contra bens, serviços ou interesse da **União**, autarquia ou empresa pública **federal** | Justiça **Federal** (CF, art. 109, IV) |
+| crime **contra** funcionário público **federal**, ligado à função | Justiça **Federal** (Súmula **147** do STJ) |
+| verba **sujeita à prestação de contas** perante órgão federal | Justiça **Federal** (Súmula **208** do STJ) |
+| verba federal já **incorporada** ao patrimônio **municipal** | Justiça **Estadual** (Súmula **209** do STJ) |
+| crime contra órgão do **DF** | Justiça do **Distrito Federal** |
+| crime **militar** praticado por policial militar | Justiça **Militar** |
+
+:::pegadinha Policial militar em serviço
+O peculato, a concussão, a corrupção passiva e a prevaricação têm versões no **Código Penal Militar**. O policial militar que pratica o fato **em serviço** ou em razão da função, nas condições do CPM, art. **9º**, responde por crime **militar**. O Código Penal comum continua valendo para o civil e serve de base para o estudo.
+:::
+
+:::juris Fraude no abastecimento de viaturas
+Em notícia de 4/8/2026, um jornal local informou que a 2ª Turma Criminal do **TJDFT** manteve a condenação de policial militar que lançava **quilometragem falsa** de viaturas no sistema de abastecimento da **PMDF**. O crime reconhecido foi o **estelionato** do Código Penal **Militar**, com pena de 2 anos, 4 meses e 24 dias.
+:::
+
+A lei brasileira alcança ainda o crime cometido **no exterior** contra a administração pública por **quem está a seu serviço** (CP, art. 7º, I, **c**), de forma **incondicionada**.
+
+:::atencao O que ajuda a investigação
+Preserve **documentos**, senhas de acesso, registros de entrada e imagens. Identifique o **chefe imediato** e quem tinha a posse do bem. Não apague mensagens para "proteger" o colega: isso pode ser novo crime. Comunique a suspeita pela **cadeia** de comando ou à **corregedoria**, por escrito.
+:::
+
+# Resumo em pontos-chave
+
+- **+1/3**: comissão, direção, assessoramento. **Autarquia** fora.
+- Súmula **599**: sem insignificância. **Descaminho** é exceção.
+- Perda do cargo: **1 ano ou mais** (função); **mais de 4** (demais).
+- Efeito **motivado**, em regra.
+- Progressão: **reparar** o dano.
+- **514**: 15 dias. Com inquérito, dispensada (Súmula **330**).
+- Policial militar em serviço: **CPM**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O aumento do art. 327, § 2º, incide sobre todo servidor efetivo que pratique crime funcional.
+= E | Errado. O aumento depende de cargo em comissão ou de função de direção ou assessoramento, nas entidades listadas. O servidor sem essa posição responde pela pena do tipo.
+:::
+
+:::cp me
+A progressão de regime do condenado por crime contra a administração pública depende, além dos requisitos gerais,
+a) da aprovação em novo concurso público.
+b) do perdão do órgão lesado.
+c) da renúncia ao cargo.
+d) da reparação do dano ou da devolução do produto do ilícito.
+e) da delação dos demais autores.
+= D | É o que determina o art. 33, § 4º, do Código Penal, com os acréscimos legais. A regra não vale para os condenados por outros crimes.
+:::
+
+:::cp ce
+Se a denúncia por crime funcional está instruída por inquérito policial, o STJ dispensa a resposta preliminar do art. 514 do CPP.
+= C | Certo. É o teor da Súmula 330 do STJ. A resposta por escrito, em quinze dias, é prevista para os crimes afiançáveis, antes do recebimento da denúncia.
+:::
+
+:::cp ce
+A perda do cargo por crime sem relação com a função pública exige pena aplicada superior a quatro anos.
+= C | Certo. O art. 92, I, b, traz esse limite para os demais casos. Nos crimes com abuso de poder ou violação de dever, basta pena igual ou superior a um ano.
+:::
+
+:::cp me
+Prefeito desvia verba federal recebida por convênio e sujeita à prestação de contas perante órgão federal. A competência é da
+a) Justiça Federal.
+b) Justiça Estadual, em qualquer caso.
+c) Justiça Eleitoral.
+d) Justiça Militar.
+e) Justiça do Trabalho.
+= A | A Súmula 208 do STJ fixa a competência federal quando a verba está sujeita à prestação de contas perante órgão federal. A Súmula 209 trata da verba já incorporada ao patrimônio municipal.
+:::
+
+:::cp ce
+O policial militar que pratica peculato em serviço responde, em regra, por crime previsto no Código Penal Militar.
+= C | Certo. O CPM tem figura própria de peculato, no art. 303, e o art. 9º define quando o fato é crime militar. O Código Penal comum continua a valer para o funcionário civil.
+:::
+
+:::cp ce
+A aprovação das contas pelo Tribunal de Contas impede, segundo o STJ, a ação penal pelo mesmo fato.
+= E | Errado. As instâncias são independentes. A regularidade reconhecida pelo órgão de controle não afasta a apuração do crime.
+:::

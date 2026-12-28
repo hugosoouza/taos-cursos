@@ -1,0 +1,247 @@
+---
+id: pmd-pen-10-a07
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 07
+total: 28
+rotulo: Aula
+titulo: Art. 317: corrupção passiva
+tempo: 60
+objetivos: Aplicar os três verbos da corrupção passiva ; Reconhecer a causa de aumento do § 1º ; Identificar a corrupção privilegiada do § 2º ; Relacionar a vantagem com a função exercida
+cobre: 975-10:7
+---
+# Introdução
+
+O fiscal não ameaça, não levanta a voz e ainda elogia o cafezinho. Depois, comenta que o filho faz aniversário e que bicicleta está cara. O empresário entende o recado, e a lei também: pedir com educação continua sendo pedir.
+
+A aula trata do art. 317, a **corrupção passiva**, em que o funcionário negocia a função. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Verbos: **solicitar**, **receber** ou **aceitar promessa**. Reclusão de **2 a 12 anos**, e multa.
+- Crime **formal** nas formas solicitar e aceitar promessa.
+- **+1/3** (§ 1º): por causa da vantagem, **retarda**, **deixa de praticar** ou pratica o ato **infringindo dever**.
+- **Privilegiada** (§ 2º): cede a **pedido ou influência**, sem vantagem. Detenção de **3 meses a 1 ano, ou multa**.
+- Pode existir corrupção passiva **sem** corrupção ativa, e o contrário.
+:::
+
+# Os três verbos
+
+:::doc Código Penal, art. 317, caput
+Art. 317 - **Solicitar ou receber**, para si ou para outrem, direta ou indiretamente, ainda que **fora da função ou antes de assumi-la**, mas **em razão dela**, vantagem indevida, ou **aceitar promessa** de tal vantagem: Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa.
+:::
+
+| Verbo | Quem começa a conversa | Consumação | E o particular? |
+|---|---|---|---|
+| **solicitar** | o **funcionário** | com o **pedido** | o simples pagamento não está no art. 333 |
+| **receber** | em geral, o **particular** | com a **entrega** | se ofereceu ou prometeu, corrupção **ativa** |
+| **aceitar promessa** | o **particular** | com o **aceite** | corrupção **ativa** |
+
+Praticar mais de um verbo no mesmo negócio gera **um só crime**. Quem solicita na segunda e recebe na quarta não responde duas vezes.
+
+:::exemplo A bicicleta que ninguém entregou
+O servidor **Durval** pede ao dono de uma loja uma bicicleta para "lembrar" do alvará. O lojista ri, sai da sala e registra a conversa na corregedoria. Não houve bicicleta, nem alvará, nem acordo. O crime de Durval está **consumado** com a **solicitação**.
+:::
+
+## Vantagem indevida
+
+A vantagem costuma ser dinheiro, mas pode ser viagem, emprego para parente, desconto ou outro benefício. A doutrina majoritária aceita também a vantagem **não patrimonial**.
+
+| Situação | Exame |
+|---|---|
+| cartão de Natal, lembrança simples sem relação com ato | em regra, sem relevância penal; valem as normas **disciplinares** |
+| presente valioso de quem depende de decisão do servidor | possível **corrupção passiva** |
+| taxa prevista em lei | vantagem **devida**: sem crime |
+
+:::cp me
+Servidor pede vantagem indevida para apressar um processo. O particular recusa e o denuncia. O crime de corrupção passiva
+a) está consumado, pois basta a solicitação.
+b) ficou na forma tentada, por falta de pagamento.
+c) não existe, por falta de corrupção ativa.
+d) depende da prática do ato de ofício.
+e) só existirá se o particular mudar de ideia.
+= A | A solicitação já realiza o tipo. O art. 317 não depende da aceitação do particular nem do pagamento.
+:::
+
+# Um crime sem o outro
+
+É comum imaginar a corrupção como um contrato que sempre tem dois culpados. A lei tratou cada lado em artigo próprio.
+
+| Cena | Funcionário | Particular |
+|---|---|---|
+| funcionário **pede**, particular recusa | **317** | nenhum crime |
+| particular **oferece**, funcionário recusa e prende | nenhum crime | **333** |
+| particular **oferece**, funcionário **recebe** | **317** | **333** |
+| funcionário **exige**, particular paga com medo | **316** | **vítima** |
+
+:::juris Corrupção ativa e passiva são independentes
+O STJ registrou, na Jurisprudência em Teses, edição 57, que os crimes de corrupção ativa e passiva **não são bilaterais**: a existência de um não depende da existência do outro (HC 306.397/DF).
+:::
+
+A divisão é uma **exceção** à regra do art. 29, segundo a qual todos os que concorrem para o mesmo crime respondem por ele. Funcionário e particular participam da mesma cena, com artigos **diferentes**.
+
+:::cp ce
+A condenação do funcionário por corrupção passiva exige a condenação do particular por corrupção ativa.
+= E | Errado. Os dois crimes são independentes. O funcionário que solicita e recebe uma recusa responde pelo art. 317, e o particular não cometeu crime.
+:::
+
+# A ligação com a função
+
+A expressão **em razão dela** exige um elo entre a vantagem e a **função**. O servidor que vende o próprio carro por preço justo não pratica corrupção, embora seja servidor e tenha recebido dinheiro.
+
+O que se discute é a **força** desse elo.
+
+| Decisão | Orientação |
+|---|---|
+| STJ, Jurisprudência em Teses, ed. **57** | exige nexo com ato de **competência** do funcionário |
+| STJ, 6ª Turma, REsp **1.745.410-SP**, 2/10/2018 | dispensa que o ato esteja nas atribuições **formais**, se a função **facilita** materialmente a conduta |
+| STF, 2ª Turma, AP **996-DF**, 29/5/2018 | exige relação com **ato de ofício**, que **não precisa ser praticado** |
+
+:::pegadinha Prometido e não cumprido
+O ato de ofício **não precisa acontecer**. O funcionário que recebe para cancelar uma multa e não cancela cometeu o crime. Ele enganou o corruptor e, mesmo assim, vendeu a função.
+:::
+
+:::exemplo O topo da pilha
+**Conceição** trabalha na recepção de um órgão e não assina alvarás. Recebe dinheiro para colocar um pedido no topo da pilha do diretor, a que só ela tem acesso. Pela decisão da Sexta Turma de 2018, a falta de atribuição **formal** para o alvará não afasta o crime, porque a função **facilitou** a conduta.
+:::
+
+## Ato certo e ato errado
+
+A vantagem é proibida mesmo quando o funcionário faz o que **já devia** fazer.
+
+| Nome da doutrina | O que o funcionário vende |
+|---|---|
+| corrupção **própria** | ato **ilícito**: apagar multa, ignorar infração |
+| corrupção **imprópria** | ato **lícito**: expedir certidão regular, com pressa |
+| corrupção **antecedente** | vantagem combinada **antes** do ato |
+| corrupção **subsequente** | vantagem dada **depois** do ato, em razão dele |
+
+:::cp ce
+Pratica corrupção passiva o servidor que recebe vantagem indevida para expedir certidão a que o particular tinha direito.
+= C | Certo. A lei pune a negociação da função, ainda que o ato seja regular. A doutrina chama essa hipótese de corrupção imprópria.
+:::
+
+# O aumento de um terço
+
+:::doc Código Penal, art. 317, § 1º
+§ 1º - A pena é aumentada de **um terço**, se, **em consequência da vantagem ou promessa**, o funcionário **retarda ou deixa de praticar** qualquer ato de ofício ou o pratica **infringindo dever funcional**.
+:::
+
+O caput se contenta com o acordo. O § 1º pune a **entrega do serviço** corrompido.
+
+| O que aconteceu depois da propina | Pena |
+|---|---|
+| nada | caput |
+| praticou ato **regular** | caput |
+| **atrasou** ou **omitiu** o ato | caput **+1/3** |
+| praticou o ato **violando dever** | caput **+1/3** |
+
+:::exemplo A conta do aumento
+O juiz fixa 3 anos, ou 36 meses, para o servidor que recebeu dinheiro. Provado que ele deixou de lavrar o auto por causa da propina, soma-se um terço: 12 meses. A pena vai a **48 meses**, ou 4 anos.
+:::
+
+Se o ato irregular também é crime mais grave ou autônomo, a doutrina e os tribunais examinam o **concurso** conforme o caso.
+
+# A forma privilegiada
+
+:::doc Código Penal, art. 317, § 2º
+§ 2º - Se o funcionário pratica, deixa de praticar ou retarda ato de ofício, com **infração de dever funcional**, **cedendo a pedido ou influência de outrem**: Pena - detenção, de três meses a um ano, ou multa.
+:::
+
+Nada foi pago. O funcionário quebrou o dever porque alguém **pediu** ou porque alguém **influente** insistiu. É o velho "quebra essa para mim".
+
+| | Caput | § 2º | Prevaricação (319) |
+|---|---|---|---|
+| **Motivo** | **vantagem** indevida | **pedido ou influência** | interesse ou sentimento **pessoal** |
+| **Ato de ofício** | não precisa ocorrer | **precisa** ocorrer, faltar ou atrasar | **precisa** ocorrer, faltar ou atrasar |
+| **Pena** | 2 a 12 anos, e multa | 3 meses a 1 ano, **ou** multa | 3 meses a 1 ano, **e** multa |
+
+:::exemplo Três maneiras de rasgar um auto
+**Márcio** deixa de autuar um motorista. Se recebeu R$ 300: **corrupção passiva**, com aumento de um terço. Se atendeu ao pedido de um primo do motorista: **privilegiada**, § 2º. Se o motorista era um ídolo do time dele, e ninguém pediu nada: **prevaricação**.
+:::
+
+:::cp me
+Fiscal deixa de aplicar multa devida depois que um vereador telefona e pede o favor. Não houve qualquer vantagem. O crime é de
+a) corrupção passiva na forma do caput.
+b) concussão.
+c) corrupção passiva privilegiada.
+d) prevaricação.
+e) advocacia administrativa.
+= C | O funcionário deixou de praticar ato de ofício, com infração de dever, cedendo a pedido de outrem. É o art. 317, § 2º, com detenção de três meses a um ano, ou multa.
+:::
+
+# Casos e leis especiais
+
+:::juris Contrato de refeições em hospitais do DF
+Em notícia de 21/10/2026, o TJDFT informou a condenação, pela 8ª Vara Criminal de Brasília, de dois diretores do **IGESDF** por **corrupção passiva**, a **2 anos**, e de um empresário por corrupção **ativa**, a **4 anos**. Os diretores foram tratados como funcionários públicos para fins penais. Cabia recurso na data da notícia.
+:::
+
+| Situação | Norma |
+|---|---|
+| vantagem para **deixar de lançar ou cobrar tributo** | Lei **8.137/1990**, art. 3º, II: 3 a 8 anos, e multa |
+| compra e venda de **voto** | Código **Eleitoral**, art. 299 |
+| **militar**, em razão da função | **CPM**, art. **308**: reclusão de 2 a 12 anos |
+| alegar **influência** sobre funcionário para obter vantagem | CP, art. **332**, tráfico de influência |
+
+:::atencao Oferta de dinheiro durante o serviço
+Recuse de forma clara e anuncie a voz de prisão por **corrupção ativa**, se a oferta foi inequívoca. Preserve o dinheiro, separe as testemunhas e registre a **frase** usada. O silêncio constrangido ou a brincadeira de volta podem virar dúvida sobre o que o policial pretendia.
+:::
+
+# Resumo em pontos-chave
+
+- **Solicitar, receber, aceitar promessa**: 2 a 12 anos, e multa.
+- Solicitação recusada: crime **consumado**.
+- Ativa e passiva são **independentes**.
+- A vantagem precisa ter ligação com a **função**.
+- O ato de ofício não precisa ser praticado.
+- § 1º: ato atrasado, omitido ou irregular, **+1/3**.
+- § 2º: **pedido ou influência**, sem vantagem.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O funcionário em férias que solicita vantagem indevida em razão do cargo pratica corrupção passiva.
+= C | Certo. O art. 317 alcança a conduta praticada fora da função, desde que em razão dela. As férias não afastam o crime.
+:::
+
+:::cp me
+Motorista oferece dinheiro ao policial civil, que recusa imediatamente e o prende. Nessa situação, há
+a) corrupção ativa e passiva.
+b) corrupção ativa do motorista, sem crime do policial.
+c) corrupção passiva tentada do policial.
+d) fato atípico, por falta de aceitação.
+e) concussão do policial.
+= B | Os crimes são independentes. O oferecimento consuma o art. 333, e o policial não solicitou, não recebeu nem aceitou promessa.
+:::
+
+:::cp ce
+A corrupção passiva só se consuma quando o funcionário pratica o ato de ofício prometido.
+= E | Errado. A prática do ato não é exigida. Se ela ocorre com infração de dever, ou se o ato é omitido ou atrasado por causa da vantagem, incide o aumento de um terço.
+:::
+
+:::cp me
+Servidor recebe dinheiro e, por causa dele, deixa de lavrar auto de infração obrigatório. A pena da corrupção passiva
+a) é reduzida de um terço.
+b) é substituída pela da prevaricação.
+c) é a da forma privilegiada.
+d) não se altera, pois a omissão é indiferente.
+e) é aumentada de um terço.
+= E | O § 1º do art. 317 prevê aumento de um terço quando, em consequência da vantagem, o funcionário deixa de praticar ato de ofício.
+:::
+
+:::cp ce
+Na corrupção passiva privilegiada, o funcionário recebe vantagem de pequeno valor.
+= E | Errado. O § 2º trata de quem cede a pedido ou influência, sem vantagem. O recebimento de vantagem indevida leva ao caput, qualquer que seja o valor.
+:::
+
+:::cp ce
+Para a Segunda Turma do STF, na AP 996, a corrupção passiva pede relação entre a vantagem e um ato de ofício, ainda que ele não chegue a ser praticado.
+= C | Certo. Foi a orientação do julgamento de 29/5/2018. O ato de ofício serve de referência para a negociação, sem precisar ocorrer.
+:::

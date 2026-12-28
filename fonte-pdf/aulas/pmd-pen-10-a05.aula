@@ -1,0 +1,242 @@
+---
+id: pmd-pen-10-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 05
+total: 28
+rotulo: Aula
+titulo: Erro de outrem, sistemas, extravio e verbas (arts. 313 a 315)
+tempo: 60
+objetivos: Aplicar o peculato mediante erro de outrem ; Diferenciar os arts. 313-A e 313-B ; Reconhecer o extravio de documento ; Aplicar o art. 315
+cobre: 975-10:5
+---
+# Introdução
+
+O contribuinte conta as notas depressa e entrega R$ 100,00 a mais no guichê. O servidor percebe, olha para a esquerda, olha para a direita e conclui que o destino existe. O destino pode até existir, mas aqui se chama art. **313** do Código Penal.
+
+A aula reúne cinco crimes curtos, com nomes longos. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **313**: apropriar-se do que recebeu por **erro de outrem**. **1 a 4 anos** e multa.
+- **313-A**: funcionário **autorizado** mexe nos **dados**, por vantagem ou dano. **2 a 12 anos** e multa.
+- **313-B**: funcionário altera o **sistema ou programa**, sem autorização. Detenção de **3 meses a 2 anos** e multa.
+- **314**: **extraviar**, sonegar ou inutilizar documento sob guarda. **1 a 4 anos**, subsidiário.
+- **315**: aplicar verba pública em fim **diverso da lei**. Detenção de **1 a 3 meses, ou multa**.
+:::
+
+# Peculato mediante erro de outrem
+
+:::doc Código Penal, art. 313
+Art. 313 - **Apropriar-se** de dinheiro ou qualquer utilidade que, **no exercício do cargo**, **recebeu por erro de outrem**: Pena - reclusão, de um a quatro anos, e multa.
+:::
+
+A doutrina o chama de **peculato-estelionato**, mas o nome engana: aqui o funcionário **não** provoca o erro.
+
+| Quem criou o erro | Crime em exame |
+|---|---|
+| a própria pessoa, **sozinha** | art. **313** |
+| o **funcionário**, com fraude | **estelionato** (171) |
+| ninguém errou: o funcionário **exigiu** | **concussão** (316) ou **excesso de exação** |
+
+O erro pode ser sobre o **valor**, a **coisa**, a **dívida** ou a **pessoa** que devia receber.
+
+O momento do crime não é o recebimento, e sim a **apropriação**: quando o funcionário percebe o engano e resolve ficar com o que não lhe cabe. Se devolve ou recolhe corretamente ao notar, não há crime.
+
+:::exemplo Três guichês
+No guichê 1, o contribuinte paga R$ 100,00 **a mais** sem notar. **Durval** percebe e guarda: art. **313**. No guichê 2, **Renata** diz que a taxa é R$ 80,00, quando é R$ 30,00, e fica com a diferença: ela **criou** o engano, **estelionato**. No guichê 3, **Bianca** só descobre a sobra no fechamento e a registra: **sem crime**, e com a consciência fechando junto com o caixa.
+:::
+
+Se o recebimento **não** teve relação com o cargo, examina-se a **apropriação de coisa havida por erro** (art. **169**), crime comum.
+
+:::cp me
+Contribuinte entrega ao servidor, por engano próprio, valor maior que o devido. O servidor nota a diferença, nada diz e fica com ela. Ele responde por
+a) estelionato.
+b) peculato mediante erro de outrem.
+c) concussão.
+d) peculato culposo.
+e) corrupção passiva.
+= B | O art. 313 trata do funcionário que se apropria do que recebeu, no exercício do cargo, por erro de outra pessoa. Se ele tivesse provocado o engano, o exame seria de estelionato.
+:::
+
+# Dados e sistemas
+
+A Lei **9.983/2000** criou dois crimes para o ambiente informatizado. A diferença entre eles está em **quem** age e em **quê**.
+
+:::doc Código Penal, art. 313-A
+Art. 313-A. **Inserir ou facilitar**, o funcionário **autorizado**, a inserção de **dados falsos**, **alterar ou excluir** indevidamente **dados corretos** nos sistemas informatizados ou bancos de dados da Administração Pública **com o fim de obter vantagem indevida** para si ou para outrem ou para **causar dano**: Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa.
+:::
+
+:::doc Código Penal, art. 313-B
+Art. 313-B. **Modificar ou alterar**, o funcionário, **sistema de informações ou programa de informática** **sem autorização** ou solicitação de autoridade competente: Pena - detenção, de 3 (três) meses a 2 (dois) anos, e multa. Parágrafo único. As penas são aumentadas de **um terço até a metade** se da modificação ou alteração resulta **dano** para a Administração Pública ou para o administrado.
+:::
+
+| | 313-A | 313-B |
+|---|---|---|
+| **Autor** | funcionário **autorizado** a operar o sistema | **qualquer** funcionário |
+| **Objeto** | os **dados** | o **sistema** ou o **programa** |
+| **Finalidade** | **vantagem** ou **dano** | **não** exige fim especial |
+| **Pena** | reclusão, 2 a 12 anos, e multa | detenção, 3 meses a 2 anos, e multa |
+| **Se há dano** | não é exigido para consumar | aumento de **1/3 a 1/2** |
+
+:::macete Livro e estante
+O **313-A** mexe no que está **escrito no livro**. O **313-B** mexe na **estante**. Para o livro, a pena é grande e pede intenção de ganho ou dano. Para a estante, basta não ter autorização.
+:::
+
+O 313-A é crime **formal**: consuma-se com a inserção, alteração ou exclusão, ainda que a vantagem não venha.
+
+:::exemplo Multa que sumiu
+**Everton**, servidor **autorizado** a operar o cadastro de trânsito, **exclui** multas de um amigo em troca de um jantar. Alterou **dados corretos**, para vantagem de terceiro e própria: **313-A**. **Conceição**, de outro setor e sem ordem, muda o **código** do programa para "deixar o sistema mais rápido": **313-B**. Se o sistema para e atrasa pagamentos, incide o aumento.
+:::
+
+:::pegadinha Sem autorização para operar
+O funcionário **não autorizado** que consegue inserir dado falso não se ajusta ao 313-A, que pede o **autorizado**. O fato pode ser examinado como **falsidade ideológica** (299), outro crime de acesso indevido ou, se ele agiu junto com o autorizado, como **participação** no 313-A.
+:::
+
+:::pegadinha Emprestar a senha
+O servidor que **empresta** sua senha para acesso de pessoa não autorizada comete **violação de sigilo funcional** (art. **325, § 1º, I**), assunto de aula própria. Se o empréstimo foi para **facilitar** a inserção de dado falso, com o fim do 313-A, o crime é o mais grave.
+:::
+
+:::cp ce
+O crime do art. 313-A do Código Penal exige que o autor seja funcionário autorizado a operar o sistema.
+= C | Certo. O texto menciona o funcionário autorizado. O particular ou outro servidor pode responder como participante, se atuar junto com ele e conhecer essa condição.
+:::
+
+:::cp me
+Funcionário altera, sem autorização, o programa de informática de um órgão, sem buscar vantagem nem dano. A conduta corresponde
+a) ao art. 313-A, inserção de dados falsos em sistema de informações.
+b) ao art. 312, peculato.
+c) ao art. 319, prevaricação.
+d) a fato atípico, por falta de finalidade especial.
+e) ao art. 313-B, modificação ou alteração não autorizada de sistema de informações.
+= E | O 313-B pune mexer no sistema ou no programa sem autorização, e não exige fim especial. O 313-A recai sobre os dados e pede a finalidade de vantagem ou de dano.
+:::
+
+# Extravio, sonegação ou inutilização
+
+:::doc Código Penal, art. 314
+Art. 314 - **Extraviar** livro oficial ou qualquer documento, de que tem a **guarda em razão do cargo**; **sonegá-lo ou inutilizá-lo**, total ou parcialmente: Pena - reclusão, de um a quatro anos, **se o fato não constitui crime mais grave**.
+:::
+
+| Verbo | Sentido |
+|---|---|
+| **extraviar** | dar sumiço, desviar do lugar onde devia estar |
+| **sonegar** | não apresentar quando deve, esconder que existe |
+| **inutilizar** | tornar imprestável, no todo ou **em parte** |
+
+É preciso **dolo**. Perder um processo por desorganização não é este crime. A gaveta bagunçada gera problema **disciplinar**.
+
+O documento pode ser **público ou particular**, desde que esteja sob **guarda** pelo cargo.
+
+| Quem destruiu | Situação | Artigo |
+|---|---|---|
+| funcionário com a **guarda** | sem crime mais grave | **314** |
+| qualquer pessoa, para **beneficiar-se** da perda da **prova** | documento de que não podia dispor | **305** |
+| **particular**, documento sob custódia de funcionário | sem crime mais grave | **337** |
+| **advogado** ou procurador, com autos recebidos nessa qualidade | não restituir ou inutilizar | **356** |
+
+:::exemplo A página que faltava
+**Valdir**, servidor do arquivo, arranca e joga fora três folhas do processo disciplinar de um colega. A inutilização foi **parcial**, e ele tinha a **guarda**: art. **314** em exame. Se fez isso para **destruir a prova** em benefício do colega, examina-se o crime **mais grave** do art. **305**.
+:::
+
+:::cp ce
+A perda de um processo por simples desorganização do servidor configura o crime do art. 314 do Código Penal.
+= E | Errado. O artigo exige dolo e não prevê forma culposa. A desorganização pode levar à responsabilidade disciplinar.
+:::
+
+# Emprego irregular de verbas
+
+:::doc Código Penal, art. 315
+Art. 315 - Dar às **verbas ou rendas públicas** aplicação **diversa da estabelecida em lei**: Pena - detenção, de um a três meses, ou multa.
+:::
+
+O dinheiro continua servindo ao **interesse público**, mas em lugar errado. O autor precisa ter poder de **dispor** da verba.
+
+| | Peculato-desvio (312) | Emprego irregular (315) |
+|---|---|---|
+| **Destino** | **proveito** próprio ou de particular | outra finalidade **pública** |
+| **Pena** | reclusão, 2 a 12 anos, e multa | detenção, 1 a 3 meses, ou multa |
+
+A palavra **lei** é lida em sentido próprio: orçamento ou outra **lei** que fixe a destinação. O descumprimento de simples ofício ou combinação interna não basta.
+
+Em situação de **necessidade** real, como desastre sem outra verba disponível, pode haver **estado de necessidade**, examinado caso a caso.
+
+:::exemplo A ponte e o posto
+A lei orçamentária destinou R$ 500 mil ao **posto de saúde**. O gestor **Márcio** usa o valor para consertar uma **ponte**, obra também pública. Ninguém lucrou: art. **315**. Se a ponte levasse apenas à **fazenda** dele, o proveito seria particular, e o exame seria de **peculato-desvio**.
+:::
+
+:::pegadinha Prefeito tem lei própria
+Para **prefeito**, o Decreto-Lei **201/1967** prevê os crimes de desviar ou aplicar indevidamente verbas públicas (art. 1º, **III**) e de empregá-las em desacordo com os planos a que se destinam (inciso **IV**).
+:::
+
+:::cp me
+Gestor aplica em obra de asfalto, de interesse público, verba que a lei destinava à saúde. Não houve benefício particular. O fato corresponde a
+a) peculato-desvio.
+b) peculato mediante erro de outrem.
+c) extravio de documento.
+d) emprego irregular de verbas ou rendas públicas.
+e) corrupção passiva.
+= D | O art. 315 pune a aplicação diversa da estabelecida em lei. A falta de proveito próprio ou de particular afasta o peculato-desvio.
+:::
+
+:::atencao Suspeita em sistema informatizado
+Não use o computador para "dar uma olhada": cada acesso deixa **registro** e confunde a prova. Anote **usuário** logado, horário e tela aberta. Peça à área técnica a guarda dos **registros de acesso** e o bloqueio da senha. O **log** mostra quem inseriu, alterou ou excluiu, e isso costuma decidir entre os arts. 313-A e 313-B.
+:::
+
+# Resumo em pontos-chave
+
+- **313**: o erro é **espontâneo** da outra pessoa.
+- Funcionário **provocou** o erro: **estelionato**.
+- **313-A**: autorizado, **dados**, fim de vantagem ou dano.
+- **313-B**: qualquer funcionário, **sistema** ou programa.
+- **314**: guarda pelo cargo, **dolo**, subsidiário.
+- **315**: outro fim **público**; detenção de 1 a 3 meses, ou multa.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+No peculato mediante erro de outrem, é o funcionário quem provoca o engano da vítima.
+= E | Errado. O erro é da própria pessoa que entrega o dinheiro ou a utilidade. Se o funcionário usa fraude para criar o engano, examina-se o estelionato.
+:::
+
+:::cp ce
+No crime do art. 313-B, o dano à Administração ou ao administrado aumenta a pena de um terço até a metade.
+= C | Certo. É o que prevê o parágrafo único. O dano não é exigido para a consumação da figura básica, de detenção de três meses a dois anos e multa.
+:::
+
+:::cp me
+Servidor autorizado exclui débitos verdadeiros do sistema tributário, para beneficiar parente. A pena prevista é de
+a) reclusão, de dois a doze anos, e multa.
+b) detenção, de três meses a dois anos, e multa.
+c) reclusão, de um a quatro anos, e multa.
+d) detenção, de um a três meses, ou multa.
+e) reclusão, de três a oito anos, e multa.
+= A | É o art. 313-A. O funcionário autorizado excluiu dados corretos do banco de dados da Administração com o fim de obter vantagem indevida para outrem.
+:::
+
+:::cp ce
+O art. 314 do Código Penal só se aplica quando o fato não constitui crime mais grave.
+= C | Certo. A ressalva está no próprio artigo. Se a destruição buscou eliminar prova em benefício próprio ou alheio, examina-se a supressão de documento do art. 305.
+:::
+
+:::cp ce
+O emprego irregular de verbas públicas exige que o gestor tenha enriquecido com a conduta.
+= E | Errado. O art. 315 pune a aplicação diversa da prevista em lei, mesmo em finalidade pública. O proveito particular leva ao exame do peculato-desvio.
+:::
+
+:::cp me
+A inutilização parcial de documento oficial, feita de propósito pelo funcionário que o guardava em razão do cargo, sem crime mais grave, é
+a) atípica, pois a lei exige a destruição total.
+b) punida como peculato culposo.
+c) punida pelo art. 314 do Código Penal.
+d) punida como falsa identidade.
+e) punida apenas com multa.
+= C | O art. 314 fala em inutilização total ou parcial. A pena é de reclusão de um a quatro anos.
+:::
