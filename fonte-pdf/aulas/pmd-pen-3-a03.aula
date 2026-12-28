@@ -1,0 +1,258 @@
+---
+id: pmd-pen-3-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 03
+total: 44
+rotulo: Aula
+titulo: Concurso de crimes III: crime continuado e regras comuns
+tempo: 60
+objetivos: Reconhecer os requisitos do crime continuado ; Aplicar as frações da Súmula 659 ; Diferenciar continuidade comum e específica ; Aplicar o limite de 40 anos e a regra da multa
+cobre: 975-3:3
+---
+# Introdução
+
+Existe a série com vários episódios e um só enredo. O caixa que desvia cinquenta reais toda sexta-feira não inventa um plano novo por semana: ele repete o mesmo capítulo e torce para ninguém assistir. O Direito enxerga nisso um **crime continuado** e aplica **uma** pena, com aumento.
+
+Esta aula fecha o concurso de crimes. Além da continuidade, traz as regras comuns: **multa**, **limite** de 40 anos e **prescrição**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Várias** condutas, crimes da **mesma espécie**, condições semelhantes de **tempo, lugar e modo**.
+- Aumento de **1/6 a 2/3** (**Súmula 659** do STJ).
+- Continuidade **específica**: dolosos, vítimas **diferentes**, violência ou grave ameaça. Até o **triplo**.
+- O STJ exige também **unidade de desígnios**.
+- Limite de **cumprimento**: **40 anos** (art. 75).
+:::
+
+# A regra do art. 71
+
+:::doc Código Penal, art. 71, caput
+Art. 71 - Quando o agente, mediante **mais de uma** ação ou omissão, pratica dois ou mais crimes da **mesma espécie** e, pelas condições de **tempo, lugar, maneira de execução** e outras semelhantes, devem os subseqüentes ser havidos como **continuação** do primeiro, aplica-se-lhe a pena de **um só** dos crimes, se idênticas, ou a **mais grave**, se diversas, aumentada, em qualquer caso, de **um sexto a dois terços**.
+:::
+
+Na vida real, são vários crimes. Para a **pena**, a lei finge que é um só. É a teoria da **ficção jurídica**, criada para evitar somas exageradas em séries de crimes parecidos.
+
+| Requisito | Como a jurisprudência aplica |
+|---|---|
+| **Mesma espécie** | crimes do **mesmo tipo** penal |
+| **Tempo** | em regra, intervalo de até **30 dias** entre um e outro |
+| **Lugar** | mesma cidade ou cidades **próximas** |
+| **Maneira de execução** | modo de agir **semelhante** |
+| **Unidade de desígnios** | os crimes fazem parte de um **plano** comum |
+
+:::exemplo As sextas do caixa
+Durante oito semanas, um operador de caixa retira **R$ 50** da gaveta toda sexta-feira, do mesmo jeito. São **oito** furtos, da mesma espécie, com intervalo de sete dias, no mesmo lugar. Aplica-se a pena de **um**, com aumento de **2/3**.
+:::
+
+:::cp me
+É requisito do crime continuado previsto no art. 71, caput, do Código Penal
+a) que haja uma só conduta.
+b) que os crimes sejam da mesma espécie.
+c) que a vítima seja a mesma.
+d) que os crimes sejam culposos.
+e) que o agente seja primário.
+= B | O artigo exige pluralidade de condutas e crimes da mesma espécie, em condições semelhantes. Não exige vítima única nem primariedade.
+:::
+
+# Crimes da mesma espécie
+
+Para o STJ, são os previstos no **mesmo tipo penal**. A forma simples e a qualificada do mesmo crime entram.
+
+| Dupla | Mesma espécie? |
+|---|---|
+| furto **simples** e furto **qualificado** | **sim** |
+| furto e **roubo** | **não** |
+| roubo e **extorsão** | **não** |
+| roubo e **latrocínio** | **não**, segundo o STJ |
+| apropriação indébita **previdenciária** e sonegação previdenciária | **não** (Tema **1.353**, 2026) |
+
+:::juris STJ, Tema 1.353
+Em julgamento de recurso repetitivo publicado em **2026**, a Terceira Seção afastou a continuidade entre a **apropriação indébita previdenciária** (art. 168-A) e a **sonegação de contribuição previdenciária** (art. 337-A). São crimes diferentes, com condutas distintas, e as penas são **somadas**.
+:::
+
+:::pegadinha Mesma espécie não é mesmo capítulo
+Furto e roubo estão entre os crimes contra o **patrimônio**. Isso não basta. O roubo tem violência ou grave ameaça, e está em **outro artigo**. Sem crimes da mesma espécie, aplica-se o concurso **material**.
+:::
+
+:::cp ce
+Segundo o STJ, um furto e um roubo cometidos no mesmo dia podem formar crime continuado, por serem crimes patrimoniais.
+= E | Errado. São tipos penais diferentes. Falta o requisito da mesma espécie, e as penas são somadas.
+:::
+
+# Plano comum ou profissão
+
+A lei descreve requisitos **objetivos**. A dúvida é se basta isso.
+
+| Teoria | Exige |
+|---|---|
+| **Objetiva pura** | só as condições externas do art. 71 |
+| **Objetivo-subjetiva** (mista) | condições externas **e** unidade de **desígnios** |
+
+O STJ adota a **objetivo-subjetiva**. Por isso, a **habitualidade** criminosa afasta o benefício. Quem faz do crime uma **profissão** começa do zero a cada golpe, sem ligação entre eles.
+
+:::exemplo Dois comportamentos
+Um funcionário decide levar, em três noites seguidas, os **três** computadores do depósito, um por vez, porque não cabem na mochila. Há **plano** comum: continuidade. Um ladrão que há meses furta **qualquer** loja que encontre aberta não tem um plano que una os fatos: **habitualidade**, com soma das penas.
+:::
+
+:::cp ce
+Para o STJ, a habitualidade criminosa impede o reconhecimento da continuidade delitiva.
+= C | Certo. A Corte exige unidade de desígnios. Quem faz do crime um meio de vida não recebe o tratamento mais brando.
+:::
+
+# O tamanho do aumento
+
+:::juris Súmula 659 do STJ
+A fração de aumento em razão da prática de crime continuado deve ser fixada de acordo com o **número de delitos** cometidos, aplicando-se **1/6** pela prática de duas infrações, **1/5** para três, **1/4** para quatro, **1/3** para cinco, **1/2** para seis e **2/3** para sete ou mais infrações.
+:::
+
+| Crimes | 2 | 3 | 4 | 5 | 6 | 7 ou mais |
+|---|---|---|---|---|---|---|
+| **Aumento** | 1/6 | 1/5 | 1/4 | 1/3 | 1/2 | 2/3 |
+
+:::exemplo A conta
+Pena de um furto fixada em **2 anos**. Com **quatro** furtos em continuidade: mais **1/4**, igual a **2 anos e 6 meses**. Com **seis**: mais **1/2**, igual a **3 anos**.
+:::
+
+:::macete Seis, cinco, quatro, três, dois
+Decore os denominadores em ordem **decrescente**: 1/**6**, 1/**5**, 1/**4**, 1/**3**, 1/**2**. O primeiro vale para **dois** crimes. De **sete** em diante, o teto: **2/3**.
+:::
+
+:::cp me
+Reconhecida a continuidade entre cinco estelionatos com penas idênticas, o aumento, segundo a Súmula 659 do STJ, é de
+a) um quinto.
+b) um quarto.
+c) metade.
+d) dois terços.
+e) um terço.
+= E | A sequência começa em 1/6 para duas infrações e chega a 1/3 para cinco.
+:::
+
+# Continuidade específica
+
+:::doc Código Penal, art. 71, parágrafo único
+Parágrafo único - Nos crimes **dolosos**, contra vítimas **diferentes**, cometidos com **violência ou grave ameaça** à pessoa, **poderá** o juiz, considerando a culpabilidade, os antecedentes, a conduta social e a personalidade do agente, bem como os motivos e as circunstâncias, aumentar a pena de um só dos crimes, se idênticas, ou a mais grave, se diversas, **até o triplo**, observadas as regras do parágrafo único do art. **70** e do art. **75** deste Código.
+:::
+
+| | **Comum** (caput) | **Específica** (parágrafo único) |
+|---|---|---|
+| Aumento | 1/6 a **2/3** | até o **triplo** |
+| Critério | **número** de crimes | número de crimes **e** circunstâncias do agente |
+| Vítimas | iguais ou diferentes | **diferentes** |
+| Violência ou grave ameaça | não exige | **exige** |
+
+:::atencao Homicídio pode ser continuado
+A antiga **Súmula 605 do STF** negava a continuidade nos crimes contra a **vida**. O parágrafo único, trazido pela reforma de **1984**, a superou. Homicídios em série, com os requisitos do artigo, podem formar crime continuado.
+:::
+
+:::exemplo Quatro farmácias
+Em quatro noites seguidas, um homem rouba **quatro** farmácias do mesmo bairro, com o mesmo método e dentro de um plano. Há grave ameaça e vítimas **diferentes**. O juiz **pode** aumentar a pena até o **triplo**, sem ultrapassar a **soma** das quatro.
+:::
+
+:::cp ce
+Na continuidade específica, o aumento pode chegar ao triplo, ainda que supere a soma das penas dos crimes.
+= E | Errado. O parágrafo único manda observar o art. 70, parágrafo único. A soma das penas funciona como teto.
+:::
+
+# Lei nova no meio da série
+
+:::juris Súmula 711 do STF
+A lei penal **mais grave** aplica-se ao crime **continuado** ou ao crime **permanente**, se a sua vigência é **anterior à cessação** da continuidade ou da permanência.
+:::
+
+:::exemplo A lei mudou em maio
+Um homem furta uma loja em **abril**, uma em **maio** e uma em **junho** de 2026, em continuidade. A **Lei 15.397/2026** aumentou a pena do furto em **4 de maio**. Se um dos fatos ocorreu **depois** dela, aplica-se a lei **nova** ao conjunto.
+:::
+
+# Regras comuns ao concurso de crimes
+
+| Tema | Regra |
+|---|---|
+| **Multa** (72) | aplicada **distinta e integralmente**. No crime **continuado**, o STJ tem afastado o artigo, por tratar a série como um só crime |
+| **Limite** (75) | **40 anos** de cumprimento. Acima disso, as penas são **unificadas** |
+| **Crime novo** durante a pena (75, § 2º) | **nova** unificação, desprezado o tempo já cumprido |
+| **Prescrição** (119) | cada crime **isoladamente** |
+| **Prescrição** no continuado | sem contar o **acréscimo** (**Súmula 497 do STF**) |
+
+:::juris Súmula 715 do STF
+A pena **unificada** para atender ao limite do art. 75 **não** é considerada para a concessão de outros benefícios, como o **livramento condicional** ou o **regime mais favorável** de execução. O cálculo é feito sobre a pena **total**.
+:::
+
+:::exemplo Cem anos de pena
+Um réu é condenado a **100 anos**. Ficará preso, no máximo, **40**. Se a progressão exigir 25% da pena, a conta é sobre **100**: 25 anos. O teto não encurta os benefícios.
+:::
+
+# Comparação com o Código Penal Militar
+
+A **Lei 14.688/2023** aproximou o CPM do Código Penal.
+
+| Tema | Código **Penal** | Código Penal **Militar** |
+|---|---|---|
+| Material | art. 69 | art. **79** |
+| Formal | art. 70: 1/6 até metade | art. **79-A**: 1/6 até metade |
+| Continuado | art. 71: 1/6 a 2/3, ou até o triplo | art. **80**: 1/6 a 2/3, ou até o triplo |
+| Teto | **40** anos (75) | **30** anos na reclusão e **15** na detenção (**81**) |
+
+# Resumo em pontos-chave
+
+- **Continuado**: várias condutas, **mesma espécie**, tempo, lugar e modo semelhantes, **plano** comum.
+- Mesma espécie: **mesmo tipo** penal.
+- **Súmula 659**: 1/6, 1/5, 1/4, 1/3, 1/2 e 2/3, de dois a sete crimes.
+- **Específica**: até o **triplo**, sem passar da **soma**.
+- **Súmula 711**: vale a lei nova mais grave, se entrou em vigor antes do fim da série.
+- **40 anos** é limite de cumprimento. Benefícios sobre a pena **total** (Súmula 715).
+- **Prescrição**: sem o acréscimo (Súmula 497).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+No crime continuado, a prescrição é calculada com o acréscimo decorrente da continuação.
+= E | Errado. A Súmula 497 do STF manda desconsiderar o acréscimo. Usa-se a pena imposta na sentença, sem ele.
+:::
+
+:::cp me
+Em relação ao limite de 40 anos do art. 75 do Código Penal, é correto afirmar que
+a) impede que o juiz aplique pena total superior a 40 anos.
+b) serve de base para o cálculo da progressão de regime.
+c) vale somente para crimes hediondos.
+d) se refere ao tempo de cumprimento, e não ao total da condenação.
+e) foi fixado em 40 anos pela redação original do Código.
+= D | A condenação pode superar 40 anos. O teto limita a permanência na prisão, e os benefícios usam a pena total (Súmula 715). O limite era de 30 anos até a Lei 13.964/2019.
+:::
+
+:::cp ce
+Dois furtos cometidos com dez dias de intervalo, no mesmo bairro e do mesmo modo, dentro de um só plano, podem formar crime continuado.
+= C | Certo. Estão presentes a mesma espécie, as condições semelhantes e a unidade de desígnios. O intervalo é inferior a 30 dias.
+:::
+
+:::cp me
+A continuidade delitiva específica exige crimes
+a) culposos, contra a mesma vítima.
+b) dolosos, contra a mesma vítima, sem violência.
+c) dolosos, contra vítimas diferentes, com violência ou grave ameaça à pessoa.
+d) hediondos, praticados em concurso de pessoas.
+e) de menor potencial ofensivo, contra vítimas diferentes.
+= C | Os requisitos estão no parágrafo único do art. 71. Presentes todos, o juiz pode elevar a pena até o triplo.
+:::
+
+:::cp ce
+Se a lei mais grave entra em vigor antes do fim da continuidade delitiva, ela se aplica ao crime continuado.
+= C | Certo. É o conteúdo da Súmula 711 do STF, que vale também para o crime permanente.
+:::
+
+:::cp me
+Um homem pratica um roubo e, na semana seguinte, uma extorsão, com métodos parecidos. Segundo o STJ, há
+a) concurso material, por serem crimes de espécies diferentes.
+b) crime continuado comum.
+c) crime continuado específico.
+d) concurso formal próprio.
+e) crime único, com absorção da extorsão.
+= A | Roubo e extorsão estão em tipos distintos. Sem a mesma espécie, não há continuidade, e as penas são somadas.
+:::

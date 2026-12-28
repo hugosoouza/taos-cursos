@@ -1,0 +1,236 @@
+---
+id: pmd-pen-3-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 06
+total: 44
+rotulo: Aula
+titulo: Penas privativas de liberdade II: regime inicial
+tempo: 60
+objetivos: Aplicar os critérios do art. 33, § 2º ; Usar as súmulas sobre regime inicial ; Considerar a detração na sentença ; Resolver casos de reincidência e crime hediondo
+cobre: 975-3:6
+---
+# Introdução
+
+Calculada a pena, o juiz ainda precisa responder à pergunta que a família do réu faz primeiro: "ele vai ficar **preso** ou volta para casa?". A resposta passa por três números, **8**, **4** e **4**, por uma palavra, **reincidente**, e por algumas súmulas que valem ouro na prova.
+
+Esta aula é sobre o **regime inicial**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Mais de 8** anos: **fechado**.
+- **Mais de 4 até 8**, não reincidente: **semiaberto**.
+- **Até 4**, não reincidente: **aberto**.
+- Reincidente com pena **até 4**: **semiaberto**, se favoráveis as circunstâncias (**Súmula 269 do STJ**).
+- Gravidade **abstrata** não justifica regime pior (**Súmulas 718 do STF** e **440 do STJ**).
+:::
+
+# A tabela do art. 33
+
+:::doc Código Penal, art. 33, § 2º
+§ 2º - As penas privativas de liberdade deverão ser executadas em forma **progressiva**, segundo o **mérito** do condenado, observados os seguintes critérios e ressalvadas as hipóteses de transferência a regime mais rigoroso:
+a) o condenado a pena **superior a 8** (oito) anos **deverá** começar a cumpri-la em regime **fechado**;
+b) o condenado **não reincidente**, cuja pena seja **superior a 4** (quatro) anos e **não exceda a 8** (oito), **poderá**, desde o princípio, cumpri-la em regime **semi-aberto**;
+c) o condenado **não reincidente**, cuja pena seja **igual ou inferior a 4** (quatro) anos, **poderá**, desde o início, cumpri-la em regime **aberto**.
+:::
+
+| Pena de **reclusão** | **Não** reincidente | **Reincidente** |
+|---|---|---|
+| mais de **8** anos | fechado | fechado |
+| mais de **4** até **8** | semiaberto | fechado |
+| até **4** | aberto | **semiaberto**, se favoráveis as circunstâncias; se não, fechado |
+
+Na **detenção**, o teto é o **semiaberto**, ainda que o condenado seja reincidente ou que a pena passe de 8 anos.
+
+:::macete Exatamente quatro, exatamente oito
+"Igual ou inferior a 4" inclui o **4** no **aberto**. "Não exceda a 8" inclui o **8** no **semiaberto**. O fechado obrigatório começa em **8 anos e 1 dia**.
+:::
+
+:::exemplo Três condenados
+**Ana**, primária, 4 anos de reclusão: pode iniciar no **aberto**. **Beto**, primário, 8 anos: **semiaberto**. **Célio**, primário, 8 anos e 1 mês: **fechado**.
+:::
+
+:::cp me
+Condenado não reincidente recebe pena de exatos oito anos de reclusão, com circunstâncias judiciais favoráveis. O regime inicial adequado é o
+a) fechado, por ser pena igual a oito anos.
+b) aberto.
+c) fechado, por ser reclusão.
+d) domiciliar.
+e) semiaberto.
+= E | O regime fechado é obrigatório para pena superior a oito anos. A de oito anos está na faixa que não excede a esse limite.
+:::
+
+# A pena não decide sozinha
+
+:::doc Código Penal, art. 33, § 3º
+§ 3º - A determinação do regime inicial de cumprimento da pena far-se-á com observância dos critérios previstos no **art. 59** deste Código.
+:::
+
+O juiz pode fixar regime **mais severo** do que a quantidade de pena indica, com motivo **concreto**, tirado do caso.
+
+| Fundamento | Serve? |
+|---|---|
+| "roubo é um crime **grave**" | **não**: gravidade abstrata |
+| "a vítima, idosa, foi **amarrada** por horas" | **sim**: dado concreto |
+| pena-base acima do mínimo por circunstância negativa | **sim**, em regra |
+| opinião pessoal sobre a violência na cidade | **não** |
+
+:::juris Três súmulas sobre motivação
+- **Súmula 718 do STF**: a opinião do julgador sobre a **gravidade em abstrato** do crime não constitui motivação idônea para regime mais severo do que o permitido segundo a pena aplicada.
+- **Súmula 719 do STF**: a imposição de regime mais severo do que a pena permitir exige **motivação idônea**.
+- **Súmula 440 do STJ**: fixada a **pena-base no mínimo legal**, é vedado regime mais gravoso do que o cabível pela sanção, com base **apenas** na gravidade abstrata do delito.
+:::
+
+:::exemplo A frase pronta
+Um réu primário é condenado por roubo a **6 anos**, com pena-base no **mínimo**. O juiz fixa o regime **fechado** e escreve apenas que "o roubo causa intranquilidade social". A frase cabe em **qualquer** roubo. Pelas súmulas, o regime correto é o **semiaberto**.
+:::
+
+:::cp ce
+A gravidade abstrata do crime justifica regime inicial mais severo do que o permitido pela pena.
+= E | Errado. As Súmulas 718 do STF e 440 do STJ exigem elementos concretos do caso.
+:::
+
+# Reincidente
+
+Lido ao pé da letra, o § 2º só fala do **não reincidente**. O reincidente iria sempre para o fechado. O STJ suavizou a regra.
+
+:::juris Súmula 269 do STJ
+É admissível a adoção do regime prisional **semi-aberto** aos **reincidentes** condenados a pena **igual ou inferior a quatro anos** se **favoráveis** as circunstâncias judiciais.
+:::
+
+| Reincidente com pena de | Circunstâncias **favoráveis** | Circunstâncias **desfavoráveis** |
+|---|---|---|
+| até **4** anos | **semiaberto** | fechado |
+| mais de **4** | fechado | fechado |
+
+:::pegadinha Não vai ao aberto
+A Súmula 269 abre a porta do **semiaberto**, e não a do aberto. Em situações de crime **insignificante** ou muito leve, há decisões que permitem o aberto a reincidentes, como **exceção** baseada na proporcionalidade.
+:::
+
+:::cp me
+Um réu reincidente é condenado a três anos de reclusão por furto. As circunstâncias judiciais são todas favoráveis. Conforme súmula do STJ, ele pode iniciar a pena em regime
+a) aberto, obrigatoriamente.
+b) fechado, obrigatoriamente.
+c) semiaberto.
+d) disciplinar diferenciado.
+e) integralmente fechado.
+= C | É a hipótese da Súmula 269: reincidente, pena de até quatro anos e circunstâncias favoráveis.
+:::
+
+# Crimes hediondos
+
+A Lei 8.072/1990 ainda traz, no art. 2º, § 1º, a frase de que a pena "será cumprida **inicialmente em regime fechado**". O STF decidiu que a regra **automática** é inconstitucional.
+
+| Momento | O que valia |
+|---|---|
+| até 2006 | regime **integralmente** fechado, derrubado no **HC 82.959** |
+| Lei 11.464/2007 | regime **inicialmente** fechado |
+| **HC 111.840** (2012) | a obrigatoriedade viola a **individualização** da pena |
+
+:::atencao O que isso significa
+O juiz aplica o **art. 33** também aos hediondos. Pode impor o fechado, com **fundamento concreto**. Como muitos hediondos têm pena acima de 8 anos, o fechado continua frequente, por causa da **quantidade** de pena.
+:::
+
+No **tráfico privilegiado** (Lei 11.343, art. 33, § 4º), que **não** é hediondo, a **Súmula Vinculante 59** determina o regime **aberto** e a substituição por restritiva de direitos, quando reconhecida a figura e ausentes circunstâncias negativas na primeira fase, observados os requisitos dos arts. **33, § 2º, "c"**, e **44** do CP.
+
+:::cp ce
+Segundo o STF, a lei pode impor regime inicial fechado obrigatório para todo crime hediondo.
+= E | Errado. O HC 111.840 considerou a imposição automática contrária à individualização da pena. O regime segue o art. 33 do CP.
+:::
+
+# Desconto da prisão provisória
+
+Quem ficou preso **durante** o processo tem esse tempo descontado: é a **detração** (CP, 42). Ela também pesa na escolha do regime.
+
+:::doc Código de Processo Penal, art. 387, § 2º
+§ 2º O tempo de prisão **provisória**, de prisão **administrativa** ou de **internação**, no Brasil ou no estrangeiro, será **computado** para fins de determinação do **regime inicial** de pena privativa de liberdade.
+:::
+
+:::exemplo Nove que viram sete
+Um réu primário é condenado a **9 anos** e já passou **2 anos** preso preventivamente. Para o **regime**, o juiz considera **7 anos** restantes: faixa do **semiaberto**. A pena continua sendo de **9 anos**, com dois já cumpridos.
+:::
+
+:::juris STJ, Tema 1.155
+O tempo de **recolhimento domiciliar noturno** e em dias de folga, imposto como medida cautelar, também entra na detração. As horas são somadas e **convertidas** em dias. O **monitoramento eletrônico** não é condição para o desconto.
+:::
+
+# Mais de um crime e crimes contra a Administração
+
+| Situação | Regra |
+|---|---|
+| **vários** crimes, no mesmo processo ou não | regime pelo **total** da soma ou unificação (LEP, **111**) |
+| nova condenação **durante** a execução | soma ao **restante** da pena (LEP, 111, p. único) |
+| crime contra a **Administração Pública** | a **progressão** depende da **reparação** do dano ou da devolução do produto (CP, **33, § 4º**) |
+
+:::pegadinha O § 4º não trata do regime inicial
+A reparação do dano condiciona a **progressão**, e não o início do cumprimento. O STF considerou a regra **constitucional** e admitiu o **parcelamento** da dívida para esse fim.
+:::
+
+:::cp ce
+Para fixar o regime de quem foi condenado por dois crimes, considera-se a soma ou a unificação das penas.
+= C | Certo. É a regra do art. 111 da LEP, que vale também para condenações em processos diferentes.
+:::
+
+# Resumo em pontos-chave
+
+- **8, 4 e 4**: mais de 8, fechado; mais de 4 até 8, semiaberto; até 4, aberto.
+- **Detenção**: no máximo, semiaberto.
+- Regime pior exige motivo **concreto** (**718**, **719** e **440**).
+- **269**: reincidente, até 4 anos, favoráveis: **semiaberto**.
+- **Hediondos**: sem fechado automático (HC **111.840**).
+- **Detração** conta para o regime inicial (CPP, **387, § 2º**).
+- Vários crimes: regime pela **soma** (LEP, **111**).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O condenado não reincidente a quatro anos de reclusão pode iniciar o cumprimento no regime aberto.
+= C | Certo. O art. 33, § 2º, "c", alcança a pena igual ou inferior a quatro anos.
+:::
+
+:::cp me
+Um réu primário recebeu pena de dez anos de reclusão e ficou preso preventivamente por três anos. Para a escolha do regime inicial, o juiz deve considerar
+a) os dez anos, sem desconto.
+b) apenas os três anos já cumpridos.
+c) a pena mínima do crime.
+d) os sete anos restantes.
+e) a pena máxima do crime.
+= D | O art. 387, § 2º, do CPP manda computar o tempo de prisão provisória na determinação do regime inicial.
+:::
+
+:::cp ce
+O recolhimento domiciliar noturno imposto como medida cautelar pode ser descontado da pena, segundo o STJ.
+= C | Certo. É a orientação do Tema 1.155, com a conversão das horas em dias.
+:::
+
+:::cp me
+Para fixar regime mais severo do que a quantidade de pena permite, o juiz precisa
+a) apresentar motivação idônea, com dados concretos.
+b) apenas mencionar o nome do crime.
+c) obter a concordância do Ministério Público.
+d) demonstrar que o crime é hediondo, o que basta.
+e) aplicar a pena no máximo legal.
+= A | É o que se extrai da Súmula 719, em conjunto com a 718, ambas do STF.
+:::
+
+:::cp ce
+O réu primário condenado a nove anos de detenção deve iniciar o cumprimento da pena no regime fechado.
+= E | Errado. Na detenção, o regime inicial é o semiaberto ou o aberto. O fechado só é possível por transferência durante a execução.
+:::
+
+:::cp me
+A progressão do condenado por crime contra a Administração Pública depende, segundo o Código Penal,
+a) da perda definitiva do cargo.
+b) da reparação do dano ou da devolução do produto do ilícito.
+c) do cumprimento integral da pena de multa em dobro.
+d) da autorização do órgão lesado.
+e) do pedido de desculpas em jornal local.
+= B | É o art. 33, § 4º, do CP, com os acréscimos legais.
+:::
