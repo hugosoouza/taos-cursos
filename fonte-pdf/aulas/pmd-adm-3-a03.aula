@@ -1,0 +1,217 @@
+---
+id: pmd-adm-3-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Organização administrativa
+etapa: 03
+total: 9
+rotulo: Aula
+titulo: Organização administrativa III: administração indireta e autarquias
+tempo: 60
+objetivos: Listar as entidades da administração indireta ; Aplicar o art. 37, XIX e XX, da Constituição ; Descrever o regime das autarquias ; Identificar entidades do Distrito Federal
+cobre: 810-3:3
+---
+# Introdução
+
+Nascer dá trabalho. Pessoa precisa de registro, gato precisa de paciência e empresa precisa de ato constitutivo. A **autarquia** tem um parto mais solene: nasce da própria **lei**. As outras entidades recebem da lei uma **autorização** e ainda passam pelo registro.
+
+Essa diferença de verbo, **criar** ou **autorizar**, organiza boa parte da aula. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Indireta: **F-A-S-E**. **F**undações, **A**utarquias, **S**ociedades de economia mista, **E**mpresas públicas.
+- Lei **cria** autarquia. Lei **autoriza** as estatais e a fundação privada.
+- Lei **complementar**: define áreas de atuação da **fundação**.
+- Autarquia: direito **público** e atividade **típica**.
+- Bens de autarquia: **impenhoráveis**, com pagamento por **precatório**.
+- **OAB**: não integra a administração indireta.
+:::
+
+# Direta e indireta
+
+| Administração direta | Administração indireta |
+|---|---|
+| **órgãos** da União, dos Estados, do DF e dos Municípios | **entidades** com personalidade própria |
+| relação interna de **hierarquia** | **vinculação** ao ente político |
+| PMDF, PCDF, secretarias | autarquias, fundações públicas, empresas públicas, sociedades de economia mista |
+
+A lista das entidades está no Decreto-Lei nº **200/1967**, art. 4º, II. O **consórcio público** de direito público também integra a administração indireta de **todos** os entes consorciados (Lei nº 11.107/2005, art. 6º, § 1º).
+
+:::exemplo Crachás do Distrito Federal
+**DETRAN-DF** e **DER-DF**: autarquias.[[br]]**NOVACAP** e **METRÔ-DF**: empresas públicas.[[br]]**BRB** e **CAESB**: sociedades de economia mista.[[br]]**PMDF**: órgão da administração direta.
+:::
+
+:::cp ce
+A PMDF integra a administração indireta do Distrito Federal.
+= E | Errado. A PMDF é órgão da administração direta. Ela não tem personalidade jurídica própria.
+:::
+
+# Como nascem as entidades
+
+:::doc Constituição Federal, art. 37, XIX e XX
+XIX - somente por **lei específica** poderá ser **criada** autarquia e **autorizada** a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo à **lei complementar**, neste último caso, definir as áreas de sua atuação;
+XX - depende de **autorização legislativa**, em cada caso, a criação de **subsidiárias** das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada;
+:::
+
+| Entidade | Papel da lei | Quando nasce |
+|---|---|---|
+| **Autarquia** | **cria** | com a vigência da lei |
+| **Empresa pública** e **economia mista** | **autoriza** | com o **registro** do ato constitutivo |
+| **Fundação** de direito privado | **autoriza** | com o **registro** |
+| **Fundação** de direito público | **cria**, como na autarquia | com a vigência da lei |
+
+A extinção segue a mesma lógica: exige **lei**. O decreto não desfaz o que a lei criou.
+
+:::juris Subsidiárias
+O STF aceita que a **autorização** para criar subsidiárias esteja, de forma genérica, na **lei** que autorizou a empresa principal. Em **2019**, na ADI **5.624**, decidiu que vender o **controle** da empresa-mãe exige autorização legislativa e licitação. Para o controle de **subsidiária**, dispensou lei específica e exigiu procedimento **competitivo**, com os princípios da Administração.
+:::
+
+:::cp me
+Conforme o art. 37, XIX, da Constituição, a lei específica
+a) cria a autarquia e autoriza a instituição da empresa pública.
+b) autoriza a autarquia e cria a sociedade de economia mista.
+c) cria todas as entidades da administração indireta.
+d) é dispensada na criação de autarquia.
+e) define as áreas de atuação das empresas públicas por lei complementar.
+= A | A autarquia nasce da própria lei. A empresa pública depende da autorização legal e do registro. A lei complementar define as áreas de atuação da fundação.
+:::
+
+# Autarquias
+
+:::doc Decreto-Lei nº 200/1967, art. 5º, I
+I - Autarquia - o **serviço autônomo**, criado por **lei**, com personalidade jurídica, **patrimônio** e **receita próprios**, para executar atividades **típicas** da Administração Pública, que requeiram, para seu melhor funcionamento, gestão administrativa e financeira **descentralizada**.
+:::
+
+A autarquia é pessoa jurídica de direito **público**. Tem **autonomia administrativa**: cuida de si. Não tem **autonomia política**: não faz leis próprias como um ente da Federação.
+
+## Regime
+
+| Tema | Regra |
+|---|---|
+| **Bens** | públicos: impenhoráveis, imprescritíveis, com alienação condicionada |
+| **Dívida judicial** | **precatório** ou requisição de pequeno valor |
+| **Responsabilidade** | **objetiva**, por dano causado por agente nessa qualidade |
+| **Tributos** | imunidade de **impostos** sobre patrimônio, renda e serviços ligados às finalidades essenciais |
+| **Contratação** | **licitação** e **concurso** |
+| **Processo** | prazo em **dobro** para se manifestar, em regra |
+
+:::pegadinha Responde primeiro a autarquia
+Dano causado por agente do DETRAN-DF gera ação contra o **DETRAN-DF**. O Distrito Federal responde de forma **subsidiária**: só se a autarquia não puder pagar.
+:::
+
+:::cp ce
+Os bens da autarquia destinados às suas atividades podem ser penhorados para pagar dívida judicial.
+= E | Errado. São bens públicos, impenhoráveis. O pagamento segue o regime de precatório ou de requisição de pequeno valor.
+:::
+
+## Pessoal
+
+O regime **estatutário** é o modelo tradicional das autarquias. Em **2024**, ao concluir o julgamento da ADI **2.135**, o STF validou a mudança que a EC nº **19/1998** fez no art. 39 da Constituição e que retira a **obrigatoriedade** do regime jurídico único. O efeito é para o **futuro**: a decisão não troca o regime dos servidores atuais.
+
+A **Lei Orgânica** do DF, no art. 33, mantém a previsão de regime jurídico **único** para a administração direta, as autarquias e as fundações públicas.
+
+## Tipos especiais
+
+| Entidade | Observação |
+|---|---|
+| **Autarquia comum** | DETRAN-DF |
+| **Agência reguladora** | autarquia de regime **especial** |
+| **Conselho profissional** | autarquia, com regime **próprio** |
+| **Associação pública** | consórcio público de direito **público** |
+
+:::juris OAB fica fora
+Na ADI **3.026**, o STF decidiu que a **OAB** não integra a administração indireta. Ela é tratada como serviço público **independente**, e não como um conselho profissional comum.
+:::
+
+:::cp me
+A respeito das autarquias, assinale a afirmação correta.
+a) Têm personalidade de direito privado e capital dividido em ações.
+b) São órgãos subordinados ao chefe do Executivo.
+c) Dispensam licitação em todos os contratos.
+d) Têm personalidade de direito público e executam atividades típicas da Administração.
+e) Nascem com o registro em junta comercial.
+= D | A lei cria a autarquia como pessoa de direito público. Ela tem vinculação com o ente, e a criação não depende de registro comercial.
+:::
+
+# Um caso do começo ao fim
+
+:::exemplo A multa contestada
+**Renata** recebe multa aplicada pelo DETRAN-DF e discorda. O recurso administrativo segue o caminho previsto na legislação de **trânsito**. Se ela for ao Judiciário, a ré é a **autarquia**, que tem personalidade própria. Se ganhar a devolução do valor, o pagamento segue o regime da **Fazenda Pública**. O secretário, sozinho, não pode anular a multa como se fosse chefe do fiscal, porque a relação é de **vinculação**.
+:::
+
+O caso mostra o que a personalidade jurídica muda na prática:
+
+- **quem** aplica o ato;
+- **quem** responde no processo;
+- **como** se paga a condenação;
+- **até onde** vai o controle do ente político.
+
+# Resumo em pontos-chave
+- Indireta: **fundação, autarquia, economia mista e empresa pública**.
+- Autarquia: **criada** por lei.
+- Estatal: **autorizada**, com registro.
+- Bens autárquicos: **impenhoráveis**.
+- Autarquia **vinculada**, e não subordinada.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A lei complementar mencionada no art. 37, XIX, da Constituição define as áreas de atuação das sociedades de economia mista.
+= E | Errado. A lei complementar trata das áreas de atuação das fundações. Para a sociedade de economia mista, a lei específica autoriza a instituição.
+:::
+
+:::cp me
+Decreto do Governador extingue autarquia criada por lei. O decreto é
+a) válido, por ser decreto autônomo.
+b) inválido, porque a extinção também depende de lei.
+c) válido, se houver economia de despesa.
+d) inválido, porque autarquia não pode ser extinta.
+e) válido, desde que os servidores concordem.
+= B | O paralelismo das formas exige lei para desfazer o que a lei criou. O decreto autônomo não alcança a extinção de entidade.
+:::
+
+:::cp ce
+A autarquia tem capacidade para se administrar, mas não tem autonomia política.
+= C | Certo. Ela administra patrimônio, receita e serviços próprios nos limites da lei. A autonomia política pertence aos entes da Federação.
+:::
+
+:::cp me
+Particular vence ação de indenização contra autarquia distrital, que tem patrimônio suficiente. A condenação deve ser paga
+a) pelo Distrito Federal, como devedor principal.
+b) pelo diretor da autarquia, com bens pessoais.
+c) por meio de penhora do prédio da autarquia.
+d) pela União, por ser direito público.
+e) pela autarquia, no regime de precatório ou de requisição de pequeno valor.
+= E | A autarquia tem personalidade e responde em nome próprio. A responsabilidade do ente político é subsidiária, e os bens públicos não são penhorados.
+:::
+
+:::cp me
+A Ordem dos Advogados do Brasil, conforme decisão do STF na ADI 3.026,
+a) é autarquia comum da União.
+b) é empresa pública federal.
+c) não integra a administração indireta.
+d) é órgão do Poder Judiciário.
+e) é fundação pública de direito privado.
+= C | O STF tratou a OAB como serviço público independente. Ela não se confunde com os conselhos profissionais de natureza autárquica.
+:::
+
+:::cp ce
+A criação de subsidiária de empresa pública dispensa qualquer autorização legislativa.
+= E | Errado. O art. 37, XX, exige autorização legislativa. O STF aceita que ela venha, de modo genérico, na lei que autorizou a empresa principal.
+:::
+
+:::cp me
+Assinale a entidade criada diretamente por lei específica.
+a) Sociedade de economia mista.
+b) Empresa pública.
+c) Organização social.
+d) Autarquia.
+e) Concessionária de serviço público.
+= D | O art. 37, XIX, usa o verbo criar para a autarquia. As estatais dependem de autorização e registro, e as outras são pessoas privadas que se relacionam com o Estado.
+:::

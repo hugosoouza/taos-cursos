@@ -1,0 +1,213 @@
+---
+id: pmd-adm-3-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Organização administrativa
+etapa: 06
+total: 9
+rotulo: Aula
+titulo: Organização administrativa VI: regime das estatais e consórcios públicos
+tempo: 60
+objetivos: Explicar o regime híbrido das estatais ; Aplicar as regras de pessoal e licitação ; Usar as teses do STF sobre bens e tributos ; Descrever o consórcio público
+cobre: 810-3:6
+---
+# Introdução
+
+O empregado da estatal tem carteira assinada, prestou **concurso**, não ganha **estabilidade** do art. 41 e, mesmo assim, não pode ser mandado embora com um "tchau, foi bom". Parece indecisão, mas é **regime híbrido**: um pé no Direito Privado e outro no Direito Público.
+
+Esta aula mostra qual pé pisa onde e fecha com os **consórcios públicos**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Empregado de estatal: **CLT** e **concurso**.
+- Dispensa: **motivação** formal, sem exigir processo administrativo.
+- Licitação das estatais: Lei nº **13.303/2016**.
+- Precatório: não vale para estatal em **concorrência**.
+- Consórcio de direito público: **associação pública**, na indireta de **todos** os consorciados.
+- Tribunal de Contas: **fiscaliza** as estatais.
+:::
+
+# O regime híbrido
+
+| Tema | De onde vem a regra |
+|---|---|
+| Contrato de trabalho | Direito **do Trabalho** |
+| Seleção do empregado | **concurso** público |
+| Obrigações civis e comerciais | Direito **Privado** |
+| Compras e obras | **licitação** própria |
+| Uso do dinheiro | controle do **Tribunal de Contas** |
+
+:::doc Constituição Federal, art. 173, § 1º, II, e § 2º
+II - a sujeição ao **regime jurídico próprio das empresas privadas**, inclusive quanto aos direitos e obrigações civis, comerciais, trabalhistas e tributários;
+§ 2º As empresas públicas e as sociedades de economia mista **não** poderão gozar de **privilégios fiscais** não extensivos às do setor privado.
+:::
+
+Essas duas regras miram a estatal que explora **atividade econômica**. Se a empresa vende o mesmo produto que as concorrentes, o jogo precisa ser justo.
+
+:::cp ce
+Por seguirem a CLT, os empregados permanentes das estatais são contratados sem concurso público.
+= E | Errado. O art. 37, II, da Constituição exige concurso para cargo ou emprego público. O regime celetista não dispensa a seleção.
+:::
+
+# Pessoal
+
+| Ponto | Regra |
+|---|---|
+| **Ingresso** | concurso, ressalvados cargos de direção e casos legais |
+| **Vínculo** | emprego público, **CLT** |
+| **Estabilidade do art. 41** | não alcança o empregado de estatal |
+| **Acumulação** | a proibição de acumular **inclui** estatais e subsidiárias (art. 37, XVII) |
+| **Teto** | vale se a estatal receber recursos do ente para pessoal ou **custeio** (art. 37, § 9º) |
+
+:::juris Tema 1.022 do STF
+Em **8 de fevereiro de 2024**, o STF decidiu que empresas públicas e sociedades de economia mista devem **motivar**, em ato **formal**, a dispensa de empregado admitido por **concurso**. A regra vale mesmo em regime de concorrência. **Não** se exige processo administrativo nem justa causa da CLT. Basta fundamento **razoável**.
+:::
+
+:::exemplo A carta de uma linha
+**Everton**, concursado de uma estatal, recebe a carta: "Dispensado. Obrigado." Falta o **motivo**. Se a empresa indicar, por escrito, que a unidade foi fechada e que não há função compatível, a exigência de motivação pode estar atendida. "Não fomos com a sua cara" não é fundamento razoável.
+:::
+
+:::cp me
+Sociedade de economia mista que atua em regime de concorrência quer dispensar empregado concursado. Conforme o Tema 1.022 do STF, ela deve
+a) instaurar processo administrativo disciplinar em todos os casos.
+b) obter autorização do Poder Legislativo.
+c) motivar a dispensa em ato formal.
+d) comprovar justa causa prevista na CLT.
+e) dispensar sem explicação, por ser empresa.
+= C | A tese exige motivação formal, com fundamento razoável. O tribunal afastou a necessidade de processo administrativo e de enquadramento em justa causa.
+:::
+
+# Licitação
+
+As estatais seguem a Lei nº **13.303/2016**, com regras próprias. A **venda** do produto ou serviço ligado ao objeto da empresa não exige licitação (art. 28, § 3º, I). Seria difícil abrir edital para cada pão de queijo da lanchonete da estatal.
+
+| Situação | Licitação |
+|---|---|
+| Estatal **compra** computadores | **sim**, em regra |
+| Banco estatal **abre conta** para cliente | **não** |
+| Parceria ligada a **oportunidade de negócio** específica | pode ser **dispensada**, com justificativa |
+
+:::cp ce
+O banco estatal precisa licitar cada contrato de conta corrente firmado com seus clientes.
+= E | Errado. A Lei nº 13.303/2016 afasta a licitação na prestação direta dos serviços ligados ao objeto social. As compras de bens e serviços pela empresa seguem, em regra, a licitação.
+:::
+
+# Bens, dívidas e tributos
+
+A regra para a estatal que disputa mercado é o regime **privado**: bem pode ser penhorado e dívida se paga como a de qualquer empresa.
+
+Para a estatal que presta serviço público **essencial**, sem concorrência e sem objetivo principal de lucro, o STF tem estendido proteções da **Fazenda Pública**.
+
+| Tema | Estatal em concorrência | Estatal de serviço público essencial, sem concorrência |
+|---|---|---|
+| **Precatório** | não se aplica, Tema **253** | o STF tem **admitido** |
+| **Imunidade** de impostos | não, em regra | possível, Tema **1.140** |
+
+:::juris Tema 1.140 do STF
+A **imunidade recíproca** alcança estatal que presta serviço público **essencial**, se ela **não distribuir lucro** a acionista privado nem ameaçar o **equilíbrio concorrencial**. A cobrança de **tarifa** não afasta a imunidade. A decisão é de **7 de maio de 2021**.
+:::
+
+:::cp me
+Sociedade de economia mista explora atividade econômica em concorrência com empresas privadas. Condenada em juízo, ela
+a) não paga pelo regime de precatório.
+b) paga por precatório, como a autarquia.
+c) paga por precatório, se o ente controlador for Estado.
+d) fica livre da dívida, por ter bens públicos.
+e) transfere a dívida, de forma automática, à União.
+= A | É a orientação do Tema 253. A estatal que disputa mercado não recebe essa vantagem da Fazenda Pública.
+:::
+
+:::exemplo O banco e a companhia de água
+Um **banco** estatal e uma companhia de **saneamento** devem R$ 5 milhões cada. O banco disputa clientes na avenida inteira: segue a execução **comum**. A companhia presta serviço essencial, sem concorrente e sem objetivo principal de lucro: pode pedir o regime de **precatório**. A placa de "S.A." é igual nas duas portas, e a resposta muda.
+:::
+
+## Subsidiárias e controle
+
+A estatal pode ter **subsidiárias**, com autorização **legislativa** (CF, art. 37, XX). O **Tribunal de Contas** fiscaliza a empresa e o uso dos recursos. O controle do ente político é **finalístico** e também **societário**, porque ele é o acionista controlador. Isso não autoriza ordem que contrarie a lei ou o estatuto.
+
+# Consórcios públicos
+
+Entes da Federação podem se unir para um objetivo **comum**, como um aterro sanitário ou um serviço regional de saúde. A base é o art. **241** da Constituição e a Lei nº **11.107/2005**.
+
+| | Consórcio de direito público | Consórcio de direito privado |
+|---|---|---|
+| **Nome** | **associação pública** | pessoa jurídica de direito privado |
+| **Nasce** | com a vigência das **leis** de ratificação | com as formalidades da lei **civil** |
+| **Pessoal** | **CLT** | **CLT** |
+| **Licitação e prestação de contas** | **sim** | **sim** |
+
+O caminho começa com um **protocolo de intenções**. Depois de **ratificado** por lei, vira **contrato de consórcio**. O repasse de dinheiro é ajustado em **contrato de rateio**.
+
+:::atencao A União no consórcio
+A União só participa de consórcio em que também estejam **todos os Estados** em cujos territórios ficam os Municípios consorciados (art. 1º, § 2º).
+:::
+
+:::cp ce
+O consórcio público com personalidade de direito público integra a administração indireta de todos os entes consorciados.
+= C | Certo. É o que dispõe o art. 6º, § 1º, da Lei nº 11.107/2005. Ele é chamado de associação pública.
+:::
+
+# Resumo em pontos-chave
+- Estatal: regime **híbrido**.
+- Empregado: **concurso**, CLT e dispensa **motivada**.
+- Concorrência: **sem** precatório.
+- Serviço essencial sem concorrência: proteção **possível**.
+- Consórcio público: **associação** entre entes.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A cobrança de tarifa impede que estatal prestadora de serviço público essencial tenha imunidade tributária recíproca.
+= E | Errado. O Tema 1.140 do STF afirma que a tarifa não afasta a imunidade. Importam a ausência de distribuição de lucro a particulares e a preservação da concorrência.
+:::
+
+:::cp me
+O ajuste pelo qual os entes consorciados se comprometem a repassar recursos ao consórcio público é o contrato de
+a) gestão.
+b) rateio.
+c) concessão.
+d) desempenho.
+e) franquia.
+= B | A Lei nº 11.107/2005 usa o contrato de rateio para a entrega de recursos. O contrato de gestão se liga às organizações sociais.
+:::
+
+:::cp me
+Companhia estatal de saneamento presta serviço essencial, sem concorrência, não distribui lucro a particulares e cobra tarifa. Conforme o Tema 1.140 do STF, ela
+a) perde a imunidade, porque cobra tarifa.
+b) perde a imunidade, porque tem personalidade de direito privado.
+c) só teria imunidade se fosse órgão público.
+d) pode ter direito à imunidade tributária recíproca.
+e) fica imune até ao pagamento de salários.
+= D | Os critérios da tese foram preenchidos. A tarifa não afasta a imunidade, que se refere a impostos e não alcança salários.
+:::
+
+:::cp me
+Assinale a regra comum à estatal que explora atividade econômica e à que presta serviço público.
+a) Pagamento de toda dívida por precatório.
+b) Imunidade tributária em qualquer situação.
+c) Regime estatutário para todos os empregados.
+d) Dispensa de controle pelo Tribunal de Contas.
+e) Contratação de empregados permanentes por concurso público.
+= E | A exigência de concurso alcança as duas. O precatório e a imunidade dependem do serviço, da concorrência e dos critérios fixados pelo STF.
+:::
+
+:::cp me
+A Lei nº 11.107/2005 condiciona a participação da União em consórcio público à presença
+a) de todos os Estados em cujos territórios estejam os Municípios consorciados.
+b) de pelo menos vinte Municípios.
+c) de uma empresa pública federal.
+d) do Distrito Federal, em qualquer caso.
+e) de uma organização social de cada região.
+= A | A regra está no art. 1º, § 2º. Ela evita que a União se associe a Municípios sem a participação dos Estados respectivos.
+:::
+
+:::cp ce
+O empregado público de estatal adquire a estabilidade do art. 41 da Constituição após três anos de exercício.
+= E | Errado. Essa estabilidade se destina ao servidor nomeado para cargo efetivo. O empregado da estatal tem a proteção da dispensa motivada, reconhecida no Tema 1.022.
+:::

@@ -1,0 +1,222 @@
+---
+id: pmd-adm-3-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Organização administrativa
+etapa: 04
+total: 9
+rotulo: Aula
+titulo: Organização administrativa IV: agências e fundações públicas
+tempo: 60
+objetivos: Explicar o regime das agências reguladoras ; Diferenciar agência reguladora e executiva ; Classificar as fundações públicas ; Usar o Tema 545 do STF
+cobre: 810-3:4
+---
+# Introdução
+
+A conta de luz chega, você lê três vezes e continua com a sensação de que a geladeira está ganhando mais do que você. Alguém precisa fixar regras, fiscalizar a empresa e ouvir reclamação, de preferência sem mudar de ideia a cada eleição. É o espaço das **agências reguladoras**.
+
+A segunda parte da aula trata das **fundações públicas**, que cuidam de fins sociais e dão nó na cabeça por causa da natureza jurídica. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Agência **reguladora**: autarquia de regime **especial**.
+- Dirigente federal: mandato de **5 anos**, sem recondução em regra.
+- Agência **executiva**: **qualificação**, e não entidade nova.
+- Contrato do art. 37, § 8º: hoje, **contrato de desempenho**.
+- Fundação pública: pode ser de direito **público** ou **privado**.
+- Tema **545**: olham-se o **ato de criação** e a **atividade**.
+:::
+
+# Agências reguladoras
+
+São **autarquias** com regime **especial**, criadas para regular e fiscalizar setores, como energia, telefonia, transporte e vigilância sanitária.
+
+:::doc Lei nº 13.848/2019, art. 3º, caput
+Art. 3º A natureza especial conferida à agência reguladora é caracterizada pela **ausência de tutela ou de subordinação hierárquica**, pela **autonomia** funcional, decisória, administrativa e financeira e pela **investidura a termo** de seus dirigentes e **estabilidade durante os mandatos**, bem como pelas demais disposições constantes desta Lei ou de leis específicas voltadas à sua implementação.
+:::
+
+:::atencao Ausência de tutela, com controle
+A lei federal diz que não há **tutela** no sentido de supervisão comum. A agência continua sujeita à **lei**, ao **Tribunal de Contas**, ao **Congresso** e ao **Judiciário**. Autonomia não é ilha.
+:::
+
+## Os dirigentes federais
+
+| Ponto | Regra |
+|---|---|
+| **Escolha** | indicação pelo Presidente e aprovação pelo **Senado** |
+| **Mandato** | **5 anos**, vedada a recondução, com a exceção legal do mandato completado por prazo curto |
+| **Saída antecipada** | só nos casos **legais**, como renúncia ou condenação |
+| **Depois do mandato** | **6 meses** de impedimento no setor regulado |
+
+O período de impedimento é chamado de **quarentena**. Durante ele, o ex-dirigente recebe compensação.
+
+:::exemplo A decisão que desagradou
+A diretoria de uma agência fixa regra técnica, e o Ministro não gosta. Ele não pode **demitir** o diretor por esse motivo. O dirigente tem mandato, e a perda ocorre nos casos da lei. O Ministro pode discutir a política do setor. A cadeira do diretor não é cargo de livre exoneração.
+:::
+
+:::cp ce
+O dirigente de agência reguladora federal pode ser exonerado livremente pelo Presidente da República durante o mandato.
+= E | Errado. O dirigente tem mandato e estabilidade durante ele. A perda antecipada só ocorre nas hipóteses previstas em lei.
+:::
+
+## Regular não é legislar
+
+A agência edita normas **técnicas** para o setor. Ela precisa de **base legal** e não substitui o Legislativo. Pode detalhar padrões, fiscalizar e aplicar **sanções** previstas em lei.
+
+:::pegadinha Quem é regulado
+A agência **regula** o serviço. A **concessionária** presta. A primeira é autarquia; a segunda, em regra, é empresa privada. Se a luz acabou, não é a agência que sobe no poste.
+:::
+
+:::cp me
+A agência reguladora é classificada como
+a) órgão subalterno de ministério.
+b) autarquia de regime especial.
+c) empresa pública prestadora de serviço.
+d) organização social com contrato de gestão.
+e) concessionária de serviço público.
+= B | A lei atribui à agência personalidade de direito público e autonomia reforçada. A concessionária é a empresa que executa o serviço regulado.
+:::
+
+# Agências executivas
+
+A **agência executiva** não é uma nova espécie de entidade. É uma **qualificação** dada a uma **autarquia** ou **fundação pública** que tenha plano de melhoria e celebre contrato de metas com o poder público.
+
+| | Agência reguladora | Agência executiva |
+|---|---|---|
+| **Natureza** | autarquia **especial** | **qualificação** de autarquia ou fundação |
+| **Foco** | regular um **setor** | melhorar **desempenho** |
+| **Dirigente** | **mandato** fixo | regime comum da entidade |
+| **Pode perder a condição** | depende de lei | sim, a qualificação pode ser **retirada** |
+
+:::doc Constituição Federal, art. 37, § 8º
+§ 8º A autonomia **gerencial, orçamentária e financeira** dos órgãos e entidades da administração direta e indireta poderá ser **ampliada mediante contrato**, a ser firmado entre seus administradores e o poder público, que tenha por objeto a fixação de **metas de desempenho** para o órgão ou entidade [...]
+:::
+
+A Lei nº **13.934/2019** regulamentou esse contrato na esfera **federal** e o chamou de **contrato de desempenho**. A troca é simples: mais **autonomia** em troca de **metas** medidas.
+
+:::atencao Dois contratos parecidos
+O **contrato de desempenho** envolve órgãos e entidades **públicas**. O **contrato de gestão** da Lei nº 9.637/1998 é firmado com **organização social**, que é pessoa **privada** do terceiro setor.
+:::
+
+:::cp ce
+Agência executiva é uma qualificação que pode ser atribuída a autarquia ou fundação pública.
+= C | Certo. A entidade já existe e recebe a qualificação por cumprir requisitos ligados a metas e desempenho. Não surge outra pessoa jurídica.
+:::
+
+# Fundações públicas
+
+Fundação é um **patrimônio** destinado a uma **finalidade**, sem fim lucrativo. Quando instituída pelo poder público, aparece em áreas como pesquisa, cultura, saúde e assistência.
+
+| | De direito público | De direito privado |
+|---|---|---|
+| **Nascimento** | **lei** cria | lei **autoriza**, e há **registro** |
+| **Regime** | semelhante ao da **autarquia** | regras **privadas**, com derrogações públicas |
+| **Bens** | públicos | privados, em regra, com proteção se ligados a serviço público |
+| **Apelido** | fundação **autárquica** | fundação **governamental** privada |
+
+As duas integram a administração **indireta**, fazem **concurso** e **licitação** e prestam contas ao **Tribunal de Contas**.
+
+:::juris Tema 545 do STF
+Em **7 de agosto de 2019**, o STF decidiu que a sujeição da fundação ao regime público ou privado depende do seu **estatuto de criação ou autorização** e das **atividades** que presta. Atividade de conteúdo econômico ou passível de delegação admite o regime **privado**, mesmo com manutenção pelo Estado. A estabilidade especial do art. **19 do ADCT** não alcança empregados de fundação pública de direito **privado**.
+:::
+
+:::exemplo Mesma sigla, regime diferente
+Duas fundações têm "Fundação Pública" na fachada. A primeira foi **criada** por lei para atividade típica de Estado. A segunda teve a criação **autorizada**, fez registro e organiza eventos culturais. O nome na porta não decide. Decidem o **ato de criação** e a **atividade**.
+:::
+
+:::cp me
+Segundo o Tema 545 do STF, para definir se uma fundação instituída pelo Estado segue regime público ou privado, examinam-se
+a) apenas o nome registrado na fachada.
+b) somente a origem dos recursos que a mantêm.
+c) o ato de criação ou autorização e as atividades prestadas.
+d) a opinião de seus empregados.
+e) o número de anos de funcionamento.
+= C | A manutenção pelo Estado, sozinha, não define o regime. O STF combinou o estatuto de criação com a natureza da atividade.
+:::
+
+## Quem fiscaliza
+
+O Código Civil atribui ao **Ministério Público** o papel de velar pelas fundações **privadas** (art. 66). Nas fundações do Estado, atuam o controle finalístico do ente, o controle interno e o **Tribunal de Contas**, sem afastar a atuação do Ministério Público contra ilegalidades.
+
+# Quadro das quatro figuras
+
+| Figura | É entidade nova | Marca |
+|---|---|---|
+| Agência **reguladora** | sim, autarquia especial | regula setor |
+| Agência **executiva** | não, é qualificação | metas |
+| Fundação de direito **público** | sim, criada por lei | regime autárquico |
+| Fundação de direito **privado** | sim, autorizada por lei | registro |
+
+:::exemplo A autarquia com meta cumprida
+Uma autarquia de pesquisa apresenta plano de melhoria, assume metas e recebe a qualificação de agência **executiva**. Ganha mais autonomia para gerir contratos. No ano seguinte, descumpre tudo o que combinou. Perde a **qualificação** e continua sendo **autarquia**. O crachá especial foi embora, e a entidade ficou.
+:::
+
+# Resumo em pontos-chave
+- Reguladora: autarquia **especial**, dirigente com **mandato**.
+- Executiva: **qualificação** com metas.
+- Contrato de desempenho: entre entes e órgãos **públicos**.
+- Fundação pública: direito **público** ou **privado**.
+- Tema 545: **criação** e **atividade**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A fundação pública de direito privado não integra a administração indireta.
+= E | Errado. Ela integra a administração indireta. A natureza privada muda parte do regime, mas permanecem o concurso, a licitação e o controle do Tribunal de Contas.
+:::
+
+:::cp me
+O mandato dos dirigentes das agências reguladoras federais, conforme a Lei nº 9.986/2000, é de
+a) dois anos.
+b) três anos.
+c) oito anos.
+d) dez anos.
+e) cinco anos.
+= E | O prazo está no art. 6º, com a redação da Lei nº 13.848/2019. A recondução é vedada, ressalvada a hipótese legal do mandato completado por prazo curto.
+:::
+
+:::cp me
+Uma autarquia perde a qualificação de agência executiva por não cumprir as metas. A consequência é que ela
+a) continua a existir como autarquia.
+b) é extinta de forma automática.
+c) transforma-se em empresa pública.
+d) passa a integrar a administração direta.
+e) vira organização social.
+= A | A qualificação se soma à natureza da entidade e pode ser retirada. A extinção da autarquia exigiria lei.
+:::
+
+:::cp me
+Empregado de fundação pública de direito privado, contratado antes de 1988, pede a estabilidade especial do art. 19 do ADCT. Segundo o STF, essa estabilidade
+a) alcança todos os empregados do setor público.
+b) depende apenas do tempo de contribuição.
+c) alcança só os empregados de sociedades de economia mista.
+d) não o alcança, pois se restringe às pessoas jurídicas de direito público.
+e) foi revogada pelo Decreto-Lei nº 200/1967.
+= D | É o segundo ponto da tese do Tema 545. A regra transitória protege servidores de pessoas jurídicas de direito público.
+:::
+
+:::cp ce
+A autonomia da agência reguladora afasta a fiscalização do Tribunal de Contas.
+= E | Errado. A agência administra recursos públicos e se submete ao controle externo. A autonomia reforçada protege a decisão técnica, e não cria imunidade.
+:::
+
+:::cp me
+O acordo que amplia a autonomia de entidade pública federal em troca de metas, previsto no art. 37, § 8º, da Constituição, foi denominado pela Lei nº 13.934/2019 de contrato de
+a) concessão.
+b) empreitada.
+c) comodato.
+d) franquia.
+e) desempenho.
+= E | A lei regulamentou o dispositivo constitucional no âmbito federal e adotou esse nome. Ele não se confunde com o contrato de gestão da organização social.
+:::
+
+:::cp ce
+A agência reguladora pode criar, por resolução e sem base legal, qualquer obrigação para o setor regulado.
+= E | Errado. O poder normativo da agência é técnico e depende de fundamento legal. A regulação não substitui a atuação do Legislativo.
+:::
