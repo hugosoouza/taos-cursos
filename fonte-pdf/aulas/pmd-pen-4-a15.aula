@@ -1,0 +1,258 @@
+---
+id: pmd-pen-4-a15
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a pessoa
+etapa: 15
+total: 25
+rotulo: Aula
+titulo: Periclitação I: contágio, perigo e abandono (arts. 130 a 134)
+tempo: 60
+objetivos: Entender o que é crime de perigo ; Diferenciar os arts. 130, 131 e 132 ; Aplicar as penas novas do abandono de incapaz ; Separar o art. 133 do art. 134
+cobre: 975-4:15
+---
+# Introdução
+
+Até aqui, alguém se feriu ou morreu. Agora a lei chega **antes** do dano: basta colocar a pessoa em **perigo**. "Periclitação" é a palavra antiga para isso, e o nome assusta mais que o conteúdo.
+
+O capítulo vai do art. 130 ao 136. Nesta aula, os cinco primeiros, com atenção ao **abandono de incapaz**, cuja pena subiu muito em **julho de 2025**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Art. 130**: moléstia **venérea**, por ato sexual. Depende de **representação**.
+- **Art. 131**: moléstia **grave**, com o **fim** de transmitir.
+- **Art. 132**: perigo **direto e iminente**. É crime **subsidiário**.
+- **Art. 133**: abandono de **incapaz**. Agora, reclusão de **2 a 5 anos**.
+- **Art. 134**: abandono de **recém-nascido** para ocultar **desonra própria**.
+:::
+
+# Crime de perigo
+
+| | **Dano** | **Perigo** |
+|---|---|---|
+| **Consumação** | quando o bem é **atingido** | quando o bem fica **em risco** |
+| **Exemplo** | homicídio, lesão corporal | arts. 130 a 136 |
+
+| Perigo | O que precisa ser provado |
+|---|---|
+| **concreto** | que alguém ficou **de fato** em risco |
+| **abstrato** | só a conduta: a lei **presume** o risco |
+
+Nos arts. **132, 133 e 134**, o perigo é **concreto**. Se o agente **quer** o resultado de dano, muda o crime: homicídio, lesão ou a sua tentativa.
+
+:::exemplo O mesmo carro, duas intenções
+**Ivo** passa de carro muito perto de um ciclista só para assustá-lo: criou perigo para a vida alheia, sem querer matar. Se **Ivo** joga o carro **para matar** e erra, responde por **tentativa de homicídio**.
+:::
+
+# Art. 130: contágio venéreo
+
+:::doc Código Penal, art. 130
+Art. 130 - Expor alguém, por meio de **relações sexuais ou qualquer ato libidinoso**, a contágio de moléstia venérea, de que **sabe ou deve saber** que está contaminado: Pena - detenção, de três meses a um ano, ou multa. § 1º - Se é **intenção** do agente transmitir a moléstia: Pena - reclusão, de um a quatro anos, e multa. § 2º - Somente se procede mediante **representação**.
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Quem pratica** | só a pessoa **contaminada** |
+| **Meio** | relação sexual ou outro ato **libidinoso** |
+| **Consumação** | com a **exposição**, mesmo que a vítima não adoeça |
+| **Exemplos de doença** | sífilis e gonorreia |
+| **Ação penal** | pública **condicionada** a representação |
+
+O **consentimento** da vítima no ato sexual não autoriza a exposição a uma doença que ela **desconhecia**.
+
+:::cp me
+O agente sabe que tem doença venérea e, sem avisar a parceira, mantém com ela relação sexual. Ela não se contamina. Quanto ao art. 130 do Código Penal, o crime está
+a) apenas tentado, porque não houve contaminação.
+b) excluído, porque a relação foi consentida.
+c) excluído, porque falta o fim de lucro.
+d) absorvido pelo homicídio tentado.
+e) consumado, pela exposição ao contágio.
+= E | É crime de perigo, consumado com a exposição. O consentimento dado sem conhecimento da doença não abrange o risco.
+:::
+
+# Art. 131: moléstia grave
+
+:::doc Código Penal, art. 131
+Art. 131 - Praticar, **com o fim de transmitir** a outrem moléstia grave de que está contaminado, ato **capaz** de produzir o contágio: Pena - reclusão, de **um a quatro anos**, e multa.
+:::
+
+| | **Art. 130** | **Art. 131** |
+|---|---|---|
+| **Doença** | **venérea** | **grave**, contagiosa |
+| **Meio** | ato **sexual** | **qualquer** ato capaz de contagiar |
+| **Intenção de transmitir** | dispensada no caput, aumenta a pena no § 1º | **exigida** sempre |
+| **Ação penal** | representação | **incondicionada** |
+
+:::juris HIV: qual é o crime?
+No HC 98.712 (Primeira Turma, 5/10/2010), o **STF** afastou a **tentativa de homicídio** de quem ocultou ser portador do vírus em relações sexuais. No HC 160.982 (Quinta Turma, 17/5/2012), o **STJ** tratou a transmissão **dolosa** e consumada como **lesão corporal gravíssima**, por enfermidade incurável.
+:::
+
+:::cp ce
+O crime do art. 131 do Código Penal só se consuma quando a vítima contrai a moléstia grave.
+= E | Errado. O tipo pune praticar ato capaz de produzir o contágio, com o fim de transmitir. É crime formal: o contágio efetivo não é necessário para a consumação.
+:::
+
+# Art. 132: perigo para a vida ou saúde
+
+:::doc Código Penal, art. 132
+Art. 132 - Expor a vida ou a saúde de outrem a perigo **direto e iminente**: Pena - detenção, de três meses a um ano, **se o fato não constitui crime mais grave**. Parágrafo único. A pena é aumentada de **um sexto a um terço** se a exposição [...] decorre do **transporte de pessoas** para a prestação de serviços em estabelecimentos de qualquer natureza, em desacordo com as normas legais.
+:::
+
+| Palavra | Significado |
+|---|---|
+| **direto** | atinge pessoa ou pessoas **determinadas** |
+| **iminente** | o dano está prestes a acontecer |
+| **subsidiário** | cede lugar ao crime **mais grave** |
+
+O parágrafo único foi pensado para o transporte de trabalhadores em **caminhões** e veículos sem segurança.
+
+:::exemplo Um crime que sai de cena
+**Ivo** dispara a arma para o alto em rua movimentada. O art. 15 do **Estatuto do Desarmamento** pune o disparo com reclusão de **2 a 4 anos**. Por ser mais grave, ele prevalece sobre o art. 132.
+:::
+
+:::cp me
+Um empreiteiro leva operários para a obra na carroceria aberta de um caminhão, sem proteção, em desacordo com as normas legais, e os expõe a perigo direto e iminente. Ninguém se fere. O crime é o de
+a) lesão corporal culposa.
+b) perigo para a vida ou saúde de outrem, com aumento de pena.
+c) abandono de incapaz.
+d) maus-tratos.
+e) tentativa de homicídio.
+= B | É a hipótese do art. 132, parágrafo único, do Código Penal, com aumento de um sexto a um terço. O crime de perigo dispensa o resultado de dano.
+:::
+
+# Art. 133: abandono de incapaz
+
+:::doc Código Penal, art. 133 (penas da Lei 15.163/2025)
+Art. 133 - **Abandonar** pessoa que está sob seu **cuidado, guarda, vigilância ou autoridade**, e, por qualquer motivo, **incapaz de defender-se** dos riscos resultantes do abandono: Pena - reclusão, de **2 (dois) a 5 (cinco) anos**. § 1º - Se do abandono resulta lesão corporal de natureza **grave**: Pena - reclusão, de **3 (três) a 7 (sete) anos**. § 2º - Se resulta a **morte**: Pena - reclusão, de **8 (oito) a 14 (quatorze) anos**.
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Quem pratica** | quem tem dever de **cuidado, guarda, vigilância ou autoridade** |
+| **Vítima** | incapaz de se defender **por qualquer motivo**: idade, doença, embriaguez |
+| **Dolo** | direto ou **eventual** |
+| **Duração** | pode ser **temporário**, desde que crie risco **concreto** |
+| **Resultado grave ou morte** | causado por **culpa** |
+| **Ação penal** | pública **incondicionada** |
+
+:::macete 2-5, 3-7, 8-14
+As mesmas três faixas valem para o **abandono de incapaz** e para os **maus-tratos** (art. 136), da próxima aula. Decorando uma, leva a outra.
+:::
+
+## Aumento de um terço
+
+A pena sobe de **1/3** se:
+
+- o abandono ocorre em lugar **ermo**;
+- o agente é **ascendente, descendente, cônjuge, irmão, tutor ou curador**;
+- a vítima é **maior de 60 anos**.
+
+:::juris Decisões sobre crianças deixadas sozinhas no DF
+No HC 875.770/DF (Quinta Turma, 10/12/2024), o **STJ** reconheceu o perigo concreto no caso de mãe que deixou as filhas **sozinhas** em casa. O **TJDFT** (Acórdão 2100079, de 12/3/2026) manteve a condenação em caso de criança de **1 ano e 7 meses** deixada só por cerca de **10 horas**.
+:::
+
+:::exemplo Capaz, embora sozinho
+**Nádia** deixa o filho de **17 anos**, saudável e com comida em casa, por uma noite. Ele sabe se cuidar e pedir ajuda. Falta a **incapacidade** de se defender e falta o perigo: não há o crime.
+:::
+
+:::cp ce
+O abandono de incapaz só se configura quando o abandono é definitivo.
+= E | Errado. O crime existe mesmo no abandono temporário, desde que gere perigo concreto para quem não pode se defender. Horas podem bastar, conforme a idade da vítima e as condições do local.
+:::
+
+:::pegadinha Vítima idosa ou com deficiência
+Há leis especiais. O **Estatuto da Pessoa Idosa** pune o abandono em **hospitais** e casas de saúde ou a falta de provisão das necessidades básicas (art. 98). O **Estatuto da Pessoa com Deficiência** pune o abandono em lugares semelhantes (art. 90), com reclusão de **2 a 5 anos** e multa.
+:::
+
+# Art. 134: recém-nascido
+
+:::doc Código Penal, art. 134
+Art. 134 - Expor ou abandonar **recém-nascido**, para **ocultar desonra própria**: Pena - detenção, de **seis meses a dois anos**. § 1º - Se do fato resulta lesão corporal de natureza grave: Pena - detenção, de um a três anos. § 2º - Se resulta a morte: Pena - detenção, de dois a seis anos.
+:::
+
+| | **Art. 133** | **Art. 134** |
+|---|---|---|
+| **Vítima** | qualquer **incapaz** | **recém-nascido** |
+| **Motivo** | indiferente | ocultar **desonra própria** |
+| **Pena** | reclusão de 2 a 5 anos | detenção de 6 meses a 2 anos |
+
+Se o motivo for outro, como falta de dinheiro ou rejeição, o abandono do recém-nascido cai no art. **133**. A Lei 15.163/2025 **não** mexeu no art. 134.
+
+:::exemplo Entregar não é abandonar
+A mãe que procura a Justiça da Infância e da Juventude para a **entrega voluntária** do bebê, prevista no Estatuto da Criança e do Adolescente (art. 19-A), **não** comete crime.
+:::
+
+:::cp me
+A mãe abandona o filho recém-nascido em uma praça porque não quer gastar com a criação dele, sem preocupação com a própria reputação, e o bebê fica em perigo. O crime é
+a) exposição ou abandono de recém-nascido.
+b) infanticídio.
+c) omissão de socorro.
+d) abandono de incapaz.
+e) perigo de contágio.
+= D | O art. 134 exige o fim de ocultar desonra própria. Sem ele, aplica-se o art. 133, com o aumento de um terço por ser o agente ascendente da vítima.
+:::
+
+:::atencao Criança sozinha na ocorrência
+A prioridade é a **segurança** da criança. A equipe verifica idade, alimentação, riscos do local e tempo sem adulto, registra tudo e aciona o **Conselho Tutelar**. Esses dados ajudam a provar o perigo **concreto**.
+:::
+
+# Resumo em pontos-chave
+
+- Crime de **perigo**: consuma-se com o risco.
+- **130**: ato sexual e representação. **131**: fim de transmitir. **132**: subsidiário.
+- **133**: 2 a 5, 3 a 7 e 8 a 14 anos, desde a Lei 15.163/2025.
+- Mais **1/3**: lugar ermo, parentesco, tutela ou curatela, vítima maior de 60.
+- **134**: recém-nascido e desonra própria.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A pena do abandono de incapaz, sem resultado grave, é hoje de reclusão de
+a) 1 a 4 anos.
+b) 2 a 5 anos.
+c) 3 a 7 anos.
+d) 6 meses a 3 anos.
+e) 8 a 14 anos.
+= B | A Lei 15.163/2025 elevou a pena do art. 133. As faixas de 3 a 7 e de 8 a 14 anos são para lesão grave e para morte.
+:::
+
+:::cp ce
+O perigo de contágio venéreo, do art. 130, é processado mediante representação.
+= C | Certo. É o que dispõe o § 2º do art. 130. No art. 131, que trata da moléstia grave, a ação é incondicionada.
+:::
+
+:::cp ce
+O crime do art. 132 do Código Penal prevalece quando o mesmo fato constitui crime mais grave.
+= E | Errado. Ocorre o contrário. O próprio artigo se declara subsidiário, e a pena dele só se aplica se o fato não constituir crime mais grave.
+:::
+
+:::cp me
+No abandono de incapaz, a pena é aumentada de um terço quando
+a) o abandono dura mais de 24 horas.
+b) o agente é funcionário público.
+c) a vítima é maior de 60 anos.
+d) a vítima é menor de 18 anos.
+e) o fato ocorre à noite.
+= C | O art. 133, § 3º, prevê lugar ermo, relação de parentesco, tutela ou curatela e vítima maior de sessenta anos.
+:::
+
+:::cp ce
+O crime de abandono de incapaz pode ser praticado por qualquer pessoa, mesmo sem relação com a vítima.
+= E | Errado. É crime próprio. O agente precisa ter a vítima sob seu cuidado, guarda, vigilância ou autoridade. O estranho que não ajuda pode responder por omissão de socorro.
+:::
+
+:::cp me
+Para configurar a exposição ou abandono de recém-nascido, do art. 134, é indispensável
+a) o fim de ocultar desonra própria.
+b) a morte da criança.
+c) o estado puerperal comprovado por perícia.
+d) o fim de lucro.
+e) o abandono em lugar ermo.
+= A | Essa finalidade distingue o art. 134 do art. 133. O estado puerperal é elemento do infanticídio, e a morte só qualifica o crime.
+:::

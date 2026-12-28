@@ -1,0 +1,232 @@
+---
+id: pmd-pen-4-a19
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a pessoa
+etapa: 19
+total: 25
+rotulo: Aula
+titulo: Crimes contra a honra II: aumentos, exclusão, retratação e ação penal
+tempo: 60
+objetivos: Aplicar os aumentos do art. 141 ; Reconhecer as ofensas não puníveis ; Usar corretamente a retratação ; Definir a ação penal em cada caso
+cobre: 975-4:19
+---
+# Introdução
+
+Depois de saber **qual** crime contra a honra ocorreu, vem a segunda metade do problema: a pena aumenta? O autor pode se arrepender? Quem leva o caso à Justiça?
+
+São os arts. **141 a 145**, com novidades importantes: ofensa em **rede social** triplica a pena, e ofensa à **mulher** por razões do sexo feminino a **dobra**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Aumento de **1/3**: funcionário público em razão da função, várias pessoas, idoso.
+- **Dobro**: mediante **paga** ou contra a **mulher**, por razões do sexo feminino.
+- **Triplo**: **redes sociais**.
+- **Retratação**: só **calúnia** e **difamação**, antes da **sentença**.
+- Ação: em regra, **queixa**. Funcionário público: queixa **ou** representação.
+:::
+
+# Os aumentos de pena
+
+:::doc Código Penal, art. 141, caput
+Art. 141 - As penas cominadas neste Capítulo aumentam-se de **um terço**, se qualquer dos crimes é cometido: I - contra o **Presidente da República**, ou contra **chefe de governo estrangeiro**; II - contra **funcionário público**, em razão de suas funções, ou contra os Presidentes do Senado Federal, da Câmara dos Deputados ou do Supremo Tribunal Federal; III - na **presença de várias pessoas**, ou por meio que **facilite a divulgação** [...]; IV - contra **criança, adolescente, pessoa maior de 60 (sessenta) anos ou pessoa com deficiência**, exceto na hipótese prevista no § 3º do art. 140 deste Código.
+:::
+
+| Hipótese | Efeito |
+|---|---|
+| incisos **I a IV** do caput | **+1/3** |
+| mediante **paga** ou promessa de recompensa (§ 1º) | **dobro** |
+| cometido ou divulgado em **redes sociais** (§ 2º) | **triplo** |
+| contra a **mulher**, por razões do sexo feminino (§ 3º) | **dobro** |
+
+:::macete Dinheiro e mulher, dobro; internet, triplo
+**Paga** e **condição de mulher**: vezes **dois**. **Rede social**: vezes **três**. O resto do art. 141: mais **um terço**.
+:::
+
+"Várias pessoas" quer dizer, para a doutrina, pelo menos **três**, sem contar autor e vítima.
+
+:::exemplo A pena na rede social
+**Joel** calunia um conhecido em publicação aberta de rede social. A pena da calúnia é de **6 meses a 2 anos** e multa. Triplicada, vai de **1 ano e 6 meses a 6 anos**. O caso deixa de ser de menor potencial ofensivo e sai do **Juizado**.
+:::
+
+:::juris Servidor público (STF, ADPF 338, 5/2/2026)
+O Plenário do **STF** declarou **constitucional** o aumento do art. 141, II. A razão não é a pessoa **ser** servidora, e sim a ofensa ocorrer **por causa da função** que ela exerce.
+:::
+
+:::cp ce
+A pena do crime contra a honra cometido em rede social da internet é aplicada em dobro.
+= E | Errado. O art. 141, § 2º, manda aplicar a pena em triplo. O dobro vale para o crime mediante paga ou promessa de recompensa e para a ofensa à mulher por razões da condição do sexo feminino.
+:::
+
+:::cp me
+Um policial militar é difamado, em reunião de amigos, por causa de uma prisão que efetuou. Ele não estava presente. A pena da difamação será
+a) aumentada de um terço, pela ofensa em razão da função.
+b) aplicada em dobro, por se tratar de autoridade.
+c) aplicada em triplo, por ser militar.
+d) substituída pela do desacato.
+e) mantida, porque ele estava ausente.
+= A | O policial é funcionário público, e a ofensa se ligou à função, como prevê o art. 141, II. O desacato exigiria que ela fosse feita na presença dele.
+:::
+
+# Ofensas que não são puníveis
+
+:::doc Código Penal, art. 142
+Art. 142 - Não constituem **injúria ou difamação** punível: I - a ofensa irrogada **em juízo**, na discussão da causa, pela **parte ou por seu procurador**; II - a opinião desfavorável da **crítica** literária, artística ou científica, salvo quando inequívoca a intenção de injuriar ou difamar; III - o conceito desfavorável emitido por **funcionário público**, em apreciação ou informação que preste no cumprimento de dever do ofício.
+:::
+
+| Hipótese | Exemplo |
+|---|---|
+| **em juízo** | a parte chama o adversário de desonesto, ao discutir a causa |
+| **crítica** | resenha que considera o livro péssimo |
+| **funcionário**, no dever | relatório que aponta desempenho ruim do subordinado |
+
+:::pegadinha A calúnia ficou de fora
+O art. 142 fala só em **injúria e difamação**. Quem imputa **falsamente um crime** no processo pode responder por **calúnia**. Quem **divulga** a ofensa feita em juízo ou no relatório também responde (parágrafo único).
+:::
+
+O **parlamentar** tem proteção própria: é inviolável por opiniões, palavras e votos (Constituição, art. 53). Fora do recinto do Congresso, a fala precisa ter **ligação** com o mandato.
+
+:::exemplo O relatório do sargento
+No relatório de serviço, o **sargento** escreve que o soldado foi "desatento e lento na ocorrência". A avaliação é desfavorável, mas foi feita **por dever do ofício**: não há injúria. Se ele cola o relatório no mural do refeitório, para **expor** o soldado, pode responder pela **divulgação**.
+:::
+
+:::cp ce
+A imunidade da parte e de seu procurador, prevista no art. 142 do Código Penal, abrange a calúnia.
+= E | Errado. O artigo menciona apenas injúria e difamação. A falsa imputação de crime continua punível, mesmo quando feita na discussão da causa.
+:::
+
+# Retratação
+
+:::doc Código Penal, art. 143
+Art. 143 - O **querelado** que, **antes da sentença**, se retrata **cabalmente** da **calúnia ou da difamação**, fica **isento de pena**. Parágrafo único. Nos casos em que o querelado tenha praticado a calúnia ou a difamação utilizando-se de **meios de comunicação**, a retratação dar-se-á, **se assim desejar o ofendido**, pelos **mesmos meios** em que se praticou a ofensa.
+:::
+
+| Pergunta | Resposta |
+|---|---|
+| Vale para **injúria**? | **não** |
+| Até quando? | **antes** da **sentença** |
+| Precisa do **aceite** da vítima? | **não** |
+| Pode ser **parcial**? | **não**: deve ser completa e clara |
+| Efeito | **extingue** a punibilidade (art. 107, VI) |
+
+:::juris A vítima não precisa aceitar
+No AgRg no HC 1.014.496 (Quinta Turma, 4/11/2025), o **STJ** decidiu que a retratação é ato **unilateral**. O uso do **mesmo meio** de comunicação só é exigido se o ofendido **pedir**.
+:::
+
+O artigo fala em **querelado**, ou seja, réu de ação **privada**. Na ação pública por ofensa a funcionário, a posição tradicional **não** admite a retratação.
+
+:::exemplo Desculpa pela metade
+**Joel** disse que a vizinha furtou sua bicicleta. No processo, escreve: "Talvez eu tenha exagerado, se é que alguém se ofendeu". Isso **não** é retratação cabal. Ele precisa **desdizer** o fato, sem reservas.
+:::
+
+:::cp me
+O autor de uma injúria, antes da sentença, pede desculpas e se retrata de modo completo. Quanto à pena, a retratação
+a) o isenta, pois foi feita antes da sentença.
+b) depende apenas da aceitação da vítima.
+c) reduz a pena de dois terços, obrigatoriamente.
+d) só valeria depois do trânsito em julgado.
+e) não o isenta, porque só alcança a calúnia e a difamação.
+= E | O art. 143 não menciona a injúria, que atinge a honra subjetiva e não contém fato a desmentir. O gesto pode pesar na dosagem da pena.
+:::
+
+# Pedido de explicações
+
+Quando a frase é **ambígua**, a pessoa que se sentiu atingida pode pedir **explicações em juízo** (art. 144). É medida **facultativa**, anterior à queixa. Ela **não** interrompe nem suspende o prazo **decadencial** de seis meses.
+
+:::exemplo A indireta
+**Joel** publica: "Tem síndico por aí que trocou de carro rápido demais". O síndico pode pedir explicações. Se **Joel** esclarece que falava de outra cidade, o assunto pode terminar ali.
+:::
+
+# Ação penal
+
+:::doc Código Penal, art. 145
+Art. 145 - Nos crimes previstos neste Capítulo **somente se procede mediante queixa**, salvo quando, no caso do art. 140, § 2º, da violência resulta **lesão corporal**. Parágrafo único. Procede-se mediante **requisição do Ministro da Justiça**, no caso do inciso I do caput do art. 141 deste Código, e mediante **representação** do ofendido, no caso do inciso II do mesmo artigo, bem como no caso do **§ 3º do art. 140** deste Código.
+:::
+
+| Caso | Ação penal |
+|---|---|
+| **regra** | **privada**: queixa |
+| Presidente da República ou chefe de governo estrangeiro | pública, com **requisição** do Ministro da Justiça |
+| **funcionário público**, em razão da função | **queixa** ou **representação**, à escolha do ofendido |
+| injúria por **religião**, idade ou deficiência (140, § 3º) | pública, com **representação** |
+| **injúria real** com lesão corporal | **pública** |
+| **injúria racial** (Lei 7.716/1989) | pública **incondicionada** |
+
+:::juris Súmula 714 do STF
+"É **concorrente** a legitimidade do ofendido, mediante **queixa**, e do Ministério Público, condicionada à **representação** do ofendido, para a ação penal por crime contra a honra de **servidor público** em razão do exercício de suas funções."
+:::
+
+O prazo para a queixa ou a representação é, em regra, de **6 meses**, contados do dia em que a vítima soube **quem é o autor**.
+
+:::cp ce
+O servidor público ofendido em razão da função pode escolher entre oferecer queixa e representar ao Ministério Público.
+= C | Certo. É a legitimidade concorrente da Súmula 714 do STF. Escolhida uma via, segue-se por ela.
+:::
+
+## Ofensas pela internet
+
+O **STJ**, na edição **280** da Jurisprudência em Teses (15/5/2026), resumiu:
+
+| Tema | Entendimento |
+|---|---|
+| ofensa a **particular** pela internet | por si só, **não** leva o caso à Justiça Federal |
+| mensagem **privada** | competência do local em que a **vítima** tomou conhecimento |
+| publicação **visível** a terceiros | competência do local em que o conteúdo foi **incluído** |
+| **vários** internautas ofendem | cada um comete crime **próprio**; não é preciso processar todos |
+
+# Resumo em pontos-chave
+
+- **+1/3**: autoridade, várias pessoas, criança, idoso, deficiência.
+- **Dobro**: paga e mulher. **Triplo**: rede social.
+- Art. 142: só **injúria e difamação**.
+- Retratação: calúnia e difamação, antes da sentença, **sem** aceite da vítima.
+- Ação: **queixa**, em regra. Servidor: **queixa ou representação**.
+- Racial: **incondicionada**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A pena dos crimes contra a honra é aplicada **em dobro** quando o crime é cometido
+a) em rede social.
+b) na presença de várias pessoas.
+c) contra funcionário público em razão da função.
+d) mediante paga ou promessa de recompensa.
+e) contra pessoa de 65 anos.
+= D | Consta do art. 141, § 1º. O § 3º prevê o mesmo efeito para a ofensa à mulher por razões da condição do sexo feminino. As demais hipóteses têm aumento de um terço ou pena em triplo.
+:::
+
+:::cp ce
+A retratação da calúnia só produz efeito se for aceita pela vítima.
+= E | Errado. O STJ a considera ato unilateral. O que a lei exige é que seja completa e feita antes da sentença.
+:::
+
+:::cp ce
+A injúria racial é processada mediante queixa da pessoa ofendida.
+= E | Errado. Desde a Lei 14.532/2023, o crime está na Lei 7.716/1989 e tem ação pública incondicionada. A vontade da vítima não condiciona o processo.
+:::
+
+:::cp me
+Se a calúnia é praticada contra o Presidente da República, a ação penal depende de
+a) queixa do Presidente.
+b) autorização do Congresso Nacional.
+c) requisição do Ministro da Justiça.
+d) representação do Advogado-Geral da União.
+e) decisão do Supremo Tribunal Federal.
+= C | É a regra do art. 145, parágrafo único, combinado com o art. 141, I, do Código Penal.
+:::
+
+:::cp ce
+O pedido de explicações em juízo é etapa obrigatória antes da queixa por crime contra a honra.
+= E | Errado. É faculdade de quem se julga ofendido por frase duvidosa, conforme o art. 144. A pessoa pode oferecer a queixa diretamente.
+:::
+
+:::cp ce
+O crítico de arte que considera ruim uma exposição, sem intenção clara de ofender o artista, não comete injúria punível.
+= C | Certo. O art. 142, II, protege a opinião desfavorável da crítica literária, artística ou científica. A proteção cai se for inequívoca a intenção de injuriar ou difamar.
+:::
