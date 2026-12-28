@@ -1,0 +1,235 @@
+---
+id: pmd-pen-1-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 06
+total: 21
+rotulo: Aula
+titulo: Princípios: proporcionalidade, adequação social e ne bis in idem
+tempo: 60
+objetivos: Entender as duas faces da proporcionalidade ; Saber quando a adequação social é recusada pelos tribunais ; Aplicar a proibição de dupla punição ; Separar direito penal do fato e direito penal do autor
+cobre: 975-1:6
+---
+# Introdução
+
+Restaram os princípios que calibram a mira. Um mede o **tamanho** da resposta: pena de crime grave para fato pequeno é excesso, e proteção nenhuma para fato grave também é erro. Outro olha para os **costumes**: furar a orelha de uma criança é ferimento, e ninguém chama a polícia. O terceiro impede que a mesma conta seja cobrada **duas vezes**.
+
+A aula fecha o bloco geral de princípios antes da insignificância. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Proporcionalidade** tem duas faces: proibição do **excesso** e proibição da **proteção deficiente**.
+- **Adequação social** **não** livra a venda de CDs e DVDs piratas (**Súmula 502** do STJ).
+- **Ne bis in idem**: ninguém responde **duas vezes** pelo mesmo fato na esfera penal.
+- Responder no **penal**, no **cível** e no **administrativo** pelo mesmo fato **não** é bis in idem.
+- **Reincidência** como agravante é **constitucional**, segundo o STF.
+- O Direito Penal brasileiro pune **fatos**, não o **modo de ser**.
+:::
+
+# Proporcionalidade
+
+É princípio **implícito**, ligado ao devido processo legal e ao Estado de Direito. Diz que a pena deve ser compatível com a gravidade do fato. Alcança o **legislador**, ao criar o crime, e o **juiz**, ao fixar a pena.
+
+| Face | Proíbe | Exemplo |
+|---|---|---|
+| **Proibição do excesso** | punir **demais** | pena de tráfico pesado para infração sanitária sem dano comparável |
+| **Proibição da proteção deficiente** | proteger **de menos** | deixar sem resposta penal a violência sexual contra criança |
+
+A doutrina testa a proporcionalidade em três passos:
+
+1. **Adequação**: a medida serve para proteger o bem?
+2. **Necessidade**: existe outra menos grave que resolva?
+3. **Proporcionalidade em sentido estrito**: o ganho compensa o sacrifício?
+
+:::juris A pena do remédio sem registro
+O art. 273, § 1º-B, I, do Código Penal previa **10 a 15 anos** de reclusão para quem importa ou vende medicamento sem registro. O STF considerou a pena **desproporcional** nessa hipótese (**Tema 1.003**, RE 979.962) e determinou a volta da pena anterior, de **1 a 3 anos** e multa.
+:::
+
+:::exemplo Duas réguas quebradas
+Imagine uma lei que puna com 12 anos quem pisa na grama do parque e com multa quem agride um idoso. A primeira pena falha por **excesso**. A segunda falha por **proteção deficiente**. A mesma lei erra nas duas direções.
+:::
+
+:::cp ce
+O princípio da proporcionalidade serve apenas para impedir penas excessivas.
+= E | Errado. Essa é uma das faces. A outra proíbe a proteção insuficiente de bens que a Constituição manda proteger, como a vida e a dignidade da criança.
+:::
+
+:::cp me
+Ao considerar desproporcional a pena de dez a quinze anos para a importação de medicamento sem registro, o STF aplicou
+a) a proibição da proteção deficiente.
+b) a alteridade.
+c) a intranscendência da pena.
+d) a proibição do excesso.
+e) a taxatividade.
+= D | A sanção era alta demais em relação à gravidade do fato. A proteção deficiente é o defeito oposto, quando a resposta do Estado fica aquém do necessário.
+:::
+
+# Adequação social
+
+A teoria é atribuída ao alemão **Hans Welzel**. A conduta que a sociedade **aceita e considera normal** não seria típica, mesmo que se encaixe na letra da lei.
+
+| Conduta aceita | Tipo que, na letra, se encaixaria |
+|---|---|
+| Furar a orelha para colocar brinco | **lesão corporal** (art. 129) |
+| Fazer tatuagem em adulto que pediu | **lesão corporal** (art. 129) |
+| Dar um presente simples ao carteiro no Natal | **corrupção** (arts. 317 e 333) |
+| Lesões comuns numa luta de boxe | **lesão corporal** (art. 129) |
+
+O princípio fala também ao **legislador**: orienta a não criar crime sobre conduta aceita e a revogar o que perdeu sentido.
+
+:::atencao Costume não revoga lei
+Aceitação de **uma parte** da população não basta. Só lei revoga lei. Por isso os tribunais são muito restritivos ao aplicar a adequação social.
+:::
+
+:::juris Onde os tribunais disseram não
+- **CDs e DVDs piratas**: vender é crime de violação de direito autoral (art. 184, § 2º). **Súmula 502** do STJ.
+- **Casa de prostituição** (art. 229): a tolerância social não afasta o crime, quando presentes os requisitos do tipo.
+- **Jogo do bicho**: continua contravenção, apesar da popularidade.
+:::
+
+:::exemplo "Mas todo mundo compra"
+Na feira, policiais encontram uma banca com centenas de DVDs copiados. O vendedor explica que todo mundo compra. O argumento descreve a realidade da feira, mas não muda a lei. A conduta segue **típica**, formal e materialmente.
+:::
+
+:::cp ce
+Segundo o STJ, expor à venda DVDs piratas é fato atípico, em razão da adequação social.
+= E | Errado. A Súmula 502 diz que a conduta é típica diante do art. 184, § 2º, do CP. A tolerância do comprador não elimina a lesão ao direito do autor.
+:::
+
+:::cp ce
+O princípio da adequação social também orienta o legislador na escolha das condutas que devem ser crimes.
+= C | Certo. Além de ajudar na interpretação, ele recomenda não criminalizar o que é normal na vida em sociedade e rever tipos ultrapassados.
+:::
+
+# Ne bis in idem
+
+"Não duas vezes pelo mesmo." Ninguém pode ser **processado**, **condenado** ou ter a pena **aumentada** duas vezes pelo mesmo fato. O princípio está no **Pacto de São José da Costa Rica** (art. 8º, 4) e é aceito como garantia **implícita** da Constituição.
+
+| Dimensão | O que impede |
+|---|---|
+| **Processual** | novo processo pelo fato já julgado |
+| **Material** | duas condenações pelo mesmo fato |
+| **Na dosagem da pena** | usar a **mesma circunstância** para aumentar duas vezes |
+
+:::doc STJ, Súmula 241
+A **reincidência** penal não pode ser considerada como circunstância **agravante** e, simultaneamente, como circunstância **judicial**.
+:::
+
+## O que não é bis in idem
+
+| Situação | Por que é permitida |
+|---|---|
+| Processo **penal**, **administrativo** e **cível** pelo mesmo fato | as instâncias são **independentes** |
+| **Reincidência** como agravante | pune-se o novo fato com mais rigor (STF, RE **453.000**) |
+| Pena cumprida no **exterior** | é **descontada** ou atenua a pena daqui (CP, art. 8º) |
+| Duas condenações **diferentes**: uma como antecedente, outra como reincidência | os fatos usados são **distintos** |
+
+:::exemplo Um soco, três respostas
+Um policial de folga agride o vizinho. Pode responder a **processo criminal** por lesão, a **processo disciplinar** na corporação e a **ação de indenização**. São três esferas e um só fato, sem bis in idem. O que não pode é ser condenado **duas vezes pelo crime** de lesão.
+:::
+
+:::pegadinha Absolvição que repercute
+A regra é a independência das instâncias. Há exceção: se o juízo **criminal** reconhecer que o **fato não existiu** ou que o acusado **não foi o autor**, essa decisão vincula a esfera administrativa. Absolvição por **falta de provas** não vincula.
+:::
+
+:::cp me
+Joana tem uma única condenação definitiva anterior. Na sentença do novo crime, o juiz usou essa condenação para elevar a pena-base, por maus antecedentes, e depois para agravá-la pela reincidência. A sentença
+a) está correta, porque antecedente e reincidência são institutos diferentes.
+b) está correta, desde que a pena não ultrapasse o máximo legal.
+c) viola a pessoalidade da pena.
+d) viola a anterioridade da lei penal.
+e) viola o *ne bis in idem*, porque usou o mesmo dado duas vezes.
+= E | É a Súmula 241 do STJ. Com duas condenações diferentes, uma poderia servir de antecedente e a outra de reincidência. Com uma só, a dupla utilização é proibida.
+:::
+
+# Direito penal do fato e do autor
+
+O Brasil adota o Direito Penal **do fato**: pune-se o que a pessoa **fez**. O Direito Penal **do autor** puniria o que ela **é**: vadia, perigosa, inimiga. Esse modelo foi usado por regimes autoritários e contraria a dignidade humana.
+
+| Do **fato** | Do **autor** |
+|---|---|
+| olha para a **conduta** | olha para a **personalidade** |
+| exige prova do que aconteceu | contenta-se com rótulo |
+| adotado no Brasil | recusado como fundamento de punição |
+
+Dados pessoais, como os antecedentes, podem influir na **dosagem** da pena (art. 59). O que não podem é **criar** o crime.
+
+:::exemplo A tatuagem suspeita
+Uma pessoa é levada à delegacia porque tem uma tatuagem associada a crime, sem que tivesse feito coisa alguma. Tatuagem não é conduta criminosa. Tratar a marca na pele como infração é direito penal do **autor**.
+:::
+
+# Princípio da confiança
+
+Quem age dentro das regras pode **confiar** que os outros também agirão. O motorista que atravessa no sinal verde não precisa supor que alguém furará o vermelho. O princípio ajuda a **afastar a culpa** em trânsito, em cirurgias e em trabalhos de equipe.
+
+Ele tem limite: não vale para quem **já percebeu** o comportamento errado do outro, nem perto de quem claramente não vai seguir a regra, como **crianças** brincando na beira da pista.
+
+:::cp ce
+Pelo princípio da confiança, um motorista que vê crianças jogando bola na margem da via pode manter a velocidade, porque espera que elas respeitem o trânsito.
+= E | Errado. A confiança só protege quando a expectativa é razoável. Diante de crianças, o risco é visível e exige cuidado redobrado.
+:::
+
+# Resumo em pontos-chave
+
+- **Proporcionalidade**: implícita; proíbe o **excesso** e a **proteção deficiente**.
+- Pena do art. 273, § 1º-B, I: afastada pelo STF; volta a de 1 a 3 anos (Tema 1.003).
+- **Adequação social** (Welzel): conduta aceita não é típica. Não vale para pirataria (**Súmula 502**).
+- **Ne bis in idem**: impede novo processo, nova condenação e duplo aumento pelo mesmo fato (**Súmula 241**).
+- Instâncias penal, civil e administrativa são **independentes**.
+- Agravante da reincidência é constitucional (RE 453.000).
+- Brasil: Direito Penal **do fato**.
+- **Confiança**: quem age certo pode esperar o mesmo dos outros, salvo sinal em contrário.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Segundo o STF, a agravante da reincidência é inconstitucional, por violar o *ne bis in idem*.
+= E | Errado. No RE 453.000, o STF considerou a agravante compatível com a Constituição. O que se pune com mais rigor é o novo fato, praticado apesar da condenação anterior.
+:::
+
+:::cp me
+Policial militar absolvido no processo criminal por falta de provas responde a processo disciplinar pelo mesmo fato. O processo disciplinar
+a) é nulo, porque a absolvição criminal sempre impede a punição administrativa.
+b) é possível, porque as instâncias são independentes e a absolvição não negou o fato nem a autoria.
+c) é nulo, por violar a pessoalidade da pena.
+d) só é possível com autorização do juiz criminal.
+e) só é possível se a vítima apresentar nova queixa.
+= B | A absolvição criminal só vincula quando reconhece que o fato não existiu ou que o acusado não foi o autor. A falta de provas deixa a esfera disciplinar livre.
+:::
+
+:::cp ce
+A lesão causada pela perfuração da orelha para o uso de brinco costuma ser citada como exemplo de adequação social.
+= C | Certo. A conduta se encaixa na letra do art. 129, mas é aceita como normal pela coletividade e não justifica resposta penal.
+:::
+
+:::cp me
+Uma norma que punisse alguém por "ser pessoa de má índole", sem exigir conduta alguma, representaria
+a) direito penal do fato.
+b) norma penal em branco.
+c) direito penal do autor.
+d) aplicação da confiança.
+e) proibição da proteção deficiente.
+= C | A punição recairia sobre o modo de ser, e não sobre um fato praticado. O sistema brasileiro não aceita esse fundamento.
+:::
+
+:::cp ce
+A proibição da proteção deficiente significa que o Estado não pode deixar bens jurídicos essenciais sem tutela adequada.
+= C | Certo. É a outra face da proporcionalidade, ao lado da vedação ao excesso.
+:::
+
+:::cp me
+Assinale a alternativa que descreve situação vedada pelo *ne bis in idem*.
+a) Condenar a mesma pessoa duas vezes pelo mesmo furto.
+b) Condenar por lesão corporal e, em ação própria, impor indenização à vítima.
+c) Aplicar sanção disciplinar e pena criminal pelo mesmo fato.
+d) Agravar a pena do reincidente que cometeu novo crime.
+e) Usar uma condenação como antecedente e outra, diferente, como reincidência.
+= A | Só a primeira situação repete a punição penal pelo mesmo fato. As demais envolvem esferas independentes, um fato novo ou dados distintos.
+:::

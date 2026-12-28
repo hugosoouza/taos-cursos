@@ -1,0 +1,232 @@
+---
+id: pmd-pen-1-a07
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 07
+total: 21
+rotulo: Aula
+titulo: Princípio da insignificância: fundamentos e requisitos
+tempo: 60
+objetivos: Entender por que a insignificância exclui a tipicidade material ; Decorar os quatro vetores do STF ; Diferenciar valor insignificante de pequeno valor ; Saber o que muda para a ocorrência policial
+cobre: 975-1:7
+---
+# Introdução
+
+Um sachê de mostarda, uma goiaba caída, um parafuso de vinte centavos. Se alguém levar qualquer um deles sem pagar, a letra do art. 155 estará preenchida: subtraiu, para si, coisa alheia móvel. Ainda assim, mover delegacia, promotoria, juiz e presídio por causa da mostarda seria ridículo e caro.
+
+O princípio da **insignificância**, ou da **bagatela**, resolve esse descompasso. Esta aula cuida dos fundamentos. A próxima mostra, crime a crime, o que os tribunais aceitam. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Exclui a **tipicidade material**. O fato é **atípico**.
+- Quatro vetores do STF: mínima **ofensividade**, nenhuma **periculosidade**, reduzida **reprovabilidade** e inexpressiva **lesão**.
+- Os vetores são **cumulativos**.
+- Não está em lei: é criação da **doutrina** e da **jurisprudência**.
+- **Pequeno valor** gera furto **privilegiado**, que continua sendo **crime**.
+- **Reincidência** não impede **automaticamente**, mas pesa contra.
+:::
+
+# De onde vem
+
+A ideia de que o juiz não cuida de coisas mínimas é antiga (*de minimis non curat praetor*). No Direito Penal moderno, foi desenvolvida por **Claus Roxin**, na década de 1960. Apoia-se em princípios já estudados:
+
+- **Intervenção mínima**: o Direito Penal é a última opção.
+- **Fragmentariedade**: só ataques graves interessam.
+- **Ofensividade**: sem lesão relevante, falta ofensa.
+- **Proporcionalidade**: prisão por mostarda é excesso.
+
+Nenhum artigo do Código Penal comum traz a insignificância com esse nome. É princípio **implícito**, reconhecido pelos tribunais.
+
+# O que ela exclui
+
+A tipicidade tem dois andares:
+
+| Tipicidade | Pergunta | No furto da mostarda |
+|---|---|---|
+| **Formal** | o fato se encaixa no **texto** da lei? | **sim**: subtraiu coisa alheia móvel |
+| **Material** | houve lesão **relevante** ao bem jurídico? | **não** |
+
+Sem tipicidade **material**, o fato é **atípico**. Não há crime.
+
+:::pegadinha Não confunda o andar
+A insignificância **não** exclui a ilicitude nem a culpabilidade, e **não** é causa de extinção da punibilidade ou de redução de pena. O problema aparece antes, no **fato típico**.
+:::
+
+Consequência: reconhecida a insignificância, a decisão é de **absolvição**, porque o fato não constitui crime (CPP, art. 386, III). O acusado sai sem condenação e sem reincidência.
+
+:::cp me
+O reconhecimento do princípio da insignificância tem como efeito
+a) a exclusão da culpabilidade.
+b) a exclusão da ilicitude.
+c) a exclusão da tipicidade material.
+d) a extinção da punibilidade.
+e) a redução da pena de um a dois terços.
+= C | O fato cabe no texto da lei, mas não lesiona de modo relevante o bem protegido. Sem tipicidade material, não existe crime, e nem se chega a discutir pena.
+:::
+
+:::cp ce
+A insignificância exclui a tipicidade formal, porque o fato deixa de corresponder ao texto da lei.
+= E | Errado. O fato continua encaixado no texto. O que falta é a tipicidade material, isto é, a lesão relevante ao bem jurídico.
+:::
+
+# Os quatro vetores
+
+O STF consolidou os requisitos no HC **84.412**, relatado pelo ministro Celso de Mello:
+
+| Vetor | O que examina |
+|---|---|
+| **Mínima ofensividade** da **conduta** | o modo de agir |
+| **Nenhuma periculosidade social** da **ação** | risco para outras pessoas |
+| **Reduzidíssimo grau de reprovabilidade** do **comportamento** | a censura social ao que foi feito |
+| **Inexpressividade** da **lesão jurídica** provocada | o tamanho do dano |
+
+:::macete MARI
+**M**ínima ofensividade, **A**usência de periculosidade, **R**eduzida reprovabilidade, **I**nexpressividade da lesão. A MARI só ajuda quem reúne as quatro letras.
+:::
+
+Os quatro precisam aparecer **juntos**. Valor baixo, sozinho, não basta.
+
+:::exemplo Mesmo preço, respostas diferentes
+Uma pessoa pega um sabonete de R$ 4,00 da prateleira e sai. Outra toma o mesmo sabonete de um idoso, com uma faca na mão. O dano é igual. A **conduta** da segunda pessoa é ofensiva e perigosa, e o fato é **roubo**, crime que os tribunais não consideram insignificante.
+:::
+
+:::cp ce
+Basta o valor ínfimo da coisa para o reconhecimento da insignificância, segundo o STF.
+= E | Errado. O valor se liga a um dos quatro vetores. Os outros três avaliam a conduta, a ação e o comportamento, e todos têm de estar presentes.
+:::
+
+# Insignificante, pequeno valor e estado de necessidade
+
+O furto oferece três respostas para casos que parecem iguais:
+
+| Situação | Fundamento | Resultado |
+|---|---|---|
+| Coisa de valor **insignificante** | bagatela | **não há crime** (atípico) |
+| Coisa de **pequeno valor** e agente **primário** | art. 155, § 2º | **há crime**, com pena menor (furto **privilegiado**) |
+| Furto para matar a fome **urgente** | estado de necessidade, art. 24 | **não há crime** (lícito) |
+
+:::juris As duas réguas do salário mínimo
+- **Insignificante**: o STJ usa, como referência, até **10% do salário mínimo** da época do fato.
+- **Pequeno valor**: os tribunais admitem o privilégio, em regra, até **1 salário mínimo**.
+
+São parâmetros da jurisprudência. A lei não traz percentual.
+:::
+
+A condição da **vítima** também conta. Levar R$ 50,00 de uma rede de supermercados e levar R$ 50,00 de quem só tem aquilo para passar a semana são fatos diferentes.
+
+:::exemplo Fazendo a conta
+Se o salário mínimo da época do fato for de R$ 1.500,00, a referência de 10% será **R$ 150,00**. Um objeto de R$ 60,00 fica abaixo dela. Um de R$ 900,00 passa da insignificância, mas ainda pode ser de **pequeno valor**, se o agente for primário.
+:::
+
+
+:::cp me
+Primária e sem antecedentes, Rute furtou de uma loja um objeto de valor equivalente a 60% do salário mínimo vigente. Segundo os parâmetros usados pela jurisprudência, Rute
+a) não comete crime, pela insignificância.
+b) não comete crime, pelo estado de necessidade.
+c) comete furto qualificado pelo valor.
+d) comete furto e pode receber o tratamento do furto privilegiado.
+e) comete roubo de pequeno valor.
+= D | O valor passa dos 10% usados como referência da bagatela, mas fica abaixo de um salário mínimo. Com a primariedade, cabe o art. 155, § 2º, do CP.
+:::
+
+# Quem já tem condenações
+
+O Plenário do STF examinou a questão em 2015 (HCs **123.108**, **123.533** e **123.734**) e firmou duas orientações:
+
+1. A **reincidência não impede**, por si só, a insignificância. O juiz olha o caso concreto.
+2. Se considerar a insignificância inadequada e condenar, o juiz pode fixar o regime **aberto** ao reincidente, para que a resposta seja proporcional.
+
+O STJ parte do outro lado: **em regra**, a reiteração, a reincidência e os antecedentes **afastam** a bagatela, porque aumentam a reprovabilidade. **Excepcionalmente**, ela é aplicada mesmo assim, quando a lesão for ínfima e as circunstâncias favorecerem.
+
+:::atencao Leia o verbo do item
+"A reincidência **impede sempre**": errado. "A reincidência **pode** afastar": certo. "A reincidência **é irrelevante**": errado.
+:::
+
+:::cp ce
+Segundo o STF, a reincidência do agente, por si só, impede o reconhecimento da insignificância.
+= E | Errado. O Plenário decidiu que a análise é do caso concreto. A reincidência pesa, mas não funciona como barreira automática.
+:::
+
+# Bagatela própria e imprópria
+
+| | **Própria** | **Imprópria** |
+|---|---|---|
+| O fato nasce | **sem** relevância penal | **com** relevância penal |
+| O que falta | tipicidade material | **necessidade da pena** |
+| Efeito | **atipicidade** | há crime, mas a pena deixa de ser aplicada |
+| Situação que lembra | furto da mostarda | perdão judicial no homicídio culposo (art. 121, § 5º) |
+
+A **imprópria** é construção da doutrina, sem aceitação firme nos tribunais superiores. O STJ a rejeita, por exemplo, na violência doméstica contra a mulher.
+
+# E na ocorrência policial?
+
+O exame completo dos quatro vetores cabe, no fim, ao **Ministério Público** e ao **Judiciário**. O STJ já decidiu que, no momento do flagrante, a autoridade policial fica presa à **tipicidade formal** (HC 154.949). Parte da doutrina sustenta que o **delegado** também pode reconhecer a atipicidade.
+
+:::exemplo Chocolate no bolso
+Uma guarnição atende ao chamado de um mercado: alguém tentou sair com um chocolate. A equipe **não** absolve nem condena na calçada. Preserva a segurança, ouve as partes, registra o **valor** da coisa e como tudo aconteceu e apresenta a ocorrência à autoridade competente. Os dados do registro é que permitirão avaliar os vetores.
+:::
+
+# Resumo em pontos-chave
+
+- Insignificância ou bagatela: exclui a **tipicidade material**. Fato **atípico**, absolvição.
+- Criação doutrinária e jurisprudencial. Base: intervenção mínima, fragmentariedade e ofensividade.
+- Vetores (HC 84.412): **MARI**, cumulativos.
+- Referência do STJ: até **10%** do salário mínimo. Pequeno valor: até **1** salário mínimo, com primariedade.
+- Furto privilegiado **é crime**. Furto insignificante **não é**.
+- Reincidência: não impede por si só (STF); em regra afasta, com exceções (STJ).
+- Bagatela **imprópria**: há crime, falta necessidade de pena.
+- Registrar valor e circunstâncias na ocorrência é essencial.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A insignificância se fundamenta, entre outros, nos princípios da intervenção mínima e da fragmentariedade.
+= C | Certo. Se o Direito Penal só cuida dos ataques mais graves, lesões ínfimas ficam fora do seu alcance.
+:::
+
+:::cp me
+Não corresponde a um dos vetores fixados pelo STF para a insignificância
+a) a mínima ofensividade da conduta.
+b) a confissão espontânea do agente.
+c) a nenhuma periculosidade social da ação.
+d) o reduzidíssimo grau de reprovabilidade do comportamento.
+e) a inexpressividade da lesão jurídica provocada.
+= B | A confissão é atenuante, prevista no art. 65 do CP, e atua sobre a pena. Os outros quatro itens são exatamente os do HC 84.412.
+:::
+
+:::cp ce
+O furto de coisa de pequeno valor, praticado por agente primário, é fato atípico.
+= E | Errado. É crime, com tratamento mais brando: o juiz pode trocar a reclusão por detenção, diminuir a pena ou aplicar só a multa (art. 155, § 2º). Atípico é o furto insignificante.
+:::
+
+:::cp me
+Na chamada bagatela imprópria,
+a) o fato não se encaixa na letra da lei.
+b) falta tipicidade material desde o início.
+c) a ilicitude é excluída pelo consentimento da vítima.
+d) a conduta é punida apenas com multa.
+e) o fato é crime, mas a pena se mostra desnecessária.
+= E | A própria afasta a tipicidade desde o começo. A imprópria parte de um fato relevante e discute só a necessidade da pena.
+:::
+
+:::cp ce
+O princípio da insignificância está previsto expressamente na parte geral do Código Penal comum.
+= E | Errado. Não há artigo com essa previsão. O princípio foi construído pela doutrina e consolidado pelos tribunais.
+:::
+
+:::cp me
+Reconhecida a insignificância ao fim do processo, o juiz deve
+a) absolver o réu, porque o fato não constitui infração penal.
+b) condenar o réu e suspender a pena.
+c) declarar extinta a punibilidade pela prescrição.
+d) aplicar medida de segurança.
+e) reduzir a pena ao mínimo legal.
+= A | A atipicidade leva à absolvição, na forma do art. 386, III, do CPP. Não sobra condenação nem efeito de reincidência.
+:::

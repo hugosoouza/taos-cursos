@@ -1,0 +1,242 @@
+---
+id: pmd-pen-1-a08
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 08
+total: 21
+rotulo: Aula
+titulo: Princípio da insignificância na jurisprudência
+tempo: 60
+objetivos: Saber em quais crimes a insignificância é aceita ; Decorar as súmulas que a proíbem ; Conhecer os limites do descaminho e do contrabando de cigarros ; Resolver casos de furto, munição e crime ambiental
+cobre: 975-1:8
+---
+# Introdução
+
+A teoria coube numa aula. A prática dá mais trabalho, porque cada crime ganhou resposta própria nos tribunais. Vinte mil reais sonegados na importação podem ser bagatela, e um tapa na esposa nunca é. Soa estranho até entender qual **bem jurídico** está em jogo.
+
+Esta aula organiza a jurisprudência em blocos: onde é aceita, onde é recusada e onde depende. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Violência doméstica** contra a mulher: **nunca** (Súmula **589** do STJ).
+- **Administração pública**: em regra **não** (Súmula **599** do STJ).
+- **Descaminho**: aceita até **R$ 20.000,00**.
+- **Contrabando** de cigarros: aceita até **1.000 maços**, sem reiteração.
+- **Internet clandestina**: **não** (Súmula **606** do STJ).
+- **Roubo**, **tráfico** e **moeda falsa**: **não**.
+:::
+
+# As três súmulas do STJ
+
+:::doc STJ, Súmulas 589, 599 e 606
+**589**: É inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a **mulher** no âmbito das **relações domésticas**.[[br]]
+**599**: O princípio da insignificância é inaplicável aos crimes contra a **administração pública**.[[br]]
+**606**: Não se aplica o princípio da insignificância a casos de **transmissão clandestina de sinal de internet** via radiofrequência, que caracteriza o fato típico previsto no art. 183 da Lei n. 9.472/1997.
+:::
+
+| Súmula | Por que não cabe |
+|---|---|
+| **589** | a violência doméstica fere a **dignidade** da mulher; não existe agressão "pequena" |
+| **599** | além do dinheiro, está em jogo a **moralidade** administrativa |
+| **606** | o crime é de **perigo abstrato** e ameaça outras comunicações |
+
+:::pegadinha Contravenção também
+A Súmula 589 fala em crimes **ou contravenções**. Vias de fato contra a companheira entram na proibição. Item que limita a súmula aos crimes está errado.
+:::
+
+:::atencao A Súmula 599 não é muro sem porta
+O próprio STJ já afastou a súmula em casos **excepcionais** de lesão ínfima, como o dano a um cone de trânsito de valor irrisório. Se o item cobrar a **regra**, a insignificância é **inaplicável**.
+:::
+
+:::exemplo O papel da repartição
+Um servidor leva para casa um pacote de papel sulfite do órgão. O preço é baixo. Mesmo assim, o fato é, em regra, **peculato**: o que se quebrou foi a confiança na administração, e não só o orçamento do almoxarifado.
+:::
+
+:::cp ce
+A insignificância pode ser aplicada à contravenção de vias de fato praticada contra a esposa, se não houver lesão.
+= E | Errado. A Súmula 589 do STJ inclui as contravenções. No âmbito doméstico contra a mulher, a ausência de lesão visível não torna o fato irrelevante.
+:::
+
+# Descaminho e contrabando
+
+| | **Descaminho** (art. 334) | **Contrabando** (art. 334-A) |
+|---|---|---|
+| Mercadoria | **permitida**, sem pagar o tributo | **proibida** |
+| Bem protegido | principalmente a **arrecadação** | saúde, segurança, moral pública |
+| Insignificância | **aceita** até **R$ 20.000,00** em tributos | em regra **recusada** |
+
+O descaminho está entre os crimes contra a administração pública. Mesmo assim, STF e STJ o tratam como **exceção** à Súmula 599. O motivo é prático: se a Fazenda não executa judicialmente dívidas de até **R$ 20 mil** (Tema **157** do STJ), não faz sentido usar a prisão no lugar dela.
+
+:::juris Reiteração no descaminho
+Pelo **Tema 1.218** do STJ, a **reiteração** da conduta impede a insignificância no descaminho, **qualquer que seja o valor** do tributo. Fica a ressalva de o juiz, no caso concreto, considerar a medida socialmente recomendável.
+:::
+
+:::juris Cigarros até mil maços
+Pelo **Tema 1.143** do STJ, cabe insignificância no contrabando de cigarros quando a quantidade **não passa de 1.000 maços**, salvo **reiteração**. O STJ decidiu que a regra **não** alcança **cigarros eletrônicos**.
+:::
+
+:::pegadinha Tributos estaduais
+O teto de R$ 20 mil é **federal**. Para tributos de Estados, do Distrito Federal e de Municípios, a referência só vale se existir **lei local** com regra semelhante.
+:::
+
+:::cp me
+Fiscalização apreendeu 600 maços de cigarro de importação proibida com Hélio, sem registro de fatos anteriores. Segundo o STJ, a insignificância
+a) não pode ser reconhecida, porque contrabando nunca a admite.
+b) pode ser reconhecida, por estar dentro do limite de mil maços e sem reiteração.
+c) não pode ser reconhecida, porque o limite é de cem maços.
+d) pode ser reconhecida em qualquer quantidade, se o réu for primário.
+e) depende de o tributo sonegado superar vinte mil reais.
+= B | O Tema 1.143 abriu exceção para até mil maços, sem reiteração. O teto de vinte mil reais é do descaminho, em que a mercadoria é permitida.
+:::
+
+:::cp ce
+No descaminho, a reiteração da conduta é irrelevante, desde que o tributo não passe de vinte mil reais.
+= E | Errado. O Tema 1.218 do STJ diz que a reiteração impede a insignificância, independentemente do valor, salvo quando a medida for socialmente recomendável no caso.
+:::
+
+# Furto: onde a regra tem mais curvas
+
+| Situação | Posição |
+|---|---|
+| Furto **simples**, valor até cerca de **10%** do salário mínimo | insignificância **possível** |
+| Furto **qualificado** | em regra **não**; exceções no caso concreto |
+| Furto com **corrupção de menor** | o STJ **recusa** |
+| Bem **devolvido** de imediato à vítima | **não basta**, por si só (Tema **1.205** do STJ) |
+| Agente **reincidente** | em regra não; exceções no caso concreto |
+
+:::exemplo Devolveu, acabou?
+Um homem furta um perfume de R$ 700,00, é visto pelo segurança e devolve o frasco intacto. A loja não perdeu um centavo. O **Tema 1.205** responde: a restituição imediata e integral **não** torna o fato insignificante sozinha. O valor continua alto.
+:::
+
+:::atencao Vigilância não torna o furto impossível
+A câmera e o segurança na loja também não salvam o autor. Pela **Súmula 567** do STJ, o sistema de vigilância, por si só, **não** torna impossível o furto.
+:::
+
+:::cp me
+A restituição imediata e integral do bem furtado, segundo o STJ em recurso repetitivo,
+a) extingue a punibilidade do agente.
+b) torna o fato sempre atípico.
+c) transforma o furto em mera infração administrativa.
+d) impede a instauração de inquérito.
+e) não basta, por si só, para a insignificância.
+= E | É o Tema 1.205. A devolução pode influir no caso, mas a bagatela depende do conjunto dos vetores, inclusive do valor da coisa.
+:::
+
+# Violência, drogas, armas e fé pública
+
+| Crime | Insignificância? | Razão |
+|---|---|---|
+| **Roubo** | **não** | violência ou grave ameaça à pessoa |
+| **Tráfico** de drogas | **não** | perigo abstrato, saúde pública |
+| Porte de droga para **uso** (art. 28) | o STJ **recusa** | pequena quantidade já faz parte do tipo |
+| **Moeda falsa** | **não** | atinge a **fé pública**, qualquer que seja o valor da cédula |
+| Porte de **munição** | em regra **não** | perigo abstrato |
+| **Pouca** munição, **sem arma** e fora do contexto de outro crime | **possível**, por exceção | falta de risco concreto |
+| **Violação de direito autoral** | **não** | alcance social do dano |
+
+:::exemplo Um cartucho como pingente
+Uma pessoa é encontrada com **um** cartucho pendurado no colar, sem arma e sem outro crime por perto. Os tribunais já reconheceram a insignificância em casos assim. Se o mesmo cartucho aparece no bolso de quem está com porções de cocaína, a resposta muda, por causa do **contexto**.
+:::
+
+:::pegadinha Vinte reais falsos
+O valor da nota não importa. Quem introduz em circulação uma cédula falsa de R$ 20,00 atinge a confiança de todos no dinheiro. O bem jurídico é a **fé pública**, e não os vinte reais.
+:::
+
+:::cp ce
+O STF admite a insignificância no crime de roubo, quando a coisa subtraída vale poucos reais.
+= E | Errado. O roubo envolve violência ou grave ameaça, o que afasta a mínima ofensividade e a ausência de periculosidade. O valor da coisa não resolve.
+:::
+
+:::cp ce
+Segundo o STJ, a apreensão de pequena quantidade de munição, sem arma e fora do contexto de outro crime, pode levar ao reconhecimento da insignificância.
+= C | Certo. É exceção admitida pela jurisprudência, conforme o caso. A regra continua sendo a tipicidade, por se tratar de crime de perigo abstrato.
+:::
+
+# Crimes ambientais e ambiente militar
+
+**Crimes ambientais**: STF e STJ **admitem** a insignificância quando os quatro vetores estão presentes. O exame é rigoroso, porque o meio ambiente é bem de todos. Pescar um peixe com vara simples e pescar com rede proibida em época de reprodução não recebem a mesma resposta.
+
+**Crimes militares**: o Plenário do STF recusou a insignificância na **posse de droga** em lugar sujeito à administração militar (HC **103.684**). A hierarquia, a disciplina e o risco de lidar com armas pesaram na decisão.
+
+:::juris Autoridade militar e lesão levíssima
+O Código Penal Militar tem regra própria: na **lesão levíssima**, o juiz pode considerar a infração como **disciplinar** (CPM, art. 209, § 6º). É dos raros lugares em que a lei tratou de um fato mínimo.
+:::
+
+:::cp ce
+É juridicamente possível reconhecer a insignificância em crime ambiental.
+= C | Certo. STF e STJ admitem, em caráter excepcional e com exame rigoroso dos vetores no caso concreto.
+:::
+
+# Quadro geral para revisar
+
+| Resposta dos tribunais | Situações |
+|---|---|
+| **Cabe** | furto simples de valor ínfimo; **descaminho** até R$ 20 mil; **cigarros** até 1.000 maços |
+| **Depende** do caso | furto **qualificado**; agente **reincidente**; pouca **munição** sem arma; crime **ambiental** |
+| **Não cabe** | **roubo**; **violência doméstica** contra a mulher; **tráfico**; **moeda falsa**; **internet** clandestina; **administração pública** (regra) |
+
+# Resumo em pontos-chave
+
+- **Súmula 589**: mulher, relações domésticas, crimes **e contravenções**.
+- **Súmula 599**: administração pública. Exceções raras e **descaminho**.
+- **Súmula 606**: internet clandestina.
+- **Descaminho**: até R$ 20 mil (Tema 157); reiteração impede (Tema 1.218).
+- **Cigarros**: até 1.000 maços (Tema 1.143); eletrônicos fora.
+- **Furto**: 10% do salário mínimo como referência; devolver não basta (Tema 1.205).
+- **Não cabe**: roubo, tráfico, moeda falsa, direito autoral.
+- **Exceção possível**: pouca munição sem arma, crime ambiental.
+- Droga em quartel: STF recusa (HC 103.684).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Pelo entendimento sumulado do STJ, a insignificância é inaplicável aos crimes contra a administração pública.
+= C | Certo. É a Súmula 599. O descaminho fica de fora por construção própria da jurisprudência, ligada ao valor mínimo de cobrança fiscal.
+:::
+
+:::cp me
+Assinale a alternativa em que a jurisprudência dominante admite a insignificância.
+a) Roubo de um boné, com grave ameaça.
+b) Vias de fato do marido contra a esposa.
+c) Introdução em circulação de uma nota falsa de dez reais.
+d) Descaminho com tributo de quinze mil reais, sem reiteração.
+e) Tráfico de três porções de cocaína.
+= D | O valor está abaixo dos vinte mil reais do Tema 157 e não há reiteração. Nas demais situações, o bem atingido ou o modo de agir afasta a bagatela.
+:::
+
+:::cp ce
+A posse de pequena quantidade de droga dentro de quartel é considerada insignificante pelo Plenário do STF.
+= E | Errado. No HC 103.684, o Plenário recusou a insignificância, em nome da hierarquia, da disciplina e da segurança do ambiente militar.
+:::
+
+:::cp me
+O fornecimento clandestino de sinal de internet via radiofrequência, segundo súmula do STJ,
+a) é fato atípico, quando o provedor for pequeno.
+b) é contravenção penal punida com multa.
+c) é fato típico, ao qual não se aplica a insignificância.
+d) admite insignificância até vinte mil reais.
+e) só é punível se causar interferência em aeronaves.
+= C | É a Súmula 606, com base no art. 183 da Lei nº 9.472/1997. O crime é de perigo abstrato e dispensa prova de interferência concreta.
+:::
+
+:::cp ce
+O furto qualificado afasta, em regra, a insignificância, mas a jurisprudência admite exceções conforme o caso.
+= C | Certo. A qualificadora indica maior reprovabilidade. Ainda assim, os tribunais examinam as circunstâncias e já reconheceram a bagatela em situações excepcionais.
+:::
+
+:::cp me
+Quanto ao teto de vinte mil reais usado no descaminho, assinale a alternativa correta.
+a) Ele se aplica a tributos federais e só vale para os locais se houver lei semelhante do ente.
+b) Ele se aplica automaticamente a tributos de todos os entes.
+c) Ele se refere ao valor da mercadoria, e não ao do tributo.
+d) Ele autoriza a venda de mercadoria proibida.
+e) Ele vale também para o contrabando em geral.
+= A | O parâmetro vem de normas de cobrança da União e se mede pelo tributo não recolhido. O E esquece que, no contrabando, a mercadoria é proibida e o bem protegido vai além da arrecadação.
+:::
