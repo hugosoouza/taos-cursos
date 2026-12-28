@@ -1,0 +1,223 @@
+---
+id: pmd-pen-2-a14
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 14
+total: 53
+rotulo: Aula
+titulo: Nexo causal: concausas e causas absolutamente independentes
+tempo: 60
+objetivos: Conceituar concausa ; Separar causas absoluta e relativamente independentes ; Classificar a causa pelo tempo ; Definir a responsabilidade quando o nexo é rompido
+cobre: 975-2:14
+---
+# Introdução
+
+Imagine o azar profissional: o matador serve o veneno, a vítima bebe, e, antes que o produto faça efeito, desaba um lustre de duzentos quilos sobre a mesa. A vítima morreu. O matador queria isso. E, tecnicamente, quem fez o serviço foi o **lustre**.
+
+Quando outra causa entra em cena, é preciso descobrir **de onde** ela veio e **o que** fez com o nexo. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Concausa**: outra causa que concorre com a conduta do agente.
+- **Absolutamente** independente: **não nasce** da conduta e produz o resultado **sozinha**.
+- **Relativamente** independente: **nasce** da conduta ou se **soma** a ela.
+- Pelo tempo: **preexistente**, **concomitante** ou **superveniente**.
+- **Absolutamente** independente: o agente responde só pelos **atos praticados**, em qualquer das três.
+- Se queria matar, isso significa **tentativa**.
+:::
+
+# O que é concausa
+
+**Concausa** é a causa que atua **ao lado** da conduta do agente. A classificação usa duas perguntas.
+
+| Pergunta | Respostas possíveis |
+|---|---|
+| **Qual a ligação** com a conduta? | **absolutamente** independente ou **relativamente** independente |
+| **Quando** ela surgiu? | **antes** (preexistente), **durante** (concomitante) ou **depois** (superveniente) |
+
+São seis combinações. Nesta aula ficam as três **absolutamente** independentes. As relativas vêm na próxima.
+
+:::macete Teste rápido da ligação
+Tire da história a conduta do agente. A outra causa **ainda existiria** e **mataria sozinha**? Absolutamente independente. Ela **só mata** porque o agente agiu? Relativamente independente.
+:::
+
+:::exemplo Os dois tipos lado a lado
+**Lustre**: cairia de qualquer jeito, com ou sem veneno. É **absolutamente** independente. **Infecção na facada**: não há infecção da ferida sem a ferida. É **relativamente** independente.
+:::
+
+:::cp ce
+A concausa relativamente independente é aquela que não guarda nenhuma ligação com a conduta do agente.
+= E | Errado. Essa é a absolutamente independente. A relativa tem origem na conduta ou se soma a ela para produzir o resultado.
+:::
+
+# Preexistente
+
+A causa que matou já atuava **antes** da conduta.
+
+:::exemplo O veneno chegou primeiro
+Às 19h, Nair envenena o sócio. Às 20h, **sem saber** disso, Otto atira no mesmo homem para matá-lo. O laudo é claro: ele morreu do **veneno**, e o tiro em nada contribuiu. A causa da morte é **preexistente** e absolutamente independente do tiro.
+:::
+
+| Agente | Responde por |
+|---|---|
+| **Nair** (veneno) | homicídio **consumado** |
+| **Otto** (tiro) | homicídio **tentado** |
+
+:::atencao E se a vítima já estivesse morta
+Se o homem **já** tinha morrido quando Otto atirou, não há tentativa. O tiro num cadáver é **crime impossível**, por absoluta impropriedade do objeto (CP, art. 17). Para existir tentativa, a vítima precisa estar **viva** no momento do disparo.
+:::
+
+:::cp me
+Às 14h, Ana dá veneno ao tio. Às 15h, sem saber disso, Breno esfaqueia o mesmo homem, ainda vivo, com intenção de matar. A perícia prova que a morte se deu exclusivamente pelo veneno. Breno responde por
+a) homicídio consumado.
+b) nenhum crime.
+c) lesão corporal seguida de morte.
+d) homicídio culposo.
+e) tentativa de homicídio.
+= E | O veneno é causa preexistente absolutamente independente. Ele rompe o nexo entre a facada e a morte, e Breno responde pelo que fez e quis: tentar matar.
+:::
+
+# Concomitante
+
+A outra causa atua **ao mesmo tempo** que a conduta.
+
+:::exemplo Dois tiros no mesmo segundo
+Zeca e Duda, **sem saber um do outro**, atiram contra Fábio no mesmo instante. A bala de Zeca atravessa o coração. A de Duda acerta o pé. Fábio morre **exclusivamente** do tiro no coração. Para Duda, a causa da morte é **concomitante** e absolutamente independente: ele responde por **tentativa**.
+:::
+
+:::exemplo O teto que caiu
+No exato momento em que um agressor golpeia a vítima, o teto da casa em ruínas desaba e a esmaga. A morte resultou **só** do desabamento. O agressor responde pelos golpes, conforme o que pretendia.
+:::
+
+:::cp ce
+Na causa concomitante absolutamente independente, a outra causa atua no mesmo momento da conduta e produz sozinha o resultado.
+= C | Certo. O tempo é simultâneo, e a origem nada tem a ver com o agente. O nexo entre a conduta dele e o resultado não existe.
+:::
+
+# Superveniente
+
+A outra causa surge **depois** da conduta.
+
+:::exemplo O lustre
+Mário serve veneno a Célio. Antes de qualquer efeito, o **lustre** da sala despenca e mata Célio por traumatismo. O lustre veio **depois**, e cairia de todo modo. Mário responde por homicídio **tentado**.
+:::
+
+:::pegadinha Depois, e sem ligação
+A causa superveniente **absolutamente** independente se resolve pelo **caput** do art. 13: apagada a conduta, o resultado ocorreria igual. O **§ 1º** trata da superveniente **relativamente** independente. Questão que cita o § 1º para o lustre trocou a gaveta.
+:::
+
+# O efeito é sempre o mesmo
+
+Nas três hipóteses absolutamente independentes, o nexo **não existe**. O agente responde pelos **atos que praticou**.
+
+| Intenção | Atos praticados | Responde por |
+|---|---|---|
+| **matar** | execução iniciada | **tentativa** de homicídio |
+| **ferir** | lesão produzida | **lesão corporal** consumada |
+| **nenhuma**, só descuido | lesão produzida | **lesão culposa**, se for o caso |
+| **nenhuma**, só descuido | nada foi produzido por ele | **nenhum** crime de resultado |
+
+:::macete Não é prêmio
+O agente **não** sai impune. Ele só não carrega a **morte** que outra causa produziu. Tentativa de homicídio continua sendo crime contra a vida, e vai ao **Tribunal do Júri**.
+:::
+
+:::exemplo Descuido e marquise
+Um motociclista imprudente derruba um ciclista, que sofre escoriações. Minutos depois, enquanto a vítima ainda está sentada na calçada, uma **marquise** já condenada desaba sobre aquele quarteirão. Se a morte veio só da marquise, o motociclista não responde por **homicídio** culposo. Resta a **lesão** culposa.
+:::
+
+:::cp me
+Rompido o nexo causal por causa absolutamente independente, o agente que pretendia matar e iniciou a execução responde
+a) por homicídio consumado.
+b) apenas na esfera cível.
+c) por tentativa.
+d) por homicídio culposo.
+e) por crime impossível, em qualquer caso.
+= C | Ele responde pelos atos que praticou, com a intenção que tinha. O crime impossível depende de meio ineficaz ou objeto impróprio, por inteiro (CP, art. 17).
+:::
+
+# Passo a passo para resolver
+
+:::macete Quatro perguntas em ordem
+1. **Do que** a vítima morreu?
+2. Essa causa existiria **sem** a conduta?
+3. Ela matou **sozinha**, sem ajuda da conduta?
+4. O agente queria **matar**, **ferir** ou nada disso?
+:::
+
+Se a resposta for **sim** às perguntas 2 e 3, a causa é absolutamente independente, e a pergunta 4 define o crime.
+
+| Caso | Do que morreu | Resultado para o agente |
+|---|---|---|
+| tiro em quem tinha tomado veneno de **outra pessoa** | veneno | **tentativa** |
+| tiro no pé, e outro atinge o coração ao mesmo tempo | tiro **do outro** | **tentativa** |
+| veneno, e um **terremoto** derruba a casa | desabamento | **tentativa** |
+| tiro no peito, e a vítima morre **desse tiro** | tiro do agente | homicídio **consumado** |
+
+:::cp ce
+Se o desabamento de um prédio, sem relação com a conduta do agente, mata a vítima que ele havia acabado de envenenar, o agente responde por homicídio consumado.
+= E | Errado. A causa é superveniente e absolutamente independente. Ele responde por tentativa, porque o veneno não matou.
+:::
+
+# Resumo em pontos-chave
+
+- **Concausa**: causa que atua ao lado da conduta.
+- **Absolutamente** independente: existe sem a conduta e mata **sozinha**.
+- **Preexistente**, **concomitante**, **superveniente**: antes, durante, depois.
+- Efeito nas **três**: nexo **inexistente**. Responde pelos **atos praticados**.
+- Queria matar: **tentativa**. Queria ferir: **lesão**.
+- Vítima **já morta** no momento da conduta: **crime impossível**.
+- Base: **caput** do art. 13, e não o § 1º.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+As causas absolutamente independentes, sejam preexistentes, concomitantes ou supervenientes, afastam a imputação do resultado ao agente.
+= C | Certo. Em todas elas, o resultado ocorreria sem a conduta. O agente responde só pelo que fez.
+:::
+
+:::cp me
+Diego atira para matar Elton, que cai ferido no braço. Naquele instante, Elton sofre a queda de uma viga solta há dias, sem relação com o disparo, e morre só do esmagamento. Para Diego, a viga é
+a) causa concomitante absolutamente independente, e ele responde por tentativa.
+b) causa preexistente relativamente independente, e ele responde por homicídio.
+c) causa que não altera o nexo, e ele responde por homicídio.
+d) causa concomitante, e ele não responde por crime algum.
+e) elemento do dolo geral.
+= A | A viga cairia de qualquer forma e matou sozinha. O nexo do disparo com a morte não existe, mas a tentativa de matar permanece.
+:::
+
+:::cp ce
+Concausa preexistente é a que surge depois da conduta do agente.
+= E | Errado. Preexistente é a que já existia antes. A que surge depois é a superveniente.
+:::
+
+:::cp me
+A vítima envenenada por Hélio morre soterrada por um deslizamento de terra antes de o veneno agir. O fundamento para não atribuir a morte a Hélio é
+a) o art. 17, por ineficácia absoluta do veneno.
+b) o art. 15, por arrependimento eficaz.
+c) o art. 20, por erro de tipo.
+d) o art. 13, caput, porque o resultado ocorreria sem a conduta dele.
+e) o art. 23, por estado de necessidade.
+= D | Eliminada a conduta, a morte por soterramento continuaria. Falta causalidade, e Hélio responde pela tentativa.
+:::
+
+:::cp ce
+Quem atira em pessoa que já estava morta, supondo-a viva, responde por tentativa de homicídio.
+= E | Errado. É crime impossível, por absoluta impropriedade do objeto (CP, art. 17). Não há vida a proteger.
+:::
+
+:::cp me
+É exemplo de causa relativamente independente, e não absolutamente independente,
+a) o raio que atinge a casa da vítima envenenada.
+b) a infecção da ferida causada pela facada.
+c) o veneno dado antes por outra pessoa, que mata sozinho.
+d) o desabamento de prédio sem relação com a agressão.
+e) o disparo simultâneo de terceiro, que mata sozinho.
+= B | A infecção só existe porque houve a facada: tem origem na conduta. As demais surgiriam sem ela e produziriam o resultado sozinhas.
+:::

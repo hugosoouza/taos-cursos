@@ -1,0 +1,219 @@
+---
+id: pmd-pen-2-a15
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 15
+total: 53
+rotulo: Aula
+titulo: Nexo causal: causas relativamente independentes
+tempo: 60
+objetivos: Classificar as causas relativamente independentes ; Interpretar o art. 13, § 1º, do Código Penal ; Distinguir desdobramento natural de causa que por si só produz o resultado ; Resolver casos clássicos de concausa
+cobre: 975-2:15
+---
+# Introdução
+
+A vítima leva um tiro, sobrevive, entra na ambulância e, no caminho, a ambulância capota. É muita falta de sorte para uma tarde só. Para a prova, é quase um poema: dá para ouvir a banca perguntando quem matou.
+
+A resposta depende de uma expressão curta do Código: "**por si só**". Esta aula treina o olho para ela. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Relativamente** independente: **tem origem** na conduta ou se **soma** a ela.
+- **Preexistente** e **concomitante**: o agente **responde** pelo resultado, se o resultado lhe for imputável por dolo ou culpa.
+- **Superveniente** que **por si só** produz o resultado: **não** responde por ele (art. 13, § 1º).
+- **Superveniente** que é **desdobramento natural**: **responde**.
+- Clássicos de **quebra**: acidente da **ambulância**, **incêndio** no hospital.
+- Clássicos de **manutenção**: **infecção** da ferida, **complicação** da cirurgia.
+:::
+
+# Preexistente
+
+A condição existia **antes** e se **somou** à conduta para produzir o resultado.
+
+:::exemplo A hemofilia
+Com intenção de matar, Rael golpeia o braço de Tito com uma faca. O corte não mataria a maioria das pessoas. Tito é **hemofílico** e morre da hemorragia. A doença e o corte **juntos** causaram a morte. Rael responde por homicídio **consumado**.
+:::
+
+:::atencao E se ele só queria ferir
+Se Rael queria apenas **ferir** e **não podia** saber da doença, a morte não lhe é atribuída, porque falta até culpa quanto a ela (CP, art. 19). Responde pela **lesão**. Se a doença era conhecida ou a morte, previsível, há **lesão seguida de morte** ou crime mais grave, conforme o dolo.
+:::
+
+# Concomitante
+
+A outra causa atua **junto** com a conduta, **ao mesmo tempo**.
+
+:::exemplo Infarto na hora do disparo
+Para matar, um homem atira na vítima. No **susto** e pelo ferimento, ela sofre um **infarto** naquele momento, e os dois fatores produzem a morte. O nexo se mantém. Homicídio **consumado**.
+:::
+
+:::cp ce
+Nas causas preexistentes relativamente independentes, quem agiu com dolo de matar responde pelo resultado morte.
+= C | Certo. A conduta se somou à condição anterior e contribuiu para a morte. O nexo permanece pelo caput do art. 13 do CP.
+:::
+
+# Superveniente: aqui a conta se divide
+
+:::doc Código Penal, art. 13, § 1º
+§ 1º - A **superveniência** de causa **relativamente independente** exclui a imputação quando, **por si só, produziu o resultado**; os **fatos anteriores**, entretanto, imputam-se a quem os praticou.
+:::
+
+| A causa posterior | Efeito | O agente que queria matar |
+|---|---|---|
+| **por si só** produziu o resultado | **rompe** o nexo | responde por **tentativa** |
+| **não** produziu sozinha: é **desdobramento** da conduta | **mantém** o nexo | responde pelo homicídio **consumado** |
+
+## O que significa "por si só"
+
+Não basta que a nova causa tenha **participado**. É preciso que ela inaugure um **caminho novo**, fora da linha normal de consequências da conduta.
+
+:::macete Saiu do trilho?
+Uma facada costuma dar em **hemorragia**, **cirurgia**, **infecção**. Tudo isso está no **trilho**. Facada **não** costuma dar em **capotamento** nem em **incêndio**. Saiu do trilho, o § 1º entra em cena.
+:::
+
+| Causa superveniente | No trilho? | O autor do golpe responde pela morte? |
+|---|---|---|
+| **infecção** da ferida | **sim** | **sim** |
+| **parada cardíaca** na cirurgia de urgência | **sim** | **sim** |
+| **complicação** pulmonar por ficar acamado | **sim** | **sim** |
+| **capotamento** da ambulância | **não** | **não**: tentativa |
+| **incêndio** ou desabamento no hospital | **não** | **não**: tentativa |
+| **enfermeiro** que mata o paciente de propósito | **não** | **não**: tentativa |
+
+:::juris Facada, cinco meses e infecção hospitalar
+O **TJDFT** (acórdão nº **807.717**) julgou o caso de uma vítima esfaqueada que morreu cinco meses depois, por infecção contraída na internação. O tribunal entendeu que a morte decorreu da **evolução das lesões** e admitiu homicídio **consumado**, pela equivalência dos antecedentes.
+:::
+
+:::cp me
+Atingida por tiro disparado com intenção de matar, a vítima é levada de ambulância. O veículo capota, e ela morre só por causa do acidente. O autor do disparo responde por
+a) homicídio consumado.
+b) tentativa de homicídio.
+c) homicídio culposo.
+d) lesão corporal seguida de morte.
+e) nenhum crime, porque o nexo foi rompido.
+= B | O capotamento é causa superveniente relativamente independente que, por si só, produziu a morte. O § 1º do art. 13 exclui o resultado e mantém a imputação dos fatos anteriores.
+:::
+
+:::cp ce
+A infecção que se desenvolve na ferida provocada pelo golpe rompe o nexo causal, por ser posterior à conduta.
+= E | Errado. Ser posterior não basta. A infecção é desdobramento natural da lesão e não produz o resultado por si só.
+:::
+
+# Erro médico
+
+É o ponto mais discutido. A solução mais aceita examina a **gravidade** do erro.
+
+| Situação | Solução habitual |
+|---|---|
+| complicação ou falha **comum** no tratamento da ferida | **mantém** o nexo |
+| conduta médica **anômala** que mata sozinha, como a troca de medicamento por substância letal num ferimento leve | **rompe** o nexo |
+
+:::exemplo O agressor não escolhe o cirurgião
+Uma vítima chega com o fígado perfurado e morre na mesa, depois de uma cirurgia difícil. A defesa alega que outro médico talvez a salvasse. O argumento não afasta o nexo: a **perfuração** a levou até ali, e a morte está na linha normal dessa conduta.
+:::
+
+:::pegadinha Os dois podem responder
+Se o médico agiu com **culpa**, isso não perdoa o agressor. Conforme a prova, o agressor responde pelo crime **doloso**, e o médico, pelo **culposo**, cada um por sua conduta.
+:::
+
+# Vítima que recusa ajuda
+
+A recusa de tratamento, por crença ou por escolha, costuma ser examinada como parte do curso causal. Para boa parte da doutrina, se a **ferida** mata, o nexo se mantém.
+
+:::exemplo A fuga que matou
+Perseguida por homens armados que disparam contra ela, uma pessoa pula de uma ponte para escapar e morre na queda. O salto só ocorreu por causa da **perseguição**, e tentar fugir é reação **previsível**. A morte pode ser atribuída aos perseguidores.
+:::
+
+# Quadro geral das concausas
+
+| | **Absolutamente** independente | **Relativamente** independente |
+|---|---|---|
+| **Preexistente** | não responde pelo resultado | **responde** |
+| **Concomitante** | não responde pelo resultado | **responde** |
+| **Superveniente** | não responde pelo resultado | **depende**: "por si só" não responde; desdobramento, responde |
+
+:::macete Seis casas, uma dúvida
+**Absolutas**: não, não, não. **Relativas**: sim, sim, **depende**. Só a última casa exige pensar no "por si só".
+:::
+
+:::atencao Não responder pelo resultado não é não responder
+Nas casas do "não", quem queria matar responde por **tentativa**. O § 1º diz que os **fatos anteriores** são imputados a quem os praticou.
+:::
+
+:::cp me
+Assinale a alternativa em que o nexo entre a facada, dada para matar, e a morte se mantém.
+a) A vítima morre de infecção generalizada que começou na ferida.
+b) A vítima morre no incêndio do hospital.
+c) A vítima morre soterrada, no desabamento da enfermaria.
+d) A vítima morre no capotamento da ambulância.
+e) A vítima é morta a tiros por outro paciente, em briga no hospital.
+= A | A infecção da ferida é desdobramento esperado do golpe. As demais causas abrem caminho novo e, por si sós, produzem a morte.
+:::
+
+:::cp ce
+Quando a causa superveniente relativamente independente produz o resultado por si só, os fatos anteriores deixam de ser punidos.
+= E | Errado. O § 1º determina o contrário: os fatos anteriores são imputados a quem os praticou. Se houve intenção de matar, há tentativa.
+:::
+
+# Resumo em pontos-chave
+
+- **Relativamente** independente: nasce da conduta ou se soma a ela.
+- **Preexistente** (hemofilia) e **concomitante** (infarto no ato): nexo mantido.
+- **Superveniente**: art. 13, **§ 1º**.
+- "**Por si só**": ambulância, incêndio, desabamento. **Tentativa**.
+- **Desdobramento natural**: infecção, complicação. **Consumado**.
+- § 1º: ideia da **causalidade adequada**.
+- **Resultado imprevisível** para quem só queria ferir: art. 19.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Conforme a doutrina majoritária, o art. 13, § 1º, do Código Penal acolhe a ideia da causalidade adequada.
+= C | Certo. É a exceção à equivalência dos antecedentes, prevista no caput. O parágrafo exige que a morte esteja na linha normal da conduta.
+:::
+
+:::cp me
+Ferido por uma facada com intenção homicida, um homem morre durante a cirurgia de urgência, por parada cardíaca ligada à perda de sangue. O autor da facada responde por
+a) homicídio tentado.
+b) lesão corporal grave.
+c) homicídio culposo.
+d) nenhum crime, por erro médico.
+e) homicídio consumado.
+= E | A parada decorre da hemorragia e da cirurgia que a facada tornou necessária. É desdobramento natural, e o nexo se mantém.
+:::
+
+:::cp ce
+O autor de um disparo com intenção de matar responde por homicídio consumado se a vítima, internada, morre exclusivamente em incêndio no hospital.
+= E | Errado. O incêndio é causa superveniente que, por si só, produziu a morte. Ele responde por tentativa.
+:::
+
+:::cp me
+O diabetes da vítima, que se soma à lesão provocada pelo agente e contribui para a morte, é causa
+a) preexistente absolutamente independente.
+b) superveniente relativamente independente.
+c) preexistente relativamente independente.
+d) concomitante absolutamente independente.
+e) superveniente absolutamente independente.
+= C | A doença já existia, e só produziu a morte ao se somar à lesão. Se a doença matasse sozinha, sem ajuda da lesão, seria absolutamente independente.
+:::
+
+:::cp ce
+A causa superveniente relativamente independente sempre rompe o nexo causal.
+= E | Errado. Só o rompe quando, por si só, produz o resultado. Se for desdobramento natural da conduta, o resultado é imputado ao agente.
+:::
+
+:::cp me
+Nas causas relativamente independentes, exige exame da expressão "por si só" aquela que é
+a) preexistente.
+b) concomitante.
+c) anterior ao dolo.
+d) superveniente.
+e) anterior à cogitação.
+= D | O § 1º do art. 13 se refere apenas à superveniência. As preexistentes e as concomitantes seguem o caput e mantêm o nexo.
+:::

@@ -1,0 +1,216 @@
+---
+id: pmd-pen-2-a16
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 16
+total: 53
+rotulo: Aula
+titulo: Imputação objetiva
+tempo: 60
+objetivos: Explicar a finalidade da imputação objetiva ; Aplicar os três requisitos da teoria ; Reconhecer as hipóteses que excluem a imputação ; Situar a teoria no Direito brasileiro
+cobre: 975-2:16
+---
+# Introdução
+
+Um sobrinho ambicioso compra para o tio rico uma passagem de avião, torcendo para o avião cair. E o avião cai. Pela causalidade pura, sem a passagem o tio não teria embarcado. O sobrinho **queria** a morte. Causou e quis. É homicídio?
+
+Quase todos respondem que não, e custam a explicar o motivo. A **imputação objetiva** dá o motivo: comprar passagem aérea é um risco **permitido**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Autores ligados à teoria: **Roxin** e **Jakobs**.
+- É um **filtro** a mais: não basta causar, é preciso criar **risco proibido**.
+- Requisitos: **criar ou aumentar** risco proibido, **realizar** esse risco no resultado, dentro do **alcance do tipo**.
+- **Excluem**: risco **permitido**, **diminuição** do risco, **autocolocação** em perigo.
+- Princípio da **confiança**: posso contar com que os outros cumpram as regras.
+- O CP **não** a prevê expressamente. Há julgados que a utilizam.
+:::
+
+# Para que serve
+
+A causalidade pergunta se a conduta **contribuiu**. A imputação objetiva pergunta se é **justo atribuir** o resultado àquela pessoa, **antes** de examinar dolo e culpa.
+
+| Etapa | Pergunta |
+|---|---|
+| **Causalidade** | sem a conduta, o resultado ocorreria? |
+| **Imputação objetiva** | a conduta criou um risco **proibido** que virou esse resultado? |
+| **Dolo ou culpa** | o agente quis, aceitou ou foi descuidado? |
+
+:::pegadinha Objetiva não é responsabilidade objetiva
+**Imputação** objetiva **restringe** a punição: cria requisitos a mais. **Responsabilidade** objetiva **amplia**: puniria sem dolo nem culpa, o que o Direito Penal **não** aceita. Os nomes são parecidos, e os efeitos, opostos.
+:::
+
+:::cp ce
+A teoria da imputação objetiva permite punir o agente sem dolo e sem culpa.
+= E | Errado. Isso seria responsabilidade objetiva. A imputação objetiva é um filtro adicional, que restringe a atribuição do resultado.
+:::
+
+# Os três requisitos
+
+| Requisito | Conteúdo |
+|---|---|
+| **1. Criação ou aumento** de risco proibido | a conduta passa do que a sociedade **tolera** |
+| **2. Realização** do risco no resultado | foi **aquele** risco que se concretizou |
+| **3. Alcance do tipo** | a norma existe para evitar **aquele** resultado |
+
+## Risco permitido
+
+Dirigir, operar, construir e voar trazem perigo. A sociedade **aceita** esses riscos, dentro das regras, porque precisa das atividades.
+
+:::exemplo Mesmo atropelamento, risco diferente
+Motorista a 50 km/h, na via de 60, sóbrio e atento: risco **permitido**. Motorista a 110 na mesma via: risco **proibido**. Se uma pessoa se joga na frente do primeiro, a morte **não** é obra dele em sentido jurídico.
+:::
+
+:::macete O sobrinho e o avião
+**Desejar** o mal não transforma um ato **permitido** em crime. Comprar passagem, presentear com um curso de paraquedismo e sugerir um passeio na chuva são riscos comuns da vida.
+:::
+
+## Realização do risco
+
+O risco proibido precisa ser o **mesmo** que aparece no resultado.
+
+:::exemplo A habilitação vencida
+Ivo dirige com a habilitação vencida, em velocidade correta e com toda a atenção. Uma criança surge de repente entre dois carros, sem tempo de frear, e é atingida. A **habilitação vencida** nada teve com o acidente. O risco proibido não se **realizou** no resultado.
+:::
+
+## Alcance do tipo
+
+A norma protege contra **certos** resultados, e não contra todos os que vierem na sequência.
+
+:::exemplo A notícia que matou
+Um homicídio é noticiado, e a mãe da vítima, ao saber, sofre um infarto fatal. O tipo de homicídio protege a vida de **quem é atacado**. A morte da mãe fica **fora** do alcance da norma.
+:::
+
+:::cp me
+Segundo a imputação objetiva, a morte causada por conduta que se manteve dentro do risco permitido
+a) é atribuída a título de dolo eventual.
+b) é atribuída a título de culpa consciente.
+c) não é atribuída ao agente.
+d) só pode ser atribuída se houver parentesco.
+e) é atribuída com pena reduzida.
+= C | Falta o primeiro requisito, a criação de risco proibido. O fato nem chega ao exame do dolo ou da culpa.
+:::
+
+:::cp ce
+O desejo íntimo de que a vítima morra basta para tornar proibido um risco socialmente aceito.
+= E | Errado. O risco é avaliado de forma objetiva. Presentear alguém com uma viagem, ainda que torcendo por um acidente, continua a ser conduta permitida.
+:::
+
+# O que exclui a imputação
+
+| Hipótese | Ideia | Exemplo |
+|---|---|---|
+| **Risco permitido** | tolerado pela sociedade | trânsito dentro das regras |
+| **Diminuição do risco** | a conduta **melhora** a situação | empurrar alguém para evitar o atropelamento |
+| **Princípio da confiança** | cada um pode contar com o cuidado alheio | passar no sinal **verde** |
+| **Autocolocação em perigo** | a vítima, capaz, **escolhe** se arriscar | praticar esporte radical por conta própria |
+| **Proibição de regresso** | contribuição **neutra**, sem ligação com o crime alheio | vender pão a quem envenenará o lanche |
+
+:::exemplo O tijolo e o ombro
+Um tijolo cai em direção à cabeça de Lara. Um colega a empurra, e o tijolo quebra o **ombro** dela. Ele **causou** a fratura, se olharmos só a física. Juridicamente, **diminuiu** o risco: trocou a morte por um ombro quebrado. Não há crime a lhe atribuir.
+:::
+
+:::exemplo Sinal verde
+Quem cruza no verde não precisa supor que alguém furará o vermelho. Pode **confiar**. Essa confiança **acaba** quando há sinais claros do contrário, como um carro que visivelmente não vai parar, ou crianças brincando à beira da pista.
+:::
+
+:::pegadinha Confiança tem limite
+O princípio da confiança **não** protege quem também está violando as regras, nem quem **percebe** que o outro vai errar e segue em frente.
+:::
+
+:::cp me
+Para evitar que um pedestre distraído fosse atropelado, um rapaz o puxa com força, e ele fratura o punho. Pela imputação objetiva, a lesão
+a) é atribuída ao rapaz, por culpa consciente.
+b) não é atribuída ao rapaz, que diminuiu o risco.
+c) é atribuída ao rapaz, por dolo direto.
+d) é atribuída ao rapaz, com redução de pena.
+e) é atribuída ao motorista, por homicídio tentado.
+= B | A conduta reduziu um perigo já existente. Quem troca um dano grave iminente por outro menor não cria risco proibido.
+:::
+
+# No Direito brasileiro
+
+O Código **não** menciona a teoria. O art. 13 trata de causalidade. A imputação objetiva é construção da **doutrina**, e tribunais a utilizam em alguns casos.
+
+:::juris Festa de formatura e afogamento
+O **STJ** (HC **46.525**) examinou a acusação contra integrantes de uma **comissão de formatura** pela morte de um convidado que se afogou na festa, depois de ingerir substâncias psicotrópicas, segundo a própria denúncia. A Corte exigiu a demonstração de que os agentes criaram **situação de risco não permitido**, citou o **princípio da confiança** e considerou a conduta **atípica**.
+:::
+
+| Ponto | **Causalidade** (art. 13) | **Imputação objetiva** |
+|---|---|---|
+| Natureza | relação de **causa e efeito** | juízo de **valor** sobre o risco |
+| Previsão no CP | **expressa** | **não** expressa |
+| Efeito na análise | identifica quem **contribuiu** | **restringe** a quem o resultado se atribui |
+| Exclui | quem não contribuiu | quem contribuiu com risco **permitido** |
+
+:::exemplo Na rua
+Uma viatura atende a uma ocorrência com sirene e luzes ligadas, em velocidade compatível, cumprindo as regras do CTB. Um ciclista ignora a sinalização e colide com ela. Se os policiais respeitaram o cuidado devido, o risco era **permitido**. Se atravessaram o cruzamento sem reduzir, a resposta pode mudar.
+:::
+
+:::cp ce
+A imputação objetiva está prevista de forma expressa no art. 13 do Código Penal.
+= E | Errado. O art. 13 trata da causalidade. A imputação objetiva é doutrinária, embora apareça em decisões, como o HC 46.525 do STJ.
+:::
+
+# Resumo em pontos-chave
+
+- **Filtro** entre a causalidade e o dolo ou culpa.
+- Requisitos: **risco proibido**, **realização** no resultado, **alcance do tipo**.
+- Excluem: risco **permitido**, **diminuição** do risco, **confiança**, **autocolocação** em perigo, **proibição de regresso**.
+- Situada no **fato típico**: sem imputação, o fato é **atípico**.
+- Restringe, e não amplia. Não é responsabilidade objetiva.
+- **Sem** previsão expressa no CP. Uso em julgados: STJ, HC **46.525**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Para a imputação objetiva, não basta que a conduta tenha causado o resultado.
+= C | Certo. É preciso que ela tenha criado ou aumentado um risco proibido e que esse risco tenha se realizado no resultado.
+:::
+
+:::cp me
+Um motorista cruza no sinal verde, na velocidade permitida, e colide com quem avançou o vermelho. A ausência de responsabilidade do primeiro se apoia
+a) no princípio da confiança.
+b) na proibição de regresso.
+c) na culpa imprópria.
+d) no estado de necessidade.
+e) no erro de proibição.
+= A | Quem cumpre as regras pode esperar que os outros também as cumpram, salvo sinais claros em contrário.
+:::
+
+:::cp ce
+Quem dá de presente um salto de paraquedas, em empresa regular, responde por homicídio se o aluno morre no salto, desde que desejasse a morte.
+= E | Errado. O risco é socialmente permitido, e a escolha foi do próprio aluno. O desejo, isoladamente, não cria risco proibido.
+:::
+
+:::cp me
+Não é requisito da imputação objetiva
+a) a criação ou o aumento de risco proibido.
+b) a realização do risco no resultado.
+c) o resultado dentro do alcance do tipo.
+d) a consciência da ilicitude pelo agente.
+e) a relação da conduta com o resultado.
+= D | A consciência da ilicitude, em sua forma potencial, é elemento da culpabilidade. A imputação objetiva pertence ao fato típico.
+:::
+
+:::cp ce
+Reconhecida a ausência de imputação objetiva, o fato é típico, e o agente fica apenas isento de pena.
+= E | Errado. O fato é atípico, porque o filtro atua no primeiro elemento do crime. A isenção de pena é linguagem ligada à culpabilidade.
+:::
+
+:::cp me
+Um padeiro vende pão a um cliente que, sem que ele saiba, o usará para servir veneno à esposa. A irrelevância penal da venda pode ser explicada, na imputação objetiva, pela
+a) diminuição do risco.
+b) teoria da ubiquidade.
+c) desistência voluntária.
+d) tipicidade conglobante, apenas.
+e) proibição de regresso, por se tratar de contribuição neutra.
+= E | Vender pão é ato cotidiano, sem relação de sentido com o crime alheio. Na visão tradicional, a solução viria da falta de dolo e de culpa.
+:::

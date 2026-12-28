@@ -1,0 +1,222 @@
+---
+id: pmd-pen-2-a20
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 20
+total: 53
+rotulo: Aula
+titulo: Tipicidade conglobante
+tempo: 60
+objetivos: Explicar a proposta de Zaffaroni ; Montar a fórmula da tipicidade conglobante ; Reposicionar o estrito cumprimento do dever legal ; Diferenciar a teoria da solução adotada pelo Código
+cobre: 975-2:20
+---
+# Introdução
+
+O oficial de justiça leva a televisão penhorada. O carcereiro tranca a cela. O cirurgião abre a barriga do paciente. Lidos com pressa, são subtração, sequestro e lesão corporal. Se a mesma lei que **manda** fazer também dissesse que isso é **típico**, o ordenamento estaria discutindo consigo mesmo no espelho.
+
+O penalista argentino Eugenio Raúl **Zaffaroni** se incomodou com isso e propôs a **tipicidade conglobante**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Autor: **Zaffaroni**.
+- Tipicidade **penal** = tipicidade **formal** + tipicidade **conglobante**.
+- Conglobante = conduta **antinormativa** + tipicidade **material**.
+- **Antinormativa**: contrária à norma e **não** imposta nem **fomentada** pelo ordenamento.
+- O que o Estado **manda** ou **incentiva** seria **atípico**, e não apenas lícito.
+- O Código segue outro caminho: **estrito cumprimento do dever legal** exclui a **ilicitude** (art. 23, III).
+:::
+
+# O problema que a teoria enfrenta
+
+Na visão **tradicional**, o oficial de justiça que cumpre o mandado de penhora pratica fato **típico**, e só depois, no segundo degrau, a **ilicitude** é afastada.
+
+Zaffaroni objeta: o ordenamento é **um só**. Uma norma não pode **proibir** aquilo que outra **ordena**. A solução deveria vir **antes**, no fato típico.
+
+:::macete Conglobar é olhar o conjunto
+**Conglobar** quer dizer reunir, juntar em bloco. O nome entrega a ideia: ler o tipo penal **junto** com o restante das leis, e não isolado.
+:::
+
+| Conduta | Visão **tradicional** | Visão **conglobante** |
+|---|---|---|
+| oficial cumpre mandado de penhora | típica e **lícita** | **atípica** |
+| carcereiro mantém o condenado preso | típica e **lícita** | **atípica** |
+| médico opera para curar, com consentimento | típica e **lícita**, para muitos | **atípica** |
+| lutador fere o adversário, dentro das regras | típica e **lícita**, para muitos | **atípica** |
+
+O resultado **prático** é igual: **não há crime**. O que muda é o **degrau** em que a análise para.
+
+:::cp ce
+Tanto na visão tradicional quanto na conglobante, o carcereiro que mantém preso o condenado por ordem judicial não comete crime.
+= C | Certo. Muda o fundamento. Na tradicional, exclui-se a ilicitude. Na conglobante, o fato já é atípico.
+:::
+
+# A fórmula
+
+| Peça | O que examina |
+|---|---|
+| **Tipicidade formal** | o fato **cabe** na letra da lei? |
+| **Antinormatividade** | o ordenamento **manda** ou **incentiva** a conduta? |
+| **Tipicidade material** | há lesão ou perigo **relevante**? |
+
+:::exemplo Montando a conta
+**Tipicidade penal** é a soma da **formal** com a **conglobante**. A **conglobante**, por sua vez, junta **antinormatividade** e **tipicidade material**. Se faltar **qualquer** peça, o fato é atípico.
+:::
+
+## Antinormativa ou antijurídica
+
+| Termo | Significado | Onde se examina |
+|---|---|---|
+| **Antinormativa** | contraria a norma, considerada **em conjunto** com as demais | no **fato típico** |
+| **Antijurídica** (ilícita) | não está amparada por **permissão** da lei | na **ilicitude** |
+
+:::pegadinha Mandar não é o mesmo que permitir
+A teoria trata de forma diferente o que a lei **manda** ou **fomenta** e o que ela apenas **permite**. **Penhorar** é ordem: atípico. Matar em **legítima defesa** é permissão: continua **típico**, e a lei só retira a **ilicitude**.
+:::
+
+:::cp me
+Segundo Zaffaroni, a tipicidade conglobante é formada
+a) pela tipicidade formal e pela culpabilidade.
+b) pela antinormatividade e pela tipicidade material.
+c) pela ilicitude e pela punibilidade.
+d) pelo dolo e pela culpa.
+e) pelo nexo causal e pelo resultado.
+= B | A soma da conglobante com a formal produz a tipicidade penal. Culpabilidade e punibilidade ficam fora dessa fórmula.
+:::
+
+# Os quatro grupos de casos
+
+| Grupo | Exemplo | Justificativa da teoria |
+|---|---|---|
+| **Ordenado** pela lei | oficial que cumpre mandado de busca | a norma não proíbe o que **manda** |
+| **Fomentado** pelo Estado | cirurgia curativa, esporte regulamentado | não se proíbe o que se **incentiva** |
+| **Insignificante** | furto de valor ínfimo | falta lesão **relevante** |
+| **Consentido**, em bem disponível | dono que autoriza a retirada do objeto | não há ofensa ao **titular** |
+
+:::exemplo Boxe, futebol e cotovelada
+O **boxe** é esporte regulado e incentivado. O nocaute dentro das regras seria **atípico**. A **mordida** na orelha, fora das regras, não tem incentivo algum: é **lesão corporal**. O futebol segue a mesma lógica: a dividida dura faz parte do jogo, e a agressão com a bola parada, não.
+:::
+
+:::cp ce
+Pela teoria conglobante, a lesão causada pelo atleta fora das regras do esporte também é atípica.
+= E | Errado. O Estado incentiva a prática regular. A agressão que foge às regras é antinormativa, e pode constituir crime.
+:::
+
+# O que sobra para a ilicitude
+
+Se a teoria for aceita, o **estrito cumprimento do dever legal** e boa parte do **exercício regular de direito** migram para o **fato típico**.
+
+| Causa | Código Penal | Teoria conglobante |
+|---|---|---|
+| **Legítima defesa** | exclui a **ilicitude** | exclui a **ilicitude** |
+| **Estado de necessidade** | exclui a **ilicitude** | exclui a **ilicitude** |
+| **Estrito cumprimento do dever legal** | exclui a **ilicitude** | exclui a **tipicidade** |
+| **Exercício regular** de direito **fomentado** | exclui a **ilicitude** | exclui a **tipicidade** |
+
+:::doc Código Penal, art. 23, caput e inciso III
+Art. 23 - **Não há crime** quando o agente pratica o fato:[[br]]III - em **estrito cumprimento de dever legal** ou no exercício regular de direito.
+:::
+
+O título desse artigo no Código é "**Exclusão de ilicitude**". A lei, portanto, seguiu a solução tradicional.
+
+:::atencao Como responder na prova
+Se o enunciado disser "**segundo o Código Penal**", o estrito cumprimento do dever legal exclui a **ilicitude**. Se disser "**para a teoria da tipicidade conglobante**" ou "**segundo Zaffaroni**", exclui a **tipicidade**. O comando da questão decide a resposta.
+:::
+
+:::cp me
+Um policial cumpre mandado de prisão, dentro da lei. Segundo o Código Penal, a privação de liberdade
+a) não é crime, por exclusão da ilicitude, pelo estrito cumprimento de dever legal.
+b) não é crime, por exclusão da culpabilidade, pela obediência hierárquica.
+c) é crime de sequestro, com pena reduzida.
+d) não é crime, por insignificância.
+e) é crime de abuso de autoridade.
+= A | É o art. 23, III. A teoria conglobante chegaria ao mesmo resultado por outro caminho, a atipicidade.
+:::
+
+# Na vida do policial
+
+:::exemplo A porta arrombada
+Com mandado de busca em mãos, e diante da recusa do morador, a equipe arromba a porta, como autoriza o CPP (art. 245, § 2º). **Tradicional**: dano típico e **lícito**. **Conglobante**: fato **atípico**, pois a lei autoriza e o juiz ordenou.
+:::
+
+:::pegadinha Dever legal tem margem
+Nas duas teorias, a proteção vale para o ato **dentro** da lei. Depois da porta aberta, quebrar a televisão por raiva não cumpre dever algum. O **excesso** é punível (CP, art. 23, parágrafo único).
+:::
+
+# Críticas à teoria
+
+| Crítica | Argumento |
+|---|---|
+| **Esvazia** a ilicitude | tira dela causas que o Código colocou **expressamente** no art. 23 |
+| **Conceito aberto** | nem sempre é claro o que o Estado **fomenta** |
+| **Pouco efeito prático** | nos dois caminhos, **não há crime** |
+
+Apesar disso, a **tipicidade material**, que é uma das peças da fórmula, é amplamente aceita e sustenta a **insignificância** nos tribunais.
+
+:::cp ce
+O Código Penal brasileiro classifica expressamente o estrito cumprimento do dever legal como causa de exclusão da tipicidade.
+= E | Errado. O art. 23 o coloca entre as causas de exclusão da ilicitude. A exclusão da tipicidade é proposta doutrinária de Zaffaroni.
+:::
+
+# Resumo em pontos-chave
+
+- **Zaffaroni**: ler o tipo **com** o restante do ordenamento.
+- Tipicidade **penal** = **formal** + **conglobante**.
+- **Conglobante** = **antinormatividade** + tipicidade **material**.
+- **Mandado** ou **fomentado**: atípico. **Permitido**: típico e lícito.
+- **Legítima defesa** e **estado de necessidade**: seguem na **ilicitude**.
+- **Código Penal**: dever legal exclui a **ilicitude** (art. 23, III).
+- Resultado prático: nos dois casos, **não há crime**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A teoria da tipicidade conglobante parte da ideia de que o ordenamento não pode proibir o que ele mesmo impõe.
+= C | Certo. É o ponto de partida de Zaffaroni. Se outra norma impõe ou fomenta a conduta, ela não é antinormativa.
+:::
+
+:::cp me
+Para a tipicidade conglobante, o médico que faz cirurgia curativa regular, com consentimento do paciente, pratica
+a) fato típico e ilícito, com perdão judicial.
+b) lesão corporal culposa.
+c) lesão corporal privilegiada.
+d) fato típico, com exclusão da culpabilidade.
+e) fato atípico, porque a atividade é fomentada pelo ordenamento.
+= E | A cirurgia curativa é incentivada pelo Estado. Na visão tradicional, o caso costuma ser tratado como exercício regular de direito, que exclui a ilicitude.
+:::
+
+:::cp ce
+Pela teoria conglobante, a morte causada em legítima defesa é fato atípico.
+= E | Errado. A legítima defesa é apenas permitida. O fato continua típico, e a exclusão ocorre na ilicitude.
+:::
+
+:::cp me
+Assinale a alternativa que relaciona corretamente a teoria e seu efeito sobre o cumprimento de um mandado de penhora.
+a) Na conglobante, a culpabilidade é excluída. No Código Penal, o fato é atípico.
+b) Nas duas, o fato é típico, ilícito e culpável.
+c) Na conglobante, o fato é atípico. No Código Penal, a ilicitude é excluída.
+d) Na conglobante, a pena é reduzida. No Código Penal, ela é extinta.
+e) Nas duas, a exclusão é da punibilidade.
+= C | O art. 23, III, trata o dever legal como excludente de ilicitude. Zaffaroni antecipa a solução para o fato típico.
+:::
+
+:::cp ce
+A tipicidade material é um dos componentes da tipicidade conglobante.
+= C | Certo. Ao lado da antinormatividade, ela compõe a tipicidade conglobante. É também a base da insignificância.
+:::
+
+:::cp me
+Durante busca domiciliar regular, um agente quebra, por raiva, objetos sem relação com a diligência. Essa conduta
+a) é atípica, porque havia mandado.
+b) é lícita, por estrito cumprimento do dever legal.
+c) é lícita, por exercício regular de direito.
+d) é excesso punível, fora do dever legal.
+e) é insignificante em qualquer hipótese.
+= D | O mandado autoriza o necessário à busca. O art. 23, parágrafo único, do CP responsabiliza o agente pelo excesso doloso ou culposo.
+:::
