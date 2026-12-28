@@ -1,0 +1,237 @@
+---
+id: pmd-pen-5-a12
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 12
+total: 30
+rotulo: Aula
+titulo: Roubo V: lesão grave e latrocínio (art. 157, §§ 3º e 5º)
+tempo: 60
+objetivos: Aplicar as formas qualificadas pelo resultado ; Definir consumação e tentativa do latrocínio ; Identificar o juízo competente ; Resolver casos com várias mortes e com comparsas
+cobre: 975-5:12
+---
+# Introdução
+
+A palavra **latrocínio** não está escrita no Código Penal. Está na boca de todo mundo e na Súmula **610** do STF. O Código fala em roubo do qual "resulta morte", com pena de **24 a 30 anos**.
+
+Esta parte do art. 157 reúne quase tudo que confunde: consumação sem subtração, morte sem intenção, comparsa que não atirou e julgamento **fora** do júri. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Lesão grave**: reclusão de **7 a 18 anos** e multa.
+- **Morte**: reclusão de **24 a 30 anos** e multa, desde maio de **2026**.
+- Morte consumada: latrocínio **consumado**, mesmo **sem** subtração (Súmula **610** do STF).
+- Quem julga: **juiz singular** (Súmula **603** do STF).
+- As duas formas são **hediondas**.
+:::
+
+# As duas formas qualificadas
+
+:::doc Código Penal, art. 157, § 3º
+§ 3º Se da **violência** resulta: I – **lesão corporal grave**, a pena é de reclusão de **7 (sete) a 18 (dezoito) anos**, e multa; II – **morte**, a pena é de reclusão, de **24 (vinte e quatro) a 30 (trinta) anos**, e multa.
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Origem** do resultado | a **violência** usada no roubo |
+| **Intenção** | o resultado pode vir por **dolo** ou por **culpa** |
+| **Lesão grave** | inclui a **gravíssima** do art. 129, § 2º |
+| **Lesão leve** | não qualifica: fica absorvida pelo roubo |
+
+:::pegadinha Violência, e não só ameaça
+O § 3º fala em resultado da **violência**. Se a vítima, apenas **ameaçada**, sofre um infarto e morre, a posição majoritária afasta o latrocínio. O agente responde pelo roubo e, conforme o caso, por **homicídio**.
+:::
+
+:::exemplo O empurrão na escada
+**Fausto** empurra a vítima para levar a bolsa, sem querer matá-la. Ela cai da escada e **morre**. A morte resultou da **violência** do roubo e era previsível. Há **latrocínio**, ainda que **Fausto** não quisesse matar.
+:::
+
+:::cp ce
+Só há latrocínio quando o agente quis a morte da vítima.
+= E | Errado. O resultado morte pode decorrer de dolo ou de culpa. Basta que provenha da violência empregada no roubo e seja ao menos previsível.
+:::
+
+# Consumação
+
+:::juris STF, Súmula 610
+Há crime de latrocínio, quando o **homicídio se consuma**, ainda que **não** realize o agente a **subtração** de bens da vítima.
+:::
+
+| Subtração | Morte | Resultado |
+|---|---|---|
+| **consumada** | **consumada** | latrocínio **consumado** |
+| **tentada** | **consumada** | latrocínio **consumado** |
+| **consumada** | **tentada**, com intenção de matar | latrocínio **tentado** |
+| **tentada** | **tentada**, com intenção de matar | latrocínio **tentado** |
+
+:::macete A morte manda
+Para saber se o latrocínio se consumou, olhe a **vida**, e não a carteira. Morreu: **consumado**. Não morreu, embora o agente quisesse: **tentado**.
+:::
+
+:::exemplo Nada foi levado
+**Fausto** anuncia o assalto, a vítima reage, e ele atira. A vítima morre, e **Fausto** foge assustado, **sem** levar nada. O latrocínio está **consumado**.
+:::
+
+Para o latrocínio **tentado**, o STJ entende que não é indispensável a lesão **grave**. Importa provar que o agente **quis** matar ou aceitou esse resultado para roubar.
+
+:::cp me
+Durante um assalto, o agente atira na vítima, que morre no local, e foge sem conseguir levar os bens. Segundo o STF, há
+a) latrocínio consumado.
+b) latrocínio tentado.
+c) homicídio consumado e roubo tentado, julgados pelo júri.
+d) roubo tentado, apenas.
+e) lesão corporal seguida de morte.
+= A | A Súmula 610 considera suficiente a consumação do homicídio. A subtração não realizada não reduz o crime à forma tentada.
+:::
+
+# Quem julga
+
+:::juris STF, Súmula 603
+A competência para o processo e julgamento de latrocínio é do **juiz singular** e não do tribunal do júri.
+:::
+
+O latrocínio está no título dos crimes contra o **patrimônio**. O júri julga os crimes **dolosos contra a vida**.
+
+## Roubo com morte ou homicídio?
+
+A pergunta é **por que** o agente matou.
+
+| Motivação | Crime |
+|---|---|
+| matou **para roubar** ou para garantir o roubo | **latrocínio** |
+| matou por **vingança** e, depois, resolveu levar o relógio | **homicídio** e **furto**, em concurso |
+| matou o **comparsa** para ficar com a parte dele, encerrado o roubo | **homicídio**, em regra qualificado, e roubo |
+
+:::exemplo O relógio veio depois
+**Fausto** mata um desafeto por causa de uma briga antiga. Já de saída, nota um **relógio** caro no pulso do morto e o leva. A morte **não** serviu ao roubo. Responde por **homicídio**, no júri, e por **furto**, crime conexo.
+:::
+
+:::cp ce
+O latrocínio, por envolver a morte da vítima, é julgado pelo tribunal do júri.
+= E | Errado. A Súmula 603 do STF atribui o julgamento ao juiz singular. O crime está entre os patrimoniais, e o júri cuida dos dolosos contra a vida.
+:::
+
+# Várias mortes, um patrimônio
+
+:::juris STJ e STF: crime único
+No AgRg no AREsp 2.119.185, a Terceira Seção do **STJ** (13/9/2023) alinhou-se ao **STF**: se houve **uma** subtração contra **um** patrimônio, com mais de uma morte, há **um só** latrocínio. O número de mortos pesa na **pena-base**.
+:::
+
+| Situação | Quantos latrocínios |
+|---|---|
+| **um** patrimônio atingido, **duas** mortes | **um** |
+| **dois** patrimônios atingidos, **duas** mortes | mais de um, em concurso, conforme o caso |
+
+:::pegadinha Material antigo
+Até 2023, muitas decisões do STJ aplicavam **concurso formal impróprio** quando havia um patrimônio e duas mortes. Essa orientação foi **superada**. Questão ou resumo anterior pode trazer a resposta antiga.
+:::
+
+:::cp me
+Em um assalto, os agentes matam o dono da loja e um funcionário e levam apenas o dinheiro da loja. Segundo a orientação atual do STJ e do STF, há
+a) dois latrocínios, em concurso material.
+b) dois latrocínios, em concurso formal impróprio.
+c) um latrocínio e um homicídio, julgados pelo júri.
+d) dois homicídios e um furto.
+e) um só latrocínio.
+= E | Foi atingido um único patrimônio. A pluralidade de mortes é considerada na fixação da pena-base, sem multiplicar o crime.
+:::
+
+# E o comparsa que não atirou?
+
+Quem entra no roubo **armado** em conjunto, sabendo da arma, em regra **responde** pelo latrocínio, porque a morte era consequência **previsível** do plano. A exceção é a cooperação em crime **menos grave** (art. 29, § 2º).
+
+| O comparsa | Responde por |
+|---|---|
+| sabia da **arma** e aderiu ao plano | **latrocínio**, em regra |
+| combinou **furto** em casa vazia, sem armas, e nada podia prever | o crime **menos grave**, em regra |
+| combinou crime menos grave, e o resultado era **previsível** | pena desse crime, aumentada até a **metade** |
+
+:::exemplo O motorista da fuga
+**Gilson** dirige o carro para **Fausto**, que entra na loja com revólver, à vista dos dois. **Fausto** mata o dono. **Gilson** diz que "só dirigia". Ele **sabia** da arma e aderiu ao roubo: responde por **latrocínio**, na medida de sua culpabilidade.
+:::
+
+# Forma ligada ao crime organizado
+
+O § **5º**, da Lei 15.358/2026, prevê reclusão de **20 a 40 anos** e multa para o latrocínio cometido por integrante de organização criminosa **ultraviolenta**, grupo paramilitar ou milícia privada, no contexto do marco legal.
+
+| Forma | Pena |
+|---|---|
+| **latrocínio** comum | 24 a 30 anos e multa |
+| latrocínio do **§ 5º** | 20 a 40 anos e multa |
+
+O mínimo do § 5º ficou **menor** que o do latrocínio comum. Isso ocorreu porque a Lei 15.397 elevou o segundo depois da criação do primeiro. A diferença abre espaço para discussão sobre **proporcionalidade**. Para a prova objetiva, guarde os **números** da lei.
+
+:::cp ce
+O latrocínio comum, com a redação da Lei 15.397/2026, tem pena mínima de vinte e quatro anos.
+= C | Certo. A lei elevou o mínimo de vinte para vinte e quatro anos e manteve o máximo de trinta. Para os fatos anteriores, continua a pena antiga.
+:::
+
+# Consequências
+
+| Tema | Regra |
+|---|---|
+| **Hediondo** | lesão grave **e** morte (Lei 8.072/1990, art. 1º, II, "c") |
+| **Livramento condicional** | **vedado** no crime hediondo com resultado **morte**, para fatos sob a Lei 13.964/2019 |
+| **Ação penal** | pública **incondicionada** |
+
+:::atencao Local de latrocínio
+Isolar a área, prestar **socorro** se houver sinal de vida, preservar a posição do corpo, das cápsulas e dos objetos, e anotar o que **falta** e o que **ficou**. O bem não levado também ajuda a provar a intenção de roubar.
+:::
+
+# Resumo em pontos-chave
+
+- Lesão grave: **7 a 18**. Morte: **24 a 30**.
+- Resultado por **dolo ou culpa**, vindo da **violência**.
+- **Súmula 610**: morte consumada, latrocínio consumado.
+- **Súmula 603**: juiz singular.
+- Um patrimônio, várias mortes: **um** latrocínio.
+- Matou por outro motivo e depois furtou: **homicídio** e **furto**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O roubo de que resulta lesão corporal grave tem pena de
+a) reclusão de 6 a 10 anos e multa.
+b) reclusão de 7 a 18 anos e multa.
+c) reclusão de 24 a 30 anos e multa.
+d) reclusão de 4 a 12 anos e multa.
+e) reclusão de 20 a 40 anos e multa.
+= B | Está no art. 157, § 3º, I. A faixa de vinte a quarenta anos é a do latrocínio ligado ao crime organizado, do § 5º.
+:::
+
+:::cp ce
+Se o agente consegue levar os bens, mas a vítima, que ele quis matar, sobrevive, há latrocínio tentado.
+= C | Certo. A morte define a consumação do latrocínio. Subtração consumada com homicídio tentado resulta em latrocínio tentado.
+:::
+
+:::cp ce
+O roubo qualificado pela lesão grave não é crime hediondo.
+= E | Errado. A Lei 8.072/1990, art. 1º, II, "c", inclui as duas formas do art. 157, § 3º: lesão corporal grave e morte.
+:::
+
+:::cp me
+Uma pessoa mata o vizinho por vingança e, depois de consumada a morte, decide levar o celular dele. Responde por
+a) latrocínio.
+b) roubo e lesão corporal seguida de morte.
+c) apenas homicídio.
+d) homicídio e furto.
+e) extorsão com resultado morte.
+= D | A morte não foi praticada para roubar. A decisão de subtrair surgiu depois, o que separa os dois crimes. O furto é julgado com o homicídio, por conexão.
+:::
+
+:::cp ce
+Quem dirige o carro da fuga, sabendo que o comparsa roubará com arma de fogo, pode responder por latrocínio se houver morte.
+= C | Certo. A morte é resultado previsível do roubo armado a que aderiu. A cooperação em crime menos grave depende de demonstrar que o resultado ficou fora do que se podia prever.
+:::
+
+:::cp ce
+O juiz pode considerar o número de mortes na pena-base quando houver um só latrocínio.
+= C | Certo. É a solução adotada pelo STF e, desde 2023, pela Terceira Seção do STJ para o caso de um único patrimônio atingido.
+:::

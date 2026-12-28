@@ -1,0 +1,227 @@
+---
+id: pmd-pen-5-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 09
+total: 30
+rotulo: Aula
+titulo: Roubo II: roubo impróprio e bens de serviço essencial (art. 157, §§ 1º e 1º-A)
+tempo: 60
+objetivos: Diferenciar roubo próprio e impróprio ; Interpretar a expressão logo depois ; Resolver a tentativa no roubo impróprio ; Aplicar a forma do § 1º-A
+cobre: 975-5:9
+---
+# Introdução
+
+O plano era um **furto**. Ninguém ia se machucar. Então o dono da casa acorda, segura o ladrão pelo braço, e o ladrão responde com um soco. Nesse segundo, o crime muda de nome e a pena mínima sai de **1** para **6** anos.
+
+É o **roubo impróprio**, em que a violência chega **depois**. A aula mostra como reconhecê-lo e onde ele se separa de figuras parecidas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Próprio**: violência **antes** ou **durante** a subtração.
+- **Impróprio**: violência ou ameaça **logo depois**, para garantir a **impunidade** ou a **posse**.
+- O impróprio **não** admite a violência **imprópria**, do tipo dopar a vítima.
+- "Logo depois" permite **algum** intervalo (STJ, 2025).
+- Pena igual à do caput: **6 a 10 anos** e multa.
+:::
+
+# O roubo impróprio
+
+:::doc Código Penal, art. 157, § 1º
+§ 1º - Na mesma pena incorre quem, **logo depois** de subtraída a coisa, emprega **violência contra pessoa ou grave ameaça**, a fim de assegurar a **impunidade** do crime ou a **detenção da coisa** para si ou para terceiro.
+:::
+
+Três peças precisam estar presentes:
+
+- a coisa **já foi** subtraída;
+- a violência ou a ameaça acontece **logo depois**;
+- a **finalidade** é escapar da punição ou ficar com a coisa.
+
+| | **Roubo próprio** | **Roubo impróprio** |
+|---|---|---|
+| **Momento** da violência | **antes** ou **durante** | **logo depois** |
+| **Função** | **tirar** a coisa | **garantir** a coisa ou a impunidade |
+| **Violência imprópria** (dopar) | admite | **não** consta do § 1º |
+| **Pena** | 6 a 10 anos e multa | **6 a 10 anos** e multa |
+
+:::macete A ordem dos fatores altera o nome
+Violência, **depois** coisa: **próprio**. Coisa, **depois** violência: **impróprio**. A pena é a mesma.
+:::
+
+:::exemplo Nome, momento e função
+**Caso 1**: **Leandro** mostra uma faca, e a vítima entrega o celular. **Próprio**. **Caso 2**: **Leandro** pega o celular sobre a mesa sem ser notado. A dona corre atrás, segura sua camisa, e ele a empurra para fugir. **Impróprio**, pela impunidade e pela posse da coisa.
+:::
+
+:::cp ce
+No roubo impróprio, a violência é empregada antes da subtração, para vencer a resistência da vítima.
+= E | Errado. Essa é a descrição do roubo próprio. No impróprio, a coisa já foi subtraída, e a violência vem logo depois, para garantir a posse ou a impunidade.
+:::
+
+# Quanto tempo é "logo depois"?
+
+A lei não fixa minutos. A violência precisa estar **ligada** à subtração, no mesmo desdobramento dos fatos.
+
+:::juris Algum intervalo é possível
+No AgRg no REsp 2.098.118, a Quinta Turma do **STJ** (29/10/2025) decidiu que a expressão "logo depois" **admite algum lapso** entre a subtração e a violência, desde que esta sirva para garantir a posse do bem ou a impunidade.
+:::
+
+| Situação | Enquadramento |
+|---|---|
+| fuga imediata, perseguição e **soco** no perseguidor | **roubo impróprio** |
+| agride o **vigilante** no estacionamento, ao ser abordado na saída | **roubo impróprio** |
+| encontra a vítima **na semana seguinte** e a agride porque ela registrou o fato | **furto** e **lesão corporal**, e outros crimes conforme o fim |
+
+:::pegadinha A vítima da violência pode ser outra
+A lei fala em violência contra **pessoa**. Pode ser o **dono**, um **segurança**, um **vizinho** ou o **policial** que tenta prender. Neste último caso, a relação com o crime de **resistência** depende de a violência já ter sido usada para configurar o roubo.
+:::
+
+:::cp me
+Depois de esconder mercadorias na mochila, o agente é abordado pelo segurança na saída da loja e o agride para fugir com os produtos. O crime é de
+a) furto simples, apenas.
+b) roubo impróprio.
+c) roubo próprio.
+d) extorsão.
+e) furto qualificado pela destreza.
+= B | A subtração já havia ocorrido, e a violência foi usada logo depois para garantir a coisa e a fuga. A vítima da agressão pode ser pessoa diferente do dono.
+:::
+
+# Violência contra coisa não basta
+
+A violência do § 1º é contra a **pessoa**. Quem quebra uma **porta** para sair com o objeto não pratica roubo impróprio por esse motivo.
+
+| Conduta depois da subtração | Efeito |
+|---|---|
+| quebra a janela para **fugir** | não gera roubo; pode haver discussão sobre **dano** ou qualificadora |
+| ameaça o morador com uma **pedra** | **roubo impróprio** |
+| **larga** a coisa e corre sem agredir ninguém | furto, conforme o caso, tentado ou consumado |
+
+## E se ele desistiu da coisa?
+
+O furtador **abandona** o objeto e, só para escapar, agride quem o segura. A posição tradicional analisa se a **subtração** já tinha ocorrido:
+
+- **já** havia tirado a coisa, e a violência busca a **impunidade**: **roubo impróprio**;
+- ainda **não** havia tirado nada: em regra, **tentativa de furto** em concurso com **lesão corporal** ou outro crime contra a pessoa.
+
+:::exemplo Flagrado com a gaveta aberta
+**Leandro** abre a gaveta, e o morador aparece **antes** de ele pegar qualquer coisa. **Leandro** lhe dá um soco e foge de mãos vazias. A lei exige violência "logo depois de **subtraída a coisa**". Não houve subtração. A solução mais aceita é **furto tentado** e **lesão corporal**, em concurso.
+:::
+
+:::cp ce
+A violência empregada apenas para fugir, antes de o agente ter subtraído qualquer coisa, configura roubo impróprio consumado.
+= E | Errado. O § 1º pressupõe a coisa já subtraída. Sem subtração, a solução mais aceita é a tentativa de furto em concurso com o crime contra a pessoa.
+:::
+
+# Consumação do roubo impróprio
+
+O crime se consuma com o **emprego** da violência ou da grave ameaça, depois da subtração. Não importa se o agente **consegue** fugir ou manter a coisa.
+
+| Pergunta | Resposta |
+|---|---|
+| Consuma-se quando? | com a **violência** ou a **ameaça** |
+| Cabe **tentativa**? | há **divergência**: parte da doutrina nega; outra parte a admite quando o agente **tenta** agredir e é impedido |
+
+Em questões objetivas, leia com cuidado se o enunciado pede a posição **tradicional**, que nega a tentativa.
+
+:::cp me
+No roubo impróprio, a consumação ocorre
+a) somente quando o agente alcança a posse mansa e pacífica.
+b) com a simples entrada no imóvel.
+c) quando a vítima registra a ocorrência.
+d) apenas se a violência causar lesão grave.
+e) com o emprego da violência ou grave ameaça após a subtração.
+= E | A violência posterior é o que transforma a subtração em roubo. O sucesso da fuga não é exigido.
+:::
+
+# Bens de serviço público essencial
+
+:::doc Código Penal, art. 157, § 1º-A (redação da Lei 15.397/2026)
+§ 1º-A. A pena é de reclusão, de **6 (seis) a 12 (doze) anos**, e multa, se a subtração for cometida contra quaisquer bens que comprometam o funcionamento de **órgãos** da União, de Estado, do Distrito Federal ou de Município ou de estabelecimentos **públicos ou privados** que prestem **serviços públicos essenciais**.
+:::
+
+A regra é parecida com a do **furto** (art. 155, § 4º, V), com uma diferença de texto.
+
+| | **Furto** (155, § 4º, V) | **Roubo** (157, § 1º-A) |
+|---|---|---|
+| **Serviço** | "serviços **essenciais**" | "serviços **públicos** essenciais" |
+| **Pena** | 2 a 8 anos e multa | **6 a 12 anos** e multa |
+
+:::exemplo Transformador levado à força
+Assaltantes **rendem** o vigia de uma subestação e levam equipamento cuja falta interrompe a energia de um bairro. Há **roubo**, com grave ameaça, contra bem que compromete **serviço público essencial**: § **1º-A**.
+:::
+
+:::cp ce
+O roubo de bem que compromete o funcionamento de órgão do Distrito Federal tem pena de seis a doze anos de reclusão e multa.
+= C | Certo. A Lei 15.397/2026 incluiu expressamente o Distrito Federal no art. 157, § 1º-A. A pena máxima é maior que a do roubo simples.
+:::
+
+# Roteiro de classificação
+
+| Pergunta | Se a resposta for sim |
+|---|---|
+| A violência veio **antes** ou **junto**? | roubo **próprio** |
+| A coisa já tinha sido tirada e a violência veio **logo depois**? | roubo **impróprio** |
+| **Nada** foi tirado e houve violência só para fugir? | furto **tentado** e crime contra a pessoa |
+| A violência veio **dias depois**, por vingança? | **furto** e crime contra a pessoa |
+| A vítima foi obrigada a **fazer** algo, como informar a senha? | examinar **extorsão** (158) |
+
+:::atencao A linha do tempo resolve
+Registre a **sequência**: onde a coisa foi pega, quem percebeu, quem foi agredido, quanto tempo passou e onde a coisa foi encontrada. Uma ocorrência com os fatos fora de ordem pode transformar roubo em furto, ou o contrário.
+:::
+
+# Resumo em pontos-chave
+
+- **Próprio**: violência antes ou durante. **Impróprio**: logo depois.
+- Finalidade: **impunidade** ou **detenção da coisa**.
+- "Logo depois" admite **algum** intervalo.
+- Violência contra **pessoa**, e não contra porta.
+- Sem coisa subtraída: **furto tentado** e outro crime.
+- § 1º-A: **6 a 12 anos**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O roubo impróprio tem a mesma pena do roubo próprio.
+= C | Certo. O art. 157, § 1º, usa a expressão "na mesma pena incorre". Hoje, a pena é de reclusão de seis a dez anos e multa.
+:::
+
+:::cp me
+Caracteriza roubo impróprio a conduta de quem
+a) furta uma bicicleta e, perseguido pelo dono, ameaça-o com uma faca para ficar com ela.
+b) ameaça o dono com uma faca para que ele entregue a bicicleta.
+c) dopa o dono e leva a bicicleta.
+d) quebra o cadeado e leva a bicicleta sem ser visto.
+e) recebe a bicicleta que sabe ser furtada.
+= A | A ameaça surgiu depois da subtração e buscou garantir a detenção da coisa. Ameaçar ou dopar antes de tirar a bicicleta é roubo próprio.
+:::
+
+:::cp ce
+A violência que caracteriza o roubo impróprio precisa ser dirigida ao proprietário da coisa.
+= E | Errado. A lei menciona violência contra pessoa, sem exigir que seja o dono. Seguranças, vizinhos e policiais também podem ser vítimas.
+:::
+
+:::cp me
+Segundo decisão da Quinta Turma do STJ de 2025, a expressão "logo depois", no roubo impróprio,
+a) exige simultaneidade.
+b) equivale a até 24 horas.
+c) admite algum intervalo entre a subtração e a violência.
+d) só se aplica se houver testemunha.
+e) impede o reconhecimento do crime quando há perseguição.
+= C | No AgRg no REsp 2.098.118, o tribunal exigiu que a violência se destine a garantir a posse ou a impunidade, com ligação entre os fatos.
+:::
+
+:::cp ce
+Colocar sonífero na bebida da vítima para subtrair seus bens é modalidade de roubo impróprio.
+= E | Errado. É roubo próprio, praticado com violência imprópria. Os nomes são parecidos, mas o roubo impróprio depende da violência posterior à subtração.
+:::
+
+:::cp ce
+Se o agente, uma semana depois do furto, agride a vítima por vingança, há furto e crime contra a pessoa, e não roubo impróprio.
+= C | Certo. Falta a ligação exigida pela expressão "logo depois" e a finalidade de assegurar a coisa ou a impunidade no desdobramento da subtração.
+:::
