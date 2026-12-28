@@ -1,0 +1,229 @@
+---
+id: pmd-pen-3-a34
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 34
+total: 44
+rotulo: Aula
+titulo: Extinção da punibilidade I: conceito, efeitos e morte do agente
+tempo: 60
+objetivos: Diferenciar crime e punibilidade ; Conhecer o rol do art. 107 ; Separar os efeitos antes e depois do trânsito em julgado ; Aplicar as regras da morte do agente
+cobre: 975-3:34
+---
+# Introdução
+
+Alguém cometeu um crime, foi identificado e, mesmo assim, **não** será punido. Pode parecer falha do sistema, e às vezes é só o sistema funcionando: o autor morreu, a lei mudou, o prazo acabou. Nesses casos o crime continua tendo existido. O que some é o **direito de punir**.
+
+Esta aula abre o tema com o conceito, os efeitos e a primeira causa da lista, a **morte do agente**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Punibilidade** é consequência do crime, e não elemento dele.
+- O rol do **art. 107** é **exemplificativo**: há causas em outros artigos e leis.
+- Extinção **antes** do trânsito em julgado: apaga tudo. **Depois**: em regra, só a **pena**.
+- **Morte**: prova por **certidão de óbito**, com oitiva do Ministério Público.
+- Morte apaga a **pena**, inclusive a **multa**. A reparação do dano segue contra a **herança**.
+:::
+
+# O que é punibilidade
+
+Praticado o crime, nasce para o Estado o direito de **aplicar** e **executar** a pena. Essa possibilidade se chama **punibilidade**.
+
+| Pergunta | Resposta |
+|---|---|
+| Faz parte do conceito de crime? | **não**: crime é fato típico, ilícito e culpável |
+| Quando nasce? | com a prática do crime |
+| Quando termina? | com o **cumprimento** da pena ou com uma **causa extintiva** |
+| Extinta a punibilidade, o crime deixa de existir? | **não**, em regra |
+
+:::exemplo O crime que ficou sem pena
+**Valdir** furtou uma bicicleta, e o Estado demorou demais para processá-lo. Veio a **prescrição**. O furto **aconteceu**: houve fato típico, ilícito e culpável. O que acabou foi a possibilidade de punir.
+:::
+
+:::cp ce
+A punibilidade é elemento do crime, ao lado do fato típico e da ilicitude.
+= E | Errado. Pela posição majoritária, o crime se compõe de fato típico, ilicitude e culpabilidade. A punibilidade é a consequência jurídica dele.
+:::
+
+# O rol do art. 107
+
+:::doc Código Penal, art. 107
+Art. 107 - Extingue-se a punibilidade: I - pela **morte** do agente; II - pela **anistia, graça ou indulto**; III - pela **retroatividade de lei** que não mais considera o fato como criminoso; IV - pela **prescrição, decadência ou perempção**; V - pela **renúncia** do direito de queixa ou pelo **perdão aceito**, nos crimes de ação privada; VI - pela **retratação** do agente, nos casos em que a lei a admite; [...] IX - pelo **perdão judicial**, nos casos previstos em lei.
+:::
+
+| Grupo | Causas | Onde estudar |
+|---|---|---|
+| Ligada à **pessoa** | morte | esta aula |
+| **Clemência** do Estado | anistia, graça e indulto | aula 35 |
+| **Lei nova** | *abolitio criminis* | aula 36 |
+| Atitude do **agente** | retratação | aula 36 |
+| Decisão do **juiz** | perdão judicial | aula 37 |
+| **Tempo** | prescrição | aulas 38 a 44 |
+| **Vítima**, na ação privada | decadência, renúncia, perdão, perempção | aula 33 |
+
+:::pegadinha Casar com a vítima não livra ninguém
+Os incisos **VII** e **VIII** tratavam do casamento da vítima com o agente ou com terceiro, em crimes sexuais. Foram **revogados** pela Lei 11.106/2005. Alternativa que inclua o casamento na lista atual está errada.
+:::
+
+O rol é **exemplificativo**. O cumprimento do **acordo de não persecução penal** (Código de Processo Penal, art. 28-A, § 13), por exemplo, também extingue a punibilidade.
+
+:::cp me
+Entre as causas a seguir, **não** consta do art. 107 do Código Penal atual
+a) a morte do agente.
+b) a prescrição.
+c) a anistia.
+d) o casamento do agente com a vítima.
+e) o perdão judicial.
+= D | A hipótese foi revogada pela Lei 11.106/2005. As demais permanecem expressas no artigo.
+:::
+
+# Antes ou depois do trânsito em julgado
+
+O momento da causa muda o tamanho do efeito.
+
+| | **Antes** do trânsito em julgado | **Depois** do trânsito em julgado |
+|---|---|---|
+| O que se perde | a pretensão **punitiva** | a pretensão **executória** |
+| Pena | nem chega a valer | deixa de ser **cumprida** |
+| Reincidência | **não** gera | a condenação **continua** valendo, em regra |
+| Obrigação de reparar o dano | precisa ser discutida no **cível** | a sentença **vale** como título |
+
+:::atencao Duas causas mais fortes
+A **anistia** e a ***abolitio criminis*** apagam os efeitos **penais** mesmo quando chegam **depois** da condenação definitiva. Nenhuma das duas apaga a obrigação **civil** de reparar.
+:::
+
+:::exemplo Mesmo benefício, momentos diferentes
+**Tadeu** foi condenado em definitivo e depois recebeu **indulto**: não cumpre o resto da pena, mas será **reincidente** se cometer novo crime dentro do prazo legal. **Rosa** teve a **prescrição** reconhecida antes de qualquer condenação definitiva: continua **primária**.
+:::
+
+## Quem reconhece
+
+| Fase | Quem declara |
+|---|---|
+| processo em andamento | o **juiz** ou o **tribunal** da causa, em **qualquer fase** e **de ofício** (Código de Processo Penal, art. 61) |
+| depois da condenação definitiva | o juiz da **execução** (Lei de Execução Penal, art. 66, II) |
+
+:::cp ce
+O juiz só pode reconhecer a extinção da punibilidade se a defesa pedir.
+= E | Errado. O art. 61 do Código de Processo Penal manda declarar de ofício, em qualquer fase do processo.
+:::
+
+# Morte do agente
+
+A pena **não passa** da pessoa do condenado (Constituição, art. 5º, XLV). Morto o autor, não há mais a quem punir.
+
+| Efeito | Regra |
+|---|---|
+| **Pena de prisão** | extingue-se |
+| **Multa** | extingue-se: é pena, e os herdeiros **não** pagam |
+| **Reparação do dano** e **perda de bens** | passam aos sucessores, até o limite da **herança** |
+| **Coautores** e partícipes | continuam respondendo |
+
+:::doc Código de Processo Penal, art. 62
+Art. 62. No caso de morte do acusado, o juiz **somente à vista da certidão de óbito**, e depois de **ouvido o Ministério Público**, declarará extinta a punibilidade.
+:::
+
+:::exemplo A conta que a família recebe
+**Osmar** foi condenado por estelionato a **2 anos** de reclusão, multa e reparação de **R$ 20 mil** à vítima. Morreu deixando uma herança de **R$ 12 mil**. A prisão e a multa **acabam**. A vítima pode cobrar dos herdeiros até **R$ 12 mil**, o que ele deixou. Os filhos não pagam a diferença do próprio bolso.
+:::
+
+:::juris Certidão de óbito falsa
+O **STF**, no HC 104.998 (Primeira Turma, 14/12/2010), decidiu que a extinção baseada em certidão **falsa** pode ser desfeita, porque a morte nunca aconteceu. O processo **volta** a andar, e quem usou o documento ainda pode responder pela **falsidade**.
+:::
+
+## Pessoa jurídica
+
+Empresas podem responder por crime **ambiental**. A **Terceira Seção do STJ** decidiu, no REsp 1.977.172, que a empresa **incorporada** deixa de existir, e a responsabilidade penal **não** passa para a que a incorporou. Aplicou-se o art. 107, I, por analogia, ressalvados os casos de **fraude**.
+
+:::cp me
+Um condenado morre antes de pagar a multa penal e a indenização fixada em favor da vítima. É correto afirmar que
+a) a multa se extingue, e a indenização pode ser cobrada até o limite da herança.
+b) as duas dívidas passam integralmente aos herdeiros.
+c) a multa passa aos herdeiros, e a indenização se extingue.
+d) as duas dívidas se extinguem.
+e) os herdeiros cumprem a pena de prisão restante.
+= A | A multa é pena e não ultrapassa a pessoa do condenado. A obrigação de reparar o dano alcança os sucessores nos limites do patrimônio transferido (Constituição, art. 5º, XLV).
+:::
+
+# Um crime não apaga o outro
+
+:::doc Código Penal, art. 108
+Art. 108 - A extinção da punibilidade de crime que é **pressuposto, elemento constitutivo ou circunstância agravante** de outro **não se estende** a este. Nos crimes **conexos**, a extinção da punibilidade de um deles **não impede**, quanto aos outros, a agravação da pena resultante da conexão.
+:::
+
+| Situação | O que acontece |
+|---|---|
+| o **furto** prescreveu, e outra pessoa **receptou** a coisa | a **receptação** continua punível |
+| o réu matou para esconder um crime anterior, que já **prescreveu** | o homicídio continua **qualificado** |
+
+:::exemplo A moto e o ferro-velho
+**Edson** furtou uma moto e morreu. **Célio**, dono de um desmanche, comprou a moto sabendo da origem. A punibilidade de **Edson** está extinta. A de **Célio** não: a receptação responde por conta própria (art. 180, § 4º).
+:::
+
+:::cp ce
+Prescrito o furto, fica extinta também a punibilidade da receptação da coisa furtada.
+= E | Errado. O art. 108 impede essa extensão. O crime anterior é pressuposto da receptação, e a extinção de um não alcança o outro.
+:::
+
+# Resumo em pontos-chave
+
+- **Punibilidade**: consequência do crime.
+- **Art. 107**: rol **exemplificativo**. Casamento com a vítima saiu em **2005**.
+- **Antes** do trânsito: apaga tudo. **Depois**: em regra, só a pena.
+- O juiz declara **de ofício**, em qualquer fase.
+- **Morte**: certidão de óbito e Ministério Público ouvido. Multa **acaba**; reparação vai até a **herança**.
+- **Art. 108**: a extinção de um crime não se estende a outro.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Para declarar a extinção da punibilidade pela morte do acusado, o juiz precisa de
+a) declaração assinada por dois vizinhos.
+b) autorização dos herdeiros.
+c) notícia publicada em jornal.
+d) relatório da autoridade policial.
+e) certidão de óbito, ouvido o Ministério Público.
+= E | O art. 62 do Código de Processo Penal exige a certidão e a oitiva do Ministério Público.
+:::
+
+:::cp ce
+O rol do art. 107 do Código Penal é exemplificativo.
+= C | Certo. Existem causas em outros dispositivos, como o cumprimento do acordo de não persecução penal e a reparação do dano no peculato culposo.
+:::
+
+:::cp ce
+A morte de um dos coautores extingue a punibilidade dos demais.
+= E | Errado. A causa é pessoal. Os outros autores e partícipes continuam respondendo pelo crime.
+:::
+
+:::cp me
+Extinta a punibilidade **antes** da condenação definitiva, o acusado
+a) passa a ter maus antecedentes por força da lei.
+b) deve cumprir metade da pena.
+c) não pode ser considerado reincidente por aquele fato.
+d) fica obrigado a pagar a multa penal.
+e) perde os direitos políticos.
+= C | Sem condenação com trânsito em julgado, não há reincidência, pena ou efeito da condenação.
+:::
+
+:::cp ce
+Segundo o STF, a decisão baseada em certidão de óbito falsa não pode ser desfeita.
+= E | Errado. No HC 104.998, o STF admitiu desfazer a decisão, porque se apoiava em um fato que não existiu.
+:::
+
+:::cp me
+**Paulo** matou uma testemunha para esconder um crime anterior, que depois prescreveu. O homicídio
+a) passa a ser simples.
+b) continua qualificado, apesar da prescrição do outro crime.
+c) também prescreve, por conexão.
+d) passa a ser culposo.
+e) perde a punibilidade por arrastamento.
+= B | É a parte final do art. 108: a extinção de um dos crimes conexos não impede a agravação da pena que resulta da conexão.
+:::

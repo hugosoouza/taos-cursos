@@ -1,0 +1,238 @@
+---
+id: pmd-pen-3-a37
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 37
+total: 44
+rotulo: Aula
+titulo: Extinção da punibilidade IV: perdão judicial e quadro geral das causas
+tempo: 60
+objetivos: Definir o perdão judicial e sua natureza ; Indicar os crimes que o admitem ; Diferenciar perdão judicial, perdão do ofendido e isenções ; Revisar o quadro geral das causas extintivas
+cobre: 975-3:37
+---
+# Introdução
+
+Há casos em que a vida já aplicou uma punição que nenhum juiz conseguiria superar. O pai que, por descuido, provoca a morte do próprio filho é o exemplo clássico. Para essas situações, a lei autoriza o juiz a **reconhecer o crime** e **não aplicar a pena**.
+
+É o **perdão judicial**, última causa do art. 107. Depois dele, um quadro geral reúne o que vimos desde a aula 33. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Só cabe **nos casos previstos em lei**.
+- **Não** depende de aceitação do réu.
+- Sentença **declaratória** da extinção (STJ, Súmula **18**): **nenhum** efeito condenatório.
+- **Não** gera reincidência (art. **120**).
+- Exemplo central: **homicídio culposo** (art. 121, § 5º).
+:::
+
+# O que é
+
+:::doc Código Penal, arts. 107, IX, e 120
+Art. 107 - Extingue-se a punibilidade: [...] IX - pelo **perdão judicial**, nos casos **previstos em lei**.
+
+Art. 120 - A sentença que conceder perdão judicial **não será considerada para efeitos de reincidência**.
+:::
+
+| Característica | Regra |
+|---|---|
+| Quem concede | o **juiz** ou o tribunal |
+| Quando cabe | só com **previsão legal** |
+| Depende do réu ou da vítima? | **não** |
+| Tipo de ação | pública ou privada |
+| Efeito | extingue a **punibilidade** |
+
+:::juris STJ, Súmula 18
+A sentença concessiva do perdão judicial é **declaratória** da extinção da punibilidade, **não subsistindo qualquer efeito condenatório**.
+:::
+
+:::exemplo O que a sentença não faz
+**Nilo** recebeu perdão judicial em um homicídio culposo. A sentença **não** gera reincidência, **não** o obriga a pagar custas como condenado e **não** serve de título para indenização. Quem quiser reparação precisa propor ação no **cível**.
+:::
+
+:::cp ce
+A sentença que concede o perdão judicial tem natureza condenatória, segundo o STJ.
+= E | Errado. A Súmula 18 do STJ a define como declaratória da extinção da punibilidade, sem nenhum efeito condenatório.
+:::
+
+# Onde a lei permite
+
+| Crime | Situação | Base |
+|---|---|---|
+| **Homicídio culposo** | consequências atingem o próprio agente de forma muito grave | art. 121, § 5º |
+| **Lesão corporal culposa** | mesma razão | art. 129, § 8º |
+| **Injúria** | provocação **reprovável** e direta do ofendido, ou **retorsão imediata** com outra injúria | art. 140, § 1º |
+| **Refeição, hotel ou transporte** sem dinheiro para pagar | conforme as **circunstâncias** | art. 176, parágrafo único |
+| **Registrar como seu** filho de outra pessoa | motivo de reconhecida **nobreza** | art. 242, parágrafo único |
+| **Subtração de incapazes** | restituição do menor, **sem** maus-tratos ou privações | art. 249, § 2º |
+| **Organização criminosa** | **colaboração premiada** efetiva e voluntária | Lei 12.850/2013, art. 4º |
+
+:::atencao Saiu da lista em 2026
+A **receptação culposa** (art. 180, § 3º) admitia o perdão judicial ao réu primário. A **Lei 15.358/2026** revogou o § 5º do art. 180, que trazia essa possibilidade. Para fatos posteriores, ela **não** existe mais.
+:::
+
+:::exemplo Adoção "à brasileira"
+Um casal registrou como **seu** o bebê de uma vizinha que não podia criá-lo, para cuidar da criança com carinho. A conduta é crime (art. 242). Se o motivo for de **reconhecida nobreza**, a pena é menor, de detenção de **1 a 2 anos**, e o juiz ainda pode **deixar de aplicá-la**. O caminho correto continua sendo a **adoção** pela Justiça.
+:::
+
+:::cp me
+Atualmente, o Código Penal prevê perdão judicial para
+a) o furto simples.
+b) a receptação culposa.
+c) o roubo.
+d) a lesão corporal culposa.
+e) o estelionato.
+= D | O art. 129, § 8º, manda aplicar à lesão culposa a regra do homicídio culposo. A possibilidade na receptação culposa foi revogada pela Lei 15.358/2026.
+:::
+
+# Homicídio culposo
+
+:::doc Código Penal, art. 121, § 5º
+§ 5º - Na hipótese de **homicídio culposo**, o juiz poderá deixar de aplicar a pena, se as **consequências da infração** atingirem o **próprio agente** de forma **tão grave** que a sanção penal se torne **desnecessária**.
+:::
+
+A consequência pode ser **física** ou **emocional**.
+
+| Consequência | Exemplo |
+|---|---|
+| **Física** | o motorista fica tetraplégico no acidente que causou |
+| **Emocional** | a mãe causa, por descuido, a morte da filha |
+
+:::juris STJ: é preciso um vínculo real
+No REsp 1.444.699 (Sexta Turma, 1º/6/2017), o **STJ** examinou acidente com **duas** vítimas fatais, o namorado do réu e um amigo. O perdão reconhecido quanto a uma morte **não** se estendeu automaticamente à outra, mesmo em **concurso formal**. Cada crime é avaliado, e a dor alegada precisa ser **demonstrada**, com base em vínculo afetivo anterior.
+:::
+
+:::exemplo Mesmo acidente, respostas diferentes
+**Ênio** dirigia com imprudência e bateu. Morreram o **irmão** dele, com quem morava, e um **desconhecido** que estava no outro carro. O juiz pode conceder o perdão quanto à morte do **irmão** e **condenar** pela morte do outro motorista.
+:::
+
+:::pegadinha E no trânsito?
+O homicídio culposo na direção de veículo está no **art. 302** do **Código de Trânsito**, que não repete o texto do perdão. Os tribunais aplicam a ele o **art. 121, § 5º**, do Código Penal.
+:::
+
+:::cp ce
+O perdão judicial do homicídio culposo exige que as consequências tenham atingido o próprio agente de forma grave.
+= C | Certo. É o requisito do art. 121, § 5º. A gravidade para o agente, física ou emocional, é o que torna a pena desnecessária.
+:::
+
+# Não confunda
+
+| | **Perdão judicial** | **Perdão do ofendido** | **Graça e indulto** |
+|---|---|---|---|
+| Quem perdoa | **juiz** | **vítima** | **Presidente** |
+| Onde cabe | casos **previstos em lei** | ação **privada** | condenados |
+| Depende de aceitação | **não** | **sim** | em regra, não |
+| Momento | na **sentença** ou no acórdão | até o **trânsito em julgado** | em regra, na **execução** |
+| Reincidência | não gera | não gera | **pode** gerar |
+
+:::macete Quem segura a caneta?
+Perdão **judicial**: caneta do **juiz**. Perdão do **ofendido**: caneta da **vítima**, com assinatura do **querelado**. **Indulto**: caneta do **Presidente**.
+:::
+
+## Isenções por parentesco
+
+Alguns artigos dizem que certo parente "fica **isento de pena**". São as **escusas absolutórias**, que afastam a punibilidade desde o começo.
+
+| Situação | Como está hoje |
+|---|---|
+| **Favorecimento pessoal**: ajudar o autor de crime a fugir, sendo **ascendente, descendente, cônjuge ou irmão** (art. 348, § 2º) | **isento** de pena |
+| **Crimes patrimoniais** sem violência contra cônjuge, ascendente ou descendente (art. 181) | o **STF** decidiu que a isenção **não** foi recepcionada pela Constituição |
+
+:::juris STF, ADPFs 1.185 e 1.241
+Em **18/11/2026**, o Plenário afastou os **arts. 181 e 182** do Código Penal, com efeitos **a partir** do julgamento. O filho que furta o pai, em fato novo, **responde** pelo crime.
+:::
+
+:::cp me
+O perdão judicial se diferencia do perdão do ofendido porque
+a) só cabe em ação penal privada.
+b) depende da concordância do querelado.
+c) é concedido pelo juiz e não depende de aceitação.
+d) é concedido pelo Presidente da República.
+e) gera reincidência.
+= C | O perdão judicial decorre de decisão do magistrado, nos casos legais. O do ofendido pertence à ação privada e precisa ser aceito.
+:::
+
+# Quadro geral das causas
+
+| Causa | Quem age | Ação penal | Alcança os outros autores? |
+|---|---|---|---|
+| **Morte** | ninguém | todas | não |
+| **Anistia** | Congresso | todas | conforme a **lei** |
+| **Graça e indulto** | Presidente | todas | não: exame individual |
+| ***Abolitio criminis*** | lei | todas | **sim** |
+| **Decadência** | tempo | privada e representação | **sim** |
+| **Renúncia** | vítima | privada | **sim** |
+| **Perdão do ofendido** | vítima e querelado | privada | sim, menos a quem **recusar** |
+| **Perempção** | querelante | privada | **sim** |
+| **Perdão judicial** | juiz | todas, com previsão | não |
+
+:::exemplo Duas pessoas, duas saídas
+**Ari** e **Léo** foram condenados por furto. **Ari** morreu. **Léo** recebeu indulto. Para **Ari**, a causa foi a **morte**, e a família nada cumpre. Para **Léo**, a pena acabou, e a condenação **continua** contando para reincidência.
+:::
+
+:::cp ce
+A abolitio criminis beneficia apenas o réu que a requerer.
+= E | Errado. Ela atinge o próprio fato, que deixa de ser crime. Por isso alcança todos os autores, e o juiz a reconhece de ofício.
+:::
+
+# Resumo em pontos-chave
+
+- **Perdão judicial**: só com previsão legal, sem depender de aceitação.
+- **Súmula 18**: sentença declaratória. **Art. 120**: sem reincidência.
+- Homicídio e lesão **culposos**: consequência grave para o **próprio agente**.
+- **Receptação culposa**: perdão **revogado** em 2026.
+- Concurso formal **não** estende o perdão de um crime ao outro.
+- **Art. 181**: isenção afastada pelo **STF** para fatos novos.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Concedido o perdão judicial, e praticado novo crime um ano depois, o agente
+a) não é reincidente em razão da sentença anterior.
+b) é reincidente, pois houve reconhecimento do crime.
+c) é reincidente somente se o novo crime for doloso.
+d) perde o perdão e cumpre a pena antiga.
+e) responde em dobro pelo novo crime.
+= A | O art. 120 do Código Penal afasta expressamente a sentença de perdão judicial para efeitos de reincidência.
+:::
+
+:::cp ce
+O juiz pode conceder perdão judicial em qualquer crime, se considerar a pena desnecessária.
+= E | Errado. O art. 107, IX, restringe o benefício aos casos previstos em lei.
+:::
+
+:::cp ce
+Na injúria, o juiz pode deixar de aplicar a pena se houver retorsão imediata que consista em outra injúria.
+= C | Certo. É a hipótese do art. 140, § 1º, II, do Código Penal. O inciso I trata da provocação reprovável do ofendido.
+:::
+
+:::cp me
+Um motorista causa, por imprudência, acidente em que morrem sua esposa e um pedestre desconhecido. Segundo a orientação do STJ,
+a) o perdão, se concedido, alcança as duas mortes por causa do concurso formal.
+b) o perdão judicial é proibido em crimes de trânsito.
+c) o perdão depende de pedido da família do pedestre.
+d) o motorista responde por homicídio doloso.
+e) o perdão judicial pode valer para uma morte e não se estender à outra.
+= E | No REsp 1.444.699, o STJ decidiu que cada crime deve ser avaliado separadamente. O concurso formal serve para o cálculo da pena.
+:::
+
+:::cp ce
+O perdão judicial só produz efeito depois de aceito pelo réu.
+= E | Errado. Ele não depende de aceitação. Essa exigência é do perdão do ofendido, na ação penal privada.
+:::
+
+:::cp me
+Causa de extinção da punibilidade que **não** alcança os demais autores do crime é
+a) a abolitio criminis.
+b) a morte do agente.
+c) a renúncia ao direito de queixa.
+d) a decadência.
+e) a perempção.
+= B | A morte é causa pessoal, que só interessa a quem morreu. As outras atingem o fato ou o direito de ação como um todo.
+:::

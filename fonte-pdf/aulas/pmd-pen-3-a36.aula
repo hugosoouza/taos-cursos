@@ -1,0 +1,239 @@
+---
+id: pmd-pen-3-a36
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 36
+total: 44
+rotulo: Aula
+titulo: Extinção da punibilidade III: abolitio criminis, retratação e outras causas
+tempo: 60
+objetivos: Aplicar a abolitio criminis e seus efeitos ; Reconhecer a continuidade normativo-típica ; Indicar os crimes que admitem retratação ; Listar causas extintivas fora do art. 107
+cobre: 975-3:36
+---
+# Introdução
+
+Arrepender-se tem hora certa. Quem desmente a calúnia **antes** da sentença se livra da pena. Quem deixa para o dia seguinte descobre que o Direito Penal é menos paciente do que parente em almoço de domingo.
+
+Nesta aula você verá quando a **lei** muda de ideia (*abolitio criminis*), quando o **agente** muda de ideia (retratação) e quais causas estão escondidas **fora** do art. 107. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- ***Abolitio criminis***: lei nova deixa de tratar o fato como crime. Apaga os efeitos **penais**, e **não** os civis.
+- Depois da condenação definitiva, quem aplica é o juiz da **execução** (STF, Súmula **611**).
+- **Retratação**: **calúnia**, **difamação** e **falso testemunho**. **Injúria**, não.
+- Prazo da retratação: **antes da sentença**.
+- **Peculato culposo**: reparar o dano **antes** da sentença irrecorrível **extingue** a punibilidade.
+:::
+
+# Abolitio criminis
+
+:::doc Código Penal, art. 2º, caput
+Art. 2º - Ninguém pode ser punido por fato que **lei posterior deixa de considerar crime**, cessando em virtude dela a **execução** e os **efeitos penais** da sentença condenatória.
+:::
+
+| Efeito | O que acontece |
+|---|---|
+| Inquérito ou processo em andamento | **encerra** |
+| Pena em execução | **cessa** |
+| **Reincidência** e maus antecedentes por aquele fato | **desaparecem** |
+| Obrigação de **indenizar** | **permanece** |
+
+:::exemplo Adultério
+O adultério era crime no art. 240 do Código Penal. A **Lei 11.106/2005** revogou o artigo. Quem estava sendo processado viu o processo acabar, e quem havia sido condenado deixou de ter aquela condenação como base para reincidência. No Direito de **Família**, as consequências seguiram outro caminho.
+:::
+
+:::cp ce
+A abolitio criminis faz cessar também a obrigação de reparar o dano causado pelo fato.
+= E | Errado. Cessam a execução e os efeitos penais da sentença. Os efeitos civis continuam, conforme o art. 2º do Código Penal.
+:::
+
+## Quem aplica
+
+| Momento | Competência |
+|---|---|
+| antes do trânsito em julgado | o juiz ou o tribunal da **causa** |
+| depois do trânsito em julgado | o juiz da **execução** |
+
+:::juris STF, Súmula 611
+Transitada em julgado a sentença condenatória, compete ao **juízo das execuções** a aplicação de **lei mais benigna**.
+:::
+
+# Quando o crime só muda de lugar
+
+Às vezes a lei **revoga** um artigo e leva a conduta para **outro**. O fato continua sendo crime, com novo endereço. É a **continuidade normativo-típica**, e nela **não** há extinção da punibilidade.
+
+| | ***Abolitio criminis*** | **Continuidade normativo-típica** |
+|---|---|---|
+| Artigo antigo | sai da lei | sai da lei |
+| Conduta | deixa de ser crime | **continua** crime, em outro artigo |
+| Punibilidade | **extinta** | **mantida** |
+
+:::exemplo Dois crimes viraram um
+Até 2009, o Código tinha o **estupro** (art. 213) e o **atentado violento ao pudor** (art. 214). A **Lei 12.015/2009** revogou o art. 214 e colocou as duas condutas no art. **213**. Quem respondia pelo antigo art. 214 **não** se beneficiou de *abolitio*: o fato seguiu sendo crime.
+:::
+
+:::exemplo Injúria racial
+A ofensa por raça ou cor saiu do art. 140, § 3º, do Código Penal e foi para a **Lei 7.716/1989** (art. 2º-A), pela **Lei 14.532/2023**. A conduta continuou proibida, com pena maior para os fatos novos.
+:::
+
+:::macete Procure o novo endereço
+Artigo revogado? Antes de marcar *abolitio*, veja se a conduta foi **morar** em outro artigo.
+:::
+
+:::cp me
+A Lei 12.015/2009 revogou o art. 214 do Código Penal, que tratava do atentado violento ao pudor, e incluiu a conduta no art. 213. Ocorreu
+a) continuidade normativo-típica.
+b) abolitio criminis.
+c) anistia.
+d) prescrição.
+e) perdão judicial.
+= A | A conduta permaneceu criminosa em outro dispositivo. Para haver abolitio, seria preciso que o fato deixasse de ser crime.
+:::
+
+# Retratação do agente
+
+Retratar-se é **desdizer**, reconhecendo que a afirmação era falsa. Só extingue a punibilidade **nos casos em que a lei a admite**.
+
+| Crime | Base | Até quando |
+|---|---|---|
+| **calúnia** | art. 143 | antes da **sentença** |
+| **difamação** | art. 143 | antes da **sentença** |
+| **falso testemunho** ou falsa perícia | art. 342, § 2º | antes da **sentença** no processo em que se mentiu |
+
+:::doc Código Penal, art. 143, caput e parágrafo único
+Art. 143 - O querelado que, **antes da sentença**, se retrata **cabalmente** da **calúnia** ou da **difamação**, fica isento de pena.
+
+Parágrafo único. Nos casos em que o querelado tenha praticado a calúnia ou a difamação utilizando-se de **meios de comunicação**, a retratação dar-se-á, **se assim desejar o ofendido**, pelos **mesmos meios** em que se praticou a ofensa.
+:::
+
+:::macete Só se desmente fato
+Calúnia e difamação atribuem **fatos**, e fato se desmente. A **injúria** é ofensa pura. Não existe "desxingar".
+:::
+
+:::juris STJ: a vítima não precisa aceitar
+Na APn 912 (Corte Especial, 3/3/2021), o **STJ** decidiu que a retratação da calúnia, feita antes da sentença, extingue a punibilidade **independentemente** da aceitação do ofendido. Ela precisa ser **cabal**: clara, completa e sem meio-termo.
+:::
+
+:::exemplo Pedido de desculpas que não serve
+**Dora** acusou o síndico de desviar dinheiro. No processo, escreveu: "se alguém se ofendeu, lamento". Isso **não** é retratação. Depois, declarou que a acusação era **falsa** e que o síndico **não** desviou valor algum: agora, sim, a retratação é **cabal**.
+:::
+
+:::cp ce
+A retratação extingue a punibilidade no crime de injúria, se feita antes da sentença.
+= E | Errado. O art. 143 alcança somente a calúnia e a difamação. Na injúria, não há fato a ser desmentido.
+:::
+
+## Falso testemunho
+
+:::doc Código Penal, art. 342, § 2º
+§ 2º O fato **deixa de ser punível** se, **antes da sentença no processo em que ocorreu o ilícito**, o agente se retrata ou declara a verdade.
+:::
+
+:::pegadinha Qual sentença?
+Vale a sentença do processo **em que a testemunha mentiu**. A do processo aberto **contra a testemunha**, por falso testemunho, já é tarde.
+:::
+
+:::exemplo Dois processos, um prazo
+**Breno** mentiu como testemunha em uma ação por roubo, em **março**. A sentença do roubo saiu em **agosto**. Se **Breno** contou a verdade em **junho**, o fato deixa de ser punível. Se contou em **outubro**, não há mais retratação com esse efeito.
+:::
+
+:::cp me
+Uma testemunha mente em ação penal por furto. A retratação extingue a punibilidade do falso testemunho se ocorrer
+a) antes da sentença da ação por falso testemunho.
+b) antes da sentença da ação por furto.
+c) até o trânsito em julgado da ação por furto.
+d) em qualquer momento, inclusive na execução.
+e) somente no mesmo dia do depoimento.
+= B | O art. 342, § 2º, toma como marco a sentença do processo em que ocorreu o ilícito, ou seja, aquele em que houve a mentira.
+:::
+
+# Causas fora do art. 107
+
+O rol é exemplificativo. Várias causas moram em outros endereços.
+
+| Causa | Base |
+|---|---|
+| **Reparar o dano** no **peculato culposo**, antes da sentença irrecorrível | Código Penal, art. 312, § 3º |
+| **Declarar, confessar e pagar** a contribuição previdenciária, de forma espontânea, antes do início da ação fiscal | Código Penal, art. 168-A, § 2º |
+| Cumprir o **acordo de não persecução penal** | Código de Processo Penal, art. 28-A, § 13 |
+| Terminar sem revogação a **suspensão condicional do processo** | Lei 9.099/1995, art. 89, § 5º |
+| **Morte do ofendido** na ação privada **personalíssima** | Código Penal, art. 236, parágrafo único |
+
+No ***sursis*** e no **livramento condicional**, o fim do período sem revogação extingue a própria **pena** (Código Penal, arts. 82 e 90).
+
+:::exemplo Peculato culposo
+Um servidor deixou a porta do depósito aberta, e um colega levou um computador do órgão. O servidor responde por **peculato culposo**. Se **reparar** o prejuízo **antes** da sentença irrecorrível, a punibilidade se **extingue**. Se reparar **depois**, a pena cai pela **metade**. O colega que furtou de propósito **não** aproveita essa regra.
+:::
+
+:::atencao Devolver a coisa no furto
+No furto, devolver o bem **não** extingue a punibilidade. Pode haver **arrependimento posterior** (art. 16), com redução de **1/3 a 2/3**, se feito até o recebimento da denúncia, ou simples **atenuante** (art. 65, III, "b").
+:::
+
+:::cp ce
+No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade.
+= C | Certo. É a previsão do art. 312, § 3º, do Código Penal. Feita depois, a reparação reduz a pena pela metade.
+:::
+
+# Resumo em pontos-chave
+
+- ***Abolitio***: apaga os efeitos **penais**, mantém os **civis**.
+- Depois do trânsito: juiz da **execução** (Súmula **611**).
+- Conduta que mudou de artigo: **continuidade normativo-típica**, sem extinção.
+- **Retratação**: calúnia, difamação e falso testemunho, antes da **sentença**.
+- Retratação deve ser **cabal** e **dispensa** aceitação.
+- **Peculato culposo**: reparar antes, extingue. Depois, metade.
+- Fora do art. 107: acordo de não persecução e suspensão do processo cumpridos.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Lei nova deixa de considerar crime certa conduta, e um condenado definitivo cumpre pena por ela. A aplicação da lei nova cabe ao
+a) Tribunal do Júri.
+b) diretor do presídio.
+c) juiz da execução.
+d) Presidente da República.
+e) Congresso Nacional.
+= C | É o que resulta da Súmula 611 do STF. A execução cessa, com os efeitos penais da sentença.
+:::
+
+:::cp ce
+A retratação da calúnia só extingue a punibilidade se o ofendido a aceitar.
+= E | Errado. O STJ decidiu, na APn 912, que a aceitação é dispensável. Quem depende de aceitação é o perdão do ofendido.
+:::
+
+:::cp ce
+Se a ofensa foi divulgada em rede social, o ofendido pode exigir que a retratação seja feita pelo mesmo meio.
+= C | Certo. O art. 143, parágrafo único, prevê a retratação pelos mesmos meios de comunicação, se assim desejar o ofendido.
+:::
+
+:::cp me
+Reparar o dano no peculato **culposo**, **depois** da sentença irrecorrível,
+a) extingue a punibilidade.
+b) não produz efeito algum.
+c) transforma o crime em contravenção.
+d) reduz a pena pela metade.
+e) reduz a pena de um a dois terços.
+= D | A extinção depende de reparação anterior à sentença irrecorrível. A posterior apenas diminui a pena, conforme o art. 312, § 3º.
+:::
+
+:::cp ce
+Na continuidade normativo-típica, a punibilidade é extinta, porque o artigo antigo foi revogado.
+= E | Errado. A conduta continua prevista como crime em outro dispositivo. Por isso, a punibilidade permanece.
+:::
+
+:::cp me
+Admite retratação com extinção da punibilidade o crime de
+a) injúria.
+b) roubo.
+c) ameaça.
+d) desacato.
+e) difamação.
+= E | A lei prevê a retratação para calúnia e difamação, no art. 143, e para o falso testemunho, no art. 342, § 2º.
+:::
