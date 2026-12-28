@@ -1,0 +1,238 @@
+---
+id: pmd-pen-4-a25
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a pessoa
+etapa: 25
+total: 25
+rotulo: Aula
+titulo: Correspondência, segredos e dispositivo informático (arts. 151 a 154-B)
+tempo: 60
+objetivos: Conhecer os crimes contra a correspondência ; Diferenciar divulgação de segredo e segredo profissional ; Aplicar a invasão de dispositivo informático ; Separar a invasão do furto e do estelionato eletrônicos
+cobre: 975-4:25
+---
+# Introdução
+
+O legislador de **1940** pensou em cartas lacradas e telegramas. O de **2012** precisou pensar em celulares. Os dois mundos convivem no fim do capítulo dos crimes contra a pessoa, unidos pela mesma ideia: há coisas que os outros **não** têm direito de ler.
+
+O centro da aula é o art. **154-A**, a **invasão de dispositivo informático**, presente em muitas situações do dia a dia. Os demais artigos são curtos e pedem leitura atenta. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **151**: violação de **correspondência** fechada.
+- **153**: divulgar **segredo** de documento que tem em mãos.
+- **154**: revelar segredo conhecido pela **profissão**.
+- **154-A**: **invadir** dispositivo alheio. Reclusão de **1 a 4 anos** e multa.
+- Ação: em regra, **representação**.
+:::
+
+# Correspondência
+
+:::doc Código Penal, art. 151, caput
+Art. 151 - **Devassar indevidamente** o conteúdo de correspondência **fechada**, dirigida a outrem: Pena - detenção, de um a seis meses, ou multa.
+:::
+
+**Devassar** é tomar conhecimento do conteúdo. Não é preciso abrir o envelope: ler contra a luz também devassa. A correspondência **aberta**, como o cartão-postal, não entra no caput.
+
+| Ponto | Regra |
+|---|---|
+| **Lei postal** | a Lei **6.538/1978**, art. 40, pune a mesma conduta com detenção de **até 6 meses** ou multa; para boa parte da doutrina, é ela que se aplica hoje |
+| **Sonegar ou destruir** | também é crime, mesmo que a correspondência **não** esteja fechada |
+| **Correspondência comercial** (152) | sócio ou empregado que **desvia** ou revela: detenção de 3 meses a 2 anos |
+| **Ação penal** | em regra, **representação** |
+
+## Conversa telefônica e mensagens
+
+A **interceptação** telefônica, de informática ou telemática **sem** autorização judicial tem crime próprio.
+
+:::doc Lei 9.296/1996, art. 10, caput
+Art. 10. Constitui crime realizar **interceptação** de comunicações telefônicas, de informática ou telemática, promover **escuta ambiental** ou **quebrar segredo da Justiça**, sem autorização judicial ou com objetivos não autorizados em lei: Pena - reclusão, de **2 (dois) a 4 (quatro) anos**, e multa.
+:::
+
+:::exemplo Quem grava a própria conversa
+**Marta** grava a ligação em que o ex-sócio a ameaça. Ela é **participante** da conversa. Isso é gravação, e não **interceptação**, feita por terceiro. **Marta** não comete o crime do art. 10.
+:::
+
+:::cp ce
+Quem lê, contra a luz e sem abrir o envelope, o conteúdo de carta fechada dirigida a outra pessoa pode praticar violação de correspondência.
+= C | Certo. O núcleo é devassar, isto é, conhecer indevidamente o conteúdo. A lei não exige que o envelope seja rasgado.
+:::
+
+# Segredos
+
+:::doc Código Penal, arts. 153 e 154
+Art. 153 - **Divulgar** alguém, sem justa causa, conteúdo de **documento particular** ou de **correspondência confidencial**, de que é **destinatário ou detentor**, e cuja divulgação possa produzir **dano** a outrem [...]. Art. 154 - **Revelar** alguém, sem justa causa, **segredo**, de que tem ciência em razão de **função, ministério, ofício ou profissão**, e cuja revelação possa produzir **dano** a outrem [...].
+:::
+
+| | **Divulgação** (153) | **Segredo profissional** (154) |
+|---|---|---|
+| **Origem do segredo** | **documento** ou carta em poder do agente | **atividade** exercida pelo agente |
+| **Exemplo** | espalhar carta íntima recebida | psicóloga que conta o que ouviu |
+| **Pena** | detenção de 1 a 6 meses, ou multa | detenção de 3 meses a 1 ano, ou multa |
+| **Dano** | basta a **possibilidade** | basta a **possibilidade** |
+| **Ação** | representação | representação |
+
+**Justa causa** afasta o crime: consentimento do interessado, dever legal de comunicar ou defesa de direito próprio.
+
+## Dados da Administração
+
+O art. 153, **§ 1º-A**, pune com detenção de **1 a 4 anos** e multa quem divulga, sem justa causa, informações **sigilosas ou reservadas**, assim definidas em **lei**, contidas ou não em sistemas da Administração Pública. Se houver **prejuízo** para ela, a ação é **incondicionada**.
+
+:::exemplo A consulta por curiosidade
+Um **soldado** consulta no sistema policial os dados de uma vizinha e os passa a um amigo. A conduta é grave e pode configurar crime **funcional**, como a **violação de sigilo funcional** (art. 325), além de infração disciplinar. Senha de trabalho **não** é passe livre para curiosidade.
+:::
+
+:::cp ce
+O crime de violação do segredo profissional exige que a revelação cause dano efetivo.
+= E | Errado. O art. 154 se contenta com a possibilidade de a revelação produzir dano. O prejuízo concreto não é exigido para a consumação.
+:::
+
+# Invasão de dispositivo informático
+
+:::doc Código Penal, art. 154-A, caput e § 1º (redação da Lei 14.155/2021)
+Art. 154-A. **Invadir** dispositivo informático de **uso alheio**, conectado **ou não** à rede de computadores, com o fim de **obter, adulterar ou destruir** dados ou informações **sem autorização** expressa ou tácita do usuário do dispositivo ou de **instalar vulnerabilidades** para obter vantagem ilícita: Pena - reclusão, de **1 (um) a 4 (quatro) anos**, e multa. § 1º Na mesma pena incorre quem **produz, oferece, distribui, vende ou difunde** dispositivo ou programa de computador com o intuito de permitir a prática da conduta definida no caput.
+:::
+
+| Elemento | Explicação |
+|---|---|
+| **dispositivo** | celular, computador, tablet, servidor |
+| de **uso alheio** | importa quem **usa**, e não quem é o dono |
+| conectado **ou não** | a internet é dispensável |
+| **fim** especial | obter, adulterar ou destruir dados, ou instalar vulnerabilidade |
+| **consumação** | com a **invasão**; obter os dados é consequência |
+
+:::pegadinha O que a Lei 14.155/2021 mudou
+A redação de 2012 exigia violação de **mecanismo de segurança**, como senha. Essa exigência **saiu** do texto. A pena, que era de detenção de 3 meses a 1 ano, passou a reclusão de **1 a 4 anos**.
+:::
+
+:::juris Celular do parceiro
+A 3ª Turma Criminal do **TJDFT** (Acórdão 1845449, 11/4/2024) manteve a condenação de homem que acessou, sem autorização, o **celular** da vítima para ler conversas **privadas**, em contexto de violência doméstica.
+:::
+
+:::cp me
+Durante a noite, um homem pega o celular da namorada, que dorme, e lê as conversas particulares dela sem autorização. Quanto ao art. 154-A do Código Penal, é correto afirmar que
+a) não há crime, por causa do namoro.
+b) só haveria crime se o aparelho estivesse conectado à internet.
+c) só haveria crime se ele obtivesse lucro.
+d) o crime depende de violação de senha.
+e) o crime pode existir, ainda que ele não divulgue as conversas.
+= E | A invasão com o fim de obter dados sem autorização basta. A relação afetiva não vale como autorização, e a lei atual não exige conexão nem quebra de mecanismo de segurança.
+:::
+
+## Formas mais graves
+
+| Situação | Efeito |
+|---|---|
+| **prejuízo econômico** (§ 2º) | aumento de **1/3 a 2/3** |
+| obtenção de **comunicações privadas**, segredos comerciais, informações sigilosas ou **controle remoto** do aparelho (§ 3º) | reclusão de **2 a 5 anos** e multa |
+| no caso do § 3º, **divulgação** ou venda dos dados (§ 4º) | aumento de **1/3 a 2/3** |
+| contra **autoridades** da lista do § 5º | aumento de **1/3 à metade** |
+
+O § 5º menciona, entre outros, o Presidente da República, governadores, prefeitos, o Presidente do STF e os presidentes de casas legislativas, inclusive da **Câmara Legislativa do Distrito Federal**.
+
+:::cp ce
+A invasão de dispositivo informático que resulta na obtenção de mensagens privadas da vítima tem pena de reclusão de dois a cinco anos e multa.
+= C | Certo. É a forma do art. 154-A, § 3º, com a pena da Lei 14.155/2021. Ela inclui também segredos comerciais, informações sigilosas e controle remoto do aparelho.
+:::
+
+## Ação penal
+
+| Vítima | Ação |
+|---|---|
+| **regra** | pública **condicionada** à representação |
+| **administração pública** ou **concessionária** de serviço público | pública **incondicionada** |
+
+# Invasão, furto ou estelionato
+
+| Conduta | Crime |
+|---|---|
+| invade o aparelho para **ler** ou copiar dados | **154-A** |
+| usa meio eletrônico para **retirar** dinheiro da conta **sem** que a vítima perceba | **furto** mediante fraude eletrônica (155, § 4º-B): 4 a 10 anos |
+| **engana** a vítima, que **entrega** senha ou faz a transferência | **estelionato**, fraude eletrônica (171, § 2º-A): 4 a 8 anos |
+| divulga cena de **nudez ou sexo** sem consentimento | **218-C**: 4 a 10 anos |
+
+:::exemplo Três golpes com um celular
+**Caso 1**: **Caíque** instala programa espião e lê mensagens alheias: **154-A**. **Caso 2**: com o programa, ele move dinheiro da conta da vítima, que nada percebe: **furto** mediante fraude eletrônica. **Caso 3**: ele liga como "gerente do banco" e a vítima **faz** a transferência: **estelionato** eletrônico.
+:::
+
+# O celular na abordagem policial
+
+:::juris STJ, Jurisprudência em Teses, edição 279 (abril de 2026)
+É **ilícito** o acesso direto da polícia aos dados de celular apreendido em flagrante, inclusive conversas de aplicativos, **sem autorização judicial**, salvo **consentimento voluntário** de quem detém o aparelho.
+:::
+
+:::atencao Apreender não é abrir
+A equipe pode **apreender** o aparelho relacionado ao crime e preservá-lo. **Ler** conversas, abrir a galeria ou responder mensagens exige ordem judicial ou consentimento **livre**, bem registrado.
+:::
+
+:::cp me
+Ao prender alguém em flagrante por tráfico, o policial apreende o celular desbloqueado e lê as conversas do preso, sem consentimento nem ordem judicial. Segundo o STJ, a prova obtida nas conversas é
+a) lícita, porque o aparelho estava desbloqueado.
+b) lícita, porque houve flagrante.
+c) lícita, se confirmar o tráfico.
+d) ilícita.
+e) lícita, se o delegado autorizar depois.
+= D | O flagrante autoriza a apreensão do aparelho, e não o acesso aos dados. O resultado encontrado não corrige a falta de autorização judicial.
+:::
+
+# Resumo em pontos-chave
+
+- **151**: devassar correspondência **fechada**.
+- **153**: documento. **154**: profissão. Basta o dano **possível**.
+- **154-A**: 1 a 4 anos. Sem exigir senha nem internet.
+- Mensagens privadas ou controle remoto: **2 a 5 anos**.
+- Ação: **representação**, salvo Administração e concessionárias.
+- Polícia: dados do celular, só com **ordem judicial** ou consentimento.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A invasão de dispositivo informático, na forma do caput do art. 154-A, tem pena de
+a) detenção de 3 meses a 1 ano e multa.
+b) detenção de 1 a 6 meses, ou multa.
+c) reclusão de 1 a 4 anos e multa.
+d) reclusão de 4 a 8 anos e multa.
+e) reclusão de 4 a 10 anos e multa.
+= C | A Lei 14.155/2021 elevou a pena. A detenção de três meses a um ano era a da redação original, de 2012.
+:::
+
+:::cp ce
+O dispositivo informático precisa estar conectado à internet para que haja o crime do art. 154-A.
+= E | Errado. O texto diz "conectado ou não à rede de computadores". A invasão de um aparelho sem conexão também é punida.
+:::
+
+:::cp ce
+A invasão de computador de órgão da administração pública é crime de ação penal pública incondicionada.
+= C | Certo. O art. 154-B exige representação como regra e excepciona os crimes contra a administração pública e contra as concessionárias de serviços públicos.
+:::
+
+:::cp me
+O médico que, sem justa causa, conta a terceiros a doença de um paciente, com possibilidade de dano, comete
+a) divulgação de segredo do art. 153.
+b) violação do segredo profissional.
+c) violação de correspondência.
+d) calúnia.
+e) invasão de dispositivo informático.
+= B | Ele soube do fato em razão da profissão, como prevê o art. 154. O art. 153 trata de documento ou correspondência de que o agente é destinatário ou detentor.
+:::
+
+:::cp ce
+A vítima que, enganada por falso funcionário do banco, faz a transferência do próprio dinheiro sofre furto mediante fraude eletrônica.
+= E | Errado. Quando a vítima, enganada, entrega o bem ou faz a operação, o crime é estelionato, na forma do art. 171, § 2º-A. No furto, o agente retira o dinheiro sem a participação dela.
+:::
+
+:::cp me
+Quem vende programa de computador destinado a permitir a invasão de celulares alheios
+a) incorre na mesma pena da invasão.
+b) responde apenas se participar de cada invasão.
+c) comete infração administrativa.
+d) comete estelionato.
+e) não comete crime, por ser comerciante.
+= A | É a figura equiparada do art. 154-A, § 1º, que alcança quem produz, oferece, distribui, vende ou difunde o programa ou o dispositivo com esse intuito.
+:::
