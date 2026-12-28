@@ -1,0 +1,238 @@
+---
+id: pmd-pen-2-a26
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 26
+total: 53
+rotulo: Aula
+titulo: Crime impossível e flagrante preparado
+tempo: 60
+objetivos: Conceituar crime impossível ; Separar inidoneidade absoluta e relativa ; Diferenciar flagrante preparado, esperado e forjado ; Aplicar as Súmulas 145 do STF e 567 do STJ
+cobre: 975-2:26
+---
+# Introdução
+
+Existe um tipo de criminoso que o Código olha com certa pena: o que tenta envenenar o rival com **farinha de trigo**, convencido de que é arsênico. Preparou, serviu, esperou na sala. O rival elogiou o molho.
+
+Matar com farinha é **impossível**. E a tentativa impossível **não é punida**. A regra parece piada e tem consequência séria na rua: é por ela que o flagrante **preparado** não vale. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Art. 17**: ineficácia **absoluta** do meio ou impropriedade **absoluta** do objeto.
+- **Relativa**: há **tentativa** punível.
+- Teoria adotada: **objetiva temperada** (ou intermediária).
+- **Flagrante preparado**: crime impossível (**Súmula 145** do STF).
+- **Flagrante esperado**: **válido**.
+- **Vigilância** em loja não torna o furto impossível (**Súmula 567** do STJ).
+:::
+
+# O texto
+
+:::doc Código Penal, art. 17
+Art. 17 - **Não se pune a tentativa** quando, por **ineficácia absoluta do meio** ou por **absoluta impropriedade do objeto**, é **impossível** consumar-se o crime.
+:::
+
+Outros nomes: **quase crime**, **tentativa inidônea**, tentativa **inadequada**, crime **oco**.
+
+| Falha | O que é | Exemplo |
+|---|---|---|
+| no **meio** | o instrumento **jamais** funcionaria | veneno que é farinha, arma sem munição para matar a tiros |
+| no **objeto** | o alvo **não existe** ou não pode sofrer aquele crime | atirar em **cadáver**, abortar quem **não** está grávida |
+
+:::macete Meio é a ferramenta, objeto é o alvo
+Pergunte: o problema estava na **mão** do agente ou na **frente** dele? Na mão, **meio**. Na frente, **objeto**.
+:::
+
+:::cp ce
+Quem ministra remédio abortivo a mulher que não está grávida, supondo a gravidez, pratica crime impossível em relação ao aborto.
+= C | Certo. Não há vida em formação a proteger. É absoluta impropriedade do objeto. Lesões à mulher, se houver, são analisadas à parte.
+:::
+
+# Absoluta ou relativa
+
+| | **Absoluta** | **Relativa** |
+|---|---|---|
+| Ideia | **nunca** daria certo | **poderia** dar certo, e falhou **naquela** vez |
+| Consequência | crime **impossível** | **tentativa** punível |
+| Meio | açúcar no lugar do veneno | veneno em dose **insuficiente** |
+| Meio | arma **sem** munição | arma **eficaz** que **falhou** naquele tiro |
+| Objeto | pessoa **já morta** | vítima que **saiu da cama** minutos antes |
+
+:::exemplo A cama vazia
+Um homem dispara contra a cama do sócio, que se levantara para beber água. O sócio **existe** e poderia estar ali. A falha é **relativa**: tentativa de homicídio.
+:::
+
+:::pegadinha O bolso vazio
+O punguista enfia a mão no bolso **direito**, vazio. A carteira estava no **esquerdo**. A falha é relativa: **tentativa** de furto. Se a vítima não tinha **nada** consigo, boa parte da doutrina fala em crime impossível.
+:::
+
+:::cp me
+Um homem aponta para o rival uma pistola em perfeito estado e municiada, aperta o gatilho, e a munição falha naquele disparo. Há
+a) crime impossível, por ineficácia absoluta do meio.
+b) crime impossível, por impropriedade do objeto.
+c) tentativa de homicídio, por ineficácia relativa do meio.
+d) ato preparatório impunível.
+e) desistência voluntária.
+= C | A arma era apta a matar, e a falha foi ocasional. O bem jurídico correu perigo, o que justifica a punição da tentativa.
+:::
+
+## Arma sem munição
+
+| Crime pretendido | Arma **desmuniciada** ou de brinquedo |
+|---|---|
+| **Homicídio** a tiros | crime **impossível** |
+| **Roubo** | crime **possível**: a **ameaça** funciona do mesmo jeito |
+
+:::exemplo Assalto com arma de brinquedo
+A vítima entrega o celular diante de uma réplica perfeita. A intimidação foi **real**. Há **roubo**. O que não se aplica é o aumento pelo emprego de **arma de fogo**, que exige potencial lesivo.
+:::
+
+:::cp ce
+O roubo cometido com arma de brinquedo é crime impossível, por ineficácia absoluta do meio.
+= E | Errado. A réplica é meio apto a intimidar, e a grave ameaça basta para o roubo. Ela só não autoriza o aumento de pena previsto para arma de fogo.
+:::
+
+# As teorias
+
+| Teoria | Falha **absoluta** | Falha **relativa** |
+|---|---|---|
+| **Subjetiva** | **pune**: vale a intenção | **pune** |
+| **Sintomática** | **pune**: vale a periculosidade | **pune** |
+| **Objetiva pura** | **não** pune | **não** pune |
+| **Objetiva temperada** | **não** pune | **pune** |
+
+O Código adotou a **objetiva temperada**, ao exigir falha "**absoluta**".
+
+# Os flagrantes
+
+:::juris Súmula 145 do STF
+**Não há crime**, quando a **preparação do flagrante** pela polícia **torna impossível** a sua consumação.
+:::
+
+| Flagrante | O que acontece | Efeito |
+|---|---|---|
+| **Preparado** (provocado) | a polícia **induz** a pessoa e, ao mesmo tempo, **impede** a consumação | crime **impossível**. Prisão **ilegal** |
+| **Esperado** | a polícia **sabe** do crime e **aguarda**, sem induzir | **válido** |
+| **Forjado** | a polícia ou terceiro **planta** a prova | **não** há crime do preso. Quem forja é que **comete** crime |
+
+:::macete Quem teve a ideia?
+A ideia foi do **policial**: preparado. Foi do **criminoso**, e a polícia só esperou: esperado. **Ninguém** teve, inventaram: forjado.
+:::
+
+:::exemplo Campana no banco
+A PM recebe informação de que uma agência será assaltada às 10h. Posiciona equipes, **aguarda** e prende os homens quando rendem o vigilante. Ninguém os convenceu a nada. Flagrante **esperado**, válido.
+:::
+
+:::exemplo O relógio na mesa
+Um policial, sem investigação alguma, convence um garçom a pegar um relógio deixado de propósito, cercado por agentes prontos a prendê-lo. O garçom só agiu porque foi **induzido**, e não tinha como sair com o bem. Flagrante **preparado**.
+:::
+
+:::cp me
+Policiais descobrem, por denúncia, que uma carga será roubada. Sem interferir no plano, aguardam escondidos e prendem os autores no início da ação. O flagrante é
+a) esperado, e válido.
+b) preparado, e nulo.
+c) forjado, e nulo.
+d) provocado, com crime impossível.
+e) impróprio, por falta de perseguição.
+= A | Não houve indução. A vigilância prévia não cria o crime nem torna sua consumação absolutamente impossível.
+:::
+
+## Agente policial disfarçado
+
+A Lei nº **13.964/2019** criou figuras em que o policial **disfarçado** compra a droga ou a arma. A punição exige **elementos probatórios razoáveis** de **conduta criminal preexistente**.
+
+| Lei | Crime |
+|---|---|
+| Lei nº **11.343/2006**, art. 33, § 1º, **IV** | vender ou entregar **drogas** a agente disfarçado |
+| Lei nº **10.826/2003**, arts. 17, § 2º, e 18, parágrafo único | vender ou entregar **arma** ou munição a agente disfarçado |
+
+:::atencao A conduta anterior sustenta a prisão
+O vendedor que **já** guardava droga para vender cometia crime **antes** de o policial chegar: "ter em depósito" é verbo do tráfico. Por isso não há crime impossível. Sem essa conduta preexistente, volta-se ao flagrante **preparado**.
+:::
+
+:::cp ce
+A venda de droga a policial disfarçado só é punível se houver elementos probatórios razoáveis de conduta criminal preexistente.
+= C | Certo. É exigência do art. 33, § 1º, IV, da Lei nº 11.343/2006. Ela diferencia a figura do flagrante preparado.
+:::
+
+# Loja com câmera
+
+:::juris Súmula 567 do STJ
+Sistema de vigilância realizado por **monitoramento eletrônico** ou por existência de **segurança** no interior de estabelecimento comercial, **por si só, não torna impossível** a configuração do crime de **furto**.
+:::
+
+:::exemplo O pacote de carne
+O segurança acompanha pela câmera um cliente que esconde carne sob o casaco e o aborda na saída. O sistema **dificulta** o furto, sem garantir que ele falhe: a câmera pode ter ponto cego, e o cliente pode correr. A ineficácia é **relativa**.
+:::
+
+# Crime putativo
+
+No crime **impossível**, o agente quer praticar um crime que existe, com meio ou objeto imprestável. No **putativo** por erro de proibição, ele acha que é crime algo que a lei **não** proíbe.
+
+:::exemplo Culpa sem crime
+Uma pessoa trai o cônjuge acreditando que o **adultério** ainda é crime. O tipo foi revogado em **2005**, pela Lei nº 11.106. Ela pratica um crime que só existe na **imaginação**: fato atípico.
+:::
+
+# Resumo em pontos-chave
+
+- **Art. 17**: falha **absoluta** do meio ou do objeto. Não se pune.
+- Falha **relativa**: **tentativa**.
+- **Objetiva temperada** é a teoria adotada.
+- **Preparado**: Súmula **145** do STF. **Esperado**: válido. **Forjado**: crime de quem forja.
+- **Agente disfarçado**: exige conduta criminal **preexistente**.
+- **Vigilância em loja**: Súmula **567** do STJ, furto possível.
+- Arma de brinquedo: serve ao **roubo**, não ao homicídio a tiros.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A ineficácia relativa do meio torna o crime impossível.
+= E | Errado. O art. 17 exige ineficácia absoluta. Se ela for relativa, o bem correu perigo, e pune-se a tentativa.
+:::
+
+:::cp me
+Atirar em pessoa que já havia falecido, supondo-a viva, configura
+a) tentativa de homicídio.
+b) homicídio culposo.
+c) crime impossível, por ineficácia do meio.
+d) desistência voluntária.
+e) crime impossível, por absoluta impropriedade do objeto.
+= E | O alvo não tinha mais vida, bem protegido pelo art. 121. O meio era eficaz, e a falha estava no objeto.
+:::
+
+:::cp ce
+A presença de câmeras e seguranças em supermercado, por si só, impede a configuração do furto.
+= E | Errado. É o oposto do que afirma a Súmula 567 do STJ. O monitoramento dificulta e não torna impossível a consumação.
+:::
+
+:::cp me
+Sobre os flagrantes, assinale a alternativa correta.
+a) No esperado, a polícia induz o agente à prática do crime.
+b) No preparado, a polícia induz o agente e torna impossível a consumação.
+c) No forjado, o preso cometeu o crime com provas verdadeiras.
+d) O esperado é nulo, segundo a Súmula 145 do STF.
+e) O preparado é válido, se a prisão for imediata.
+= B | A Súmula 145 do STF trata do flagrante preparado. No esperado, a polícia apenas aguarda, e o flagrante é válido.
+:::
+
+:::cp ce
+O Código Penal adotou, no art. 17, a teoria objetiva temperada.
+= C | Certo. Só a falha absoluta afasta a punição. A objetiva pura também deixaria impune a falha relativa.
+:::
+
+:::cp me
+Um policial coloca droga na mochila de um rapaz e o prende por tráfico. O flagrante é
+a) esperado, e válido.
+b) preparado, com crime impossível do rapaz.
+c) válido, por agente disfarçado.
+d) forjado, e quem comete crime é o policial.
+e) diferido, por ação controlada.
+= D | O rapaz não praticou conduta alguma. O policial responde, entre outros, por abuso de autoridade ou denunciação caluniosa, conforme os fatos.
+:::

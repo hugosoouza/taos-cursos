@@ -1,0 +1,221 @@
+---
+id: pmd-pen-2-a22
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 22
+total: 53
+rotulo: Aula
+titulo: Consumação e tentativa
+tempo: 60
+objetivos: Identificar o momento consumativo de cada tipo de crime ; Aplicar as súmulas sobre furto, roubo e latrocínio ; Listar os elementos da tentativa ; Calcular a pena do crime tentado
+cobre: 975-2:22
+---
+# Introdução
+
+O ladrão correu quarenta metros com o celular. Quarenta. Foi alcançado, devolveu o aparelho, sentou no meio-fio e ainda argumentou: "doutor, nem deu tempo". A defesa é compreensível. O STJ discorda dela há anos.
+
+Saber se o crime se **consumou** ou ficou na **tentativa** muda a pena, às vezes o regime e sempre a ocorrência. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Consumado**: reúne **todos** os elementos da definição legal (art. 14, I).
+- **Tentado**: execução iniciada, sem consumação, por circunstâncias **alheias** à vontade (art. 14, II).
+- Pena da tentativa: a do consumado, **menos um a dois terços**.
+- Quanto **mais perto** da consumação, **menor** a redução.
+- **Furto e roubo**: consumam-se com a **inversão da posse**, ainda que breve.
+- **Extorsão**: **independe** da vantagem (Súmula 96 do STJ).
+:::
+
+# Consumação
+
+:::doc Código Penal, art. 14, I
+Art. 14 - Diz-se o crime:[[br]]I - **consumado**, quando nele se reúnem **todos os elementos** de sua definição legal;
+:::
+
+| Espécie de crime | Consuma-se com | Exemplo |
+|---|---|---|
+| **Material** | o **resultado** | homicídio: a morte |
+| **Formal** | a **conduta** | extorsão: o constrangimento atendido |
+| **Mera conduta** | a **conduta** | violação de domicílio: a entrada |
+| **Permanente** | a conduta, e **se prolonga** | sequestro: toda a privação |
+| **Omissivo próprio** | a **omissão** | omissão de socorro |
+| **Culposo** | o **resultado** | lesão culposa |
+| **Habitual** | a **reiteração** | curandeirismo |
+
+:::pegadinha Consumado não é o mesmo que bem-sucedido
+O agente pode **não** alcançar o que queria e o crime estar consumado. O extorsionário que nada recebeu consumou a extorsão. O ladrão preso na esquina, sem o lucro que esperava, consumou o roubo.
+:::
+
+:::cp ce
+O crime se considera consumado somente quando o agente obtém o proveito que pretendia.
+= E | Errado. Basta que se reúnam todos os elementos da definição legal (art. 14, I, do CP). O proveito posterior é exaurimento.
+:::
+
+# Furto e roubo
+
+:::juris Súmula 582 do STJ
+Consuma-se o crime de roubo com a **inversão da posse** do bem mediante emprego de violência ou grave ameaça, ainda que por **breve tempo** e em seguida à **perseguição imediata** ao agente e **recuperação** da coisa roubada, sendo **prescindível a posse mansa e pacífica** ou desvigiada.
+:::
+
+Para o **furto**, o STJ fixou a mesma ideia em recurso repetitivo (**Tema 934**). A teoria se chama ***amotio***, ou *apprehensio*.
+
+| Teoria | O furto se consuma quando o agente |
+|---|---|
+| ***Contrectatio*** | **toca** a coisa |
+| ***Amotio*** (adotada) | passa a ter a coisa **em seu poder** |
+| ***Ablatio*** | **transporta** a coisa para outro lugar |
+| ***Ilatio*** | a leva ao **destino** que queria, em segurança |
+
+:::exemplo Os quarenta metros
+O homem arranca o celular da mão da vítima, sem ferir nem ameaçar, corre e é preso logo adiante, com o aparelho intacto. A posse **se inverteu**. O furto está **consumado**. A corrida curta e a recuperação do bem não mudam isso.
+:::
+
+:::exemplo Mão no bolso
+O punguista enfia a mão na bolsa e é agarrado antes de retirar a carteira. Não teve a coisa em seu poder nem por um instante. **Tentativa** de furto.
+:::
+
+:::cp me
+Um homem ameaça a vítima com faca, toma-lhe a mochila e corre. A polícia, que via a cena, o alcança dois minutos depois e recupera tudo. Segundo o STJ, o roubo está
+a) consumado, pela inversão da posse.
+b) tentado, por falta de posse tranquila.
+c) tentado, pela recuperação do bem.
+d) desclassificado para furto.
+e) na fase de preparação.
+= A | É a Súmula 582. Posse mansa e pacífica e vigilância superada não são exigidas para a consumação.
+:::
+
+# Latrocínio e extorsão
+
+| Crime | Regra | Fonte |
+|---|---|---|
+| **Latrocínio** | há crime consumado quando a **morte** se consuma, ainda **sem** a subtração | Súmula **610** do STF |
+| **Extorsão** | consuma-se **independentemente** da obtenção da vantagem indevida | Súmula **96** do STJ |
+
+:::exemplo Pix que não caiu
+Sob ameaça, a vítima **faz** a transferência. O banco bloqueia o valor, e o criminoso não vê um centavo. A vítima foi constrangida e **agiu**: extorsão **consumada**. Se ela **não** tivesse cedido à ameaça, haveria **tentativa**.
+:::
+
+:::cp ce
+Se a vítima morre e o assaltante foge sem levar nada, há tentativa de latrocínio.
+= E | Errado. A Súmula 610 do STF define o latrocínio pela morte. Consumado o homicídio, o latrocínio está consumado.
+:::
+
+# Tentativa
+
+:::doc Código Penal, art. 14, II e parágrafo único
+II - **tentado**, quando, iniciada a execução, não se consuma por **circunstâncias alheias à vontade** do agente.[[br]]Parágrafo único - **Salvo disposição em contrário**, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de **um a dois terços**.
+:::
+
+| Elemento | Se faltar |
+|---|---|
+| **Início da execução** | ato preparatório, em regra impune |
+| **Não consumação** | crime consumado |
+| **Circunstância alheia** à vontade | desistência voluntária ou arrependimento eficaz |
+| **Dolo** de consumar | não há tentativa: não se tenta por descuido |
+
+:::macete Queria e não conseguiu
+**Tentativa**: "**quero** prosseguir, mas **não posso**". **Desistência**: "**posso** prosseguir, mas **não quero**". É a fórmula de **Frank**.
+:::
+
+O dolo da tentativa é o **mesmo** do crime consumado. Não existe "dolo de tentar". O agente quer **consumar** e não consegue.
+
+:::cp me
+É elemento da tentativa
+a) a desistência por vontade própria.
+b) a reparação do dano.
+c) a obtenção da vantagem.
+d) a consumação seguida de arrependimento.
+e) a não consumação por circunstâncias alheias à vontade do agente.
+= E | Se o agente para porque quer, aplica-se o art. 15 do CP. A tentativa supõe que algo externo impeça o resultado.
+:::
+
+# A conta da pena
+
+A redução é **obrigatória**. O juiz só escolhe a **fração**, entre 1/3 e 2/3, conforme o caminho percorrido.
+
+| Distância da consumação | Redução |
+|---|---|
+| **muito perto** (vítima em estado gravíssimo) | **1/3**, a menor |
+| **no meio do caminho** | intermediária, como **1/2** |
+| **longe** (tiros não acertaram) | **2/3**, a maior |
+
+:::exemplo Doze anos, duas histórias
+O juiz fixou **12 anos** antes da redução. Se a vítima ficou entre a vida e a morte, reduz **1/3**: 12 menos 4, restam **8 anos**. Se nem foi atingida, pode reduzir **2/3**: 12 menos 8, restam **4 anos**.
+:::
+
+:::pegadinha A gravidade do crime não escolhe a fração
+O critério é o quanto do ***iter criminis*** foi percorrido. Antecedentes, motivo e crueldade são avaliados em **outros** momentos da dosimetria.
+:::
+
+:::atencao No Código Penal Militar há uma exceção
+O **CPM** (art. 30, parágrafo único) traz a mesma redução, e permite ao juiz, em caso de **excepcional gravidade**, aplicar à tentativa a pena do crime **consumado**. O Código comum não tem essa regra geral.
+:::
+
+:::cp ce
+A redução da pena pela tentativa é tanto maior quanto mais próximo da consumação o agente tenha chegado.
+= E | Errado. É o contrário. Quanto mais perto da consumação, menor a redução, que pode ficar em um terço.
+:::
+
+# Resumo em pontos-chave
+
+- **Consumação**: todos os elementos da definição legal.
+- **Roubo e furto**: *amotio*. Súmula **582** e Tema **934** do STJ.
+- **Latrocínio**: morte consumada basta (Súmula **610** do STF).
+- **Extorsão**: sem necessidade da vantagem (Súmula **96** do STJ).
+- **Tentativa**: execução iniciada, sem consumar, por causa **alheia**.
+- Pena: do consumado, menos **1/3 a 2/3**, conforme o iter.
+- **CPM**: em excepcional gravidade, pena do consumado.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Os crimes materiais se consumam com a ocorrência do resultado naturalístico.
+= C | Certo. O homicídio, por exemplo, só se consuma com a morte. Os formais dispensam o resultado que descrevem.
+:::
+
+:::cp me
+Um réu teria pena de 9 anos pelo crime consumado. Reconhecida a tentativa com redução de um terço, a pena passa a ser de
+a) 3 anos.
+b) 4 anos e 6 meses.
+c) 6 anos.
+d) 7 anos.
+e) 8 anos.
+= C | Um terço de 9 anos são 3 anos. Subtraídos, restam 6. A redução de um terço indica que o agente chegou perto da consumação.
+:::
+
+:::cp ce
+O ladrão que é seguido de perto pelos seguranças e preso na calçada, com a mercadoria escondida na roupa, responde por furto consumado, segundo o STJ.
+= C | Certo. Houve inversão da posse. O Tema 934 dispensa a posse mansa, pacífica e desvigiada.
+:::
+
+:::cp me
+Pela teoria da *amotio*, o furto se consuma quando
+a) o agente toca a coisa.
+b) a coisa passa ao poder do agente, ainda que por pouco tempo.
+c) a coisa chega ao destino final.
+d) a vítima percebe a falta do bem.
+e) o agente vende o bem.
+= B | É a teoria adotada pelo STJ. Tocar a coisa é a *contrectatio*, e levá-la ao destino seguro é a *ilatio*.
+:::
+
+:::cp ce
+O dolo do crime tentado é diferente do dolo do crime consumado.
+= E | Errado. É o mesmo. O agente quer a consumação, que só não ocorre por circunstâncias alheias à sua vontade.
+:::
+
+:::cp me
+Sob ameaça de morte, um comerciante é obrigado a assinar um cheque. A polícia prende o autor antes do saque. Há
+a) extorsão tentada.
+b) roubo tentado.
+c) estelionato tentado.
+d) extorsão consumada.
+e) ameaça, apenas.
+= D | A vítima foi constrangida e fez o que se exigia. Pela Súmula 96 do STJ, a obtenção da vantagem é dispensável.
+:::
