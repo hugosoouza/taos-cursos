@@ -1,0 +1,213 @@
+---
+id: pmd-pen-18-a08
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Estatuto do Desarmamento (Lei nº 10.826/2003)
+etapa: 08
+total: 13
+rotulo: Aula
+titulo: Estatuto do Desarmamento VIII: posse irregular de arma de uso permitido
+tempo: 60
+objetivos: Reconhecer os elementos do art. 12 do Estatuto ; Separar residência, local de trabalho e via pública ; Aplicar a jurisprudência sobre registro vencido e herança ; Conduzir a ocorrência de posse dentro da lei
+cobre: 975-18:8
+---
+# Introdução
+
+Existe um lugar clássico para guardar problema: a parte de cima do guarda-roupa. Lá moram a mala sem roda, o presente que ninguém quis e, em algumas casas, o revólver do avô, sem papel nenhum. A mala não dá cadeia. O revólver pode dar.
+
+Esta aula abre a parte **criminal** do Estatuto pelo crime de **posse irregular**. A pena é de detenção, mais leve que a do porte, e tudo gira em torno do **lugar** e da **pessoa**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Posse: arma **permitida**, **dentro** da residência ou do local de trabalho.
+- No trabalho, só para o **titular** ou **responsável legal** do estabelecimento.
+- Pena: **detenção** de **1 a 3 anos**, e multa.
+- Registro **vencido** do próprio dono: infração **administrativa**, para o STJ.
+- Arma no carro ou no caminhão: **porte**, ainda que a pessoa trabalhe no veículo.
+- Acessório e munição também estão no tipo.
+:::
+
+# O texto do crime
+
+:::doc Lei nº 10.826/2003, art. 12
+Art. 12. **Possuir** ou **manter sob sua guarda** arma de fogo, acessório ou munição, de uso **permitido**, em desacordo com determinação legal ou regulamentar, no interior de sua **residência** ou **dependência** desta, ou, ainda no seu **local de trabalho**, desde que seja o **titular** ou o **responsável legal** do estabelecimento ou empresa:
+Pena – **detenção**, de **1 (um) a 3 (três) anos**, e multa.
+:::
+
+Separe o artigo em peças. Todas precisam estar presentes:
+
+| Peça | O que a lei pede |
+|---|---|
+| **Conduta** | possuir ou manter sob guarda |
+| **Objeto** | arma, acessório **ou** munição |
+| **Classificação** | uso **permitido** |
+| **Irregularidade** | desacordo com a lei ou o regulamento |
+| **Lugar** | casa, dependência ou local de trabalho |
+| **Pessoa**, no trabalho | titular ou responsável legal |
+
+Se a arma for de uso **restrito**, o crime muda para o art. **16**, mesmo dentro de casa. Se estiver na **rua**, passa ao art. **14**.
+
+:::cp ce
+Guardar em casa munição de uso permitido, sem arma e sem autorização, está fora do alcance do art. 12 do Estatuto do Desarmamento.
+= E | Errado. O tipo menciona arma, acessório ou munição. Os tribunais admitem a atipicidade apenas em casos excepcionais, de quantidade ínfima e sem arma, conforme as circunstâncias.
+:::
+
+# Residência e dependências
+
+A **residência** inclui os cômodos e as **dependências**: garagem, depósito no quintal, edícula. O que está do portão para fora sai da proteção do art. 12.
+
+:::doc Lei nº 10.826/2003, art. 5º, § 5º
+§ 5º Aos residentes em área **rural**, para os fins do disposto no caput deste artigo, considera-se residência ou domicílio **toda a extensão** do respectivo imóvel rural.
+:::
+
+Essa regra veio com a Lei nº **13.870/2019**. O morador da chácara, com arma **registrada**, pode tê-la em qualquer ponto do imóvel, e não apenas dentro da casa.
+
+:::exemplo Do portão para dentro
+Valdir mantém um revólver calibre .38 sem registro na gaveta da garagem. Responde por **posse** irregular. Se ele coloca o mesmo revólver na cintura e vai à padaria, a conduta passa a ser **porte** ilegal, com pena de reclusão.
+:::
+
+:::cp me
+Durante cumprimento de mandado, a polícia encontra um revólver de uso permitido, sem registro e com numeração íntegra, no depósito do quintal da casa de Durval. Em tese, a conduta corresponde a
+a) porte ilegal de arma de fogo de uso permitido.
+b) posse ilegal de arma de fogo de uso restrito.
+c) omissão de cautela.
+d) comércio ilegal de arma de fogo.
+e) posse irregular de arma de fogo de uso permitido.
+= E | O depósito é dependência da residência, e a arma é de uso permitido, com numeração íntegra. O caso se ajusta ao art. 12. A opção A dependeria de a arma estar fora desses espaços.
+:::
+
+# Local de trabalho
+
+A lei não protege qualquer pessoa em qualquer emprego. O dono do mercado, com arma registrada, pode mantê-la **no estabelecimento**. O **empregado** não recebe essa autorização.
+
+| Quem guarda a arma irregular no comércio | Enquadramento |
+|---|---|
+| **Titular** da empresa | posse, art. 12 |
+| **Responsável legal** | posse, art. 12 |
+| **Empregado**, por conta própria | porte, art. 14 |
+
+:::pegadinha O veículo não é o escritório
+Motorista passa o dia no caminhão, mas isso não transforma a cabine em local de trabalho para o art. 12. A **6ª Turma do STJ**, em 2012, tratou a arma no caminhão como **porte ilegal** (REsp 1.219.901). O mesmo raciocínio foi aplicado ao veículo usado na profissão no REsp 1.341.025.
+:::
+
+:::cp ce
+O caminhoneiro que mantém revólver de uso permitido na cabine, sem autorização de porte, responde por posse irregular, pois o caminhão é seu local de trabalho.
+= E | Errado. O STJ não equipara o caminhão ao local de trabalho previsto no art. 12. A conduta configura porte ilegal, do art. 14.
+:::
+
+:::cp ce
+Empregado que guarda arma de uso permitido na loja em que trabalha, sem ser o titular nem o responsável legal, não se enquadra no art. 12.
+= C | Certo. O art. 12 limita a posse no local de trabalho ao titular ou responsável legal do estabelecimento. O empregado pode responder pelo art. 14.
+:::
+
+# Registro vencido
+
+A arma foi comprada e registrada. O dono esqueceu de renovar. Isso é crime? Para o STJ, depende do **lugar** em que ela está e de **quem** a guarda.
+
+:::juris Vencido em casa e vencido na rua
+Na **APn 686/AP**, publicada em **29 de outubro de 2015**, a Corte Especial do STJ tratou a **posse** de arma de uso permitido com registro **vencido** como irregularidade **administrativa**, porque o Estado já conhece a arma e o dono. Em **28 de abril de 2020**, no AgRg no AREsp 885.281/ES, a 6ª Turma decidiu que esse entendimento **não** se aplica ao **porte** nem à arma de uso **restrito**.
+:::
+
+:::atencao O herdeiro não herda a desculpa
+Em **19 de maio de 2026**, no REsp 2.201.660/RS, a 6ª Turma examinou o caso de um filho que guardava a arma do pai falecido. O registro tinha vencido ainda em vida do pai. O tribunal considerou **típica** a conduta do filho: a tolerância vale para o **titular** do registro, não para quem ficou com a arma sem regularizá-la.
+:::
+
+| Situação | Tratamento no STJ |
+|---|---|
+| Dono, em casa, arma permitida, registro vencido | infração **administrativa** |
+| Dono, na **rua**, registro vencido, sem porte | **crime**, art. 14 |
+| Arma de uso **restrito**, registro vencido | **crime**, art. 16 |
+| **Herdeiro** que guarda a arma com registro vencido | **crime**, art. 12 |
+
+:::cp me
+Segundo a jurisprudência do STJ, a guarda, em casa, de arma de uso permitido registrada em nome do próprio morador, mas com o registro vencido, constitui
+a) crime de porte ilegal de arma de fogo.
+b) crime de posse de arma de uso restrito.
+c) fato lícito, sem qualquer consequência.
+d) irregularidade administrativa, sem configurar o crime do art. 12.
+e) contravenção penal.
+= D | A Corte Especial fixou esse entendimento na APn 686/AP. A arma pode ser apreendida e o dono está sujeito às medidas administrativas, o que afasta a opção C.
+:::
+
+:::cp ce
+O filho que mantém em casa a arma do pai falecido, com registro vencido e sem providenciar a regularização, pode responder pelo crime do art. 12.
+= C | Certo. Foi o que decidiu a 6ª Turma do STJ no REsp 2.201.660/RS, em maio de 2026.
+:::
+
+# Perigo abstrato e boa-fé
+
+A posse irregular é crime de perigo **abstrato**. A acusação não precisa provar que alguém ficou em risco. Arma **desmuniciada** também configura o crime.
+
+O dolo continua necessário. O agente precisa saber que possui a arma. Alegar desconhecimento da **exigência** de registro, porém, dificilmente afasta a pena.
+
+:::juris O certificado que já não valia
+Em **30 de setembro de 2026**, a 2ª Turma Criminal do TJDFT julgou o caso de um atirador com o certificado **cancelado** que mantinha **acessório** de arma (acórdão 2184510). O colegiado afastou o **erro de tipo** e manteve a condenação a **um ano** de detenção. Em **24 de setembro de 2026**, a 1ª Turma decidiu que certificado obtido com **vício** não afasta o crime (acórdão 2180067).
+:::
+
+A **entrega espontânea** à Polícia Federal, estudada na aula anterior, extingue a punibilidade da posse irregular (art. 32). A apreensão pela polícia **não** produz esse efeito.
+
+# A ocorrência na prática
+
+A posse é crime **permanente**: enquanto a arma está guardada, o flagrante continua possível. Isso não autoriza entrar em qualquer casa. O STF, no **Tema 280**, exige **fundadas razões** prévias, justificadas depois, para o ingresso sem mandado.
+
+- Registre **onde** a arma estava, com foto do local.
+- Anote **quem** mora ou responde pelo imóvel.
+- Peça o **CRAF** e consulte o sistema.
+- Confira a **numeração**. Se estiver raspada, o crime é outro.
+- Preserve a arma e a munição para a **perícia**.
+
+:::cp ce
+A arma de fogo guardada irregularmente em casa caracteriza crime permanente, o que dispensa a equipe de ter razões concretas para o ingresso no domicílio.
+= E | Errado. A permanência do crime permite o flagrante, mas o STF exige fundadas razões prévias para o ingresso sem mandado, conforme o Tema 280.
+:::
+
+# Resumo em pontos-chave
+- Art. 12: uso **permitido**, casa ou trabalho.
+- No trabalho: **titular** ou **responsável legal**.
+- **Detenção** de 1 a 3 anos, e multa.
+- Caminhão e carro: **porte**.
+- Registro vencido do dono, em casa: **administrativo**.
+- Perigo **abstrato**: a falta de munição não afasta o crime.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A posse irregular de arma de fogo de uso permitido é punida com detenção de um a três anos, e multa.
+= C | Certo. É a pena do art. 12. O porte ilegal, do art. 14, tem reclusão de dois a quatro anos, e multa.
+:::
+
+:::cp me
+Márcio, proprietário e responsável legal de uma oficina, mantém no escritório da empresa uma espingarda de uso permitido, com numeração íntegra e sem registro. Em tese, a conduta corresponde a
+a) posse irregular de arma de fogo de uso permitido.
+b) porte ilegal de arma de fogo de uso permitido.
+c) posse de arma de fogo de uso proibido.
+d) irregularidade administrativa por registro vencido.
+e) fato atípico, por falta de munição.
+= A | Ele é o titular do estabelecimento, situação prevista no art. 12. A tolerância com o registro vencido não se aplica, porque a arma nunca foi registrada.
+:::
+
+:::cp ce
+O morador de área rural com arma registrada pode mantê-la em toda a extensão do imóvel rural.
+= C | Certo. O art. 5º, § 5º, considera residência ou domicílio, para esse fim, toda a extensão do respectivo imóvel rural.
+:::
+
+:::cp me
+O gerente de uma padaria, que não é o proprietário nem o responsável legal, guarda no balcão uma pistola de uso permitido, sem registro e sem conhecimento do dono. Em tese, ele pratica
+a) posse irregular de arma de fogo de uso permitido.
+b) porte ilegal de arma de fogo de uso permitido.
+c) comércio ilegal de arma de fogo.
+d) fato atípico, por estar no local de trabalho.
+e) omissão de cautela.
+= B | Ele trabalha no local, mas não é titular nem responsável legal. Sem essa condição, o art. 12 não se aplica, e a conduta de ter em depósito está no art. 14.
+:::
+
+:::cp ce
+Para condenar por posse irregular, é necessário provar que a arma estava carregada e que alguém correu perigo.
+= E | Errado. O crime é de perigo abstrato. A arma desmuniciada também está abrangida, segundo o STJ.
+:::

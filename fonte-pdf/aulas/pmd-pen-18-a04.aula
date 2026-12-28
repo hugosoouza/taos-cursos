@@ -1,0 +1,227 @@
+---
+id: pmd-pen-18-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Estatuto do Desarmamento (Lei nº 10.826/2003)
+etapa: 04
+total: 13
+rotulo: Aula
+titulo: Estatuto do Desarmamento IV: uso permitido, restrito e proibido
+tempo: 60
+objetivos: Classificar armas pelo tipo de uso ; Reconhecer tipos e funcionamento ; Aplicar o limite de energia ; Relacionar a classificação ao crime correspondente
+cobre: 975-18:4
+---
+# Introdução
+
+Duas pistolas quase iguais, da mesma cor e do mesmo tamanho, podem levar a **crimes diferentes**. O que muda pode ser a **energia** do disparo, um seletor de rajada ou a aparência disfarçada de caneta.
+
+Esta aula mostra como o Decreto nº **11.615/2023** separa armas de uso **permitido**, **restrito** e **proibido**. O policial descreve a arma na ocorrência, a **perícia** confirma e a classificação define a pena. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Automática**: sempre **restrita**, de qualquer calibre.
+- Arma de porte: até **407 joules**, permitida; acima, **restrita**.
+- Longa de alma **lisa**: de repetição até calibre **12**, permitida; **semiautomática**, restrita.
+- **Dissimulada**, como caneta ou bengala: **proibida**.
+- Quem define a classificação é o **Executivo**, em decreto.
+:::
+
+# Quem define
+
+:::doc Lei nº 10.826/2003, art. 23, caput
+Art. 23. A classificação legal, técnica e geral bem como a **definição** das armas de fogo e demais produtos controlados, de usos **proibidos, restritos, permitidos ou obsoletos** e de valor histórico serão disciplinadas em **ato do chefe do Poder Executivo Federal**, mediante **proposta do Comando do Exército**.
+:::
+
+A lei cria o crime. O **decreto** diz em qual categoria a arma está. Se o decreto muda, a classificação pode mudar também.
+
+| Classificação | Posse ilegal | Porte ilegal |
+|---|---|---|
+| Uso **permitido** | art. **12**: detenção, 1 a 3 anos | art. **14**: reclusão, 2 a 4 anos |
+| Uso **restrito** | art. **16**: reclusão, 3 a 6 anos | art. **16**: reclusão, 3 a 6 anos |
+| Uso **proibido** | art. **16, § 2º**: reclusão, 4 a 12 anos | art. **16, § 2º**: reclusão, 4 a 12 anos |
+
+:::cp ce
+A definição das armas de uso permitido, restrito e proibido está inteiramente no texto da Lei nº 10.826/2003.
+= E | Errado. O art. 23 remete a definição a ato do chefe do Poder Executivo federal, mediante proposta do Comando do Exército.
+:::
+
+# Conhecendo a arma
+
+O decreto define os termos usados na classificação (art. 2º).
+
+## Pelo tamanho
+
+| Tipo | Característica | Exemplo |
+|---|---|---|
+| **De porte** ou curta | pequena, disparada com **uma** das mãos | pistola, revólver, garrucha |
+| **Portátil** ou longa | levada por uma pessoa, exige **duas mãos** | espingarda, carabina, fuzil |
+| **Não portátil** | exige **mais de uma pessoa** ou fica fixa | metralhadora pesada |
+
+## Pelo funcionamento
+
+| Tipo | Como funciona |
+|---|---|
+| **De repetição** | o atirador usa a **própria força** para preparar o tiro seguinte |
+| **Semiautomática** | recarrega sozinha, mas exige **um acionamento** do gatilho por disparo |
+| **Automática** | dispara de forma **contínua** enquanto o gatilho estiver acionado |
+
+## Pelo cano
+
+- **Alma raiada**: tem **sulcos** que fazem o projétil girar e estabilizam o voo.
+- **Alma lisa**: não tem sulcos, como a espingarda comum.
+
+:::pegadinha Semiautomática e automática
+A pistola comum é **semiautomática**: um acionamento, um disparo. A arma **automática** dá **rajada**. Uma pistola adaptada para rajada passa a ser **automática** e, por isso, de uso **restrito**. A modificação também pode configurar o art. **16, § 1º, II**.
+:::
+
+:::cp ce
+Arma semiautomática é aquela que dispara continuamente enquanto o gatilho permanece acionado.
+= E | Errado. Essa é a arma automática. A semiautomática exige novo acionamento do gatilho para cada disparo.
+:::
+
+# Uso permitido
+
+São de uso permitido, entre outras (art. **11**):
+
+| Arma | Limite |
+|---|---|
+| **De porte**, de repetição ou semiautomática | energia de até **300 libras-pé** ou **407 joules** |
+| **Longa raiada**, de **repetição** | energia de até **1.200 libras-pé** ou **1.620 joules** |
+| **Longa lisa**, de **repetição** | calibre **12 ou inferior** |
+| **Longa raiada**, **semiautomática** | calibre igual ou inferior ao **.22 LR** |
+
+As armas de **pressão** por gás ou mola, de calibre até **6,35 mm**, e os lançadores de **paintball** também têm uso permitido.
+
+# Uso restrito
+
+São de uso restrito, entre outras (art. **12**):
+
+- **automáticas**, de qualquer tipo ou calibre;
+- de **porte** com energia **superior** a **407 joules**;
+- **longas raiadas** com energia **superior** a **1.620 joules**;
+- **longas lisas** de calibre **superior a 12** ou **semiautomáticas** de qualquer calibre;
+- **não portáteis**;
+- de pressão, com calibre **superior a 6,35 mm**, exceto paintball.
+
+:::exemplo A pistola 9 mm
+Durante a ocorrência, a equipe apreende uma pistola **9 mm**. A munição comum desse calibre supera o limite de **407 joules**, e a arma é de uso **restrito** na regra atual. Entre 2019 e 2023, a norma da época a tratava como de uso **permitido**. Quem a comprou legalmente nesse período pode **mantê-la**, conforme o art. 79 do decreto.
+:::
+
+A Polícia Federal e o Exército publicam a lista de calibres em **portaria conjunta**. Os valores abaixo são da Portaria Conjunta nº **2/2023** para armas **de porte**:
+
+| Calibre em arma de porte | Energia aproximada | Uso |
+|---|---|---|
+| **.380** Automatic | 245 joules | **permitido** |
+| **.38** Special | 353 joules | **permitido** |
+| **9 mm** Parabellum | 454 joules | **restrito** |
+| **.40** S&W | 569 joules | **restrito** |
+| **.357** Magnum | 1.020 joules | **restrito** |
+| **.45** Automatic | acima do limite de 407 joules | **restrito** |
+
+A mesma munição pode ser **permitida** em certas armas longas de **repetição**, porque o limite delas é maior. O tipo da arma sempre entra na análise.
+
+:::atencao Comércio da arma restrita
+A venda de arma de uso restrito é **vedada**, com exceções: instituições de segurança pública e defesa, seus **integrantes**, atiradores de **nível 3** e **caçadores excepcionais**, na forma do decreto (art. 13).
+:::
+
+:::cp me
+Pelo Decreto nº 11.615/2023, é de uso restrito a arma de fogo
+a) longa de alma lisa, de repetição, calibre 12.
+b) automática, de qualquer tipo ou calibre.
+c) de porte, com energia de 300 joules.
+d) longa raiada, semiautomática, calibre .22 LR.
+e) longa raiada, de repetição, com energia de 1.000 joules.
+= B | A arma automática é sempre restrita, conforme o art. 12, I. As demais descrições se enquadram nos limites de uso permitido do art. 11.
+:::
+
+:::cp ce
+Espingarda calibre 12 semiautomática é de uso restrito.
+= C | Certo. O art. 12, V, b, do decreto inclui entre as restritas as longas de alma lisa semiautomáticas de qualquer calibre. A de repetição, até o calibre 12, é permitida.
+:::
+
+# Uso proibido
+
+São de uso **proibido** (art. **14**):
+
+| Item | Exemplo |
+|---|---|
+| Armas e munições proibidas em **tratados** assinados pelo Brasil | definidas em cada acordo |
+| Armas **dissimuladas**, com aparência de objeto inofensivo | **caneta**, bengala ou chaveiro que dispara |
+| Munições **incendiárias ou químicas** | projétil incendiário |
+| **Réplicas e simulacros** que possam se confundir com arma | com exceções, como armas de pressão e itens de instrução |
+
+:::pegadinha Simulacro não gera o art. 16
+O decreto coloca a réplica na lista de uso proibido, e a **lei** proíbe sua fabricação, venda e importação (art. **26**). Mas o simulacro **não é arma de fogo**. O simples porte **não** se encaixa nos crimes dos arts. 14 e 16. Em **setembro de 2026**, a 1ª Turma Recursal do TJDFT absolveu réu que levava simulacro na cintura, **sem** usá-lo para intimidar (acórdão 2170311).
+:::
+
+Se o simulacro for usado para **roubar**, serve como **grave ameaça**. O crime é de roubo, mas **sem** o aumento por emprego de arma de fogo.
+
+:::cp me
+Uma caneta capaz de disparar munição real é classificada como arma
+a) de uso permitido, pelo tamanho reduzido.
+b) de uso restrito, por ser de repetição.
+c) de uso proibido, por ser dissimulada.
+d) obsoleta, por não ter carregador.
+e) de pressão, livre de controle.
+= C | O art. 14, III, do decreto inclui as armas dissimuladas, com aparência de objetos inofensivos, entre as de uso proibido.
+:::
+
+# A descrição na ocorrência
+
+| Dado | Por que registrar |
+|---|---|
+| **Tipo e marca** | identificação inicial |
+| **Calibre** gravado | ajuda a definir o uso |
+| **Numeração** | visível, raspada, adulterada ou ausente |
+| **Munições** | quantidade, calibre e se estavam na arma |
+| **Modificações** | seletor de rajada, cano cortado, silenciador |
+| **Local exato** | define **posse** ou **porte** |
+
+O policial **descreve** o que vê. A conclusão técnica sobre funcionamento e energia cabe à **perícia**.
+
+:::cp ce
+Na ocorrência, a informação sobre o local em que a arma foi encontrada é irrelevante, pois o crime é sempre o mesmo.
+= E | Errado. O local separa a posse do art. 12 do porte do art. 14, que tem pena maior, quando a arma é de uso permitido.
+:::
+
+# Resumo em pontos-chave
+
+- **407 joules** para arma de porte; **1.620 joules** para longa raiada.
+- **Automática**: restrita.
+- Lisa **de repetição** até **12**: permitida. Lisa **semiautomática**: restrita.
+- **Dissimulada**: proibida.
+- **Simulacro**: não é arma de fogo.
+- Restrita: **3 a 6 anos**. Proibida: **4 a 12 anos**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A posse ilegal, dentro de casa, de arma de uso restrito é punida pelo art. 12 do Estatuto.
+= E | Errado. O art. 12 trata da arma de uso permitido. A posse e o porte de arma de uso restrito estão no art. 16.
+:::
+
+:::cp me
+Arma de fogo cujo carregamento e disparo ocorrem continuamente enquanto o gatilho estiver acionado é denominada
+a) automática.
+b) semiautomática.
+c) de repetição.
+d) raiada.
+e) obsoleta.
+= A | É a definição do art. 2º, X, do Decreto nº 11.615/2023.
+:::
+
+:::cp ce
+Pela regra atual, a pistola calibre .40 é de uso restrito.
+= C | Certo. A munição comum desse calibre supera 407 joules, limite para as armas de porte de uso permitido.
+:::
+
+:::cp ce
+O porte de simulacro, sem uso para intimidar, não configura porte ilegal de arma de fogo.
+= C | Certo. O simulacro não é arma de fogo. O TJDFT reconheceu a atipicidade em caso julgado em setembro de 2026.
+:::

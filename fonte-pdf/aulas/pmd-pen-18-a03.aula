@@ -1,0 +1,209 @@
+---
+id: pmd-pen-18-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Estatuto do Desarmamento (Lei nº 10.826/2003)
+etapa: 03
+total: 13
+rotulo: Aula
+titulo: Estatuto do Desarmamento III: registro, renovação, transferência e cassação
+tempo: 60
+objetivos: Conhecer o conteúdo e o alcance do registro ; Aplicar os prazos de validade e de renovação ; Orientar herdeiros e curadores ; Identificar causas de cassação e apreensão
+cobre: 975-18:3
+---
+# Introdução
+
+O registro é a certidão de nascimento da arma, com um detalhe curioso: tem **validade**. Se vencer, a arma não desaparece, mas o dono ganha um problema com prazo para resolver.
+
+Esta aula acompanha a vida do registro: como nasce, quanto dura, como se renova, o que ocorre quando o dono **morre** e quando o Estado **cassa** o certificado. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Registro é **obrigatório** (art. 3º).
+- Validade **nacional**, mas só autoriza manter a arma **em casa** ou no **local de trabalho** do titular.
+- Renovação: prazo **não inferior a 3 anos** na lei; **5 anos** no decreto para posse.
+- Herdeiro **não** recebe a arma automaticamente.
+- **Violência doméstica**: apreensão **imediata** da arma.
+:::
+
+# O que é o registro
+
+:::doc Lei nº 10.826/2003, arts. 3º e 5º
+Art. 3º É **obrigatório** o registro de arma de fogo no órgão competente.
+Art. 5º O certificado de Registro de Arma de Fogo, com validade em **todo o território nacional**, autoriza o seu proprietário a manter a arma de fogo **exclusivamente no interior de sua residência ou domicílio, ou dependência desses, ou, ainda, no seu local de trabalho**, desde que seja ele o **titular** ou o **responsável legal** pelo estabelecimento ou empresa.
+:::
+
+O Certificado de Registro de Arma de Fogo é o **CRAF**. A Polícia Federal o expede depois da autorização do **Sinarm** (art. 5º, § 1º).
+
+O decreto esclarece os lugares (art. 23, parágrafo único):
+
+| Expressão | Significado |
+|---|---|
+| **Interior da residência** | toda a área particular do imóvel, **edificada ou não**, inclusive rural |
+| **Local de trabalho** | área do imóvel em que funciona a empresa, registrada como **sede ou filial** |
+| **Titular** | quem consta no ato de **constituição** |
+| **Responsável legal** | quem tem poderes de **gerência** em contrato |
+
+:::exemplo Do quintal à calçada
+Renata tem arma registrada e mora em casa com quintal murado no Gama. Pode mantê-la na sala, na garagem ou no **quintal**. Se for até a **calçada** com a arma, já saiu do espaço coberto pelo registro.
+:::
+
+:::cp ce
+O certificado de registro tem validade nacional e, por isso, autoriza o proprietário a levar a arma em viagens.
+= E | Errado. A validade nacional não transforma o registro em porte. O certificado autoriza manter a arma na residência ou no local de trabalho do titular.
+:::
+
+:::cp me
+O certificado de registro de arma de fogo de uso permitido é expedido
+a) pela Polícia Civil, após autorização do delegado.
+b) pelo Ministério Público, após parecer.
+c) pelo juiz criminal do domicílio.
+d) pela loja que vende a arma.
+e) pela Polícia Federal, após autorização do Sinarm.
+= E | É a regra do art. 5º, § 1º, da Lei nº 10.826/2003.
+:::
+
+# Quanto tempo vale
+
+A **lei** exige que os requisitos do art. 4º sejam comprovados periodicamente, em período **não inferior a 3 anos** (art. 5º, § 2º). O **decreto** fixou os prazos no art. **24**:
+
+| Titular | Validade do CRAF |
+|---|---|
+| Colecionador, **atirador** e caçador excepcional | **3 anos** |
+| Cidadão, para **posse** | **5 anos** |
+| Caça de **subsistência** | **5 anos** |
+| Empresa de **segurança privada** | **5 anos** |
+| Integrantes da **ativa** das instituições do art. 7º, § 1º, IV, do decreto, como a Polícia Civil | **indeterminado** |
+
+As armas ligadas só ao **Sigma**, como as dos policiais militares, seguem a regulamentação **militar**, com o mínimo de 3 anos para renovação.
+
+O titular inicia a renovação **antes** do vencimento e volta a comprovar os requisitos.
+
+## Quando o prazo passa
+
+:::doc Decreto nº 11.615/2023, art. 26, resumo
+Não renovado o CRAF, o proprietário será **notificado** para, em **60 dias**:
+I - **entregar** a arma à Polícia Federal, mediante indenização;
+II - **transferir** a arma a terceiro; ou
+III - **renovar** o registro.
+:::
+
+Se ele nada fizer, abre-se a **cassação**, com apreensão da arma. Enquanto durar a irregularidade, não pode comprar **novas armas ou munições** nem obter **passaporte**.
+
+:::juris Registro vencido é crime?
+O STJ entende que o **próprio dono** que apenas deixa de renovar o registro de arma de uso **permitido** guardada em casa comete, em regra, infração **administrativa**. A 6ª Turma afastou essa conclusão no **REsp 2.201.660/RS**, julgado em **19 de maio de 2026**: o réu guardava a arma do **pai falecido**, com registro vencido **antes** da morte. A expectativa de herança **não** legitima a posse, e o fato foi enquadrado no art. **12**.
+:::
+
+:::cp me
+Proprietário de arma de uso permitido, regularmente adquirida, deixa vencer o registro e a mantém guardada em casa. Segundo a jurisprudência do STJ, a situação, em regra,
+a) configura porte ilegal de arma.
+b) configura irregularidade administrativa.
+c) configura tráfico de arma.
+d) é totalmente regular, sem consequência.
+e) autoriza a venda livre da arma.
+= B | Para o STJ, a falta de renovação pelo próprio titular se resolve na esfera administrativa, com possibilidade de apreensão. O entendimento não se estende a terceiros.
+:::
+
+:::cp ce
+Quem herda a expectativa de receber a arma do pai pode mantê-la em casa com o registro vencido, sem responder por crime.
+= E | Errado. No REsp 2.201.660/RS, de 2026, o STJ decidiu que a mera expectativa de direito hereditário não legitima a posse da arma.
+:::
+
+# Transferência
+
+A transferência de propriedade depende de **autorização prévia** (Decreto nº 11.615/2023, art. 22):
+
+- arma no **Sinarm**: Polícia Federal;
+- arma no **Sigma**: Comando do Exército ou, no caso de força auxiliar, o **órgão** que fez o registro (art. 3º, § 2º).
+
+O novo dono deve cumprir os **mesmos requisitos** da compra. A entrega só acontece **depois** da autorização.
+
+# Morte ou interdição do dono
+
+| Providência | Regra do art. 29 do decreto |
+|---|---|
+| **Comunicar** | em **90 dias**, à Polícia Federal ou ao Exército |
+| **Quem comunica** | administrador da **herança** ou **curador** |
+| **Destino** | transferência a pessoa habilitada **ou** entrega à Polícia Federal |
+| **Até lá** | arma em local **seguro**, sob a guarda do responsável |
+
+A transferência se faz por **alvará judicial** ou autorização firmada pelos herdeiros **maiores e capazes**.
+
+:::exemplo A arma no guarda-roupa do avô
+Seu Durval morre e deixa um revólver **registrado e em dia**. A filha, Célia, administra a herança. Ela guarda a arma em local seguro, **comunica** a morte em 90 dias e pede a transferência ou faz a entrega. Se ignorar tudo e ficar com a arma, passa a ter um problema **penal**.
+:::
+
+:::cp ce
+O administrador da herança tem 90 dias para comunicar a morte do proprietário da arma ao órgão competente.
+= C | Certo. É o prazo do art. 29, § 1º, do Decreto nº 11.615/2023, contado do falecimento ou da interdição.
+:::
+
+# Cassação e apreensão
+
+O procedimento de **cassação** começa quando há indícios de que o titular **perdeu** algum requisito (art. 28 do decreto). Pode ser aberto de **ofício** ou por **denúncia**. A autoridade pode **suspender** o registro de forma cautelar e **apreender** a arma.
+
+São sinais de perda da **idoneidade**:
+
+- **mandado de prisão** cautelar ou definitiva;
+- **indiciamento** em inquérito;
+- **recebimento** de denúncia ou queixa.
+
+A medida atinge **todas** as armas do investigado ou acusado.
+
+:::atencao Violência doméstica
+Em ação penal ou inquérito que envolva violência **doméstica e familiar contra a mulher**, a arma será apreendida **imediatamente** pela autoridade competente (art. 28, § 5º). Na ocorrência, pergunte se há arma na casa e registre a informação. O art. **12, VI-A**, da Lei Maria da Penha manda verificar se o agressor tem **registro de porte ou posse**.
+:::
+
+:::cp me
+Márcio, dono de duas armas registradas, é indiciado em inquérito por ameaça contra a esposa. Quanto às armas,
+a) permanecem com ele até a condenação definitiva.
+b) só podem ser recolhidas se usadas no crime.
+c) apenas a mais antiga pode ser apreendida.
+d) devem ser apreendidas imediatamente, e o fato pode levar à cassação dos registros.
+e) são transferidas automaticamente à esposa.
+= D | O indiciamento indica perda da idoneidade e a violência doméstica impõe a apreensão imediata, conforme o art. 28, §§ 2º, 3º e 5º, do Decreto nº 11.615/2023.
+:::
+
+Cassado o registro, o proprietário é notificado para, em **15 dias**, escolher entre **entregar** a arma ou **transferi-la** (art. 28, § 6º).
+
+# Resumo em pontos-chave
+
+- **CRAF**: nacional, mas só para **posse**.
+- Lei: comprovação em período **não inferior a 3 anos**. Decreto: **5 anos** para posse, **3** para atirador.
+- Vencido: notificação e **60 dias**.
+- Cassado: **15 dias**.
+- Morte: comunicar em **90 dias**.
+- Violência doméstica: apreensão **imediata**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Pelo Decreto nº 11.615/2023, o CRAF concedido a cidadão para posse de arma de uso permitido tem validade de
+a) 1 ano.
+b) 2 anos.
+c) 3 anos.
+d) 5 anos.
+e) 10 anos.
+= D | É o prazo do art. 24, II. O prazo de três anos se aplica a colecionador, atirador desportivo e caçador excepcional.
+:::
+
+:::cp ce
+A cassação do registro só pode ser iniciada depois do trânsito em julgado de condenação criminal.
+= E | Errado. O art. 28, § 2º, do decreto indica como sinais de perda da idoneidade o mandado de prisão, o indiciamento e o recebimento da denúncia ou queixa.
+:::
+
+:::cp ce
+Vencido o registro, o proprietário é notificado e tem sessenta dias para entregar, transferir a arma ou renovar o certificado.
+= C | Certo. São as três opções do art. 26 do Decreto nº 11.615/2023. A inércia leva à abertura do procedimento de cassação e à apreensão da arma.
+:::
+
+:::cp ce
+Quintal murado integra o interior da residência para efeito do registro da arma.
+= C | Certo. O art. 23, parágrafo único, I, do decreto inclui toda a área particular do imóvel, edificada ou não.
+:::
