@@ -1,0 +1,257 @@
+---
+id: pmd-pen-3-a17
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 17
+total: 44
+rotulo: Aula
+titulo: Aplicação da pena V: atenuantes e concurso de circunstâncias
+tempo: 60
+objetivos: Reconhecer as atenuantes dos arts. 65 e 66 ; Aplicar as teses do STJ sobre a confissão ; Resolver o encontro de agravantes e atenuantes ; Distinguir influência e domínio de violenta emoção
+cobre: 975-3:17
+---
+# Introdução
+
+O Código também sabe reconhecer quando o culpado merece um **desconto**. Pode ser pela idade, pela confissão ou pela tentativa de consertar o estrago antes de o juiz chegar. São as **atenuantes**, a parte da conta em que a defesa trabalha com mais entusiasmo.
+
+Além da lista, esta aula mostra o que acontece quando uma atenuante e uma agravante aparecem **juntas**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Menor de 21** na data do **fato**. **Maior de 70** na data da **sentença**.
+- A regra da idade **não** vale em crime com **violência sexual contra a mulher** (Lei **15.160/2025**).
+- **Confissão**: atenua mesmo sem ter influenciado o juiz (STJ, Tema **1.194**).
+- Atenuante **não** leva a pena abaixo do **mínimo** (Súmula **231**).
+- Lista **aberta**: existe a atenuante **inominada** (art. **66**).
+:::
+
+# A lista do art. 65
+
+:::doc Código Penal, art. 65, caput e incisos I e II
+Art. 65 - São circunstâncias que **sempre atenuam** a pena: I - ser o agente **menor de 21** (vinte e um) anos, na data do **fato**, ou **maior de 70** (setenta) anos, na data da **sentença**, **salvo** se o crime envolver **violência sexual contra a mulher**; II - o **desconhecimento da lei**;
+:::
+
+| Inciso III | Atenuante |
+|---|---|
+| **a** | motivo de **relevante valor social ou moral** |
+| **b** | **evitar** ou reduzir as consequências, logo após o crime, ou **reparar** o dano antes do **julgamento** |
+| **c** | **coação resistível**, **ordem** de superior ou **influência** de violenta emoção, provocada por ato injusto da vítima |
+| **d** | **confissão espontânea** perante a autoridade |
+| **e** | influência de **multidão em tumulto**, se não o provocou |
+
+Assim como nas agravantes, a lei não traz a fração. O costume é **1/6** sobre a pena-base.
+
+:::cp ce
+As atenuantes do Código Penal formam uma lista fechada, sem espaço para outras situações.
+= E | Errado. O art. 66 prevê a atenuante inominada, que alcança circunstância relevante não prevista expressamente em lei.
+:::
+
+# Idade do agente
+
+| | **Menor de 21** | **Maior de 70** |
+|---|---|---|
+| Data que importa | a do **fato** | a da **sentença** |
+| Razão | personalidade em **formação** | saúde e expectativa de vida |
+| Prova | documento **hábil** (Súmula **74 do STJ**) | documento hábil |
+
+:::exemplo Aniversários
+**Igor** praticou o furto com **20 anos** e foi julgado aos **23**: tem a atenuante. **Nestor** praticou estelionato aos **68** e foi condenado aos **71**: também tem.
+:::
+
+:::atencao A exceção de 2025
+A **Lei 15.160/2025** retirou a atenuante da idade quando o crime envolver **violência sexual contra a mulher**. A mesma lei afastou, nesses casos, a redução do prazo de **prescrição** pela metade (art. **115**). A regra é mais grave e só vale para fatos **posteriores** a ela.
+:::
+
+:::pegadinha O Código Civil não mudou nada
+A maioridade civil aos **18** anos não eliminou a atenuante do menor de **21**. O Código Penal traz idade própria, e ela continua em vigor.
+:::
+
+:::cp me
+Um réu tinha 20 anos quando praticou um estelionato e 24 quando foi condenado. Quanto à idade,
+a) não incide a atenuante, pois se considera a data da sentença.
+b) não incide a atenuante, pois a maioridade civil é aos 18 anos.
+c) ele é inimputável.
+d) incide a atenuante, pois se considera a data do fato.
+e) incide causa de diminuição de um terço.
+= D | Para o menor de 21 anos, o art. 65, I, usa a data do fato. A data da sentença vale para o maior de 70.
+:::
+
+# Desconhecimento da lei
+
+"Ninguém pode alegar que não conhece a lei" é regra para a **culpa**, e não para o **tamanho** da pena. O desconhecimento é **inescusável** (art. 21), e ainda assim **atenua**.
+
+| Situação | Efeito |
+|---|---|
+| **desconhecimento da lei** | **atenua** (65, II) |
+| **erro de proibição** inevitável | **isenta** de pena (21) |
+| erro de proibição **evitável** | **diminui** de 1/6 a 1/3 (21) |
+
+# Reparação e arrependimento
+
+| Momento da reparação | Resultado |
+|---|---|
+| até o **recebimento** da denúncia, crime **sem** violência ou grave ameaça à pessoa | **arrependimento posterior**: redução de **1/3 a 2/3** (16) |
+| **depois** disso, antes do **julgamento** | **atenuante** (65, III, b) |
+| crime **com** violência, antes do julgamento | **atenuante** |
+
+:::exemplo Devolveu tarde
+Um homem furtou uma bicicleta. A denúncia foi recebida em março. Em **junho**, antes da sentença, ele pagou o valor à vítima. Perdeu o prazo do art. 16 e ganhou a **atenuante**.
+:::
+
+# Influência ou domínio?
+
+A violenta emoção aparece em dois lugares, com palavras que não se confundem.
+
+| | **Atenuante** (65, III, c) | **Homicídio e lesão privilegiados** (121, § 1º, e 129, § 4º) |
+|---|---|---|
+| Intensidade | **influência** | **domínio** |
+| Momento | sem exigência de reação imediata | **logo em seguida** à provocação |
+| Causa | **ato injusto** da vítima | **injusta provocação** da vítima |
+| Efeito | atenua, na **2ª** fase | reduz de **1/6 a 1/3**, na **3ª** |
+
+:::macete Influência é sopro, domínio é vendaval
+Quem age sob **influência** ainda segura o volante. Quem está sob **domínio** perdeu o controle do carro.
+:::
+
+:::cp ce
+O homicídio cometido sob o domínio de violenta emoção, logo após injusta provocação da vítima, recebe apenas a atenuante genérica.
+= E | Errado. Com domínio e reação imediata, aplica-se a causa de diminuição do art. 121, § 1º, de um sexto a um terço. A atenuante usa a palavra influência.
+:::
+
+# Confissão
+
+É a atenuante mais frequente, e a que mais mudou.
+
+:::juris STJ, Tema 1.194
+Em **setembro de 2025** (REsp 2.001.973), a **Terceira Seção** decidiu:
+- a confissão **atenua** a pena mesmo que **não** tenha sido usada para convencer o juiz e ainda que existam outras provas;
+- se houve **retratação**, ela só vale quando a confissão inicial tiver servido para **apurar** os fatos;
+- confissão de fato **menos grave** ou com **excludente** atenua em **menor** proporção e não prepondera sobre agravantes.
+:::
+
+| Tipo de confissão | Exemplo | Atenua? |
+|---|---|---|
+| **Total** | "Eu furtei a loja" | **sim** |
+| **Parcial** | "Entrei na casa, mas não levei o dinheiro" | **sim**, em proporção menor se o fato admitido for menos grave |
+| **Qualificada** | "Bati, para me **defender**" | **sim**, em proporção **menor** |
+| **Retratada** | confessou na delegacia e negou em juízo | se serviu para a **apuração** |
+
+As **Súmulas 545 e 630 do STJ** foram revistas para acompanhar a tese. Pela atual 545, a confissão atenua **independentemente** de ter sido usada na convicção do julgador. Pela atual 630, no **tráfico**, quem admite só o **uso próprio** recebe a atenuante em proporção **inferior**.
+
+:::pegadinha Material antigo
+Livros e questões anteriores a **setembro de 2025** ainda dizem que a confissão só atenua **quando utilizada** na sentença e que a admissão de uso próprio **não** atenua no tráfico. As duas afirmações estão superadas.
+:::
+
+:::exemplo A conversa na viatura
+Na abordagem, um homem diz aos policiais que é dono da droga encontrada. A guarnição não pode forçar a declaração, nem **prometer** redução de pena. Ele tem o direito de ficar **calado**. Se falou por vontade própria, o fato é registrado, com o horário e as testemunhas, e cabe ao **juiz** avaliar o efeito.
+:::
+
+:::cp me
+Preso com um celular furtado, um réu confessa o furto em juízo. O juiz o condena com base nas câmeras de segurança e não menciona a confissão. Segundo o entendimento atual do STJ, a atenuante
+a) não incide, porque havia outras provas.
+b) deve ser reconhecida, mesmo sem ter sido usada na convicção do juiz.
+c) não incide, porque a confissão não foi mencionada na sentença.
+d) só incide se o réu devolver o objeto.
+e) transforma-se em causa de diminuição.
+= B | É a tese do Tema 1.194, que levou à revisão da Súmula 545. A existência de provas independentes não afasta a atenuante.
+:::
+
+# Atenuante inominada
+
+:::doc Código Penal, art. 66
+Art. 66 - A pena **poderá** ser ainda atenuada em razão de circunstância **relevante**, **anterior** ou **posterior** ao crime, embora **não prevista** expressamente em lei.
+:::
+
+É a "cláusula aberta" em favor do réu. O exemplo mais citado é a **coculpabilidade**: a parcela de responsabilidade do Estado por negar condições mínimas ao condenado. O STJ não a aplica de forma automática.
+
+# Quando há agravante e atenuante
+
+:::doc Código Penal, art. 67
+Art. 67 - No concurso de agravantes e atenuantes, a pena deve aproximar-se do limite indicado pelas circunstâncias **preponderantes**, entendendo-se como tais as que resultam dos **motivos determinantes** do crime, da **personalidade** do agente e da **reincidência**.
+:::
+
+| Encontro | Resultado |
+|---|---|
+| peso **igual** | **compensam-se**: a pena não muda |
+| uma **preponderante** e outra comum | a preponderante **vence**, com fração reduzida |
+
+:::juris STJ, Tema 585
+**Confissão** e **reincidência**, mesmo **específica**, **compensam-se** integralmente. Se o réu for **multirreincidente**, prevalece a **reincidência**, com compensação apenas **proporcional**.
+:::
+
+:::exemplo Empate e desempate
+Pena-base de **2 anos** (24 meses). **Réu 1**: reincidente e confesso. Empate: a pena fica em **2 anos**. **Réu 2**: **quatro** condenações definitivas e confissão. A reincidência prevalece: o juiz aumenta em fração **menor** que a usual, por causa da confissão.
+:::
+
+:::macete MPR
+Preponderam: **M**otivos, **P**ersonalidade e **R**eincidência. A jurisprudência liga a **confissão** e a **menoridade** de 21 anos à personalidade.
+:::
+
+:::cp ce
+Segundo o STJ, a confissão espontânea e a reincidência podem ser compensadas, ainda que esta seja específica.
+= C | Certo. É o Tema 585. A exceção é o réu multirreincidente, em que a compensação é proporcional.
+:::
+
+# Resumo em pontos-chave
+
+- **21** no **fato**, **70** na **sentença**. Não vale com violência **sexual** contra a mulher.
+- **Desconhecimento da lei** atenua, sem isentar.
+- Reparação **até** a denúncia recebida: art. 16. **Depois**: atenuante.
+- **Influência** de emoção: atenuante. **Domínio**: privilégio.
+- **Confissão**: atenua mesmo sem uso na sentença (Tema **1.194**).
+- **Art. 66**: atenuante inominada.
+- **Tema 585**: confissão e reincidência se compensam, salvo multirreincidência.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+É circunstância atenuante prevista no Código Penal
+a) a reparação do dano antes do julgamento.
+b) a embriaguez preordenada.
+c) o motivo fútil.
+d) a reincidência.
+e) a paga ou promessa de recompensa.
+= A | Está no art. 65, III, "b". As demais são circunstâncias que agravam a pena.
+:::
+
+:::cp ce
+O desconhecimento da lei exclui o crime.
+= E | Errado. Ele é inescusável, conforme o art. 21, e funciona como atenuante, pelo art. 65, II.
+:::
+
+:::cp ce
+O réu de 72 anos na data da sentença, condenado por estelionato, tem direito à atenuante da idade.
+= C | Certo. O art. 65, I, considera a idade superior a 70 anos na data da sentença. A exceção se refere à violência sexual contra a mulher.
+:::
+
+:::cp me
+Um homem agride a vítima, sob a influência de violenta emoção provocada por ato injusto dela, horas depois da provocação. Em regra, aplica-se
+a) a isenção de pena.
+b) a legítima defesa.
+c) a redução de um a dois terços.
+d) a agravante do motivo torpe.
+e) a atenuante genérica.
+= E | A influência da emoção, sem a reação imediata e o domínio exigidos para o privilégio, corresponde ao art. 65, III, "c".
+:::
+
+:::cp ce
+No tráfico, a admissão da posse da droga para uso próprio atenua a pena em proporção inferior à da confissão plena.
+= C | Certo. É o conteúdo atual da Súmula 630 do STJ, revista em 2025.
+:::
+
+:::cp me
+Preponderam no concurso de agravantes e atenuantes, conforme o art. 67, as circunstâncias relacionadas
+a) às consequências do crime, ao lugar e ao tempo.
+b) à idade da vítima, ao meio usado e ao local.
+c) aos motivos, à personalidade e à reincidência.
+d) à conduta social, à profissão e à renda.
+e) ao comportamento da vítima e ao modo de execução.
+= C | São os três critérios do art. 67 do Código Penal.
+:::

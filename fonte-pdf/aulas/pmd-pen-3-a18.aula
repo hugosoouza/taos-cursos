@@ -1,0 +1,237 @@
+---
+id: pmd-pen-3-a18
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 18
+total: 44
+rotulo: Aula
+titulo: Aplicação da pena VI: terceira fase e cálculo completo
+tempo: 60
+objetivos: Aplicar causas de aumento e de diminuição ; Escolher a fração com fundamento ; Resolver o encontro de várias causas ; Montar uma pena do início ao fim
+cobre: 975-3:18
+---
+# Introdução
+
+Chegou a hora da **conta final**. A primeira fase escolheu o terreno, a segunda fez o ajuste fino e a **terceira** passa com o trator: aqui se **multiplica** e se **divide** a pena, e o mínimo e o máximo da lei deixam de ser cerca.
+
+Depois das regras, você vai montar três penas completas, do tipo penal ao regime. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **3ª fase**: causas de **aumento** e de **diminuição**, sempre em **fração**.
+- Pode ficar **abaixo** do mínimo ou **acima** do máximo.
+- Várias causas da Parte **Especial**: o juiz **pode** usar só **uma**, a mais forte (68, parágrafo único).
+- No roubo, **contar** majorantes não basta para aumentar mais (Súmula **443 do STJ**).
+- **Concurso de crimes** é aplicado **depois** das três fases.
+:::
+
+# Onde estão as causas
+
+| | **Parte Geral** | **Parte Especial** e outras leis |
+|---|---|---|
+| **Diminuição** | **tentativa** (14), arrependimento **posterior** (16), erro de proibição **evitável** (21), **semi-imputável** (26, p. único), participação de **menor importância** (29, § 1º) | homicídio **privilegiado** (121, § 1º), furto **privilegiado** (155, § 2º), tráfico **privilegiado** |
+| **Aumento** | concurso **formal** e crime **continuado** (70 e 71) | furto **noturno** (155, § 1º), **arma** no roubo (157) |
+
+| Causa de diminuição | Fração | O que define a fração |
+|---|---|---|
+| **Tentativa** | 1/3 a 2/3 | o **caminho** percorrido: quanto mais perto da consumação, **menor** a redução |
+| **Arrependimento posterior** | 1/3 a 2/3 | a **rapidez** da reparação |
+| **Semi-imputabilidade** | 1/3 a 2/3 | o grau de **redução** da capacidade |
+| **Menor importância** | 1/6 a 1/3 | o peso da **colaboração** |
+
+:::exemplo Tentativa: longe ou perto
+Dois homicídios tentados. No **primeiro**, os disparos erraram o alvo e a vítima saiu ilesa: redução perto de **2/3**. No **segundo**, a vítima ficou semanas na UTI e quase morreu: redução perto de **1/3**.
+:::
+
+:::cp ce
+Quanto mais próximo da consumação, maior deve ser a redução da pena pela tentativa.
+= E | Errado. É o contrário. A proximidade do resultado aumenta a gravidade do fato, e a redução tende ao mínimo, de um terço.
+:::
+
+# Pode romper o mínimo e o máximo
+
+:::exemplo Abaixo do mínimo
+Furto simples tentado. Pena intermediária: **1 ano**. Redução de **2/3**: 12 meses menos 8. Pena final: **4 meses**. O mínimo do furto é de 1 ano, e a conta está correta.
+:::
+
+:::exemplo Acima do máximo
+Furto simples, com pena intermediária de **5 anos**. Praticado durante o **repouso noturno**: mais **metade**. Pena final: **7 anos e 6 meses**, acima do máximo de 6 anos.
+:::
+
+
+:::atencao Repouso noturno e a nova pena
+A **Lei 15.397/2026** mudou a pena do furto simples para **1 a 6 anos** e o aumento do repouso noturno para **metade**. Fatos anteriores a **4 de maio de 2026** seguem as regras antigas: 1 a 4 anos e **um terço**.
+:::
+
+:::cp ce
+Uma causa de aumento pode levar a pena para acima do máximo previsto no tipo penal.
+= C | Certo. As causas de aumento e de diminuição atuam na terceira fase, em que os limites do tipo não funcionam como trava.
+:::
+
+# Várias causas ao mesmo tempo
+
+:::doc Código Penal, art. 68, parágrafo único
+Parágrafo único - No concurso de causas de aumento ou de diminuição previstas na parte **especial**, **pode** o juiz limitar-se a **um só** aumento ou a **uma só** diminuição, prevalecendo, todavia, a causa que **mais** aumente ou diminua.
+:::
+
+| Causas em conflito | Solução |
+|---|---|
+| duas de **aumento**, ambas na Parte **Especial** | o juiz **pode** aplicar só a **maior** |
+| duas de **diminuição**, ambas na Parte **Especial** | o juiz **pode** aplicar só a **maior** |
+| uma na Parte **Geral** e outra na **Especial** | aplicam-se as **duas** |
+| aumento **e** diminuição | aplicam-se as **duas** |
+
+O juiz também pode aplicar as duas da Parte Especial, com **fundamentação concreta**. Se aplicar só uma, a outra pode ser usada na **1ª fase**, como circunstância judicial, segundo decisões do STJ.
+
+:::juris Súmula 443 do STJ
+O aumento na terceira fase de aplicação da pena no crime de **roubo circunstanciado** exige **fundamentação concreta**, não sendo suficiente para a sua exasperação a mera indicação do **número** de majorantes.
+:::
+
+:::exemplo Uma frase ruim e uma boa
+"Aumento em **metade** porque há **três** majorantes": viola a Súmula 443. "Aumento em **metade** porque os cinco agentes mantiveram a família **amarrada** por três horas": fundamentação **concreta**.
+:::
+
+:::atencao Cascata em julgamento
+Quando há duas frações de aumento, a prática é aplicar uma e calcular a outra sobre o **resultado**: é o efeito **cascata**. No **Tema 1.422**, a Terceira Seção do STJ discute trocar o método pela **soma** das frações. Em **dezembro de 2026**, o julgamento foi interrompido por pedido de vista. Acompanhe o resultado.
+:::
+
+:::cp me
+Em um roubo, incidem duas causas de aumento previstas na Parte Especial. Segundo o art. 68, parágrafo único, do Código Penal, o juiz
+a) deve aplicar o menor dos aumentos.
+b) deve desprezar as duas.
+c) deve converter uma delas em qualificadora.
+d) só pode aplicar as duas se o réu for reincidente.
+e) pode aplicar um só aumento, prevalecendo a causa que mais aumente.
+= E | A lei usa o verbo poder. A cumulação é possível, com fundamentação concreta.
+:::
+
+:::cp ce
+Segundo o STJ, a existência de três majorantes no roubo basta para aumentar a pena acima da fração mínima.
+= E | Errado. A Súmula 443 exige fundamentação concreta. O simples número de majorantes não justifica o aumento.
+:::
+
+# Primeira pena completa: furto tentado
+
+**Fato**: em setembro de 2026, um homem **reincidente**, com uma condenação definitiva, tentou furtar uma loja durante o dia. Foi detido na porta. Não confessou.
+
+| Etapa | Cálculo | Pena |
+|---|---|---|
+| Tipo | furto simples | 1 a 6 anos |
+| **1ª** fase | nenhuma circunstância negativa | **12 meses** |
+| **2ª** fase | reincidência: mais 1/6 (2 meses) | **14 meses** |
+| **3ª** fase | tentativa perto do fim: menos 1/3 | **9 meses e 10 dias** |
+| Regime | reincidente, até 4 anos, favorável (Súmula 269) | **semiaberto** |
+
+
+Pela regra prática, 14 meses são **420 dias**. Um terço são 140. Restam **280 dias**, ou **9 meses e 10 dias**.
+
+# Segunda pena completa: roubo com arma
+
+**Fato**: réu **primário**, de **25 anos**, roubou uma farmácia com **arma de fogo** de uso permitido. **Confessou**. O crime deixou uma consequência grave e provada: a vítima fechou o negócio.
+
+| Etapa | Cálculo | Pena |
+|---|---|---|
+| Tipo | roubo | 6 a 10 anos |
+| **1ª** fase | uma negativa: 1/8 do intervalo (6 meses) | **6 anos e 6 meses** |
+| **2ª** fase | confissão: menos 1/6 (13 meses) daria 5 anos e 5 meses | **6 anos** (Súmula 231) |
+| **3ª** fase | arma de fogo: mais 2/3 (4 anos) | **10 anos** |
+| Regime | mais de 8 anos | **fechado** |
+
+
+A confissão reduziu a pena **só** até o mínimo. Os 7 meses que passariam da linha foram perdidos.
+
+:::macete Meses, não anos
+Converta tudo para **meses** antes de aplicar frações. **6 anos e 6 meses** são **78** meses, e **1/6** de 78 é **13**. Com anos, a conta vira vírgula, e vírgula vira erro.
+:::
+
+# Terceira pena completa: furtos em série
+
+**Fato**: ré **primária**, de **19 anos**, praticou **quatro** furtos simples, em semanas seguidas, no mesmo bairro e do mesmo modo. Todos são posteriores a maio de 2026.
+
+| Etapa | Cálculo | Pena |
+|---|---|---|
+| **1ª** fase, em cada furto | nada negativo | **1 ano** |
+| **2ª** fase | menoridade: não passa do mínimo | **1 ano** |
+| **3ª** fase | sem causas próprias de cada furto | **1 ano** |
+| **Crime continuado** | quatro crimes: mais **1/4** (Súmula 659) | **1 ano e 3 meses** |
+| Regime | primária, até 4 anos | **aberto** |
+| Substituição | sem violência, acima de 1 ano | **duas** restritivas, ou uma e multa |
+
+
+:::cp ce
+O aumento do crime continuado é aplicado depois de calculada a pena de cada crime.
+= C | Certo. Primeiro se fixa a pena de cada infração, nas três fases. Depois, aplica-se a regra do concurso, sobre a mais grave ou uma delas.
+:::
+
+# Conferência do cálculo
+
+- A faixa de pena é a da **data do fato**?
+- Algum dado foi usado **duas** vezes?
+- A 1ª e a 2ª fases ficaram **dentro** dos limites?
+- As frações têm **motivo** escrito?
+- A regra do concurso veio **por último**?
+- O regime considerou a **reincidência** e a **detração**?
+
+# Resumo em pontos-chave
+
+- **3ª fase**: frações, sem a trava do mínimo e do máximo.
+- **Tentativa**: mais perto da consumação, **menor** redução.
+- Duas causas da Parte **Especial**: o juiz **pode** usar só a **maior**.
+- **Súmula 443**: número de majorantes não basta.
+- Aumento **e** diminuição: aplicam-se os **dois**.
+- **Concurso de crimes** vem depois.
+- Calcule em **meses** ou dias.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um réu tem pena intermediária de seis anos por homicídio simples tentado. O juiz reduz a pena em um terço. A pena definitiva é de
+a) cinco anos.
+b) três anos.
+c) quatro anos.
+d) dois anos.
+e) seis anos, por ser o mínimo legal.
+= C | Um terço de seis são dois. A tentativa é causa de diminuição, da terceira fase, e pode levar a pena para abaixo do mínimo.
+:::
+
+:::cp ce
+Se há uma causa de aumento e uma de diminuição, o juiz deve escolher apenas uma delas.
+= E | Errado. As duas são aplicadas. A escolha de uma só, prevista no art. 68, parágrafo único, vale entre aumentos ou entre diminuições da Parte Especial.
+:::
+
+:::cp ce
+A pena do furto cometido em 2025 é calculada pela faixa anterior à Lei 15.397/2026.
+= C | Certo. A lei nova é mais grave e não retroage. Aplica-se a pena vigente na data do fato.
+:::
+
+:::cp me
+São causas de diminuição previstas na Parte Geral do Código Penal
+a) a confissão e a menoridade.
+b) a tentativa e o arrependimento posterior.
+c) a reincidência e o motivo fútil.
+d) o repouso noturno e o emprego de arma.
+e) os antecedentes e a conduta social.
+= B | A tentativa está no art. 14 e o arrependimento posterior, no art. 16. Confissão e menoridade são atenuantes.
+:::
+
+:::cp ce
+A fração escolhida pelo juiz dentro dos limites da lei precisa de fundamentação.
+= C | Certo. A Constituição exige motivação das decisões. Entre um terço e dois terços, por exemplo, o juiz deve explicar por que escolheu a fração aplicada.
+:::
+
+:::cp me
+Pena intermediária de quatro anos e aumento de um quarto, na terceira fase, resultam em
+a) quatro anos e três meses.
+b) quatro anos e meio.
+c) seis anos.
+d) cinco anos.
+e) quatro anos e quatro meses.
+= D | Quatro anos são 48 meses. Um quarto são 12 meses, o que resulta em 60 meses, ou cinco anos.
+:::
