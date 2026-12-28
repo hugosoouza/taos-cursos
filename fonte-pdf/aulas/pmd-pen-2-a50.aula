@@ -1,0 +1,249 @@
+---
+id: pmd-pen-2-a50
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 50
+total: 53
+rotulo: Aula
+titulo: Concurso de pessoas IV: autoria mediata, crimes culposos, omissivos e de mão própria
+tempo: 60
+objetivos: Reconhecer a autoria mediata e suas hipóteses ; Aplicar o concurso aos crimes culposos ; Resolver casos de omissão ; Aplicar as regras do crime de mão própria
+cobre: 975-2:50
+---
+# Introdução
+
+Existe quem mande buscar o café, a encomenda e, nos piores casos, a carteira do vizinho. Quando o "mandado" não sabe o que está fazendo, ou não tem escolha, ele vira **ferramenta**. E ferramenta não senta no banco dos réus: quem senta é a **mão** que a usou.
+
+Esta aula trata da **autoria mediata** e de três ambientes em que o concurso de pessoas tem regras próprias: os crimes **culposos**, os **omissivos** e os de **mão própria**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Autor mediato**: usa **outra pessoa** como instrumento. O instrumento **não** é coautor.
+- Hipóteses: **inimputável**, **coação** irresistível, **obediência** hierárquica, **erro** provocado.
+- **Crime culposo**: admite **coautoria**, **não** admite participação (posição majoritária).
+- **Mão própria**: em regra, **não** admite coautoria. Admite **participação**.
+- **Omissão**: só responde pelo resultado quem tinha **dever de agir** e podia agir.
+:::
+
+# Autoria mediata
+
+É **autor mediato** quem realiza o crime **por meio** de outra pessoa, que atua sem **dolo** ou sem **culpabilidade**. O executor é chamado de autor **imediato** ou instrumento.
+
+:::exemplo A mala
+No aeroporto, uma mulher pede que um passageiro leve a mala "da sobrinha". Há cocaína escondida no forro, e ele **não sabe** nem tinha como saber. Ele age em erro de tipo. A mulher é **autora mediata** do tráfico. O passageiro não responde.
+:::
+
+O Código não usa o nome, e indica várias hipóteses.
+
+| Hipótese | Artigo | Quem responde |
+|---|---|---|
+| uso de **inimputável** sem discernimento | **62**, III | o autor mediato, com a pena **agravada** |
+| **coação** moral irresistível | **22** | só o **coator** |
+| **ordem** não manifestamente ilegal | **22** | só o **superior** |
+| **erro de tipo** provocado por terceiro | **20**, § 2º | o terceiro que **provocou** o erro |
+| erro de **proibição** inevitável, provocado | **21** | quem o provocou |
+
+:::pegadinha Todo menor é instrumento?
+Não. Se o **adolescente** decide, planeja e divide o proveito com o adulto, ele não é ferramenta de ninguém. Há **cooperação**, e o adulto responde com o aumento ou a qualificadora do concurso. A autoria mediata supõe que o adulto **domine a vontade** do outro, como ao mandar uma criança de seis anos pegar a bolsa de uma cliente.
+:::
+
+:::cp me
+Um homem ameaça matar o filho de um caixa de banco, já em seu poder, se ele não entregar o dinheiro do cofre. O caixa, sem alternativa, obedece. É correto afirmar que
+a) o homem é autor mediato, e o caixa fica isento de pena.
+b) os dois são coautores.
+c) o caixa é autor, e o homem é partícipe.
+d) o caixa responde com pena reduzida, por ser a coação irresistível.
+e) há autoria colateral.
+= A | Na coação moral irresistível, só é punível o autor da coação (art. 22). O caixa foi usado como instrumento.
+:::
+
+:::cp ce
+Na autoria mediata, o autor e a pessoa usada como instrumento são coautores.
+= E | Errado. Falta ao instrumento dolo ou culpabilidade. O domínio do crime é de quem o utiliza.
+:::
+
+# Autoria intelectual e mandante
+
+Não confunda quem **usa** com quem **manda** ou **planeja**.
+
+| | Autor **mediato** | Autor **intelectual** / mandante |
+|---|---|---|
+| Executor | age **sem** dolo ou **sem** culpabilidade | age com dolo e **é culpável** |
+| Executor responde? | **não**, em regra | **sim** |
+| Relação | **instrumento** | **concurso** de pessoas |
+
+:::exemplo Pistoleiro contratado
+Um fazendeiro paga um pistoleiro para matar o sócio. O pistoleiro é **imputável** e sabe o que faz. Não há autoria mediata. Os **dois** respondem por homicídio, em concurso. O mandante tem papel de **autor intelectual** ou de **partícipe**, conforme a teoria adotada e o controle que exerceu.
+:::
+
+:::atencao Limites da autoria mediata
+A doutrina tradicional afasta a autoria mediata nos crimes **culposos**, em que não há vontade dirigida ao resultado, e nos de **mão própria**, em que só o próprio agente pode praticar o ato. Nos crimes **próprios**, ela é admitida quando o autor mediato tem a **qualidade** exigida.
+:::
+
+:::cp ce
+Quem contrata pistoleiro imputável, consciente do que faz, é autor mediato do homicídio.
+= E | Errado. O executor age com dolo e é culpável. Há concurso de pessoas entre mandante e executor.
+:::
+
+# Crimes culposos
+
+No crime culposo, ninguém quer o resultado. Mesmo assim, duas pessoas podem **unir** condutas descuidadas.
+
+:::exemplo A tábua do andaime
+Dois operários, **juntos**, jogam uma tábua do alto do prédio sem olhar para baixo. A tábua mata um pedestre. Os dois violaram o dever de cuidado na **mesma** conduta. São **coautores** de homicídio culposo.
+:::
+
+| No crime **culposo** | Cabe? | Motivo |
+|---|---|---|
+| **Coautoria** | **sim** | os dois descumprem o cuidado em conduta comum |
+| **Participação** | **não**, para a maioria | quem contribui com a quebra do dever de cuidado já é **autor** |
+| Participação **dolosa** em crime **culposo** | **não** | falta homogeneidade: responde pelo crime doloso, como autor |
+
+O liame, aqui, é a vontade de realizar a **conduta** descuidada, e não o resultado.
+
+:::pegadinha Culpas que se somam sem se encontrar
+Dois motoristas, sem ligação, furam a preferência ao mesmo tempo e atropelam um pedestre. Não há coautoria, por falta de liame. É a **concorrência de culpas**: cada um responde pelo que causou, de forma **independente**.
+:::
+
+:::juris Racha com mortes
+No **HC 814.007**, a **Quinta Turma do STJ** analisou o caso de um motorista pronunciado por homicídios dolosos em disputa de velocidade. O carro dele **não** bateu no das vítimas. Por maioria, a Turma entendeu que isso não afasta o nexo causal nem a possibilidade de **coautoria**, e manteve o caso para o Tribunal do Júri.
+:::
+
+O Código de Trânsito tem crime próprio para o **racha** (art. **308**), com pena maior se resultar lesão grave ou morte **sem** dolo quanto ao resultado. Se houver dolo, ainda que **eventual**, aplicam-se as regras do homicídio doloso.
+
+:::exemplo Quem entregou a chave
+Um pai entrega o carro ao filho **sem habilitação**. Só por isso, já pratica o crime do art. **310** do CTB, que independe de acidente ou de perigo concreto (Súmula **575** do STJ). Se o filho atropelar alguém por imprudência, o pai **não** responde pela morte de forma automática. É preciso provar que ele próprio violou o dever de cuidado e que isso contribuiu para o resultado.
+:::
+
+:::cp me
+Segundo a doutrina majoritária, os crimes culposos
+a) admitem participação e não admitem coautoria.
+b) não admitem concurso de pessoas de nenhuma forma.
+c) admitem coautoria e não admitem participação.
+d) admitem coautoria apenas se houver intenção do resultado.
+e) admitem autoria mediata como regra.
+= C | Duas pessoas podem descumprir juntas o dever de cuidado. Quem contribui com essa violação é tratado como autor, e não como partícipe.
+:::
+
+# Crimes omissivos
+
+A omissão aparece de duas formas, e a resposta muda em cada uma.
+
+| Espécie | Quem responde | Exemplo |
+|---|---|---|
+| omissivo **próprio** | qualquer pessoa na situação do tipo | **omissão de socorro** (135) |
+| omissivo **impróprio** (comissivo por omissão) | o **garantidor** (art. 13, § 2º) | mãe que deixa o filho morrer de fome |
+
+É possível **participar** de crime alheio por omissão. A condição é ter **dever legal de agir** e **poder** agir.
+
+:::exemplo O vigia que virou o rosto
+O vigia contratado de um depósito vê os ladrões entrando. Pode acionar o alarme sem risco. **Decide** não fazer nada, porque quer que o furto dê certo. Ele tinha o dever de proteger o local (art. 13, § 2º, "b") e responde pelo **furto**, por omissão.
+:::
+
+:::exemplo O morador da frente
+Da janela, um morador vê o mesmo furto e não telefona para ninguém. Não tem dever de impedir. É a **conivência**, também chamada de participação negativa. A conduta pode ser criticável, e **não** é participação no furto.
+:::
+
+:::atencao Policial diante do crime
+O policial em serviço tem dever legal de agir. Se **pode** agir e, por vontade de colaborar, deixa o crime acontecer, responde pelo **próprio crime**. Se deixa de praticar ato de ofício por interesse ou sentimento **pessoal**, sem aderir ao crime alheio, o tema passa a ser **prevaricação**, comum ou militar, conforme o caso.
+:::
+
+Sobre coautoria em crime omissivo, a doutrina se divide. Parte entende que cada omitente viola um dever **próprio**, sem coautoria. Outra parte admite a coautoria quando dois garantidores, em **acordo**, deixam de agir.
+
+:::cp ce
+Quem não tem dever de agir e apenas presencia um roubo, sem nada fazer, é partícipe do crime.
+= E | Errado. É mera conivência. A participação por omissão exige dever de agir e possibilidade de evitar o resultado.
+:::
+
+:::cp ce
+O garantidor que, podendo agir, deixa o crime ocorrer porque deseja o resultado pode responder por ele.
+= C | Certo. É a aplicação do art. 13, § 2º, do CP. A omissão equivale à ação para quem tinha o dever de impedir o resultado.
+:::
+
+# Crimes de mão própria
+
+Só podem ser cometidos **pessoalmente** pelo agente descrito no tipo. Ninguém mente **no lugar** da testemunha.
+
+| | Crime **próprio** | Crime de **mão própria** |
+|---|---|---|
+| Exige qualidade especial | sim | sim, com atuação **pessoal** |
+| Pode ser executado por outro | sim | **não** |
+| **Coautoria** | admite | em regra, **não** |
+| **Participação** | admite | **admite** |
+| Exemplo | **peculato** (312) | **falso testemunho** (342) |
+
+:::juris Advogado que orienta a mentira
+Há julgados do **STF** (RHC 81.327) e do **STJ** (REsp 402.783) que admitem a responsabilização do **advogado** que instrui a testemunha a mentir. O crime é de mão própria, e isso não impede o **concurso** de quem induz ou instiga.
+:::
+
+:::pegadinha Se houve pagamento
+Quem apenas **convence** a testemunha a mentir pode responder como partícipe do art. **342**. Quem **dá, oferece ou promete** dinheiro ou outra vantagem responde pelo art. **343**, crime próprio dessa conduta. É a exceção pluralista já estudada.
+:::
+
+:::atencao A exceção da falsa perícia
+Parte da doutrina aponta um caso de coautoria em crime de mão própria: a **falsa perícia** assinada por **dois** peritos que decidem, juntos, mentir no mesmo laudo.
+:::
+
+# Resumo em pontos-chave
+
+- **Autor mediato** usa outra pessoa, sem dolo ou sem culpabilidade.
+- Hipóteses: arts. **20**, § 2º, **21**, **22** e **62**, III.
+- **Mandante** de executor culpável: **concurso**, e não autoria mediata.
+- **Culposo**: coautoria **sim**, participação **não**. Sem liame: concorrência de culpas.
+- **Omissão**: garantidor responde. **Conivente** não.
+- **Mão própria**: participação **sim**, coautoria em regra **não**.
+- Vantagem à testemunha: art. **343**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Uma mulher convence uma criança de cinco anos a pegar a carteira de um cliente no restaurante e entregá-la a ela. A mulher é
+a) partícipe do furto, sendo a criança a autora.
+b) coautora do furto, com a criança.
+c) conivente com o furto.
+d) receptadora da carteira.
+e) autora mediata do furto.
+= E | A criança não tem discernimento e foi usada como instrumento. O domínio do fato é da mulher.
+:::
+
+:::cp ce
+Concorrência de culpas é o mesmo que coautoria em crime culposo.
+= E | Errado. Na concorrência de culpas, não há ligação entre os agentes. Cada um responde de forma independente.
+:::
+
+:::cp ce
+O crime de falso testemunho admite participação.
+= C | Certo. O crime é de mão própria, o que não impede que terceiro induza ou instigue a testemunha.
+:::
+
+:::cp me
+Um enfermeiro, sem saber, aplica no paciente veneno que o médico colocou no frasco com intenção de matar. O enfermeiro não tinha como perceber. Nesse caso,
+a) o enfermeiro responde por homicídio culposo.
+b) os dois respondem por homicídio doloso.
+c) o médico responde como partícipe.
+d) o médico responde por homicídio doloso, como autor mediato.
+e) nenhum deles responde.
+= D | O erro foi provocado por terceiro (art. 20, § 2º). O enfermeiro agiu sem dolo e sem culpa, como instrumento.
+:::
+
+:::cp ce
+Para que a omissão gere responsabilidade pelo resultado, basta que o omitente tenha presenciado o fato.
+= E | Errado. O art. 13, § 2º, exige que o omitente devesse e pudesse agir para evitar o resultado.
+:::
+
+:::cp me
+Assinale a opção que associa corretamente o tipo de crime e a regra do concurso.
+a) Próprio: não admite coautoria nem participação.
+b) De mão própria: admite participação, e a coautoria é afastada como regra.
+c) Culposo: admite participação dolosa.
+d) Omissivo impróprio: qualquer pessoa presente responde.
+e) Comum: só admite autoria individual.
+= B | No crime próprio cabem as duas formas. No culposo, a maioria só admite coautoria. O omissivo impróprio exige a posição de garantidor.
+:::

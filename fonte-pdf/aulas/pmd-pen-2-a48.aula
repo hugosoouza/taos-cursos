@@ -1,0 +1,249 @@
+---
+id: pmd-pen-2-a48
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 48
+total: 53
+rotulo: Aula
+titulo: Concurso de pessoas II: requisitos e autoria colateral
+tempo: 60
+objetivos: Listar os quatro requisitos ; Aplicar o liame subjetivo sem ajuste prévio ; Diferenciar autoria colateral, incerta e desconhecida ; Avaliar a adesão depois da consumação
+cobre: 975-2:48
+---
+# Introdução
+
+Duas pessoas no mesmo ônibus não formam uma excursão. Do mesmo jeito, duas pessoas no mesmo crime nem sempre formam um **concurso**. Falta saber se havia ligação entre elas ou se foi apenas uma coincidência infeliz, daquelas que ninguém convida para o boletim de ocorrência.
+
+Esta aula trata dos **quatro requisitos** do concurso de pessoas e do que acontece quando falta o mais disputado deles, o **liame subjetivo**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Requisitos: **pluralidade** de agentes e condutas, **relevância causal**, **liame subjetivo** e **identidade** de infração.
+- Liame é **adesão consciente**. **Não** exige ajuste prévio.
+- Sem liame: autoria **colateral**. Cada um responde pelo **seu**.
+- Colateral sem saber quem causou: autoria **incerta**. **Tentativa** para os dois.
+- Ajuda combinada **só depois** da consumação: **não** é concurso.
+:::
+
+# Os quatro requisitos
+
+A letra da lei não traz a lista. Ela foi construída pela doutrina a partir do art. 29.
+
+| Requisito | O que exige |
+|---|---|
+| **Pluralidade** de agentes e de condutas | duas ou mais pessoas, **cada** uma com sua contribuição |
+| **Relevância causal** | a contribuição precisa ter **influído** no crime |
+| **Liame subjetivo** | **vontade** consciente de colaborar com a obra comum |
+| **Identidade** de infração | todos ligados ao **mesmo** crime, salvo exceção legal |
+
+:::macete PRIL
+**P**luralidade, **R**elevância causal, **I**dentidade de infração, **L**iame subjetivo. Falta um, cai o concurso.
+:::
+
+:::cp me
+É requisito do concurso de pessoas
+a) o acordo prévio e detalhado entre os agentes.
+b) a presença de todos no local do fato.
+c) a prática do verbo do tipo por todos.
+d) a vontade consciente de colaborar com o crime.
+e) a igualdade das penas aplicadas.
+= D | O liame subjetivo é a adesão consciente. Ajuste prévio, presença no local e prática do verbo por todos não são exigidos.
+:::
+
+# Pluralidade de agentes e condutas
+
+São necessárias **ao menos duas** pessoas, com **ao menos duas** condutas. As contribuições podem ser **iguais** (dois agressores) ou **diferentes** (um agride, outro segura a vítima).
+
+Um ponto discutido é o do agente que atua com um **inimputável**, como o adulto que furta junto com um adolescente.
+
+| Situação | Solução |
+|---|---|
+| adulto e adolescente **cooperam**, os dois com vontade própria | há concurso para fins da **qualificadora** ou do **aumento** pela pluralidade |
+| adulto **usa** a criança como instrumento | autoria **mediata**, tema de aula própria |
+
+:::exemplo Com um adolescente
+Um homem de 25 anos e um rapaz de 16 roubam um posto. O adulto responde por roubo com o aumento do **concurso de pessoas** e, em regra, também pela **corrupção de menores** (ECA, art. 244-B). O adolescente responde por **ato infracional**.
+:::
+
+:::doc Súmula 500 do STJ
+A configuração do crime do art. 244-B do ECA **independe da prova da efetiva corrupção** do menor, por se tratar de delito **formal**.
+:::
+
+# Relevância causal
+
+A contribuição precisa ter feito **diferença** no fato. Conduta inútil, que não influiu em nada, não gera concurso.
+
+:::exemplo A faca que ficou na gaveta
+Um homem empresta a **faca** para que o amigo mate um desafeto. O amigo a esquece em casa e mata com um **tijolo**, encontrado na rua. O empréstimo da faca não teve relevância **material** no resultado. Ainda é preciso verificar se o apoio reforçou a **decisão** de matar. Se reforçou, há participação **moral**, por instigação.
+:::
+
+O momento também conta. A contribuição deve ocorrer **antes** ou **durante** o crime. Depois da consumação, só há concurso se a ajuda tiver sido **combinada antes**.
+
+| Ajuda posterior | Consequência |
+|---|---|
+| **prometida antes** do crime | **participação** no próprio crime |
+| decidida **depois** da consumação | crime **próprio**: favorecimento **pessoal** (348), favorecimento **real** (349) ou **receptação** (180) |
+
+:::exemplo O sítio do primo
+Antes do roubo, o primo **garante** esconder o carro no sítio. Os ladrões agem contando com isso. Ele é **partícipe** do roubo. Se só soubesse de tudo **depois** e resolvesse guardar o carro para ajudá-los, sem querer proveito, responderia por **favorecimento real** (art. 349).
+:::
+
+:::cp me
+Depois de consumado um furto, sem qualquer combinação anterior, um vizinho compra o objeto, sabendo da origem. O vizinho responde por
+a) furto, como partícipe.
+b) furto, como coautor.
+c) roubo.
+d) nenhum crime, por falta de liame.
+e) receptação.
+= E | Sem ajuste anterior, não há concurso no furto já consumado. A aquisição de coisa que se sabe ser produto de crime configura receptação (art. 180).
+:::
+
+:::cp ce
+Quem promete, antes do roubo, esconder o produto do crime pode responder como partícipe do roubo.
+= C | Certo. A promessa anterior reforça a decisão dos executores e integra a obra comum. Há relevância causal e liame.
+:::
+
+# Liame subjetivo
+
+É o **vínculo psicológico**: um agente sabe que colabora com a conduta do outro e quer colaborar. Nos crimes dolosos, há **homogeneidade** do elemento subjetivo: não se participa por **culpa** de crime **doloso**, nem por **dolo** de crime **culposo** no mesmo concurso.
+
+| Afirmação | Certa? |
+|---|---|
+| exige **ajuste prévio** (*pactum sceleris*) | **não** |
+| pode surgir **no momento** do crime | sim |
+| pode ser **unilateral**: só um sabe da ajuda | sim |
+| basta **estar perto** e nada fazer | **não** |
+
+:::exemplo O portão destrancado
+Com raiva do patrão, o vigia percebe um ladrão rondando a casa e, em silêncio, **destranca** o portão. O ladrão entra achando que teve sorte. O vigia **aderiu** à conduta alheia e é **partícipe** do furto. O ladrão, que de nada sabia, responde como autor.
+:::
+
+:::exemplo A briga que cresceu
+Um rapaz agride outro na saída de um bar. Um **desconhecido** vê a cena, gosta da ideia e **segura** a vítima para que os socos continuem. Os dois nunca se falaram. Há **coautoria** na lesão corporal, pela adesão no momento do fato.
+:::
+
+:::pegadinha Prévio, não. Consciente, sim
+A frase "o concurso de pessoas exige acordo prévio" está **errada**. A frase "o concurso de pessoas dispensa vínculo subjetivo" também está **errada**. O vínculo é obrigatório. A combinação antecipada, não.
+:::
+
+:::cp ce
+O liame subjetivo pode existir sem que o autor do crime saiba da colaboração do partícipe.
+= C | Certo. Basta a adesão consciente de quem colabora. O exemplo é o do vigia que destranca o portão em silêncio.
+:::
+
+:::cp ce
+Para haver concurso de pessoas, os agentes precisam ter combinado o crime com antecedência.
+= E | Errado. O ajuste prévio é dispensável. A adesão pode surgir durante a execução.
+:::
+
+# Identidade de infração
+
+Todos respondem pelo **mesmo** crime, em decorrência da teoria monista. Para parte da doutrina, isso é **consequência** do concurso, e não requisito. Na prova, a lista de quatro itens é a mais usada.
+
+A regra cede em duas situações: nas **exceções pluralistas** (aborto, corrupção) e na **cooperação dolosamente distinta** (art. 29, § 2º).
+
+# Quando falta o liame: autoria colateral
+
+Há **autoria colateral** quando duas ou mais pessoas praticam, ao mesmo tempo, condutas voltadas ao **mesmo resultado**, **sem** que uma saiba da outra. Não há concurso. Cada uma responde **apenas pelo que fez**.
+
+:::exemplo Dois atiradores na mesma esquina
+Sílvio e Bento, sem se conhecerem, esperam a mesma vítima em lados opostos da rua. Os dois atiram. A perícia conclui que o projétil de **Sílvio** matou e que o de **Bento** acertou o braço. Sílvio responde por homicídio **consumado**. Bento, por **tentativa** de homicídio.
+:::
+
+Se a perícia **não** consegue dizer qual disparo matou, surge a **autoria incerta**.
+
+| Situação | Há liame? | Sabe-se quem causou? | Resposta |
+|---|---|---|---|
+| **Coautoria** | **sim** | tanto faz | os dois: homicídio **consumado** |
+| Autoria **colateral** | não | **sim** | um **consumado**, outro **tentado** |
+| Autoria **incerta** | não | **não** | os dois: **tentativa** |
+| Autoria **desconhecida** | não se sabe | não se sabe **quem são** os autores | arquivamento, até surgir prova |
+
+Na autoria incerta, punir os dois pelo crime consumado seria condenar, com certeza, **um inocente** pela morte. Absolver os dois ignoraria que ambos **tentaram** matar. A solução é a **tentativa** para cada um.
+
+:::atencao Se um dos meios era incapaz de matar
+Se fica provado que um dos agentes usou meio **absolutamente ineficaz**, como arma com munição de festim a distância, a conduta dele é crime **impossível** (art. 17). Se não se sabe **qual** dos dois usou o meio ineficaz, a dúvida favorece **ambos**.
+:::
+
+:::macete Incerta e desconhecida
+**Incerta**: conheço os **suspeitos**, não sei quem **causou**. **Desconhecida**: não conheço **ninguém**. A primeira é tema de Direito Penal. A segunda, de investigação.
+:::
+
+:::cp me
+Dois agentes, sem saber um do outro, disparam contra a mesma pessoa, que morre. A perícia não identifica qual disparo a matou. Eles respondem por
+a) homicídio consumado, em coautoria.
+b) tentativa de homicídio, cada um.
+c) homicídio culposo, cada um.
+d) lesão corporal seguida de morte.
+e) nenhum crime, por falta de prova.
+= B | Não há liame, e por isso não há coautoria. Como não se sabe quem causou a morte, aplica-se a tentativa aos dois, solução da autoria incerta.
+:::
+
+:::cp me
+Se, no mesmo caso, os dois atiradores estivessem agindo em conjunto, a falta de identificação do disparo fatal
+a) levaria à tentativa para os dois.
+b) levaria à absolvição dos dois.
+c) não impediria a condenação de ambos por homicídio consumado.
+d) transformaria o crime em culposo.
+e) obrigaria a sortear o autor entre eles.
+= C | Com liame, há coautoria. A conduta de um integra a do outro, e é irrelevante saber de quem partiu o disparo que matou.
+:::
+
+# Resumo em pontos-chave
+
+- Requisitos: **pluralidade**, **relevância causal**, **liame** e **identidade** de infração.
+- Liame é **adesão consciente**. Pode ser **unilateral** e nascer **na hora**.
+- Ajuda **posterior** só gera concurso se **combinada antes**.
+- Sem liame: autoria **colateral**.
+- Colateral sem saber quem causou: **incerta**, com **tentativa** para todos.
+- Autoria **desconhecida**: não se sabe quem são os autores.
+- Com **adolescente**: aumento pelo concurso e, em regra, art. 244-B do ECA.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Na autoria colateral, os agentes atuam com o mesmo objetivo, sem conhecer a conduta um do outro.
+= C | Certo. Falta o vínculo psicológico entre eles. Por isso não há concurso de pessoas.
+:::
+
+:::cp me
+Uma pessoa presencia um furto, nada faz e não tem dever legal de agir nem ligação com os autores. Pelo furto, ela
+a) não responde, por falta de contribuição e de liame.
+b) responde como partícipe, por omissão.
+c) responde como coautora.
+d) responde como autora mediata.
+e) responde por tentativa.
+= A | A simples presença não contribui para o crime. Sem dever de agir, o silêncio não é participação.
+:::
+
+:::cp ce
+O agente que empresta instrumento não utilizado no crime e que tampouco influiu na decisão do autor não tem contribuição relevante para o fato.
+= C | Certo. Falta a relevância causal, material ou moral. Sem ela não há concurso.
+:::
+
+:::cp ce
+Na autoria incerta, todos respondem pelo resultado consumado.
+= E | Errado. Respondem por tentativa, porque não se sabe quem causou o resultado e não há liame entre eles.
+:::
+
+:::cp me
+Um adulto e um adolescente, ambos com vontade própria, roubam juntos uma loja. Quanto ao adulto, é correto afirmar que
+a) não há aumento, porque o adolescente é inimputável.
+b) incide o aumento de pena do roubo pelo concurso de pessoas.
+c) ele responde apenas pela corrupção de menores.
+d) ele responde por ato infracional, com o adolescente.
+e) ele é sempre autor mediato.
+= B | A inimputabilidade de um dos agentes não afasta a pluralidade. A autoria mediata supõe o uso do outro como instrumento, o que não ocorreu.
+:::
+
+:::cp ce
+A ajuda prestada após a consumação, sem combinação anterior, caracteriza participação no crime já consumado.
+= E | Errado. Não há como concorrer para o que já terminou. Conforme o caso, haverá favorecimento pessoal, favorecimento real ou receptação.
+:::

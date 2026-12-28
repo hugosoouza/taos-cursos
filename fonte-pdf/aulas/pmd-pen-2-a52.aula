@@ -1,0 +1,262 @@
+---
+id: pmd-pen-2-a52
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 52
+total: 53
+rotulo: Aula
+titulo: Concurso de pessoas VI: cooperação dolosamente distinta e comunicabilidade
+tempo: 60
+objetivos: Aplicar o art. 29, § 2º ; Calcular o aumento pela previsibilidade ; Aplicar o art. 30 às elementares e circunstâncias ; Resolver peculato, infanticídio e feminicídio em concurso
+cobre: 975-2:52
+---
+# Introdução
+
+Combinar um churrasco e acabar em mudança de casa já aconteceu com muita gente: a pessoa aceitou uma coisa e recebeu outra. No crime, o "não foi isso que eu combinei" também tem espaço, e o Código dedicou a ele o **§ 2º do art. 29**.
+
+A segunda parte da aula trata do **art. 30**, que decide o que é **contagioso** entre os concorrentes e o que fica com cada um. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Art. 29, § 2º**: quis crime **menos grave**, recebe a pena **deste**.
+- Resultado mais grave **previsível**: a pena do menos grave aumenta **até metade**.
+- Se **aceitou** o mais grave: responde pelo **mais grave**. Sai do § 2º.
+- **Art. 30**: circunstância **pessoal** não se comunica, **salvo** se for **elementar**.
+- Circunstância **objetiva** comunica-se a quem a **conhecia**.
+:::
+
+# Quis participar de crime menos grave
+
+:::doc Código Penal, art. 29, § 2º
+§ 2º - Se algum dos concorrentes **quis** participar de crime **menos grave**, ser-lhe-á aplicada a pena **deste**; essa pena será aumentada **até metade**, na hipótese de ter sido **previsível** o resultado mais grave.
+:::
+
+A doutrina chama a situação de **cooperação dolosamente distinta** ou **desvio subjetivo de conduta**. Os dois começam no mesmo plano, e um deles **vai além**.
+
+| O concorrente, quanto ao crime **mais grave** | Responde por |
+|---|---|
+| **quis** ou **aceitou** o risco | crime **mais grave** |
+| não quis nem aceitou, e era **previsível** | crime **menos grave**, com aumento de **até metade** |
+| não quis nem aceitou, e era **imprevisível** | crime **menos grave**, sem aumento |
+
+:::exemplo A casa que parecia vazia
+Otto e Bruno combinam um **furto** em casa de praia, fora de temporada. Otto vigia o portão. Bruno, sem avisar, leva uma **faca**. Encontra o caseiro e o **mata** para levar os objetos. Bruno responde por **latrocínio**. Otto responde por **furto**. Se podia prever a presença de alguém e a reação do parceiro, a pena do furto aumenta **até metade**.
+:::
+
+:::exemplo Roubo com arma à vista
+Agora Otto e Bruno combinam **roubar** um mercado, e Otto **sabe** que Bruno está com revólver carregado. Bruno mata o dono. Otto, em regra, responde por **latrocínio**: quem entra em roubo com arma de fogo tende a **aceitar** a possibilidade da morte. A conclusão depende da prova de cada caso.
+:::
+
+:::pegadinha Previsível não é previsto e aceito
+**Previsível** é o que uma pessoa comum **poderia** antever: gera o aumento de **até metade**. **Aceito** é o que o agente viu e com que se **conformou**: é dolo **eventual**, e ele responde pelo crime **mais grave**.
+:::
+
+:::exemplo O tamanho do aumento
+Pena do crime menos grave fixada em **4 anos**. O aumento máximo é de **metade**, ou seja, 2 anos. Total: **6 anos**. A base é sempre a pena do crime **menos grave**, e nunca a do mais grave.
+:::
+
+:::cp me
+Um agente aceita participar de um furto. Seu comparsa, por conta própria, mata o morador para levar os bens. A morte era previsível, mas o agente não a quis nem a aceitou. Ele responde por
+a) latrocínio, com a pena reduzida de 1/6 a 1/3.
+b) homicídio culposo.
+c) latrocínio, com a mesma pena do comparsa.
+d) furto, com a pena aumentada até metade.
+e) furto, sem nenhum aumento.
+= D | É a cooperação dolosamente distinta com resultado previsível, do art. 29, § 2º. O aumento incide sobre a pena do crime menos grave.
+:::
+
+:::cp ce
+Se o concorrente assumiu o risco do resultado mais grave, aplica-se a ele a pena do crime menos grave.
+= E | Errado. Assumir o risco é dolo eventual. Nesse caso, ele responde pelo crime mais grave, fora do § 2º.
+:::
+
+:::cp ce
+Na cooperação dolosamente distinta, sendo imprevisível o resultado mais grave, não há aumento de pena.
+= C | Certo. O aumento depende da previsibilidade. Sem ela, aplica-se apenas a pena do crime que o agente quis.
+:::
+
+# O art. 30: o que passa e o que fica
+
+:::doc Código Penal, art. 30
+Art. 30 - **Não se comunicam** as circunstâncias e as condições de caráter **pessoal**, **salvo** quando **elementares** do crime.
+:::
+
+Primeiro, os nomes.
+
+| Termo | O que é | Exemplo |
+|---|---|---|
+| **Elementar** | dado que **faz parte** do tipo. Sem ele, o crime some ou vira outro | ser **funcionário público**, no peculato |
+| **Circunstância** | dado que apenas altera a **pena** | reincidência, emprego de arma |
+| **Pessoal** (subjetiva) | ligada ao **agente** | motivo, idade, parentesco |
+| **Objetiva** (real) | ligada ao **fato** | lugar, hora, meio, arma |
+
+Do artigo, a doutrina extrai três regras.
+
+| O dado é | Comunica-se? |
+|---|---|
+| **circunstância pessoal** | **não** |
+| **circunstância objetiva** | **sim**, a quem a **conhecia** |
+| **elementar**, pessoal ou objetiva | **sim**, a quem a **conhecia** |
+
+:::macete Teste da retirada
+Apague o dado e releia o fato. O crime **sumiu** ou **mudou de nome**? Era **elementar**. O crime **continua** e só a pena mexe? Era **circunstância**.
+:::
+
+:::exemplo Reincidência não pega
+Dois homens furtam uma bicicleta. Um é **reincidente**, o outro tem **19 anos**. A agravante atinge só o primeiro. A atenuante da menoridade relativa beneficia só o segundo. As duas são **pessoais** e nenhuma é elementar do furto.
+:::
+
+:::cp me
+Dois agentes praticam um roubo. Um deles é reincidente e usa arma de fogo, fato que o outro conhecia. Ao comparsa comunica-se
+a) a reincidência, por ser circunstância objetiva.
+b) o emprego de arma, por ser circunstância objetiva conhecida.
+c) a reincidência e o emprego de arma.
+d) nada, porque circunstâncias nunca se comunicam.
+e) a reincidência, por ser elementar do roubo.
+= B | A arma se refere ao modo de execução. A reincidência é condição pessoal e fica restrita a quem a tem.
+:::
+
+# Peculato com particular
+
+A condição de **funcionário público** é pessoal, e também **elementar** do peculato (art. 312). Por isso, ela se comunica.
+
+| Particular que coopera com o servidor | Responde por |
+|---|---|
+| **sabe** que o parceiro é funcionário | **peculato** |
+| **não sabe** | crime comum, como **furto** ou **apropriação indébita** |
+
+:::exemplo Os pneus da repartição
+Um servidor responsável pelo almoxarifado chama o cunhado, que é **mecânico** e não tem cargo público, para retirar pneus novos do depósito. O cunhado **sabe** que ele é servidor e usa o cargo para facilitar a saída. Os **dois** respondem por **peculato**.
+:::
+
+:::cp ce
+O particular não pode responder por peculato, porque o crime é próprio de funcionário público.
+= E | Errado. A condição de funcionário é elementar e se comunica ao particular que a conhecia. É o efeito do art. 30.
+:::
+
+# Infanticídio com terceiro
+
+O art. 123 descreve a mãe que mata o próprio filho, sob a influência do **estado puerperal**, durante o parto ou logo após. O estado puerperal é **pessoal** e **elementar**.
+
+| Situação | Solução da doutrina majoritária |
+|---|---|
+| mãe mata, terceiro **ajuda** | ambos: **infanticídio** |
+| mãe e terceiro matam **juntos** | ambos: **infanticídio** |
+| **terceiro** mata, com ajuda da mãe | predomina **infanticídio** para ambos, com críticas |
+
+O resultado é criticado, porque o terceiro não passou por nenhuma alteração do puerpério e recebe pena bem menor que a do homicídio. Mesmo assim, é a consequência da **letra** do art. 30.
+
+:::pegadinha Se a mãe não estava sob a influência
+Sem a influência do estado puerperal, não há infanticídio para **ninguém**. O fato é **homicídio**, para a mãe e para quem ajudou.
+:::
+
+# Feminicídio com terceiro
+
+O feminicídio é crime **autônomo** desde a **Lei 14.994/2024** (art. 121-A), e a lei resolveu a dúvida no próprio artigo.
+
+:::doc Código Penal, art. 121-A, § 3º
+**Comunicam-se** ao **coautor ou partícipe** as circunstâncias **pessoais elementares** do crime previstas no § 1º deste artigo.
+:::
+
+O § 1º trata das razões da condição do sexo feminino: **violência doméstica e familiar** e **menosprezo ou discriminação** à condição de mulher.
+
+:::exemplo O amigo que ajudou
+Um homem mata a ex-companheira em contexto de violência doméstica. O **amigo**, que sabia de tudo, segurou a porta para ela não fugir. O amigo nunca teve relação com a vítima. Mesmo assim, responde por **feminicídio**, pela comunicação prevista no § 3º.
+:::
+
+:::cp me
+Quem ajuda, com conhecimento da situação, um homem a matar a esposa em contexto de violência doméstica responde por
+a) homicídio simples, por não ter vínculo com a vítima.
+b) lesão corporal seguida de morte.
+c) feminicídio, porque as elementares se comunicam.
+d) favorecimento pessoal.
+e) omissão de socorro.
+= C | O art. 121-A, § 3º, prevê a comunicação das circunstâncias pessoais elementares ao coautor e ao partícipe.
+:::
+
+# Homicídio mediante paga
+
+A qualificadora da **paga ou promessa** de recompensa (art. 121, § 2º, I) atinge o **executor** que mata por dinheiro. A dúvida é se ela passa ao **mandante**.
+
+| Posição | Argumento |
+|---|---|
+| **não** se comunica de forma automática | é **circunstância** ligada ao motivo do executor. O mandante responde pelo **próprio** motivo |
+| comunica-se | seria **elementar** do homicídio qualificado |
+
+:::juris STJ, Terceira Seção
+As duas Turmas criminais do STJ divergiam. No **EAREsp 1.322.867/SP**, julgado em 13/8/2025 (Informativo 860), a **Terceira Seção** decidiu, por unanimidade, que a qualificadora **não se comunica automaticamente** ao mandante. Para aplicá-la a ele, é preciso demonstrar que o **motivo dele** também era torpe.
+:::
+
+:::exemplo O pai da vítima
+Um pai, tomado pela dor, paga para que matem o homem que violentou a filha. O executor agiu por **dinheiro**. O motivo do pai é **outro**, e pode até ser reconhecido como de relevante valor **moral**, a depender dos jurados. Estender a ele, sem análise, o motivo do executor contrariaria a separação do art. 30.
+:::
+
+# Desistência de um dos agentes
+
+Se o **executor** desiste de forma voluntária, a tentativa fica afastada para ele (art. 15). Para a posição majoritária, o benefício **alcança** o partícipe, porque o fato deixa de ser típico como tentativa.
+
+Já o **partícipe** que se arrepende precisa **neutralizar** a própria contribuição. Se o crime se consuma apesar do esforço dele, a desistência não produz o efeito desejado.
+
+# Resumo em pontos-chave
+
+- **29, § 2º**: pena do crime **menos grave**. **Previsível** o mais grave: aumento **até metade**.
+- **Aceitou** o risco: responde pelo **mais grave**.
+- **Pessoal**: não passa. **Objetiva**: passa a quem **conhecia**. **Elementar**: passa a quem **conhecia**.
+- **Peculato**: particular ciente responde junto.
+- **Infanticídio**: comunica-se, para a maioria.
+- **Feminicídio**: comunicação **expressa** no art. 121-A, § 3º.
+- **Paga**: comunicação ao mandante **não** é automática (STJ, 2025).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+As circunstâncias de caráter pessoal não se comunicam, salvo quando elementares do crime.
+= C | Certo. É a regra do art. 30 do Código Penal, com a sua exceção.
+:::
+
+:::cp me
+Particular que auxilia servidor a desviar bem público, sem saber da condição de servidor do parceiro,
+a) não responde por peculato, por desconhecer a elementar.
+b) responde por peculato, porque a elementar passa a todos.
+c) responde por corrupção ativa.
+d) não responde por crime algum.
+e) responde por prevaricação.
+= A | A comunicação exige conhecimento. Ele pode responder por crime comum, como furto ou apropriação indébita.
+:::
+
+:::cp ce
+O aumento do art. 29, § 2º, incide sobre a pena do crime mais grave praticado pelo comparsa.
+= E | Errado. Aplica-se a pena do crime menos grave, e o aumento de até metade incide sobre ela.
+:::
+
+:::cp me
+Dois irmãos furtam uma loja. Um deles tem 19 anos. A atenuante da menoridade relativa
+a) estende-se ao outro, por ser elementar do furto.
+b) estende-se ao outro, por serem irmãos.
+c) não se aplica a nenhum, por haver concurso.
+d) transforma o crime em ato infracional.
+e) aplica-se somente a ele, por ser condição pessoal.
+= E | A idade é condição pessoal e não é elementar. O art. 30 impede a comunicação.
+:::
+
+:::cp ce
+No feminicídio, a lei prevê de forma expressa a comunicação das circunstâncias pessoais elementares ao coautor e ao partícipe.
+= C | Certo. A previsão está no art. 121-A, § 3º, incluído pela Lei 14.994/2024.
+:::
+
+:::cp me
+Um dado que, retirado da descrição do fato, faz o crime desaparecer ou se transformar em outro é chamado de
+a) agravante.
+b) circunstância judicial.
+c) atenuante.
+d) elementar.
+e) condição objetiva de punibilidade.
+= D | A elementar compõe o tipo. As circunstâncias orbitam o crime e só alteram a pena.
+:::

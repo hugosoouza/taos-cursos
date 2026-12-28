@@ -1,0 +1,241 @@
+---
+id: pmd-pen-2-a49
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 49
+total: 53
+rotulo: Aula
+titulo: Concurso de pessoas III: autoria, coautoria e domínio do fato
+tempo: 60
+objetivos: Diferenciar as teorias sobre autoria ; Aplicar o domínio do fato e seus limites ; Reconhecer a coautoria funcional ; Resolver o excesso de um dos coautores
+cobre: 975-2:49
+---
+# Introdução
+
+No futebol, só um chuta para o gol, e o time inteiro comemora. No crime em grupo acontece algo parecido: só um puxa o gatilho, e a discussão passa a ser quem **jogava** e quem estava na **arquibancada**. O Direito dá nomes a essas posições: **autor**, **coautor** e **partícipe**.
+
+Nesta aula, o foco é a **autoria**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- O CP **não** define autor e partícipe. A distinção é da **doutrina**.
+- **Restritiva** (objetivo-formal): autor é quem pratica o **verbo**.
+- **Domínio do fato**: autor é quem tem o **controle** da realização do crime.
+- **Coautoria**: divisão de tarefas, com atuação **conjunta** na execução.
+- O domínio do fato **não** dispensa prova. O **cargo**, sozinho, não basta.
+:::
+
+# Quem é autor
+
+O art. 29 diz que responde quem concorre "de qualquer modo". Ele não separa autor de partícipe por **conceito**. A doutrina construiu três grandes respostas.
+
+| Teoria | Autor é | Partícipe é |
+|---|---|---|
+| **Extensiva** (subjetivo-causal) | todo aquele que **causa** o resultado | a separação depende da **vontade**: quem quer o fato como **próprio** é autor |
+| **Restritiva** objetivo-formal | quem realiza o **verbo** do tipo | quem contribui **sem** realizar o verbo |
+| **Domínio do fato** | quem **controla** a realização do crime | quem colabora **sem** controle |
+
+A teoria **objetivo-formal** é a referência tradicional no Brasil. Ela é simples e tem uma dificuldade: deixaria o **mandante** e quem usa outra pessoa como instrumento na posição de meros partícipes. Por isso a doutrina e os tribunais recorrem ao **domínio do fato** como complemento.
+
+:::exemplo O mesmo caso, duas teorias
+O chefe de um grupo planeja um roubo a banco, escolhe a equipe e comanda tudo por rádio, sem entrar na agência. Pela teoria **objetivo-formal** pura, é **partícipe**, porque não praticou o verbo. Pelo **domínio do fato**, é **autor**, porque o crime dependia dele.
+:::
+
+:::cp me
+Pela teoria objetivo-formal, é autor quem
+a) deseja o crime como próprio, ainda que apenas aconselhe.
+b) realiza a conduta descrita no verbo do tipo.
+c) contribui para o resultado de qualquer forma.
+d) ocupa o cargo mais alto do grupo.
+e) fornece os instrumentos do crime.
+= B | É a teoria restritiva em sua forma tradicional. Quem contribui sem praticar o verbo é partícipe.
+:::
+
+# Teoria do domínio do fato
+
+A teoria está ligada aos nomes de Hans **Welzel** e, na forma mais desenvolvida, de Claus **Roxin**. Ela responde a **uma** pergunta: entre os que concorreram, **quem é autor**?
+
+Na formulação de Roxin, o domínio aparece de **três** modos.
+
+| Domínio | O autor controla | Exemplo |
+|---|---|---|
+| da **ação** | a **própria** conduta | quem atira na vítima |
+| da **vontade** | a vontade de **outra pessoa** | quem coage alguém a praticar o crime |
+| **funcional** | uma parte **essencial** do plano comum | no roubo, um rende, outro abre o cofre |
+
+:::atencao Domínio da organização
+Dentro do domínio da **vontade**, Roxin descreve o de quem comanda um **aparato organizado de poder**, com estrutura hierárquica, executores **substituíveis** e atuação fora da lei. Quem dá a ordem, no topo, é autor **mediato**, mesmo sem conhecer o executor.
+:::
+
+:::pegadinha Não serve para presumir culpa
+O domínio do fato **distingue** autor de partícipe. Ele não cria responsabilidade para quem não concorreu. Ser **diretor**, **comandante** ou **sócio** não prova que a pessoa sabia, quis e controlou o crime.
+:::
+
+:::juris Domínio do fato e cargo
+No **REsp 1.854.893/SP**, julgado em 8/9/2020, a **Sexta Turma do STJ** decidiu que a acusação não pode se apoiar apenas na teoria do domínio do fato: é preciso descrever a conduta e o nexo com o crime. Em 2026, a **Quinta Turma**, no **AREsp 3.085.111**, absolveu um diretor comercial condenado por receptação qualificada, porque a condenação se baseava apenas no **cargo**.
+:::
+
+:::exemplo Cabos no cliente
+Imagine que cabos furtados apareçam instalados em um cliente da empresa. O diretor comercial não cuidava de compras nem de instalações, e nenhuma prova indica que soubesse da origem. Condená-lo por ser diretor seria responsabilidade **objetiva**, incompatível com o Direito Penal.
+:::
+
+:::cp ce
+Segundo a jurisprudência do STJ, a posição de diretor de empresa basta para a condenação, com base na teoria do domínio do fato.
+= E | Errado. É preciso indicar conduta concreta, individualizada e dolosa. O cargo, por si só, não demonstra o domínio do fato.
+:::
+
+:::cp me
+Na teoria do domínio do fato, o domínio funcional está ligado à figura
+a) do coautor, com tarefa essencial no plano comum.
+b) do partícipe, com auxílio secundário.
+c) do conivente, que apenas presencia.
+d) do autor colateral, que desconhece o outro.
+e) do receptador, que age depois do crime.
+= A | Domínio funcional significa divisão de tarefas relevantes, com decisão conjunta. É a base da coautoria.
+:::
+
+# Coautoria
+
+**Coautoria** é a autoria **dividida**. Dois ou mais agentes, com decisão **conjunta**, executam o crime. Não há acessório: a parte de cada um se soma à dos demais.
+
+| Coautoria | Como é | Exemplo |
+|---|---|---|
+| **Direta** (própria) | todos praticam o **mesmo** verbo | dois agridem a vítima |
+| **Parcial** (funcional) | cada um faz uma **parte** | um ameaça, outro subtrai |
+
+Na coautoria funcional, vale a **imputação recíproca**: cada um responde pelo **todo**, mesmo tendo praticado só um pedaço, dentro do que foi **combinado** ou **aceito**.
+
+:::exemplo Quem ameaçou não levou
+No roubo a um ônibus, Caio **aponta** a arma, e Davi **recolhe** os celulares. Caio não subtraiu. Davi não ameaçou. Nenhum dos dois praticou, sozinho, o art. 157 inteiro. Juntos, praticaram. Os dois são **coautores** de roubo.
+:::
+
+:::exemplo O motorista da fuga
+O motorista espera com o carro ligado. Se a presença dele era **peça do plano**, sem a qual o grupo não agiria, a tendência é tratá-lo como **coautor**. Se a ajuda foi pequena e dispensável, a defesa pode sustentar participação de **menor importância**. A resposta depende da **prova** do papel de cada um.
+:::
+
+:::macete Coautor ou partícipe
+Retire a pessoa do plano. Se o plano **desmorona**, pense em **coautoria**. Se ele apenas **perde conforto**, pense em **participação**.
+:::
+
+:::cp me
+Em um roubo, um agente aponta a arma e o outro recolhe os bens da vítima. Eles são
+a) autores colaterais, um de ameaça e outro de furto.
+b) autor e conivente.
+c) autor mediato e instrumento.
+d) coautores do roubo.
+e) partícipes, sem que exista autor.
+= D | Há divisão de tarefas com decisão comum. Cada parte é imputada a ambos, e o crime é um só.
+:::
+
+# Autoria sucessiva e quem chega depois
+
+A coautoria pode começar com o crime **em andamento**. É a **coautoria sucessiva**: alguém adere **antes** do fim da execução.
+
+| Momento da adesão | Consequência |
+|---|---|
+| **durante** a execução | coautoria **sucessiva**, pelos fatos a partir da adesão |
+| em crime **permanente**, enquanto dura | coautoria possível a **qualquer** tempo |
+| **depois** da consumação, sem ajuste | **não** há concurso |
+
+:::exemplo O cativeiro
+Um grupo mantém uma vítima **sequestrada**. No terceiro dia, chega um conhecido e passa a **vigiar** o cativeiro. Como o crime é **permanente** e ainda se consuma, ele se torna **concorrente** do sequestro.
+:::
+
+:::cp ce
+Em crime permanente, é possível aderir à conduta dos demais enquanto a permanência não terminou.
+= C | Certo. A consumação se prolonga no tempo. Quem adere nesse intervalo concorre para o crime.
+:::
+
+# O excesso de um dos coautores
+
+O coautor responde pelo que estava **dentro do plano** ou do que **aceitou** como possível. O ato inesperado de um não é debitado aos outros.
+
+| Situação | Os demais respondem? |
+|---|---|
+| fato **combinado** | sim |
+| fato não combinado, com risco **aceito** | sim, por dolo **eventual** |
+| fato não aceito, porém **previsível** | pelo crime menos grave, com pena aumentada até **metade** (art. 29, § 2º) |
+| fato **imprevisível** | só pelo crime **menos grave** |
+
+:::exemplo Durante o roubo, um estupro
+Dois homens roubam uma casa. Enquanto um carrega o carro no quintal, o outro, **sem que o primeiro saiba**, estupra a moradora. Os dois respondem pelo **roubo**. Pelo **estupro**, só quem o praticou. O outro não quis nem aceitou.
+:::
+
+# Coautoria em crimes próprios e de mão própria
+
+| Crime | Quem pode praticar | Admite coautoria? | Admite participação? |
+|---|---|---|---|
+| **Comum** (homicídio, furto) | qualquer pessoa | sim | sim |
+| **Próprio** (peculato) | quem tem a **qualidade** exigida | sim, também com quem **não** a tem, se souber dela | sim |
+| De **mão própria** (falso testemunho) | só o agente **pessoalmente** | em regra, **não** | sim |
+
+O funcionamento do crime próprio depende do art. 30, que será detalhado na sexta aula desta série. O de mão própria aparece na próxima.
+
+:::cp ce
+O peculato admite coautoria entre um funcionário público e um particular que conheça essa condição.
+= C | Certo. A qualidade de funcionário é elementar do crime e se comunica ao particular, conforme o art. 30 do CP.
+:::
+
+# Resumo em pontos-chave
+
+- **Objetivo-formal**: autor pratica o **verbo**.
+- **Domínio do fato**: autor **controla** o crime, pela **ação**, pela **vontade** ou por **função** essencial.
+- O **cargo** não prova domínio.
+- **Coautoria**: decisão conjunta e divisão de tarefas, com imputação **recíproca**.
+- **Sucessiva**: adesão durante a execução ou a permanência.
+- **Excesso**: só responde quem o praticou, quis ou aceitou, ressalvado o art. 29, § 2º.
+- Crime **próprio** admite coautoria. De **mão própria**, em regra, só participação.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Código Penal traz definição expressa de autor e de partícipe.
+= E | Errado. O art. 29 trata de quem concorre para o crime de qualquer modo. A distinção é feita pela doutrina e pela jurisprudência.
+:::
+
+:::cp me
+Pela teoria do domínio do fato, quem planeja o crime, escolhe os executores e comanda a ação a distância é
+a) partícipe, por não estar no local.
+b) conivente, por não executar.
+c) impunível, por falta de tipo.
+d) autor colateral, por estar distante.
+e) autor, ainda que não pratique o verbo do tipo.
+= E | O controle sobre a realização do crime define a autoria. A presença física no local não é exigida.
+:::
+
+:::cp ce
+Na coautoria funcional, cada agente precisa realizar sozinho todos os elementos do tipo.
+= E | Errado. As tarefas são divididas, e a contribuição de um é imputada aos demais.
+:::
+
+:::cp me
+Dois homens furtam uma loja. Sem que o outro soubesse ou pudesse prever, um deles ateia fogo ao depósito. Pelo incêndio responde
+a) os dois, por coautoria.
+b) os dois, por dolo eventual.
+c) somente quem o provocou.
+d) nenhum, por falta de ajuste.
+e) somente o que não provocou, por omissão.
+= C | O ato estava fora do plano, e o outro não o quis, não o aceitou e nem podia prevê-lo. Cada um responde pelo próprio excesso.
+:::
+
+:::cp ce
+A teoria do domínio do fato dispensa a prova do dolo quando o acusado ocupa posição de chefia.
+= E | Errado. Ela serve para distinguir autor de partícipe. O dolo e a conduta continuam dependendo de prova.
+:::
+
+:::cp me
+Assinale a opção que descreve coautoria sucessiva.
+a) O agente adere ao crime quando a execução já havia começado.
+b) O agente ajuda a esconder o autor, depois do crime, sem ajuste anterior.
+c) Dois agentes desconhecem a conduta um do outro.
+d) O agente pratica dois crimes, um após o outro, sozinho.
+e) O agente é condenado depois do comparsa.
+= A | A adesão ocorre com o fato em andamento. Ajudar o autor somente depois da consumação pode configurar favorecimento pessoal.
+:::

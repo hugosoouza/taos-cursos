@@ -1,0 +1,247 @@
+---
+id: pmd-pen-2-a47
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 47
+total: 53
+rotulo: Aula
+titulo: Concurso de pessoas I: conceito e teoria adotada
+tempo: 60
+objetivos: Conceituar o concurso de pessoas ; Separar concurso eventual e necessário ; Aplicar a teoria monista do art. 29 ; Reconhecer as exceções pluralistas
+cobre: 975-2:47
+---
+# Introdução
+
+O ladrão solitário existe mais no cinema do que na ocorrência. Na rua, o roubo costuma vir com elenco completo: um aponta a arma, outro recolhe os celulares, um terceiro espera de moto ligada e o quarto jura que "só estava passando". A pergunta que chega ao Direito Penal é **quem responde pelo quê**.
+
+Esta é a primeira de sete aulas sobre **concurso de pessoas**. Aqui ficam o conceito, a teoria que o Código adotou e os casos em que a própria lei separa os concorrentes em crimes diferentes. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Art. 29, caput**: quem, **de qualquer modo**, concorre para o crime incide nas penas a ele cominadas, **na medida de sua culpabilidade**.
+- Regra: teoria **monista** (unitária). **Um** crime para todos.
+- Mesmo crime **não** quer dizer mesma **pena**.
+- Exceções **pluralistas**: aborto (**124** e **126**), corrupção (**317** e **333**), falso testemunho (**342** e **343**).
+- Concurso **eventual**: o crime pode ser praticado por um só. **Necessário**: o tipo exige mais de um.
+:::
+
+# Conceito
+
+Há **concurso de pessoas** quando **duas ou mais pessoas** cooperam, de forma **consciente**, para a prática da **mesma infração penal**. Também se usam as expressões concurso de **agentes** e **codelinquência**.
+
+:::doc Código Penal, art. 29, caput
+Art. 29 - Quem, **de qualquer modo**, concorre para o crime incide nas penas a este cominadas, **na medida de sua culpabilidade**.
+:::
+
+O caput tem duas partes, e cada uma faz um serviço.
+
+| Trecho | O que faz |
+|---|---|
+| "de **qualquer modo**" | alcança quem executa, quem planeja, quem convence e quem ajuda |
+| "na medida de sua **culpabilidade**" | permite pena **diferente** para cada um |
+
+Sem o art. 29, muita gente ficaria de fora. O art. 157 pune quem **subtrai** com violência ou grave ameaça. Quem apenas emprestou a arma não subtraiu nada. O art. 29 funciona como uma **ponte** entre a conduta dele e o art. 157. É a chamada norma de **extensão**, que gera a adequação típica **indireta**, a mesma técnica usada na tentativa.
+
+:::exemplo A arma emprestada
+Régis empresta o revólver a um conhecido, **sabendo** que ele vai roubar uma farmácia. O roubo acontece. Régis não entrou na loja, não ameaçou e não levou nada. Responde por **roubo**, porque concorreu para ele "de qualquer modo".
+:::
+
+:::cp me
+Sobre o art. 29, caput, do Código Penal, assinale a opção correta.
+a) Alcança quem contribui para o crime sem praticar o verbo descrito no tipo.
+b) Limita a punição a quem pratica pessoalmente o verbo do tipo.
+c) Impõe pena idêntica a todos os que concorrem para o crime.
+d) Aplica-se apenas aos crimes praticados com violência.
+e) Exige que os concorrentes estejam reunidos no local do fato.
+= A | A expressão "de qualquer modo" abrange as várias formas de contribuição. A pena varia conforme a culpabilidade de cada um, e a presença no local não é exigida.
+:::
+
+# Concurso eventual e concurso necessário
+
+Alguns crimes podem ser praticados por **uma** pessoa. Outros só existem com **várias**.
+
+| | Concurso **eventual** | Concurso **necessário** |
+|---|---|---|
+| Crime | **unissubjetivo** (monossubjetivo) | **plurissubjetivo** |
+| Quantas pessoas | uma **basta** | o tipo **exige** mais de uma |
+| Exemplos | homicídio, furto, roubo, estelionato | associação criminosa (3 ou mais), rixa (3 ou mais), associação para o tráfico (2 ou mais) |
+| Art. 29 | indispensável para alcançar quem **não** executa | dispensável para os que **já** estão no tipo |
+
+O estudo do art. 29 interessa sobretudo ao concurso **eventual**. Os crimes de concurso necessário aparecem na última aula desta série.
+
+:::pegadinha Furto com duas pessoas
+O furto cometido por **duas** pessoas é **qualificado** (art. 155, § 4º, IV). Isso não o transforma em crime de concurso necessário. Uma pessoa sozinha pode furtar. A pluralidade apenas **agrava** a resposta penal.
+:::
+
+:::cp ce
+O homicídio é crime de concurso eventual, porque pode ser praticado por uma só pessoa.
+= C | Certo. É unissubjetivo. Se houver mais de um agente, aplicam-se as regras do art. 29 do CP.
+:::
+
+# As três teorias
+
+A doutrina formulou três respostas para a pergunta "quantos crimes existem quando várias pessoas atuam juntas?".
+
+| Teoria | Quantos crimes | Como funciona |
+|---|---|---|
+| **Monista** (unitária) | **um** | todos respondem pelo **mesmo** crime |
+| **Dualista** | **dois** | um crime para os **autores**, outro para os **partícipes** |
+| **Pluralista** | um para **cada** agente | cada concorrente responde pelo **seu** |
+
+O Código Penal adota, como regra, a teoria **monista**. Parte da doutrina a chama de monista **temperada**, mitigada ou moderada, porque o próprio art. 29 abre espaço para diferenças: a pena acompanha a **culpabilidade** (caput), a participação de **menor importância** pode reduzir a pena (§ 1º) e quem quis crime **menos grave** responde por ele (§ 2º).
+
+:::exemplo Um roubo, três penas
+Três homens roubam um mercado. O primeiro **organizou** tudo (agravante do art. 62, I). O segundo é **reincidente** (agravante do art. 61, I). O terceiro tinha **19 anos** (atenuante do art. 65, I). Todos respondem pelo **mesmo** roubo. As penas serão **três**, uma para cada réu.
+:::
+
+:::macete Prédio e apartamentos
+O **crime** é o prédio: um endereço só. A **pena** é o apartamento: cada um tem o seu. A teoria monista cuida do prédio. A individualização da pena cuida dos apartamentos.
+:::
+
+:::cp me
+Dois agentes cometem, juntos, um roubo. Um deles é reincidente e o outro é primário. Pela regra do Código Penal,
+a) cada um responde por um crime diferente.
+b) ambos respondem pelo mesmo crime, com a mesma pena.
+c) o primário responde como partícipe, por ser primário.
+d) a reincidência de um agrava também a pena do outro.
+e) ambos respondem pelo mesmo crime, com penas que podem ser diferentes.
+= E | A teoria monista unifica o crime, e não a pena. A reincidência é condição pessoal e não passa ao outro agente.
+:::
+
+:::cp ce
+Pela teoria pluralista, haveria um crime para os autores e outro para os partícipes.
+= E | Errado. Essa é a descrição da teoria dualista. Na pluralista, cada agente responde por um crime próprio.
+:::
+
+# Exceções pluralistas
+
+Em alguns casos, a lei tira os concorrentes do mesmo crime e escreve um **tipo** para cada um. As condutas se encontram, e os artigos se separam.
+
+| Situação | Um responde por | O outro responde por |
+|---|---|---|
+| **aborto** consentido | gestante: art. **124** | quem provoca: art. **126** |
+| **corrupção** | funcionário: **passiva**, art. **317** | particular: **ativa**, art. **333** |
+| **falso testemunho** pago | testemunha: art. **342** | quem paga: art. **343** |
+| **contrabando** facilitado | funcionário com dever funcional: art. **318** | quem importa ou exporta: art. **334-A** |
+
+:::exemplo Cem reais na blitz
+Um motorista **oferece** dinheiro para não ser autuado, e o agente de trânsito **aceita**. Pela regra monista, os dois teriam praticado o mesmo crime. A lei preferiu separar: o motorista responde por corrupção **ativa** e o agente, por corrupção **passiva**.
+:::
+
+:::exemplo A clínica clandestina
+Uma gestante, maior e capaz, **consente** que terceiro provoque o aborto, fora das hipóteses legais. Ela responde pelo art. **124**, com detenção de um a três anos. Quem provoca responde pelo art. **126**, com reclusão de um a quatro anos.
+:::
+
+:::atencao A exceção precisa estar na lei
+O juiz não cria a separação. Ela existe quando a **lei** prevê tipos diferentes para condutas que se completam. Sem essa previsão, vale a regra do art. 29.
+:::
+
+:::cp me
+É exemplo de exceção pluralista à teoria monista
+a) o roubo praticado por dois agentes armados.
+b) o furto em que um dos agentes tem participação de menor importância.
+c) o homicídio cometido por executor e mandante.
+d) a corrupção ativa do particular e a corrupção passiva do funcionário.
+e) o estelionato planejado por três pessoas.
+= D | Na corrupção, a lei criou um tipo para cada lado (arts. 333 e 317). Nos demais casos, todos respondem pelo mesmo crime.
+:::
+
+:::cp ce
+No aborto provocado por terceiro com o consentimento válido da gestante, ela e o terceiro respondem pelo mesmo artigo do Código Penal.
+= E | Errado. A gestante responde pelo art. 124 e o terceiro, pelo art. 126. É exceção pluralista.
+:::
+
+# O concurso na prática policial
+
+A teoria tem efeito direto no registro da ocorrência. O enquadramento é tarefa da autoridade policial, do Ministério Público e do juiz. O policial militar contribui com os **fatos**.
+
+| O que descrever | Por que importa |
+|---|---|
+| **o que cada um fazia** na abordagem | permite dizer quem executou e quem ajudou |
+| **comunicação** entre eles: gestos, mensagens, sinais | indica **adesão** de um à conduta do outro |
+| **posição** de cada um e distância | ajuda a separar o vigia de quem só estava perto |
+| **objetos** com cada pessoa | liga cada um a uma tarefa |
+| **quantidade** de pessoas, com ou sem identificação | pode qualificar o furto ou aumentar a pena do roubo |
+
+:::exemplo Um fugiu
+Dois homens roubam um pedestre. A guarnição prende um, e o outro **foge** sem ser identificado. O aumento de pena do roubo pelo concurso (art. 157, § 2º, II) pode ser reconhecido, desde que a **prova** mostre que eram dois. O relato da vítima sobre o segundo homem precisa constar do registro.
+:::
+
+# Efeitos do concurso em alguns crimes
+
+Além de estender a punição, a pluralidade de agentes pode **mudar** o crime ou a pena.
+
+| Crime | Efeito do concurso |
+|---|---|
+| **Furto** (155, § 4º, IV) | **qualificadora**: reclusão de 2 a 8 anos |
+| **Roubo** (157, § 2º, II) | **aumento** de 1/3 até metade |
+| **Extorsão** (158, § 1º) | por **duas ou mais** pessoas: aumento de 1/3 até metade |
+| **Constrangimento ilegal** (146, § 1º) | reunião de **mais de três** pessoas: pena em dobro e cumulativa |
+| **Violação de domicílio** (150, § 1º) | por **duas ou mais** pessoas: forma qualificada |
+
+:::pegadinha Os números não são iguais
+No constrangimento ilegal, a lei fala em **mais de três** pessoas, ou seja, no mínimo **quatro**. No furto, no roubo, na extorsão e na violação de domicílio, bastam **duas**.
+:::
+
+# Resumo em pontos-chave
+
+- **Concurso de pessoas**: cooperação consciente de duas ou mais pessoas na mesma infração.
+- **Art. 29** é norma de **extensão**: alcança quem não pratica o verbo.
+- **Eventual**: uma pessoa basta. **Necessário**: o tipo exige várias.
+- Regra: teoria **monista**. Um crime, penas **individualizadas**.
+- **Dualista**: autores e partícipes em crimes separados. **Pluralista**: um crime para cada um.
+- **Exceções** pluralistas: 124 e 126; 317 e 333; 342 e 343; 318 e 334-A.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Como regra, o Código Penal adotou, em matéria de concurso de pessoas, a teoria
+a) dualista.
+b) monista.
+c) pluralista.
+d) extensiva pura.
+e) da equivalência das penas.
+= B | O art. 29 reúne todos os concorrentes no mesmo crime. As demais formas aparecem como exceção ou apenas na doutrina.
+:::
+
+:::cp ce
+A expressão "na medida de sua culpabilidade" permite penas diferentes para os que concorrem para o mesmo crime.
+= C | Certo. O art. 29 une os agentes no crime e separa as penas, conforme a culpabilidade de cada um.
+:::
+
+:::cp me
+Um particular dá dinheiro a uma testemunha para que ela minta em juízo, e ela mente. Nessa situação,
+a) os dois respondem por falso testemunho, em coautoria.
+b) somente a testemunha responde, porque o crime é dela.
+c) a testemunha e o particular respondem por crimes previstos em artigos diferentes.
+d) somente o particular responde, porque teve a ideia.
+e) os dois respondem por corrupção passiva.
+= C | A testemunha responde pelo art. 342 e quem deu o dinheiro, pelo art. 343. É uma das exceções à teoria monista.
+:::
+
+:::cp ce
+O furto praticado por duas pessoas é crime de concurso necessário.
+= E | Errado. O furto pode ser praticado por uma só pessoa. O concurso apenas o qualifica (art. 155, § 4º, IV).
+:::
+
+:::cp ce
+Quem empresta a arma, ciente do roubo que será cometido, pode responder por roubo, ainda que não vá ao local, se o crime for ao menos tentado.
+= C | Certo. O art. 29 alcança quem concorre de qualquer modo. O início da execução é exigido pelo art. 31.
+:::
+
+:::cp me
+A função do art. 29 do Código Penal em relação ao partícipe é a de norma de
+a) exclusão da ilicitude, pois autoriza a conduta acessória.
+b) extensão, pois permite puni-lo mesmo sem ele praticar o verbo do tipo.
+c) isenção de pena, pois só o autor é culpável.
+d) interpretação autêntica, pois define o conceito de crime.
+e) competência, pois indica o juízo do processo.
+= B | Sem o art. 29, a conduta do partícipe não se ajustaria ao tipo da parte especial. A adequação típica é indireta.
+:::
