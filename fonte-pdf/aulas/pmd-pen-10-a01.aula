@@ -1,0 +1,244 @@
+---
+id: pmd-pen-10-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 01
+total: 28
+rotulo: Aula
+titulo: Conceitos introdutórios: quem é funcionário público
+tempo: 60
+objetivos: Conhecer a estrutura do Título XI ; Aplicar o conceito penal de funcionário público ; Reconhecer os equiparados ; Separar crimes funcionais próprios e impróprios
+cobre: 975-10:1
+---
+# Introdução
+
+O mesário que passa um domingo inteiro carimbando comprovante, à base de café morno, costuma dizer que não é funcionário de ninguém. O Código Penal discorda. Naquele dia, para efeitos **penais**, ele é **funcionário público**.
+
+Esta unidade tem vinte e oito aulas, e a definição de hoje é usada em quase todas elas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Funcionário público** no Código: quem exerce **cargo, emprego ou função** pública, **ainda que** por pouco tempo ou **sem remuneração** (art. **327**).
+- **Equiparado**: quem atua em entidade **paraestatal** ou em empresa **contratada ou conveniada** para **atividade típica** da Administração (§ 1º).
+- Crime funcional **próprio**: sem a função, não há crime. **Impróprio**: sem a função, há **outro** crime.
+- O **particular** pode responder junto com o funcionário (CP, art. **30**).
+:::
+
+# O mapa do Título XI
+
+O Título XI fecha a relação original de títulos da Parte Especial. Ele protege o **funcionamento** da Administração, o **patrimônio** público e a **probidade** de quem trabalha para o Estado.
+
+| Capítulo | Quem pratica, em regra | Exemplos |
+|---|---|---|
+| **I**, arts. 312 a 327 | **funcionário** contra a Administração | peculato, concussão, corrupção passiva, prevaricação |
+| **II**, arts. 328 a 337-A | **particular** contra a Administração | resistência, desacato, corrupção ativa, contrabando |
+| **II-A**, arts. 337-B a 337-D | particular contra a Administração **estrangeira** | corrupção em transação internacional |
+| **II-B**, arts. 337-E a 337-P | crimes em **licitações e contratos** | contratação direta ilegal, frustração da competição |
+| **III**, arts. 338 a 359 | contra a administração da **Justiça** | denunciação caluniosa, falso testemunho |
+| **IV**, arts. 359-A a 359-H | contra as **finanças** públicas | contratação de operação de crédito irregular |
+
+O nome do capítulo indica o autor **típico**, e não uma regra sem exceção. O funcionário público pode praticar crime do capítulo II. Um servidor de folga que agride policiais para impedir a prisão de um amigo responde por **resistência**, como qualquer pessoa.
+
+A ação penal desses crimes é, em regra, **pública incondicionada**. O interesse atingido é de todos.
+
+# O conceito penal
+
+:::doc Código Penal, art. 327, caput
+Art. 327 - Considera-se funcionário público, para os efeitos penais, quem, embora **transitoriamente ou sem remuneração**, exerce **cargo, emprego ou função pública**.
+:::
+
+O Direito Administrativo usa hoje expressões como **agente público** e **servidor público**, com distinções próprias. O Código Penal manteve a palavra antiga, **funcionário**, e deu a ela um sentido **amplo**, que vale para a aplicação da lei penal.
+
+| Elemento | Sentido |
+|---|---|
+| **cargo** | posto criado por lei, com atribuições próprias |
+| **emprego** | vínculo pela legislação trabalhista com ente público |
+| **função** | qualquer atividade exercida em nome do Estado, mesmo sem cargo ou emprego |
+| **transitoriamente** | pode durar um dia |
+| **sem remuneração** | o pagamento não importa |
+
+O critério é a **atividade**. Não é preciso concurso, estabilidade nem salário.
+
+| Pessoa | É funcionário público para fins penais? |
+|---|---|
+| servidor efetivo, comissionado ou temporário | **sim** |
+| **jurado** e **mesário**, durante a função | **sim** |
+| deputado, senador, governador, juiz, promotor | **sim** |
+| **policial militar** | **sim**; em regra, seus crimes funcionais são examinados pelo **CPM** |
+| **estagiário** de órgão público, na atividade que lhe foi confiada | **sim**, pelo exercício de função, ainda que transitória |
+| **tutor**, **curador**, **inventariante** | **não**: exercem encargo em favor de particular |
+
+:::exemplo O jurado e o envelope
+**Durval**, encanador, é sorteado para o Conselho de Sentença. Na véspera do julgamento, **pede** dinheiro à família do réu para votar pela absolvição. Ele não tem cargo nem salário do Estado, mas exerce **função pública** transitória. Responde por **corrupção passiva**, crime de funcionário público.
+:::
+
+:::cp ce
+Para efeitos penais, só é funcionário público quem ocupa cargo efetivo e recebe remuneração do Estado.
+= E | Errado. O art. 327 alcança quem exerce cargo, emprego ou função pública, ainda que transitoriamente ou sem remuneração. O mesário e o jurado são exemplos.
+:::
+
+# Os equiparados
+
+:::doc Código Penal, art. 327, § 1º
+§ 1º - Equipara-se a funcionário público quem exerce cargo, emprego ou função em **entidade paraestatal**, e quem trabalha para **empresa prestadora de serviço contratada ou conveniada** para a execução de **atividade típica** da Administração Pública.
+:::
+
+A redação é da Lei **9.983/2000**. São dois grupos:
+
+- **Entidade paraestatal**: a doutrina penal majoritária inclui aqui as **empresas públicas** e as **sociedades de economia mista**.
+- **Empresa contratada ou conveniada**: só conta se executar **atividade típica** da Administração.
+
+O segundo grupo tem um filtro importante. A empresa que presta serviço **para** o órgão, sem exercer atividade própria do Estado, fica de fora.
+
+| Trabalhador | Equiparado? |
+|---|---|
+| médico de hospital particular **conveniado ao SUS**, no atendimento pelo SUS | **sim** |
+| empregado de **banco público** | **sim** |
+| funcionário da firma que **limpa** as janelas da repartição | em regra, **não**: serviço de apoio |
+| garçom do bufê contratado para uma **solenidade** | **não** |
+
+:::juris Médico conveniado ao SUS
+No RHC 90.523, do Espírito Santo, julgado em 19/4/2011, a Segunda Turma do **STF** manteve a condenação por **concussão** de médico particular que cobrou para atender paciente do **SUS**. O atendimento pelo sistema público o torna funcionário para fins penais.
+:::
+
+:::pegadinha O tempo do fato
+Na edição 57 da Jurisprudência em Teses, o **STJ** registrou que o médico de hospital conveniado só é equiparado para fatos **posteriores** à Lei **9.983/2000**. O caso do STF acima tratava de fato anterior e teve solução diferente, por maioria. Para fatos atuais, os dois tribunais chegam ao mesmo ponto: ele é **equiparado**.
+:::
+
+## Casos já decididos
+
+| Pessoa | Decisão | Resultado |
+|---|---|---|
+| **advogado dativo**, nomeado onde não há Defensoria | STJ, Jurisprudência em Teses 57 | é funcionário público para fins penais |
+| **empregado da OAB** | STJ, AgRg no HC 750.133, 5ª Turma, 14/5/2024 | é **equiparado** |
+| dirigente do **Sistema S** | STJ, RHC 163.470, 5ª Turma, 2022 | **não** é funcionário nem equiparado |
+
+:::juris Diretores de instituto que administra hospitais no DF
+Em sentença noticiada pelo **TJDFT** em 21/10/2026, a 8ª Vara Criminal de Brasília tratou diretores do **IGESDF** como funcionários públicos para fins penais, porque a entidade presta serviço típico do Estado e administra verba da saúde. Eles foram condenados por **corrupção passiva**. Cabia recurso na data da notícia.
+:::
+
+:::cp me
+Empregada de uma empresa privada trabalha para hospital conveniado e, no atendimento pelo SUS, exige dinheiro do paciente. Para fins penais, ela
+a) é particular, pois não fez concurso público.
+b) é equiparada a funcionária pública, pois a empresa executa atividade típica da Administração.
+c) só seria funcionária pública se fosse estatutária.
+d) só responderia se tivesse cargo em comissão.
+e) é funcionária pública apenas perante o Direito Administrativo.
+= B | O art. 327, § 1º, equipara quem trabalha para empresa contratada ou conveniada que executa atividade típica da Administração. A saúde pública prestada por convênio está nesse caso.
+:::
+
+# Crimes funcionais
+
+Chamam-se **funcionais** os crimes em que ser funcionário público faz parte da descrição legal. São crimes **próprios**. A doutrina os divide em dois grupos.
+
+| Tipo | Se tirarmos a condição de funcionário | Exemplos |
+|---|---|---|
+| **próprio** | o fato deixa de ser crime | **prevaricação** (319), condescendência criminosa (320) |
+| **impróprio** ou misto | o fato vira **outro** crime | **peculato** vira apropriação indébita ou furto |
+
+:::macete O teste da retirada
+Troque o funcionário por um **particular** e releia a história. Se não sobrou crime, é funcional **próprio**. Se sobrou outro crime, é **impróprio**.
+:::
+
+:::exemplo Dois atrasos e duas chaves
+O servidor **Everton** segura um processo por raiva do interessado: **prevaricação**. O gerente de uma loja que atrasa uma entrega por raiva do cliente não comete crime: a prevaricação é **própria**. Já o servidor que leva para casa a impressora de que tinha a posse comete **peculato**. O gerente que faz o mesmo na loja comete **apropriação indébita**: o peculato é **impróprio**.
+:::
+
+:::cp me
+É exemplo de crime funcional impróprio, por se transformar em outro crime quando praticado por particular,
+a) a prevaricação.
+b) a condescendência criminosa.
+c) o abandono de função.
+d) o peculato.
+e) o exercício funcional ilegalmente prolongado.
+= D | A apropriação de bem de que se tem a posse também é crime quando praticada por particular, com o nome de apropriação indébita. Nos outros casos, sem a função pública, o fato deixa de ser crime.
+:::
+
+# O particular que participa
+
+O particular **sozinho** não comete peculato nem concussão. Junto com o funcionário, pode responder pelo **mesmo** crime.
+
+:::doc Código Penal, art. 30
+Art. 30 - Não se comunicam as circunstâncias e as condições de caráter pessoal, **salvo quando elementares do crime**.
+:::
+
+A condição de funcionário público é **elementar** dos crimes funcionais: sem ela, o crime não existe. Por isso, ela se **comunica** a quem participa. O STJ aplica essa regra ao peculato (Jurisprudência em Teses, edição 57).
+
+Há uma condição: o particular precisa **saber** que age com um funcionário público. Se não sabe, responde pelo crime comum que imaginava praticar.
+
+| O particular | Resultado |
+|---|---|
+| **sabe** da condição do comparsa | mesmo crime **funcional** |
+| **não sabe** | crime **comum**, como furto ou apropriação |
+
+:::exemplo Duas ajudas
+O servidor **Durval** combina com o vizinho **Valdir**, comerciante, a retirada de computadores do depósito da repartição. Valdir **sabe** que Durval é servidor e que usa a chave do cargo: os dois respondem por **peculato**. Se Durval tivesse dito que os computadores eram de sua **empresa particular** e que queria escondê-los do sócio, Valdir não responderia pelo crime funcional, pois ignorava a elementar.
+:::
+
+:::cp ce
+O particular que ajuda conscientemente um servidor a subtrair bem público não pode responder por peculato, porque lhe falta a condição de funcionário.
+= E | Errado. A condição de funcionário é elementar do peculato e se comunica ao participante que a conhece, conforme o art. 30 do Código Penal.
+:::
+
+:::atencao Identificar a função no registro
+Quando a ocorrência envolver suspeita de crime funcional, anote **qual** função a pessoa exercia, em que **órgão ou empresa** e o que fazia no momento do fato. Registre contrato, crachá, escala e quem dava as ordens. O enquadramento depende da **atividade**, e não do uniforme ou do crachá.
+:::
+
+# Resumo em pontos-chave
+
+- Título XI: funcionário, particular, licitações, Justiça, finanças.
+- **327**: cargo, emprego ou **função**, ainda que transitória ou gratuita.
+- Jurado e mesário: **sim**. Tutor e inventariante: **não**.
+- **§ 1º**: paraestatal e empresa em **atividade típica**.
+- Médico conveniado ao SUS: **equiparado**.
+- Funcional **próprio** x **impróprio**: teste da retirada.
+- Elementar conhecida **comunica-se** ao particular.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O mesário que solicita vantagem indevida no dia da eleição, em razão da função, pode praticar crime de funcionário público.
+= C | Certo. O mesário exerce função pública transitória e sem remuneração. O art. 327 do Código Penal o inclui no conceito penal de funcionário.
+:::
+
+:::cp ce
+A equiparação do art. 327, § 1º, alcança o empregado de qualquer empresa que tenha contrato com o poder público.
+= E | Errado. O texto exige que a empresa seja contratada ou conveniada para executar atividade típica da Administração. O serviço de mero apoio não basta.
+:::
+
+:::cp me
+Não é considerado funcionário público para fins penais, em razão apenas do encargo exercido,
+a) o inventariante.
+b) o jurado.
+c) o servidor temporário.
+d) o ocupante de cargo em comissão.
+e) o deputado federal.
+= A | O inventariante administra o espólio no interesse dos herdeiros. Os demais exercem cargo, emprego ou função pública, ainda que de forma transitória.
+:::
+
+:::cp ce
+Segundo a Quinta Turma do STJ, os dirigentes do Sistema S são equiparados a funcionários públicos para responder por peculato.
+= E | Errado. No RHC 163.470, de 2022, a Turma decidiu o contrário. O recebimento de recursos de origem pública não transforma a entidade privada em órgão da Administração.
+:::
+
+:::cp me
+Particular ajuda servidor a desviar dinheiro público, sem saber que o comparsa era servidor. Quanto ao crime funcional, o particular
+a) responde como autor, em qualquer caso.
+b) responde com pena em dobro.
+c) não responde por ele, pois desconhecia a elementar.
+d) só responde se receber parte do dinheiro.
+e) responde na forma culposa.
+= C | A comunicação da elementar depende do conhecimento. Sem essa ciência, o particular responde pelo crime comum que pretendia praticar.
+:::
+
+:::cp ce
+O crime funcional próprio é aquele em que, retirada a condição de funcionário público, o fato deixa de ser crime.
+= C | Certo. A prevaricação é o exemplo clássico. No crime funcional impróprio, o mesmo fato praticado por particular corresponde a outro tipo penal.
+:::

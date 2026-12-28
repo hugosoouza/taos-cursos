@@ -1,0 +1,236 @@
+---
+id: pmd-pen-10-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 04
+total: 28
+rotulo: Aula
+titulo: Peculato II: peculato-furto, peculato culposo e reparação do dano
+tempo: 60
+objetivos: Aplicar o art. 312, § 1º ; Reconhecer o peculato culposo ; Calcular o efeito da reparação do dano ; Comparar com o Código Penal Militar
+cobre: 975-10:4
+---
+# Introdução
+
+O almoxarife trancou a porta, pendurou a chave no prego ao lado da porta e colou um aviso: "**não mexer na chave**". No dia seguinte, faltavam doze cadeiras. Quem levou as cadeiras vai responder por crime doloso. O almoxarife, pela chave no prego, tem um assunto só seu: o **peculato culposo**.
+
+Esta aula completa o art. **312**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Peculato-furto** (§ 1º): **não** tem a posse. **Subtrai** ou **concorre** para a subtração, usando a **facilidade** do cargo. **2 a 12 anos** e multa.
+- **Peculato culposo** (§ 2º): concorre por **culpa** para o crime de **outrem**. Detenção de **3 meses a 1 ano**.
+- **Reparação** no culposo (§ 3º): **antes** da sentença irrecorrível, **extingue** a punibilidade. **Depois**, reduz a pena de **metade**.
+- No peculato **doloso**, a reparação só pode render **arrependimento posterior**.
+:::
+
+# Peculato-furto
+
+:::doc Código Penal, art. 312, § 1º
+§ 1º - Aplica-se a **mesma pena**, se o funcionário público, embora **não tendo a posse** do dinheiro, valor ou bem, o **subtrai, ou concorre para que seja subtraído**, em proveito próprio ou alheio, valendo-se de **facilidade** que lhe proporciona a **qualidade de funcionário**.
+:::
+
+São duas formas:
+
+| Forma | Exemplo |
+|---|---|
+| **subtrair** | o servidor entra na sala do colega, com o crachá, e leva o notebook |
+| **concorrer** para que outro subtraia | o vigia deixa o portão aberto **de propósito** para o comparsa |
+
+O ponto central é a **facilidade**. Pode ser o crachá, a chave, a farda, o conhecimento da rotina ou a confiança que o cargo desperta.
+
+| | Peculato-apropriação | Peculato-furto | Furto comum |
+|---|---|---|---|
+| **Autor** | funcionário | funcionário | qualquer pessoa |
+| **Tinha a posse?** | **sim** | **não** | não |
+| **Usou a função?** | sim, a posse vem dela | **sim**, a facilidade vem dela | **não** |
+
+:::pegadinha Funcionário que pratica furto comum
+O servidor que **pula o muro** da repartição, de madrugada, como qualquer estranho faria, e leva um computador, não usou facilidade do cargo. Responde por **furto**. Ser funcionário não basta: a função precisa ter **ajudado**.
+:::
+
+:::exemplo Três computadores
+**Durval**, chefe do setor, leva para casa e vende o computador que estava sob sua **guarda**: **apropriação**. **Renata**, de outro setor, entra na sala usando o **crachá** e leva um: **peculato-furto**. **Valdir**, servidor de outro órgão, arromba a janela no feriado e leva o terceiro: **furto**, na forma que as circunstâncias indicarem.
+:::
+
+Se o funcionário usa **violência ou grave ameaça** para obter o bem, sai do peculato e entra no exame do **roubo** ou da **extorsão**.
+
+:::cp me
+Servidor sem a guarda do almoxarifado usa o crachá funcional para entrar no local fora do expediente e subtrai um aparelho. Ele responde por
+a) peculato-apropriação.
+b) peculato culposo.
+c) apropriação indébita.
+d) peculato-furto.
+e) estelionato.
+= D | Ele não tinha a posse do bem, mas se valeu da facilidade proporcionada pela qualidade de funcionário. É a figura do art. 312, § 1º, com a mesma pena do caput.
+:::
+
+# Peculato culposo
+
+:::doc Código Penal, art. 312, §§ 2º e 3º
+§ 2º - Se o funcionário **concorre culposamente** para o **crime de outrem**: Pena - detenção, de três meses a um ano. § 3º - No caso do **parágrafo anterior**, a reparação do dano, se **precede à sentença irrecorrível**, **extingue a punibilidade**; se lhe é **posterior**, reduz de **metade** a pena imposta.
+:::
+
+O funcionário **não quer** o crime. Ele falha no **cuidado**, e a falha abre caminho para outra pessoa.
+
+Requisitos:
+
+- **falta de cuidado** do funcionário com o que devia guardar;
+- **crime doloso** praticado por **outra pessoa**, segundo a doutrina majoritária ligado ao mesmo bem;
+- **ligação** entre o descuido e esse crime.
+
+Se o bem apenas se **perde** ou se **quebra** por descuido, sem crime de outra pessoa, não há peculato culposo. Restam a responsabilidade **administrativa** e a **civil**.
+
+| Fato | Peculato culposo? |
+|---|---|
+| esqueceu a porta aberta, e um ladrão entrou | **sim** |
+| derrubou café no computador | **não** |
+| perdeu o tablet no ônibus, e ninguém sabe o que houve | **não**, sem prova do crime de outrem |
+| deixou a porta aberta **de propósito** para o amigo | **não**: é doloso, **§ 1º** |
+
+:::pegadinha Não há ajuste entre os dois
+No peculato culposo não existe **concurso de pessoas** entre o descuidado e o ladrão. Cada um responde pelo **seu** crime. Se havia **combinação**, os dois agiram com dolo.
+:::
+
+É **menor potencial ofensivo**: a pena máxima não passa de dois anos.
+
+:::cp ce
+O funcionário que, por descuido, deixa cair e inutiliza o computador da repartição pratica peculato culposo.
+= E | Errado. O art. 312, § 2º, exige que o descuido concorra para o crime de outra pessoa. O dano causado sozinho, por culpa, resolve-se nas esferas administrativa e civil.
+:::
+
+# Reparação do dano
+
+O § 3º é um dos pontos com mais troca de palavras. O quadro resume:
+
+| Peculato | Momento da reparação | Efeito |
+|---|---|---|
+| **culposo** | **antes** da sentença irrecorrível | **extingue** a punibilidade |
+| **culposo** | **depois** da sentença irrecorrível | reduz a pena de **metade** |
+| **doloso** | até o **recebimento da denúncia** | pode reduzir de **1/3 a 2/3** (art. **16**) |
+| **doloso** | depois do recebimento e antes do julgamento | **atenuante** (art. 65, III, **b**) |
+
+**Sentença irrecorrível** é a decisão contra a qual não cabe mais recurso. Assim, o funcionário pode reparar o dano **durante** o processo e até na fase de **recurso**.
+
+:::pegadinha Denúncia ou sentença irrecorrível
+No **arrependimento posterior**, o marco é o **recebimento da denúncia**. No peculato **culposo**, o marco é a **sentença irrecorrível**. A alternativa errada costuma trocar um pelo outro.
+:::
+
+:::exemplo Quem paga as cadeiras
+O almoxarife **Everton**, condenado em primeira instância por peculato **culposo**, recorre e **paga** as doze cadeiras. A sentença ainda **não** é irrecorrível: a punibilidade está **extinta**. Se pagasse depois do trânsito em julgado, a pena de 6 meses cairia para **3 meses**. O ladrão, que agiu com dolo, não se beneficia do § 3º.
+:::
+
+
+:::cp me
+No peculato culposo, a reparação do dano feita depois da sentença irrecorrível
+a) extingue a punibilidade.
+b) reduz de metade a pena imposta.
+c) não produz qualquer efeito.
+d) reduz a pena de um a dois terços.
+e) transforma a pena em advertência.
+= B | É a parte final do art. 312, § 3º. Se a reparação vier antes da sentença irrecorrível, a punibilidade é extinta.
+:::
+
+# Quem participa do crime
+
+O **particular** que ajuda o funcionário no peculato **doloso**, sabendo de sua condição, responde pelo mesmo crime. A regra é a do art. **30**, vista na primeira aula.
+
+| Situação | Enquadramento |
+|---|---|
+| funcionário abre a porta, particular carrega, ajustados | **peculato** para os dois |
+| particular furta, aproveitando o **descuido** do funcionário | particular: **furto**; funcionário: **peculato culposo** |
+| terceiro **compra** depois o bem, sabendo da origem | **receptação**; se o bem é do patrimônio público, a pena é **em dobro** (art. 180, § 6º) |
+
+:::exemplo Uma sala, dois finais
+Final 1: o vigia **Márcio** dorme em serviço, e **Durval** leva os monitores. Durval: **furto**. Márcio: **peculato culposo**. Final 2: Márcio **finge** dormir, porque vai receber metade da venda. Os dois: **peculato-furto**.
+:::
+
+# O policial militar
+
+O Código Penal Militar tem o próprio peculato, com pena **mais alta** na forma dolosa.
+
+| | Código Penal | Código Penal Militar |
+|---|---|---|
+| **Apropriação ou desvio** | art. 312: **2 a 12 anos** e multa | art. **303**: **3 a 15 anos** |
+| **Peculato-furto** | § 1º, mesma pena | § 2º, mesma pena |
+| **Culposo** | 3 meses a 1 ano | § 3º, 3 meses a 1 ano |
+| **Reparação no culposo** | extingue ou reduz de metade | § 4º, **mesma** regra |
+| **Valor alto** | sem aumento próprio | **+1/3** se superior a **vinte** salários mínimos (§ 1º) |
+
+:::pegadinha A arma da corporação
+O policial militar que **vende** a pistola que recebeu para o serviço não comete apenas peculato militar. A venda de arma leva ao exame do **Estatuto do Desarmamento**. Já o policial que tem a arma **furtada** por deixá-la no banco do carro pode responder por peculato **culposo** militar, se houver crime de outrem ligado ao descuido.
+:::
+
+:::cp ce
+O Código Penal Militar prevê, para o peculato doloso, pena máxima superior à do Código Penal.
+= C | Certo. O art. 303 do CPM vai de três a quinze anos de reclusão. O art. 312 do Código Penal vai de dois a doze anos, com multa.
+:::
+
+# Outras regras úteis
+
+- **Contas aprovadas** não impedem a ação penal pelo peculato, segundo o STJ.
+- **Prejuízo elevado** aos cofres públicos pode aumentar a pena-base, como consequência do crime (Jurisprudência em Teses, edição 57).
+- **Pena-base**: em 16/6/2026, no AgRg nos EAREsp 1.478.373, do Espírito Santo, a Terceira Seção do **STJ** decidiu que usar apenas o **procedimento burocrático normal** do órgão, sem manobra a mais para dificultar a apuração, **não** justifica aumentar a pena-base.
+- **Insignificância**: Súmula **599** do STJ, inaplicável.
+
+:::atencao Furto dentro da repartição
+Verifique sinais de **arrombamento** e compare com a lista de quem tinha **chave** ou senha. Peça a preservação das **imagens** e do registro de catracas. Relacione os bens com número de **patrimônio**. Pergunte quem foi o último a sair e quem fecha o local. Essas respostas separam **furto**, **peculato-furto** e **peculato culposo**.
+:::
+
+# Resumo em pontos-chave
+
+- **§ 1º**: sem posse, com **facilidade** do cargo.
+- Sem facilidade: **furto** comum.
+- **§ 2º**: culpa do funcionário e crime de **outrem**.
+- **§ 3º**: antes, **extingue**; depois, **metade**. Só no **culposo**.
+- Doloso: **art. 16**, até o recebimento da denúncia.
+- CPM, art. **303**: **3 a 15 anos**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+No peculato doloso, a reparação do dano antes da sentença irrecorrível extingue a punibilidade.
+= E | Errado. O § 3º do art. 312 refere-se apenas ao peculato culposo. No doloso, a reparação até o recebimento da denúncia pode configurar arrependimento posterior.
+:::
+
+:::cp me
+Vigia de órgão público combina com um conhecido e deixa o portão aberto de propósito, para que ele leve equipamentos. O vigia responde por
+a) peculato-furto, por ter concorrido dolosamente para a subtração.
+b) peculato culposo, por não ter tocado nos bens.
+c) condescendência criminosa.
+d) fato atípico, pois não ficou com nada.
+e) furto simples, sem relação com o cargo.
+= A | O art. 312, § 1º, inclui quem concorre para que o bem seja subtraído, em proveito próprio ou alheio, valendo-se da facilidade do cargo. A combinação prévia mostra o dolo.
+:::
+
+:::cp ce
+Pratica furto comum o servidor que subtrai bem público sem se valer de qualquer facilidade proporcionada pela função.
+= C | Certo. O § 1º do art. 312 exige o aproveitamento da facilidade. Sem essa ligação com a função, o funcionário responde como qualquer pessoa.
+:::
+
+:::cp ce
+O peculato culposo dispensa a ocorrência de crime praticado por outra pessoa.
+= E | Errado. O § 2º fala em concorrer culposamente para o crime de outrem. Sem esse crime, falta elemento do tipo.
+:::
+
+:::cp me
+Funcionário condenado por peculato culposo repara integralmente o dano enquanto seu recurso ainda aguarda julgamento. O efeito é
+a) a redução da pena de metade.
+b) a redução da pena de um a dois terços.
+c) apenas uma atenuante genérica.
+d) nenhum, pois já houve condenação em primeira instância.
+e) a extinção da punibilidade.
+= E | A sentença ainda não era irrecorrível. O art. 312, § 3º, prevê a extinção da punibilidade quando a reparação precede esse momento.
+:::
+
+:::cp ce
+Particular que, sem ajuste, aproveita o descuido de um servidor para subtrair bem público responde por peculato culposo.
+= E | Errado. O particular agiu com dolo e responde por furto. O peculato culposo é do servidor, cujo descuido concorreu para o crime alheio.
+:::

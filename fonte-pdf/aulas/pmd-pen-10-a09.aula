@@ -1,0 +1,252 @@
+---
+id: pmd-pen-10-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 09
+total: 28
+rotulo: Aula
+titulo: Arts. 319 e 319-A: prevaricação
+tempo: 60
+objetivos: Identificar o interesse ou sentimento pessoal ; Separar prevaricação de desídia ; Comparar prevaricação e corrupção passiva privilegiada ; Reconhecer a omissão do art. 319-A
+cobre: 975-10:9
+---
+# Introdução
+
+O servidor recebe o processo do ex-cunhado, reconhece o sobrenome e o coloca embaixo de uma pilha, de onde só um arqueólogo o tiraria. Ninguém pagou nem pediu nada. Ele agiu por conta própria, para satisfazer uma mágoa antiga.
+
+A **prevaricação** cuida desse funcionário: aquele que mistura o cargo com a vida pessoal. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **319**: retardar, deixar de praticar ou praticar **contra a lei** ato de ofício, por **interesse ou sentimento pessoal**. Detenção de **3 meses a 1 ano, e multa**.
+- **Preguiça** e **desorganização**, sozinhas, não são prevaricação.
+- Se cedeu a **pedido** de alguém: corrupção passiva privilegiada (**317, § 2º**).
+- **319-A**: deixar de impedir que o **preso** tenha acesso a telefone ou rádio. Detenção de **3 meses a 1 ano**, **sem** exigir finalidade especial.
+:::
+
+# O tipo do art. 319
+
+:::doc Código Penal, art. 319
+Art. 319 - **Retardar ou deixar de praticar**, indevidamente, ato de ofício, ou **praticá-lo contra disposição expressa de lei**, para satisfazer **interesse ou sentimento pessoal**: Pena - detenção, de três meses a um ano, e multa.
+:::
+
+| Conduta | Sentido | Exemplo |
+|---|---|---|
+| **retardar** | atrasar sem motivo legal | segurar o alvará por semanas, por birra |
+| **deixar de praticar** | não fazer o que deve | não registrar ocorrência contra um amigo |
+| **praticar contra a lei** | fazer o proibido | liberar veículo que deveria ficar retido, por simpatia |
+
+**Ato de ofício** é o que está nas atribuições do funcionário. Quem não tem competência para o ato não pode retardá-lo.
+
+## O motivo é parte do crime
+
+O tipo exige **especial finalidade**. É preciso apontar qual **interesse** ou **sentimento** moveu o autor.
+
+| Motivo | Entra no tipo? |
+|---|---|
+| **amizade**, gratidão | **sim**, sentimento pessoal |
+| **raiva**, vingança, inveja | **sim**, sentimento pessoal |
+| favorecer a própria **carreira** ou a imagem | **sim**, interesse pessoal |
+| receber **dinheiro** de alguém | leva à **corrupção passiva** |
+| **excesso de serviço**, falta de pessoal | **não** |
+| simples **comodismo** | **não**, segundo o STJ |
+
+:::exemplo O auto que esfriou na gaveta
+A fiscal **Bianca** encontra irregularidade grave na loja de uma amiga. Decide não autuar, para preservar a amizade. A amiga nem ficou sabendo. O ato era **de ofício**, a omissão foi **indevida**, e o motivo foi **sentimento pessoal**: prevaricação.
+:::
+
+:::cp me
+Servidor deixa de lavrar auto obrigatório porque o infrator é seu amigo de infância, sem que ninguém lhe tenha pedido algo. O crime é de
+a) corrupção passiva privilegiada.
+b) condescendência criminosa.
+c) concussão.
+d) prevaricação.
+e) advocacia administrativa.
+= D | A omissão de ato de ofício buscou satisfazer sentimento pessoal. A corrupção privilegiada pediria pedido ou influência de outra pessoa, e a condescendência envolve subordinado.
+:::
+
+# Desídia não é prevaricação
+
+O serviço atrasado pode revelar falta de pessoal, desorganização ou preguiça. Isso pode gerar punição **disciplinar**. O crime pede mais.
+
+:::juris Delegado, inquéritos parados e comodismo
+No AgRg no AREsp 2.693.820, de São Paulo, julgado em 18/3/2025, a Quinta Turma do STJ exigiu a demonstração **objetiva e concreta** da intenção de satisfazer interesse ou sentimento pessoal. **Negligência, comodismo ou descompromisso** não bastam (Informativo 846).
+:::
+
+A acusação precisa **descrever** o motivo. Dizer apenas que o servidor "agiu por interesse pessoal" repete a lei sem contar o fato.
+
+| Texto da ocorrência | Avaliação |
+|---|---|
+| "deixou de agir por interesse pessoal" | vago |
+| "deixou de autuar porque o infrator é seu sócio, conforme contrato em anexo" | aponta o **interesse** e a **prova** |
+| "acumulou 80 procedimentos" | mostra o atraso, e não o motivo |
+
+:::exemplo Duas pilhas iguais
+**Durval** e **Renata** têm, cada um, quarenta processos atrasados. Durval não dá conta do volume e já pediu reforço por escrito. Renata separou, entre os dela, os três de um vizinho com quem brigou, e só esses pararam. A pilha é igual. O **motivo** faz a diferença: o caso de **Renata** pede exame de **prevaricação**.
+:::
+
+:::cp ce
+O acúmulo de serviço causado por desorganização do servidor basta para caracterizar prevaricação.
+= E | Errado. O art. 319 exige a finalidade de satisfazer interesse ou sentimento pessoal. A Quinta Turma do STJ, em 18/3/2025, afirmou que negligência e comodismo não bastam.
+:::
+
+# Juízes, promotores e a ADPF 881
+
+O Supremo examinou se o art. 319 poderia ser usado contra quem **interpreta** a lei.
+
+:::juris ADPF 881, STF, Plenário
+Em 30/11/2026, por unanimidade, com relatoria do Min. Dias Toffoli, o STF decidiu que o art. 319 foi **recepcionado** pela Constituição. Juízes e membros do Ministério Público **podem** responder por prevaricação. A **mera divergência** na interpretação da lei ou na avaliação de fatos e provas **não** configura o crime, que exige **dolo** e o **especial fim** de satisfazer interesse ou sentimento pessoal (Informativo 1.241).
+:::
+
+A Lei **13.869/2019** traz regra parecida para o abuso de autoridade: a divergência na interpretação de lei ou na avaliação de fatos e provas **não configura** o crime (art. 1º, § 2º).
+
+:::pegadinha Nem imunidade, nem crime de opinião
+Há dois exageros, em lados opostos. O primeiro diz que magistrado **nunca** comete prevaricação. O segundo diz que decisão contrária à jurisprudência **já é** prevaricação. O STF recusou os dois.
+:::
+
+:::cp ce
+Segundo o STF, membros do Ministério Público podem responder por prevaricação, mas a mera divergência na interpretação da lei não configura o crime.
+= C | Certo. Foi o que decidiu o Plenário na ADPF 881, em 30/11/2026. O crime depende de dolo e do fim de satisfazer interesse ou sentimento pessoal.
+:::
+
+# Prevaricação e seus parecidos
+
+| Crime | O que move o funcionário | Pena |
+|---|---|---|
+| **317, caput** | **vantagem** indevida | 2 a 12 anos, e multa |
+| **317, § 2º** | **pedido ou influência** de outra pessoa | 3 meses a 1 ano, **ou** multa |
+| **319** | interesse ou sentimento **próprio** | 3 meses a 1 ano, **e** multa |
+| **320** | **indulgência** com **subordinado** | 15 dias a 1 mês, ou multa |
+
+Uma pergunta resolve a maioria dos casos: **de onde veio o impulso?** Do bolso, vem o 317. Da boca de outra pessoa, o 317, § 2º. De dentro do próprio funcionário, o 319.
+
+:::exemplo O telefonema muda o artigo
+**Everton** deixa de apreender a moto irregular de um cantor. Cena A: ninguém falou com ele, que é fã. **Prevaricação**. Cena B: o empresário do cantor telefonou e pediu o favor, e ele cedeu. **Corrupção passiva privilegiada**. Cena C: o empresário mandou dinheiro. **Corrupção passiva**, com o aumento do § 1º.
+:::
+
+## Consumação e detalhes
+
+| Ponto | Regra |
+|---|---|
+| **consumação** | com o atraso, a omissão ou a prática do ato, **mesmo sem** satisfação do interesse |
+| **tentativa** | possível na forma de **praticar** o ato; não nas omissivas |
+| **forma culposa** | **não há** |
+| **rito** | infração de **menor potencial ofensivo**, em regra |
+| **militar** | **CPM**, art. **319**: detenção de **6 meses a 2 anos** |
+
+O número do artigo é o **mesmo** nos dois códigos. A pena do Código Penal Militar é maior.
+
+:::cp me
+Quanto à prevaricação no Código Penal, assinale a alternativa correta.
+a) O crime se consuma ainda que o interesse pessoal do funcionário não seja alcançado.
+b) O crime admite forma culposa, com pena reduzida.
+c) O recebimento de vantagem é elemento do tipo.
+d) O ato retardado pode estar fora das atribuições do funcionário.
+e) A finalidade especial é presumida pelo atraso.
+= A | Basta retardar, omitir ou praticar o ato com a finalidade descrita. Alcançar o interesse não é requisito, e a finalidade precisa ser demonstrada.
+:::
+
+# O celular dentro do presídio
+
+A Lei **11.466/2007** criou um crime de omissão para quem deve impedir a comunicação do preso. A doutrina o chama de **prevaricação imprópria**.
+
+:::doc Código Penal, art. 319-A
+Art. 319-A. **Deixar** o Diretor de Penitenciária e/ou agente público, de cumprir seu **dever de vedar ao preso o acesso** a aparelho **telefônico, de rádio ou similar**, que permita a comunicação com outros presos ou com o ambiente externo: Pena: detenção, de 3 (três) meses a 1 (um) ano.
+:::
+
+| | Art. 319 | Art. 319-A |
+|---|---|---|
+| **Autor** | funcionário com **ato de ofício** | diretor ou agente público com **dever de vedar** o acesso |
+| **Finalidade especial** | **exigida** | **não** exigida |
+| **Conduta** | atrasar, omitir ou agir contra a lei | **omitir** |
+| **Tentativa** | possível em parte | não cabe, por ser **omissivo próprio** |
+| **Multa** | **sim** | **não** prevista |
+
+O crime é **doloso**. O agente que revistou com cuidado e não encontrou o aparelho escondido não se omitiu de propósito.
+
+## Cada pessoa da mesma cena
+
+| Pessoa | Consequência |
+|---|---|
+| **agente** que permite, sabendo | art. **319-A** |
+| **quem entra** com o aparelho ou facilita a entrada, sem autorização | art. **349-A**: 3 meses a 1 ano |
+| **preso** que possui ou usa | **falta grave** (LEP, art. 50, VII) |
+| agente que recebeu **dinheiro** para permitir | exame da **corrupção passiva** |
+
+:::juris Súmula 660 do STJ
+"A posse, pelo apenado, de aparelho celular ou de seus **componentes essenciais** constitui falta grave."
+:::
+
+A súmula trata da falta **disciplinar** do preso, e abrange itens como chip e carregador. No crime do art. 319-A, a lei menciona o **aparelho**. Se a entrega só de componentes basta para o tipo penal, a discussão é da doutrina, com quem responda que sim.
+
+:::exemplo A visita e a revista
+**Célia**, visitante, leva um celular escondido. O agente **Valdir** percebe e, sem receber nada, finge não ver. O preso passa a usar o aparelho. **Célia**: art. **349-A**. **Valdir**: art. **319-A**, sem que se precise provar por que ele fingiu. O **preso**: **falta grave**.
+:::
+
+:::cp ce
+O crime do art. 319-A exige que o agente público atue para satisfazer interesse ou sentimento pessoal.
+= E | Errado. A finalidade especial está no art. 319. O art. 319-A pune a omissão dolosa de quem deve vedar ao preso o acesso ao aparelho, sem exigir motivo específico.
+:::
+
+:::atencao Ato de ofício no serviço policial
+Se houver motivo legal para não agir, **registre o motivo** na hora: falta de efetivo, risco, ordem de prioridade. A anotação feita no momento explica a decisão depois. Quando a ocorrência envolver **parente, amigo ou desafeto**, comunique ao superior e peça que outro policial conduza o ato.
+:::
+
+# Resumo em pontos-chave
+
+- **319**: ato de ofício e **motivo pessoal**.
+- Desídia e comodismo: esfera **disciplinar**.
+- Cedeu a pedido: **317, § 2º**.
+- STF, **ADPF 881**: vale para juízes e promotores, sem punir interpretação.
+- **319-A**: omissão sobre telefone ou rádio do **preso**, sem finalidade especial.
+- Quem ingressa com o aparelho: **349-A**.
+- Posse pelo preso: **falta grave**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Pratica prevaricação o funcionário que retarda ato de ofício para se vingar de um desafeto.
+= C | Certo. A vingança é sentimento pessoal. O atraso indevido de ato de ofício com essa finalidade se ajusta ao art. 319 do Código Penal.
+:::
+
+:::cp me
+Diretor de presídio sabe que um preso usa telefone celular e, sem receber vantagem, decide nada fazer. A conduta corresponde
+a) ao art. 349-A do Código Penal, por ingresso de aparelho.
+b) a mera falta disciplinar, em qualquer hipótese.
+c) à corrupção passiva.
+d) ao favorecimento real.
+e) ao art. 319-A do Código Penal.
+= E | O diretor tem o dever de vedar o acesso do preso ao aparelho. A omissão consciente basta, e não se exige prova de interesse pessoal.
+:::
+
+:::cp ce
+O pedido de um terceiro, atendido pelo funcionário com infração de dever, mantém o fato no art. 319.
+= E | Errado. Quem cede a pedido ou influência de outra pessoa pratica a corrupção passiva privilegiada, do art. 317, § 2º.
+:::
+
+:::cp ce
+A pena de detenção do art. 319-A do Código Penal é cumulada com multa.
+= E | Errado. O texto prevê apenas detenção de três meses a um ano. A multa cumulativa aparece no art. 319.
+:::
+
+:::cp me
+Visitante entra em presídio com telefone escondido, sem autorização legal, e o entrega ao irmão preso. O visitante responde
+a) pelo art. 319-A do Código Penal, como autor.
+b) por prevaricação.
+c) pelo art. 349-A do Código Penal.
+d) por falta grave.
+e) por descaminho.
+= C | O art. 349-A pune ingressar, promover, intermediar, auxiliar ou facilitar a entrada do aparelho em estabelecimento prisional. O dever de vedar o acesso, do art. 319-A, é do agente público.
+:::
+
+:::cp ce
+No Código Penal Militar, a prevaricação tem pena máxima superior à do Código Penal.
+= C | Certo. O art. 319 do CPM prevê detenção de seis meses a dois anos. O art. 319 do Código Penal vai de três meses a um ano, e multa.
+:::

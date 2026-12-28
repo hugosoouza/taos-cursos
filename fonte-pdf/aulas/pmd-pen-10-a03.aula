@@ -1,0 +1,240 @@
+---
+id: pmd-pen-10-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 03
+total: 28
+rotulo: Aula
+titulo: Peculato: apropriação e desvio
+tempo: 60
+objetivos: Aplicar o art. 312, caput ; Diferenciar apropriação e desvio ; Reconhecer o peculato de uso ; Conhecer a posição dos tribunais sobre rachadinha e funcionário fantasma
+cobre: 975-10:3
+---
+# Introdução
+
+O projetor da escola pública sai na sexta-feira "para teste" e reaparece no sábado, em ótimo funcionamento, transmitindo o jogo no churrasco do diretor. Na segunda, está de volta ao armário, com leve cheiro de carvão. O caso rende discussão séria: foi crime ou só **uso** indevido?
+
+O **peculato** é o crime em que o funcionário trata como **seu** o que recebeu para cuidar. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Peculato-apropriação**: tem a **posse** pelo cargo e passa a agir como **dono**.
+- **Peculato-desvio**: tem a posse e dá ao bem **destino diferente**, em proveito próprio ou alheio.
+- Pena dos dois: reclusão de **2 a 12 anos** e multa.
+- O bem pode ser **público ou particular**, desde que móvel.
+- **Peculato de uso**: em regra, **atípico**. Para **prefeito**, há crime próprio.
+:::
+
+# O tipo do caput
+
+:::doc Código Penal, art. 312, caput
+Art. 312 - **Apropriar-se** o funcionário público de dinheiro, valor ou **qualquer outro bem móvel, público ou particular**, de que tem a **posse em razão do cargo**, ou **desviá-lo**, em proveito próprio ou alheio: Pena - reclusão, de dois a doze anos, e multa.
+:::
+
+| Elemento | Sentido |
+|---|---|
+| **autor** | funcionário público (art. 327) |
+| **objeto** | dinheiro, valor ou bem **móvel** |
+| **origem do bem** | público **ou** particular |
+| **posse** | anterior, **lícita** e ligada ao **cargo** |
+| **conduta** | apropriar-se ou desviar |
+| **dolo** | agir como dono, ou dar outro destino, em proveito próprio ou de terceiro |
+
+A posse inclui a **disponibilidade**: quem assina a ordem de pagamento tem poder sobre o dinheiro, ainda que nunca toque nas notas.
+
+:::pegadinha O bem pode ser particular
+O nome sugere só dinheiro público. A lei diz **público ou particular**. O celular do preso, o dinheiro do autuado e o carro apreendido estão sob a guarda do Estado. O funcionário que fica com eles comete **peculato**.
+:::
+
+:::exemplo O relógio do preso
+Na delegacia, o servidor **Everton** recebe, para guardar, o **relógio** de um preso. Anota tudo na ficha, menos o relógio, que segue em seu pulso. O bem é **particular**, e a posse veio do **cargo**: **peculato-apropriação**. O dono foi vítima, e a Administração também.
+:::
+
+:::cp ce
+O peculato só pode ter como objeto bem pertencente ao poder público.
+= E | Errado. O art. 312 menciona bem móvel público ou particular. O que importa é que o funcionário tenha a posse em razão do cargo.
+:::
+
+# Apropriação
+
+**Apropriar-se** é inverter a posse: a pessoa que apenas guardava passa a agir como **dona**. Vende, doa, empresta como se fosse sua, recusa-se a devolver.
+
+O crime se **consuma** nessa **inversão**, segundo o STJ (Jurisprudência em Teses, edição 57). Não é preciso que o órgão perceba a falta.
+
+| Pessoa | Relação com o bem | Crime |
+|---|---|---|
+| **funcionário** com a posse pelo cargo | guarda e se apropria | **peculato** |
+| **particular** com a posse lícita | guarda e se apropria | **apropriação indébita** (168) |
+| funcionário **sem** a posse, que usa a facilidade do cargo | subtrai | **peculato-furto**, assunto da próxima aula |
+
+A posse precisa vir do **cargo**. O servidor que recebe, de um colega, um celular emprestado para uso pessoal e não devolve comete **apropriação indébita**. A função pública não teve papel no fato.
+
+# Desvio
+
+**Desviar** é dar ao bem destino diverso daquele que a lei ou a ordem fixou, em **proveito próprio ou alheio**. O funcionário pode nunca ficar com nada: basta beneficiar **outra pessoa**.
+
+| Conduta | Por que é desvio |
+|---|---|
+| pagar por serviço **não prestado** | o dinheiro vai ao fornecedor sem causa |
+| liberar valor **a mais** ao contratado, de propósito | terceiro é beneficiado |
+| usar **verba** de um hospital para reformar a casa de um amigo | destino particular |
+
+:::juris Quando se consuma
+Segundo o **STJ**, o peculato-desvio se consuma com o **desvio efetivo**, ainda que o autor **não obtenha** a vantagem que buscava (Jurisprudência em Teses, edição 57).
+:::
+
+:::pegadinha Desvio em favor da própria Administração
+Se o servidor aplica a verba da **merenda** no conserto do **telhado** da escola, o dinheiro continua no serviço público. Não há proveito particular. O fato pode ser **emprego irregular de verbas** (art. **315**), de pena muito menor.
+:::
+
+:::exemplo A nota que voltou gorda
+**Bianca**, responsável por pagamentos, autoriza R$ 90 mil por um serviço de R$ 30 mil, combinada com o dono da empresa, seu cunhado. Ela não fica com um centavo. A diferença beneficiou **terceiro**: **peculato-desvio**. O cunhado, que sabia de tudo, responde junto (art. **30**).
+:::
+
+:::cp me
+Servidor responsável por pagamentos autoriza, de propósito, valor muito acima do devido, para beneficiar um amigo empresário. Nada recebe em troca. A conduta corresponde a
+a) peculato culposo.
+b) emprego irregular de verbas públicas.
+c) fato atípico, por ausência de vantagem própria.
+d) peculato-desvio.
+e) apropriação indébita.
+= D | O caput do art. 312 pune o desvio em proveito próprio ou alheio. O benefício do terceiro basta, e o crime se consuma com o desvio.
+:::
+
+# Usar e devolver
+
+**Peculato de uso** é o nome dado ao uso temporário de bem **infungível**, com intenção de **devolver**. Falta a vontade de agir como dono.
+
+:::juris Uso sem apropriação
+No HC 108.433 AgR, julgado em 25/6/2013, a Primeira Turma do **STF** trancou ação penal porque faltava a vontade de **apropriar-se definitivamente** do bem. No HC 94.168, de Minas Gerais, julgado em 1º/4/2008, a Sexta Turma do **STJ** tratou o peculato de uso como ilícito **administrativo**.
+:::
+
+O fato de não ser crime **não** o torna permitido. Restam o processo **disciplinar** e, conforme o caso, a **improbidade**.
+
+| Bem | Usar e repor |
+|---|---|
+| **infungível**: carro, projetor, câmera | em regra, **peculato de uso**, atípico |
+| **dinheiro** | é **fungível** e se gasta no uso: **peculato**, mesmo com intenção de repor |
+| **combustível** do carro oficial usado | é **consumido**: pode haver peculato quanto a ele |
+
+:::pegadinha O prefeito
+Para **prefeito**, usar indevidamente bens, rendas ou serviços públicos, em proveito próprio ou alheio, é crime: Decreto-Lei **201/1967**, art. 1º, **II**. O que é atípico para o servidor em geral é típico para ele.
+:::
+
+:::exemplo Vinte dias no banco
+O tesoureiro **Márcio** transfere R$ 40 mil da repartição para sua conta e devolve tudo **vinte dias depois**, antes que alguém note. Dinheiro é **fungível**. A apropriação se consumou na transferência. A devolução voluntária, antes do recebimento da denúncia, pode reduzir a pena pelo **arrependimento posterior** (art. 16), mas não apaga o crime.
+:::
+
+:::cp ce
+O tesoureiro que usa dinheiro público em proveito próprio e o repõe dias depois não pratica crime, por se tratar de peculato de uso.
+= E | Errado. O dinheiro é bem fungível. A apropriação se consuma quando o funcionário passa a dispor dele como dono, e a reposição posterior não elimina o crime.
+:::
+
+# Servidor e mão de obra
+
+O que é desviado precisa ser **dinheiro, valor ou bem móvel**. O **trabalho** de alguém não é bem móvel. Os tribunais, porém, examinam o destino dado à **remuneração** paga pelos cofres públicos.
+
+| Situação | O que se discute |
+|---|---|
+| **rachadinha**: parte do salário do assessor volta ao chefe | **peculato-desvio** da remuneração |
+| **servidor particular**: comissionados trabalham na casa da autoridade | **peculato-desvio** |
+| **funcionário fantasma**: recebe e nunca trabalha | há **divergência** |
+
+:::juris Repasse de salários em gabinete
+No REsp 2.270.023, de Santa Catarina, julgado em 15/9/2026, a Quinta Turma do **STJ** examinou como **peculato-desvio** um esquema de repasse mensal de parte dos salários de assessores de um gabinete. Por ser um único esquema, a Turma aplicou a **continuidade delitiva**, mesmo com vários servidores envolvidos.
+:::
+
+:::juris Assessores em serviço doméstico
+Em agosto de 2025, a Sexta Turma do **STJ** manteve, por unanimidade, a condenação por **peculato-desvio** de juíza aposentada de Mato Grosso que usou **oito** servidores comissionados em tarefas **domésticas**. A pena foi de 3 anos e 3 meses.
+:::
+
+## O funcionário fantasma
+
+Quem recebe e não trabalha **já** recebia o salário como seu. Uma linha entende que não há apropriação nem desvio, e sim falta funcional e improbidade. Outra vê **desvio** do dinheiro por quem mantém a nomeação de fachada.
+
+| Tribunal | Decisão |
+|---|---|
+| **STJ**, Corte Especial, AP 475, 16/5/2007 | **não** há crime; cabe punição funcional ou por improbidade |
+| **STF**, 1ª Turma, ARE 1.503.244 AgR, 31/3/2025 | enquadrou como **peculato-desvio** e restabeleceu a ação penal |
+
+:::pegadinha Leia de quem é a tese
+O tema não está pacificado. Se o item perguntar pela posição do **STF** em 2025, a resposta é o peculato-desvio. Se citar o precedente da **Corte Especial do STJ**, a resposta é a atipicidade penal.
+:::
+
+:::cp me
+Quanto ao objeto e à consumação do peculato do art. 312, caput, é correto afirmar que
+a) a apropriação só se consuma quando o órgão descobre a falta do bem.
+b) o crime exige que o bem seja imóvel.
+c) o desvio só é punido se o próprio autor ficar com o dinheiro.
+d) a posse do bem precisa ter sido obtida por fraude.
+e) o peculato-desvio se consuma com o desvio, ainda que o autor não obtenha a vantagem buscada.
+= E | É a orientação registrada pelo STJ. O texto legal admite proveito próprio ou alheio, o objeto é bem móvel, e a posse anterior é lícita e ligada ao cargo.
+:::
+
+:::atencao Bens apreendidos em ocorrência
+Tudo o que é recolhido deve ser **contado** na presença de testemunha, **relacionado** e entregue com **recibo**. Dinheiro: anote valor e cédulas. Celular: marca, modelo e estado. Joia: descrição, sem afirmar que é ouro. O item esquecido na viatura, sem registro, gera suspeita que um simples **formulário** teria evitado.
+:::
+
+# Resumo em pontos-chave
+
+- **312**, caput: posse pelo **cargo**, bem **móvel**, público ou particular.
+- **Apropriar-se**: agir como dono. **Desviar**: dar outro destino.
+- **2 a 12 anos** e multa.
+- Proveito pode ser **alheio**.
+- Uso de bem infungível, com devolução: em regra, **atípico**.
+- Dinheiro é **fungível**: usar já é peculato.
+- Fantasma: **divergência** entre STJ e STF.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O servidor que se apropria de celular particular, guardado sob sua responsabilidade funcional, pratica peculato.
+= C | Certo. O bem móvel pode ser particular. A posse decorreu do cargo, e a inversão dessa posse consuma o peculato-apropriação.
+:::
+
+:::cp me
+O elemento que diferencia o peculato-apropriação da apropriação indébita do art. 168 é
+a) a posse do bem em razão do cargo público.
+b) o valor do bem.
+c) a natureza imóvel do objeto.
+d) o emprego de fraude na obtenção da posse.
+e) a devolução posterior do bem.
+= A | Nos dois crimes o autor inverte uma posse lícita. No peculato, ele é funcionário público e a posse vem do cargo.
+:::
+
+:::cp ce
+O uso indevido de bens públicos em proveito próprio é crime quando praticado por prefeito.
+= C | Certo. O Decreto-Lei 201/1967, art. 1º, II, prevê a conduta. Para o servidor em geral, o uso temporário de bem infungível, com devolução, é tratado como atípico na esfera penal.
+:::
+
+:::cp ce
+No peculato-desvio, é indispensável que o próprio funcionário fique com o dinheiro.
+= E | Errado. O texto admite o proveito alheio. O funcionário que beneficia terceiro responde do mesmo modo.
+:::
+
+:::cp me
+Diretor de escola aplica, sem autorização legal, verba da merenda na reforma do telhado da mesma escola. Não houve proveito particular. O crime em exame é
+a) peculato-desvio.
+b) emprego irregular de verbas ou rendas públicas.
+c) peculato-furto.
+d) concussão.
+e) corrupção passiva.
+= B | Falta o proveito próprio ou alheio que o art. 312 exige. O art. 315 pune a aplicação de verba pública em finalidade diversa da estabelecida em lei.
+:::
+
+:::cp ce
+A devolução do dinheiro apropriado, feita voluntariamente antes do recebimento da denúncia, extingue a punibilidade do peculato doloso.
+= E | Errado. No peculato doloso, a reparação até o recebimento da denúncia pode reduzir a pena de um a dois terços, pelo arrependimento posterior do art. 16. O crime e a punibilidade permanecem.
+:::
+
+:::cp ce
+A Primeira Turma do STF, em 2025, tratou o caso de servidores fantasmas como hipótese de peculato-desvio.
+= C | Certo. Foi no ARE 1.503.244, em 31/3/2025. Há precedente em sentido contrário da Corte Especial do STJ, de 2007, que via falta funcional ou improbidade.
+:::
