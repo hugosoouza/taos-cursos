@@ -1,0 +1,259 @@
+---
+id: pmd-pen-3-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 05
+total: 44
+rotulo: Aula
+titulo: Penas privativas de liberdade I: espécies e regimes
+tempo: 60
+objetivos: Diferenciar reclusão, detenção e prisão simples ; Conhecer as regras dos regimes ; Reconhecer direitos e deveres do preso ; Aplicar a Súmula Vinculante 56
+cobre: 975-3:5
+---
+# Introdução
+
+No linguajar da rua, todo mundo "foi preso". Para o Direito, faltam perguntas: preso **provisório** ou condenado? **Reclusão** ou **detenção**? Regime **fechado**, **semiaberto** ou **aberto**? É como dizer que alguém "viajou": pode ter ido à praia ou só até a rodoviária.
+
+Nesta aula você vai conhecer as espécies de pena privativa de liberdade e a rotina de cada regime, assunto que aparece nas abordagens e no cumprimento de mandados. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Reclusão**: fechado, semiaberto ou aberto. **Detenção**: semiaberto ou aberto, salvo **transferência** ao fechado.
+- **Prisão simples**: contravenções, **sem** rigor penitenciário.
+- Fechado: **penitenciária**. Semiaberto: **colônia**. Aberto: **casa de albergado**.
+- Aberto: **autodisciplina** e **senso de responsabilidade**.
+- Falta de vaga **não** autoriza regime mais grave (**SV 56**).
+:::
+
+# Reclusão, detenção e prisão simples
+
+:::doc Código Penal, art. 33, caput
+Art. 33 - A pena de **reclusão** deve ser cumprida em regime **fechado, semi-aberto ou aberto**. A de **detenção**, em regime **semi-aberto, ou aberto**, **salvo necessidade de transferência** a regime fechado.
+:::
+
+| | **Reclusão** | **Detenção** | **Prisão simples** |
+|---|---|---|---|
+| Infração | crimes, em geral mais graves | crimes, em geral menos graves | **contravenções** |
+| Regime inicial | qualquer um | **semiaberto** ou aberto | semiaberto ou aberto |
+| Chega ao fechado? | sim | só por **regressão** | **não** |
+| Exemplo | roubo (157) | lesão leve (129, caput) | jogo de azar |
+
+As duas penas de crime têm outras diferenças espalhadas pela lei.
+
+| Tema | Reclusão | Detenção |
+|---|---|---|
+| Execução somada (69) | cumprida **primeiro** | depois |
+| Medida de segurança (97) | **internação**, pela letra da lei | pode ser **ambulatorial** |
+| Interceptação telefônica (Lei 9.296, 2º, III) | **admite** | não admite, se for a pena **máxima** do fato |
+
+:::pegadinha Detenção no fechado
+A frase "a detenção **nunca** é cumprida em regime fechado" está **errada**. Ela não **começa** no fechado. Se o condenado cometer falta grave ou crime doloso, pode **regredir** para ele.
+:::
+
+:::cp ce
+A pena de detenção pode ter o regime fechado fixado na sentença como regime inicial.
+= E | Errado. Ela começa no semiaberto ou no aberto. O fechado só aparece por transferência, na execução.
+:::
+
+# Os três regimes
+
+:::doc Código Penal, art. 33, § 1º
+§ 1º - Considera-se: a) regime **fechado** a execução da pena em estabelecimento de segurança **máxima ou média**; b) regime **semi-aberto** a execução da pena em **colônia** agrícola, industrial ou estabelecimento similar; c) regime **aberto** a execução da pena em **casa de albergado** ou estabelecimento adequado.
+:::
+
+| | **Fechado** (34) | **Semiaberto** (35) | **Aberto** (36) |
+|---|---|---|---|
+| Local | **penitenciária** | **colônia** | **casa de albergado** |
+| Dia | trabalho **interno** | trabalho em **comum** na colônia | trabalho ou curso **fora**, sem vigilância |
+| Noite | **isolamento** no repouso | alojamento | **recolhido** à noite e nas folgas |
+| Trabalho externo | só em **serviços ou obras públicas** | admitido | é a regra |
+| Base | vigilância | disciplina | **autodisciplina** |
+
+:::macete PCA
+**P**enitenciária, **C**olônia, **A**lbergue. Fechado, semiaberto, aberto, nessa ordem. A segurança diminui e a **responsabilidade** do condenado aumenta.
+:::
+
+:::exemplo O pedreiro do semiaberto
+Um condenado em regime **semiaberto** foi autorizado a trabalhar em uma construtora e volta ao presídio às 19h. Às 23h, uma guarnição o encontra em um bar, longe do caminho. O fato deve ser **registrado** e comunicado: ele pode ter cometido **falta grave**, com risco de **regressão**.
+:::
+
+:::cp me
+Segundo o Código Penal, o regime que se baseia na autodisciplina e no senso de responsabilidade do condenado é o
+a) semiaberto.
+b) fechado.
+c) disciplinar diferenciado.
+d) integralmente fechado.
+e) aberto.
+= E | É o texto do art. 36. O condenado trabalha ou estuda fora, sem vigilância, e se recolhe à noite e nos dias de folga.
+:::
+
+# Regime fechado
+
+No início do cumprimento, o condenado passa por **exame criminológico** de **classificação**, para individualizar a execução (CP, 34).
+
+| Tema | Regra |
+|---|---|
+| Trabalho | **diurno**, em **comum**, conforme as aptidões |
+| Repouso noturno | **isolamento** |
+| Trabalho **externo** | só em **serviços ou obras públicas** |
+| Condições do trabalho externo (LEP, 36 e 37) | aptidão, disciplina e cumprimento mínimo de **1/6** da pena; presos em até **10%** do total de empregados da obra |
+
+# Regime semiaberto
+
+Aplica-se também a regra do exame do art. 34, **caput** (CP, 35). A LEP, no art. 8º, parágrafo único, diz que o condenado ao semiaberto **poderá** ser submetido a ele.
+
+O trabalho externo e a frequência a cursos **supletivos profissionalizantes**, de ensino **médio** ou **superior** são admitidos.
+
+:::atencao Crimes graves e trabalho externo
+A **Lei 14.843/2024** alterou o art. 122, § 2º, da LEP: quem cumpre pena por crime **hediondo** ou com **violência ou grave ameaça** contra pessoa **não** tem direito à saída temporária nem ao trabalho externo **sem vigilância direta**.
+:::
+
+# Regime aberto
+
+:::doc Código Penal, art. 36
+Art. 36 - O regime aberto baseia-se na **autodisciplina** e **senso de responsabilidade** do condenado.
+§ 1º - O condenado deverá, **fora** do estabelecimento e **sem vigilância**, trabalhar, freqüentar curso ou exercer outra atividade autorizada, permanecendo **recolhido** durante o período **noturno** e nos **dias de folga**.
+:::
+
+As condições **obrigatórias** estão no art. **115** da LEP:
+
+- permanecer no local designado, no **repouso** e nas **folgas**;
+- sair e voltar nos **horários** fixados;
+- não se ausentar da **cidade** sem autorização judicial;
+- **comparecer** ao juízo quando determinado.
+
+O juiz pode acrescentar condições especiais, como o **monitoramento eletrônico**. Não pode impor pena restritiva de direitos como condição (**Súmula 493 do STJ**).
+
+A LEP admite o cumprimento em **residência particular** para o condenado em regime aberto que seja (art. **117**):
+
+| Situação |
+|---|
+| maior de **70** anos |
+| acometido de doença **grave** |
+| condenada com filho **menor** ou com **deficiência** física ou mental |
+| condenada **gestante** |
+
+:::pegadinha Prisão domiciliar da LEP e do CPP
+O art. **117** da LEP trata do condenado em regime **aberto** e exige mais de **70** anos. A prisão domiciliar do **CPP** (art. 318) substitui a prisão **preventiva** e usa outra idade: mais de **80** anos.
+:::
+
+:::cp ce
+A LEP admite o recolhimento em residência particular do condenado em regime aberto maior de 70 anos.
+= C | Certo. É a hipótese do art. 117, I. Também são previstos a doença grave, a gestação e o filho menor ou com deficiência.
+:::
+
+# Falta de vagas
+
+Em muitos lugares não há colônia nem casa de albergado. O condenado não pode pagar por isso.
+
+:::juris Súmula Vinculante 56
+A **falta de estabelecimento penal adequado** não autoriza a manutenção do condenado em regime prisional **mais gravoso**, devendo-se observar, nessa hipótese, os parâmetros fixados no **RE 641.320/RS**.
+:::
+
+Os parâmetros do julgado indicam o caminho: **saída antecipada** de quem está no regime com falta de vagas, **liberdade eletronicamente monitorada** ou, para quem progride ao aberto, **restritivas de direitos** e estudo.
+
+:::exemplo Semiaberto sem colônia
+Um condenado tem direito ao **semiaberto**. A comarca só tem penitenciária. Mantê-lo trancado como se estivesse no fechado viola a SV **56**. O juiz da execução deve buscar as alternativas do RE 641.320.
+:::
+
+:::cp me
+Reconhecido o direito ao regime semiaberto, não há vaga em estabelecimento adequado. Segundo o STF,
+a) o condenado deve aguardar no regime fechado, até surgir vaga.
+b) a pena é extinta.
+c) o condenado não pode ser mantido em regime mais gravoso.
+d) a pena é convertida em multa.
+e) o condenado volta ao início do cumprimento.
+= C | É o conteúdo da Súmula Vinculante 56, que remete às alternativas fixadas no RE 641.320/RS.
+:::
+
+# Regime disciplinar diferenciado
+
+O **RDD** (LEP, art. **52**) não é um quarto regime de pena. É sanção **disciplinar** ou medida de segurança do presídio.
+
+| Ponto | Regra |
+|---|---|
+| Duração | até **2 anos**, com possibilidade de repetição ou prorrogação nos casos da lei |
+| Cela | **individual** |
+| Visitas | **quinzenais**, de **2** pessoas por vez, por 2 horas, sem contato físico |
+| Banho de sol | **2 horas** por dia, em grupos de até **4** presos, sem contato com presos do mesmo grupo criminoso |
+| Quem decide | o **juiz**, com fundamentação. Decisão final em até **15 dias** (Lei **15.407/2026**) |
+
+# Direitos e trabalho do preso
+
+| Regra | Artigo |
+|---|---|
+| conserva os direitos **não atingidos** pela perda da liberdade | CP, **38** |
+| trabalho **sempre remunerado**, com **Previdência** | CP, **39** |
+| mulheres em estabelecimento **próprio** | CP, **37** |
+| sobrevindo **doença mental**: hospital de custódia ou estabelecimento adequado | CP, **41** |
+| trabalho **não** regido pela CLT | LEP, **28**, § 2º |
+| trabalho do preso **provisório**: não obrigatório | LEP, **31**, p. único |
+
+:::cp ce
+O trabalho do preso é regido pela Consolidação das Leis do Trabalho.
+= E | Errado. A LEP afasta a CLT no art. 28, § 2º. O trabalho é remunerado e tem a proteção da Previdência Social.
+:::
+
+# Resumo em pontos-chave
+
+- **Reclusão**: três regimes. **Detenção**: não começa no fechado.
+- **Prisão simples**: contravenções, nunca no fechado.
+- **Penitenciária, colônia, casa de albergado**.
+- Trabalho externo no fechado: serviços ou obras **públicas**, após **1/6**.
+- **Aberto**: autodisciplina. Condições no art. **115** da LEP.
+- **SV 56**: sem vaga, sem regime mais grave.
+- **RDD**: disciplina, até **2 anos**, por decisão **judicial**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O regime semiaberto é cumprido, segundo o Código Penal, em
+a) casa de albergado.
+b) colônia agrícola, industrial ou estabelecimento similar.
+c) estabelecimento de segurança máxima.
+d) hospital de custódia.
+e) residência particular.
+= B | É a definição do art. 33, § 1º, "b". A casa de albergado é do regime aberto, e a segurança máxima ou média, do fechado.
+:::
+
+:::cp ce
+O trabalho externo é proibido no regime fechado.
+= E | Errado. É admitido em serviços ou obras públicas (CP, art. 34, § 3º), com as cautelas dos arts. 36 e 37 da LEP.
+:::
+
+:::cp ce
+A pena de detenção pode chegar ao regime fechado por regressão.
+= C | Certo. O art. 33, caput, ressalva a necessidade de transferência a regime fechado.
+:::
+
+:::cp me
+No regime aberto, o condenado deve
+a) trabalhar ou estudar fora e recolher-se à noite e nos dias de folga.
+b) permanecer em cela individual durante todo o dia.
+c) trabalhar somente em obras públicas, com escolta.
+d) trabalhar apenas dentro da colônia agrícola.
+e) comparecer ao juízo uma única vez, no início da pena.
+= A | É o art. 36, § 1º, do CP. A atividade externa ocorre sem vigilância, o que exige senso de responsabilidade.
+:::
+
+:::cp ce
+O preso conserva todos os direitos não atingidos pela perda da liberdade.
+= C | Certo. É o texto do art. 38 do Código Penal, que impõe a todas as autoridades o respeito à integridade física e moral do preso.
+:::
+
+:::cp me
+Sobre a prisão simples, é correto afirmar que
+a) é aplicada aos crimes punidos com detenção.
+b) começa em regime fechado, se o agente for reincidente.
+c) é cumprida junto com os condenados à reclusão.
+d) é aplicada às contravenções e cumprida sem rigor penitenciário.
+e) foi extinta pela Lei de Execução Penal.
+= D | O art. 6º da Lei das Contravenções Penais prevê regime semiaberto ou aberto e a separação dos condenados à reclusão ou à detenção.
+:::

@@ -1,0 +1,236 @@
+---
+id: pmd-pen-3-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 02
+total: 44
+rotulo: Aula
+titulo: Concurso de crimes II: concurso formal
+tempo: 60
+objetivos: Diferenciar concurso formal próprio e impróprio ; Aplicar os desígnios autônomos ; Resolver o roubo com várias vítimas ; Calcular o concurso material benéfico
+cobre: 975-3:2
+---
+# Introdução
+
+O provérbio fala em matar dois coelhos com uma cajadada só. O Código Penal ouviu e quis saber mais: o dono da cajadada **queria** os dois coelhos, ou mirou em um e o outro passou na hora errada? Dessa resposta depende se a pena será **aumentada** ou **somada**.
+
+É o **concurso formal**, também chamado de concurso **ideal**, do art. 70. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Uma** conduta, **dois ou mais** crimes, idênticos ou não.
+- **Próprio** (perfeito): pena mais grave, aumentada de **1/6 até metade**.
+- **Impróprio** (imperfeito): conduta **dolosa** e **desígnios autônomos**. Penas **somadas**.
+- O aumento **não** pode passar da soma: concurso material **benéfico**.
+- Roubo a vítimas **diferentes** com uma só conduta: concurso **formal** (STJ, Tema **1.192**).
+:::
+
+# A regra do art. 70
+
+:::doc Código Penal, art. 70
+Art. 70 - Quando o agente, mediante **uma só** ação ou omissão, pratica **dois ou mais** crimes, idênticos ou não, aplica-se-lhe a **mais grave** das penas cabíveis ou, se iguais, **somente uma delas**, mas aumentada, em qualquer caso, de **um sexto até metade**. As penas aplicam-se, entretanto, **cumulativamente**, se a ação ou omissão é **dolosa** e os crimes concorrentes resultam de **desígnios autônomos**, consoante o disposto no artigo anterior.
+Parágrafo único - **Não poderá** a pena exceder a que seria cabível pela regra do **art. 69** deste Código.
+:::
+
+O artigo tem **duas** respostas, para duas situações.
+
+| | Formal **próprio** (perfeito) | Formal **impróprio** (imperfeito) |
+|---|---|---|
+| Conduta | uma | uma, **dolosa** |
+| Vontade | **sem** desígnios autônomos | **com** desígnios autônomos |
+| Sistema | **exasperação** | **cúmulo material** |
+| Pena | a mais grave, mais **1/6 a 1/2** | **soma** |
+
+:::macete Próprio e impróprio
+O **próprio** segue a regra do **próprio** artigo: aumenta. O **impróprio** pega **emprestada** a regra do vizinho, o art. 69: soma.
+:::
+
+Também aqui o concurso pode ser **homogêneo** (crimes iguais) ou **heterogêneo** (crimes diferentes).
+
+:::cp ce
+No concurso formal próprio, as penas dos crimes são somadas.
+= E | Errado. Aplica-se a mais grave, ou uma delas, se iguais, com aumento de um sexto até metade. A soma ocorre no impróprio.
+:::
+
+# Desígnios autônomos
+
+**Desígnio autônomo** é a vontade voltada a **cada** resultado. O agente usa uma só conduta como atalho para vários crimes que **quer** ou **aceita**.
+
+| Caso | Vontade | Espécie |
+|---|---|---|
+| motorista distraído atropela três pessoas | **culpa** em todos | **próprio** |
+| atira no rival, mata e, sem querer, **fere** quem passava | dolo em um, **culpa** no outro | **próprio** |
+| envenena a caixa-d'água para matar **toda** a família | dolo em **cada** morte | **impróprio** |
+
+:::exemplo O ponto de ônibus
+Um motorista olha o celular, sobe na calçada e mata **três** pessoas. É **uma** conduta culposa, com três homicídios culposos no trânsito (CTB, art. 302). Não queria nenhum deles. Aplica-se **uma** das penas, **aumentada** de 1/6 até metade.
+:::
+
+:::exemplo A bomba no carro
+Um homem instala um explosivo no carro para matar os **três** ocupantes. A detonação é **uma** só conduta. A vontade alcançou **cada** morte. As penas dos três homicídios são **somadas**.
+:::
+
+:::juris Dolo eventual também serve
+No **AgRg no REsp 2.052.416/SC**, julgado em 20/8/2025 (Informativo 860), a **Quinta Turma do STJ** entendeu que o dolo **eventual** é compatível com os desígnios autônomos. Quem **aceita** cada um dos resultados pode responder em concurso formal **impróprio**, com soma das penas.
+:::
+
+:::pegadinha Culpa nunca soma no art. 70
+O artigo exige conduta **dolosa** para a soma. Se todos os resultados são **culposos**, o concurso formal será sempre **próprio**, por maior que seja o número de vítimas.
+:::
+
+:::cp me
+Com uma única granada, um agente mata, de forma intencional, quatro rivais que estavam em um carro. As penas serão
+a) unificadas, com aumento de um sexto até metade.
+b) unificadas, com aumento de um sexto a dois terços.
+c) somadas, por concurso material, pois houve quatro condutas.
+d) somadas, por concurso formal impróprio.
+e) limitadas à de um homicídio, por ser um só ato.
+= D | Há uma conduta dolosa e vontade dirigida a cada morte. A parte final do art. 70 manda aplicar as penas cumulativamente.
+:::
+
+:::cp ce
+Segundo a Quinta Turma do STJ, o dolo eventual é incompatível com desígnios autônomos.
+= E | Errado. A Turma decidiu o contrário em 2025: aceitar cada resultado basta para caracterizar os desígnios autônomos.
+:::
+
+# Quanto aumentar
+
+No concurso formal próprio, a fração acompanha o **número de crimes**.
+
+| Crimes | Fração usual |
+|---|---|
+| **2** | **1/6** |
+| **3** | **1/5** |
+| **4** | **1/4** |
+| **5** | **1/3** |
+| **6** ou mais | **1/2** |
+
+A lei traz apenas os limites. A tabela é um **critério** dos tribunais, parecido com o do crime continuado.
+
+:::exemplo Três vítimas
+A pena de um dos crimes, já calculada, é de **5 anos**. Foram **três** crimes iguais em concurso formal próprio. Aumento de **1/5**, igual a 1 ano. Total: **6 anos**.
+:::
+
+# Concurso material benéfico
+
+O aumento existe para **favorecer** o réu em relação à soma. Se a conta der o contrário, vale a **soma**.
+
+:::exemplo Quando somar é melhor
+Um homem mata o desafeto e, com o mesmo disparo, causa **lesão culposa** em um pedestre. Penas: **12 anos** pelo homicídio e **3 meses** pela lesão. Pelo aumento de 1/6: **14 anos**. Pela soma: **12 anos e 3 meses**. O parágrafo único do art. 70 impõe a **soma**, por ser menor.
+:::
+
+:::macete O teto da conta
+Fez a **exasperação**? Faça também a **soma**. Fica a **menor**. A regra vale para o concurso formal e, por remissão, para o crime continuado específico.
+:::
+
+:::cp me
+Pelo parágrafo único do art. 70, a pena do concurso formal próprio não pode ultrapassar
+a) a metade da pena mais grave.
+b) o triplo da pena mais grave.
+c) a pena mínima do crime mais grave.
+d) dez anos.
+e) a que resultaria da soma das penas dos crimes.
+= E | É o chamado concurso material benéfico. Se o aumento for maior do que a soma, aplica-se a soma.
+:::
+
+# Roubo com várias vítimas
+
+:::juris STJ, Tema 1.192
+Em recurso repetitivo (**REsp 1.960.300/GO**, Terceira Seção, 2025), o STJ firmou que o roubo com **uma só** conduta, contra **patrimônios** de vítimas **diferentes**, ainda que da **mesma família**, configura concurso **formal** de crimes.
+:::
+
+| Situação | Solução |
+|---|---|
+| cinco passageiros perdem o celular, no mesmo assalto | **cinco** roubos em concurso **formal** |
+| ameaça a três pessoas, com bens de **uma só** | **um** roubo |
+| pai, mãe e filho com bens **próprios** levados | **três** roubos em concurso **formal** |
+
+:::exemplo Só o caixa da loja
+Dois homens rendem o dono e **três** funcionários e levam apenas o dinheiro do **caixa**. Quatro pessoas foram ameaçadas, e **um** patrimônio foi atingido. Há **um** roubo. O número de vítimas pode pesar na pena.
+:::
+
+:::atencao Uma subtração e duas mortes
+No **latrocínio** com **um só** patrimônio atingido e mais de uma pessoa morta, a **Terceira Seção do STJ** (AgRg no AREsp 2.119.185/RS, 2023) passou a seguir o STF: há crime **único**. A quantidade de mortes pode pesar na fixação da pena.
+:::
+
+:::cp ce
+Se o assaltante ameaça três pessoas e subtrai bens de apenas uma, há três roubos em concurso formal.
+= E | Errado. Foi atingido um só patrimônio. O crime de roubo é único, e as outras pessoas ameaçadas podem influir na pena.
+:::
+
+# Outros casos conhecidos
+
+| Caso | Solução |
+|---|---|
+| erro na execução com **as duas** vítimas atingidas (73) | concurso formal |
+| resultado **diverso** e também o pretendido (74) | concurso formal |
+| **várias armas** no mesmo contexto | em regra, crime **único**, segundo o STJ |
+| roubo com **adolescente** e corrupção de menores | em regra, concurso **formal** |
+
+:::pegadinha Duas armas de tipos diferentes
+A orientação do crime único costuma valer para armas do **mesmo** artigo. Se uma é de uso **permitido** (art. 14 do Estatuto do Desarmamento) e outra de uso **restrito** (art. 16), há decisões que reconhecem **dois** crimes, porque os tipos protegem bens em medida diferente.
+:::
+
+# Resumo em pontos-chave
+
+- **Formal**: uma conduta, vários crimes.
+- **Próprio**: a mais grave, mais **1/6 a 1/2**. **Impróprio**: **soma**.
+- Impróprio exige conduta **dolosa** e desígnios **autônomos**, inclusive com dolo **eventual**.
+- Só resultados **culposos**: sempre próprio.
+- O aumento **não** passa da **soma**.
+- **Tema 1.192**: patrimônios diferentes, concurso formal, mesmo na mesma família.
+- **Latrocínio** com uma subtração e duas mortes: crime **único**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Em uma só ação, um assaltante recolhe os celulares de quatro passageiros de um ônibus. Segundo o STJ, há
+a) um só roubo, com quatro vítimas.
+b) quatro roubos em concurso formal.
+c) quatro roubos em concurso material.
+d) quatro roubos em continuidade delitiva.
+e) um roubo consumado e três tentados.
+= B | É a orientação do Tema 1.192. A conduta é uma, e foram atingidos patrimônios diferentes.
+:::
+
+:::cp ce
+O roubo de bens pertencentes a pessoas da mesma família, com uma só conduta, é sempre crime único.
+= E | Errado. Pelo Tema 1.192, patrimônios diferentes geram concurso formal, ainda que as vítimas sejam da mesma família.
+:::
+
+:::cp ce
+No concurso formal, os crimes podem ser idênticos ou diferentes.
+= C | Certo. O art. 70 usa a expressão "idênticos ou não". Fala-se em concurso homogêneo e heterogêneo.
+:::
+
+:::cp me
+Dirigindo com imprudência, um motorista causa lesão em duas pessoas no mesmo acidente. Pelo Código Penal, aplica-se
+a) uma das penas, aumentada de um sexto até metade.
+b) a soma das duas penas.
+c) uma das penas, aumentada até o triplo.
+d) uma das penas, sem aumento.
+e) a pena do crime doloso, com redução.
+= A | Os dois resultados são culposos e vieram de uma só conduta. É concurso formal próprio.
+:::
+
+:::cp ce
+Para a soma das penas no concurso formal, a conduta precisa ser dolosa.
+= C | Certo. O art. 70 exige ação ou omissão dolosa e crimes resultantes de desígnios autônomos.
+:::
+
+:::cp me
+O concurso formal próprio e o impróprio diferenciam-se
+a) pelo número de condutas, que é maior no segundo.
+b) pela gravidade dos crimes, que é maior no primeiro.
+c) pela presença de desígnios autônomos no segundo.
+d) pela quantidade de agentes.
+e) pela identidade dos crimes, exigida no primeiro.
+= C | A conduta é única nos dois. O que muda é a vontade dirigida a cada resultado.
+:::

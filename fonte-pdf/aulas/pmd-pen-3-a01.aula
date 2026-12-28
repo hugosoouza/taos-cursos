@@ -1,0 +1,245 @@
+---
+id: pmd-pen-3-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 01
+total: 44
+rotulo: Aula
+titulo: Concurso de crimes I: noções e concurso material
+tempo: 60
+objetivos: Diferenciar concurso de pessoas e concurso de crimes ; Conhecer os sistemas de aplicação das penas ; Aplicar o concurso material do art. 69 ; Reconhecer situações de crime único
+cobre: 975-3:1
+---
+# Introdução
+
+Há quem não se contente com um só crime. O sujeito furta o carro, foge na contramão, ameaça o frentista e ainda desacata a guarnição. No fim da noite, a ocorrência parece cardápio de restaurante. A pergunta do Direito Penal é: como se faz a **conta** dessa mesa?
+
+A resposta está no **concurso de crimes**, tratado nos arts. 69 a 72 do Código Penal. Nesta aula ficam as noções gerais e o **concurso material**. Nas duas próximas, o concurso formal e o crime continuado. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Material** (69): **várias** condutas, vários crimes. As penas são **somadas**.
+- **Formal** (70): **uma** conduta, vários crimes. Uma pena **aumentada**, ou soma, se houver desígnios autônomos.
+- **Continuado** (71): várias condutas, crimes da **mesma espécie** em sequência. Uma pena **aumentada**.
+- Reclusão e detenção somadas: executa-se **primeiro** a **reclusão**.
+- **Multas**: aplicadas distinta e **integralmente** (72).
+:::
+
+# Pessoas ou crimes
+
+Os nomes são parecidos, e o que se multiplica é diferente.
+
+| | Concurso de **pessoas** | Concurso de **crimes** |
+|---|---|---|
+| O que há de sobra | **agentes** | **crimes** |
+| Artigos | 29 a 31 | 69 a 72 |
+| Exemplo | três homens em um roubo | um homem em três roubos |
+
+Os dois podem aparecer juntos: três pessoas que praticam três roubos estão em concurso de pessoas **e** de crimes.
+
+Para escolher a regra, faça duas perguntas, nesta ordem.
+
+| Pergunta | Resposta | Caminho |
+|---|---|---|
+| Quantas **condutas**? | **uma** | concurso **formal** |
+| Quantas **condutas**? | **mais de uma** | material ou continuado |
+| São da **mesma espécie**, em condições semelhantes e com o mesmo plano? | **sim** | crime **continuado** |
+| São da **mesma espécie**, em condições semelhantes e com o mesmo plano? | **não** | concurso **material** |
+
+:::macete Conte as condutas, não os resultados
+Uma bomba que mata cinco pessoas é **uma** conduta com **cinco** resultados. Cinco disparos em cinco casas diferentes são **cinco** condutas. A conta começa pelo que o agente **fez**.
+:::
+
+:::cp ce
+No concurso formal, há uma só ação ou omissão e dois ou mais crimes.
+= C | Certo. É o que diz o art. 70 do CP. No concurso material, do art. 69, há mais de uma conduta.
+:::
+
+# O que é uma conduta só
+
+Conduta não é sinônimo de **ato**. Dez socos seguidos na mesma vítima são dez atos e **uma** conduta de lesão corporal.
+
+| Situação | Quantas condutas |
+|---|---|
+| vários golpes, no mesmo contexto, com o mesmo objetivo | **uma** |
+| um disparo que atinge duas pessoas | **uma** |
+| furto pela manhã e outro à noite, em lojas diferentes | **duas** |
+| ameaçar vários passageiros e recolher tudo, em um só contexto | **uma**, para fins de concurso formal, segundo o STJ |
+
+:::exemplo Dez pacotes na mochila
+Uma mulher entra no mercado e coloca na mochila **dez** produtos, um depois do outro. São dez movimentos, na mesma loja, em minutos, com um só propósito. Há **um** furto.
+:::
+
+# Quando não há concurso de crimes
+
+Antes de somar penas, é preciso ver se existe mesmo mais de um **crime**. Há casos em que a lei ou a lógica do Direito reconhece um crime só.
+
+| Hipótese | Como funciona | Exemplo |
+|---|---|---|
+| **Consunção** | o crime-meio é **absorvido** pelo crime-fim | arrombar a porta para furtar: o dano fica no **furto qualificado** |
+| Crime **progressivo** | passa por um menor para chegar ao maior | ferir para **matar** |
+| Tipo **misto alternativo** | vários verbos no mesmo contexto, **um** crime | **transportar** e **guardar** a mesma droga |
+| Crime **complexo** | a lei une dois fatos em um tipo | **roubo**: subtração mais violência ou ameaça |
+
+:::pegadinha Embriaguez e falta de habilitação
+Dirigir embriagado **e** sem habilitação, gerando perigo de dano, são **dois** crimes. A **Súmula 664 do STJ** afasta a consunção entre os arts. **306** e **309** do CTB. Um não é meio para o outro.
+:::
+
+:::cp me
+Um homem arromba a janela de uma casa e subtrai uma televisão. Em regra, ele responde por
+a) furto simples e dano, em concurso material.
+b) dano qualificado, apenas.
+c) furto e dano, em crime continuado.
+d) furto qualificado, que absorve o dano.
+e) roubo, pelo uso de força contra a janela.
+= D | A destruição do obstáculo já qualifica o furto (art. 155, § 4º, I). Força contra coisa não caracteriza roubo.
+:::
+
+# Sistemas de aplicação das penas
+
+São as técnicas usadas para chegar à pena final.
+
+| Sistema | Como faz | Onde aparece |
+|---|---|---|
+| **Cúmulo material** | **soma** as penas | concurso **material**, formal **impróprio** e **multas** |
+| **Exasperação** | aplica **uma** pena, **aumentada** | concurso formal **próprio** e crime **continuado** |
+| **Absorção** | a mais grave **engole** as outras | sem previsão nos arts. 69 a 71 |
+
+:::exemplo A diferença em anos
+Dois crimes, com penas de **6** e de **4** anos. Pelo **cúmulo material**: 6 mais 4, igual a **10 anos**. Pela **exasperação** mínima, de 1/6: 6 mais 1, igual a **7 anos**. O enquadramento muda a vida do condenado.
+:::
+
+:::cp ce
+O sistema da exasperação consiste em somar integralmente as penas de todos os crimes.
+= E | Errado. Essa é a descrição do cúmulo material. Na exasperação, aplica-se uma só pena, com aumento.
+:::
+
+# Concurso material
+
+:::doc Código Penal, art. 69
+Art. 69 - Quando o agente, mediante **mais de uma** ação ou omissão, pratica **dois ou mais** crimes, **idênticos ou não**, aplicam-se **cumulativamente** as penas privativas de liberdade em que haja incorrido. No caso de aplicação cumulativa de penas de reclusão e de detenção, executa-se **primeiro aquela**.
+§ 1º - Na hipótese deste artigo, quando ao agente tiver sido aplicada pena privativa de liberdade, **não suspensa**, por um dos crimes, para os demais será **incabível** a substituição de que trata o art. 44 deste Código.
+§ 2º - Quando forem aplicadas penas **restritivas de direitos**, o condenado cumprirá **simultaneamente** as que forem **compatíveis** entre si e **sucessivamente** as demais.
+:::
+
+Também é chamado de concurso **real**. Os requisitos são dois: **pluralidade de condutas** e **pluralidade de crimes**.
+
+| Espécie | Crimes | Exemplo |
+|---|---|---|
+| **Homogêneo** | **idênticos** | dois homicídios, em dias e por motivos diferentes |
+| **Heterogêneo** | **diferentes** | furto e, depois, lesão corporal |
+
+:::exemplo O carro furtado
+Na madrugada, um homem **furta** um carro. Dois dias depois, usa o veículo para **atropelar**, de propósito, um desafeto. São duas condutas, com fins diferentes. Responde por **furto** e **homicídio**, com penas **somadas**.
+:::
+
+:::atencao Cada crime tem a sua dosimetria
+O juiz calcula a pena de **cada** crime separadamente, com as três fases. Só depois **soma**. Assim, o tribunal pode rever a pena de um deles sem refazer tudo.
+:::
+
+:::cp me
+Em janeiro, um homem estuprou uma pessoa. Em julho, por vingança, matou um antigo sócio. Pelos dois fatos, as penas serão
+a) unificadas, com aumento de 1/6 a 1/2, por concurso formal.
+b) unificadas, com aumento de 1/6 a 2/3, por crime continuado.
+c) substituídas pela mais grave, por absorção.
+d) somadas, por concurso material homogêneo.
+e) somadas, por concurso material heterogêneo.
+= E | São duas condutas e dois crimes diferentes, sem relação entre si. Homogêneo seria o concurso de crimes idênticos.
+:::
+
+# Regras dos parágrafos
+
+Os dois parágrafos do art. 69 resolvem questões práticas.
+
+| Situação | Regra |
+|---|---|
+| um crime recebeu **prisão não suspensa** | os outros **não** podem ser trocados por restritiva de direitos (§ 1º) |
+| duas restritivas **compatíveis** | cumpridas **ao mesmo tempo** (§ 2º) |
+| duas restritivas **incompatíveis** | cumpridas **uma depois da outra** (§ 2º) |
+
+:::exemplo Pagar e prestar serviço
+Um condenado recebeu **prestação pecuniária** por um crime e **serviços à comunidade** por outro. Pagar uma quantia não atrapalha o trabalho no hospital. As duas são **compatíveis** e correm juntas.
+:::
+
+# Efeitos em benefícios processuais
+
+Somar crimes também muda o caminho do processo.
+
+| Tema | Regra |
+|---|---|
+| **Juizado Especial Criminal** | considera-se a **soma** das penas máximas (concurso material) ou a máxima com o **aumento** (formal e continuado), segundo o STJ |
+| **Suspensão condicional do processo** | não cabe se a pena mínima, com a soma ou o aumento, passar de **1 ano** (**Súmula 243 do STJ**) |
+| **Prescrição** | conta-se para **cada** crime, isoladamente (art. **119**) |
+
+:::exemplo Dois crimes pequenos
+Um homem ameaça o vizinho (pena máxima de **6 meses**) e, em outro dia, danifica o portão dele (pena máxima de **6 meses**). A soma é de **1 ano**, abaixo do teto de **2 anos** do Juizado. O caso continua no Juizado Especial Criminal.
+:::
+
+:::cp ce
+Para a suspensão condicional do processo, a pena mínima de cada crime é analisada isoladamente, mesmo em concurso material.
+= E | Errado. Pela Súmula 243 do STJ, considera-se a soma, no concurso material, ou o aumento, no formal e no continuado. O limite é de um ano.
+:::
+
+# Resumo em pontos-chave
+
+- **Pessoas**: vários agentes. **Crimes**: vários delitos.
+- Primeiro conte as **condutas**. Depois, os crimes.
+- **Consunção** e tipo misto podem deixar **um** crime só.
+- **Cúmulo material** soma. **Exasperação** aumenta uma pena.
+- **Art. 69**: mais de uma conduta, penas **somadas**, **reclusão** primeiro.
+- **Homogêneo**: crimes iguais. **Heterogêneo**: diferentes.
+- **Súmula 243**: soma ou aumento contam para a suspensão do processo.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+No concurso material com penas de reclusão e de detenção,
+a) executa-se primeiro a reclusão.
+b) executa-se primeiro a detenção.
+c) as duas são executadas ao mesmo tempo.
+d) a detenção é absorvida pela reclusão.
+e) o condenado escolhe a ordem.
+= A | É a parte final do caput do art. 69 do Código Penal.
+:::
+
+:::cp ce
+O concurso material exige que os crimes praticados sejam idênticos.
+= E | Errado. O art. 69 fala em crimes idênticos ou não. No primeiro caso, ele é homogêneo, e no segundo, heterogêneo.
+:::
+
+:::cp ce
+Um condenado pode cumprir ao mesmo tempo duas penas restritivas de direitos compatíveis entre si.
+= C | Certo. É a regra do art. 69, § 2º. As incompatíveis são cumpridas em sequência.
+:::
+
+:::cp me
+Um motorista embriagado e sem habilitação é flagrado dirigindo de forma perigosa. Segundo súmula do STJ, entre os crimes dos arts. 306 e 309 do CTB
+a) há absorção da embriaguez pela falta de habilitação.
+b) não há consunção.
+c) há absorção da falta de habilitação pela embriaguez.
+d) há crime único de trânsito.
+e) há crime continuado, por serem da mesma lei.
+= B | É a Súmula 664. Os crimes são autônomos, e nenhum é meio necessário para o outro.
+:::
+
+:::cp ce
+Vários socos desferidos em sequência contra a mesma vítima, no mesmo contexto, configuram um só crime de lesão corporal.
+= C | Certo. São vários atos de uma só conduta. O número de golpes pode influir na pena, sem multiplicar os crimes.
+:::
+
+:::cp me
+O sistema aplicado ao concurso material é o
+a) da exasperação, com aumento de 1/6 até metade.
+b) da absorção, com a pena mais grave.
+c) do cúmulo material, com soma das penas.
+d) da exasperação, com aumento de 1/6 a 2/3.
+e) da compensação entre as penas.
+= C | O art. 69 manda aplicar as penas cumulativamente. A exasperação vale para o concurso formal próprio e o crime continuado.
+:::
