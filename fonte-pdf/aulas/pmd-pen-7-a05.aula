@@ -1,0 +1,214 @@
+---
+id: pmd-pen-7-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a incolumidade pública
+etapa: 05
+total: 6
+rotulo: Aula
+titulo: Falsificação de alimentos, bebidas e medicamentos (arts. 272 a 281)
+tempo: 60
+objetivos: Separar os arts. 272 e 273 ; Aplicar o Tema 1.003 do STF ; Reconhecer os crimes dos arts. 274 a 280 ; Relacionar com a Lei 8.137/1990
+cobre: 975-7:5
+---
+# Introdução
+
+A garrafa é de uísque escocês, o rótulo é impecável e o preço é de refrigerante. Alguém está sendo enganado, e o **fígado** costuma descobrir antes do comprador.
+
+Falsificar o que as pessoas **comem**, **bebem** ou usam para se **tratar** é crime contra a saúde de todos. O art. **273** é a estrela da aula, por ser **hediondo** e ter uma pena que o **STF** precisou examinar. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **272**: alimento e **bebida**. **4 a 8 anos** e multa. **Não** é hediondo.
+- **273**: remédio, cosmético, saneante. **10 a 15 anos** e multa. **Hediondo**.
+- **273, § 1º-B, I** (sem registro): pena de **1 a 3 anos** (Tema **1.003**).
+- **279** e **281**: revogados.
+- **280**: remédio em desacordo com a **receita**.
+:::
+
+# Alimentos e bebidas
+
+:::doc Código Penal, art. 272
+Art. 272 - **Corromper, adulterar, falsificar ou alterar** substância ou produto alimentício **destinado a consumo**, tornando-o **nocivo à saúde** ou **reduzindo-lhe o valor nutritivo**: Pena - reclusão, de 4 (quatro) a 8 (oito) anos, e multa. § 1º-A - Incorre nas penas deste artigo quem fabrica, **vende**, expõe à venda, importa, tem em **depósito** para vender ou, de qualquer forma, distribui ou entrega a consumo [...] o produto falsificado, corrompido ou adulterado. § 1º - Está sujeito às mesmas penas quem pratica as ações previstas neste artigo em relação a **bebidas, com ou sem teor alcoólico**.
+:::
+
+O tipo exige um **efeito** no produto: ficar **nocivo** ou **perder valor nutritivo**. A forma culposa tem detenção de **1 a 2 anos** e multa.
+
+| Fato | Enquadramento a examinar |
+|---|---|
+| uísque misturado com álcool **impróprio**, com risco à saúde | art. **272**, § 1º |
+| leite com **água**, perdendo nutrientes | art. **272** |
+| vinho barato, próprio para consumo, com rótulo de marca **cara** | **fraude no comércio**, crime contra a marca ou contra o consumidor |
+| produto apenas **vencido** na prateleira | Lei **8.137/1990**, art. 7º, IX, se provada a impropriedade |
+
+:::exemplo O bar do metanol
+**Everton** compra garrafas vazias de marcas famosas e as enche com bebida clandestina, que contém **metanol**. Vende a bares. Três clientes são internados. Examina-se o art. **272**, § 1º, e o resultado: na forma dolosa, **lesão grave** aumenta a pena em **metade**, e a **morte** leva ao **dobro** (arts. 258 e 285).
+:::
+
+:::pegadinha Projeto não é lei
+Em **8/12/2026**, o Senado aprovou, com mudanças, projeto que torna **hedionda** a falsificação de alimentos e bebidas em casos graves (PL 5.807/2025). O texto **voltou à Câmara**. Enquanto não virar lei, o art. **272** segue **fora** do rol dos hediondos.
+:::
+
+:::cp ce
+A falsificação de bebida alcoólica, tornando-a nociva à saúde, sujeita o autor às penas do art. 272 do Código Penal.
+= C | Certo. O § 1º estende as penas às bebidas, com ou sem teor alcoólico. A nocividade ou a redução do valor nutritivo é elemento do crime.
+:::
+
+# Medicamentos e produtos equiparados
+
+:::doc Código Penal, art. 273, caput e §§ 1º e 1º-A
+Art. 273 - **Falsificar, corromper, adulterar ou alterar** produto destinado a fins **terapêuticos ou medicinais**: Pena - reclusão, de 10 (dez) a 15 (quinze) anos, e multa. § 1º - Nas mesmas penas incorre quem **importa, vende, expõe à venda, tem em depósito para vender** ou, de qualquer forma, distribui ou entrega a consumo o produto falsificado, corrompido, adulterado ou alterado. § 1º-A - Incluem-se entre os produtos a que se refere este artigo os **medicamentos**, as matérias-primas, os insumos farmacêuticos, os **cosméticos**, os **saneantes** e os de uso em **diagnóstico**.
+:::
+
+Sim, a lei coloca **batom** e **desinfetante** falsificados na mesma lista do remédio. A doutrina critica, mas a letra do § 1º-A é objetiva.
+
+## O § 1º-B
+
+Pune as condutas de **importar, vender, expor, ter em depósito ou distribuir** produto que **não** foi falsificado, mas está irregular:
+
+| Inciso | Produto |
+|---|---|
+| **I** | **sem registro**, quando exigível, na vigilância sanitária |
+| **II** | em desacordo com a **fórmula** registrada |
+| **III** | sem as características de **identidade e qualidade** |
+| **IV** | com **redução** do valor terapêutico |
+| **V** | de **procedência ignorada** |
+| **VI** | adquirido de estabelecimento **sem licença** sanitária |
+
+## A pena no STF
+
+:::juris STF, Tema 1.003
+No RE 979.962, julgado em **24/3/2021**, o **STF** declarou **inconstitucional** a pena de 10 a 15 anos para o art. 273, § 1º-B, **I**: importar, vender, expor à venda, ter em depósito ou distribuir produto **sem registro**. Para essa hipótese, voltou a valer a pena **original** do art. 273: reclusão de **1 a 3 anos** e multa.
+:::
+
+E os outros incisos? Aqui há **divergência**:
+
+- O **STJ**, no HC 239.363, de **2015**, considerou desproporcional a pena na hipótese do inciso **V** e aplicou a do **tráfico** de drogas.
+- No **STF**, decisão individual do ministro Alexandre de Moraes, de **4/6/2025** (RE 1.553.774), afirmou que o Tema 1.003 se limita ao inciso **I** e **não** alcança o V.
+
+Para a prova objetiva, guarde a tese firme: **inciso I, 1 a 3 anos e multa**.
+
+:::exemplo A caneta emagrecedora
+**Conceição** vende por rede social "canetas para emagrecer" trazidas do exterior, **sem registro** no Brasil. Se o produto é o que o rótulo diz e só falta o registro: § 1º-B, **I**, com pena de **1 a 3 anos**. Se as canetas são **falsas**, com outra substância: § 1º, com pena de **10 a 15 anos**.
+:::
+
+:::cp me
+Segundo o STF, quem importa para venda medicamento sem registro no órgão sanitário fica sujeito à pena de reclusão, de
+a) 1 a 3 anos, e multa.
+b) 2 a 5 anos, sem multa.
+c) 4 a 8 anos, e multa.
+d) 5 a 15 anos, e multa.
+e) 10 a 15 anos, e multa.
+= A | É a tese do Tema 1.003, que devolveu vigência à pena original do art. 273 para a hipótese do § 1º-B, I. A faixa de dez a quinze anos continua para a falsificação do caput.
+:::
+
+## Hediondo
+
+O art. 1º, **VII-B**, da Lei 8.072/1990 cita o art. 273, caput e §§ 1º, 1º-A e 1º-B. A forma **culposa**, com detenção de **1 a 3 anos** e multa, **não** é hedionda.
+
+:::cp ce
+A forma culposa do crime do art. 273 do Código Penal é hedionda.
+= E | Errado. O rol da Lei 8.072/1990 não menciona o § 2º, que trata da culpa. A forma dolosa de falsificação está no inciso VII-B.
+:::
+
+# Os artigos vizinhos
+
+| Artigo | Conduta | Pena |
+|---|---|---|
+| **274** | usar no fabrico substância **não permitida** (corante, conservante) | 1 a 5 anos, e multa |
+| **275** | **rótulo** que anuncia substância inexistente ou em quantidade menor | 1 a 5 anos, e multa |
+| **276** | **vender** ou ter em depósito produto dos arts. 274 e 275 | 1 a 5 anos, e multa |
+| **277** | vender ou ter em depósito **substância destinada à falsificação** | 1 a 5 anos, e multa |
+| **278** | fabricar ou vender **coisa nociva**, não alimentar nem medicinal | detenção, 1 a 3 anos, e multa |
+| **280** | fornecer remédio em **desacordo com a receita** | detenção, 1 a 3 anos, ou multa |
+
+- **279** (substância avariada): **revogado** pela Lei 8.137/1990.
+- **281** (entorpecentes): **revogado** em 1976. Hoje, Lei **11.343/2006**.
+- Os arts. **278** e **280** têm forma **culposa**: detenção de 2 meses a 1 ano.
+
+:::exemplo Quatro produtos na mesma loja
+**1.** Biscoito colorido com **corante proibido**: art. **274** para quem fabrica. **2.** Suplemento cujo rótulo promete **30 g** de proteína e entrega **5 g**: art. **275**. **3.** Brinquedo pintado com tinta **tóxica**: art. **278**. **4.** Farmacêutico que entrega dose **dobrada** da prescrita: art. **280**.
+:::
+
+:::pegadinha Trocar pelo genérico
+A troca do medicamento de referência pelo **genérico**, feita pelo farmacêutico nos limites da legislação sanitária, é permitida. Não há "desacordo com a receita" no sentido penal.
+:::
+
+:::cp me
+O rótulo de um suplemento informa quantidade de substância muito maior que a existente no produto. O crime próprio é o do
+a) art. 273, falsificação de produto medicinal.
+b) art. 280, medicamento em desacordo com a receita.
+c) art. 270, envenenamento.
+d) art. 275, invólucro ou recipiente com falsa indicação.
+e) art. 268, infração de medida sanitária.
+= D | O art. 275 pune quem indica, no recipiente, substância inexistente ou em quantidade menor que a mencionada. O conteúdo não precisa ser nocivo.
+:::
+
+# Relações de consumo
+
+A Lei **8.137/1990**, no art. **7º, IX**, pune quem vende ou expõe à venda mercadoria em condições **impróprias ao consumo**: detenção de **2 a 5 anos, ou multa**. Aceita a forma **culposa**.
+
+:::juris Produto vencido precisa de perícia
+No HC 412.180, de Santa Catarina, de 2017, o **STJ** afirmou que o prazo de validade **vencido**, sozinho, **não** basta para o crime. É preciso **perícia** que mostre a impropriedade real do produto.
+:::
+
+:::atencao Apreensão de bebida ou remédio suspeito
+Não jogue nada fora. Lacre e **identifique** cada lote, com foto do rótulo, da tampa e do selo. Registre a **temperatura** de guarda, os equipamentos de envase, rótulos soltos e garrafas vazias. Sem amostra preservada, a **perícia** fica impossível. Havendo pessoa intoxicada, informe o **hospital** sobre o produto.
+:::
+
+# Resumo em pontos-chave
+
+- **272**: alimento e bebida; **4 a 8**; exige nocividade ou perda nutritiva.
+- **273**: medicinal; **10 a 15**; **hediondo**.
+- § 1º-A: cosmético e saneante **também**.
+- § 1º-B, I: **1 a 3 anos** (Tema 1.003).
+- **274 a 277**: 1 a 5 anos e multa.
+- Vencido: exige **perícia** (STJ).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Os cosméticos estão incluídos entre os produtos protegidos pelo art. 273 do Código Penal.
+= C | Certo. O § 1º-A cita medicamentos, matérias-primas, insumos farmacêuticos, cosméticos, saneantes e produtos de uso em diagnóstico.
+:::
+
+:::cp me
+A falsificação de medicamento, na forma do caput do art. 273, é
+a) crime comum, com reclusão de 1 a 3 anos.
+b) contravenção penal.
+c) crime hediondo, com reclusão de 10 a 15 anos e multa.
+d) crime hediondo, com reclusão de 4 a 8 anos.
+e) crime punido apenas com multa.
+= C | A decisão do STF no Tema 1.003 tratou do produto sem registro, do § 1º-B, I. A falsificação do caput manteve a pena e está no rol dos hediondos.
+:::
+
+:::cp ce
+Segundo o STJ, o simples vencimento do prazo de validade dispensa a perícia para a condenação por venda de produto impróprio ao consumo.
+= E | Errado. O tribunal exige prova pericial da impropriedade. A presunção do Código de Defesa do Consumidor não resolve, sozinha, a questão penal.
+:::
+
+:::cp me
+Fornecer medicamento em desacordo com a receita médica
+a) é crime hediondo.
+b) é crime e admite a forma culposa.
+c) foi revogado pela Lei 8.137/1990.
+d) só é crime se causar a morte do paciente.
+e) é fato que só interessa ao conselho profissional.
+= B | O art. 280 prevê detenção, de um a três anos, ou multa, e seu parágrafo único pune a culpa. O artigo revogado pela Lei 8.137/1990 foi o 279.
+:::
+
+:::cp ce
+A lei em vigor já inclui a falsificação de bebidas entre os crimes hediondos.
+= E | Errado. O projeto aprovado pelo Senado em dezembro de 2026 voltou à Câmara. O art. 272 não consta do rol da Lei 8.072/1990.
+:::
+
+:::cp ce
+O depósito, para venda, de substância destinada à falsificação de produto medicinal é crime.
+= C | Certo. A conduta está no art. 277 do Código Penal, com pena de reclusão, de um a cinco anos, e multa.
+:::
