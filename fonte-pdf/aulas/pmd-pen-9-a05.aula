@@ -1,0 +1,220 @@
+---
+id: pmd-pen-9-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a fé pública
+etapa: 05
+total: 10
+rotulo: Aula
+titulo: Falsidade previdenciária e documento particular (arts. 297 e 298)
+tempo: 60
+objetivos: Aplicar os §§ 3º e 4º do art. 297 ; Reconhecer o documento particular ; Enquadrar o cartão clonado ; Resolver a relação com o estelionato
+cobre: 975-9:5
+---
+# Introdução
+
+A empregada trabalhou seis anos. Na carteira, constam dois. Os outros quatro se perderam em algum lugar entre a boa vontade do patrão e a conta do INSS. A lei trata essa omissão no mesmo artigo de quem **falsifica documento público**.
+
+A aula completa o art. **297** e passa ao **298**, do documento **particular**, onde mora o **cartão clonado**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **297, § 3º**: **inserir** dado falso em folha de pagamento, CTPS ou documento contábil, para a **previdência**.
+- **297, § 4º**: **omitir** nome, remuneração ou vigência do contrato.
+- Mesmas penas do caput: **2 a 6 anos** e multa.
+- **298**: documento **particular**. **1 a 5 anos** e multa.
+- **Cartão** de crédito ou débito = documento **particular**.
+- Falso que se esgota no golpe: absorvido pelo **estelionato** (Súmula **17** do STJ).
+:::
+
+# Documentos para a previdência
+
+:::doc Código Penal, art. 297, §§ 3º e 4º
+§ 3º Nas mesmas penas incorre quem **insere ou faz inserir**: I - na **folha de pagamento** ou em documento de informações destinado a fazer prova perante a previdência social, **pessoa que não possua a qualidade** de segurado obrigatório; II - na **Carteira de Trabalho** e Previdência Social do empregado ou em documento que deva produzir efeito perante a previdência social, **declaração falsa** ou diversa da que deveria ter sido escrita; III - em **documento contábil** ou outro relacionado com as obrigações da empresa perante a previdência social, declaração falsa ou diversa da que deveria ter constado. § 4º Nas mesmas penas incorre quem **omite**, nos documentos mencionados no § 3º, nome do segurado e seus dados pessoais, a **remuneração**, a **vigência** do contrato de trabalho ou de prestação de serviços.
+:::
+
+| Conduta | Parágrafo |
+|---|---|
+| pôr na folha pessoa que **não** trabalha ali, para gerar benefício | **§ 3º, I** |
+| anotar na carteira **salário menor** que o pago | **§ 3º, II** |
+| lançar dado falso na contabilidade previdenciária | **§ 3º, III** |
+| **não** anotar o vínculo ou o período | **§ 4º** |
+
+As figuras vieram com a Lei **9.983/2000**. Embora o artigo se chame "falsificação de documento público", nos §§ 3º e 4º o que é falso é o **conteúdo**: a doutrina os trata como falsidade **ideológica**, posta aqui por escolha do legislador.
+
+:::exemplo Quatro anos que sumiram
+**Conceição** trabalhou de 2020 a 2026. O patrão anotou só os dois últimos anos e pagava "por fora". A **omissão** da vigência do contrato leva ao exame do § **4º**. Se ele anota salário de R$ 1.700,00 e paga R$ 3.000,00, a declaração **falsa** é a do § **3º, II**.
+:::
+
+:::pegadinha Sonegar a contribuição é outro crime
+Se a omissão serve para **reduzir ou suprimir** a contribuição previdenciária, examina-se a **sonegação** do art. **337-A**. Se o desconto foi feito do empregado e **não repassado**, a **apropriação indébita previdenciária** do art. **168-A**. O falso que só serviu de meio pode ser absorvido.
+:::
+
+## Quem julga
+
+:::juris Mudança no STJ
+No CC 135.200, de São Paulo, julgado em 22/10/2014, a Terceira Seção do **STJ** passou a entender que a **omissão** de anotação na carteira (art. 297, § 4º) é da **Justiça Federal**, porque o atingido em primeiro lugar é o **Estado**, por meio da previdência.
+:::
+
+:::pegadinha A Súmula 62 continua no catálogo
+A Súmula **62** do STJ diz que cabe à Justiça **Estadual** julgar a **falsa anotação** na carteira de trabalho atribuída à empresa privada. Ela é de **1992**, anterior à Lei 9.983/2000. Se o enunciado **citar a súmula**, responda por ela. Se falar em **omissão**, § 4º e Terceira Seção, a resposta é **Justiça Federal**.
+:::
+
+:::cp me
+Empregador que, dolosamente, deixa de anotar na carteira de trabalho a vigência do contrato do empregado
+a) pratica fato atípico, por ser mera omissão.
+b) responde por falsificação de documento particular.
+c) pode responder com as penas da falsificação de documento público.
+d) responde apenas por infração de trânsito.
+e) responde por falsa identidade.
+= C | O art. 297, § 4º, equipara a omissão do nome, da remuneração ou da vigência do contrato à falsificação do caput, com reclusão de dois a seis anos e multa.
+:::
+
+# Documento particular
+
+:::doc Código Penal, art. 298
+Art. 298 - **Falsificar, no todo ou em parte, documento particular ou alterar documento particular verdadeiro**: Pena - reclusão, de um a cinco anos, e multa. Parágrafo único. Para fins do disposto no caput, equipara-se a documento particular o **cartão de crédito ou débito**. (Incluído pela Lei nº 12.737, de 2012)
+:::
+
+O conceito é por **exclusão**: documento que **não** é público nem equiparado a público.
+
+| Documento | Público ou particular |
+|---|---|
+| contrato de aluguel, recibo, declaração de empresa | **particular** |
+| diploma de faculdade **privada** | a discutir no caso; a **Súmula 104** do STJ trata só da competência |
+| **cartão** de crédito ou débito | **particular**, por equiparação |
+| **nota fiscal** de loja | **particular** |
+| testamento particular | **público**, por equiparação |
+| cheque endossável | **público**, por equiparação |
+
+:::pegadinha O nome engana
+Testamento **particular** é equiparado a documento **público**. Cartão emitido por banco **público** continua sendo documento **particular**. Leia a lei, e não o adjetivo.
+:::
+
+- Falsidade **material**, como no art. 297.
+- **Consumação** com a falsificação apta a enganar.
+- **Não** há aumento de 1/6 para o funcionário no art. 298.
+- **Papel assinado em branco**, preenchido de forma abusiva por quem o recebeu para preencher: em geral, falsidade **ideológica** (299). Se quem preenche **não** tinha autorização alguma, a doutrina aponta a falsidade **material**.
+
+:::cp ce
+O contrato de locação entre dois particulares, com assinatura forjada de um deles, é objeto do art. 298 do Código Penal.
+= C | Certo. O contrato entre particulares é documento particular. Forjar a assinatura atinge a forma do documento, o que caracteriza a falsidade material.
+:::
+
+# Cartão clonado
+
+A Lei **12.737/2012** pôs o cartão no parágrafo único. O **STJ** já aceitava esse enquadramento para fatos anteriores: no REsp 1.578.479, de Santa Catarina, publicado em outubro de 2016, afirmou que a lei apenas deixou **expresso** o que a jurisprudência reconhecia.
+
+| Fato | O que se examina |
+|---|---|
+| **fabricar** cartão com dados alheios | art. **298**, parágrafo único |
+| usar o cartão clonado e **enganar** o vendedor | **estelionato** (171) |
+| usar o cartão clonado em **caixa eletrônico**, sem enganar pessoa | **furto mediante fraude** (155) |
+| usar **só o número** do cartão em site | estelionato por meio eletrônico, conforme o caso; **não** há cartão falsificado |
+
+:::exemplo O laboratório no apartamento
+Em um apartamento, **Everton** mantém gravadora de tarja, trinta cartões **em branco** e dez já gravados com dados de clientes de um posto. Os **dez** cartões prontos permitem o art. **298**. Os cartões em branco e a gravadora são prova do plano, mas o Código não tem crime de **petrecho** para documento particular.
+:::
+
+:::pegadinha Achou o cartão verdadeiro
+Quem usa **cartão verdadeiro** de outra pessoa **não** falsificou nada. O exame é de **furto** ou de **estelionato**, conforme o modo do uso.
+:::
+
+# Falso e estelionato
+
+:::juris Súmula 17 do STJ
+"Quando o falso se **exaure no estelionato**, **sem mais potencialidade lesiva**, é por este absorvido."
+:::
+
+A pergunta prática é: depois do golpe, o documento falso ainda serve para **enganar outras pessoas**?
+
+| Documento após o golpe | Efeito |
+|---|---|
+| ficou com a vítima, útil só àquele negócio | **absorvido** |
+| continua com o golpista, pronto para outros usos | **concurso** de crimes |
+
+:::exemplo Dois golpistas
+**Durval** entrega a uma loja um **cheque** falsificado e leva a mercadoria. O cheque se esgotou no golpe: só **estelionato**. **Everton** aluga um carro com **RG falso** e some com o veículo. O RG continua no bolso, útil para novas fraudes: **soma** do falso com o crime patrimonial.
+:::
+
+:::cp me
+Pessoa falsifica um recibo que só tem utilidade em um único negócio e, com ele, obtém vantagem ilícita da vítima. Segundo a Súmula 17 do STJ,
+a) o estelionato absorve a falsificação.
+b) a falsificação absorve o estelionato.
+c) os dois crimes são sempre somados.
+d) não há crime, pois o recibo é particular.
+e) há apenas contravenção.
+= A | O falso se esgotou no estelionato, sem potencial para novos prejuízos. A súmula manda aplicar só a pena do crime patrimonial.
+:::
+
+# Falsificação para fins eleitorais ou militares
+
+Há versões próprias em outras leis:
+
+| Finalidade | Lei | Pena do documento **público** |
+|---|---|---|
+| **eleitoral** | Código Eleitoral, art. **348** | reclusão, 2 a 6 anos, e multa |
+| contra a **administração militar** | CPM, art. **311** | reclusão, 2 a 6 anos |
+
+O documento **particular** com fim eleitoral está no art. **349** do Código Eleitoral, com reclusão de até **5 anos** e multa. A finalidade desloca o crime para a Justiça especializada.
+
+:::atencao Apreensão de cartões e papéis
+Conte e relacione: cartões **gravados**, em branco, com nomes diferentes, leitoras, computadores, listas de senhas. Confira se o **nome impresso** bate com os dados da tarja, tarefa para a **perícia**. Guarde cada item em separado. Para carteira de trabalho, fotografe as páginas de **contrato** e anote testemunhas do período real de trabalho.
+:::
+
+# Resumo em pontos-chave
+
+- **§ 3º**: inserir falso. **§ 4º**: omitir. Previdência.
+- Omissão na CTPS: **Justiça Federal** (CC 135.200).
+- Súmula **62**: falsa anotação, Justiça Estadual.
+- **298**: particular, **1 a 5 anos**, sem +1/6.
+- Cartão = **particular**; testamento particular = **público**.
+- Falso exaurido no golpe: **Súmula 17**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A clonagem de cartão de débito é tratada pelo Código Penal como falsificação de documento particular.
+= C | Certo. O art. 298, parágrafo único, equipara o cartão de crédito ou débito a documento particular. A pena é de reclusão, de um a cinco anos, e multa.
+:::
+
+:::cp me
+Incluir na folha de pagamento, para gerar prova perante a previdência, pessoa que nunca trabalhou na empresa corresponde
+a) ao art. 298, falsificação de documento particular.
+b) ao art. 293, papéis públicos.
+c) ao art. 307, falsa identidade.
+d) a fato atípico, por se tratar de documento da empresa.
+e) à figura equiparada do art. 297, § 3º, I, do Código Penal.
+= E | O dispositivo pune inserir, na folha de pagamento ou em documento destinado à previdência, pessoa que não possua a qualidade de segurado obrigatório.
+:::
+
+:::cp ce
+O art. 298 do Código Penal prevê aumento de um sexto para o funcionário público que se prevalece do cargo.
+= E | Errado. Esse aumento está no art. 297, § 1º, e em outros artigos do título, como o 296 e o 299. O art. 298 não o repete.
+:::
+
+:::cp ce
+Segundo a Terceira Seção do STJ, a omissão de anotação de vínculo na carteira de trabalho é julgada pela Justiça Federal.
+= C | Certo. A orientação foi fixada no CC 135.200, em 2014. O principal atingido é o Estado, por meio da previdência social.
+:::
+
+:::cp me
+Everton usa carteira de identidade falsa para abrir crediário, engana a loja e guarda o documento para futuras compras. O falso
+a) é sempre absorvido pelo estelionato.
+b) é atípico, por ser meio para outro crime.
+c) é punido como contravenção.
+d) não é absorvido, pois mantém potencial para outros golpes.
+e) absorve o estelionato.
+= D | A Súmula 17 do STJ só admite a absorção quando o falso se esgota no estelionato, sem mais potencialidade lesiva. O documento guardado continua apto a enganar.
+:::
+
+:::cp ce
+Quem encontra cartão de crédito verdadeiro e faz compras com ele responde pela falsificação do art. 298.
+= E | Errado. O cartão é autêntico, e nada foi falsificado. O uso indevido deve ser examinado entre os crimes contra o patrimônio.
+:::

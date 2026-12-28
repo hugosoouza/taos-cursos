@@ -1,0 +1,245 @@
+---
+id: pmd-pen-9-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a fé pública
+etapa: 06
+total: 10
+rotulo: Aula
+titulo: Falsidade ideológica (art. 299)
+tempo: 60
+objetivos: Separar falsidade material e ideológica ; Aplicar o art. 299 e seu parágrafo único ; Reconhecer declarações que não configuram o crime ; Conhecer o falso reconhecimento de firma
+cobre: 975-9:6
+---
+# Introdução
+
+O papel é bom, o carimbo é verdadeiro, a assinatura é autêntica. Está tudo certo no documento, menos a **história** que ele conta. Um papel honesto carregando uma mentira: é disso que trata a **falsidade ideológica**.
+
+Nas aulas anteriores, mexia-se na **forma**. Agora, o problema está no **conteúdo**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Omitir** declaração devida, **inserir** ou **fazer inserir** declaração falsa.
+- Exige **finalidade**: prejudicar direito, criar obrigação ou alterar a verdade sobre fato **juridicamente relevante**.
+- Documento **público**: **1 a 5 anos** e multa. **Particular**: **1 a 3 anos** e multa.
+- Funcionário que se prevalece do cargo, ou assentamento de **registro civil**: **+1/6**.
+- Declaração que ainda será **conferida** pela autoridade: em regra, sem crime.
+:::
+
+# O tipo penal
+
+:::doc Código Penal, art. 299
+Art. 299 - **Omitir**, em documento público ou particular, declaração que dele devia constar, ou nele **inserir ou fazer inserir** declaração **falsa ou diversa** da que devia ser escrita, **com o fim de** prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante: Pena - reclusão, de um a cinco anos, e multa, se o documento é público, e reclusão de um a três anos, e multa [...], se o documento é particular. Parágrafo único - Se o agente é **funcionário público**, e comete o crime prevalecendo-se do cargo, ou se a falsificação ou alteração é de **assentamento de registro civil**, aumenta-se a pena de sexta parte.
+:::
+
+| Conduta | Quem costuma praticar | Exemplo |
+|---|---|---|
+| **omitir** | quem redige e deixa de escrever o que devia | certidão que esconde uma penhora |
+| **inserir** | quem **escreve** o documento | servidor que certifica fato que não viu |
+| **fazer inserir** | quem **declara** a outra pessoa, que escreve | comprador que mente ao tabelião na escritura |
+
+No **fazer inserir**, quem escreve pode estar de boa-fé. O tabelião enganado não comete crime. O autor é quem levou a mentira até o papel.
+
+:::exemplo A certidão que não viu nada
+**Durval**, servidor, certifica que entregou uma notificação a **Valdir**. Ele nunca saiu da repartição. O documento é autêntico: foi feito por quem podia fazer, no papel certo. Falso é o **fato** certificado. É falsidade **ideológica** em documento **público**, com aumento de **1/6**, porque Durval se prevaleceu do cargo.
+:::
+
+## Material e ideológica
+
+| | Material (297 e 298) | Ideológica (299) |
+|---|---|---|
+| **O que é falso** | a **forma**, o corpo do documento | o **conteúdo**, a declaração |
+| **O papel** | fabricado ou alterado | verdadeiro |
+| **Quem faz** | quem **não** podia emitir ou alterar | quem **podia** escrever ou declarar |
+| **Prova** | em regra, **perícia** no documento | em regra, outros meios: testemunhas, registros, confronto de dados |
+
+:::macete A pergunta que separa
+Uma pessoa autorizada fez o documento? Se **não**, a falsidade é **material**. Se **sim**, mas ela escreveu mentira, é **ideológica**.
+:::
+
+:::cp ce
+Na falsidade ideológica, o documento é verdadeiro em sua forma, e a mentira está na declaração que ele contém.
+= C | Certo. É o que diferencia o art. 299 dos arts. 297 e 298 do Código Penal. Nestes, o próprio documento é forjado ou alterado.
+:::
+
+# Finalidade e relevância
+
+O dolo não basta. O art. 299 pede um **fim especial**. São três, e qualquer um serve:
+
+- **prejudicar direito** de alguém;
+- **criar obrigação** que não existia;
+- **alterar a verdade** sobre fato **juridicamente relevante**.
+
+Mentira sem importância jurídica não é crime. Quem declara, em cadastro de academia, pesar cinco quilos a menos ofende apenas a balança.
+
+A pessoa também precisa **saber** que a declaração é falsa. O **erro honesto** de data ou de endereço afasta o dolo, e o artigo não tem forma **culposa**.
+
+- **Consumação**: quando o documento fica pronto com a omissão ou a declaração falsa. O **prejuízo** não é exigido: o crime é **formal**.
+- **Tentativa**: possível em inserir e fazer inserir. Na omissão, não.
+
+:::pegadinha O prejuízo não é requisito
+A lei fala em agir **com o fim de** prejudicar. O dano pode nunca acontecer, e o crime já estará completo. Item que exige prejuízo efetivo está errado.
+:::
+
+# Quando a declaração não vale sozinha
+
+O documento precisa ter força para **provar** o fato por si. Se a declaração do particular ainda vai passar por **conferência** da autoridade, a jurisprudência, em geral, não vê o crime do art. 299.
+
+:::juris O currículo Lattes
+No RHC 81.451, do Rio de Janeiro, julgado em 22/8/2017, a Sexta Turma do **STJ** considerou **atípica** a inserção de dado falso em **currículo Lattes**. A página não tinha assinatura digital e seu conteúdo estava sujeito a **verificação**.
+:::
+
+O STJ aplicou ideia parecida em outros casos:
+
+| Caso | Resultado |
+|---|---|
+| **petição** em juízo, com alegação falsa (RHC 70.596, 5ª Turma, 2016) | não é documento para o art. 299 |
+| **declaração** sujeita a confirmação posterior (RHC 46.569, 6ª Turma, 2015) | atípica |
+| declaração falsa de **pobreza** para gratuidade (6ª Turma, 2014) | não é crime |
+
+:::pegadinha Nem toda declaração escapa
+A razão da atipicidade é a **conferência** posterior. Quando a lei dá valor à **declaração** em si, sem conferência obrigatória, o art. 299 volta a ser examinado. A regra depende do documento e do efeito que ele produz.
+:::
+
+:::cp me
+Segundo a Sexta Turma do STJ, a inserção de informação falsa em currículo Lattes sem assinatura digital e sujeito a verificação
+a) configura falsificação de documento público.
+b) configura falsidade ideológica, com aumento de um sexto.
+c) não configura o crime de falsidade ideológica.
+d) configura uso de documento falso.
+e) configura contravenção penal.
+= C | No RHC 81.451, julgado em 22/8/2017, a Turma considerou o fato atípico. O dado podia ser conferido por quem o recebesse e a página não tinha força de documento.
+:::
+
+# As causas de aumento
+
+O parágrafo único traz **duas** hipóteses de **+1/6**. Elas não precisam andar juntas.
+
+| Hipótese | Detalhe |
+|---|---|
+| **funcionário público** | precisa **prevalecer-se do cargo** |
+| **assentamento de registro civil** | vale para **qualquer** autor |
+
+Registro civil é o livro de nascimentos, casamentos e óbitos. Mentir nele atinge o **estado** da pessoa.
+
+:::exemplo Dois registros
+**Renata** pede que o cartório registre o casamento com data **anterior** à real, para receber um benefício, e o oficial, enganado, lança a data. É **fazer inserir**, com aumento de **1/6** pelo registro civil. **Márcio** registra como **seu** o filho de outra pessoa, sabendo que não é o pai. A lei tem crime próprio para isso: art. **242**.
+:::
+
+:::pegadinha Prescrição no registro civil
+Na falsificação ou alteração de **assentamento do registro civil**, a prescrição antes do trânsito em julgado só começa quando o fato se torna **conhecido** (CP, art. 111, **IV**). Nos demais casos do art. 299, vale a regra: conta-se da **consumação**.
+:::
+
+:::juris O efeito que se prolonga
+Na RvCr 5.233, do Distrito Federal, julgada em 13/5/2020, a Terceira Seção do **STJ** decidiu que a prescrição da falsidade ideológica corre da **consumação**. A repetição dos **efeitos** do documento ao longo dos anos não reinicia o prazo.
+:::
+
+:::cp ce
+O aumento de um sexto do art. 299, parágrafo único, só alcança o funcionário público.
+= E | Errado. O parágrafo tem duas hipóteses. Quando a falsidade recai sobre assentamento de registro civil, o aumento incide também para o particular.
+:::
+
+# O falso em casos próximos
+
+| Situação | O que se examina |
+|---|---|
+| omitir vínculo na **carteira de trabalho** | art. **297, § 4º**, visto na aula anterior |
+| funcionário **autorizado** insere dado falso em **sistema** público, por vantagem ou para causar dano | art. **313-A**, de 2 a 12 anos e multa |
+| médico dá **atestado** falso | art. **302**, de 1 mês a 1 ano |
+| folha assinada em **branco**, preenchida contra o combinado | em geral, art. **299** |
+| falsa declaração em documento para fins **eleitorais** | Código Eleitoral, art. **350** |
+| falsidade ideológica contra a **administração militar** | CPM, art. **312** |
+
+O funcionário **autorizado** do art. 313-A é o que tem acesso ao sistema em razão da função. O crime é contra a **administração pública** e será estudado na próxima unidade.
+
+:::atencao O relatório da ocorrência
+A regra vale também para quem escreve o documento. O policial que registra ter visto o que **não viu** insere declaração falsa em documento público. O registro correto separa o que foi **presenciado**, o que foi **relatado** por alguém e o que foi **deduzido**. Se houver erro, corrija por **aditamento**, com data e motivo.
+:::
+
+# Falso reconhecimento de firma
+
+:::doc Código Penal, art. 300
+Art. 300 - Reconhecer, como verdadeira, **no exercício de função pública**, firma ou letra que o não seja: Pena - reclusão, de um a cinco anos, e multa, se o documento é público; e de um a três anos, e multa, se o documento é particular.
+:::
+
+**Firma** é a assinatura. **Letra** é a escrita à mão. O crime é **próprio**: exige quem tenha a função de reconhecer, como o tabelião e o escrevente autorizado.
+
+As penas são **iguais** às do art. 299. É preciso **dolo**: o escrevente enganado por assinatura bem imitada não comete este crime.
+
+:::exemplo O favor no balcão
+O escrevente **Everton** reconhece a assinatura do vendedor em documento de transferência de carro. Ele sabe que o vendedor não assinou, mas atende ao pedido de um amigo. O crime é o do art. **300**. O amigo, que conhece a função e participa do ato, pode responder pelo **mesmo** crime (CP, arts. 29 e 30).
+:::
+
+:::cp me
+Tabelião reconhece, no exercício da função, assinatura que sabe ser falsa em contrato particular. Ele responde por
+a) falsificação de documento particular, com reclusão de dois a seis anos.
+b) falsa identidade, com detenção ou multa.
+c) supressão de documento, com reclusão de um a cinco anos.
+d) fato atípico, por não ter assinado o contrato.
+e) falso reconhecimento de firma, com reclusão de um a três anos e multa.
+= E | É o art. 300 do Código Penal. A pena acompanha a natureza do documento: para o particular, um a três anos; para o público, um a cinco anos.
+:::
+
+# Resumo em pontos-chave
+
+- Papel **verdadeiro**, conteúdo **falso**.
+- **Omitir**, **inserir**, **fazer inserir**.
+- Exige **fim especial** e fato **relevante**.
+- Crime **formal**: sem necessidade de prejuízo.
+- Público: **1 a 5**. Particular: **1 a 3**. Sempre com multa.
+- **+1/6**: funcionário que usa o cargo **ou** registro civil.
+- Declaração sujeita a conferência: em regra, atípica (STJ).
+- Falso reconhecimento de firma: art. **300**, crime próprio.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O crime do art. 299 do Código Penal só se consuma se houver prejuízo efetivo a outra pessoa.
+= E | Errado. O crime é formal. A lei exige a finalidade de prejudicar direito, criar obrigação ou alterar a verdade, e não a ocorrência do dano.
+:::
+
+:::cp me
+Pessoa declara falsamente ao tabelião, que nada sabe, o valor e a data de um negócio, para fraudar direito de terceiro. A mentira é lançada na escritura. A conduta de quem declarou corresponde a
+a) falsificar materialmente documento público.
+b) omitir declaração em documento particular.
+c) usar documento falso, por ter assinado a escritura.
+d) fazer inserir declaração falsa em documento público.
+e) reconhecer firma falsa.
+= D | O documento foi feito por quem podia fazê-lo, e a falsidade está no conteúdo. O declarante usou o tabelião de boa-fé para inserir a mentira.
+:::
+
+:::cp ce
+O art. 299 do Código Penal pune também a forma culposa, quando o declarante se engana por descuido.
+= E | Errado. Não há previsão de forma culposa. O erro honesto sobre data, endereço ou outro dado afasta o dolo exigido pelo tipo.
+:::
+
+:::cp ce
+A pena da falsidade ideológica varia conforme o documento seja público ou particular.
+= C | Certo. Para o documento público, a reclusão é de um a cinco anos. Para o particular, de um a três anos. Nos dois casos há multa.
+:::
+
+:::cp me
+Servidor autorizado insere dado falso em sistema informatizado da Administração, para obter vantagem indevida. O crime em exame é
+a) o de falsa identidade, do art. 307.
+b) o de inserção de dados falsos em sistema de informações, do art. 313-A.
+c) o de falsidade de atestado médico, do art. 302.
+d) o de moeda falsa, do art. 289.
+e) o de supressão de documento, do art. 305.
+= B | O art. 313-A é específico para o funcionário autorizado que atua sobre sistemas ou bancos de dados da Administração. A pena é de dois a doze anos de reclusão e multa.
+:::
+
+:::cp ce
+Segundo a Terceira Seção do STJ, cada novo efeito produzido pelo documento ideologicamente falso reinicia o prazo da prescrição.
+= E | Errado. Na RvCr 5.233, julgada em 13/5/2020, decidiu-se que o prazo corre da consumação. A reiteração dos efeitos não desloca o início da contagem.
+:::
+
+:::cp ce
+O erro que o funcionário comete ao reconhecer firma, enganado por imitação perfeita, configura o crime do art. 300.
+= E | Errado. O art. 300 exige que o funcionário saiba da falsidade da firma ou da letra. Sem essa ciência falta o dolo, e não há forma culposa.
+:::

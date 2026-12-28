@@ -1,0 +1,220 @@
+---
+id: pmd-pen-9-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a fé pública
+etapa: 01
+total: 10
+rotulo: Aula
+titulo: Moeda falsa (art. 289)
+tempo: 60
+objetivos: Entender o que é fé pública ; Aplicar o art. 289 e seus parágrafos ; Usar a Súmula 73 do STJ ; Definir a competência
+cobre: 975-9:1
+---
+# Introdução
+
+Você aceita um pedaço de papel com um bicho desenhado e, em troca, entrega um lanche. Só funciona porque todo mundo **acredita** no papel. Essa confiança coletiva se chama **fé pública**, e ela sustenta o dinheiro, a carteira de motorista, o diploma e a placa do carro.
+
+A primeira aula da unidade trata do crime que abre o título: a **moeda falsa**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Falsificar ou **circular** moeda falsa: reclusão de **3 a 12 anos** e multa.
+- Recebeu de **boa-fé** e repassou **depois de saber**: detenção de **6 meses a 2 anos** e multa.
+- Falsificação **grosseira**: em tese, **estelionato**, na Justiça Estadual (Súmula **73** do STJ).
+- Competência: **Justiça Federal**.
+- **Insignificância**: não se aplica.
+:::
+
+# O que é fé pública
+
+É a confiança que a sociedade deposita em moedas, papéis, documentos, sinais e identidades. Para haver crime de falso, a doutrina aponta quatro requisitos:
+
+| Requisito | Sentido |
+|---|---|
+| **alteração da verdade** | algo falso passa por verdadeiro |
+| **imitação da verdade** | o falso tem de parecer real |
+| **potencial de dano** | capacidade de prejudicar alguém |
+| **dolo** | não há crime contra a fé pública na forma **culposa** no Código |
+
+A falsificação **grosseira**, que não engana ninguém, não ofende a fé pública. Pode ser outro crime ou crime impossível.
+
+:::exemplo A nota de três reais
+**Everton** desenha uma cédula de "R$ 3,00" com o próprio rosto e tenta pagar o estacionamento. Não há imitação da verdade: ninguém confunde. Fica fora do art. **289**.
+:::
+
+# O tipo principal
+
+:::doc Código Penal, art. 289, caput e § 1º
+Art. 289 - **Falsificar, fabricando-a ou alterando-a**, moeda metálica ou papel-moeda de **curso legal no país ou no estrangeiro**: Pena - reclusão, de três a doze anos, e multa. § 1º - Nas mesmas penas incorre quem, por conta própria ou alheia, **importa ou exporta, adquire, vende, troca, cede, empresta, guarda ou introduz na circulação** moeda falsa.
+:::
+
+| Forma | Exemplo |
+|---|---|
+| **fabricar** | imprimir a nota inteira |
+| **alterar** | mudar nota verdadeira para que **valha mais** |
+
+Alterar a nota para que valha **menos**, ou riscá-la, não ajusta o fato ao art. 289.
+
+- **Curso legal**: moeda de aceitação **obrigatória**. Vale o real e também o **dólar**, o euro e outras moedas em vigor no seu país.
+- Moeda **fora de circulação**, como o cruzeiro, não é objeto do crime. Vendê-la como válida pode ser estelionato.
+- **Autor**: qualquer pessoa.
+- **Consumação**: na falsificação, com a **fabricação** ou alteração apta a enganar. Não é preciso usar a nota.
+
+:::cp ce
+A falsificação de dólares norte-americanos praticada no Brasil não configura o crime do art. 289 do Código Penal.
+= E | Errado. O artigo protege a moeda de curso legal no país ou no estrangeiro. O dólar, moeda em vigor em outro país, está abrangido.
+:::
+
+## Quem não falsificou, mas passou adiante
+
+O § 1º é crime de **várias condutas**. Quem compra, guarda e depois gasta as notas no mesmo contexto pratica **um só** crime.
+
+O mais importante é o **dolo**: a pessoa precisa **saber** que a moeda é falsa. **Guardar** já basta, se houver essa ciência. É crime **permanente**, com flagrante possível enquanto a nota estiver guardada.
+
+:::exemplo Quinze notas na mochila
+Na abordagem, **Everton** tem quinze cédulas de R$ 100,00 com a **mesma numeração**, separadas em plástico. Disse que "ganhou de um amigo". A numeração repetida, a quantidade e a forma de guardar são **indícios** de ciência. Examina-se a guarda do § 1º, com a mesma pena de quem fabrica: **3 a 12 anos** e multa.
+:::
+
+:::pegadinha Falsificou e gastou
+O falsário que fabrica as notas e as coloca em circulação responde, segundo a doutrina majoritária, por **um** crime do art. 289. O § 1º fica absorvido, porque gastar é o fim natural de quem falsifica.
+:::
+
+# Recebeu de boa-fé e repassou
+
+:::doc Código Penal, art. 289, § 2º
+§ 2º - Quem, tendo recebido de **boa-fé**, como verdadeira, moeda falsa ou alterada, a **restitui à circulação, depois de conhecer a falsidade**, é punido com detenção, de seis meses a dois anos, e multa.
+:::
+
+É a forma **privilegiada**, bem mais leve. Exige duas etapas, nesta ordem:
+
+| Momento | O que a pessoa sabe |
+|---|---|
+| **recebe** a nota | **não** sabe que é falsa |
+| **repassa** a nota | **já** sabe |
+
+:::exemplo Três clientes e uma nota
+**Bianca** recebe troco com nota falsa, **não percebe** e paga o pão com ela: **sem crime**, falta dolo. **Renata** recebe a nota, é avisada pelo caixa do mercado de que é falsa e, para não ficar no prejuízo, passa na farmácia: **§ 2º**. **Márcio** compra dez notas falsas por metade do preço e as gasta: **§ 1º**, de 3 a 12 anos.
+:::
+
+:::pegadinha Não ficar no prejuízo
+"Passei porque também fui enganado" **não** é desculpa. Desde que a pessoa **sabe** da falsidade, devolver à circulação é crime. O caminho certo é entregar a nota a um **banco**, que a envia ao Banco Central, ou à **polícia**.
+:::
+
+:::cp me
+Comerciante recebe, sem perceber, cédula falsa de R$ 100,00. Avisado da falsidade por um cliente, usa a nota para pagar um fornecedor. Ele responde por
+a) moeda falsa na forma principal, com reclusão de 3 a 12 anos e multa.
+b) forma privilegiada da moeda falsa, com detenção de 6 meses a 2 anos e multa.
+c) estelionato, em qualquer hipótese.
+d) fato atípico, por ter sido vítima.
+e) receptação culposa.
+= B | O art. 289, § 2º, cuida de quem recebeu de boa-fé e restituiu a moeda à circulação depois de conhecer a falsidade. O recebimento inocente explica a pena menor, mas não elimina o crime.
+:::
+
+# Funcionário da emissão
+
+O § 3º é crime **próprio**: funcionário público, diretor, gerente ou fiscal de banco de emissão que fabrica, emite ou autoriza moeda com **título ou peso inferior** ao legal, ou papel-moeda em **quantidade superior** à autorizada. Pena de **3 a 15 anos** e multa.
+
+O § 4º pune, com a mesma pena, quem **desvia** e faz circular moeda cuja circulação **ainda não estava autorizada**.
+
+# Falsificação grosseira
+
+:::juris Súmula 73 do STJ
+"A utilização de papel moeda **grosseiramente falsificado** configura, em tese, o crime de **estelionato**, da competência da **Justiça Estadual**."
+:::
+
+| Qualidade da nota | Crime em exame | Justiça |
+|---|---|---|
+| **engana** a pessoa comum | moeda falsa (289) | **Federal** |
+| **grosseira**, mas enganou aquela vítima | estelionato (171), em tese | **Estadual** |
+| grosseira e **incapaz** de enganar qualquer pessoa | crime impossível, em tese | não há crime |
+
+A qualidade é avaliada por **perícia** (CPP, art. **158**), que examina papel, marca-d'água, impressão e fio de segurança. A simples desconfiança do atendente experiente não torna a nota grosseira: a medida é a **pessoa comum**.
+
+:::pegadinha Dinheiro de propaganda
+Distribuir, como **propaganda**, impresso que pessoa inexperiente possa **confundir com moeda** é contravenção (LCP, art. **44**). Recusar-se a **receber** moeda de curso legal, pelo seu valor, também é (LCP, art. **43**).
+:::
+
+# Quem julga
+
+A emissão de moeda é da **União** (CF, art. 21, **VII**). O crime do art. 289 atinge serviço e interesse federais e vai à **Justiça Federal** (CF, art. **109, IV**), mesmo que a nota tenha sido passada na padaria da esquina. A apuração cabe à **Polícia Federal**.
+
+A PM faz o que faz em todo flagrante: **prende**, preserva a nota e apresenta à autoridade de polícia judiciária.
+
+A lei brasileira alcança a falsificação de real feita **no exterior**, de modo incondicionado, porque é crime contra a fé pública da **União** (CP, art. 7º, I, **b**, e § 1º).
+
+## Insignificância e devolução
+
+:::juris Duas notas de dez reais
+No HC 97.220, de Minas Gerais, julgado em 5/4/2011, a Segunda Turma do **STF** negou a **insignificância** a quem pôs em circulação **duas cédulas de R$ 10,00**. O que se protege é a credibilidade do sistema monetário, e não o valor das notas. O **STJ** repetiu a ideia em 16/9/2025, no AgRg no REsp 2.173.475, do **Distrito Federal**, pela Quinta Turma.
+:::
+
+:::juris Pagar o prejuízo não reduz a pena
+No REsp 1.242.294, a Sexta Turma do **STJ** afastou o **arrependimento posterior** (CP, art. 16) na moeda falsa. A vítima é a **coletividade**, e a fé pública não se repara com a troca da nota.
+:::
+
+:::cp ce
+A posse de poucas cédulas falsas de pequeno valor permite, segundo o STF, a aplicação do princípio da insignificância.
+= E | Errado. No HC 97.220, a Corte recusou a tese em caso de duas cédulas de dez reais. O bem protegido é a fé pública, e o valor impresso não mede a lesão.
+:::
+
+:::atencao Nota suspeita na ocorrência
+Não dobre, não grampeie, não escreva na cédula. Coloque em **envelope**, anote o **número de série** e quem a entregou. Pergunte de onde veio e se há **outras**. Verifique, com respeito aos limites da busca, bolsos e veículo. Ouça o comerciante sobre o que o suspeito **disse** ao pagar: a frase costuma revelar se ele sabia.
+:::
+
+# Resumo em pontos-chave
+
+- Moeda nacional ou **estrangeira**, em vigor.
+- **3 a 12 anos** para fabricar, alterar, guardar, passar.
+- Boa-fé ao receber, ciência ao repassar: **6 meses a 2 anos**.
+- Grosseira: Súmula **73**, estelionato, Justiça Estadual.
+- Moeda falsa: **Justiça Federal**.
+- Sem insignificância e sem arrependimento posterior.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Quem guarda cédulas falsas, sabendo da falsidade, pratica crime mesmo que nunca as tenha usado.
+= C | Certo. O verbo guardar está no art. 289, § 1º. A lei não exige a introdução da moeda na circulação para essa modalidade.
+:::
+
+:::cp me
+Segundo a Súmula 73 do STJ, o uso de papel-moeda grosseiramente falsificado configura, em tese,
+a) moeda falsa, de competência da Justiça Federal.
+b) moeda falsa, de competência da Justiça Estadual.
+c) estelionato, de competência da Justiça Federal.
+d) contravenção penal, do Juizado Especial.
+e) estelionato, de competência da Justiça Estadual.
+= E | A cópia grosseira não ofende a fé pública, mas pode enganar uma vítima concreta. Daí o deslocamento para o crime patrimonial, na Justiça Estadual.
+:::
+
+:::cp ce
+Quem repassa nota falsa sem saber da falsidade responde pela forma privilegiada do art. 289, § 2º.
+= E | Errado. O § 2º exige que a pessoa já conheça a falsidade ao repassar. Sem essa ciência, falta dolo, e não há crime de moeda falsa.
+:::
+
+:::cp me
+Pessoa compra cinquenta notas falsas de um fornecedor e gasta dez delas em lojas. Quanto ao art. 289, § 1º, ela responde
+a) por um só crime, pois as condutas ocorreram no mesmo contexto.
+b) por cinquenta crimes, um por nota.
+c) apenas por tentativa.
+d) por crime culposo.
+e) pela forma privilegiada, por não ter fabricado.
+= A | O tipo reúne várias condutas alternativas. Adquirir, guardar e introduzir na circulação, em sequência, não multiplicam o crime. A quantidade pode pesar na pena.
+:::
+
+:::cp ce
+Alterar cédula verdadeira de R$ 20,00 para que pareça de R$ 200,00 é forma de falsificar moeda.
+= C | Certo. O caput menciona falsificar fabricando ou alterando. A mudança que atribui à nota valor maior que o real se ajusta à segunda hipótese.
+:::
+
+:::cp ce
+A devolução do valor ao comerciante que recebeu a nota falsa autoriza, segundo o STJ, a redução por arrependimento posterior.
+= E | Errado. A Sexta Turma afastou o art. 16 do Código Penal nesse crime, porque a ofensa à fé pública não é reparável pelo ressarcimento de uma pessoa.
+:::
