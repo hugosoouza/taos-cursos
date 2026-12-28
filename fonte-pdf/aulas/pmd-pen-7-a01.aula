@@ -1,0 +1,252 @@
+---
+id: pmd-pen-7-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a incolumidade pública
+etapa: 01
+total: 6
+rotulo: Aula
+titulo: Incêndio e explosão (arts. 250 e 251)
+tempo: 60
+objetivos: Entender o perigo comum e concreto ; Aplicar os aumentos do incêndio ; Separar incêndio, dano e crime ambiental ; Enquadrar a explosão e o furto com explosivo
+cobre: 975-7:1
+---
+# Introdução
+
+Fogo é democrático: começa no sofá de um e termina na sala de todos. É essa falta de respeito pelo endereço alheio que dá nome ao título. **Incolumidade pública** é a segurança da coletividade.
+
+Nesta aula, os dois crimes que mais mobilizam viatura, bombeiro e vizinho na calçada: **incêndio** e **explosão**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Incêndio: **perigo comum** e **concreto**. Reclusão de **3 a 6 anos** e multa.
+- Aumento de **1/3**: vantagem pecuniária, casa habitada, transporte coletivo, mata.
+- Fogo sem perigo para pessoas ou bens indeterminados: pense em **dano**.
+- Fogo em vegetação: Lei **9.605**, art. 41, ou incêndio do Código.
+- Explosão com **dinamite** ou equivalente: **3 a 6**. Outra substância: **1 a 4**.
+:::
+
+# O que é perigo comum
+
+| Classificação | Sentido |
+|---|---|
+| **comum** | atinge número **indeterminado** de pessoas ou de bens |
+| **individual** | ameaça pessoa **determinada**, como nos arts. 130 a 136 |
+| **concreto** | precisa ser **demonstrado** no caso |
+| **abstrato** | a lei presume o perigo |
+
+No incêndio e na explosão, o perigo é **comum** e **concreto**. Não basta provar que houve fogo: é preciso mostrar **quem** ou **o que** ficou ameaçado.
+
+:::juris O sofá na rua movimentada
+No AgRg no AREsp 2.699.874, do Rio de Janeiro, a Sexta Turma do **STJ** manteve, em 5/11/2024, condenação por incêndio de quem ateou fogo a um **sofá** em via pública com trânsito intenso de carros e pessoas. O tribunal lembrou que **atear fogo não basta**: é preciso perigo concreto a um número indeterminado de pessoas, o que ali estava provado.
+:::
+
+:::cp ce
+No crime de incêndio, o perigo à vida, à integridade física ou ao patrimônio de outrem é presumido pela lei.
+= E | Errado. O art. 250 exige que o fogo exponha a perigo. Trata-se de perigo concreto, que precisa ser demonstrado no processo.
+:::
+
+# Incêndio
+
+:::doc Código Penal, art. 250, caput
+Art. 250 - **Causar incêndio, expondo a perigo** a vida, a integridade física ou o **patrimônio** de outrem: Pena - reclusão, de três a seis anos, e multa.
+:::
+
+- **Conduta**: causar, por ação ou por omissão de quem devia e podia agir.
+- **Autor**: qualquer pessoa, inclusive o **dono** da coisa queimada.
+- **Dolo**: vontade de causar o fogo, com consciência do **perigo** comum. Não se exige querer ferir alguém.
+- **Consumação**: quando o fogo cria o perigo. A destruição total **não** é necessária.
+- **Tentativa**: possível, como no caso de quem espalha combustível, acende o fósforo e é impedido.
+
+## Aumento de um terço
+
+| Motivo | Lista do § 1º |
+|---|---|
+| **vantagem pecuniária** | intuito de lucro próprio ou alheio |
+| **onde se mora** | casa **habitada** ou destinada a habitação |
+| **uso do povo** | edifício público, de uso público, de assistência social ou de cultura |
+| **transporte** | embarcação, aeronave, comboio, veículo de transporte **coletivo**; estação ferroviária, aeródromo |
+| **trabalho e risco** | estaleiro, fábrica, oficina, depósito de explosivo ou combustível, poço petrolífico, galeria de mineração |
+| **campo** | lavoura, pastagem, mata ou floresta |
+
+:::exemplo O ônibus da linha
+**Durval** ateia fogo em um **ônibus** de linha, parado no terminal. Há incêndio com aumento, por ser veículo de transporte **coletivo**. Se havia passageiros e ele quis ou aceitou a morte deles, examina-se também a **tentativa de homicídio**.
+:::
+
+:::exemplo Conta do aumento
+Pena de **3 anos**, com aumento de **1/3** por ser casa habitada: 3 + 1 = **4 anos**.
+:::
+
+
+:::juris Quitinete na Estrutural
+A Segunda Turma Criminal do **TJDFT**, em notícia de junho de 2025, manteve a condenação de mulher que ateou fogo em **roupas e colchão** na quitinete do ex-companheiro. A defesa pedia a troca para **dano qualificado**. O pedido foi negado: a perícia mostrou perigo concreto para as **outras quitinetes** do lote. A pena ficou em **4 anos**.
+:::
+
+:::cp me
+O incêndio causado em veículo de transporte coletivo tem a pena
+a) aplicada em dobro.
+b) aumentada de metade.
+c) mantida, sem alteração.
+d) aumentada de um terço.
+e) reduzida, se não houver passageiros.
+= D | O art. 250, § 1º, II, "c", inclui a embarcação, a aeronave, o comboio e o veículo de transporte coletivo. A causa de aumento está ligada à coisa atingida.
+:::
+
+## Incêndio culposo
+
+Pena de **detenção de 6 meses a 2 anos**. É o caso de quem deixa vela acesa perto da cortina ou faz solda ao lado do depósito de papel, sem os cuidados devidos.
+
+## Se alguém se fere ou morre
+
+| | Lesão grave | Morte |
+|---|---|---|
+| **Incêndio doloso** | pena aumentada de **metade** | pena em **dobro** |
+| **Incêndio culposo** | lesão corporal: aumento de **metade** | pena do **homicídio culposo** + **1/3** |
+
+É a regra do art. **258**, que será detalhada na próxima aula. Ela supõe resultado **não desejado**. Quem usa o fogo **para matar** responde por homicídio qualificado (art. 121, § 2º, III).
+
+:::pegadinha Fogo para matar
+**Fogo** é também **meio** que qualifica o homicídio. Pergunte pelo **objetivo**: matar aquela pessoa, homicídio; incendiar, com perigo a todos, art. 250. Se o autor quis as duas coisas, pode haver **concurso**.
+:::
+
+# Incêndio, dano ou crime ambiental?
+
+| Fato | Crime |
+|---|---|
+| fogo com **perigo** a pessoas ou bens de número indeterminado | **incêndio** (250) |
+| queimar o caderno do colega em terreno **isolado** | **dano**, qualificado pela substância **inflamável**, se usada (163, p. único, II) |
+| provocar incêndio em **floresta** ou outra **vegetação** | Lei 9.605/1998, art. **41**: reclusão de **2 a 4 anos** e multa |
+| **soltar balão** que possa causar incêndio | Lei 9.605/1998, art. **42**: detenção de 1 a 3 anos ou multa, ou as duas |
+
+O fogo em mata aparece em **duas** leis. O critério usual olha o **perigo**: se ameaça pessoas, casas ou trânsito, aplica-se o art. **250, § 1º, II, h**. Se o dano é à vegetação, sem perigo comum, o art. **41** da Lei Ambiental.
+
+:::juris Fogo no Park Way
+Em notícia de 16/9/2026, a Segunda Turma Criminal do **TJDFT** manteve a condenação de homem que incendiou cerca de **21 mil m²** de vegetação em área de proteção ambiental. A defesa alegou acidente com cigarro. A perícia achou **três focos** separados por centenas de metros.
+:::
+
+:::cp ce
+Queimar objeto alheio em local isolado, sem perigo para outras pessoas ou bens, caracteriza necessariamente o crime de incêndio.
+= E | Errado. Falta o perigo comum. O fato pode ser crime de dano, qualificado pelo uso de substância inflamável, se for o caso.
+:::
+
+# A prova do incêndio
+
+O CPP tem artigo próprio, o **173**: os peritos verificam a **causa**, o **lugar** em que começou, o **perigo** para a vida ou o patrimônio, a **extensão** do dano e o seu valor.
+
+:::juris Sem vestígio, outras provas
+No HC 136.964, julgado em 18/2/2020, a Primeira Turma do **STF** afirmou que o incêndio exige, em regra, **exame** pericial. Desaparecidos os vestígios, a prova pode ser feita por **testemunhas** e outros meios (CPP, art. 167).
+:::
+
+:::atencao Primeiro no local de incêndio
+Vidas primeiro: afaste as pessoas e acione o **Corpo de Bombeiros** (193). Não entre em ambiente com fumaça. Depois do fogo controlado, **isole**. Registre recipientes, isqueiro, **cheiro** de combustível, portas trancadas, câmeras e quem estava ali antes. Não remexa nos escombros: o **foco inicial** conta a história.
+:::
+
+# Explosão
+
+:::doc Código Penal, art. 251, caput e § 1º
+Art. 251 - **Expor a perigo** a vida, a integridade física ou o patrimônio de outrem, mediante **explosão, arremesso ou simples colocação** de engenho de **dinamite** ou de substância de efeitos análogos: Pena - reclusão, de três a seis anos, e multa. § 1º - Se a substância utilizada **não é dinamite** ou explosivo de efeitos análogos: Pena - reclusão, de um a quatro anos, e multa.
+:::
+
+O tipo **não** exige que o engenho exploda. **Colocar** ou **arremessar** já basta, desde que haja perigo.
+
+| Forma | Pena |
+|---|---|
+| dinamite ou equivalente | 3 a 6 anos, e multa |
+| outra substância | 1 a 4 anos, e multa |
+| lucro ou coisas do art. 250, § 1º, II | + **1/3** |
+| culposa, com dinamite ou equivalente | detenção, 6 meses a 2 anos |
+| culposa, nos demais casos | detenção, 3 meses a 1 ano |
+
+:::pegadinha Só ter o explosivo
+**Possuir** ou **fabricar** artefato explosivo sem autorização é crime do **Estatuto do Desarmamento** (art. 16, § 1º, III), com pena de **3 a 6 anos** e multa, mesmo que nada tenha explodido.
+:::
+
+## Caixa eletrônico
+
+Desde a Lei **13.654/2018**, o furto com explosivo que cause **perigo comum** tem figura própria (art. 155, § 4º-A), com pena de **4 a 10 anos** e multa.
+
+:::juris STJ, HC 961.560
+Em 9/4/2025, a Quinta Turma do **STJ** explicou que o art. 155, § 4º-A, protege ao mesmo tempo o **patrimônio** e a **incolumidade pública**. Por isso, somá-lo à **explosão** do art. 251 seria punir duas vezes o mesmo fato.
+:::
+
+:::cp me
+Quem coloca dinamite sob uma ponte movimentada, expondo pessoas a perigo, e é descoberto antes da detonação
+a) não comete crime, pois nada explodiu.
+b) responde apenas por ameaça.
+c) responde só por dano tentado.
+d) responde por incêndio culposo.
+e) pode responder por explosão consumada.
+= E | O art. 251 pune também o arremesso e a simples colocação do engenho, com exposição a perigo. A detonação não é indispensável.
+:::
+
+# Resumo em pontos-chave
+
+- Perigo **comum** e **concreto**.
+- Incêndio: **3 a 6** e multa; **+1/3** nas hipóteses do § 1º.
+- Sem perigo comum: **dano**.
+- Vegetação sem perigo comum: Lei 9.605, art. **41**.
+- Explosão: **colocar** ou **arremessar** já basta.
+- Furto com explosivo: **155, § 4º-A**, sem somar o 251.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O proprietário que incendeia a própria loja, situada em galeria com outros comércios, pode responder pelo crime de incêndio.
+= C | Certo. O perigo ao patrimônio ou à vida de outras pessoas basta. A propriedade da coisa queimada não afasta o crime.
+:::
+
+:::cp me
+Incendiar a própria empresa para receber o seguro, com perigo aos vizinhos, leva
+a) ao incêndio com aumento, pelo intuito de vantagem pecuniária.
+b) apenas ao dano qualificado.
+c) a fato atípico, por ser coisa própria.
+d) ao incêndio culposo.
+e) ao crime ambiental do art. 41.
+= A | O art. 250, § 1º, I, aumenta a pena de um terço quando há intuito de vantagem pecuniária. Conforme o caso, examina-se também a fraude contra o seguro.
+:::
+
+:::cp ce
+Soltar balão que possa provocar incêndio em área urbana é crime previsto na Lei 9.605/1998.
+= C | Certo. O art. 42 pune fabricar, vender, transportar ou soltar balões com esse risco. A pena é de detenção, de um a três anos, ou multa, ou ambas.
+:::
+
+:::cp ce
+O incêndio culposo não é punido pelo Código Penal.
+= E | Errado. O art. 250, § 2º, prevê detenção de seis meses a dois anos.
+:::
+
+:::cp me
+Usar fogo com o propósito de matar pessoa determinada, sem perigo para outras, leva, em primeiro lugar, ao crime de
+a) incêndio simples.
+b) incêndio culposo.
+c) homicídio qualificado.
+d) explosão.
+e) dano simples.
+= C | O fogo é meio que qualifica o homicídio, conforme o art. 121, § 2º, III. Se houver também perigo comum, examina-se o concurso com o incêndio.
+:::
+
+:::cp me
+Segundo o art. 173 do Código de Processo Penal, no exame do local de incêndio os peritos verificam, entre outros pontos,
+a) a culpa e a pena do responsável
+b) a causa e o lugar em que o fogo começou
+c) somente o valor dos bens destruídos
+d) a situação econômica da vítima
+e) a tipificação legal da conduta
+= B | O artigo também menciona o perigo para a vida ou para o patrimônio alheio, a extensão do dano e o seu valor. A definição do crime e da pena cabe ao juiz, e não ao perito.
+:::
+
+:::cp ce
+Quem ateia fogo e cria perigo comum só consuma o incêndio quando a coisa é destruída por inteiro.
+= E | Errado. O crime se consuma quando o fogo expõe a perigo a vida, a integridade física ou o patrimônio de outrem. A destruição total não é necessária.
+:::
+
+:::cp ce
+No furto com explosivo que causa perigo comum, o STJ admite somar sempre a pena do crime de explosão.
+= E | Errado. A Quinta Turma entendeu que a figura do art. 155, § 4º-A, já abrange a proteção da incolumidade pública. A soma geraria dupla punição.
+:::

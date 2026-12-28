@@ -1,0 +1,220 @@
+---
+id: pmd-pen-7-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a incolumidade pública
+etapa: 04
+total: 6
+rotulo: Aula
+titulo: Epidemia, medida sanitária e água potável (arts. 267 a 271)
+tempo: 60
+objetivos: Distinguir epidemia e infração de medida sanitária ; Aplicar o Tema 1.246 do STF ; Reconhecer a omissão de notificação ; Separar envenenamento e poluição da água
+cobre: 975-7:4
+---
+# Introdução
+
+Até 2020, os arts. 267 e 268 moravam no fundo da gaveta. Aí veio a **pandemia**, e todo mundo passou a discutir se a festa de aniversário na garagem era crime.
+
+Esta aula abre os crimes contra a **saúde pública**. Atenção especial ao art. **268**, que depende de **outra norma** para ser entendido. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Epidemia**: **10 a 15 anos**; com morte, **dobro**.
+- Só a epidemia **com resultado morte** é **hedionda**.
+- **268**: norma penal **em branco**; Estado, DF e Município podem complementar (Tema **1.246**).
+- **269**: só o **médico**; crime de **omissão**.
+- **Envenenar** água: 10 a 15 anos. **Poluir** água: 2 a 5 anos.
+:::
+
+# Epidemia
+
+:::doc Código Penal, art. 267
+Art. 267 - Causar **epidemia**, mediante a **propagação de germes patogênicos**: Pena - reclusão, de dez a quinze anos. § 1º - Se do fato resulta **morte**, a pena é aplicada em **dobro**. § 2º - No caso de **culpa**, a pena é de detenção, de um a dois anos, ou, se resulta morte, de dois a quatro anos.
+:::
+
+| Elemento | Leitura |
+|---|---|
+| **causar epidemia** | surto que atinge **várias** pessoas da mesma região em pouco tempo |
+| **propagação** | espalhar, por qualquer meio |
+| **germes patogênicos** | vírus, bactérias e outros agentes que causam doença |
+
+É crime de **resultado**: sem a epidemia, não há consumação. Contaminar **uma** pessoa não basta.
+
+| Quero punir quem | Artigo |
+|---|---|
+| espalha germes e **causa epidemia** | 267 |
+| contagia pessoa **determinada**, de propósito, com moléstia **grave** | 131 |
+| **descumpre** ordem sanitária contra doença contagiosa | 268 |
+
+:::pegadinha Hediondo é só um pedaço
+A Lei 8.072/1990 cita a epidemia **com resultado morte** (art. 267, § 1º). A epidemia sem morte, apesar da pena alta, **não** está no rol. E a morte **culposa** a partir de epidemia culposa também não.
+:::
+
+O art. **285** manda aplicar o art. 258 aos crimes contra a saúde pública, **exceto** à epidemia. Ela já tem regra própria para a morte.
+
+:::cp ce
+Toda forma de epidemia prevista no art. 267 do Código Penal é crime hediondo.
+= E | Errado. A Lei 8.072/1990 inclui apenas a epidemia com resultado morte, do § 1º. O crime sem morte e a forma culposa ficam fora do rol.
+:::
+
+# Infração de medida sanitária preventiva
+
+:::doc Código Penal, art. 268
+Art. 268 - **Infringir determinação do poder público**, destinada a impedir **introdução ou propagação** de doença contagiosa: Pena - detenção, de um mês a um ano, e multa. Parágrafo único - A pena é aumentada de **um terço**, se o agente é **funcionário da saúde pública** ou exerce a profissão de **médico, farmacêutico, dentista ou enfermeiro**.
+:::
+
+O artigo não diz **qual** determinação. É preciso ler o decreto, a portaria ou a resolução. Por isso, é **norma penal em branco**.
+
+:::juris STF, Tema 1.246
+No ARE 1.418.846, com repercussão geral, o **STF** decidiu, em **2023**, que o art. 268 pode ser complementado por **atos infralegais** da União, dos **Estados**, do **Distrito Federal** e dos **Municípios**, cada um na sua esfera. Isso não invade a competência da União para legislar sobre direito penal.
+:::
+
+- **Perigo abstrato**, segundo a posição majoritária: não é preciso provar contágio.
+- **Dolo**: conhecer a determinação e desobedecer.
+- **Doença contagiosa**: a regra deve ter **essa** finalidade. Norma sanitária sobre validade de alimento não serve.
+
+:::exemplo O bar da quarentena
+Decreto distrital, em surto de doença contagiosa, manda **fechar** bares. **Conceição** conhece a regra e abre o seu pela porta dos fundos, com sessenta pessoas. Examina-se o art. **268**. Se a **determinação** fosse mera recomendação, sem caráter obrigatório, não haveria o crime.
+:::
+
+:::pegadinha O decreto acabou
+Fim da emergência ou da regra **não** apaga, em princípio, o crime cometido enquanto ela valia. A norma excepcional ou temporária aplica-se aos fatos da sua vigência (CP, art. **3º**).
+:::
+
+:::cp me
+Sobre a complementação do art. 268 do Código Penal, o STF decidiu que ela
+a) só pode vir de lei federal.
+b) só pode vir de portaria federal.
+c) pode vir de atos dos Estados, do Distrito Federal e dos Municípios, em suas esferas.
+d) depende de emenda à Constituição.
+e) é proibida, por ser norma penal.
+= C | É a orientação do Tema 1.246. O tipo penal continua federal, e o ato local define a medida sanitária a ser cumprida.
+:::
+
+# Omissão de notificação de doença
+
+:::doc Código Penal, art. 269
+Art. 269 - **Deixar o médico** de denunciar à autoridade pública doença cuja **notificação é compulsória**: Pena - detenção, de seis meses a dois anos, e multa.
+:::
+
+| Pergunta | Resposta |
+|---|---|
+| Quem pratica? | só o **médico**: crime **próprio** |
+| Qual a forma? | **omissão própria**; não admite tentativa |
+| Que doenças? | as da lista oficial: norma penal **em branco** |
+| E o sigilo médico? | a notificação é **dever legal** e não viola o segredo |
+
+:::exemplo O enfermeiro e a dengue
+O **enfermeiro** que deixa de notificar caso de dengue pode sofrer sanção administrativa e ética, mas não pratica o art. 269 **como autor**, porque o tipo cita o **médico**.
+:::
+
+:::cp ce
+O dentista que deixa de comunicar doença de notificação compulsória responde como autor pelo crime do art. 269.
+= E | Errado. O sujeito ativo é o médico, e não há analogia para ampliar o tipo penal. Para outros profissionais, restam as consequências administrativas e éticas.
+:::
+
+# Água e alimento envenenados
+
+:::doc Código Penal, art. 270
+Art. 270 - **Envenenar água potável**, de uso comum ou particular, ou **substância alimentícia ou medicinal** destinada a consumo: Pena - reclusão, de dez a quinze anos. § 1º - Está sujeito à mesma pena quem **entrega a consumo** ou tem em **depósito**, para o fim de ser distribuída, a água ou a substância envenenada. [...] § 2º - Se o crime é **culposo**: Pena - detenção, de seis meses a dois anos.
+:::
+
+A pena é alta: **10 a 15 anos**, sem precisar de vítima. O crime se consuma com o **envenenamento** da coisa destinada a consumo de número indeterminado de pessoas.
+
+:::pegadinha Já foi hediondo
+O art. 270 com **morte** estava na primeira redação da Lei 8.072, de 1990. Saiu do rol em **1994**, com a Lei 8.930, e **não** voltou. A pena continua alta, mas o crime **não** é hediondo.
+:::
+
+# Corromper ou poluir água potável
+
+:::doc Código Penal, art. 271
+Art. 271 - **Corromper ou poluir água potável**, de uso comum ou particular, tornando-a **imprópria** para consumo ou **nociva** à saúde: Pena - reclusão, de dois a cinco anos. [...] Parágrafo único - Se o crime é **culposo**: Pena - detenção, de dois meses a um ano.
+:::
+
+| | Envenenar (270) | Corromper ou poluir (271) |
+|---|---|---|
+| **O que se coloca** | **veneno** | esgoto, óleo, sujeira |
+| **Efeito** | capaz de intoxicar ou matar | água **imprópria** ou nociva |
+| **Pena** | 10 a 15 anos | 2 a 5 anos |
+| **Culpa** | 6 meses a 2 anos | 2 meses a 1 ano |
+
+O objeto é água **potável**. Rio poluído, sem água própria para beber, leva à **poluição** da Lei **9.605/1998**, art. **54**. Parte da doutrina entende que esse artigo ocupou também o espaço do art. 271.
+
+:::exemplo Três coisas jogadas na água
+**1.** **Everton** põe veneno na **caixa d'água** de um condomínio: art. **270**. **2.** **Durval** abre a tampa e joga **lixo** no reservatório de água de beber: art. **271**. **3.** Uma empresa lança resíduos em rio que **não** fornece água potável: Lei **9.605**, art. **54**.
+:::
+
+:::pegadinha Veneno no copo de uma pessoa
+Quem põe veneno na bebida de **uma** pessoa, para matá-la, responde por **homicídio qualificado**, tentado ou consumado. O art. 270 é crime contra a **coletividade**.
+:::
+
+:::cp me
+Colocar veneno no copo de pessoa determinada, com a intenção de matá-la, sem que ela morra, caracteriza
+a) tentativa de homicídio qualificado.
+b) envenenamento de água potável.
+c) epidemia.
+d) infração de medida sanitária.
+e) poluição de água potável.
+= A | O dolo se dirige a uma vítima certa. O veneno é meio que qualifica o homicídio, e o resultado não ocorreu por circunstância alheia à vontade do agente.
+:::
+
+:::atencao Suspeita de água contaminada
+Oriente a **não consumir**, peça o **fechamento** do registro e acione a companhia de abastecimento, a Vigilância Sanitária e os Bombeiros. Preserve **frascos**, embalagens e luvas, sem cheirar nem tocar. Anote quem tem a **chave** do reservatório e quem apresentou sintomas.
+:::
+
+# Resumo em pontos-chave
+
+- Epidemia: **10 a 15**; morte, **dobro** e **hedionda**.
+- **268**: em branco; complemento **local** possível.
+- **269**: **médico**, omissão.
+- **270**: veneno, **10 a 15**; não é hediondo.
+- **271**: poluir água **potável**, **2 a 5**.
+- Vítima determinada: crimes contra a **pessoa**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Na infração de medida sanitária preventiva, a pena é aumentada se o autor for médico ou enfermeiro.
+= C | Certo. O parágrafo único do art. 268 prevê aumento de um terço para o funcionário da saúde pública e para quem exerce as profissões que menciona.
+:::
+
+:::cp me
+Se da epidemia dolosa resulta morte, a pena
+a) é aumentada de um terço.
+b) passa a ser a do homicídio culposo.
+c) é a mesma do caput.
+d) é convertida em multa.
+e) é aplicada em dobro.
+= E | O art. 267, § 1º, prevê o dobro. Nessa forma, o crime também é hediondo.
+:::
+
+:::cp ce
+O crime do art. 268 só se consuma se alguém for efetivamente contaminado.
+= E | Errado. A posição majoritária o considera de perigo abstrato. A desobediência dolosa à determinação sanitária já consuma o crime.
+:::
+
+:::cp ce
+O envenenamento de água potável está no atual rol dos crimes hediondos.
+= E | Errado. A figura foi retirada da lista pela Lei 8.930/1994. A pena continua sendo de dez a quinze anos de reclusão.
+:::
+
+:::cp me
+Jogar esgoto em reservatório de água potável, tornando-a imprópria para consumo, corresponde ao crime de
+a) envenenamento de água potável.
+b) epidemia culposa.
+c) perigo de inundação.
+d) corrupção ou poluição de água potável.
+e) omissão de notificação.
+= D | O art. 271 cuida da água potável tornada imprópria ou nociva. O envenenamento, do art. 270, pressupõe o uso de veneno.
+:::
+
+:::cp ce
+O médico que notifica à autoridade doença de comunicação obrigatória viola o segredo profissional.
+= E | Errado. A comunicação é dever legal, e a omissão dolosa é que configura o crime do art. 269 do Código Penal.
+:::
