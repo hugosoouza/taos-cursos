@@ -1,0 +1,256 @@
+---
+id: pmd-pen-10-a16
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 16
+total: 28
+rotulo: Aula
+titulo: Art. 334: descaminho
+tempo: 60
+objetivos: Reconhecer a ilusão do imposto na entrada, na saída ou no consumo ; Aplicar as figuras equiparadas ao comércio ; Usar os limites da insignificância ; Resolver a pena em dobro e o pagamento do tributo
+cobre: 975-10:16
+---
+# Introdução
+
+**Bianca** volta de viagem com vinte celulares na mala, todos novos, todos dentro da caixa, e garante ao fiscal que são "para uso pessoal". Talvez ela tenha vinte orelhas. Mais provável é que tenha uma loja.
+
+Os celulares são **permitidos** no Brasil. O problema está no imposto que ela tentou não pagar. Esse é o **descaminho**, do art. 334. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Verbo: **iludir**, no todo ou em parte, o pagamento de direito ou imposto.
+- Mercadoria **permitida**. Se for **proibida**, é contrabando (334-A).
+- Pena: **reclusão de 1 a 4 anos**, sem multa no tipo.
+- **Dobro**: transporte **aéreo**, **marítimo** ou **fluvial**.
+- Insignificância: até **R$ 20 mil** de tributo, em regra, sem reiteração.
+:::
+
+# O crime
+
+:::doc Código Penal, art. 334
+Art. 334. **Iludir**, no todo ou em parte, o pagamento de **direito ou imposto** devido pela **entrada**, pela **saída** ou pelo **consumo** de mercadoria: Pena - reclusão, de 1 (um) a 4 (quatro) anos.
+:::
+
+| Elemento | Explicação |
+|---|---|
+| **iludir** | enganar o Fisco, escapar do pagamento por fraude ou ocultação |
+| **no todo ou em parte** | declarar valor menor já basta |
+| **direito ou imposto** | tributos ligados à entrada, à saída ou ao consumo |
+| **mercadoria** | bem de circulação **permitida** |
+| **sujeito ativo** | qualquer pessoa |
+| **sujeito passivo** | o Estado, titular da arrecadação |
+| **elemento subjetivo** | **dolo**; não há forma culposa |
+
+Até 2014, contrabando e descaminho dividiam o mesmo artigo e a mesma pena. A **Lei 13.008/2014** separou os dois: o descaminho ficou no art. **334**, e o contrabando foi para o art. **334-A**, com pena maior.
+
+| | Descaminho (334) | Contrabando (334-A) |
+|---|---|---|
+| **mercadoria** | permitida | proibida |
+| **problema** | imposto não pago | entrada ou saída vedada |
+| **pena** | 1 a 4 anos | 2 a 5 anos |
+| **bem protegido** | sobretudo a arrecadação | também saúde, segurança e indústria nacional |
+
+:::exemplo Nota de dez, caixa de cem
+**Everton** importa cem relógios e apresenta fatura de apenas dez. Pagou imposto, mas só de uma parte. O tipo fala em iludir "no todo **ou em parte**", e a fatura mentirosa fecha o crime. O falso usado só para enganar o Fisco segue a regra de absorção explicada adiante.
+:::
+
+:::cp me
+Comerciante traz do exterior aparelhos eletrônicos de importação permitida, escondidos no veículo para não pagar os tributos devidos. O crime é de
+a) contrabando.
+b) receptação.
+c) facilitação de contrabando ou descaminho.
+d) descaminho.
+e) estelionato contra a União.
+= D | A mercadoria é permitida, e a conduta ilude o pagamento do imposto devido pela entrada (art. 334). O contrabando exige mercadoria proibida.
+:::
+
+# Consumação
+
+O descaminho é crime **formal**, segundo o STF e o STJ. Completa-se quando o agente ilude o pagamento devido, sem necessidade de esperar o Fisco calcular a dívida e encerrar o processo administrativo.
+
+:::juris Não precisa de lançamento definitivo
+No **HC 121.798**, da Bahia, julgado em 29/5/2018, a Primeira Turma do STF dispensou a constituição definitiva do crédito tributário para o descaminho (Informativo 904). A Jurisprudência em Teses do STJ, edição **81**, traz a mesma orientação.
+:::
+
+| Crime | Exige constituição definitiva do crédito |
+|---|---|
+| **descaminho** (334) | **não** |
+| sonegação do art. **1º, I a IV**, da Lei 8.137/1990 | **sim**, Súmula Vinculante **24** |
+
+:::exemplo Descoberto no pátio
+**Durval** passa pela aduana sem declarar as peças de computador escondidas sob o banco e é parado logo adiante. O imposto já foi iludido: crime **consumado**. A apreensão dos bens não desfaz o fato. Se a fiscalização descobre as peças **antes** de concluída a ilusão, discute-se a **tentativa**.
+:::
+
+## Pagar depois resolve?
+
+Para o STJ, o **pagamento** ou o **parcelamento** do tributo **não extingue** a punibilidade do descaminho. O motivo é a natureza formal do crime (JT 81). A regra de favor existe para crimes **contra a ordem tributária**, e o art. 334 está entre os crimes contra a **Administração**.
+
+:::cp ce
+Segundo a jurisprudência em teses do STJ, o pagamento integral do tributo extingue a punibilidade do descaminho.
+= E | Errado. A edição 81 afirma o contrário: como o descaminho é formal, o pagamento ou o parcelamento do débito não extingue a punibilidade.
+:::
+
+# As figuras equiparadas
+
+O § 1º pune, com a mesma pena, quem não atravessou a fronteira, mas alimenta o negócio.
+
+| Inciso | Conduta | Detalhe |
+|---|---|---|
+| **I** | navegação de **cabotagem** fora dos casos legais | transporte entre portos do mesmo país |
+| **II** | fato **assimilado** a descaminho em lei especial | depende de outra lei |
+| **III** | **vender, expor, manter em depósito** ou **utilizar** mercadoria estrangeira introduzida clandestinamente ou importada com fraude | **atividade comercial ou industrial** |
+| **IV** | **adquirir, receber** ou **ocultar** mercadoria estrangeira **sem documentação legal** ou com documentos que **sabe** serem falsos | **atividade comercial ou industrial** |
+
+Os incisos III e IV têm a mesma exigência: a conduta ocorre no **exercício de atividade comercial ou industrial**. O § 2º alarga o conceito e equipara ao comércio qualquer forma de venda **irregular ou clandestina** de mercadoria estrangeira, **inclusive em residências**.
+
+:::exemplo A sala que virou loja
+**Conceição** vende perfumes estrangeiros sem nota na sala de casa, com vitrine, maquininha e fila. Não existe CNPJ, mas existe comércio **clandestino**: vale o § 2º. Já a vizinha que compra **um** frasco para uso próprio não exerce atividade comercial e não entra nos incisos III e IV. A responsabilidade dela é examinada por outras normas, conforme o que sabia.
+:::
+
+:::pegadinha Quem importa e depois vende
+A mesma pessoa que importa com fraude e vende o que importou aparece no caput e no inciso III. As condutas atingem a mesma mercadoria e fazem parte do mesmo caminho. A solução habitual da doutrina é o **crime único**, e não a soma das penas.
+:::
+
+:::cp ce
+A venda clandestina de mercadorias estrangeiras em residência pode ser equiparada a atividade comercial para fins de descaminho.
+= C | Certo. O art. 334, § 2º, inclui expressamente o comércio irregular ou clandestino exercido em residências.
+:::
+
+# A pena em dobro
+
+:::doc Código Penal, art. 334, § 3º
+§ 3º A pena aplica-se **em dobro** se o crime de descaminho é praticado em transporte **aéreo, marítimo ou fluvial**.
+:::
+
+O transporte **terrestre** ficou fora. Ônibus, caminhão e carro não dobram a pena.
+
+Há divergência sobre o **voo regular**, aquele de companhia comercial, com bagagem e raio X.
+
+| Tribunal | Entendimento |
+|---|---|
+| **STJ**, Quinta Turma, AgRg no AREsp **2.197.959-SP**, 28/2/2023 | a lei não distingue: a dobra vale também no voo **regular** |
+| **STF**, Primeira Turma, HC **169.846**, 12/11/2019 | mesma linha, sem exigir voo clandestino |
+| **STF**, Segunda Turma, HC **162.553** AgR, 14/9/2021 | exige **clandestinidade**; decisão por **empate**, favorável ao réu |
+
+:::macete Como responder
+Questão que pede a **letra da lei** ou o entendimento do **STJ**: a dobra alcança o voo regular. Questão que cita o **Informativo 1.030** do STF: a Segunda Turma exigiu clandestinidade.
+:::
+
+:::cp me
+Quanto à causa de aumento do art. 334, § 3º, do Código Penal, a pena é aplicada em dobro quando o descaminho é praticado em transporte
+a) aéreo, marítimo ou fluvial.
+b) terrestre, aéreo ou marítimo.
+c) exclusivamente aéreo.
+d) realizado em período noturno.
+e) de cargas acima de uma tonelada.
+= A | O § 3º menciona apenas os transportes aéreo, marítimo e fluvial. O terrestre não foi incluído, e não cabe ampliação contra o réu.
+:::
+
+# Insignificância
+
+O descaminho atinge sobretudo a arrecadação. Por isso, os tribunais aceitam a insignificância quando a dívida é tão baixa que a própria União deixa de cobrá-la em juízo.
+
+| Regra | Fonte |
+|---|---|
+| Limite de **R$ 20 mil** em **tributos** | Tema **157** do STJ; Portarias MF **75** e **130**, de 2012 |
+| **Reiteração** afasta o benefício, qualquer que seja o valor | Tema **1.218** do STJ |
+| Exceção: o juiz pode aplicar se for **socialmente recomendável** | Tema **1.218** |
+
+O limite se refere ao **tributo** iludido, e não ao preço da mercadoria. Textos antigos trazem R$ 10 mil, valor do art. 20 da Lei 10.522/2002. Era o critério anterior, superado pela revisão do Tema 157.
+
+:::juris Tema 1.218
+A Terceira Seção do STJ, em **28/2/2024** (REsp 2.083.701-SP e outros), decidiu que a **reiteração** impede a insignificância no descaminho, **independentemente do valor** do tributo. Ela pode ser demonstrada por **procedimentos administrativos e fiscais**, inquéritos e ações em curso, sem condenação definitiva. O prazo de cinco anos do art. 64, I, do CP **não** se aplica. O juiz avalia o tempo decorrido com proporcionalidade.
+:::
+
+:::exemplo Primeira viagem, décima viagem
+**Renata** é flagrada pela **primeira** vez, com R$ 6 mil em tributos iludidos: abaixo do limite, sem histórico, cabe a insignificância. **Valdir** iludiu os mesmos R$ 6 mil, mas tem nove autuações da Receita. A conta é igual, e o resultado muda: a **reiteração** afasta o benefício.
+:::
+
+:::cp me
+Para o STJ, no Tema 1.218, a reiteração que afasta a insignificância no descaminho
+a) exige condenação criminal transitada em julgado.
+b) só vale se o tributo passar de R$ 20 mil.
+c) pode ser demonstrada por procedimentos administrativos fiscais.
+d) depende de crimes praticados nos últimos cinco anos.
+e) impede o juiz de reconhecer qualquer exceção.
+= C | A tese dispensa condenação e alcança qualquer valor de tributo. O prazo do art. 64, I, do CP não se aplica, e resta a ressalva da medida socialmente recomendável.
+:::
+
+# Falso, funcionário e competência
+
+| Situação | Solução |
+|---|---|
+| documento falso usado **só** para iludir o imposto | o falso é **absorvido** pelo descaminho, ainda que tenha pena maior (Tema **933** do STJ) |
+| falso com **potencial próprio**, útil para outras fraudes | **concurso** de crimes |
+| **funcionário** com dever de fiscalizar que facilita | art. **318**: 3 a 8 anos, e multa |
+| **propina** oferecida ao fiscal | art. **333**, em concurso |
+| foro | **Justiça Federal**; prevenção do juízo do lugar da **apreensão** (Súmula **151** do STJ) |
+
+:::atencao Abordagem com mercadoria estrangeira
+O policial militar do DF pode topar com a carga em uma blitz. Preserve os volumes, os lacres e as embalagens. Registre **quantidade**, origem declarada, documentos apresentados e destino informado. Anote também sinais de **comércio**, como etiquetas de preço e caderno de vendas. A ocorrência segue para a **Polícia Federal**, e o cálculo do tributo cabe à **Receita Federal**.
+:::
+
+# Resumo em pontos-chave
+
+- **334**: iludir imposto de mercadoria **permitida**; **1 a 4 anos**.
+- Crime **formal**: dispensa lançamento definitivo.
+- Pagamento do tributo **não** extingue a punibilidade (STJ).
+- Equiparados III e IV: **atividade comercial ou industrial**, inclusive em casa.
+- **Dobro**: aéreo, marítimo, fluvial. Terrestre, não.
+- Insignificância: **R$ 20 mil** de tributo, sem **reiteração**.
+- Falso exaurido: **absorvido** (Tema 933).
+- **Justiça Federal**, no lugar da apreensão (Súmula 151).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Declarar à aduana apenas parte das mercadorias importadas, para pagar imposto menor, pode configurar descaminho.
+= C | Certo. O art. 334 pune quem ilude, no todo ou em parte, o pagamento do imposto. A declaração parcial realiza a segunda hipótese.
+:::
+
+:::cp ce
+A ação penal por descaminho depende do encerramento do processo administrativo fiscal, por força da Súmula Vinculante 24.
+= E | Errado. A súmula trata de crimes materiais do art. 1º, I a IV, da Lei 8.137/1990. O descaminho é formal, e o STF dispensou o lançamento definitivo no HC 121.798.
+:::
+
+:::cp me
+Motorista é flagrado, pela primeira vez, com mercadorias permitidas cujo imposto iludido soma R$ 9 mil. Sem outras circunstâncias, a jurisprudência do STJ admite
+a) a condenação obrigatória, por se tratar de crime contra a Administração.
+b) o princípio da insignificância.
+c) a pena em dobro, pelo uso de veículo automotor.
+d) a desclassificação para contrabando.
+e) a extinção da punibilidade pela prescrição do tributo.
+= B | O valor está abaixo de R$ 20 mil, limite do Tema 157, e não há reiteração. A Súmula 599 não impede o tratamento próprio dado ao descaminho.
+:::
+
+:::cp ce
+Funcionário com dever de reprimir o descaminho que facilita, de propósito, a passagem da carga responde pelo art. 318, e não como partícipe do art. 334.
+= C | Certo. O Código criou crime autônomo para o servidor que facilita com infração de dever funcional, com pena de 3 a 8 anos, e multa.
+:::
+
+:::cp ce
+O descaminho praticado em ônibus interestadual tem a pena aplicada em dobro.
+= E | Errado. O § 3º do art. 334 só menciona transporte aéreo, marítimo e fluvial. O ônibus é transporte terrestre.
+:::
+
+:::cp me
+Documento falso produzido exclusivamente para reduzir o imposto de uma importação, sem outra utilidade, é, segundo o Tema 933 do STJ,
+a) punido em concurso material com o descaminho.
+b) punido isoladamente, por ter pena maior.
+c) causa de aumento do descaminho.
+d) irrelevante, pois torna o fato atípico.
+e) absorvido pelo descaminho.
+= E | Quando o falso se exaure no descaminho, como meio para o crime-fim, aplica-se a consunção. A pena maior do falso não impede a absorção.
+:::
+
+:::cp ce
+Compete à Justiça Federal processar o descaminho, com prevenção do juízo do lugar da apreensão dos bens.
+= C | Certo. É o conteúdo da Súmula 151 do STJ. O crime atinge interesse da União, conforme o art. 109, IV, da Constituição.
+:::

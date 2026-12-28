@@ -1,0 +1,238 @@
+---
+id: pmd-pen-10-a13
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 13
+total: 28
+rotulo: Aula
+titulo: Arts. 329 a 331: resistência, desobediência e desacato
+tempo: 60
+objetivos: Distinguir resistência, desobediência e desacato ; Aplicar o Tema 1.060 do STJ à ordem de parada ; Reconhecer os limites do desacato segundo o STF ; Resolver o concurso entre os três crimes
+cobre: 975-10:13
+---
+# Introdução
+
+Numa mesma abordagem, um cidadão pode ignorar a ordem, xingar a equipe e tentar acertar um soco. São três verbos, três artigos e, dependendo do caso, uma conta só. São crimes ligados ao dia a dia de quem trabalha na rua.
+
+A aula trata da **resistência**, da **desobediência** e do **desacato**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Resistência** (329): **violência ou ameaça** contra ato **legal**. **2 meses a 2 anos**. Se o ato **não se executa**: reclusão de **1 a 3 anos**. **Soma-se** a pena da violência.
+- **Desobediência** (330): **não cumprir** ordem legal. **15 dias a 6 meses, e multa**.
+- **Desacato** (331): **ofender** o funcionário na função ou em razão dela. **6 meses a 2 anos, ou multa**.
+- Fugir da **ordem de parada** em policiamento ostensivo: **desobediência** (STJ, Tema **1.060**).
+:::
+
+# Resistência
+
+:::doc Código Penal, art. 329
+Art. 329 - **Opor-se** à execução de **ato legal**, mediante **violência ou ameaça** a funcionário competente para executá-lo ou a quem lhe esteja prestando **auxílio**: Pena - detenção, de dois meses a dois anos. § 1º - Se o ato, em razão da resistência, **não se executa**: Pena - reclusão, de um a três anos. § 2º - As penas deste artigo são aplicáveis **sem prejuízo das correspondentes à violência**.
+:::
+
+| Requisito | Atenção |
+|---|---|
+| **ato legal** | se a ordem é ilegal, falta elemento do crime |
+| **violência ou ameaça** | a ameaça **não** precisa ser grave |
+| contra o **funcionário** | ou contra quem o **auxilia**, ainda que particular |
+| **durante** a execução | agressão depois do ato terminado é outro crime |
+
+:::exemplo Poste, corrida e soco
+Três pessoas não querem ser presas, e todas as prisões são legais. **Valdir** abraça um poste e se recusa a andar: **não há** violência contra o policial, e a resistência é **passiva**. **Célia** corre: **fuga**, também sem violência. **Everton** dá um soco no policial: **resistência**. Se o soco machuca, responde ainda pela **lesão corporal**.
+:::
+
+A resistência **passiva** não entra no art. 329. Conforme a ordem dada e as circunstâncias, pode ser examinada como desobediência.
+
+## Quando o ato não acontece
+
+O § 1º olha para o **resultado**. O preso reagiu com violência e **conseguiu** escapar: reclusão de 1 a 3 anos. Reagiu, mas foi contido e algemado: fica o **caput**, porque o ato foi executado.
+
+:::doc Código de Processo Penal, art. 284
+Art. 284. Não será permitido o emprego de **força**, salvo a **indispensável** no caso de **resistência** ou de **tentativa de fuga** do preso.
+:::
+
+A Súmula Vinculante **11** do STF limita as **algemas** aos casos de resistência, fundado receio de fuga ou perigo à integridade física, com justificativa **por escrito**. O relato da resistência precisa contar o que a pessoa **fez**.
+
+:::cp me
+Durante prisão legal, o preso agride os policiais e lhes causa lesões leves, mas é contido e conduzido à delegacia. Ele responde por
+a) resistência qualificada, que absorve as lesões.
+b) desobediência, somente.
+c) desacato, somente.
+d) fato atípico, por exercício de autodefesa.
+e) resistência simples e pela pena correspondente à violência.
+= E | O ato foi executado, o que afasta o § 1º do art. 329. As lesões são punidas junto com a resistência, por força do § 2º.
+:::
+
+# Desobediência
+
+:::doc Código Penal, art. 330
+Art. 330 - **Desobedecer** a **ordem legal** de funcionário público: Pena - detenção, de quinze dias a seis meses, e multa.
+:::
+
+A ordem precisa ser **legal**, dada por funcionário **competente**, **direta** e **compreendida**. Pedido, conselho e orientação geral não são ordem.
+
+| Situação | Desobediência? |
+|---|---|
+| ordem clara de sair de área isolada, descumprida | **sim**, em tese |
+| "o senhor poderia, por gentileza, colaborar?" | é pedido, e não ordem |
+| suspeito que fica em **silêncio** | **não**: é direito |
+| descumprimento com **sanção** civil ou administrativa própria, sem ressalva penal | **não**, em regra |
+
+A última linha é orientação do **STJ**: se a lei já pune o descumprimento em outra esfera e **não** ressalva o crime, a desobediência não se configura.
+
+## A ordem de parada
+
+O CTB prevê **multa** para quem desobedece à ordem de **trânsito** (art. 195). Isso criou a dúvida sobre o motorista que foge da polícia.
+
+:::juris Tema 1.060 do STJ
+Em 9/3/2022, no REsp 1.859.933, de Santa Catarina, a Terceira Seção decidiu, em recurso repetitivo, que a desobediência à **ordem legal de parada**, emitida por agentes públicos em contexto de **policiamento ostensivo**, para a prevenção e a repressão de crimes, é conduta **típica**, prevista no art. 330. O tribunal recusou o argumento de que a fuga seria **autodefesa**.
+:::
+
+| Contexto da ordem | Consequência |
+|---|---|
+| fiscalização **apenas** de trânsito | infração do **CTB**, art. 195, segundo a Jurisprudência em Teses do STJ, edição 114 |
+| **policiamento ostensivo**, prevenção ou repressão de crimes | **crime** do art. 330 |
+
+:::juris Fuga em alta velocidade em Taguatinga
+A 2ª Turma Criminal do TJDFT manteve a condenação por **desobediência** de motorista que recebeu ordem de parada de agentes do Detran, fugiu em **alta velocidade** e bateu em uma árvore. A Turma aplicou o Tema 1.060 (processo 0734130-57.2024.8.07.0003, noticiado em 4/11/2025).
+:::
+
+O caso do Distrito Federal lembra que o **contexto** da ordem pesa mais do que a farda de quem a deu.
+
+:::cp ce
+Segundo o STJ, o motorista que ignora ordem de parada dada em policiamento ostensivo, para repressão de crimes, pratica desobediência.
+= C | Certo. É a tese do Tema 1.060, julgado em 9/3/2022. A existência de multa no CTB não afasta o crime nesse contexto.
+:::
+
+# Desacato
+
+:::doc Código Penal, art. 331
+Art. 331 - **Desacatar** funcionário público **no exercício da função** ou **em razão dela**: Pena - detenção, de seis meses a dois anos, ou multa.
+:::
+
+**Desacatar** é humilhar, menosprezar. Pode ocorrer por palavra, gesto ou ato, como rasgar o documento na cara do servidor.
+
+:::juris O STF e o desacato
+Na **ADPF 496**, com relatoria do Min. Luís Roberto Barroso, noticiada em junho de 2020, o Plenário decidiu que o art. 331 foi **recepcionado** pela Constituição. O voto do relator indicou **limites**: a ofensa deve ocorrer na **presença** do funcionário, ter relação com a **função** e **perturbar** o seu exercício. Agentes públicos devem tolerar mais a **crítica**.
+:::
+
+| Fato | Exame |
+|---|---|
+| xingar o policial, diante dele, por causa da abordagem | **desacato** |
+| reclamar: "essa abordagem é um absurdo, vou à corregedoria" | **crítica**, sem crime |
+| ofender o policial em **rede social**, sem a presença dele | crime contra a **honra**, com aumento de 1/3 (art. 141, II) |
+| ofender o vizinho, que é policial, por causa do som alto | **injúria** comum |
+
+:::juris Abordagem em Ceilândia
+A 3ª Turma Recursal dos Juizados do DF manteve a condenação, a **seis meses** de detenção, de mulher que insultou policial militar durante abordagem na DF-459, em janeiro de 2024. Para a Turma, o **estado emocional** não afastou o crime (processo 0700332-08.2024.8.07.0003, noticiado em 21/5/2026).
+:::
+
+Outra Turma Recursal do DF, em caso noticiado em 26/11/2018, manteve a **absolvição** de motociclista que xingou enquanto era contido com spray de pimenta: considerou **desabafo**, sem intenção de atingir o prestígio da função (processo 20170310063073). O exame é feito **caso a caso**.
+
+:::pegadinha Advogado não tem passe livre
+O Estatuto da Advocacia chegou a incluir o desacato na imunidade profissional. O STF, na ADI **1.127**, considerou **inconstitucional** essa palavra. O advogado tem imunidade quanto à **injúria** e à **difamação** no exercício da profissão, e pode responder por **desacato**.
+:::
+
+:::cp ce
+A ofensa publicada em rede social contra policial, sem a presença dele, configura desacato, conforme o voto condutor da ADPF 496.
+= E | Errado. O voto exige que a ofensa ocorra na presença do funcionário. Fora dessa situação, examinam-se os crimes contra a honra, com o aumento do art. 141, II.
+:::
+
+# Os três juntos
+
+| | Resistência | Desobediência | Desacato |
+|---|---|---|---|
+| **Núcleo** | **opor-se** com violência ou ameaça | **não cumprir** | **ofender** |
+| **Ato ou ordem legal** | exigido | exigida | não é elemento do tipo |
+| **Violência** | **sim**, ou ameaça | **não** | não é necessária |
+| **Pena** | 2 meses a 2 anos | 15 dias a 6 meses, e multa | 6 meses a 2 anos, ou multa |
+
+Se tudo ocorre no mesmo impulso, para o **mesmo fim** de impedir o ato, pode haver **absorção**. Se as condutas são **autônomas**, os crimes se somam.
+
+:::juris Absorção depende da unidade de propósito
+No HC 380.029, do Rio Grande do Sul, com acórdão de 30/5/2018, a Quinta Turma do STJ reconheceu que a **consunção** entre desacato e resistência é possível **em tese**, quando a pessoa resiste e ofende no mesmo contexto para evitar a prisão. No caso, manteve os **dois** crimes, por não estar demonstrada a unidade de propósito.
+:::
+
+:::exemplo Uma abordagem em três atos
+**Durval** recebe ordem de parar e acelera. Alcançado, xinga a equipe por vários minutos. Ao ser algemado, morde um policial. A ordem descumprida, as ofensas anteriores e a mordida ocorreram em **momentos** e com **finalidades** diferentes. É possível a soma de **desobediência**, **desacato** e **resistência**, mais a **lesão**. Se as ofensas fossem apenas os gritos durante a luta, a absorção seria discutida.
+:::
+
+# Civil, militar e a Justiça competente
+
+O civil que resiste a policial militar do DF, desobedece a ele ou o desacata responde pelo **Código Penal**, na **Justiça comum**. A Justiça Militar do Distrito Federal **não julga civis** (CF, art. 125, § 4º; Súmula **53** do STJ, sobre a esfera estadual).
+
+Quando o autor é **militar**, há artigos próprios no **CPM**: resistência (**177**), desacato a superior (**298**), desacato a militar (**299**) e desobediência (**301**).
+
+:::cp me
+Civil desacata policial militar do Distrito Federal que realizava patrulhamento. O julgamento cabe
+a) à Justiça comum, com aplicação do Código Penal.
+b) à Justiça Militar do Distrito Federal, com aplicação do CPM.
+c) à Justiça Federal.
+d) ao Superior Tribunal Militar, originariamente.
+e) à corregedoria da corporação.
+= A | A Justiça Militar dos Estados e do Distrito Federal julga militares, e não civis. O fato segue o art. 331 do Código Penal na Justiça comum.
+:::
+
+:::atencao O que escrever na ocorrência
+Transcreva as **palavras** ditas, e não apenas "foi desacatado". Descreva a **ordem** dada, por quem e se foi **ouvida**. Conte o **movimento** da resistência: empurrou, chutou, segurou o cinto. Registre a **força** empregada, o motivo das algemas e as testemunhas. Havendo resistência à prisão, o CPP prevê auto assinado também por **duas testemunhas** (art. 292).
+:::
+
+# Resumo em pontos-chave
+
+- **Resistência**: violência ou ameaça, ato **legal**, penas **somadas**.
+- Ato não executado: reclusão de **1 a 3 anos**.
+- Fugir ou agarrar-se ao poste: **sem** resistência ativa.
+- **Desobediência**: ordem legal, direta e compreendida.
+- **Tema 1.060**: fuga da ordem de parada em policiamento ostensivo é crime.
+- **Desacato**: na **presença**, com ligação à função.
+- Crítica dura **não** é desacato.
+- Civil: **Justiça comum**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A pessoa que se deita no chão para não ser conduzida, sem agredir nem ameaçar ninguém, pratica o crime de resistência.
+= E | Errado. O art. 329 exige violência ou ameaça. A chamada resistência passiva não preenche esse requisito, embora possa ser examinada como desobediência.
+:::
+
+:::cp ce
+Quem ameaça particular que auxilia o policial na execução de prisão legal pode responder por resistência.
+= C | Certo. O art. 329 protege o funcionário competente e também quem lhe esteja prestando auxílio.
+:::
+
+:::cp me
+O preso, mediante violência, impede de fato a execução da prisão legal e escapa. A pena da resistência é de
+a) detenção de dois meses a dois anos, com absorção da violência.
+b) reclusão de um a três anos, sem prejuízo da pena da violência.
+c) detenção de quinze dias a seis meses, e multa.
+d) detenção de seis meses a dois anos, ou multa.
+e) multa, apenas.
+= B | O § 1º do art. 329 prevê a forma mais grave quando o ato não se executa em razão da resistência. O § 2º mantém a pena da violência.
+:::
+
+:::cp ce
+Para o STF, o crime de desacato não foi recepcionado pela Constituição de 1988.
+= E | Errado. Na ADPF 496, o Plenário decidiu pela recepção do art. 331. O voto condutor fixou parâmetros para a sua aplicação.
+:::
+
+:::cp me
+Sobre o concurso entre desacato e resistência, a Quinta Turma do STJ, no HC 380.029, entendeu que a absorção de um crime pelo outro
+a) é obrigatória sempre que os fatos ocorrerem no mesmo dia.
+b) é proibida em qualquer hipótese.
+c) depende de autorização da vítima.
+d) é possível em tese, mas depende da unidade de propósito no caso.
+e) só se aplica quando há morte.
+= D | A Turma admitiu a consunção em tese, quando a pessoa resiste e ofende no mesmo contexto para evitar a prisão. No caso concreto, manteve os dois crimes.
+:::
+
+:::cp ce
+O exercício do direito ao silêncio pelo suspeito não configura desobediência.
+= C | Certo. Ninguém é obrigado a produzir prova contra si, e o silêncio é garantido pela Constituição, art. 5º, LXIII. O exercício de um direito não viola ordem legal.
+:::

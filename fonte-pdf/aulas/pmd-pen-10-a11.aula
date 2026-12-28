@@ -1,0 +1,247 @@
+---
+id: pmd-pen-10-a11
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 11
+total: 28
+rotulo: Aula
+titulo: Arts. 323 a 326: abandono, exercício irregular e sigilo funcional
+tempo: 60
+objetivos: Separar abandono de cargo no crime e na falta disciplinar ; Reconhecer o exercício antecipado ou prolongado ; Aplicar as formas da violação de sigilo ; Identificar a regra atual sobre sigilo de proposta
+cobre: 975-10:11
+---
+# Introdução
+
+Há quem saia do cargo sem avisar, quem entre antes da hora e quem fique depois do bolo de despedida. E há quem nunca falte, mas conte no grupo da família o que leu no sistema do trabalho. O Código Penal reservou um artigo para cada um.
+
+A aula percorre os arts. **323 a 326**, que fecham os crimes de funcionário contra a Administração. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **323**: abandonar **cargo** fora dos casos legais. **15 dias a 1 mês, ou multa**. Com **prejuízo público** ou em **faixa de fronteira**, a pena sobe.
+- **324**: entrar **antes** ou continuar **depois**, sabendo **oficialmente** do desligamento.
+- **325**: revelar segredo funcional, **emprestar senha** ou usar mal o acesso restrito. **6 meses a 2 anos, ou multa**. Com **dano**: **reclusão de 2 a 6 anos**, e multa.
+- Sigilo de **proposta em licitação**: hoje, art. **337-J**.
+:::
+
+# Abandono de função
+
+:::doc Código Penal, art. 323
+Art. 323 - **Abandonar cargo público**, fora dos casos permitidos em lei: Pena - detenção, de quinze dias a um mês, ou multa. § 1º - Se do fato resulta **prejuízo público**: Pena - detenção, de três meses a um ano, e multa. § 2º - Se o fato ocorre em lugar compreendido na **faixa de fronteira**: Pena - detenção, de um a três anos, e multa.
+:::
+
+O título da lei fala em **função**, mas o texto pune quem abandona **cargo**. Por isso, a doutrina majoritária limita o autor a quem **ocupa cargo público**. Ampliar a descrição contra o réu seria analogia proibida.
+
+Abandonar é deixar o cargo de modo **efetivo** e por **tempo relevante**, expondo o serviço à descontinuidade. O Código não marca quantos dias.
+
+| Situação | Avaliação |
+|---|---|
+| chegar atrasado por duas horas | falta **disciplinar** |
+| faltar um dia por ressaca | falta **disciplinar** |
+| sumir por semanas, sem licença nem aviso, com o setor parado | **abandono** em exame |
+| ausência por **doença** ou força maior | **sem dolo** de abandonar |
+| **greve** | em regra, não é abandono; valem as normas próprias |
+
+:::pegadinha Trinta dias são do processo disciplinar
+A Lei **8.112/1990**, art. 138, define o abandono de cargo **administrativo** do servidor federal: ausência **intencional** por **mais de trinta dias consecutivos**. O número não está no Código Penal. O juiz criminal examina se a ausência teve duração e efeitos suficientes, sem contar mecanicamente até trinta.
+:::
+
+| Forma | O que acrescenta | Pena |
+|---|---|---|
+| simples | nada | 15 dias a 1 mês, **ou** multa |
+| § 1º | **prejuízo público** | 3 meses a 1 ano, **e** multa |
+| § 2º | **faixa de fronteira** | 1 a 3 anos, **e** multa |
+
+:::exemplo O posto sem médico
+**Renata**, ocupante de cargo público de médica, viaja sem pedir licença e some por três semanas. O posto de saúde cancela atendimentos, e o Município paga substitutos às pressas. A ausência foi intencional, durou o bastante para interromper o serviço e trouxe **prejuízo**: art. 323, **§ 1º**, em exame.
+:::
+
+Para o **militar**, os nomes mudam. O **CPM** pune o **abandono de posto** (art. **195**) e a **deserção** (art. **187**), que ocorre com a ausência por **mais de oito dias**.
+
+:::cp ce
+O Código Penal exige ausência superior a trinta dias consecutivos para o crime de abandono de função.
+= E | Errado. O prazo de mais de trinta dias está na Lei 8.112/1990, para fins disciplinares. O art. 323 do Código Penal não fixa número de dias.
+:::
+
+# Fora da hora
+
+:::doc Código Penal, art. 324
+Art. 324 - **Entrar no exercício** de função pública **antes de satisfeitas as exigências legais**, ou **continuar a exercê-la**, sem autorização, **depois de saber oficialmente** que foi **exonerado, removido, substituído ou suspenso**: Pena - detenção, de quinze dias a um mês, ou multa.
+:::
+
+São duas portas para o mesmo artigo:
+
+| Forma | Momento | Requisito |
+|---|---|---|
+| **antecipado** | antes de cumprir as exigências, como posse ou inspeção | já existe **vínculo em formação**, como a nomeação |
+| **prolongado** | depois de exoneração, remoção, substituição ou suspensão | conhecimento **oficial** |
+
+O boato de corredor não basta. A lei pede que a pessoa saiba **oficialmente**, por publicação, notificação ou comunicação formal que chegue a ela.
+
+:::exemplo O carimbo que não se despediu
+**Valdir** recebeu a notificação de exoneração na terça, assinou o recebimento e, na quarta, voltou à sala e despachou onze processos "para não deixar pendência". A boa intenção administrativa não ajuda: ele sabia **oficialmente** e continuou. Art. **324**.
+:::
+
+:::pegadinha Quem nunca teve cargo
+O art. 324 é para quem **está entrando** ou **acabou de sair**. A pessoa sem qualquer ligação com a função, que passa a exercê-la, comete **usurpação** (art. **328**). Se a proibição de exercer veio de **decisão judicial**, o exame é do art. **359**.
+:::
+
+:::cp me
+Servidor exonerado, notificado formalmente no dia anterior, retorna à repartição e continua a assinar documentos, sem autorização. O fato corresponde
+a) à usurpação de função pública.
+b) ao abandono de função.
+c) à prevaricação.
+d) à desobediência a decisão judicial.
+e) ao exercício funcional ilegalmente prolongado.
+= E | O art. 324 pune quem continua a exercer a função depois de saber oficialmente que foi exonerado. A usurpação é de quem se intromete na função sem esse vínculo anterior.
+:::
+
+# Segredo funcional
+
+:::doc Código Penal, art. 325, caput
+Art. 325 - **Revelar fato** de que tem ciência **em razão do cargo** e que **deva permanecer em segredo**, ou **facilitar-lhe a revelação**: Pena - detenção, de seis meses a dois anos, ou multa, **se o fato não constitui crime mais grave**.
+:::
+
+Três perguntas organizam o caso:
+
+1. O funcionário soube do fato **em razão do cargo**?
+2. O fato **devia** permanecer em segredo, por lei, decisão ou natureza da informação?
+3. Ele **revelou** ou **facilitou** a revelação?
+
+Basta contar a **uma** pessoa. O crime não depende de publicação em jornal nem de repercussão em rede social.
+
+| Informação | Protegida? |
+|---|---|
+| data e alvo de operação policial ainda não realizada | **sim** |
+| conteúdo de interceptação telefônica | **sim**, com lei própria |
+| horário de atendimento do balcão | **não**, é pública |
+| fato já divulgado oficialmente | **não** é mais segredo |
+
+:::exemplo O aviso ao primo
+O policial civil **Durval** participa da reunião de uma operação marcada para a madrugada. À noite, manda ao primo a mensagem: "Dorme fora de casa hoje". Ele revelou, com poucas palavras, fato **sigiloso** conhecido **em razão do cargo**. Se o aviso serviu para ajudar o investigado a fugir ou se envolveu organização criminosa, examinam-se também crimes **mais graves**.
+:::
+
+## A forma digital
+
+A Lei **9.983/2000** acrescentou duas condutas ligadas aos sistemas.
+
+:::doc Código Penal, art. 325, §§ 1º e 2º
+§ 1º Nas mesmas penas deste artigo incorre quem: I - **permite ou facilita**, mediante atribuição, fornecimento e **empréstimo de senha** ou qualquer outra forma, o acesso de **pessoas não autorizadas** a sistemas de informações ou banco de dados da Administração Pública; II - **se utiliza, indevidamente, do acesso restrito**. § 2º Se da ação ou omissão resulta **dano** à Administração Pública ou a outrem: Pena - reclusão, de 2 (dois) a 6 (seis) anos, e multa.
+:::
+
+| Conduta | Dispositivo |
+|---|---|
+| contar o que leu no processo sigiloso | **caput** |
+| emprestar login e senha ao colega sem autorização | § 1º, **I** |
+| consultar a ficha do novo namorado da ex, sem motivo de serviço | § 1º, **II** |
+| qualquer dessas, com **dano** | § **2º** |
+
+:::pegadinha Ter senha não é ter motivo
+O servidor autorizado a **entrar** no sistema não está autorizado a satisfazer **curiosidade**. O inciso II pune o uso **indevido** do acesso restrito, ainda que a senha seja verdadeira e pessoal.
+:::
+
+:::cp me
+Servidor autorizado a consultar banco de dados restrito pesquisa a vida de um vizinho, por curiosidade, sem relação com o serviço. A conduta
+a) é atípica, pois ele tinha senha própria.
+b) ajusta-se ao art. 325, § 1º, II, pelo uso indevido do acesso restrito.
+c) configura inserção de dados falsos em sistema.
+d) só será crime se ele contar o resultado a alguém.
+e) configura peculato.
+= B | O inciso II pune a utilização indevida do acesso restrito. A autorização existe para o serviço, e não para interesse particular.
+:::
+
+## Crime subsidiário e leis especiais
+
+A frase "se o fato não constitui crime mais grave" manda conferir outras normas primeiro.
+
+| Fato | Norma |
+|---|---|
+| **quebrar segredo da Justiça** em interceptação, sem autorização | Lei **9.296/1996**, art. 10: 2 a 4 anos, e multa |
+| **particular** que divulga, sem justa causa, informação sigilosa definida em lei | CP, art. **153, § 1º-A**: 1 a 4 anos, e multa |
+| funcionário recebe **dinheiro** para contar o segredo | **corrupção passiva**, com exame do art. 325 |
+| **militar**, em prejuízo da administração militar | CPM, art. **326** |
+
+E o jornalista? O art. 325 tem como autor quem conhece o fato **em razão do cargo**. A Constituição protege o **sigilo da fonte** quando necessário ao exercício profissional (art. 5º, XIV). Receber e publicar a informação, sem ter induzido ou combinado a violação, não transforma o profissional em autor desse crime.
+
+:::cp ce
+O crime de violação de sigilo funcional só se consuma se o segredo chegar ao conhecimento do público em geral.
+= E | Errado. Basta a revelação a uma pessoa que não devia conhecer o fato. A divulgação ampla não é exigida pelo art. 325.
+:::
+
+# Proposta de licitação
+
+O art. **326** pune devassar o sigilo de proposta de **concorrência pública**, com detenção de três meses a um ano, e multa. A regra envelheceu. A Lei **14.133/2021** trouxe para o Código um tipo mais amplo.
+
+:::doc Código Penal, art. 337-J
+Art. 337-J. **Devassar o sigilo de proposta** apresentada em **processo licitatório** ou proporcionar a terceiro o ensejo de devassá-lo: Pena - detenção, de 2 (dois) anos a 3 (três) anos, e multa.
+:::
+
+| | Art. 326 | Art. 337-J |
+|---|---|---|
+| **Objeto** | proposta de **concorrência** | proposta em **processo licitatório** |
+| **Autor** | funcionário público | a lei não exige qualidade especial |
+| **Pena** | 3 meses a 1 ano, e multa | **2 a 3 anos**, e multa |
+
+O art. 326 permanece impresso no Código. A doutrina o considera **superado** desde a antiga lei de licitações de 1993, que já tratava do assunto por inteiro. Hoje, aplica-se o **337-J**.
+
+:::exemplo O envelope transparente
+**Everton**, da comissão de licitação, abre antes da hora a proposta de uma empresa e avisa ao concorrente quanto oferecer. A conduta se ajusta ao **337-J**. Se houve pagamento pelo aviso, soma-se o exame da **corrupção**.
+:::
+
+:::atencao Senha e consulta no serviço
+Encerre a sessão ao sair do computador e **nunca** dite senha por mensagem. Consulte pessoas e veículos apenas com **motivo registrado**, como o número da ocorrência. Os sistemas guardam **quem** consultou, **quando** e **de onde**, e a explicação dada meses depois será comparada com esse registro.
+:::
+
+# Resumo em pontos-chave
+
+- **323**: abandono de **cargo**; prejuízo e fronteira aumentam a pena.
+- Mais de trinta dias: regra **disciplinar**, e não penal.
+- **324**: antes das exigências, ou depois da ciência **oficial**.
+- **325**: segredo conhecido **pelo cargo**; basta contar a uma pessoa.
+- Senha emprestada e consulta por curiosidade: **§ 1º**.
+- Com **dano**: reclusão de 2 a 6 anos.
+- Sigilo de proposta: aplica-se o **337-J**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O abandono de cargo em lugar compreendido na faixa de fronteira tem pena superior à da forma simples.
+= C | Certo. O § 2º do art. 323 prevê detenção de um a três anos, e multa. A forma simples tem detenção de quinze dias a um mês, ou multa.
+:::
+
+:::cp ce
+O servidor que empresta sua senha para pessoa não autorizada consultar sistema da Administração pratica crime.
+= C | Certo. O art. 325, § 1º, I, pune quem permite ou facilita o acesso de pessoa não autorizada, mediante fornecimento ou empréstimo de senha.
+:::
+
+:::cp me
+Se da violação de sigilo funcional resulta dano à Administração ou a outra pessoa, a pena é de
+a) detenção de seis meses a dois anos, ou multa.
+b) detenção de três meses a um ano, e multa.
+c) reclusão de um a quatro anos.
+d) reclusão de dois a seis anos, e multa.
+e) detenção de quinze dias a um mês, ou multa.
+= D | É a forma qualificada do art. 325, § 2º. A detenção de seis meses a dois anos, ou multa, corresponde ao caput.
+:::
+
+:::cp ce
+Comete o crime do art. 324 quem continua na função porque ouviu, em conversa informal, que talvez fosse exonerado.
+= E | Errado. A lei exige ciência oficial da exoneração, remoção, substituição ou suspensão. O comentário informal não a substitui.
+:::
+
+:::cp me
+O servidor que devassa proposta sigilosa apresentada em processo licitatório responde, atualmente,
+a) pelo art. 313-A do Código Penal.
+b) pelo art. 320 do Código Penal.
+c) pelo art. 337-J do Código Penal.
+d) pelo art. 316 do Código Penal.
+e) somente na esfera administrativa.
+= C | A Lei 14.133/2021 incluiu o art. 337-J, com detenção de dois a três anos, e multa, para o sigilo de proposta em processo licitatório.
+:::
