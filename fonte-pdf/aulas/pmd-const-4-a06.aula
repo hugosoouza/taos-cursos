@@ -1,0 +1,242 @@
+---
+id: pmd-const-4-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 06
+total: 27
+rotulo: Aula
+titulo: Direitos individuais IV: intimidade e inviolabilidade da casa
+tempo: 60
+objetivos: Diferenciar intimidade, vida privada, honra e imagem ; Identificar o que a Constituição entende por casa ; Aplicar as hipóteses de entrada de dia e de noite ; Reconhecer as fundadas razões exigidas pelo STF
+cobre: 20838-4:6
+---
+# Introdução
+
+São duas da manhã. A patrulha persegue um homem que atravessa o portão e bate a porta. O pé do policial para na soleira. Entrar ou não entrar, eis a prova prática de Direito Constitucional.
+
+A aula trata dos incisos **X** e **XI** do art. 5º: o que é só da pessoa e o espaço em que ela pode fechar a porta. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **De dia e de noite:** consentimento, flagrante, desastre e socorro.
+- **Só de dia:** ordem **judicial**.
+- **Casa** inclui quarto de hotel **ocupado** e escritório fechado ao público.
+- Entrada em flagrante sem mandado exige **fundadas razões**, justificadas depois.
+:::
+
+# Intimidade, vida privada, honra e imagem
+
+:::doc Constituição, art. 5º, X
+São **invioláveis** a **intimidade**, a **vida privada**, a **honra** e a **imagem** das pessoas, assegurado o direito a indenização pelo dano **material ou moral** decorrente de sua violação;
+:::
+
+| Bem | O que é | Exemplo de violação |
+|---|---|---|
+| **Intimidade** | o círculo mais **fechado** da pessoa | ler o diário alheio |
+| **Vida privada** | relações com família e amigos | divulgar conversa particular |
+| **Honra** | reputação e autoestima | espalhar acusação falsa |
+| **Imagem** | retrato e características da pessoa | usar a foto em anúncio sem pedir |
+
+:::macete VIHI
+**V**ida privada, **I**ntimidade, **H**onra e **I**magem. A intimidade é um círculo **menor**, dentro da vida privada.
+:::
+
+A **honra** tem dois lados: a **objetiva** é o que os outros pensam da pessoa, e a **subjetiva**, o que ela pensa de si. A pessoa jurídica só tem a primeira.
+
+## Decisões que ajudam
+
+| Fonte | Conteúdo |
+|---|---|
+| Súmula **403** do STJ | uso de imagem com fim **comercial**, sem autorização, gera indenização **sem** prova de prejuízo |
+| **RE 1.010.606** (STF) | o chamado **direito ao esquecimento**, como poder de impedir a divulgação de fato verdadeiro só pela passagem do tempo, é **incompatível** com a Constituição |
+| **ADI 4.815** (STF) | biografia dispensa autorização prévia |
+
+:::exemplo A foto do outdoor
+Uma academia usa no outdoor a foto de uma aluna, sem pedir. A foto é bonita e ninguém falou mal dela. Mesmo assim, há dever de **indenizar**: o uso comercial da imagem dependia de autorização.
+:::
+
+:::exemplo A foto do preso
+Quem está sob custódia continua titular da própria **imagem**. Constranger preso a se exibir à curiosidade pública é crime de **abuso de autoridade**, se feito com violência, grave ameaça ou redução de sua capacidade de resistência (Lei nº 13.869/2019, art. 13, I).
+:::
+
+:::cp ce
+A publicação não autorizada de imagem de pessoa com fins comerciais gera dever de indenizar, ainda que não se prove o prejuízo.
+= C | Certo. É a Súmula 403 do STJ. O dano decorre do próprio uso indevido da imagem.
+:::
+
+:::cp ce
+O STF reconhece o direito ao esquecimento como poder de impedir, pela simples passagem do tempo, a divulgação de fatos verdadeiros.
+= E | Errado. No RE 1.010.606, essa ideia foi considerada incompatível com a Constituição. Abusos específicos são examinados caso a caso.
+:::
+
+# A revista de visitantes em presídio
+
+O STF julgou o tema em **2025**, no **ARE 959.620**:
+
+- a revista íntima **vexatória**, com desnudamento ou exame invasivo para humilhar, é **inadmissível**;
+- a prova obtida por ela é **ilícita**, salvo decisão judicial em cada caso concreto;
+- o meio preferencial passa a ser o **equipamento**: escâner corporal, raio X e detector de metais;
+- com indício **robusto** de objeto proibido, a autoridade pode **impedir a visita**, por decisão fundamentada e escrita.
+
+:::atencao Exceção estreita
+A revista íntima só é possível quando os equipamentos faltarem ou não resolverem, com indícios robustos, decisão **motivada**, **concordância** do visitante, local reservado e profissional do **mesmo gênero**.
+:::
+
+:::cp ce
+Segundo o STF, a revista íntima vexatória de visitantes é admitida como rotina de segurança dos presídios.
+= E | Errado. No ARE 959.620, ela foi considerada inadmissível, e a prova dela resultante, ilícita, ressalvada decisão judicial no caso concreto.
+:::
+
+# A casa
+
+:::doc Constituição, art. 5º, XI
+A **casa** é asilo **inviolável** do indivíduo, ninguém nela podendo penetrar **sem consentimento** do morador, **salvo** em caso de **flagrante delito** ou **desastre**, ou para prestar **socorro**, ou, **durante o dia**, por **determinação judicial**;
+:::
+
+## O que é casa
+
+O conceito é **amplo**. O Código Penal ajuda (art. 150, §§ 4º e 5º):
+
+| **É** casa | **Não é** casa |
+|---|---|
+| compartimento **habitado**, próprio ou alugado | hospedaria aberta, em suas áreas **comuns** |
+| quarto de **hotel**, se ocupado | bar, casa de jogo e similares |
+| **escritório**, na parte fechada ao público | parte da loja **aberta** ao público |
+| quintal e garagem, como **dependências** | **veículo** comum, em circulação |
+
+:::pegadinha O carro e o trailer
+Veículo comum **não** é casa: a busca nele segue, em regra, o regime da busca **pessoal**, com fundada suspeita. O veículo usado como **moradia**, como o trailer habitado, é casa.
+:::
+
+:::cp ce
+O quarto de hotel ocupado por hóspede é protegido pela inviolabilidade domiciliar.
+= C | Certo. O conceito constitucional de casa abrange o aposento ocupado de habitação coletiva. É também o que diz o art. 150, § 4º, II, do Código Penal.
+:::
+
+# Quando se pode entrar
+
+| Hipótese | **Dia** | **Noite** |
+|---|---|---|
+| **Consentimento** do morador | sim | sim |
+| **Flagrante delito** | sim | sim |
+| **Desastre** | sim | sim |
+| **Socorro** | sim | sim |
+| **Determinação judicial** | sim | **não** |
+
+:::macete Flagrante, Desastre e Socorro não têm relógio
+**FDS** funciona a qualquer hora, como todo fim de semana. O **mandado** tem horário comercial estendido.
+:::
+
+## O que é dia
+
+A Constituição não define. A Lei nº 13.869/2019 considera crime cumprir mandado de busca e apreensão domiciliar **após as 21h** ou **antes das 5h** (art. **22**, § 1º, III). Parte da doutrina mantém o critério da **luz solar**, das 6h às 18h ou do nascer ao pôr do sol. Fora da faixa de 5h a 21h, a entrada só com mandado é **crime**.
+
+:::exemplo Dois mandados
+Mandado cumprido às 5h40, no escuro: **não** há crime da lei de abuso, embora a discussão constitucional exista. Mandado cumprido às 22h, sem consentimento do morador: **crime**.
+:::
+
+:::pegadinha Delegado não expede mandado de busca
+A determinação é **judicial**. Nem delegado, nem Ministério Público, nem comissão parlamentar de inquérito podem ordenar busca em casa.
+:::
+
+:::cp me
+Policiais têm mandado judicial de busca e apreensão. Chegam à residência às 23h, e o morador não autoriza a entrada. Não há flagrante, desastre nem necessidade de socorro. Nesse caso, eles devem
+a) entrar imediatamente, porque a ordem judicial supera o horário.
+b) entrar, desde que acompanhados de duas testemunhas.
+c) aguardar o dia para cumprir a ordem.
+d) pedir autorização do delegado e entrar.
+e) entrar, se o crime investigado for hediondo.
+= C | A determinação judicial só autoriza a entrada durante o dia (art. 5º, XI). A equipe pode vigiar o local por fora.
+:::
+
+:::cp ce
+Em caso de desastre, a entrada em domicílio sem consentimento do morador só é permitida durante o dia.
+= E | Errado. O limite de horário é só da determinação judicial. Desastre, socorro e flagrante autorizam a entrada a qualquer hora.
+:::
+
+# Flagrante e fundadas razões
+
+:::juris STF, RE 603.616 (Tema 280)
+A entrada forçada em domicílio **sem** mandado judicial só é lícita, mesmo à **noite**, quando amparada em **fundadas razões**, devidamente **justificadas a posteriori**, que indiquem que dentro da casa ocorre situação de **flagrante delito**, sob pena de **responsabilidade** disciplinar, civil e penal do agente e de **nulidade** dos atos praticados.
+:::
+
+A tese tem três pedaços:
+
+1. **Antes:** elementos concretos já apontavam o crime lá dentro.
+2. **Dentro:** situação de flagrante.
+3. **Depois:** explicação por escrito.
+
+Crimes **permanentes**, como **ter em depósito** droga ou manter pessoa em cárcere privado, mantêm o flagrante enquanto durarem.
+
+| Elemento conhecido **antes** | Vale como fundada razão |
+|---|---|
+| Gritos de socorro e barulho de agressão | **sim** |
+| Venda de droga vista pela janela | **sim** |
+| Denúncia anônima **sem** qualquer verificação | **não**, isoladamente |
+| *"Atitude suspeita"* sem descrição | **não** |
+
+:::pegadinha O resultado não conserta a entrada
+Achar droga dentro da casa **não** torna lícita uma entrada que começou sem fundadas razões. O que conta é o que a equipe **já sabia** antes de abrir a porta.
+:::
+
+:::exemplo A campana de vinte minutos
+Após denúncia, a equipe observa a casa e vê três entregas de pequenos embrulhos em troca de dinheiro. Um comprador é abordado com droga e diz onde comprou. A entrada seguinte tem **fundadas razões**, que devem constar do registro da ocorrência.
+:::
+
+:::atencao Consentimento se comprova
+O morador pode autorizar a entrada. A autorização deve ser **livre**. Se houver dúvida, cabe ao Estado demonstrá-la. Registrar em **vídeo** ou por escrito protege o morador e o policial.
+:::
+
+:::cp ce
+A apreensão de droga no interior da casa convalida a entrada policial feita sem mandado e sem indícios anteriores de crime.
+= E | Errado. As fundadas razões devem existir antes da entrada. A descoberta posterior não supre a falta, segundo o RE 603.616.
+:::
+
+:::cp me
+Segundo o STF, a entrada forçada em domicílio sem mandado, em situação de flagrante,
+a) é proibida no período noturno.
+b) depende de autorização prévia do Ministério Público.
+c) dispensa qualquer justificativa posterior.
+d) exige fundadas razões, justificadas a posteriori.
+e) só é possível em crimes hediondos.
+= D | É a tese do Tema 280. Sem as fundadas razões, os atos são nulos e o agente pode responder.
+:::
+
+# Resumo em pontos-chave
+
+- **Invioláveis:** intimidade, vida privada, honra e imagem.
+- **Imagem com fim comercial:** indenização sem prova do prejuízo.
+- **Casa:** habitação, hotel ocupado e escritório fechado ao público.
+- **A qualquer hora:** consentimento, flagrante, desastre e socorro.
+- **Só de dia:** determinação judicial.
+- **Lei de abuso:** crime cumprir mandado após as 21h ou antes das 5h.
+- **Fundadas razões:** vêm antes da entrada, e a justificativa, depois.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O morador pode autorizar a entrada da polícia em sua casa durante a noite.
+= C | Certo. O consentimento afasta a inviolabilidade em qualquer horário. Ele deve ser livre e, de preferência, documentado.
+:::
+
+:::cp me
+Pode determinar a busca domiciliar sem consentimento do morador e fora das hipóteses de flagrante, desastre ou socorro
+a) a autoridade judicial.
+b) o delegado de polícia.
+c) o promotor de justiça.
+d) a comissão parlamentar de inquérito.
+e) o comandante da unidade.
+= A | O art. 5º, XI, exige determinação judicial, cumprida durante o dia. É o que se chama reserva de jurisdição.
+:::
+
+:::cp ce
+O escritório profissional, na parte não aberta ao público, recebe a proteção constitucional da casa.
+= C | Certo. O conceito abrange o compartimento não aberto ao público em que alguém exerce profissão ou atividade (Código Penal, art. 150, § 4º, III).
+:::

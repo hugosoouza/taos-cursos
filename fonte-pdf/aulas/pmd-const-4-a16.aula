@@ -1,0 +1,232 @@
+---
+id: pmd-const-4-a16
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 16
+total: 27
+rotulo: Aula
+titulo: Remédios constitucionais I: habeas corpus
+tempo: 60
+objetivos: Reconhecer o cabimento do habeas corpus ; Diferenciar impetrante, paciente e autoridade coatora ; Aplicar a regra das punições disciplinares militares ; Conhecer as súmulas do STF sobre o tema
+cobre: 20838-4:16
+---
+# Introdução
+
+Habeas corpus é o único remédio que se pode pedir em papel de pão, sem advogado e sem pagar nada. Protege o bem mais imediato que existe: a liberdade de ir embora.
+
+Para o policial militar, há um ponto extra: o que acontece quando o preso é o **próprio militar**, por punição disciplinar. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Protege a **locomoção**. É **gratuito** e **dispensa advogado**.
+- **Qualquer pessoa** impetra. **Paciente** é só pessoa **física**.
+- **Preventivo:** salvo-conduto. **Repressivo:** cessa a coação.
+- Punição disciplinar militar: não cabe quanto ao **mérito**; cabe quanto à **legalidade**.
+:::
+
+# Os remédios em uma tabela
+
+| Remédio | Protege | Inciso |
+|---|---|---|
+| **Habeas corpus** | **locomoção** | LXVIII |
+| **Mandado de segurança** | direito **líquido e certo** | LXIX e LXX |
+| **Mandado de injunção** | direito travado por **falta de norma** | LXXI |
+| **Habeas data** | **informação** pessoal | LXXII |
+| **Ação popular** | patrimônio **público** e outros bens de todos | LXXIII |
+
+# O que é e quando cabe
+
+:::doc Constituição, art. 5º, LXVIII
+Conceder-se-á *habeas-corpus* sempre que alguém **sofrer** ou se achar **ameaçado** de sofrer **violência ou coação** em sua **liberdade de locomoção**, por **ilegalidade** ou **abuso de poder**;
+:::
+
+| Espécie | Situação | O que o juiz expede |
+|---|---|---|
+| **Preventivo** | **ameaça** à liberdade | **salvo-conduto** |
+| **Repressivo** ou liberatório | coação **já ocorre** | ordem para cessar, como o **alvará de soltura** |
+
+O Código de Processo Penal exemplifica coação ilegal (art. **648**): falta de **justa causa**, prisão por mais **tempo** que o legal, ordem de quem não tinha **competência**, motivo que **cessou**, recusa indevida de fiança, processo **nulo** e punibilidade **extinta**.
+
+:::exemplo Um HC para cada momento
+Maria soube que será presa sem fundamento amanhã: HC **preventivo**. João está preso há três dias sem flagrante: HC **repressivo**. Pedro responde a processo por fato que não é crime: HC para **trancar** a ação penal, porque ela ameaça sua liberdade.
+:::
+
+:::pegadinha Ameaça de verdade
+O HC preventivo exige ameaça **concreta**. Receio vago, do tipo *"podem me prender um dia"*, não basta. O CPP pede que a petição explique as **razões** do temor.
+:::
+
+:::cp ce
+O habeas corpus preventivo é cabível diante de ameaça à liberdade de locomoção por ilegalidade ou abuso de poder.
+= C | Certo. O inciso LXVIII protege quem sofre e quem se acha ameaçado de sofrer a coação. Concedida a ordem, expede-se salvo-conduto.
+:::
+
+# Quem participa
+
+| Papel | Quem pode ser |
+|---|---|
+| **Impetrante**, quem pede | **qualquer pessoa**, inclusive o próprio preso, estrangeiro, **pessoa jurídica** e o **Ministério Público** |
+| **Paciente**, quem é protegido | só pessoa **física** |
+| **Autoridade coatora**, quem ameaça | autoridade **pública** ou **particular** |
+
+- **Não** precisa de advogado.
+- É **gratuito** (LXXVII).
+- O juiz pode concedê-lo **de ofício** (CPP, art. 654, § 2º).
+- Pode ser **coletivo**: o STF já concedeu a mães e gestantes presas preventivamente (**HC 143.641**).
+
+:::exemplo Clínica sem saída
+Uma clínica particular impede um paciente de ir embora até que a conta seja paga. Não há autoridade pública. Mesmo assim, **cabe** habeas corpus: o coator pode ser **particular**.
+:::
+
+:::pegadinha A empresa como impetrante
+A empresa pode **pedir** HC em favor de seu diretor preso. Não pode ser **paciente**, porque não tem liberdade de locomoção. O item troca os papéis.
+:::
+
+:::macete IPC: impetra, padece, coage
+**I**mpetrante **pede**. **P**aciente **padece**. **C**oator **coage**. Só o do meio precisa ter **pernas**.
+:::
+
+:::cp me
+Sobre os sujeitos do habeas corpus, é correto afirmar que
+a) só advogado inscrito na Ordem pode impetrá-lo.
+b) pessoa jurídica pode impetrá-lo em favor de pessoa física.
+c) pessoa jurídica pode ser paciente.
+d) o Ministério Público não pode impetrá-lo.
+e) não cabe contra ato de particular.
+= B | A legitimidade para impetrar é ampla. O paciente, porém, deve ser pessoa física, titular da liberdade de locomoção.
+:::
+
+:::cp ce
+O juiz pode conceder habeas corpus de ofício quando verificar, no curso de processo, coação ilegal à liberdade.
+= C | Certo. É o art. 654, § 2º, do CPP. A ordem não depende de pedido, pela importância do bem protegido.
+:::
+
+# Punição disciplinar militar
+
+:::doc Constituição, art. 142, § 2º
+**Não** caberá *habeas-corpus* em relação a **punições disciplinares militares**.
+:::
+
+A regra vale para os militares dos Estados e do DF (art. 42, § 1º) e protege a **hierarquia** e a **disciplina**. O STF a interpreta assim:
+
+| O que se discute | Cabe HC |
+|---|---|
+| **Mérito:** a punição foi justa ou severa demais | **não** |
+| **Legalidade:** competência, previsão legal, procedimento | **sim** |
+
+:::exemplo Duas prisões no quartel
+O cabo Dias foi punido com prisão disciplinar e acha que *merecia só repreensão*: discute o **mérito**, e não cabe HC. O soldado Reis foi preso por ordem de quem **não tinha competência** e **sem defesa**: discute a **legalidade**, e cabe HC.
+:::
+
+A ação contra ato disciplinar militar, no DF e nos Estados, compete à **Justiça Militar**, pelo juiz de direito do juízo militar, de forma **singular** (art. 125, §§ 4º e 5º).
+
+:::pegadinha Punição sem prisão
+Repreensão e advertência não atingem a liberdade de **locomoção**. Para questioná-las, o caminho é o **mandado de segurança** ou a ação comum, e não o HC.
+:::
+
+:::cp ce
+Segundo o STF, não cabe habeas corpus, em nenhuma hipótese, para questionar prisão disciplinar militar.
+= E | Errado. A vedação do art. 142, § 2º, alcança o mérito. Os pressupostos de legalidade, como a competência e o procedimento, podem ser examinados.
+:::
+
+:::cp ce
+É cabível habeas corpus para que o Judiciário substitua a prisão disciplinar aplicada ao militar por punição que considere mais justa.
+= E | Errado. A escolha da medida integra o mérito da punição. O Judiciário examina a legalidade do ato, sem trocar a decisão do comandante pela sua.
+:::
+
+# Quando não cabe
+
+| Situação | Súmula do STF |
+|---|---|
+| Condenação só a **multa**, ou processo por crime punido **apenas** com multa | **693** |
+| **Exclusão** de militar, perda de **patente** ou de função pública | **694** |
+| Pena privativa de liberdade **já extinta** | **695** |
+
+O fio é um só: **não há risco para a locomoção**. A multa não vira prisão, a exclusão atinge o cargo, e a pena extinta já acabou.
+
+Também não serve para discutir *impeachment*, suspensão de direitos políticos ou custas processuais.
+
+- No **estado de sítio** e no **estado de defesa**, o habeas corpus **não** é suprimido. O juiz controla a legalidade das prisões.
+
+:::macete Prende ou não prende
+Antes de escolher o remédio, pergunte se a situação **pode levar alguém à prisão** ou mantê-lo nela. Se a resposta é não, descarte o habeas corpus.
+:::
+
+:::cp me
+Policial militar excluído da corporação por decisão administrativa que considera ilegal pretende voltar ao cargo. Segundo o STF,
+a) cabe habeas corpus preventivo.
+b) cabe habeas corpus repressivo.
+c) cabe habeas data para anular a exclusão.
+d) não cabe habeas corpus, pois a exclusão não atinge a liberdade de locomoção.
+e) não cabe nenhuma medida judicial.
+= D | É a Súmula 694. A exclusão pode ser questionada por mandado de segurança ou por ação comum.
+:::
+
+# A quem se pede
+
+| Coator ou paciente | Competência |
+|---|---|
+| Coator: **delegado** ou policial | juiz de **primeiro grau** |
+| Coator: **juiz** de primeiro grau | **tribunal** ao qual ele se vincula |
+| Paciente: **governador** | **STJ** (art. 105, I, *c*) |
+| Paciente: **Presidente** da República | **STF** (art. 102, I, *d*) |
+
+O HC tem **prioridade** sobre todos os outros processos.
+
+# Resumo em pontos-chave
+
+- **Bem protegido:** liberdade de locomoção.
+- **Preventivo:** ameaça concreta. **Repressivo:** coação atual.
+- **Impetrante:** qualquer pessoa, sem advogado.
+- **Paciente:** pessoa física.
+- **Coator:** autoridade ou particular.
+- **Punição disciplinar militar:** só a legalidade.
+- **Súmulas 693, 694 e 695:** sem risco à locomoção, sem HC.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O habeas corpus depende de advogado e do pagamento de custas, salvo se o paciente for pobre.
+= E | Errado. A ação é gratuita para todos (art. 5º, LXXVII) e pode ser impetrada por qualquer pessoa, sem advogado.
+:::
+
+:::cp me
+Não cabe habeas corpus, segundo súmula do STF, quando
+a) a prisão durar mais tempo do que a lei permite.
+b) a ordem de prisão partir de autoridade incompetente.
+c) já extinta a pena privativa de liberdade.
+d) houver ameaça concreta de prisão ilegal.
+e) o processo for manifestamente nulo.
+= C | É a Súmula 695. As outras situações correspondem a coação ilegal ou a ameaça, segundo o inciso LXVIII e o art. 648 do CPP.
+:::
+
+:::cp ce
+Cabe habeas corpus contra ato de particular que impeça ilegalmente a saída de alguém de um estabelecimento.
+= C | Certo. A Constituição não limita o coator à autoridade pública. O exemplo clássico é o da clínica que retém o paciente por dívida.
+:::
+
+:::cp ce
+Uma empresa pode ser paciente em habeas corpus, se for ré em ação por crime ambiental.
+= E | Errado. A empresa não tem liberdade de locomoção a proteger. Pode impetrar a ordem em favor de pessoa física, mas não figurar como paciente.
+:::
+
+:::cp ce
+Não cabe habeas corpus contra decisão condenatória que impôs apenas pena de multa.
+= C | Certo. É a Súmula 693 do STF. A multa não pode ser convertida em prisão, e por isso não há risco à locomoção.
+:::
+
+:::cp me
+Soldado recebe punição de prisão disciplinar aplicada por autoridade sem competência para o ato. Quanto ao habeas corpus, é correto afirmar que
+a) é vedado, pois envolve militar.
+b) só é cabível depois de cumprida a punição.
+c) só pode ser impetrado pelo comandante.
+d) é cabível apenas para trocar a prisão por repreensão.
+e) é cabível, pois se discute a legalidade da punição.
+= E | O art. 142, § 2º, impede o exame do mérito. A competência da autoridade é requisito de legalidade e pode ser controlada pelo Judiciário.
+:::

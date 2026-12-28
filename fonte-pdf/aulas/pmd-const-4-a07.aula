@@ -1,0 +1,227 @@
+---
+id: pmd-const-4-a07
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 07
+total: 27
+rotulo: Aula
+titulo: Direitos individuais V: sigilo das comunicações e proteção de dados
+tempo: 60
+objetivos: Identificar os requisitos da interceptação telefônica ; Diferenciar interceptação, escuta e gravação ; Aplicar a decisão do STF sobre acesso ao celular ; Reconhecer quem pode quebrar cada sigilo
+cobre: 20838-4:7
+---
+# Introdução
+
+O celular apreendido vibra no bolso do policial. É uma mensagem. A curiosidade coça, e a Constituição segura a mão. O aparelho está na posse do Estado, mas o **conteúdo** é outra história.
+
+Hoje estudamos o inciso **XII**, o inciso **LXXIX** e as decisões que dizem quando se pode abrir carta, ouvir conversa, ver mensagens e pedir extrato bancário. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Interceptação:** ordem **judicial**, na forma da **lei**, para fim **penal**.
+- Gravação feita por **um dos interlocutores** é lícita.
+- Celular de preso: **consentimento** ou **ordem judicial** para ver os dados.
+- **CPI** quebra sigilo bancário, fiscal e de registros. **Não** intercepta.
+:::
+
+# O texto do inciso XII
+
+:::doc Constituição, art. 5º, XII
+É **inviolável** o sigilo da **correspondência** e das comunicações **telegráficas**, de **dados** e das comunicações **telefônicas**, **salvo**, no último caso, por **ordem judicial**, nas hipóteses e na forma que a **lei** estabelecer para fins de **investigação criminal** ou **instrução processual penal**;
+:::
+
+São quatro objetos: **correspondência**, comunicação **telegráfica**, de **dados** e **telefônica**. A ressalva expressa trata só do **último**.
+
+Isso não significa que os outros três sejam **absolutos**. Eles também cedem em situações excepcionais, conforme o STF.
+
+:::juris STF, Tema 1.041
+Sem autorização judicial ou fora das hipóteses legais, é **ilícita** a prova obtida pela abertura de **carta**, telegrama ou pacote. Há ressalva para **estabelecimentos penitenciários**, com fundados indícios de atividade ilícita.
+:::
+
+:::cp ce
+A abertura de carta por policial, sem autorização judicial e fora das hipóteses legais, gera prova ilícita.
+= C | Certo. É a tese do Tema 1.041 do STF. O sigilo de correspondência admite exceções, mas elas dependem de juiz ou de previsão legal.
+:::
+
+# A interceptação telefônica
+
+A Lei nº **9.296/1996** regula o tema. A Constituição exige três elementos:
+
+| Exigência | Conteúdo |
+|---|---|
+| **Ordem judicial** | do juiz **competente** da ação principal |
+| **Lei** | hipóteses e forma da Lei nº 9.296/1996 |
+| **Finalidade** | **investigação criminal** ou instrução processual **penal** |
+
+**Não** se admite a interceptação quando (art. 2º):
+
+1. **não** houver indícios **razoáveis** de autoria ou participação;
+2. a prova puder ser feita por **outros meios**;
+3. o fato for punido, no máximo, com **detenção**.
+
+- **Prazo:** até **15 dias**, renovável por igual tempo, se indispensável (art. 5º).
+- O STF admite renovações **sucessivas**, com fundamentação e necessidade demonstrada (**RE 625.263**).
+- Interceptar **sem** autorização judicial ou com objetivo ilegal é **crime**: reclusão de **2 a 4** anos e multa (art. 10).
+
+:::macete RIO da interceptação
+**R**eclusão no crime investigado, **I**ndícios razoáveis e falta de **O**utro meio de prova. Sem o RIO, o pedido seca.
+:::
+
+:::exemplo Processo de divórcio
+Em um divórcio, o marido pede ao juiz da família a interceptação do telefone da esposa. **Não** cabe: a finalidade é cível, e a Constituição exige fim **penal**. A prova colhida validamente em processo penal pode, porém, ser **emprestada** a processo disciplinar.
+:::
+
+:::pegadinha Crime punido com detenção
+A **ameaça**, em sua forma básica, é punida com **detenção**. Interceptação só para apurá-la é vedada. Se, durante interceptação lícita de crime com reclusão, surgir prova de crime conexo punido com detenção, ela pode ser aproveitada.
+:::
+
+:::cp me
+É requisito constitucional da interceptação das comunicações telefônicas
+a) a autorização do Ministério Público.
+b) a concordância de um dos interlocutores.
+c) a existência de processo disciplinar.
+d) a prisão prévia do investigado.
+e) a finalidade de investigação criminal ou instrução processual penal.
+= E | O art. 5º, XII, exige ainda ordem judicial e observância das hipóteses e da forma previstas em lei.
+:::
+
+:::cp ce
+A interceptação telefônica pode ser determinada para apurar infração penal punida, no máximo, com detenção.
+= E | Errado. O art. 2º, III, da Lei nº 9.296/1996 veda essa hipótese. É preciso crime punido com reclusão.
+:::
+
+# Três palavras que não são iguais
+
+| | Quem capta | Os interlocutores sabem |
+|---|---|---|
+| **Interceptação** | **terceiro** | **nenhum** |
+| **Escuta** | **terceiro** | **um** deles sabe |
+| **Gravação** | o **próprio** interlocutor | **quem grava** sabe |
+
+A gravação feita por **um dos interlocutores**, sem que o outro saiba, é prova **lícita** (**RE 583.937**). Quem participa da conversa pode registrá-la. A Lei nº 9.296/1996 também afasta o crime na captação **ambiental** feita por um dos interlocutores (art. 10-A, § 1º).
+
+:::exemplo O empresário e a propina
+Um agente pede propina ao comerciante, que grava a conversa com o próprio celular. O comerciante é **interlocutor**: a prova é lícita, sem ordem judicial. Se um vizinho gravasse a ligação dos dois sem que eles soubessem, seria **interceptação** clandestina.
+:::
+
+:::cp ce
+É ilícita a gravação de conversa feita por um dos interlocutores sem o conhecimento do outro.
+= E | Errado. No RE 583.937, o STF admitiu a prova. A vedação alcança a captação clandestina feita por terceiro.
+:::
+
+# O celular na ocorrência
+
+:::juris STF, ARE 1.042.075 (Tema 977)
+A **apreensão** do aparelho **não** depende de ordem judicial. O **acesso aos dados** segue as regras do quadro abaixo.
+:::
+
+| Situação | Acesso aos dados |
+|---|---|
+| Celular **encontrado por acaso** no local do crime | permitido, só para esclarecer a **autoria** ou descobrir o **dono**, com justificativa posterior |
+| Celular apreendido com o **preso em flagrante** ou na forma do art. 6º do CPP | **consentimento** expresso e livre **ou** ordem **judicial** |
+
+A autoridade pode tomar medidas para **preservar** os dados antes da ordem, com justificativa depois. Exemplo: colocar o aparelho em modo avião, para evitar que sejam apagados a distância.
+
+:::exemplo Dois aparelhos, duas regras
+O assaltante foge e deixa cair o celular na loja. A equipe abre a tela para saber **de quem é**: pode. Em outra ocorrência, o suspeito é preso com o celular no bolso. Para ler as conversas: **consentimento** ou **juiz**.
+:::
+
+:::pegadinha Apreender não é acessar
+Item que exige ordem judicial para **apreender** o celular do preso em flagrante está errado. Item que dispensa ordem ou consentimento para **vasculhar** o aparelho, também.
+:::
+
+:::cp me
+Policiais prendem um homem em flagrante e apreendem seu celular. Para acessar as mensagens guardadas no aparelho, segundo o STF, é necessário
+a) consentimento expresso e livre do titular ou decisão judicial.
+b) apenas a autorização do delegado.
+c) apenas a lavratura do auto de prisão.
+d) que o crime seja hediondo.
+e) que o aparelho esteja desbloqueado.
+= A | É o Tema 977. A apreensão não depende de juiz, mas o acesso aos dados depende de consentimento ou de decisão judicial.
+:::
+
+# Quem pode quebrar o sigilo
+
+| Sigilo | **Juiz** | **CPI** | **Polícia**, por conta própria |
+|---|---|---|---|
+| **Interceptação** de conversa | sim | **não** | **não** |
+| **Registros** telefônicos: números, horários e duração | sim | **sim** | **não** |
+| **Bancário** e **fiscal** | sim | **sim** | **não** |
+
+- A comissão parlamentar de inquérito tem poderes de **investigação** próprios das autoridades judiciais (art. 58, § 3º). Sua decisão precisa ser **fundamentada**.
+- **Registro** é a conta do telefone. **Interceptação** é o conteúdo da conversa.
+- A **Receita Federal** pode obter dados bancários diretamente dos bancos, nos termos da lei, com transferência do sigilo (**RE 601.314**).
+- A Receita e a unidade de inteligência financeira, o antigo **Coaf**, podem compartilhar dados com a polícia e o Ministério Público **sem** autorização judicial prévia, por comunicação **formal**, com garantia de sigilo e controle posterior do Judiciário (**RE 1.055.941**).
+
+:::macete CPI lê a conta, não ouve a conversa
+A CPI vê **com quem** e **por quanto tempo** a pessoa falou. **O que** ela falou é com o juiz.
+:::
+
+:::cp ce
+Comissão parlamentar de inquérito pode determinar interceptação telefônica, por ter poderes próprios das autoridades judiciais.
+= E | Errado. A interceptação está sob reserva de jurisdição. A comissão pode obter registros telefônicos, bancários e fiscais, com decisão fundamentada.
+:::
+
+:::cp ce
+Comissão parlamentar de inquérito pode, em decisão fundamentada, quebrar o sigilo bancário de investigado.
+= C | Certo. Decorre dos poderes de investigação do art. 58, § 3º, da Constituição. A fundamentação é indispensável.
+:::
+
+# A proteção de dados pessoais
+
+:::doc Constituição, art. 5º, LXXIX
+É assegurado, **nos termos da lei**, o direito à **proteção dos dados pessoais**, inclusive nos meios **digitais**.
+:::
+
+- Foi incluído pela Emenda nº **115/2022**.
+- A lei geral é a **LGPD**, Lei nº **13.709/2018**.
+- A LGPD **não** se aplica ao tratamento de dados feito exclusivamente para **segurança pública** e **investigação penal** (art. 4º, III). A matéria pede lei específica, com respeito aos princípios gerais.
+- Legislar sobre proteção de dados é competência **privativa** da União (art. 22, XXX).
+
+:::exemplo A placa do carro bonito
+Um policial consulta o sistema para descobrir o nome da dona de um carro que achou interessante. Não há ocorrência nem ordem de serviço. O acesso tem finalidade **particular**: viola o dever funcional e o direito à proteção de dados.
+:::
+
+:::cp ce
+O direito à proteção dos dados pessoais foi incluído na Constituição por emenda e abrange os meios digitais.
+= C | Certo. É o inciso LXXIX do art. 5º, acrescentado pela Emenda nº 115/2022. A LGPD já existia desde 2018.
+:::
+
+# Resumo em pontos-chave
+
+- **Interceptação:** juiz, lei e fim penal.
+- **Vedada:** sem indícios, com outro meio de prova ou só com detenção.
+- **Prazo:** 15 dias, renovável.
+- **Gravação por interlocutor:** lícita.
+- **Celular do preso:** apreende sem juiz, acessa com juiz ou consentimento.
+- **CPI:** quebra sigilos, sem interceptar.
+- **Dados pessoais:** direito fundamental desde 2022.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O prazo da interceptação telefônica é de até quinze dias, vedada qualquer renovação.
+= E | Errado. O art. 5º da Lei nº 9.296/1996 admite renovação por igual tempo, se comprovada a indispensabilidade. O STF aceita renovações sucessivas fundamentadas.
+:::
+
+:::cp me
+A captação de conversa telefônica feita por terceiro, sem conhecimento de nenhum dos interlocutores, denomina-se
+a) escuta.
+b) gravação clandestina por interlocutor.
+c) registro telefônico.
+d) interceptação.
+e) captação consentida.
+= D | Na escuta, um dos interlocutores sabe que o terceiro capta. Na gravação, quem registra participa da conversa.
+:::
+
+:::cp ce
+A apreensão do celular de pessoa presa em flagrante depende de ordem judicial prévia.
+= E | Errado. Segundo o Tema 977, a apreensão não está sujeita à reserva de jurisdição. A ordem ou o consentimento são exigidos para acessar os dados.
+:::

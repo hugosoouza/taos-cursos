@@ -1,0 +1,227 @@
+---
+id: pmd-const-4-a18
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 18
+total: 27
+rotulo: Aula
+titulo: Remédios constitucionais III: mandado de segurança coletivo e mandado de injunção
+tempo: 60
+objetivos: Listar os legitimados do mandado de segurança coletivo ; Diferenciar representação e substituição processual ; Reconhecer o cabimento do mandado de injunção ; Conhecer os efeitos da decisão na Lei 13.300
+cobre: 20838-4:18
+---
+# Introdução
+
+Dois remédios em uma aula. O primeiro junta muita gente em uma ação só. O segundo resolve um problema curioso: a Constituição deu o direito, mandou fazer uma lei para ele funcionar e a lei **nunca veio**.
+
+Nos dois, vale guardar a lista de **quem pode pedir**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **MS coletivo:** partido **com representação no Congresso**; sindicato, entidade de classe ou associação há **1 ano**.
+- O requisito de **1 ano** é da **associação**.
+- **Mandado de injunção:** falta de **norma regulamentadora** que inviabiliza direito.
+- **Injunção coletiva:** soma **Ministério Público** e **Defensoria Pública** à lista.
+:::
+
+# Mandado de segurança coletivo
+
+:::doc Constituição, art. 5º, LXX
+O mandado de segurança **coletivo** pode ser impetrado por: a) **partido político** com representação no **Congresso Nacional**; b) **organização sindical**, **entidade de classe** ou **associação** legalmente constituída e em funcionamento há **pelo menos um ano**, em defesa dos interesses de seus **membros ou associados**;
+:::
+
+| Legitimado | Requisito |
+|---|---|
+| **Partido político** | ao menos **um** parlamentar no Congresso, **deputado ou senador** |
+| **Organização sindical** | regularmente constituída |
+| **Entidade de classe** | defender interesse da categoria, ainda que de **parte** dela (Súmula **630**) |
+| **Associação** | constituída e funcionando há **1 ano** |
+
+:::pegadinha O ano de espera
+A exigência de **um ano** de funcionamento, segundo o STF, é só da **associação** (**RE 198.919**). Sindicato criado há três meses pode impetrar.
+:::
+
+:::pegadinha Partido na assembleia local
+Partido com deputados **distritais** ou **estaduais**, mas **sem** deputado federal ou senador, **não** tem representação no **Congresso Nacional**. Não pode impetrar.
+:::
+
+:::macete PSEA
+**P**artido com representação no Congresso, **S**indicato, **E**ntidade de classe e **A**ssociação de **A**no completo. O **A** da associação carrega o **ano**.
+:::
+
+:::cp ce
+Organização sindical precisa estar em funcionamento há pelo menos um ano para impetrar mandado de segurança coletivo.
+= E | Errado. Segundo o STF, a exigência do prazo dirige-se à associação. O sindicato regularmente constituído pode impetrar.
+:::
+
+:::cp me
+Pode impetrar mandado de segurança coletivo
+a) partido político com representação no Congresso Nacional.
+b) partido político com representação apenas em câmara municipal.
+c) associação constituída há seis meses.
+d) qualquer cidadão com título de eleitor.
+e) grupo de moradores sem constituição legal.
+= A | É o inciso LXX, a. A associação precisa de um ano de funcionamento, e o cidadão isolado usa o mandado de segurança individual.
+:::
+
+## Não precisa de autorização
+
+No mandado de segurança coletivo, a entidade age como **substituta processual**: defende em nome **próprio** direito dos membros. Por isso, **não** depende de **autorização** dos associados (Súmula **629** do STF).
+
+| | **Representação** (XXI) | **Substituição** (LXX) |
+|---|---|---|
+| Ação | ações em geral | **MS coletivo** |
+| Autorização dos associados | **expressa** | **dispensada** |
+
+:::exemplo Uma associação, duas ações
+A associação de praças entra com **ação comum** de cobrança para seus filiados: precisa de **autorização expressa**. A mesma associação impetra **mandado de segurança coletivo** contra ato ilegal do comando: a autorização é **dispensada**.
+:::
+
+A Lei nº 12.016/2009 protege por essa via direitos **coletivos** e **individuais homogêneos** (art. 21, parágrafo único). A decisão alcança os membros do grupo **substituído** (art. 22).
+
+:::atencao A ação coletiva não trava a individual
+O mandado coletivo **não** induz litispendência para as ações individuais. Mas quem quiser se beneficiar da decisão coletiva deve pedir a **desistência** do seu mandado individual em **30 dias** da ciência da impetração coletiva (art. 22, § 1º).
+:::
+
+:::cp ce
+A impetração de mandado de segurança coletivo por entidade de classe em favor dos associados independe da autorização deles.
+= C | Certo. É a Súmula 629 do STF. A entidade atua como substituta processual, por força do próprio inciso LXX.
+:::
+
+:::cp ce
+A entidade de classe só pode impetrar mandado de segurança quando a pretensão interessar a toda a categoria.
+= E | Errado. A Súmula 630 do STF admite a ação ainda que a pretensão interesse apenas a uma parte da categoria.
+:::
+
+# Mandado de injunção
+
+:::doc Constituição, art. 5º, LXXI
+Conceder-se-á mandado de injunção sempre que a **falta de norma regulamentadora** torne **inviável** o exercício dos **direitos e liberdades constitucionais** e das **prerrogativas** inerentes à **nacionalidade**, à **soberania** e à **cidadania**;
+:::
+
+São precisos **três** ingredientes:
+
+1. **direito** previsto na Constituição, em norma de eficácia **limitada**;
+2. **falta** total ou **parcial** da norma que o regulamenta;
+3. **impossibilidade** de exercer o direito por causa dessa falta.
+
+:::exemplo A greve dos servidores
+A Constituição reconhece ao servidor civil o direito de **greve**, nos termos de **lei específica** (art. 37, VII). A lei não veio. Em mandados de injunção (**MI 670, 708 e 712**), o STF mandou aplicar, no que couber, a lei de greve da iniciativa **privada**. O militar está fora: a greve lhe é **proibida** (art. 142, § 3º, IV).
+:::
+
+:::pegadinha Lei ruim não é lei ausente
+Se a norma **existe** e o autor a considera injusta, **não** cabe injunção. Cabe na regulamentação **insuficiente**, que a Lei nº 13.300/2016 chama de falta **parcial**.
+:::
+
+:::pegadinha O direito precisa estar na Constituição
+A injunção supre norma que regulamenta direito **constitucional**. Falta de decreto para cumprir **lei** comum não se resolve por ela.
+:::
+
+:::macete INJUNÇÃO é IN + JUNÇÃO
+Falta a **junção** entre a Constituição e a vida: a **norma regulamentadora**. O mandado de injunção faz a peça que estava faltando.
+:::
+
+:::cp ce
+Cabe mandado de injunção quando a regulamentação existente é insuficiente para o exercício do direito constitucional.
+= C | Certo. O art. 2º da Lei nº 13.300/2016 admite a falta total ou parcial. É parcial quando as normas editadas são insuficientes.
+:::
+
+:::cp ce
+O mandado de injunção é cabível para declarar injusta lei que já regulamenta suficientemente o direito.
+= E | Errado. Sem omissão, não há injunção. A discordância com o conteúdo da lei exige outro caminho.
+:::
+
+# O que o juiz decide
+
+A decisão **reconhece a mora** e (Lei nº 13.300/2016, art. **8º**):
+
+- fixa **prazo razoável** para que a norma seja feita;
+- estabelece as **condições** em que o direito será exercido, se o prazo não for cumprido.
+
+O prazo é **dispensado** quando o órgão já descumpriu outro, fixado em injunção anterior.
+
+| Efeito | Regra | Exceção |
+|---|---|---|
+| **Quem** alcança | só as **partes** | todos, ou o grupo, quando **indispensável** ao exercício do direito (art. 9º, § 1º) |
+| **Até quando** | até surgir a **norma** | norma posterior **mais favorável** retroage (art. 11) |
+
+O STF passou da posição **não concretista**, que só avisava o Congresso da omissão, para a **concretista**, que torna o direito exercível. A lei de 2016 seguiu o segundo caminho.
+
+:::pegadinha A norma nova não volta no tempo
+Editada a norma, seus efeitos são **dali em diante** para quem ganhou a injunção. Só **retroage** se for **mais favorável** a ele.
+:::
+
+:::cp me
+Reconhecida a mora legislativa em mandado de injunção, o juiz ou tribunal
+a) promulga a lei que está faltando, com efeito para todos.
+b) apenas comunica a omissão ao Presidente da República.
+c) multa os parlamentares que não votaram a lei.
+d) fixa prazo razoável para a edição da norma e define como o direito será exercido se ele não for cumprido.
+e) arquiva o processo até que a lei seja aprovada.
+= D | É o art. 8º, I e II, da Lei nº 13.300/2016. O Judiciário não legisla: fixa as condições para o caso, até que a norma venha.
+:::
+
+# Injunção individual e coletiva
+
+| Tipo | Quem pede |
+|---|---|
+| **Individual** | pessoa **natural ou jurídica** titular do direito |
+| **Coletiva** | **Ministério Público**, **partido** com representação no Congresso, **sindicato, entidade de classe ou associação** há 1 ano e **Defensoria Pública** (art. 12) |
+
+:::macete Coletivos lado a lado
+**MS coletivo:** partido e entidades. **Injunção coletiva:** os mesmos **mais MP e Defensoria**. A diferença está na lei da injunção, que ampliou a lista.
+:::
+
+- Compete ao **STF** quando a norma caberia ao Presidente, ao Congresso, a suas Casas ou a tribunais superiores (art. 102, I, *q*).
+
+## Injunção e ação por omissão
+
+| | **Mandado de injunção** | **ADI por omissão** |
+|---|---|---|
+| Protege | direito de **alguém** | a **Constituição**, em abstrato |
+| Quem pede | o **titular** ou os legitimados coletivos | os do art. **103** |
+| Onde | tribunais e juízes competentes | **STF** |
+
+:::cp ce
+A Defensoria Pública pode promover mandado de injunção coletivo.
+= C | Certo. É o art. 12, IV, da Lei nº 13.300/2016. O inciso III exige das associações o funcionamento há pelo menos um ano.
+:::
+
+# Resumo em pontos-chave
+
+- **MS coletivo:** partido no Congresso, sindicato, entidade e associação de um ano.
+- **Sem autorização** dos associados.
+- **Injunção:** falta norma e o direito não anda.
+- **Falta parcial** também serve.
+- **Decisão:** prazo e condições de exercício.
+- **Efeitos:** em regra, entre as partes, até a norma.
+- **Injunção coletiva:** inclui MP e Defensoria.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Servidor não consegue exercer direito previsto na Constituição porque a lei exigida para regulamentá-lo nunca foi editada. O remédio adequado é o
+a) mandado de segurança coletivo.
+b) habeas data.
+c) habeas corpus.
+d) direito de petição.
+e) mandado de injunção.
+= E | A falta de norma regulamentadora que inviabiliza direito constitucional é o objeto do inciso LXXI.
+:::
+
+:::cp ce
+Partido político sem deputado federal nem senador pode impetrar mandado de segurança coletivo, se tiver deputado distrital.
+= E | Errado. A Constituição exige representação no Congresso Nacional. A presença na Câmara Legislativa não basta.
+:::
+
+:::cp ce
+A decisão em mandado de injunção pode, em certos casos, alcançar pessoas que não participaram do processo.
+= C | Certo. O art. 9º, § 1º, da Lei nº 13.300/2016 permite efeito ampliado quando inerente ou indispensável ao exercício do direito.
+:::

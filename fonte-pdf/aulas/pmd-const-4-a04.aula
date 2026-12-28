@@ -1,0 +1,222 @@
+---
+id: pmd-const-4-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 04
+total: 27
+rotulo: Aula
+titulo: Direitos individuais II: legalidade, tortura e manifestação do pensamento
+tempo: 60
+objetivos: Diferenciar a legalidade do particular e a do administrador ; Aplicar a proibição da tortura e as regras sobre algemas ; Reconhecer os limites da liberdade de expressão ; Identificar o direito de resposta e a proibição de censura
+cobre: 20838-4:4
+---
+# Introdução
+
+*"Ninguém pode me obrigar"* é frase de adolescente e, com pequenos ajustes, também é o inciso II do art. 5º. O complemento faz toda a diferença: *senão em virtude de lei*.
+
+A aula passa pelos incisos **II** a **V** e **IX**: o que obriga, o que nunca pode ser feito a uma pessoa e o que se pode dizer, com nome e sobrenome. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Particular pode **tudo** que a lei não proíbe. Administrador só o que a lei **permite**.
+- **Tortura** é vedada sem exceção.
+- Manifestação do pensamento é **livre**, com vedação ao **anonimato**.
+- Expressão artística e de comunicação **independe** de censura ou licença.
+:::
+
+# O princípio da legalidade
+
+:::doc Constituição, art. 5º, II
+**Ninguém** será obrigado a fazer ou deixar de fazer alguma coisa **senão em virtude de lei**;
+:::
+
+| | **Particular** | **Administração** |
+|---|---|---|
+| **Base** | art. **5º, II** | art. **37**, *caput* |
+| **Pode fazer** | tudo o que a lei **não proíbe** | só o que a lei **autoriza** |
+| **Silêncio da lei** | significa **liberdade** | significa **proibição** |
+
+:::exemplo O corte de cabelo
+Nenhuma lei manda o vizinho cortar o cabelo: ele é livre. O policial militar segue regras de apresentação pessoal previstas nas normas da corporação, porque aceitou um regime **especial**, baseado em lei.
+:::
+
+## Legalidade e reserva legal
+
+- **Legalidade:** sentido **amplo**. Lei e atos feitos com base nela, dentro de seus limites.
+- **Reserva legal:** sentido **estrito**. O assunto só pode ser tratado por **lei** formal. Exemplo: definir **crimes** (XXXIX).
+
+:::pegadinha Decreto não inventa dever
+O **decreto** regulamenta a lei. Não pode criar, sozinho, obrigação que a lei não prevê. O item *"o Presidente pode, por decreto, criar tipo penal"* está errado duas vezes: falta lei, e a matéria exige lei federal.
+:::
+
+:::cp ce
+Ao particular é permitido fazer o que a lei não proíbe, enquanto ao administrador público cabe agir conforme a lei autoriza.
+= C | Certo. São os dois lados da legalidade. O primeiro decorre do art. 5º, II, e o segundo, do art. 37.
+:::
+
+:::cp ce
+O decreto presidencial pode criar obrigação para o particular, ainda que não haja lei sobre o assunto.
+= E | Errado. O decreto regulamenta a lei. A obrigação deve decorrer de lei, segundo o art. 5º, II.
+:::
+
+# Tortura e tratamento desumano
+
+:::doc Constituição, art. 5º, III
+**Ninguém** será submetido a **tortura** nem a tratamento **desumano** ou **degradante**;
+:::
+
+A regra **não** traz exceção: nem guerra, nem investigação urgente, nem ordem superior.
+
+- A tortura é crime **inafiançável** e insuscetível de **graça** ou **anistia** (XLIII).
+- A Lei nº **9.455/1997** define o crime.
+- Quem se **omite**, tendo o dever de evitar ou apurar, também responde: detenção de **um a quatro** anos (art. 1º, § 2º).
+
+:::exemplo O sargento que virou o rosto
+Dois soldados agridem um preso para obter confissão. O sargento presente vê, não interfere e não comunica. Os soldados respondem por tortura. O sargento responde pela **omissão**, conforme a mesma lei.
+:::
+
+## O uso de algemas
+
+:::juris Súmula Vinculante 11
+Só é lícito o uso de algemas em casos de **resistência** e de fundado receio de **fuga** ou de **perigo** à integridade física própria ou alheia, por parte do preso ou de terceiros, justificada a excepcionalidade **por escrito**, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade e de **nulidade** da prisão ou do ato processual a que se refere, sem prejuízo da responsabilidade civil do Estado.
+:::
+
+:::macete PRF das algemas
+**P**erigo, **R**esistência e **F**uga. Acrescente a **caneta**: justificativa **por escrito**.
+:::
+
+:::pegadinha Algema não depende do crime
+A súmula olha a **conduta** e o risco, e não a gravidade do crime. Algemar todo preso *"porque é a rotina"* contraria a súmula. Algemar quem tenta fugir é lícito, ainda que o crime seja leve.
+:::
+
+:::cp me
+Preso colabora, não resiste e não oferece risco de fuga ou de agressão. Mesmo assim, é algemado, sem justificativa escrita. A conduta
+a) é lícita, porque o uso de algemas é obrigatório em toda prisão.
+b) é lícita, se o crime for punido com reclusão.
+c) só seria irregular se houvesse lesão corporal.
+d) contraria a Súmula Vinculante 11 do STF.
+e) depende apenas de autorização verbal do superior.
+= D | Faltam os requisitos da súmula: resistência, receio de fuga ou perigo, com justificativa por escrito.
+:::
+
+:::cp ce
+A proibição constitucional da tortura admite exceção quando a informação buscada puder evitar crime grave.
+= E | Errado. O inciso III não prevê exceção. A tortura é vedada em qualquer situação e constitui crime inafiançável.
+:::
+
+# A manifestação do pensamento
+
+:::doc Constituição, art. 5º, IV, V e IX
+IV - é **livre** a manifestação do pensamento, sendo **vedado o anonimato**;
+[[br]]V - é assegurado o direito de **resposta**, **proporcional** ao agravo, além da indenização por dano **material, moral ou à imagem**;
+[[br]]IX - é livre a expressão da atividade **intelectual, artística, científica e de comunicação**, independentemente de **censura ou licença**;
+:::
+
+A ordem dos fatores é esta: primeiro a pessoa **fala**, depois **responde** pelo excesso. O controle prévio, a **censura**, é proibido.
+
+| Quem fala pode | Quem fala responde por |
+|---|---|
+| criticar autoridades e leis | **calúnia**, **difamação** e **injúria** |
+| fazer humor e sátira | **racismo** e discurso de ódio |
+| defender mudança de lei | **ameaça** e incitação ao crime |
+
+## Por que o anonimato é vedado
+
+Quem fala precisa ser **identificável** para poder responder. A vedação não impede o **sigilo da fonte** do jornalista (XIV): a fonte fica oculta, mas o **jornalista** assina e responde.
+
+:::exemplo A denúncia anônima chega à polícia
+Uma ligação anônima aponta venda de drogas em um endereço. Para o STF, ela **não** basta, sozinha, para abrir inquérito ou autorizar interceptação. Serve de ponto de partida: a polícia faz **diligências preliminares**. Confirmados os indícios, a investigação formal começa.
+:::
+
+:::pegadinha O disque-denúncia continua valendo
+O disque-denúncia **não** é inconstitucional. A denúncia anônima só não pode ser a **única** base da medida. O item que a declara *"imprestável para qualquer fim"* está errado, e o que a declara *"suficiente por si só"*, também.
+:::
+
+:::cp ce
+A denúncia anônima, por si só, é suficiente para a instauração de inquérito policial, segundo o STF.
+= E | Errado. Ela autoriza diligências preliminares para verificar os fatos. O inquérito depende de elementos que confirmem a notícia.
+:::
+
+## Decisões do STF sobre expressão
+
+| Processo | Decisão |
+|---|---|
+| **ADPF 130** | a **Lei de Imprensa** não foi recepcionada |
+| **ADPF 187** | a **marcha da maconha** é lícita: defende mudança de lei, e não consumo |
+| **ADI 4.815** | **biografia** dispensa autorização do biografado |
+| **RE 511.961** | jornalista **não** precisa de diploma |
+| **ADI 4.451** | é livre o **humor** com candidatos em período eleitoral |
+| **HC 82.424** | livro **antissemita** é racismo, e não liberdade de expressão |
+
+:::macete Pode criticar a lei, não pode praticar o crime
+Marchar para **mudar** a lei de drogas é manifestação. Vender droga na marcha é tráfico. A diferença está entre **defender uma ideia** e **cometer um fato**.
+:::
+
+:::pegadinha Biografia sem pedido
+Exigir autorização **prévia** do biografado seria uma forma de censura privada. Se houver mentira ou ofensa, cabem **resposta** e **indenização**, depois da publicação.
+:::
+
+:::cp ce
+Segundo o STF, a publicação de biografia não autorizada depende de consentimento prévio do biografado.
+= E | Errado. Na ADI 4.815, a autorização foi dispensada. Eventuais abusos geram direito de resposta e indenização.
+:::
+
+# O direito de resposta
+
+- É **proporcional** ao agravo: mesmo destaque e espaço compatível.
+- **Soma-se** à indenização por dano **material**, **moral** e à **imagem**.
+- A Lei nº **13.188/2015** disciplina o pedido contra veículos de comunicação. O prazo é de **60 dias**, contados de cada divulgação.
+- As indenizações por dano material e moral do **mesmo** fato podem ser **acumuladas** (Súmula **37** do STJ).
+
+:::exemplo Capa e rodapé
+O jornal acusa, por engano, um cabo de extorsão na primeira página. A correção em letra miúda na página 32 não é resposta **proporcional**. O cabo pode exigir o mesmo destaque e, além disso, pedir indenização.
+:::
+
+:::cp me
+O direito de resposta previsto na Constituição
+a) substitui a indenização por dano moral.
+b) é proporcional ao agravo e não exclui a indenização por dano material, moral ou à imagem.
+c) só existe quando há condenação criminal.
+d) depende de autorização do veículo de comunicação.
+e) é exclusivo de autoridades públicas.
+= B | É o art. 5º, V. Resposta e indenização podem ser pedidas em conjunto, porque reparam aspectos diferentes da ofensa.
+:::
+
+# Resumo em pontos-chave
+
+- **Particular:** faz o que a lei não proíbe.
+- **Administração:** faz o que a lei autoriza.
+- **Tortura:** vedada, sem exceção.
+- **Algemas:** perigo, resistência ou fuga, com justificativa escrita.
+- **Pensamento:** livre, sem anonimato e sem censura.
+- **Denúncia anônima:** permite diligência preliminar.
+- **Resposta:** proporcional e acumulável com indenização.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A expressão da atividade artística depende de licença prévia do poder público.
+= E | Errado. O art. 5º, IX, garante a liberdade de expressão independentemente de censura ou licença.
+:::
+
+:::cp me
+É vedado pela Constituição, na manifestação do pensamento, o
+a) humor sobre autoridades.
+b) uso de linguagem popular.
+c) debate sobre a mudança de leis penais.
+d) exercício por estrangeiro residente.
+e) anonimato.
+= E | É o art. 5º, IV. A identificação permite responsabilizar quem abusa do direito.
+:::
+
+:::cp ce
+Manifestação pública que defende a legalização de uma droga, sem estímulo ao consumo, está protegida pela liberdade de expressão.
+= C | Certo. Foi a conclusão do STF na ADPF 187, sobre a chamada marcha da maconha. Defender mudança de lei não é apologia de crime.
+:::

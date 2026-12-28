@@ -1,0 +1,225 @@
+---
+id: pmd-const-4-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 03
+total: 27
+rotulo: Aula
+titulo: Direitos individuais I: vida e igualdade
+tempo: 60
+objetivos: Listar os cinco direitos do caput do art. 5º ; Reconhecer o alcance do direito à vida ; Diferenciar igualdade formal e material ; Avaliar exigências de concurso público à luz da isonomia
+cobre: 20838-4:3
+---
+# Introdução
+
+O art. 5º é o artigo mais famoso da Constituição e um dos mais longos. Começou com 77 incisos e hoje tem **81**, além do inciso XLVI-A. Dá para estudá-lo como quem come um boi: em bifes.
+
+O primeiro bife é o **caput**, com dois direitos que sustentam os demais: a **vida** e a **igualdade**. Há bastante concurso de polícia aqui dentro: idade, altura, tatuagem e vagas para mulheres. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Cinco direitos do caput: **vida, liberdade, igualdade, segurança e propriedade**.
+- Igualdade **formal** é tratar todos do mesmo modo. **Material** é reduzir diferenças.
+- Restrição em concurso exige **lei** e relação com o **cargo**.
+- Tatuagem, em regra, **não** elimina candidato.
+:::
+
+# O caput e seus cinco direitos
+
+:::doc Constituição, art. 5º, caput
+**Todos são iguais perante a lei**, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à **vida**, à **liberdade**, à **igualdade**, à **segurança** e à **propriedade**, nos termos seguintes:
+:::
+
+Os incisos são desdobramentos desses cinco.
+
+:::macete VLISP
+**V**ida, **L**iberdade, **I**gualdade, **S**egurança e **P**ropriedade. Se aparecer **saúde**, **educação** ou **moradia**, o item saltou para o art. **6º**, dos direitos sociais.
+:::
+
+:::pegadinha Segurança mora em dois artigos
+No art. **5º**, segurança é principalmente a segurança **jurídica** e a proteção da pessoa. No art. **6º**, é direito **social**, ligado à segurança pública. A palavra está nos dois.
+:::
+
+:::cp ce
+A saúde consta expressamente do caput do art. 5º entre os direitos invioláveis.
+= E | Errado. O caput cita vida, liberdade, igualdade, segurança e propriedade. A saúde é direito social, previsto no art. 6º.
+:::
+
+# O direito à vida
+
+Ele tem dois sentidos:
+
+- direito de **permanecer vivo**, sem ser morto arbitrariamente;
+- direito a uma vida **digna**, com condições mínimas de existência.
+
+A proteção é ampla, sem ser absoluta. Limites reconhecidos no próprio Direito:
+
+| Situação | Base |
+|---|---|
+| Pena de **morte** em **guerra declarada** | Constituição, art. 5º, XLVII, *a* |
+| **Legítima defesa** e **estado de necessidade** | Código Penal, arts. 23 a 25 |
+| Aborto para **salvar a gestante** ou em gravidez resultante de **estupro** | Código Penal, art. 128 |
+
+## O que o STF já decidiu
+
+| Processo | Decisão |
+|---|---|
+| **ADI 3.510** (2008) | é **constitucional** a pesquisa com **células-tronco** embrionárias, nos termos da Lei de Biossegurança |
+| **ADPF 54** (2012) | interromper gravidez de feto **anencéfalo** **não** é crime de aborto |
+| **ADPF 779** (2023) | a tese da **legítima defesa da honra** é **inconstitucional** e não pode ser usada no processo nem no júri |
+
+:::exemplo O ciúme no júri
+A defesa de quem matou a companheira quer dizer aos jurados que ele *"defendeu a honra"*. Não pode. Para o STF, o argumento contraria a **dignidade**, a **vida** e a **igualdade** de gênero.
+:::
+
+:::pegadinha Tiro não é pena de morte
+O policial que atira em **legítima defesa** não aplica pena. Repele agressão injusta, atual ou iminente, com meios moderados (Código Penal, art. 25). A pena de morte é **sanção** depois de processo, e só existe em guerra declarada.
+:::
+
+:::cp me
+Segundo o STF, a utilização da tese da legítima defesa da honra em processos de feminicídio é
+a) inconstitucional, por violar a dignidade humana, a vida e a igualdade de gênero.
+b) admitida no tribunal do júri, por causa da plenitude de defesa.
+c) admitida na fase de inquérito, apenas.
+d) válida quando houver prova de infidelidade.
+e) causa legal de diminuição de pena.
+= A | Foi o que se decidiu na ADPF 779. A plenitude de defesa não autoriza argumento que legitime a violência contra a mulher.
+:::
+
+:::cp ce
+A pesquisa com células-tronco embrionárias, nos termos da Lei de Biossegurança, viola o direito à vida.
+= E | Errado. Na ADI 3.510, o STF considerou a lei constitucional. O uso segue as condições legais, como o consentimento dos genitores.
+:::
+
+# A igualdade
+
+:::doc Constituição, art. 5º, I
+**Homens e mulheres** são iguais em direitos e obrigações, **nos termos desta Constituição**;
+:::
+
+A parte final importa: a **própria Constituição** faz diferenças. O serviço militar obrigatório isenta as **mulheres** em tempo de paz (art. 143, § 2º), e a licença à gestante é maior que a licença-paternidade.
+
+| | **Igualdade formal** | **Igualdade material** |
+|---|---|---|
+| **Ideia** | a lei trata todos do **mesmo** modo | a lei considera as **diferenças** reais |
+| **Lema** | *perante a lei* | *tratar desigualmente os desiguais, na medida em que se desigualam* |
+| **Exemplo** | mesma pena para o mesmo crime | **cotas** e proteção da **mulher** |
+
+Há ainda uma divisão por **destinatário**:
+
+- igualdade **na** lei: o **legislador** não pode criar distinção arbitrária;
+- igualdade **perante** a lei: quem **aplica** a norma não pode discriminar.
+
+:::macete A caixa e o muro
+Três pessoas tentam ver o jogo por cima do muro. Dar **uma caixa para cada** é igualdade **formal**. Dar **mais caixas ao mais baixo** é igualdade **material**.
+:::
+
+:::cp ce
+A igualdade material autoriza tratamento diferenciado para reduzir desigualdades existentes na realidade.
+= C | Certo. É o fundamento das ações afirmativas. Tratar todos de modo idêntico, sem olhar as diferenças, é igualdade apenas formal.
+:::
+
+## Decisões sobre igualdade
+
+| Processo | Decisão do STF |
+|---|---|
+| **ADPF 186** | **cotas** raciais em universidades são constitucionais |
+| **ADC 41** | cotas raciais em **concursos** federais são constitucionais |
+| **ADC 19** e **ADI 4.424** | a Lei **Maria da Penha** é constitucional |
+| **ADI 4.277** e **ADPF 132** | a união **homoafetiva** é entidade familiar |
+| **ADO 26** | **homofobia** e **transfobia** se enquadram na Lei do Racismo até que o Congresso legisle |
+
+:::pegadinha Juiz não aumenta salário por isonomia
+Não cabe ao Judiciário, que não tem função legislativa, **aumentar vencimentos** de servidores sob o fundamento de isonomia (Súmula Vinculante **37**). O aumento depende de **lei**.
+:::
+
+:::cp ce
+Pode o Judiciário aumentar vencimentos de policiais para igualá-los aos de outra carreira, com fundamento na isonomia.
+= E | Errado. A Súmula Vinculante 37 veda essa atuação. A remuneração de servidores depende de lei.
+:::
+
+# Igualdade em concurso de polícia
+
+O edital pode **exigir** requisitos especiais. Dois filtros decidem se a exigência é válida:
+
+1. previsão em **lei**, e não só no edital;
+2. **relação** com as atribuições do **cargo**.
+
+| Exigência | O que vale |
+|---|---|
+| **Idade** | legítima se justificada pela **natureza** do cargo (Súmula **683**) |
+| **Exame psicotécnico** | só se houver **lei** (Súmula Vinculante **44**) |
+| **Altura** | precisa de **lei** e de razoabilidade |
+| **Tatuagem** | edital **não** pode restringir, salvo conteúdo que viole valores constitucionais (**RE 898.450**) |
+| **Teste físico de gestante** | pode ser **remarcado**, mesmo sem previsão no edital (**RE 1.058.333**) |
+
+:::exemplo Duas tatuagens
+Um candidato tem uma carpa no braço inteiro: **não** pode ser eliminado. Outro exibe símbolo que prega o extermínio de um povo: o conteúdo afronta valores constitucionais, e a restrição é **legítima**.
+:::
+
+:::juris STF, ADI 7.433
+O caso é do **Distrito Federal**. A lei limitava a **10%** o efetivo feminino da **PMDF**. O STF declarou a limitação **inconstitucional**: as mulheres devem concorrer à **totalidade** das vagas.
+:::
+
+:::pegadinha O edital não cria a exigência sozinho
+Limite de idade ou altura que só aparece no **edital** é inválido. O edital reproduz e detalha o que a **lei** prevê. Falta de lei derruba a exigência, por mais razoável que ela pareça.
+:::
+
+:::cp me
+Candidata grávida é convocada para o teste de aptidão física, e o edital nada diz sobre gestantes. Segundo o STF,
+a) ela deve ser eliminada, em respeito à igualdade formal.
+b) ela pode ter o teste remarcado, mesmo sem previsão no edital.
+c) a remarcação depende de concordância dos demais candidatos.
+d) a remarcação só é possível se o edital a autorizar.
+e) ela é dispensada do teste e aprovada automaticamente.
+= B | É a tese do RE 1.058.333, que protege a maternidade e a igualdade de acesso ao cargo.
+:::
+
+:::cp ce
+O limite de idade para inscrição em concurso público é válido quando justificado pela natureza das atribuições do cargo.
+= C | Certo. É a Súmula 683 do STF. Para carreiras policiais, a justificativa costuma ser a exigência física da função, com base em lei.
+:::
+
+:::cp ce
+Edital de concurso policial pode eliminar candidato apenas por ter tatuagem visível.
+= E | Errado. No RE 898.450, o STF vedou a restrição, salvo situações excepcionais em que o conteúdo viole valores constitucionais.
+:::
+
+# Resumo em pontos-chave
+
+- **Caput:** vida, liberdade, igualdade, segurança e propriedade.
+- **Vida:** direito amplo, mas não absoluto.
+- **Legítima defesa da honra:** tese inconstitucional.
+- **Formal:** tratamento idêntico. **Material:** considera diferenças.
+- **Requisito de concurso:** lei e relação com o cargo.
+- **Súmula Vinculante 44:** psicotécnico só com lei.
+- **ADI 7.433:** sem limite de vagas para mulheres na PMDF.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A sujeição de candidato a cargo público a exame psicotécnico exige previsão em
+a) edital, apenas.
+b) portaria do comandante-geral.
+c) lei.
+d) decreto autônomo.
+e) resolução da banca.
+= C | É a Súmula Vinculante 44. O edital não pode criar a exigência por conta própria.
+:::
+
+:::cp ce
+Homens e mulheres são iguais em direitos e obrigações, nos termos da Constituição, que pode estabelecer diferenças entre eles.
+= C | Certo. É o art. 5º, I. A isenção das mulheres do serviço militar obrigatório em tempo de paz (art. 143, § 2º) é exemplo de diferença feita pelo próprio texto.
+:::
+
+:::cp ce
+O STF considerou válida a regra que reservava às mulheres, no máximo, dez por cento do efetivo da PMDF.
+= E | Errado. Na ADI 7.433, a limitação foi declarada inconstitucional. As candidatas concorrem à totalidade das vagas.
+:::

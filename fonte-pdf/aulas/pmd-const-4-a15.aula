@@ -1,0 +1,234 @@
+---
+id: pmd-const-4-a15
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 15
+total: 27
+rotulo: Aula
+titulo: Direitos individuais XIII: extradição, direitos da vítima e mapa do art. 5º
+tempo: 60
+objetivos: Aplicar as regras de extradição a natos, naturalizados e estrangeiros ; Diferenciar extradição, expulsão, deportação e entrega ; Conhecer os incisos incluídos em 2026 ; Localizar os temas do art. 5º
+cobre: 20838-4:15
+---
+# Introdução
+
+O filme sempre termina igual: o criminoso foge para o Brasil e, na última cena, toma água de coco. Fora das telas, a coisa é menos simples. Depende de quem ele é, do que fez e de quando se naturalizou.
+
+A aula final dos direitos individuais trata dos incisos **LI** e **LII**, apresenta os novos **LXXX** e **LXXXI** e fecha com um **mapa** do art. 5º inteiro. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Brasileiro **nato**: **nunca** é extraditado.
+- **Naturalizado**: crime comum **antes** da naturalização **ou** tráfico **a qualquer tempo**.
+- **Estrangeiro**: não, por crime **político** ou de **opinião**.
+- **Entrega** ao Tribunal Penal Internacional não é extradição.
+:::
+
+# Quem pode ser extraditado
+
+:::doc Constituição, art. 5º, LI e LII
+LI - **nenhum brasileiro** será extraditado, **salvo o naturalizado**, em caso de crime **comum**, praticado **antes** da naturalização, ou de **comprovado envolvimento** em **tráfico** ilícito de entorpecentes e drogas afins, na forma da lei;
+[[br]]LII - não será concedida extradição de **estrangeiro** por crime **político** ou de **opinião**;
+:::
+
+**Extradição** é a entrega de uma pessoa a **outro Estado**, que a pediu para processá-la ou puni-la.
+
+| Pessoa | Crime comum **antes** da naturalização | Crime comum **depois** | **Tráfico** |
+|---|---|---|---|
+| **Nato** | não se aplica | **não** | **não** |
+| **Naturalizado** | **sim** | **não** | **sim**, antes ou depois |
+
+| Pessoa | Crime **comum** | Crime **político** ou de **opinião** |
+|---|---|---|
+| **Estrangeiro** | **sim**, cumpridos os requisitos | **não** |
+
+:::macete Nato nunca, tráfico sempre
+**Nato**, **nunca**. **Naturalizado**: por **tráfico**, a qualquer tempo; por crime **comum**, só se cometido **antes**.
+:::
+
+:::exemplo Três passageiros
+**Bruno**, brasileiro nato, matou alguém no exterior: não é extraditado, mas pode ser julgado aqui, nas condições da lei penal. **Ivan**, naturalizado em 2020, roubou no país de origem em 2018: **pode** ser extraditado. **Petra**, naturalizada em 2015, traficou no exterior em 2022: **pode**.
+:::
+
+:::pegadinha Nato que perde a nacionalidade
+A proteção do nato vale **enquanto** ele for brasileiro. Quem perdeu a nacionalidade brasileira deixa de ter essa proteção. O STF já autorizou extradição nessa situação (**Ext 1.462**), sob as regras então vigentes.
+:::
+
+:::cp ce
+O brasileiro nato pode ser extraditado em caso de comprovado envolvimento em tráfico de drogas.
+= E | Errado. O nato nunca é extraditado. As duas exceções do inciso LI são exclusivas do naturalizado.
+:::
+
+:::cp ce
+O brasileiro naturalizado pode ser extraditado por tráfico de drogas cometido depois da naturalização.
+= C | Certo. No tráfico, o momento do crime não importa. A exigência de fato anterior à naturalização vale para os demais crimes comuns.
+:::
+
+:::cp me
+Brasileiro naturalizado em 2018 cometeu roubo no exterior em 2021. O país onde ocorreu o crime pede sua extradição. O pedido
+a) deve ser aceito, pois ele não é brasileiro nato.
+b) deve ser aceito, se houver condenação definitiva no exterior.
+c) deve ser negado, pois o crime comum é posterior à naturalização.
+d) deve ser aceito, por se tratar de crime com violência.
+e) só pode ser negado se ele tiver filho brasileiro.
+= C | Salvo no tráfico, o inciso LI exige crime comum praticado antes da naturalização. Ele pode responder no Brasil, nas condições da lei penal.
+:::
+
+# Os requisitos da Lei de Migração
+
+A Lei nº **13.445/2017** lista situações em que **não** se concede extradição (art. **82**), entre elas:
+
+- o fato **não** é crime no Brasil **ou** no Estado requerente, regra da **dupla tipicidade**;
+- a lei brasileira prevê pena de prisão **inferior a 2 anos**;
+- a punibilidade está **prescrita**;
+- a pessoa seria julgada por tribunal de **exceção**;
+- a pessoa é **refugiada** ou recebeu **asilo territorial**.
+
+| Quem faz o quê | Papel |
+|---|---|
+| **Estado estrangeiro** | **pede** |
+| **STF** | examina a **legalidade** (art. 102, I, *g*) |
+| **Presidente** da República | **decide** sobre a entrega, se o STF autorizar |
+
+Se o STF **nega**, a entrega não pode ocorrer. Se **autoriza**, a palavra final é do Presidente.
+
+:::pegadinha Casamento e filho não impedem
+Ter esposa ou filho **brasileiro** **não** impede a **extradição** (Súmula **421** do STF). Pode impedir a **expulsão** (Lei de Migração, art. 55). O item troca uma medida pela outra.
+:::
+
+:::cp ce
+A existência de filho brasileiro impede a extradição do estrangeiro.
+= E | Errado. A Súmula 421 do STF afasta esse impedimento. O filho brasileiro sob guarda ou dependência pode impedir a expulsão, medida diferente.
+:::
+
+# Quatro saídas que não são iguais
+
+| Medida | Motivo | Iniciativa |
+|---|---|---|
+| **Extradição** | crime cometido em regra **fora** do Brasil | **pedido** de outro Estado |
+| **Expulsão** | condenação **definitiva** por crime grave **no** Brasil | **Brasil** |
+| **Deportação** | situação migratória **irregular** | **Brasil** |
+| **Entrega** | crimes internacionais, como genocídio | **Tribunal Penal Internacional** |
+
+- A **expulsão** vem com **impedimento de reingresso** por prazo determinado.
+- A **deportação** é precedida de notificação, com prazo mínimo de **60 dias** para regularizar, em regra (art. 50).
+- **Banimento**, a expulsão de brasileiro, é **pena proibida** (XLVII, *d*).
+
+:::macete PEDE, PUNE, PAPEL
+**Extradição:** outro país **pede**. **Expulsão:** o Brasil **pune** com a retirada. **Deportação:** falta **papel**.
+:::
+
+:::exemplo Visto vencido
+Um turista fica seis meses além do permitido e não cometeu crime. Não se fala em extradição nem em expulsão. O caso é de **deportação**, se ele não regularizar a situação no prazo.
+:::
+
+:::cp ce
+A deportação decorre de situação migratória irregular e não depende de prática de crime.
+= C | Certo. É o art. 50 da Lei nº 13.445/2017. A expulsão é que se liga a condenação definitiva.
+:::
+
+# Os incisos novos de 2026
+
+A Emenda nº **142/2026** incluiu no art. 5º três incisos. O **XLVI-A**, sobre organizações criminosas, já foi estudado. Os outros dois:
+
+:::doc Constituição, art. 5º, LXXX e LXXXI
+LXXX - é assegurada às **vítimas** de infração penal a **tutela judicial efetiva**, compreendendo direitos à **proteção**, à **informação**, à **assistência**, ao **acesso à justiça** e à **participação** no processo penal, especialmente às **mulheres**, na forma da lei;
+[[br]]LXXXI - a **pena** será imposta e executada com o rigor necessário para a prestação de justiça à **vítima**, a **reparação** do dano causado e a **proteção da sociedade**, com vistas à **prevenção** de novo ilícito.
+:::
+
+O art. 5º sempre falou muito do **acusado**. Agora há inciso próprio para quem **sofreu** o crime.
+
+| Direito da vítima | Tradução para a ocorrência |
+|---|---|
+| **Proteção** | afastar o agressor, medidas protetivas |
+| **Informação** | dizer o que acontece e quais são os próximos passos |
+| **Assistência** | encaminhar a atendimento médico e psicológico |
+| **Acesso à justiça** | orientar sobre registro e Defensoria |
+| **Participação** | ser ouvida no processo |
+
+:::exemplo Uma pergunta ao telefone
+A vítima de agressão liga para saber se o agressor foi solto. Informar é parte da **tutela efetiva** que o inciso LXXX assegura. O modo e o responsável ficam a cargo da **lei**.
+:::
+
+:::cp ce
+A Constituição passou a prever, entre os direitos das vítimas de infração penal, a participação no processo penal, na forma da lei.
+= C | Certo. É o inciso LXXX, incluído pela Emenda nº 142/2026, com menção especial às mulheres.
+:::
+
+# O mapa do art. 5º
+
+| Incisos | Assunto |
+|---|---|
+| **I a III** | igualdade, legalidade e vedação à tortura |
+| **IV a IX** | pensamento, resposta, religião e expressão |
+| **X a XII** | intimidade, casa e sigilos |
+| **XIII a XV** | profissão, informação e locomoção |
+| **XVI a XXI** | reunião e associação |
+| **XXII a XXXII** | propriedade, herança e consumidor |
+| **XXXIII e XXXIV** | informação pública, petição e certidão |
+| **XXXV a XXXVIII** | acesso à Justiça, segurança jurídica e júri |
+| **XXXIX a L** | crimes e penas |
+| **LI e LII** | extradição |
+| **LIII a LX** | devido processo, provas e inocência |
+| **LXI a LXVII** | prisão |
+| **LXVIII a LXXIII** | **remédios** constitucionais |
+| **LXXIV a LXXVIII** | assistência jurídica, erro judiciário, gratuidades e duração do processo |
+| **LXXIX a LXXXI** | dados pessoais e direitos da vítima |
+
+:::macete Do indivíduo ao processo
+O artigo caminha da pessoa **livre** (I a XXXIV) para a pessoa diante da **Justiça** (XXXV a LXVII) e termina com as **ferramentas** de defesa (LXVIII em diante).
+:::
+
+# Resumo em pontos-chave
+
+- **Nato:** nunca extraditado.
+- **Naturalizado:** crime comum anterior ou tráfico.
+- **Estrangeiro:** não, por crime político ou de opinião.
+- **STF:** examina a legalidade. **Presidente:** decide a entrega.
+- **Filho brasileiro:** não impede extradição.
+- **Deportação:** situação irregular. **Expulsão:** condenação.
+- **LXXX:** tutela judicial efetiva da vítima.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Não será concedida extradição de estrangeiro por
+a) crime comum com pena superior a dois anos.
+b) tráfico internacional de drogas.
+c) homicídio praticado no Estado requerente.
+d) crime político ou de opinião.
+e) crime contra o patrimônio.
+= D | É o art. 5º, LII. Os crimes comuns admitem extradição, cumpridos os requisitos da Lei de Migração.
+:::
+
+:::cp ce
+Autorizada a extradição pelo STF, o Presidente da República é obrigado a entregar o extraditando em qualquer caso.
+= E | Errado. A decisão final sobre a entrega cabe ao Presidente. O que vincula é a negativa do STF, que impede a extradição.
+:::
+
+:::cp ce
+A entrega de pessoa ao Tribunal Penal Internacional confunde-se com a extradição.
+= E | Errado. Extradição ocorre entre Estados. A entrega é feita a um tribunal internacional a cuja jurisdição o Brasil se submete (art. 5º, § 4º).
+:::
+
+:::cp me
+Turista estrangeiro permanece no Brasil depois de vencido o prazo de estada, sem cometer crime. A medida prevista para retirá-lo do país, se não regularizar a situação, é
+a) a deportação.
+b) a extradição.
+c) a expulsão.
+d) o banimento.
+e) a entrega.
+= A | A deportação trata da situação migratória irregular. O banimento é pena proibida pela Constituição, e as demais medidas pressupõem crime.
+:::
+
+:::cp ce
+Se a lei brasileira não considera crime o fato que motivou o pedido, a extradição não será concedida.
+= C | Certo. É a exigência de dupla tipicidade, prevista no art. 82, II, da Lei de Migração. O fato precisa ser crime nos dois Estados.
+:::
