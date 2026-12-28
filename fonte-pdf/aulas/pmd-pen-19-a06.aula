@@ -1,0 +1,200 @@
+---
+id: pmd-pen-19-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Lei de Drogas (Lei nº 11.343/2006)
+etapa: 06
+total: 17
+rotulo: Aula
+titulo: Lei de Drogas VI: tráfico de drogas, condutas do art. 33, caput
+tempo: 60
+objetivos: Reconhecer os dezoito verbos do tráfico ; Aplicar a regra do crime único ; Identificar flagrante e consumação ; Discutir a prova da materialidade
+cobre: 975-19:6
+---
+# Introdução
+
+Pergunte a dez pessoas o que é tráfico e nove dirão: vender droga. A décima estudou o art. **33** e sabe que vender é **um** entre **dezoito** verbos. Guardar conta. Transportar conta. Dar de presente também, por mais generoso que pareça o gesto.
+
+Esta aula examina o **caput** do art. 33: verbos, consumação, flagrante e prova. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **18 verbos**. Vender é só um deles.
+- Pena: reclusão de **5 a 15 anos** e **500 a 1.500** dias-multa.
+- **Lucro** não é necessário: "ainda que gratuitamente".
+- Vários verbos, mesma droga, mesmo contexto: **um** crime.
+- **Guardar** e **ter em depósito**: crime **permanente**.
+- Princípio da **insignificância**: o STJ **não** aplica ao tráfico.
+:::
+
+# O texto
+
+:::doc Lei nº 11.343/2006, art. 33, caput
+Art. 33. **Importar, exportar, remeter, preparar, produzir, fabricar, adquirir, vender, expor à venda, oferecer, ter em depósito, transportar, trazer consigo, guardar, prescrever, ministrar, entregar a consumo** ou **fornecer** drogas, **ainda que gratuitamente**, sem autorização ou em desacordo com determinação legal ou regulamentar:
+Pena - **reclusão** de **5 (cinco) a 15 (quinze) anos** e pagamento de **500** (quinhentos) a **1.500** (mil e quinhentos) dias-multa.
+:::
+
+Para memorizar, separe por **grupo**:
+
+| Grupo | Verbos |
+|---|---|
+| **Fronteira** | importar, exportar, remeter |
+| **Produção** | preparar, produzir, fabricar |
+| **Negócio** | adquirir, vender, expor à venda, oferecer |
+| **Posse** | ter em depósito, transportar, trazer consigo, guardar |
+| **Entrega** | prescrever, ministrar, entregar a consumo, fornecer |
+
+
+**Cinco** verbos aparecem também no art. **28**: adquirir, guardar, ter em depósito, transportar e trazer consigo. A diferença está na **finalidade**. No art. 28, a droga se destina ao **consumo pessoal** de quem a possui.
+
+:::cp ce
+A entrega gratuita de droga a terceiro está fora do alcance do art. 33, caput, da Lei nº 11.343/2006.
+= E | Errado. O texto inclui a expressão ainda que gratuitamente. O lucro não é elemento do crime.
+:::
+
+:::cp me
+São verbos presentes tanto no art. 28 quanto no art. 33, caput, da Lei de Drogas
+a) vender, oferecer e guardar.
+b) importar, exportar e remeter.
+c) guardar, transportar e trazer consigo.
+d) ministrar, prescrever e adquirir.
+e) fornecer, transportar e fabricar.
+= C | Os dois artigos têm em comum adquirir, guardar, ter em depósito, transportar e trazer consigo. A finalidade de consumo pessoal distingue o art. 28.
+:::
+
+# Um crime ou vários
+
+O art. 33 é tipo **misto alternativo**. Quem compra, transporta, guarda e vende a **mesma** droga, no **mesmo** contexto, responde por **um** crime. A quantidade de verbos pode influenciar a **pena**, não o número de delitos.
+
+:::exemplo Três verbos, um crime
+Márcio compra um tijolo de maconha em Goiás, leva-o de carro até Ceilândia e o guarda no quarto para vender. Praticou adquirir, transportar e ter em depósito. O contexto é um só: **um** tráfico. Se, meses depois, trouxer **outra** carga, haverá fato novo.
+:::
+
+:::cp ce
+Quem transporta e, em seguida, guarda a mesma porção de droga para vender comete dois crimes de tráfico em concurso material.
+= E | Errado. O tipo é misto alternativo. A prática de mais de um verbo com a mesma droga e no mesmo contexto configura crime único.
+:::
+
+# Consumação e flagrante
+
+O tráfico se consuma com **qualquer** dos verbos. Para condenar por **guardar**, não é preciso esperar a **venda**.
+
+| Verbo | Tipo de crime | Efeito no flagrante |
+|---|---|---|
+| Vender, fornecer | **instantâneo** | ocorre no momento do ato |
+| Guardar, ter em depósito, trazer consigo, transportar | **permanente** | existe enquanto a situação **dura** |
+
+:::pegadinha A compra do policial
+O policial finge ser cliente, e o vendedor sai para **conseguir** a droga só por causa do pedido. A venda provocada cai no **flagrante preparado** (Súmula **145** do STF). Mas, se o vendedor **já tinha** droga guardada antes, o crime de **ter em depósito** existia sem a provocação. É outra conduta, anterior e punível. Nesse caso, a prova precisa mostrar a posse **preexistente**.
+:::
+
+:::juris Quando a prova caiu
+Em **26 de junho de 2025**, a 2ª Turma Criminal do TJDFT reconheceu **flagrante preparado**, considerou ilícitas as provas derivadas e **trancou** a ação penal (acórdão 2011753). A existência da droga não corrige a provocação que gerou o crime.
+:::
+
+:::cp ce
+A pessoa que tem droga em depósito para venda está em situação de flagrante enquanto durar o armazenamento.
+= C | Certo. Ter em depósito é conduta permanente. O flagrante pode ocorrer enquanto a situação persistir, com respeito às regras de ingresso em domicílio.
+:::
+
+# Intenção de vender: precisa provar
+
+A lei **não** exige prova de venda. A acusação, porém, precisa demonstrar que a droga **não** era para consumo pessoal, quando essa dúvida existe.
+
+:::juris Contexto que revela o comércio
+Em **31 de julho de 2025**, a 2ª Turma Criminal do TJDFT decidiu que a venda não precisa ser presenciada se o **contexto** mostra a finalidade mercantil (acórdão 2027900). Na aula anterior, o caso de Brazlândia mostrou o outro lado: contexto **fraco** não sustenta a condenação.
+:::
+
+A quantidade mínima também não salva. Para o STJ, o tráfico é crime de perigo **abstrato**, e a **insignificância** não se aplica (Jurisprudência em Teses, edição 131).
+
+:::cp me
+Durval guarda em casa porções de cocaína embaladas para venda, ao lado de balança e caderno de vendas. Nenhuma venda foi presenciada. Conforme o art. 33, a conduta
+a) é atípica até a primeira venda.
+b) é tentativa de tráfico.
+c) configura somente consumo pessoal.
+d) depende da identificação de um comprador para ser crime.
+e) configura tráfico, pelos verbos guardar e ter em depósito.
+= E | O crime se consuma com qualquer dos verbos. A balança, a embalagem e o caderno indicam finalidade diversa do consumo.
+:::
+
+# Materialidade: precisa haver droga e laudo
+
+Para o **flagrante**, basta o laudo de **constatação** da natureza e da quantidade. Para a **condenação**, a regra é o laudo **definitivo**.
+
+E quando **nenhuma** droga é apreendida, e o que existe são mensagens de celular? A resposta está em disputa:
+
+| Tribunal | Posição |
+|---|---|
+| **STJ**, 3ª Seção (HC 686.312/MS, 2023) | exige **apreensão** e laudo para condenar por tráfico |
+| **STF**, 1ª Turma, em 2026 | admite que outras provas **robustas** supram a falta |
+| **STF**, 2ª Turma, em 2026 | trata a questão como interpretação da lei, a cargo do STJ |
+
+Em dezembro de 2026, não havia decisão do **Plenário** do STF que unificasse o tema. O STJ também tem recurso repetitivo pendente sobre a falta do laudo **definitivo** quando a droga foi apreendida (Tema **1.437**).
+
+:::cp ce
+Para a lavratura do auto de prisão em flagrante, basta o laudo de constatação da natureza e da quantidade da droga.
+= C | Certo. É a regra do art. 50, § 1º. O laudo pode ser firmado por perito oficial ou, na falta deste, por pessoa idônea.
+:::
+
+# Situações que confundem
+
+| Caso | Enquadramento provável |
+|---|---|
+| Médico prescreve droga **de propósito**, sem necessidade | art. 33, verbo **prescrever** |
+| Médico erra a dose por **descuido** | art. **38**, crime culposo |
+| Visitante leva droga escondida para o **preso** | art. 33, com aumento do art. 40, III |
+| Transportador contratado, a chamada **mula** | art. 33, verbo **transportar** |
+| Quem **negocia** a compra, mas é preso antes de receber | exame do verbo **adquirir** e das provas do ajuste |
+
+:::exemplo A encomenda na portaria
+Um pacote com comprimidos chega ao condomínio em nome de Valdir. O porteiro Durval o recebe sem saber o que há dentro. Falta a ele o **dolo**: ninguém trafica por engano. Se as mensagens mostrarem que Valdir encomendou a droga para revender, a investigação se volta para ele. O pacote, sozinho, não prova quem conhecia o conteúdo.
+:::
+
+:::cp ce
+O agente que transporta droga alheia mediante pagamento, sem participar da venda, não responde pelo art. 33.
+= E | Errado. Transportar é verbo autônomo do art. 33. A propriedade da droga e a participação na venda não são exigidas.
+:::
+
+# Regime jurídico
+
+O tráfico do caput é **equiparado a hediondo** pela Constituição (art. 5º, XLIII): inafiançável e insuscetível de graça e anistia. A **liberdade provisória** pode ser concedida, conforme o STF. A progressão segue as frações da Lei de Execução Penal para os crimes equiparados.
+
+:::atencao Militar e drogas
+Fato praticado em **lugar sujeito à administração militar** pode cair no art. **290** do Código Penal Militar. Desde a Lei nº **14.688/2023**, o § 5º prevê pena de **5 a 15 anos** se for **tráfico**. O assunto é estudado em Penal Militar.
+:::
+
+# Resumo em pontos-chave
+- Art. 33: **18** verbos, **5 a 15** anos.
+- **Gratuito** também conta.
+- Mesmo contexto: crime **único**.
+- Guardar e ter em depósito: **permanente**.
+- Venda **não** precisa ser presenciada.
+- Insignificância: **não** aplicada pelo STJ.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O STJ admite a aplicação do princípio da insignificância ao tráfico quando a droga apreendida pesa menos de um grama.
+= E | Errado. O tribunal afasta o princípio por considerar o tráfico crime de perigo abstrato, sem distinguir pela quantidade.
+:::
+
+:::cp me
+O tráfico de drogas previsto no art. 33, caput, da Lei nº 11.343/2006 é punido com
+a) reclusão de 5 a 15 anos e 500 a 1.500 dias-multa.
+b) detenção de 5 a 15 anos, sem multa.
+c) reclusão de 3 a 10 anos e 700 a 1.200 dias-multa.
+d) reclusão de 8 a 20 anos e 1.500 a 4.000 dias-multa.
+e) reclusão de 2 a 6 anos e 300 a 700 dias-multa.
+= A | A opção C corresponde à associação para o tráfico, a D ao financiamento e a E ao informante.
+:::
+
+:::cp ce
+Expor droga à venda já consuma o tráfico, mesmo que nenhum comprador apareça.
+= C | Certo. Expor à venda é um dos verbos do art. 33. A consumação não depende da realização do negócio.
+:::

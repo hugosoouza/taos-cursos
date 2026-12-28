@@ -1,0 +1,224 @@
+---
+id: pmd-pen-19-a14
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Lei de Drogas (Lei nº 11.343/2006)
+etapa: 14
+total: 17
+rotulo: Aula
+titulo: Lei de Drogas XIV: inquérito, denúncia, defesa prévia e audiência
+tempo: 60
+objetivos: Memorizar os prazos do inquérito ; Ordenar os atos do processo ; Explicar o momento do interrogatório ; Identificar regras afastadas pela jurisprudência
+cobre: 975-19:14
+---
+# Introdução
+
+O procedimento da Lei de Drogas se parece com uma corrida de revezamento: polícia, promotor, defesa e juiz, cada um com seu trecho e seu cronômetro. Quem estuda precisa saber **quem** está com o bastão e **quantos dias** tem para entregar.
+
+Esta aula acompanha o caso do **inquérito** à **sentença** (arts. **51 a 59**). O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Inquérito: **30 dias** preso, **90 dias** solto.
+- Os prazos podem ser **duplicados** pelo juiz.
+- Denúncia: **10 dias**, até **5** testemunhas.
+- Defesa prévia: **10 dias**, **antes** de receber a denúncia.
+- Audiência: em **30 dias**, ou **90** se houver avaliação de dependência.
+- Interrogatório: por **último**, conforme o STF.
+:::
+
+# Prazo do inquérito
+
+:::doc Lei nº 11.343/2006, art. 51
+Art. 51. O inquérito policial será concluído no prazo de **30 (trinta) dias**, se o indiciado estiver **preso**, e de **90 (noventa) dias**, quando **solto**.
+Parágrafo único. Os prazos a que se refere este artigo podem ser **duplicados** pelo **juiz**, ouvido o **Ministério Público**, mediante pedido **justificado** da autoridade de polícia judiciária.
+:::
+
+| Inquérito | Preso | Solto |
+|---|---|---|
+| **Lei de Drogas** | **30** dias, até **60** | **90** dias, até **180** |
+| **CPP**, art. 10 | **10** dias | **30** dias |
+| **CPPM**, art. 20 | **20** dias | **40** dias |
+
+
+:::pegadinha Quem duplica
+A duplicação é decidida pelo **juiz**, depois de ouvir o MP. O delegado **pede** e justifica. Enunciado que entregue a decisão ao delegado ou ao promotor está errado.
+:::
+
+:::cp me
+Indiciado preso em flagrante por tráfico. O inquérito deve ser concluído em
+a) 10 dias, sem prorrogação.
+b) 15 dias, prorrogáveis por mais 15.
+c) 30 dias, prazo que o juiz pode duplicar, ouvido o Ministério Público.
+d) 60 dias, sem prorrogação.
+e) 90 dias, prazo que o delegado pode duplicar.
+= C | É a regra do art. 51 e de seu parágrafo único. O prazo de 90 dias vale para o indiciado solto.
+:::
+
+# O relatório
+
+O art. **52** pede do delegado um relatório com **razões**: por que o fato foi classificado como tráfico, e não como uso? O texto manda indicar:
+
+- **quantidade** e **natureza** da substância;
+- **local** e **condições** da ação;
+- **circunstâncias** da prisão;
+- **conduta**, **qualificação** e **antecedentes** do agente.
+
+Boa parte desses dados nasce no **boletim** da guarnição. Diligências complementares podem continuar, e o resultado deve chegar ao juízo até **3 dias antes** da audiência.
+
+:::cp ce
+No relatório do inquérito por tráfico, a autoridade policial deve justificar as razões que a levaram à classificação do delito.
+= C | Certo. O art. 52, I, exige a justificativa, com indicação de quantidade, natureza, local, condições da ação e outros dados.
+:::
+
+# Do Ministério Público à defesa
+
+:::doc Lei nº 11.343/2006, art. 54
+Art. 54. Recebidos em juízo os autos do inquérito policial, de Comissão Parlamentar de Inquérito ou peças de informação, dar-se-á vista ao Ministério Público para, no prazo de **10 (dez) dias**, adotar uma das seguintes providências:
+I - requerer o **arquivamento**;
+II - **requisitar** as diligências que entender necessárias;
+III - oferecer **denúncia**, arrolar até **5 (cinco)** testemunhas e requerer as demais provas que entender pertinentes.
+:::
+
+A marca do procedimento vem em seguida. O juiz **notifica** o acusado para a **defesa prévia** **antes** de decidir se recebe a denúncia.
+
+| Passo | Ato | Prazo |
+|---|---|---|
+| **1** | denúncia | **10 dias** |
+| **2** | notificação e **defesa prévia** | **10 dias** |
+| **3** | sem defesa, o juiz nomeia **defensor** | mais **10 dias** |
+| **4** | juiz decide se **recebe** a denúncia | **5 dias** |
+| **5** | citação e audiência | **30** ou **90 dias** |
+| **6** | sentença | na hora ou em **10 dias** |
+
+:::juris Se a defesa prévia faltar
+O STJ trata a falta dessa oportunidade como nulidade **relativa**: é preciso alegá-la no momento próprio e mostrar o **prejuízo** (Jurisprudência em Teses, edição 131).
+:::
+
+:::cp ce
+No procedimento da Lei de Drogas, a defesa prévia é apresentada depois do recebimento da denúncia.
+= E | Errado. O art. 55 prevê a notificação para defesa prévia antes da decisão sobre o recebimento. O prazo é de dez dias.
+:::
+
+:::cp me
+No procedimento da Lei nº 11.343/2006, tanto a denúncia quanto a defesa prévia podem arrolar até
+a) 3 testemunhas.
+b) 5 testemunhas.
+c) 8 testemunhas.
+d) 10 testemunhas.
+e) 15 testemunhas.
+= B | Os arts. 54, III, e 55, § 1º, fixam o mesmo limite. O número de oito é o do procedimento comum ordinário, no art. 401 do CPP.
+:::
+
+# Audiência e interrogatório
+
+A audiência ocorre em até **30 dias** do recebimento da denúncia. Se for determinada avaliação de **dependência** de drogas, o prazo passa a **90 dias** (art. 56, § 2º).
+
+O art. **57** ainda descreve o interrogatório **antes** das testemunhas. Essa ordem foi superada:
+
+:::juris O réu fala por último
+O Plenário do STF, no HC **127.900**, julgado em **2016**, aplicou a ordem do art. **400** do CPP aos procedimentos especiais. O STJ seguiu o mesmo caminho no Tema **1.114**: o interrogatório é o **último** ato da instrução. Se a ordem for invertida, a defesa precisa **reclamar no momento** adequado e mostrar **prejuízo**.
+:::
+
+Nos debates, cada parte tem **20 minutos**, prorrogáveis por mais **10**, a critério do juiz.
+
+:::pegadinha Texto da lei ou jurisprudência
+"Nos termos do art. 57 da Lei nº 11.343/2006" pode cobrar a letra antiga. "Segundo o STF" cobra o interrogatório **por último**. Leia qual das duas fontes o enunciado escolheu.
+:::
+
+:::cp ce
+Segundo o STF, o interrogatório do acusado de tráfico deve ser o primeiro ato da audiência de instrução.
+= E | Errado. No HC 127.900, o tribunal estendeu aos procedimentos especiais a regra do art. 400 do CPP, que coloca o interrogatório ao final.
+:::
+
+# Qual procedimento usar
+
+Nem todo artigo da Lei de Drogas segue o mesmo caminho:
+
+| Conduta | Procedimento |
+|---|---|
+| Art. **28**, isolado | **Juizado** Especial Criminal |
+| Art. **33, § 3º**, uso compartilhado | **Juizado**, pela pena máxima de 1 ano |
+| Art. **38**, culposo | **Juizado**, pela pena máxima de 2 anos |
+| Arts. **33, caput e § 1º**, e **34 a 37** | procedimento **especial** desta aula |
+| Tráfico **e homicídio doloso** ligados | regra geral: **Júri**, por conexão |
+
+O CPP e a Lei de Execução Penal entram de forma **subsidiária**, para completar o que a Lei de Drogas não regula (art. **48**). Colaboradores e testemunhas podem receber a **proteção** da Lei nº **9.807/1999** (art. **49**).
+
+:::exemplo Uso e tráfico na mesma ocorrência
+Em uma abordagem, **Bianca** tem cocaína só para uso. **Everton**, ao lado, vendia porções. O caso de Bianca, isolado, segue o rito do **Juizado**. O de Everton segue o rito **especial**. Se a **mesma** pessoa responder pelo art. 28 e pelo tráfico, em concurso, a regra do Juizado é afastada (art. 48, § 1º).
+:::
+
+:::cp me
+O uso compartilhado do art. 33, § 3º, da Lei nº 11.343/2006, praticado isoladamente, segue o rito
+a) especial dos arts. 54 a 58, sem exceção.
+b) do Tribunal do Júri.
+c) da Justiça Militar.
+d) do Juizado Especial Criminal, por ser infração de menor potencial ofensivo.
+e) da Vara de Execuções Penais.
+= D | A pena máxima é de um ano, abaixo do limite de dois anos do art. 61 da Lei nº 9.099/1995.
+:::
+
+# Funcionário público e recurso
+
+O juiz, **ao receber a denúncia** pelos arts. 33, caput e § 1º, e 34 a 37, **poderá** afastar cautelarmente das atividades o denunciado que for **funcionário público** e comunicará o órgão (art. **56, § 1º**).
+
+O art. **59** diz que o condenado não pode apelar sem se recolher à prisão, salvo se primário e de bons antecedentes. Essa condição não se sustenta: a Súmula **347** do STJ afirma que o conhecimento da apelação **independe** da prisão do réu.
+
+:::exemplo O servidor denunciado
+Valdir, servidor de uma escola, é denunciado por vender droga a alunos. Ao **receber** a denúncia, o juiz pode afastá-lo **cautelarmente**. O afastamento não antecipa a pena: protege as pessoas e o processo. Na eventual condenação, podem incidir aumentos do art. **40**, conforme as provas.
+:::
+
+:::cp ce
+O juiz pode decretar o afastamento cautelar do funcionário público denunciado por tráfico, ao receber a denúncia.
+= C | Certo. A medida está no art. 56, § 1º, com comunicação ao órgão respectivo. É uma possibilidade, a ser justificada no caso.
+:::
+
+# Linha do tempo com réu preso
+
+:::exemplo Um caso em dias
+Everton é preso em **1º de março**.[[br]]**Inquérito:** até 30 dias, sem duplicação.[[br]]**Denúncia:** até 10 dias depois da vista ao MP.[[br]]**Defesa prévia:** até 10 dias da notificação.[[br]]**Decisão:** até 5 dias.[[br]]**Audiência:** até 30 dias do recebimento.[[br]]A soma desses limites dá **85 dias**, sem contar os intervalos entre um ato e outro.
+:::
+
+
+Ultrapassar um prazo **não** solta o réu por conta automática. O juiz examina a **razoabilidade**: número de acusados, perícias, condutas da defesa e do próprio Estado.
+
+# Resumo em pontos-chave
+- Inquérito: **30** e **90** dias, **duplicáveis** pelo juiz.
+- Denúncia e defesa: **10** dias, **5** testemunhas cada.
+- Defesa prévia: **antes** do recebimento.
+- Audiência: **30** dias, ou **90** com avaliação.
+- Interrogatório: **último** ato.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Se for determinada avaliação para atestar a dependência de drogas, a audiência de instrução poderá ocorrer em 90 dias do recebimento da denúncia.
+= C | Certo. É a ressalva do art. 56, § 2º. Sem a avaliação, o prazo é de trinta dias.
+:::
+
+:::cp me
+Notificado, o acusado de tráfico não apresenta defesa prévia no prazo. Conforme a Lei nº 11.343/2006, o juiz deve
+a) receber a denúncia sem defesa.
+b) decretar a prisão por abandono.
+c) arquivar o processo.
+d) marcar o interrogatório imediatamente.
+e) nomear defensor para oferecê-la em 10 dias.
+= E | A providência está no art. 55, § 3º. O defensor recebe vista dos autos no ato da nomeação.
+:::
+
+:::cp ce
+A apelação do condenado por tráfico só pode ser conhecida se ele estiver preso.
+= E | Errado. A Súmula 347 do STJ afirma que o conhecimento da apelação independe da prisão do réu, o que afasta a exigência do art. 59.
+:::
+
+:::cp ce
+O delegado pode duplicar, por decisão própria, o prazo do inquérito por tráfico.
+= E | Errado. A duplicação cabe ao juiz, ouvido o Ministério Público, a partir de pedido justificado da autoridade policial.
+:::

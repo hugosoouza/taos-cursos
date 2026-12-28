@@ -1,0 +1,211 @@
+---
+id: pmd-pen-19-a08
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Lei de Drogas (Lei nº 11.343/2006)
+etapa: 08
+total: 17
+rotulo: Aula
+titulo: Lei de Drogas VIII: tráfico privilegiado, art. 33, § 4º
+tempo: 60
+objetivos: Verificar os quatro requisitos da redução ; Calcular a pena reduzida ; Usar a quantidade e a natureza da droga na fase correta ; Conhecer os efeitos do reconhecimento
+cobre: 975-19:8
+---
+# Introdução
+
+"Privilegiado" é palavra curiosa para quem acabou de ser condenado. Ninguém ganha camarote. O nome popular se refere a uma **redução de pena** para quem vendeu droga, mas não fez disso uma carreira.
+
+Esta aula estuda o art. **33, § 4º**: requisitos, cálculo, quantidade da droga e consequências. As teses do STJ de **2026** mudaram a forma de usar a quantidade, e isso aparece com destaque. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Redução de **1/6 a 2/3**.
+- **Quatro** requisitos **cumulativos**.
+- **Não** é equiparado a hediondo.
+- Admite penas **restritivas de direitos**, se cumpridos os requisitos do CP.
+- Inquérito ou ação penal em curso **não** afasta a redução, sozinho.
+- **Mula**: não perde a redução só por transportar.
+:::
+
+# Os requisitos
+
+:::doc Lei nº 11.343/2006, art. 33, § 4º
+§ 4º Nos delitos definidos no **caput** e no **§ 1º** deste artigo, as penas poderão ser reduzidas de **um sexto a dois terços**, vedada a conversão em penas restritivas de direitos, desde que o agente seja **primário**, de **bons antecedentes**, **não se dedique às atividades criminosas** nem **integre organização criminosa**.
+:::
+
+| Requisito | O que se verifica |
+|---|---|
+| **Primário** | não é reincidente |
+| **Bons antecedentes** | sem condenação definitiva anterior que os afaste |
+| **Não se dedica** a atividades criminosas | o tráfico não é modo de vida |
+| **Não integra** organização criminosa | sem vínculo com o grupo |
+
+Os quatro são **cumulativos**. Falta um, não há redução.
+
+:::atencao Trecho sem efeito
+O texto ainda traz "vedada a conversão em penas restritivas de direitos". O STF declarou essa proibição **inconstitucional** (HC **97.256**), e o **Senado** suspendeu a expressão pela **Resolução nº 5/2012**. Se o enunciado disser "segundo a jurisprudência", a substituição é **possível**.
+:::
+
+## Primário com antecedente ruim
+
+A pessoa volta a ser **primária** quando passa o prazo de cinco anos do art. 64, I, do Código Penal. A condenação antiga, porém, ainda pode ser considerada como **mau antecedente**, conforme o Tema **150** do STF. Nesse caso, pode faltar o **segundo** requisito, mesmo com o primeiro cumprido.
+
+:::cp ce
+O reconhecimento do tráfico privilegiado depende da presença cumulativa de primariedade, bons antecedentes, não dedicação a atividades criminosas e não participação em organização criminosa.
+= C | Certo. São os quatro requisitos do art. 33, § 4º. A ausência de qualquer deles impede a redução.
+:::
+
+:::cp me
+O art. 33, § 4º, da Lei nº 11.343/2006 aplica-se aos crimes
+a) do caput e do § 1º do art. 33.
+b) do art. 35, que trata da associação.
+c) do art. 36, que trata do financiamento.
+d) do art. 28, que trata do consumo pessoal.
+e) de qualquer artigo da lei, sem distinção.
+= A | O próprio dispositivo limita a redução aos delitos do caput e do § 1º. A associação, inclusive, costuma demonstrar dedicação ao crime.
+:::
+
+# O que não basta para negar
+
+| Situação | Afasta a redução sozinha? | Fonte |
+|---|---|---|
+| **Inquérito** ou ação penal **em curso** | **não** | STJ, Tema **1.139** |
+| Atuar como **mula** | **não** | STJ e STF |
+| **Atos infracionais** antigos ou não documentados | **não** | STJ, EREsp 1.916.596/SP |
+| Condenação simultânea por **associação** (art. 35) | **sim** | STJ, Jurisprudência em Teses 131 |
+
+:::juris Atos infracionais, só em caso excepcional
+Em **8 de setembro de 2021**, a 3ª Seção do STJ admitiu usar o histórico de atos infracionais, desde que a decisão aponte circunstâncias **excepcionais**: gravidade, prova nos autos e **proximidade** no tempo com o crime.
+:::
+
+:::juris A mula em 2026
+Em **24 de setembro de 2026**, a 5ª Turma do STJ reafirmou que a condição de mula **não** afasta a redução por si só. Ela pode, porém, justificar fração **menor** quando o agente sabia que servia a uma organização criminosa (EDcl no AgRg no HC 927.452/SP).
+:::
+
+:::cp ce
+A existência de ação penal em curso, sem condenação definitiva, impede por si só o reconhecimento do tráfico privilegiado.
+= E | Errado. O STJ, no Tema 1.139, veda usar inquéritos e ações penais em curso para afastar a redução do art. 33, § 4º.
+:::
+
+# Quantidade e natureza da droga
+
+O art. **42** manda considerar, com **preponderância**, a natureza e a quantidade da droga, a personalidade e a conduta social. Durante anos se discutiu **em que fase** da pena a quantidade deveria entrar. Os Temas repetitivos **1.154** e **1.241** do STJ, concluídos em **junho de 2026**, com teses fixadas em **outubro de 2026**, organizaram a resposta:
+
+| Ponto | Orientação |
+|---|---|
+| Natureza e quantidade | avaliadas **juntas** |
+| Momento **preferencial** | **terceira fase**, para escolher a fração do § 4º |
+| Se a redução **não** couber | podem elevar a **pena-base**, na primeira fase |
+| Usar para elevar a base **e** diminuir a fração | **proibido**, pois conta duas vezes |
+| Elevar a base e **afastar** a redução | **não** há dupla contagem |
+
+:::pegadinha Quando a carga fala por si
+Uma quantidade **tão expressiva** que seja incompatível com um traficante **eventual** pode afastar a redução. Fora desse extremo, natureza e quantidade precisam vir com **outros** elementos, como logística e profissionalismo.
+:::
+
+:::cp ce
+Conforme as teses do STJ de 2026, a mesma quantidade de droga pode elevar a pena-base e, também, reduzir a fração do tráfico privilegiado.
+= E | Errado. Esse uso duplo configura bis in idem. A orientação é considerar a natureza e a quantidade, de preferência, na terceira fase.
+:::
+
+# Calculando
+
+A pena mínima do art. 33 é de **5 anos**, ou **60 meses**, com **500** dias-multa.
+
+| Fração | Conta | Resultado |
+|---|---|---|
+| **1/6** | 60 − 10 | **50 meses**, ou 4 anos e 2 meses |
+| **1/2** | 60 − 30 | **30 meses**, ou 2 anos e 6 meses |
+| **2/3** | 60 − 40 | **20 meses**, ou 1 ano e 8 meses |
+
+
+Com 1/6, a pena passa de **4 anos** e, em regra, impede a substituição por restritivas de direitos. Com 2/3, abre-se espaço para regime **aberto** e **substituição**.
+
+:::exemplo Um caso do DF
+Em **julho de 2026**, o TJDFT noticiou o julgamento de um recurso em que a 3ª Turma Criminal manteve a pena de **1 ano e 8 meses**, em regime **aberto**, com substituição. O tribunal aplicou a redução de **2/3**. A **confissão** não levou a pena para menos de 5 anos na segunda fase, por causa da Súmula **231** do STJ (processo 0707977-27.2023.8.07.0001).
+:::
+
+:::cp me
+Réu condenado por tráfico tem a pena fixada em 5 anos antes da terceira fase. Reconhecida a redução máxima do art. 33, § 4º, e sem outras causas, a pena final será de
+a) 10 meses.
+b) 4 anos e 2 meses.
+c) 3 anos e 4 meses.
+d) 2 anos e 6 meses.
+e) 1 ano e 8 meses.
+= E | Dois terços de 60 meses são 40 meses. Restam 20 meses, ou 1 ano e 8 meses. O valor de 3 anos e 4 meses é a parte descontada.
+:::
+
+# Consequências do reconhecimento
+
+:::juris Súmula Vinculante 59, em resumo
+Reconhecido o tráfico privilegiado e **ausentes** circunstâncias negativas na primeira fase, são **obrigatórios** o regime inicial **aberto** e a **substituição** da pena de prisão por restritiva de direitos, observados os requisitos do Código Penal (arts. 33, § 2º, c, e 44).
+:::
+
+- **Não** é equiparado a hediondo. O Plenário do STF decidiu assim em **2016** (HC **118.533**), e a LEP trouxe a regra para o art. **112, § 5º**.
+- O STJ **cancelou** a antiga Súmula **512**, que dizia o contrário.
+- O **acordo de não persecução penal** pode ser examinado, pois a pena mínima considera as causas de diminuição (CPP, art. 28-A, § 1º).
+- O **indulto** depende das regras de cada decreto.
+
+:::cp ce
+O tráfico privilegiado é crime equiparado a hediondo, pois está previsto no mesmo artigo do tráfico comum.
+= E | Errado. O STF, no HC 118.533, afastou essa natureza, e o art. 112, § 5º, da Lei de Execução Penal repete a conclusão.
+:::
+
+# O trabalho da polícia interfere
+
+A redução é decidida pelo **juiz**, mas depende do que foi **registrado**. O relatório deve informar fatos sobre **dedicação** ao crime: período de vigilância, número de compradores, anotações, divisão de tarefas e forma de embalagem. Frases como "é conhecido no meio policial" não esclarecem **quem** conhece, **por que** e **desde quando**.
+
+:::cp ce
+Reconhecido o tráfico privilegiado, sem circunstâncias negativas na primeira fase e cumpridos os requisitos do Código Penal, o regime inicial aberto é impositivo.
+= C | Certo. É o conteúdo da Súmula Vinculante 59, que também impõe a substituição da pena privativa de liberdade por restritiva de direitos.
+:::
+
+# Resumo em pontos-chave
+- Redução: **1/6 a 2/3**, com **quatro** requisitos.
+- Processo em curso, sozinho, **não** impede.
+- Quantidade: de preferência na **terceira** fase, sem uso duplo.
+- Pena mínima com 2/3: **1 ano e 8 meses**.
+- **Não** hediondo. SV **59**: aberto e substituição.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Impede o reconhecimento do tráfico privilegiado
+a) a existência de inquérito policial em andamento.
+b) a simples condição de transportador contratado.
+c) o fato de o agente estar desempregado.
+d) a comprovação de que o agente integra organização criminosa.
+e) a apreensão da droga em via pública.
+= D | Não integrar organização criminosa é requisito legal. Inquérito em curso e condição de mula, isolados, não bastam para negar a redução.
+:::
+
+:::cp me
+Aplicada a menor fração do art. 33, § 4º, sobre a pena de 5 anos, e sem outras causas, o resultado será de
+a) 1 ano e 8 meses.
+b) 2 anos e 6 meses.
+c) 4 anos.
+d) 4 anos e 10 meses.
+e) 4 anos e 2 meses.
+= E | Um sexto de 60 meses são 10 meses. Restam 50 meses, ou 4 anos e 2 meses, acima do limite de 4 anos do art. 44, I, do Código Penal.
+:::
+
+:::cp ce
+A atuação como mula permite ao juiz, conforme as provas, escolher fração menor de redução no tráfico privilegiado.
+= C | Certo. A 5ª Turma do STJ admite a fração inferior ao máximo quando o agente sabia que servia a uma organização criminosa.
+:::
+
+:::cp ce
+Segundo o STF, é proibida a substituição da pena privativa de liberdade por restritiva de direitos no tráfico privilegiado.
+= E | Errado. O tribunal declarou a vedação inconstitucional no HC 97.256. A Súmula Vinculante 59 torna a substituição obrigatória, quando presentes suas condições.
+:::
+
+:::cp ce
+Primário e sem maus antecedentes, o réu que comprovadamente se dedica a atividades criminosas não tem direito à redução do art. 33, § 4º.
+= C | Certo. A não dedicação a atividades criminosas é requisito próprio, que se soma à primariedade e aos bons antecedentes.
+:::
