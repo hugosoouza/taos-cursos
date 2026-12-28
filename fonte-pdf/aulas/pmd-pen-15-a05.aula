@@ -1,0 +1,220 @@
+---
+id: pmd-pen-15-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes hediondos (Lei nº 8.072/1990)
+etapa: 05
+total: 5
+rotulo: Aula
+titulo: Crimes hediondos V: execução da pena, lei no tempo e revisão
+tempo: 60
+objetivos: Aplicar os percentuais de progressão de 2026 ; Conferir o livramento condicional ; Resolver conflitos de lei no tempo ; Revisar a unidade com casos
+cobre: 975-15:5
+---
+# Introdução
+
+Durval, primário, foi condenado a **10 anos** por crime hediondo. A família quer saber quando ele muda de regime. A resposta depende de **três** dados: a **data do crime**, se houve **morte** e se ele é **reincidente**. Sem a data, qualquer conta é chute.
+
+Os percentuais subiram em **2026**, e apostilas antigas ainda trazem 40, 50, 60 e 70 por cento. Esta aula atualiza os números e revisa a unidade. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Progressão hoje: **70, 75, 80 e 85%**.
+- Primário **sem** morte: 70%. Primário **com** morte: 75%.
+- Reincidente em hediondo **sem** morte: 80%. **Com** morte: 85%.
+- Livramento: **mais de 2/3**, se **não** for reincidente **específico**.
+- **Com morte**: livramento **vedado**.
+- Lei mais severa **não** alcança fato anterior.
+:::
+
+# A progressão de regime em 2026
+
+A Lei nº **15.358**, de março de 2026, alterou os incisos V a VIII do art. **112** da Lei de Execução Penal.
+
+| Situação do condenado | Percentual | Livramento condicional |
+|---|---|---|
+| **Primário**, hediondo ou equiparado **sem** morte | **70%** | possível, pela regra do CP |
+| **Primário**, hediondo ou equiparado **com** morte | **75%** | **vedado** |
+| Primário, **feminicídio** | **75%** | **vedado** |
+| Comando de **organização ultraviolenta** voltada a hediondos | **75%** | **vedado** |
+| Constituição de **milícia privada** | **75%** | possível, pela regra do CP |
+| **Reincidente** em hediondo ou equiparado | **80%** | vedado ao reincidente **específico** |
+| **Reincidente** em hediondo **com** morte | **85%** | **vedado** |
+
+Além do tempo, a lei pede **boa conduta** carcerária e resultado favorável do **exame criminológico** (§ 1º). A **falta grave** interrompe o prazo, que recomeça sobre a pena **remanescente** (§ 6º).
+
+:::macete Suba de cinco em cinco
+**70, 75, 80, 85**. A morte acrescenta cinco pontos. A reincidência em hediondo acrescenta dez.
+:::
+
+:::exemplo A conta de Durval
+Fato praticado em **junho de 2026**, pena de **10 anos** (120 meses), réu primário, sem morte. A progressão exige 70%: **84 meses**, ou **7 anos**. Com resultado morte, seriam 75%: **90 meses**, ou 7 anos e 6 meses.
+:::
+
+:::cp me
+Pessoa primária é condenada a 10 anos por crime hediondo sem resultado morte, cometido em maio de 2026. O tempo mínimo para a primeira progressão é de
+a) 4 anos.
+b) 5 anos.
+c) 6 anos.
+d) 7 anos.
+e) 8 anos.
+= D | O percentual é de 70%, conforme o art. 112, V, da Lei de Execução Penal. Setenta por cento de dez anos são sete anos.
+:::
+
+:::cp ce
+O condenado por feminicídio praticado em 2026, se primário, deve cumprir 75% da pena para progredir de regime.
+= C | Certo. É a regra do art. 112, VI, d, da Lei de Execução Penal, incluída pela Lei nº 15.358/2026, que também veda o livramento condicional.
+:::
+
+# Fazendo as contas
+
+O percentual incide sobre a **pena**, e o caminho mais seguro é converter tudo em **meses**. Veja uma condenação de **15 anos**, ou **180 meses**, por fato posterior à lei de 2026.
+
+| Situação | Conta | Resultado |
+|---|---|---|
+| Primário, sem morte | 70% de 180 | **126 meses**, ou 10 anos e 6 meses |
+| Primário, com morte | 75% de 180 | **135 meses**, ou 11 anos e 3 meses |
+| Reincidente em hediondo, sem morte | 80% de 180 | **144 meses**, ou 12 anos |
+| Reincidente em hediondo, com morte | 85% de 180 | **153 meses**, ou 12 anos e 9 meses |
+
+:::macete Dez por cento primeiro
+Descubra **10%** da pena, que é só dividir por dez: 18 meses. Setenta por cento são **sete** vezes esse valor. Para acrescentar 5%, some a **metade** dos 10%, ou seja, 9 meses.
+:::
+
+O tempo de prisão **provisória** entra na conta pela **detração** (CP, art. 42). Os dias remidos por trabalho ou estudo também contam como pena **cumprida** (LEP, art. 128).
+
+:::cp me
+Em julho de 2026, agente primário cometeu latrocínio consumado e foi condenado a 24 anos de reclusão. Para progredir de regime, precisa cumprir, no mínimo,
+a) 20 anos e 4 meses.
+b) 18 anos.
+c) 16 anos.
+d) 14 anos e 4 meses.
+e) 12 anos.
+= B | O latrocínio consumado é hediondo com resultado morte. Para o primário, o percentual é de 75%, e três quartos de vinte e quatro anos são dezoito anos.
+:::
+
+# Livramento condicional
+
+O livramento é a liberdade **antecipada**, sob condições, antes do fim da pena. O Código Penal traz a regra no art. **83, V**:
+
+- cumprimento de **mais de 2/3** da pena;
+- condenação por hediondo, **tortura**, **tráfico de drogas**, **tráfico de pessoas** ou **terrorismo**;
+- apenado que **não** seja **reincidente específico** em crimes dessa natureza.
+
+A reincidência **específica** ocorre quando a condenação anterior também é por crime desse **grupo**. Os crimes não precisam ser **iguais**: tráfico de drogas e estupro, por exemplo, pertencem ao mesmo conjunto.
+
+:::pegadinha Dois terços vêm antes de setenta por cento
+Na pena de 120 meses, dois terços são **80 meses**. Setenta por cento são **84**. O prazo do **livramento** pode chegar antes do prazo da **progressão**. As exigências são diferentes, e o livramento pede, entre outras, **nenhuma falta grave nos últimos 12 meses**.
+:::
+
+:::cp ce
+O condenado por latrocínio consumado em 2026 pode obter livramento condicional após cumprir dois terços da pena.
+= E | Errado. O latrocínio é hediondo com resultado morte. O art. 112, VI, a, e VIII, da Lei de Execução Penal veda o livramento condicional.
+:::
+
+# Saída temporária e trabalho externo
+
+Desde a Lei nº **14.843/2024**, o condenado por crime hediondo **não** tem direito à **saída temporária** nem ao **trabalho externo sem vigilância direta** (LEP, art. 122, § 2º). A mesma vedação alcança o crime com **violência ou grave ameaça** contra a pessoa. Antes, desde a Lei nº 13.964/2019, a proibição da saída atingia apenas o hediondo com resultado **morte**.
+
+Em **maio de 2026**, a 1ª Turma Criminal do **TJDFT** decidiu que a restrição só vale para crimes cometidos **depois** da lei (acórdão 2130526).
+
+# A data do crime decide
+
+Regra mais severa **não retroage**. Regra mais branda **retroage**. No caso dos hediondos sem morte, para o réu **primário**, a linha do tempo é esta:
+
+| Data do fato | Progressão |
+|---|---|
+| Antes da Lei nº **11.464/2007** | **1/6** (Súmula **471** do STJ e SV **26**) |
+| De **março de 2007** até a vigência da Lei nº 13.964/2019 | **2/5** |
+| De **23 de janeiro de 2020** até a Lei nº 15.358/2026 | **40%** |
+| Após a Lei nº **15.358/2026** | **70%** |
+
+Dois quintos e quarenta por cento representam a **mesma** fração. A mudança de 2020 atingiu com mais força outros casos, como o do crime com resultado **morte**, que passou a ter percentual próprio.
+
+:::juris O reincidente que não é específico
+A Lei nº 13.964/2019 criou percentual maior para o **reincidente em crime hediondo**. Quem tinha reincidência por crime **comum** ficou sem previsão expressa. No **Tema 1.084**, o STJ aplicou a esse condenado o percentual do **primário**, com efeito **retroativo**, porque a lacuna não pode prejudicar o réu.
+:::
+
+:::exemplo Tentativa sem morte
+A 1ª Turma Criminal do **TJDFT** analisou, em **abril de 2026**, a execução de condenado por homicídio qualificado **tentado** (acórdão 2116696). Como a vítima não morreu, aplicou o percentual de **40%**, e não o de 50% previsto na época para o hediondo com resultado morte.
+:::
+
+:::cp me
+Crime hediondo sem resultado morte foi praticado em 2022 por agente primário. A progressão de regime exige
+a) 70% da pena, porque vale a lei da data da sentença.
+b) 1/6 da pena, por força da Súmula 471 do STJ.
+c) 40% da pena, porque a regra de 2026 não retroage para prejudicar.
+d) 85% da pena, por ser crime hediondo.
+e) cumprimento integral no regime fechado.
+= C | Em 2022 vigorava a redação da Lei nº 13.964/2019. A Lei nº 15.358/2026 é mais severa e só alcança fatos posteriores.
+:::
+
+# Várias condenações, um só preso
+
+O preso pode ter, ao mesmo tempo, condenação por hediondo e por crime comum. As penas são **somadas** na execução, mas o percentual de cada uma continua **próprio**. O STJ fixou essa orientação no **Tema 1.354**, em 2026: na execução unificada, aplicam-se percentuais **distintos** conforme a condenação.
+
+O **tráfico privilegiado** segue as regras do crime **comum**. O art. 112, § 5º, da LEP e a **Súmula Vinculante 63** afastam os parâmetros mais rigorosos.
+
+:::cp ce
+Quem cumpre pena por tráfico privilegiado deve observar os percentuais de progressão dos crimes hediondos.
+= E | Errado. O tráfico privilegiado não é hediondo nem equiparado para esse fim, conforme o art. 112, § 5º, da LEP e a Súmula Vinculante 63.
+:::
+
+# Revisão da unidade com casos
+
+| Fato | Está no rol? | Ponto decisivo |
+|---|---|---|
+| Roubo com **réplica** de arma | não | a réplica não é arma de fogo |
+| Roubo com **revólver** | **sim** | arma de fogo |
+| Sequestro de **adolescente**, sem resgate | **sim** | vítima menor de 18 anos |
+| Porte de pistola de uso **restrito** | não | só uso proibido |
+| Estupro **tentado** | **sim** | tentativa também entra |
+| Homicídio simples em **briga de trânsito** | não | sem qualificadora |
+| **Associação para o tráfico** | não | fora da lista |
+| Furto com **explosão** de caixa eletrônico | **sim** | explosivo e perigo comum |
+
+:::atencao Na ocorrência
+O policial **não** precisa decidir no local se o crime é hediondo. Precisa preservar os dados que permitem a classificação: **tipo de arma**, **tempo** em que a vítima ficou retida, **idade** da vítima, **lesões** e **local**. Um boletim sem esses dados dificulta o trabalho seguinte.
+:::
+
+:::cp ce
+O roubo cometido com réplica de arma de fogo, sem lesão nem restrição da liberdade, é hediondo.
+= E | Errado. A réplica pode servir à grave ameaça do roubo, mas não é arma de fogo. Falta a circunstância que coloca o roubo no rol.
+:::
+
+# Resumo em pontos-chave
+
+- **70, 75, 80 e 85%**, para fatos posteriores à Lei nº 15.358/2026.
+- Livramento: **mais de 2/3**; vedado com **morte** e ao reincidente **específico**.
+- **Sem** saída temporária e sem trabalho externo sem vigilância.
+- Fato anterior segue a regra **mais branda** do seu tempo.
+- Penas diferentes, percentuais **diferentes** (Tema 1.354).
+- **Tráfico privilegiado**: regra comum.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O reincidente em crime hediondo com resultado morte, por fato praticado após a Lei nº 15.358/2026, precisa cumprir 85% da pena para progredir.
+= C | Certo. É o percentual do art. 112, VIII, da Lei de Execução Penal, com vedação do livramento condicional.
+:::
+
+:::cp me
+O livramento condicional do condenado por crime hediondo sem morte exige, entre outros requisitos,
+a) um terço da pena, mesmo ao reincidente específico.
+b) metade da pena e pagamento de fiança.
+c) um sexto da pena e autorização da vítima.
+d) cumprimento integral da pena.
+e) mais de dois terços da pena e ausência de reincidência específica.
+= E | É a regra do art. 83, V, do Código Penal, somada aos demais requisitos do artigo.
+:::
+
+:::cp ce
+A saída temporária foi mantida para o condenado por crime hediondo que praticou o fato em 2025.
+= E | Errado. A Lei nº 14.843/2024 vedou o benefício ao condenado por crime hediondo, e o fato é posterior a ela.
+:::

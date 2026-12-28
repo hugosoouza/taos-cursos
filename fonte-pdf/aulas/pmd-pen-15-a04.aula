@@ -1,0 +1,219 @@
+---
+id: pmd-pen-15-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes hediondos (Lei nº 8.072/1990)
+etapa: 04
+total: 5
+rotulo: Aula
+titulo: Crimes hediondos IV: prisão, processo, associação e delação
+tempo: 60
+objetivos: Aplicar as vedações do art. 2º ; Separar fiança de liberdade provisória ; Calcular o prazo da prisão temporária ; Reconhecer a associação do art. 8º e a delação
+cobre: 975-15:4
+---
+# Introdução
+
+O autor de um crime hediondo é preso em flagrante. No corredor da delegacia, alguém garante que ele não sai mais, porque hediondo não tem liberdade provisória. Era o que dizia a lei em 1990. O texto mudou em **2007**.
+
+Esta aula percorre o caminho do suspeito, da prisão à sentença, e mostra o que a Lei nº 8.072/1990 ainda proíbe, o que o STF derrubou e onde entram a associação e a delação. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Vedados: **anistia, graça, indulto e fiança**.
+- **Liberdade provisória** sem fiança: **possível**, desde 2007.
+- Prisão **temporária**: **30 dias + 30 dias**.
+- Regime inicial fechado **obrigatório**: **inconstitucional**.
+- Recorrer em liberdade: o juiz decide **com fundamentação**.
+- Associação do CP para crimes hediondos: reclusão de **3 a 6 anos**.
+:::
+
+# As vedações do art. 2º
+
+:::doc Lei nº 8.072/1990, art. 2º
+Art. 2º Os crimes hediondos, a prática da **tortura**, o **tráfico** ilícito de entorpecentes e drogas afins e o **terrorismo** são insuscetíveis de:
+I - **anistia, graça e indulto**;
+II - **fiança**.
+:::
+
+A Constituição fala apenas em **graça** e **anistia**. A lei acrescentou o **indulto**. O STF já decidiu que a vedação do indulto é compatível com a Constituição, porque a palavra graça, no texto constitucional, tem sentido **amplo**.
+
+| Benefício | Quem concede | Alcance |
+|---|---|---|
+| **Anistia** | Congresso Nacional, por **lei** | apaga os efeitos penais de **fatos** |
+| **Graça** | Presidente da República | perdão **individual** |
+| **Indulto** | Presidente da República, por **decreto** | perdão **coletivo** |
+
+:::pegadinha Tortura e indulto
+A Lei de Tortura menciona apenas **graça e anistia**. A Lei nº 8.072/1990, porém, inclui a tortura no art. 2º e veda também o **indulto**.
+:::
+
+:::cp ce
+Os crimes hediondos são insuscetíveis de anistia, graça e indulto.
+= C | Certo. É o teor do art. 2º, I, da Lei nº 8.072/1990.
+:::
+
+# Fiança e liberdade provisória
+
+A redação original proibia **fiança e liberdade provisória**. A Lei nº **11.464/2007** retirou a segunda expressão.
+
+| Situação | Crime hediondo |
+|---|---|
+| Liberdade provisória **com fiança** | **vedada** |
+| Liberdade provisória **sem fiança**, com ou sem outras medidas cautelares | **possível** |
+| Prisão **preventiva** | possível, com os requisitos dos arts. **312 e 313** do CPP |
+| Prisão preventiva **automática**, só pelo nome do crime | **não** se admite |
+
+O STF seguiu a mesma linha na Lei de Drogas. No **Tema 959**, considerou **inconstitucional** a proibição da liberdade provisória prevista no art. 44 da Lei nº 11.343/2006.
+
+:::exemplo Inafiançável e solto
+Everton, primário, com emprego e residência fixa, é preso em flagrante por crime hediondo **tentado**. Na audiência de custódia, o juiz não encontra motivo concreto para a preventiva. Não pode fixar **fiança**, mas pode conceder **liberdade provisória** com cautelares, como o comparecimento periódico e a proibição de contato com a vítima.
+:::
+
+:::cp me
+Quanto à prisão em flagrante por crime hediondo, é correto afirmar que
+a) não cabe fiança, mas é possível a liberdade provisória sem fiança.
+b) cabe fiança fixada pelo delegado de polícia.
+c) a prisão deve ser mantida até o fim do processo, sem análise do juiz.
+d) a liberdade provisória é proibida pela Constituição.
+e) a audiência de custódia é dispensada.
+= A | A Lei nº 11.464/2007 manteve a vedação da fiança e retirou a da liberdade provisória. O juiz analisa a necessidade da prisão no caso concreto.
+:::
+
+:::cp ce
+A gravidade abstrata do crime hediondo basta, sozinha, para a decretação da prisão preventiva.
+= E | Errado. A preventiva exige os requisitos dos arts. 312 e 313 do CPP e fundamentação concreta.
+:::
+
+# Prisão temporária
+
+A Lei nº **7.960/1989** trata da prisão temporária. A Lei nº 8.072/1990 criou um prazo **maior** para hediondos e equiparados.
+
+| Crime | Prazo | Prorrogação |
+|---|---|---|
+| **Regra geral** | **5 dias** | por igual período |
+| **Hediondo ou equiparado** | **30 dias** | por igual período |
+
+Nos dois casos, a prorrogação exige **extrema e comprovada necessidade**. A prisão só ocorre durante a **investigação**, por ordem do **juiz**, mediante **representação** da autoridade policial ou **requerimento** do Ministério Público.
+
+O mandado deve indicar a **data** em que o preso será solto. Terminado o prazo, a autoridade responsável pela custódia coloca o preso em liberdade **sem precisar de nova ordem judicial**, salvo se houver prorrogação ou preventiva decretada.
+
+:::cp me
+Em investigação de homicídio qualificado, o prazo máximo da prisão temporária, com a prorrogação, é de
+a) 10 dias.
+b) 30 dias.
+c) 60 dias.
+d) 81 dias.
+e) 180 dias.
+= C | São trinta dias, prorrogáveis por mais trinta em caso de extrema e comprovada necessidade, conforme o art. 2º, § 4º, da Lei nº 8.072/1990.
+:::
+
+:::cp ce
+Encerrado o prazo da temporária, sem prorrogação nem preventiva, o preso só pode ser solto após novo alvará do juiz.
+= E | Errado. O art. 2º, § 7º, da Lei nº 7.960/1989 manda colocar o preso imediatamente em liberdade, independentemente de nova ordem judicial.
+:::
+
+# Regime inicial de cumprimento
+
+A história tem três capítulos.
+
+| Momento | Regra |
+|---|---|
+| **1990** | pena cumprida **integralmente** em regime fechado |
+| **2006 e 2007** | STF, no **HC 82.959**, declara a regra inconstitucional; a Lei nº 11.464/2007 passa a falar em regime **inicialmente** fechado |
+| **2012** | STF, no **HC 111.840**, afasta também a **obrigatoriedade** do regime inicial fechado |
+
+Em **2017**, no **Tema 972** (ARE 1.052.700), o STF fixou a tese em repercussão geral: é inconstitucional impor, por força da lei, o regime inicial fechado com base no art. 2º, § 1º. O juiz segue os critérios do art. **33** do Código Penal: quantidade da pena, reincidência e circunstâncias judiciais.
+
+:::pegadinha O texto continua no papel
+O § 1º do art. 2º **ainda diz** que a pena será cumprida inicialmente em regime fechado. Se o item perguntar pelo **texto da lei**, essa é a redação. Se perguntar pelo entendimento do **STF**, a imposição automática é inconstitucional.
+:::
+
+:::exemplo Oito anos e regime semiaberto
+Em **junho de 2026**, a Câmara Criminal do **TJDFT** reviu condenação por **estupro de vulnerável** à pena de **8 anos** (acórdão 2132645). O regime fechado tinha sido fixado apenas pela **hediondez**. O colegiado entendeu que isso viola a **individualização da pena** e fixou o **semiaberto**.
+:::
+
+:::cp ce
+Segundo o STF, todo condenado por crime hediondo deve iniciar a pena em regime fechado, qualquer que seja a quantidade aplicada.
+= E | Errado. O Tema 972 considera inconstitucional a imposição automática do regime inicial fechado pela lei.
+:::
+
+# Sentença, processo e presídio federal
+
+- **Recurso em liberdade**: na condenação, o juiz decide **fundamentadamente** se o réu pode apelar solto (art. 2º, § 3º).
+- **Prioridade**: processos por crime hediondo têm prioridade de **tramitação** em todas as instâncias (CPP, art. **394-A**).
+- **Presídio federal**: a União mantém unidades de **segurança máxima** para condenados de alta periculosidade cuja permanência no Estado ponha em risco a ordem pública (art. **3º**).
+
+# Associação para crimes hediondos
+
+O art. **288** do Código Penal pune a **associação criminosa**: **3 ou mais** pessoas reunidas com o **fim específico** de cometer crimes. A pena geral é de **1 a 3 anos**. O art. **8º** da Lei nº 8.072/1990 cria uma faixa própria.
+
+| Finalidade da associação | Pena |
+|---|---|
+| Crimes em geral | reclusão, 1 a 3 anos |
+| **Hediondos, tortura ou terrorismo** | reclusão, **3 a 6 anos** |
+| **Tráfico de drogas** | aplica-se a figura própria do art. **35** da Lei nº 11.343/2006, que exige **2 ou mais** pessoas |
+
+:::atencao A associação não é hedionda
+Reunir-se para praticar crimes hediondos eleva a pena, mas a **associação criminosa** do art. 288 **não** está no rol. Já a **organização criminosa** voltada a hediondos ou equiparados **está**.
+:::
+
+:::cp me
+A associação criminosa do art. 288 do Código Penal, formada para a prática de crimes hediondos, tem pena de
+a) detenção, de 6 meses a 2 anos.
+b) reclusão, de 1 a 3 anos.
+c) reclusão, de 12 a 30 anos.
+d) multa, sem prisão.
+e) reclusão, de 3 a 6 anos.
+= E | O art. 8º da Lei nº 8.072/1990 estabelece a faixa de três a seis anos. A pena de um a três anos vale para a associação voltada a crimes em geral.
+:::
+
+# Delação que reduz a pena
+
+| Situação | Exigência | Redução |
+|---|---|---|
+| **Associação** (Lei nº 8.072, art. 8º, parágrafo único) | denunciar o grupo e permitir seu **desmantelamento** | **1/3 a 2/3** |
+| **Extorsão mediante sequestro** (CP, art. 159, § 4º) | crime em **concurso**; denúncia que facilite a **libertação** do sequestrado | **1/3 a 2/3** |
+
+As duas exigem **resultado**. Contar o que sabe, sem que o grupo seja desfeito ou a vítima seja libertada com mais facilidade, não gera a redução dessas regras.
+
+:::cp ce
+Na extorsão mediante sequestro praticada em concurso, o coautor que denuncia o crime e facilita a libertação da vítima tem a pena reduzida de um a dois terços.
+= C | Certo. É a regra do art. 159, § 4º, do Código Penal.
+:::
+
+# Resumo em pontos-chave
+
+- Sem **anistia, graça, indulto e fiança**.
+- **Liberdade provisória** sem fiança: possível.
+- Temporária: **30 + 30**. Regra geral: **5 + 5**.
+- Regime inicial fechado **automático**: inconstitucional (**Tema 972**).
+- Associação para hediondos: **3 a 6 anos**, e **fora** do rol.
+- Delação eficaz: menos **1/3 a 2/3**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A prisão temporária por crime hediondo pode ser decretada de ofício pelo delegado de polícia.
+= E | Errado. A temporária depende de decisão judicial, após representação da autoridade policial ou requerimento do Ministério Público.
+:::
+
+:::cp me
+Ao condenar o réu por crime hediondo, o juiz deve
+a) determinar sempre a prisão imediata, sem justificativa.
+b) decidir fundamentadamente se o réu poderá apelar em liberdade.
+c) conceder fiança para o recurso.
+d) proibir a apelação.
+e) aplicar regime fechado sem examinar a pena.
+= B | É a regra do art. 2º, § 3º, da Lei nº 8.072/1990.
+:::
+
+:::cp ce
+O processo por crime hediondo tem prioridade de tramitação em todas as instâncias.
+= C | Certo. O art. 394-A do Código de Processo Penal garante essa prioridade.
+:::
