@@ -1,0 +1,220 @@
+---
+id: pmd-pen-5-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 03
+total: 30
+rotulo: Aula
+titulo: Furto III: repouso noturno e furto privilegiado (art. 155, §§ 1º e 2º)
+tempo: 60
+objetivos: Aplicar o aumento do repouso noturno ; Saber por que ele não alcança o furto qualificado ; Reconhecer os requisitos do privilégio ; Combinar privilégio e qualificadoras
+cobre: 975-5:3
+---
+# Introdução
+
+Dois parágrafos curtos puxam a pena do furto para lados opostos. O § **1º** aumenta, quando o ladrão aproveita a **noite**. O § **2º** alivia, quando o agente é **primário** e a coisa vale **pouco**.
+
+A combinação deles com as qualificadoras rende boas questões, porque a resposta **não** é a mesma para os dois. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Repouso noturno**: aumento de **metade**, desde maio de 2026. Antes, um terço.
+- Vale em **loja**, **rua**, casa **vazia** e veículo (STJ, Tema **1.144**).
+- **Não** se aplica ao furto **qualificado** do § 4º (Tema **1.087**).
+- **Privilégio**: agente **primário** e coisa de **pequeno valor**.
+- Privilégio **combina** com qualificadora **objetiva** (Súmula **511** do STJ).
+:::
+
+# Repouso noturno
+
+:::doc Código Penal, art. 155, § 1º (redação da Lei 15.397/2026)
+§ 1º A pena aumenta-se de **metade**, se o crime é praticado durante o **repouso noturno**.
+:::
+
+O Código não marca hora. **Repouso noturno** é o período em que as pessoas daquele lugar costumam se **recolher para descansar**. O horário de uma área rural pode ser diferente do horário de um setor de bares.
+
+:::juris STJ, Tema 1.144, em síntese
+O aumento se justifica pela menor vigilância e pela maior facilidade do crime durante o descanso da população. São **irrelevantes** o fato de as vítimas estarem **dormindo** e o **local** do crime: estabelecimento comercial, via pública, residência desabitada ou veículo.
+:::
+
+| Situação, às 3 horas da madrugada | Aumento? |
+|---|---|
+| casa com moradores **dormindo** | **sim** |
+| casa com moradores **acordados** | **sim**, em regra |
+| casa **vazia** | **sim** |
+| **loja** fechada | **sim** |
+| **carro** estacionado na rua | **sim** |
+
+:::pegadinha Noite não basta
+O conceito é de **repouso**, e não de simples escuridão. Às **19 h**, em avenida movimentada, já é noite e ainda não há repouso. O juiz examina as circunstâncias **do caso**.
+:::
+
+:::exemplo Uma padaria às 3 h
+**Tadeu** furta equipamentos de uma padaria **fechada**, às 3 h. Ninguém dorme no local. Mesmo assim, há repouso noturno: a rua está vazia e a vigilância é menor. A pena sobe de **metade**.
+:::
+
+:::cp ce
+O aumento do repouso noturno depende de a residência estar habitada e de os moradores estarem dormindo.
+= E | Errado. O STJ, no Tema 1.144, considerou irrelevantes essas condições. O aumento alcança também loja, via pública, veículo e casa desabitada.
+:::
+
+## Com qualificadora, sem o aumento
+
+:::juris STJ, Tema 1.087
+A causa de aumento do **repouso noturno** (art. 155, § 1º) **não incide** no furto na sua forma **qualificada** (§ 4º).
+:::
+
+A noite não fica esquecida. O juiz pode considerá-la na **pena-base**, com fundamentação concreta.
+
+| Furto | Aumento do § 1º |
+|---|---|
+| **simples**, às 2 h | **sim**, metade |
+| com **rompimento de obstáculo**, às 2 h | **não**; pode influir na pena-base |
+| por **duas pessoas**, às 2 h | **não**; pode influir na pena-base |
+
+:::cp me
+Dois homens arrombam a porta de uma casa, às 2 h, e furtam uma televisão. Quanto ao repouso noturno, segundo o STJ,
+a) o aumento de metade incide sobre a pena do furto qualificado.
+b) o aumento do § 1º não incide, por se tratar de furto qualificado.
+c) o aumento incide apenas se os moradores dormiam.
+d) a circunstância não pode ser considerada em nenhuma fase.
+e) o fato passa a ser roubo.
+= B | É a tese do Tema 1.087. O horário pode ser considerado na pena-base, conforme as circunstâncias do caso.
+:::
+
+# Furto privilegiado
+
+:::doc Código Penal, art. 155, § 2º
+§ 2º - Se o criminoso é **primário**, e é de **pequeno valor** a coisa furtada, o juiz pode **substituir** a pena de reclusão pela de **detenção**, **diminuí-la de um a dois terços**, ou aplicar **somente a pena de multa**.
+:::
+
+| Requisito | Entendimento |
+|---|---|
+| **Primariedade** | não ser **reincidente**. A lei não exige bons antecedentes |
+| **Pequeno valor** | até **um salário mínimo** da época do fato, em regra |
+
+:::pegadinha O juiz pode ou deve?
+O texto diz "pode". Para a jurisprudência, preenchidos os dois requisitos, a **aplicação** do privilégio é direito do réu. O juiz escolhe, com fundamentação, **qual** dos benefícios cabe.
+:::
+
+:::juris O conserto da janela não entra na conta
+No REsp 2.294.353, a Sexta Turma do **STJ** (22/10/2026) decidiu que o pequeno valor se mede pela **coisa furtada**. Os **estragos** feitos para alcançá-la, como a janela quebrada, **não** são somados. No caso, os objetos valiam R$ 320.
+:::
+
+:::exemplo Conta na ponta do lápis
+**Wesley**, primário, quebra uma vidraça de R$ 1.500 e furta uma caixa de som de R$ 400. Para o privilégio, vale o preço da **caixa de som**. Há pequeno valor. O dano na vidraça aparece como **qualificadora**, pelo rompimento de obstáculo.
+:::
+
+:::cp ce
+Para reconhecer o pequeno valor no furto, soma-se ao preço da coisa o prejuízo causado pelo arrombamento.
+= E | Errado. Em outubro de 2026, a Sexta Turma do STJ afirmou que o art. 155, § 2º, considera apenas o valor da coisa furtada. Somar o dano ampliaria a restrição em prejuízo do réu.
+:::
+
+## Privilégio com qualificadora
+
+:::juris STJ, Súmula 511
+É possível o reconhecimento do **privilégio** previsto no § 2º do art. 155 do CP nos casos de crime de furto **qualificado**, se estiverem presentes a **primariedade** do agente, o **pequeno valor** da coisa e a qualificadora for de **ordem objetiva**.
+:::
+
+| Qualificadora | Natureza | Privilégio? |
+|---|---|---|
+| **rompimento** de obstáculo | objetiva | **sim** |
+| **escalada** | objetiva | **sim** |
+| **chave falsa** | objetiva | **sim** |
+| **concurso** de pessoas | objetiva | **sim** |
+| **abuso de confiança** | **subjetiva** | **não** |
+
+:::macete Olhe para onde aponta a qualificadora
+Ela fala do **modo** ou do **meio**? É **objetiva** e aceita o privilégio. Ela fala da **relação pessoal** entre autor e vítima? É **subjetiva** e não aceita.
+:::
+
+A lei previu o privilégio de forma **expressa** no furto de **fios e cabos** (§ 8º). Nas demais formas criadas ou agravadas em 2026, como a do **celular** (§ 6º, II), falta essa menção. Se a Súmula 511 as alcança é ponto que os tribunais ainda vão consolidar.
+
+:::cp me
+O agente é primário e furta, com abuso de confiança, um objeto de R$ 200. Segundo a Súmula 511 do STJ, o privilégio
+a) aplica-se, porque o valor é pequeno.
+b) aplica-se, porque toda qualificadora é objetiva.
+c) não se aplica, porque nunca cabe em furto qualificado.
+d) não se aplica, porque a qualificadora é subjetiva.
+e) aplica-se somente se houver devolução da coisa.
+= D | A súmula exige qualificadora de ordem objetiva. O abuso de confiança se liga à relação pessoal entre o autor e a vítima.
+:::
+
+## Privilégio e repouso noturno
+
+No furto **simples** praticado à noite, os dois parágrafos podem ser aplicados **juntos**. Um aumenta, e o outro diminui.
+
+:::exemplo Os dois parágrafos em ação
+**Lorena**, primária, furta às 3 h, sem quebrar nada, um vaso de R$ 150 da varanda de uma casa. A pena sobe pelo **repouso noturno** e recebe um dos benefícios do **privilégio**. Conforme o caso, o juiz pode aplicar até **somente multa**. Se antes disso reconhecer a **insignificância**, não haverá crime.
+:::
+
+# Tabela de combinações
+
+| Combinação | Possível? | Fonte |
+|---|---|---|
+| **§ 1º** com **§ 2º** | **sim** | jurisprudência |
+| **§ 1º** com **§ 4º** | **não** | Tema 1.087 |
+| **§ 2º** com **§ 4º** objetivo | **sim** | Súmula 511 |
+| **§ 2º** com **abuso de confiança** | **não** | Súmula 511 |
+| **§ 2º** com **§ 8º** | **sim** | texto da lei |
+
+:::atencao Hora e valor no registro
+Anote a **hora** do fato, o movimento da rua, o **valor** estimado de cada objeto e a forma de entrada. O aumento, o privilégio e as qualificadoras dependem desses dados.
+:::
+
+# Resumo em pontos-chave
+
+- Repouso noturno: **metade**. Local e sono da vítima **não** importam.
+- **Não** incide no furto **qualificado**.
+- Privilégio: **primário** e **pequeno valor**.
+- O valor é o da **coisa**, sem somar o estrago.
+- Com qualificadora **objetiva**: cabe. Com **abuso de confiança**: não.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O furto simples praticado durante o repouso noturno, após a Lei 15.397/2026, tem a pena aumentada
+a) de um terço.
+b) de dois terços.
+c) de um sexto.
+d) em dobro.
+e) de metade.
+= E | A lei elevou o aumento, que antes era de um terço. Para fatos anteriores a maio de 2026, vale a fração antiga, mais favorável.
+:::
+
+:::cp ce
+O furto a uma loja fechada, de madrugada, pode ter o aumento do repouso noturno.
+= C | Certo. O STJ considera irrelevante o local do crime. O que importa é o período de descanso da população e a menor vigilância.
+:::
+
+:::cp ce
+Um dos efeitos possíveis do furto privilegiado é a aplicação somente da pena de multa.
+= C | Certo. O art. 155, § 2º, permite também a troca da reclusão por detenção ou a redução de um a dois terços. A escolha deve ser fundamentada.
+:::
+
+:::cp me
+Assinale a alternativa com os requisitos do furto privilegiado.
+a) Agente primário e coisa de pequeno valor.
+b) Agente primário e confissão.
+c) Pequeno valor e devolução da coisa.
+d) Bons antecedentes e idade inferior a 21 anos.
+e) Ausência de violência e coisa insignificante.
+= A | São os dois requisitos do art. 155, § 2º. A devolução pode gerar outros efeitos, e a insignificância exclui o próprio crime.
+:::
+
+:::cp ce
+O furto privilegiado é incompatível com a qualificadora do rompimento de obstáculo.
+= E | Errado. Trata-se de qualificadora objetiva, compatível com o privilégio segundo a Súmula 511 do STJ, se houver primariedade e pequeno valor.
+:::
+
+:::cp ce
+O reincidente pode ser beneficiado pelo furto privilegiado se a coisa tiver pequeno valor.
+= E | Errado. A primariedade é requisito expresso do art. 155, § 2º. Sem ela, o benefício não se aplica, qualquer que seja o valor da coisa.
+:::

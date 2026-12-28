@@ -1,0 +1,219 @@
+---
+id: pmd-pen-5-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 04
+total: 30
+rotulo: Aula
+titulo: Furto IV: furto qualificado, obstáculo, confiança, fraude, escalada e destreza (art. 155, § 4º, I e II)
+tempo: 60
+objetivos: Reconhecer o rompimento de obstáculo e sua prova ; Identificar abuso de confiança, fraude, escalada e destreza ; Separar furto com fraude de estelionato ; Aplicar as consequências da qualificadora
+cobre: 975-5:4
+---
+# Introdução
+
+O furto simples aproveita a porta aberta. O **qualificado** arromba, escala, engana ou trai a confiança. A lei enxerga aí mais esforço ou mais deslealdade e começa a pena em **dois** anos.
+
+São **cinco** incisos no § 4º. Esta aula trata dos dois primeiros, que reúnem **cinco** situações diferentes. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Furto qualificado do § 4º: reclusão de **2 a 8 anos** e multa.
+- **Obstáculo**: vale quebrar o **vidro** do carro para pegar o que está dentro.
+- **Confiança**: exige relação **especial**, e não simples emprego.
+- **Fraude** no furto: distrai a **vigilância**. No estelionato, faz a vítima **entregar**.
+- **Escalada**: entrada por via **anormal**, com esforço incomum.
+- **Destreza**: a **vítima** não percebe.
+:::
+
+# Rompimento de obstáculo
+
+:::doc Código Penal, art. 155, § 4º, I e II
+§ 4º A pena é de reclusão, de **2 (dois) a 8 (oito) anos**, e multa, se o crime é cometido: I - com **destruição ou rompimento de obstáculo** à subtração da coisa; II - com **abuso de confiança**, ou mediante **fraude, escalada ou destreza**;
+:::
+
+**Obstáculo** é o que protege a coisa: porta, cadeado, janela, cofre, alarme, grade. **Destruir** é desfazer por completo. **Romper** é abrir com dano parcial.
+
+| Situação | Qualifica? |
+|---|---|
+| quebrar o **cadeado** do portão | **sim** |
+| quebrar o **vidro do carro** para levar a mochila | **sim** (STJ) |
+| **desligar** o alarme, sem dano | em regra **não** por este inciso |
+| quebrar a **própria coisa** furtada, sem função de proteção | **não** |
+| quebrar um vaso por raiva, **depois** do furto | **não**; pode haver **dano** |
+
+:::exemplo A mochila e o vidro
+**Renan** quebra o vidro de um carro estacionado e leva a mochila que estava no banco. O vidro protegia o que havia dentro. É **obstáculo** à subtração da mochila: furto **qualificado**. O **dano** ao vidro já está dentro da qualificadora e não é punido à parte.
+:::
+
+## Como se prova
+
+O rompimento costuma deixar **vestígio**, e a regra do Código de Processo Penal é a **perícia** (art. 158). A jurisprudência recente é mais flexível.
+
+:::juris Fotos e relato no lugar do laudo
+No REsp 2.204.445, a Sexta Turma do **STJ** (3/6/2026) manteve a qualificadora **sem** laudo, porque **fotos** da porta danificada e o relato da vítima demonstravam com clareza o arrombamento. O assunto também está em julgamento como repetitivo, no Tema **1.107**. Confira a tese perto da prova.
+:::
+
+:::atencao Preserve e fotografe
+O local do arrombamento deve ser **preservado** para a perícia. Fotos da porta, da fechadura e das ferramentas, com data e posição, e o nome de quem viu o dano ajudam a demonstrar a qualificadora, se o laudo faltar.
+:::
+
+:::cp me
+O agente quebra o vidro de um automóvel para subtrair um computador que estava no banco. Quanto ao vidro quebrado, segundo a jurisprudência do STJ, há
+a) rompimento de obstáculo, que qualifica o furto.
+b) apenas crime autônomo de dano, sem efeito no furto.
+c) escalada.
+d) destreza.
+e) conduta sem relevância penal.
+= A | O vidro protege os objetos que estão dentro do carro. Quebrá-lo é romper obstáculo à subtração. Como o objeto é um computador, a pena mais grave do § 6º, II, também precisa ser examinada.
+:::
+
+# Abuso de confiança
+
+O agente se vale da **confiança especial** que a vítima deposita nele e, por causa dela, encontra **menos vigilância**.
+
+| Exige | Não basta |
+|---|---|
+| relação **prévia** de confiança | ser empregado, sem mais |
+| facilidade **decorrente** dessa confiança | conhecer a vítima de vista |
+
+:::juris A joia da patroa
+Em outubro de 2026, o **TJDFT** noticiou que a 1ª Turma Criminal manteve a condenação de empregada doméstica que levou **joias** e um celular da casa em que trabalhava, aproveitando a **relação de confiança** antiga com a dona. O furto foi considerado **qualificado**.
+:::
+
+A qualificadora é **subjetiva**. Ela não combina com o privilégio, pela Súmula **511** do STJ, e só alcança o coautor que **conheça** essa relação.
+
+:::cp ce
+Todo furto praticado por empregado contra o patrão é qualificado pelo abuso de confiança.
+= E | Errado. A relação de emprego, sozinha, não basta. É preciso demonstrar confiança especial depositada no agente e que ela facilitou a subtração.
+:::
+
+# Fraude
+
+No furto mediante **fraude**, o engano serve para **afastar a vigilância** da vítima. Ela **não** entrega a coisa em definitivo: o agente é quem a **subtrai**.
+
+| | **Furto mediante fraude** | **Estelionato** |
+|---|---|---|
+| **Função do engano** | distrair, baixar a guarda | levar a vítima a **entregar** |
+| **Quem tira a coisa** | o **agente** | a **vítima** entrega |
+| **Vontade da vítima** | não quer que a coisa saia | quer entregar, por erro |
+| **Pena** básica | 2 a 8 anos | 1 a 5 anos |
+
+:::exemplo O falso funcionário da água
+**Primeiro caso**: **Júnior** veste uniforme da companhia de água, entra na casa para "olhar o encanamento" e, enquanto o morador vai à cozinha, põe um relógio no bolso. **Furto mediante fraude**. **Segundo caso**: ele diz que há uma taxa atrasada, e o morador lhe **entrega** o dinheiro. **Estelionato**.
+:::
+
+:::macete Quem pôs a mão na coisa?
+Se o **agente** pegou aproveitando a distração, é **furto**. Se a **vítima** entregou acreditando na mentira, é **estelionato**.
+:::
+
+O clássico do **falso comprador** que pede para experimentar o carro e desaparece tem sido tratado, em muitas decisões, como **furto mediante fraude**: a vítima permite um uso rápido e **vigiado**, sem transferir a posse.
+
+:::cp me
+Fingindo ser técnico de internet, o agente entra em uma casa e, enquanto a moradora busca um documento, coloca as joias dela na mochila. O crime é de
+a) estelionato.
+b) furto qualificado pela fraude.
+c) apropriação indébita.
+d) furto simples.
+e) roubo.
+= B | A mentira serviu para entrar e reduzir a vigilância. A moradora não entregou as joias, que foram subtraídas pelo agente.
+:::
+
+# Escalada
+
+**Escalada** é o acesso ao local por via **anormal**, que exige esforço **incomum**. O nome engana: não é preciso subir.
+
+| Situação | Escalada? |
+|---|---|
+| pular muro **alto** | **sim** |
+| entrar pelo **telhado** | **sim** |
+| cavar um **túnel** | **sim** |
+| passar por cima de **mureta** baixa | em regra **não** |
+| entrar por **portão aberto** | **não** |
+
+A prova também passa, em regra, pela **perícia**, com a mesma tendência de admitir outros elementos quando o fato está bem demonstrado. A **altura** do muro e a forma de entrada devem constar do registro.
+
+# Destreza
+
+**Destreza** é a habilidade especial que permite tirar a coisa **sem que a vítima note**. É o trabalho do batedor de carteiras.
+
+| Situação | Enquadramento |
+|---|---|
+| tira a carteira do **bolso**, e a vítima não sente | **destreza** |
+| tenta tirar, e a **vítima percebe** | sem a qualificadora, em regra |
+| vítima **dormindo** profundamente ou desmaiada | sem destreza, em regra: não foi preciso habilidade |
+
+:::juris Alguém viu, menos a vítima
+No AREsp 2.435.177, a Quinta Turma do **STJ** (18/2/2025) manteve a destreza de quem tirou o **celular** da vítima quando ela subia no ônibus. Uma **testemunha** viu tudo. O que importa é que a **vítima** não percebeu.
+:::
+
+:::cp ce
+A presença de testemunha que viu a subtração afasta a qualificadora da destreza, ainda que a vítima nada tenha percebido.
+= E | Errado. Segundo o STJ, a habilidade é avaliada em relação à vítima. O fato de outra pessoa ter visto não elimina a qualificadora.
+:::
+
+# Mais de uma qualificadora
+
+Basta **uma** qualificadora para mudar a pena de 1 a 6 para **2 a 8** anos. Havendo duas ou mais, uma qualifica, e as outras podem ser consideradas na **pena-base** ou como agravantes, quando previstas. A pena **não** é multiplicada.
+
+:::exemplo Muro, porta e parceiro
+**Renan** e um amigo **pulam** um muro de três metros, **arrombam** a porta e levam uma televisão. Há escalada, rompimento de obstáculo e concurso de pessoas. O crime é **um** só, qualificado, com pena de **2 a 8 anos**. As circunstâncias que sobram pesam na dosagem.
+:::
+
+# Resumo em pontos-chave
+
+- § 4º: **2 a 8 anos** e multa.
+- **Obstáculo**: cadeado, porta, vidro do carro.
+- Laudo é a regra. Outras provas têm sido aceitas.
+- **Confiança**: subjetiva, incompatível com o privilégio.
+- **Fraude**: distrai. **Estelionato**: faz entregar.
+- **Escalada**: via anormal. **Destreza**: a vítima não percebe.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Para entrar em um depósito, o agente cava um túnel a partir do terreno vizinho e subtrai mercadorias. Está presente a qualificadora de
+a) destreza.
+b) chave falsa.
+c) abuso de confiança.
+d) escalada.
+e) fraude.
+= D | Escalada é o acesso por via anormal, com esforço incomum, para cima ou por baixo. O túnel se encaixa nesse conceito.
+:::
+
+:::cp ce
+No furto mediante fraude, a vítima entrega voluntariamente a coisa ao agente, por estar enganada.
+= E | Errado. A entrega por erro é própria do estelionato. No furto com fraude, o engano reduz a vigilância e permite que o agente subtraia a coisa.
+:::
+
+:::cp ce
+O furto qualificado do art. 155, § 4º, tem pena de reclusão de dois a oito anos e multa.
+= C | Certo. A faixa foi mantida na redação da Lei 15.397/2026. O furto simples passou a ter pena de um a seis anos.
+:::
+
+:::cp me
+É de ordem subjetiva a qualificadora do furto consistente em
+a) rompimento de obstáculo.
+b) escalada.
+c) chave falsa.
+d) concurso de pessoas.
+e) abuso de confiança.
+= E | Ela depende da relação pessoal entre autor e vítima. Por isso, a Súmula 511 do STJ impede a combinação com o privilégio.
+:::
+
+:::cp ce
+Em 2026, a Sexta Turma do STJ admitiu o reconhecimento do rompimento de obstáculo sem laudo, com base em fotos e no relato da vítima.
+= C | Certo. Foi o que decidiu no REsp 2.204.445, diante de provas claras do arrombamento. A perícia continua a ser o caminho normal quando há vestígios.
+:::
+
+:::cp ce
+Se houver escalada e concurso de pessoas no mesmo furto, a pena do furto qualificado é aplicada em dobro.
+= E | Errado. Uma circunstância basta para qualificar o crime. As demais podem influir na dosagem da pena, sem duplicá-la.
+:::

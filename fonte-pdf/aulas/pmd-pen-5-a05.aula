@@ -1,0 +1,222 @@
+---
+id: pmd-pen-5-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 05
+total: 30
+rotulo: Aula
+titulo: Furto V: chave falsa, concurso, serviços essenciais, explosivo e fraude eletrônica (art. 155, §§ 4º, III a V, 4º-A a 4º-C)
+tempo: 60
+objetivos: Definir chave falsa ; Aplicar a qualificadora do concurso de pessoas ; Reconhecer o furto com explosivo como hediondo ; Diferenciar furto e estelionato em meio eletrônico
+cobre: 975-5:5
+---
+# Introdução
+
+Do grampo na fechadura ao programa espião no celular, passaram-se algumas décadas e uma boa quantidade de parágrafos. O furto acompanhou a tecnologia, e a pena também: pode chegar a **dez anos**.
+
+Esta aula completa o § 4º e entra nas formas com pena de **4 a 10 anos**: o **explosivo** e a **fraude eletrônica**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Chave falsa**: qualquer instrumento que abre fechadura, inclusive **mixa**.
+- **Duas** pessoas já qualificam, mesmo que uma seja **menor de 18**.
+- Majorante do **roubo** não vai para o furto (Súmula **442** do STJ).
+- Furto com **explosivo**: 4 a 10 anos e **hediondo**.
+- **Fraude eletrônica**: 4 a 10 anos. Vítima **idosa**: aumento de 1/3 ao **dobro**.
+:::
+
+# Chave falsa
+
+:::doc Código Penal, art. 155, § 4º, III, IV e V
+III - com emprego de **chave falsa**; IV - mediante **concurso de duas ou mais pessoas**. V – contra quaisquer bens que comprometam o funcionamento de **órgãos** da União, de Estado, do Distrito Federal ou de Município ou de estabelecimentos públicos ou privados que prestem **serviços essenciais**.
+:::
+
+**Chave falsa** é todo instrumento, com ou sem forma de chave, capaz de abrir fechadura **sem** arrombá-la.
+
+| Objeto | É chave falsa? |
+|---|---|
+| **mixa**, grampo, arame | **sim** (STJ) |
+| **cópia** feita sem autorização | **sim** |
+| a chave **verdadeira**, esquecida na porta | em regra **não** |
+| a chave verdadeira obtida por **engano** | pode haver **fraude** |
+| ferramenta que **quebra** a fechadura | é **rompimento de obstáculo** |
+
+:::exemplo Abriu ou quebrou?
+**Ítalo** usa um arame e a fechadura **abre**, intacta: chave falsa. No dia seguinte, em outra casa, usa uma alavanca, e a fechadura **quebra**: rompimento de obstáculo. A pena é a mesma. A prova, não: no segundo caso há dano a documentar.
+:::
+
+:::cp ce
+A mixa utilizada para abrir a fechadura de um veículo é considerada chave falsa.
+= C | Certo. Segundo o STJ, chave falsa abrange qualquer instrumento usado para abrir fechaduras, inclusive as mixas.
+:::
+
+# Concurso de pessoas
+
+Bastam **duas** pessoas. Não é necessário que as duas toquem na coisa: quem **vigia** a rua ou dirige na fuga também conta, se houver acordo.
+
+| Situação | Qualifica? |
+|---|---|
+| um adulto e um **adolescente** | **sim** |
+| comparsa **não identificado**, com participação provada | **sim** |
+| terceiro que **esconde** a coisa depois, sem acordo anterior | **não**; pode ser receptação ou favorecimento real |
+
+:::juris STJ, Súmulas 442 e 500
+**442**: é **inadmissível** aplicar, no **furto** qualificado pelo concurso de agentes, a **majorante** do **roubo**. **500**: a **corrupção de menores** (ECA, art. 244-B) é crime **formal** e independe de prova da efetiva corrupção do adolescente.
+:::
+
+:::exemplo O sobrinho na esquina
+**Ítalo**, 30 anos, furta uma loja enquanto o sobrinho de **16** vigia a esquina. **Ítalo** responde por **furto qualificado** pelo concurso e por **corrupção de menores**. O sobrinho responde por **ato infracional**.
+:::
+
+:::cp me
+Um adulto e um adolescente de 15 anos, de comum acordo, furtam uma loja. O adulto
+a) responde por furto simples, porque o adolescente é inimputável.
+b) responde por furto qualificado e pode responder também por corrupção de menores.
+c) responde apenas por corrupção de menores.
+d) fica isento, porque o adolescente executou a subtração.
+e) responde por roubo, em razão do concurso.
+= B | O inimputável é contado no número mínimo de duas pessoas. A Súmula 500 do STJ dispensa a prova de que o adolescente foi efetivamente corrompido.
+:::
+
+## Concurso de pessoas e associação criminosa
+
+| | **Concurso no furto** (155, § 4º, IV) | **Associação criminosa** (288) |
+|---|---|---|
+| **Pessoas** | **duas** ou mais | **três** ou mais |
+| **Vínculo** | combinação para **um** furto | união **estável**, para cometer crimes |
+| **Consumação** | no furto | com a **associação**, mesmo sem nenhum furto |
+
+Quem integra um grupo estável e ainda pratica o furto pode responder pelos **dois** crimes: os bens protegidos são diferentes, o patrimônio e a paz pública.
+
+:::cp ce
+Três pessoas que se juntam uma única vez para furtar uma loja, sem vínculo estável, respondem necessariamente por furto e por associação criminosa.
+= E | Errado. A reunião ocasional caracteriza o concurso de pessoas, que já qualifica o furto. A associação do art. 288 exige vínculo estável de três ou mais pessoas para o fim específico de cometer crimes.
+:::
+
+# Órgãos e serviços essenciais
+
+O inciso **V** foi incluído em 2025 e teve a redação ampliada em 2026. Alcança a subtração de **quaisquer bens** cuja falta comprometa o funcionamento de órgãos públicos ou de estabelecimentos, públicos **ou privados**, que prestem serviços **essenciais**.
+
+:::exemplo O gerador do hospital
+O furto de peças do **gerador** de um hospital particular prejudica o atendimento de emergência. O estabelecimento é **privado**, e o serviço é **essencial**. Incide o inciso V.
+:::
+
+# Furto com explosivo
+
+:::doc Código Penal, art. 155, § 4º-A
+§ 4º-A A pena é de reclusão de **4 (quatro) a 10 (dez) anos** e multa, se houver emprego de **explosivo** ou de artefato análogo que cause **perigo comum**.
+:::
+
+É a resposta aos ataques a **caixas eletrônicos**. São duas exigências: uso de explosivo e **perigo comum**, isto é, risco a um número indeterminado de pessoas.
+
+:::pegadinha O furto hediondo
+A Lei **8.072/1990**, art. 1º, IX, considera **hediondo** o furto qualificado pelo **emprego** de explosivo que cause perigo comum. O furto **de** explosivos, em que o explosivo é a coisa levada (§ 7º), **não** está nesse inciso.
+:::
+
+:::cp ce
+O furto qualificado pelo emprego de explosivo que cause perigo comum é crime hediondo.
+= C | Certo. Está no art. 1º, IX, da Lei 8.072/1990. As demais formas de furto, mesmo com pena de quatro a dez anos, não constam desse inciso.
+:::
+
+# Fraude eletrônica
+
+:::doc Código Penal, art. 155, § 4º-B (redação da Lei 15.397/2026)
+§ 4º-B. A pena é de reclusão, de **4 (quatro) a 10 (dez) anos**, e multa, se o **furto mediante fraude** é cometido por meio de **dispositivo eletrônico ou informático**, conectado ou não à rede de computadores, com ou sem a violação de mecanismo de segurança ou a utilização de programa malicioso, ou por qualquer outro meio fraudulento análogo.
+:::
+
+| Aumento do § 4º-C | Fração |
+|---|---|
+| servidor mantido **fora** do país | **1/3 a 2/3** |
+| vítima **idosa ou vulnerável** | **1/3 ao dobro** |
+
+## Quem fez a transferência?
+
+A mesma pergunta da aula anterior resolve os golpes digitais.
+
+| Golpe | Crime em regra |
+|---|---|
+| programa espião captura a senha, e o **criminoso** transfere | **furto** mediante fraude eletrônica |
+| cartão clonado usado para **sacar** da conta da vítima | **furto** mediante fraude |
+| falso parente pede dinheiro, e a **vítima** faz o Pix | **estelionato** eletrônico (171, § 2º-A) |
+| falso leilão na internet, e a **vítima** paga | **estelionato** eletrônico |
+
+| | **Furto** (155, § 4º-B) | **Estelionato** (171, § 2º-A) |
+|---|---|---|
+| **Pena** | 4 a 10 anos e multa | 4 a 8 anos e multa |
+| **Papel da vítima** | não percebe a saída do dinheiro | faz a entrega, enganada |
+
+:::exemplo Dona Nair, 72 anos
+**Caso 1**: **Dona Nair** clica em um link, um programa se instala e, de madrugada, os criminosos esvaziam sua conta. **Furto** mediante fraude eletrônica, com aumento por ser vítima **idosa**. **Caso 2**: ela recebe mensagem do "filho com número novo" e faz a transferência. **Estelionato** eletrônico.
+:::
+
+:::cp me
+Criminosos instalam programa malicioso no celular da vítima e transferem o dinheiro da conta, sem que ela perceba. O crime é de
+a) furto mediante fraude eletrônica.
+b) estelionato mediante fraude eletrônica.
+c) apropriação indébita.
+d) extorsão.
+e) furto simples.
+= A | O dinheiro foi retirado pelos agentes, sem entrega pela vítima. A pena do art. 155, § 4º-B, é de reclusão de quatro a dez anos e multa.
+:::
+
+:::atencao Orientação rápida à vítima de golpe digital
+Avisar o **banco** imediatamente e pedir o bloqueio e a contestação das operações, guardar **mensagens**, números e comprovantes, trocar as senhas em outro aparelho e registrar a ocorrência.
+:::
+
+# Resumo em pontos-chave
+
+- **Chave falsa**: abre sem quebrar. Inclui a **mixa**.
+- **Duas pessoas**: o adolescente conta.
+- **Súmula 442**: majorante do roubo fica fora do furto.
+- **Explosivo** com perigo comum: 4 a 10 e **hediondo**.
+- **Fraude eletrônica**: 4 a 10. Idoso: **1/3 ao dobro**.
+- Vítima transferiu enganada: **estelionato**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+No furto praticado por duas pessoas, o juiz pode aplicar a fração de aumento prevista para o concurso de agentes no roubo.
+= E | Errado. A Súmula 442 do STJ considera essa troca inadmissível. No furto, o concurso é qualificadora e tem pena própria.
+:::
+
+:::cp me
+Entre as formas abaixo, é hediondo o furto
+a) de aparelho celular.
+b) praticado em concurso de três pessoas.
+c) com emprego de explosivo que cause perigo comum.
+d) de arma de fogo.
+e) com abuso de confiança.
+= C | A Lei 8.072/1990, art. 1º, IX, só menciona o furto qualificado pelo emprego de explosivo ou artefato análogo que cause perigo comum.
+:::
+
+:::cp ce
+O vigia que, combinado com o ladrão, fica na esquina para avisar da chegada da polícia pode ser considerado no concurso de pessoas do furto.
+= C | Certo. A lei não exige que todos subtraiam a coisa. A contribuição prévia e consciente é suficiente para a coautoria ou participação.
+:::
+
+:::cp me
+Se o furto mediante fraude eletrônica é praticado contra idoso, a pena é aumentada de
+a) um terço a dois terços.
+b) um sexto a um terço.
+c) metade, em fração fixa.
+d) um terço ao dobro.
+e) dois terços, em fração fixa.
+= D | É a regra do art. 155, § 4º-C, II, que inclui também a vítima vulnerável. O aumento de um terço a dois terços é o do servidor fora do país.
+:::
+
+:::cp ce
+Quem abre a porta com uma alavanca, danificando a fechadura, pratica furto com emprego de chave falsa.
+= E | Errado. Houve dano à fechadura, situação de rompimento de obstáculo. A chave falsa abre o mecanismo sem destruí-lo.
+:::
+
+:::cp ce
+A vítima que, enganada por falso parente, faz ela mesma a transferência bancária sofre estelionato, e não furto.
+= C | Certo. A entrega foi feita pela própria vítima, em erro. A forma eletrônica do estelionato está no art. 171, § 2º-A.
+:::
