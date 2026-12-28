@@ -1,0 +1,213 @@
+---
+id: pmd-const-6-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Administração Pública
+etapa: 03
+total: 11
+rotulo: Aula
+titulo: Concursos públicos, cargos em comissão e contratação temporária
+tempo: 60
+objetivos: Dominar as regras constitucionais do concurso ; Saber quando há direito à nomeação ; Conhecer as decisões do STF sobre editais ; Diferenciar cargo efetivo, cargo em comissão e função de confiança
+cobre: 20838-6:3
+---
+# Introdução
+
+Esta é a aula sobre a **sua vida** nos últimos meses: edital, prova, lista e aquela página atualizada quarenta vezes por dia. A Constituição cuida de cada etapa, e o STF já decidiu de tatuagem a gravidez.
+
+A aula trata dos incisos **I a V, VIII e IX** do art. 37. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Validade: **até 2 anos**, prorrogável **uma vez**, por **igual período**.
+- Aprovado **dentro das vagas:** direito à **nomeação**.
+- **Psicotécnico:** só com **lei**.
+- **Função de confiança:** só servidor **efetivo**. **Cargo em comissão:** qualquer pessoa, com percentual de carreira.
+- **Limite de vagas** para mulheres na PMDF: **inconstitucional**.
+:::
+
+# A regra do concurso
+
+:::doc Constituição, art. 37, I a IV
+I - os cargos, empregos e funções públicas são acessíveis aos **brasileiros** que preencham os requisitos estabelecidos em **lei**, assim como aos **estrangeiros**, na forma da lei; II - a **investidura** em cargo ou emprego público depende de aprovação prévia em **concurso público de provas ou de provas e títulos** [...], ressalvadas as nomeações para **cargo em comissão** declarado em lei de livre nomeação e exoneração; III - o prazo de validade do concurso público será de **até dois anos**, prorrogável **uma vez**, por **igual período**; IV - durante o prazo **improrrogável** previsto no edital de convocação, aquele aprovado [...] será convocado com **prioridade** sobre novos concursados [...]
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Tipos** | **provas** ou **provas e títulos**. Só de títulos, **não** |
+| **Cargo** e **emprego** | os **dois** exigem concurso |
+| **Validade** | até **2 anos**, contados da **homologação** |
+| **Prorrogação** | **uma** vez, por prazo **igual** ao original |
+| **Descumprimento** | **nulidade** do ato e punição da autoridade (§ 2º) |
+
+:::pegadinha Igual período é igual mesmo
+Concurso com validade de **um ano** pode ser prorrogado por mais **um**, e não por dois. A decisão de prorrogar é da **Administração**, sem direito do candidato.
+:::
+
+:::juris Súmula Vinculante 43
+É **inconstitucional** toda modalidade de provimento que propicie ao servidor investir-se, **sem prévia aprovação em concurso público** destinado ao seu provimento, em cargo que **não integra a carreira** na qual anteriormente investido.
+:::
+
+:::exemplo De técnico a auditor
+Uma lei permite que **técnicos** antigos virem **auditores** por prova interna. São **carreiras diferentes**: a lei é inconstitucional. A **promoção** de soldado a cabo é outra coisa, porque ocorre **dentro** da carreira.
+:::
+
+:::cp ce
+O prazo de validade do concurso é de dois anos, prorrogável por até quatro anos.
+= E | Errado. O prazo é de até dois anos, prorrogável uma única vez, por igual período (art. 37, III).
+:::
+
+# Direito à nomeação
+
+| Situação | Direito à nomeação? | Fonte |
+|---|---|---|
+| Aprovado **dentro** das vagas do edital | **sim** | **Tema 161** |
+| Aprovado **fora** das vagas (cadastro) | **não**, em regra | **Tema 784** |
+| Fora das vagas, com **preterição** arbitrária | **sim** | **Tema 784** |
+| Ordem de classificação **desrespeitada** | **sim** | **Súmula 15** |
+
+- A Administração escolhe o **momento** da nomeação, dentro da **validade** do concurso.
+- Só fatos **excepcionais**, posteriores ao edital, imprevisíveis e graves, justificam deixar de nomear quem está nas vagas.
+
+:::pegadinha Concurso novo não basta
+A abertura de **outro** concurso durante a validade do anterior **não** gera, sozinha, direito à nomeação de quem está **fora** das vagas. É preciso provar a **preterição** arbitrária e imotivada (Tema 784).
+:::
+
+:::cp me
+O candidato aprovado dentro do número de vagas previsto no edital tem
+a) direito à nomeação durante a validade do concurso.
+b) mera expectativa de direito, em qualquer caso.
+c) direito à nomeação imediata, no dia da homologação.
+d) direito à nomeação apenas se propuser ação popular.
+e) preferência apenas se for servidor público.
+= A | É a tese do Tema 161 do STF. O momento da nomeação é escolhido pela Administração, dentro do prazo de validade.
+:::
+
+# O que o edital pode exigir
+
+Requisito de concurso precisa de **lei** e de **relação com o cargo**.
+
+| Tema | Posição do STF | Fonte |
+|---|---|---|
+| **Limite de idade** | válido, se **justificado** pela natureza das atribuições | Súmula 683 |
+| **Exame psicotécnico** | só com previsão em **lei** | Súmula Vinculante 44 |
+| **Tatuagem** | não pode barrar, salvo conteúdo que viole **valores constitucionais** | Tema 838 |
+| **Inquérito ou ação penal** em curso | não elimina, sem **lei** constitucionalmente adequada | Tema 22 |
+| **Segunda chamada** no teste físico | **não** há direito, salvo previsão no edital | Tema 335 |
+| **Gestante** | pode **remarcar** o teste físico, mesmo sem previsão no edital | Tema 973 |
+| **Cláusula de barreira** | **constitucional** | Tema 376 |
+| Judiciário **corrigir** a prova no lugar da banca | **não**, salvo ilegalidade ou questão fora do edital | Tema 485 |
+
+:::atencao Mulheres na PMDF
+A **Lei nº 9.713/1998** limitava a participação feminina a **10%** do efetivo dos quadros. Em 2024, na **ADI 7.433**, o STF considerou o limite **inconstitucional**. As mulheres concorrem à **totalidade** das vagas da corporação.
+:::
+
+:::exemplo Uma torção e uma gravidez
+Na véspera do teste físico, Paulo torce o **tornozelo**, e Renata está **grávida**. Paulo **não** pode exigir nova data, se o edital não prevê. Renata **pode**: a proteção à gestante e à família justifica o tratamento diferente.
+:::
+
+:::macete Lei, cargo e edital
+Exigência válida tem **três** apoios: **lei** que a prevê, **ligação** com o cargo e **edital** que a repete. Sem a lei, o edital está pendurado no ar.
+:::
+
+- **Pessoas com deficiência:** a lei reservará **percentual** dos cargos e empregos (art. 37, VIII).
+
+:::cp ce
+O exame psicotécnico pode ser exigido em concurso com base apenas no edital.
+= E | Errado. A Súmula Vinculante 44 exige previsão em lei para sujeitar o candidato a exame psicotécnico.
+:::
+
+:::cp ce
+É válida a limitação de dez por cento das vagas da Polícia Militar do Distrito Federal para mulheres.
+= E | Errado. O STF declarou esse limite inconstitucional na ADI 7.433. As candidatas concorrem a todas as vagas.
+:::
+
+# Comissão, confiança e temporário
+
+| | **Função de confiança** | **Cargo em comissão** |
+|---|---|---|
+| Quem ocupa | **só** servidor de cargo **efetivo** | **qualquer pessoa**, respeitado o percentual mínimo para servidores de **carreira** |
+| Para quê | **direção, chefia e assessoramento** | **direção, chefia e assessoramento** |
+| Concurso | não há para a função | **dispensado** |
+| Saída | livre dispensa | livre **exoneração** (*ad nutum*) |
+
+:::macete DCA
+**D**ireção, **C**hefia e **A**ssessoramento. Cargo em comissão para **digitar**, **dirigir carro** ou **atender telefone** está fora do DCA e é **inconstitucional** (**Tema 1.010**).
+:::
+
+:::doc Constituição, art. 37, IX
+IX - a **lei** estabelecerá os casos de contratação por **tempo determinado** para atender a **necessidade temporária** de **excepcional interesse público** [...]
+:::
+
+:::pegadinha Temporário permanente
+Contratar temporários, ano após ano, para serviço **comum** e permanente burla o concurso. O inciso IX pede **quatro** coisas: **lei**, **prazo**, necessidade **temporária** e interesse **excepcional**.
+:::
+
+:::cp me
+As funções de confiança são exercidas
+a) por qualquer pessoa, mediante livre nomeação.
+b) exclusivamente por servidores ocupantes de cargo efetivo.
+c) preferencialmente por parentes da autoridade.
+d) por empregados temporários, com prazo certo.
+e) apenas por aprovados em novo concurso.
+= B | É o art. 37, V. O cargo em comissão é que pode ser ocupado por pessoa sem vínculo efetivo, respeitado o percentual reservado aos servidores de carreira.
+:::
+
+# Resumo em pontos-chave
+
+- **Concurso:** provas ou provas e títulos, para cargo e emprego.
+- **Validade:** até 2 anos, prorrogável uma vez, por igual período.
+- **Dentro das vagas:** direito à nomeação.
+- **Psicotécnico e idade:** exigem lei.
+- **Tatuagem:** não elimina, salvo exceção.
+- **Gestante:** remarca o teste físico.
+- **Função de confiança:** só efetivo.
+- **Temporário:** lei, prazo e excepcional interesse público.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A Constituição admite concurso público somente de títulos.
+= E | Errado. O art. 37, II, prevê concurso de provas ou de provas e títulos. Os títulos nunca aparecem sozinhos.
+:::
+
+:::cp ce
+Os cargos em comissão destinam-se apenas às atribuições de direção, chefia e assessoramento.
+= C | Certo. É o art. 37, V. O STF reafirmou a regra no Tema 1.010, ao afastar o uso para tarefas burocráticas ou operacionais.
+:::
+
+:::cp me
+Uma candidata grávida é convocada para o teste de aptidão física, e o edital nada diz sobre remarcação. Segundo o STF, ela
+a) deve ser eliminada, porque o edital não prevê a hipótese.
+b) deve fazer o teste com índices reduzidos.
+c) só poderá remarcar se todos os candidatos concordarem.
+d) passa direto à fase seguinte, sem o teste.
+e) tem direito à remarcação do teste.
+= E | É o Tema 973. Para as demais circunstâncias pessoais, vale o Tema 335, que não reconhece direito à segunda chamada sem previsão no edital.
+:::
+
+:::cp ce
+Estrangeiros podem ocupar cargos públicos no Brasil, na forma da lei.
+= C | Certo. É a parte final do art. 37, I. Para os brasileiros, o acesso depende do preenchimento dos requisitos previstos em lei.
+:::
+
+:::cp ce
+Em regra, edital de concurso não pode restringir a participação de candidato apenas por ter tatuagem.
+= C | Certo. É o Tema 838 do STF, que ressalva situações excepcionais em razão de conteúdo que viole valores constitucionais.
+:::
+
+:::cp me
+A contratação por tempo determinado, prevista no art. 37, IX, da Constituição, exige
+a) aprovação prévia em concurso de provas e títulos.
+b) ocupação anterior de cargo efetivo.
+c) autorização do Poder Judiciário em cada caso.
+d) necessidade temporária de excepcional interesse público, nos casos previstos em lei.
+e) serviço permanente e rotineiro do órgão.
+= D | A lei define os casos, e a necessidade precisa ser temporária. O uso para tarefa comum e permanente burla a regra do concurso.
+:::

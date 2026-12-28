@@ -1,0 +1,232 @@
+---
+id: pmd-const-6-a07
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Administração Pública
+etapa: 07
+total: 11
+rotulo: Aula
+titulo: Servidor em mandato eletivo
+tempo: 60
+objetivos: Aplicar o art. 38 a cada tipo de mandato ; Diferenciar afastamento e acumulação ; Contar o tempo de serviço do servidor eleito ; Separar a regra do servidor civil da regra do militar
+cobre: 20838-6:7
+---
+# Introdução
+
+O servidor que vira político tem uma dúvida bem prática: *continuo batendo ponto?* A resposta depende do mandato. Para **Deputado**, não. Para **Prefeito**, não, com direito de escolher o contracheque. Para **Vereador**, talvez.
+
+A aula inteira cabe em um artigo, o **38**, e termina com a regra própria do **militar**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Mandato **federal, estadual ou distrital:** afasta-se.
+- **Prefeito:** afasta-se e **opta** pela remuneração.
+- **Vereador:** com horário compatível, **acumula** os dois.
+- Tempo de serviço: conta para tudo, **exceto** promoção por **merecimento**.
+- **Militar:** regra do art. **14, § 8º**.
+:::
+
+# O artigo e seus destinatários
+
+:::doc Constituição, art. 38, caput
+Ao servidor público da administração **direta, autárquica e fundacional**, no exercício de mandato eletivo, aplicam-se as seguintes disposições: [...]
+:::
+
+| Está no art. 38 | Fica fora |
+|---|---|
+| Servidor de **ministério**, **secretaria** ou **câmara** | Empregado de **empresa pública** |
+| Servidor de **autarquia** | Empregado de **sociedade de economia mista** |
+| Servidor de **fundação** pública | Empregado de empresa **privada** |
+
+:::pegadinha Direta, autárquica e fundacional
+O caput **não** fala em administração indireta por inteiro. As **estatais** ficaram fora da lista. O item que traz *toda a administração indireta* está errado.
+:::
+
+:::cp ce
+O art. 38 da Constituição aplica-se aos servidores da administração direta, autárquica e fundacional.
+= C | Certo. É o texto do caput. As empresas públicas e as sociedades de economia mista não estão na lista.
+:::
+
+# As três situações
+
+| Mandato | Cargo público | Remuneração |
+|---|---|---|
+| **Federal, estadual ou distrital** (Presidente, Governador, Senador, Deputado) | **afastado** | a do **mandato** |
+| **Prefeito** | **afastado** | **escolhe:** a do cargo **ou** a do mandato |
+| **Vereador**, com horário **compatível** | **continua** trabalhando | recebe **as duas** |
+| **Vereador**, com horário **incompatível** | **afastado** | **escolhe**, como o Prefeito |
+
+:::macete Quanto maior o mandato, menor a escolha
+**De Deputado para cima:** sai, sem escolher. **Prefeito:** sai e escolhe. **Vereador:** tenta ficar com os dois. Se não der, vira Prefeito para efeito de contracheque.
+:::
+
+:::exemplo Três servidores, três destinos
+**Alice**, professora da rede pública do DF, é eleita Deputada **Distrital**: afasta-se e recebe pelo mandato.
+
+**Bento**, fiscal em um Município de Goiás, é eleito **Prefeito**: afasta-se e pode continuar com o salário de fiscal, se for maior.
+
+**Célia**, enfermeira de posto municipal pela **manhã**, é eleita **Vereadora**, com sessões à **noite**: trabalha nos dois e recebe pelos dois.
+:::
+
+:::pegadinha Prefeito nunca acumula
+Ainda que a prefeitura funcione só pela manhã e o cargo seja à noite, o Prefeito é **afastado**. A **compatibilidade de horários** só interessa ao **Vereador**.
+:::
+
+:::pegadinha No Distrito Federal não há Vereador
+O DF não se divide em Municípios. Quem é eleito aqui para o Legislativo local é **Deputado Distrital**, com regra de afastamento **obrigatório**.
+:::
+
+:::cp me
+Servidor público de autarquia foi eleito Prefeito. Segundo a Constituição, ele
+a) acumulará o cargo e o mandato, se houver compatibilidade de horários.
+b) será exonerado do cargo ao tomar posse.
+c) será afastado do cargo e poderá optar pela remuneração.
+d) será afastado do cargo e receberá as duas remunerações.
+e) será afastado e receberá obrigatoriamente pelo mandato.
+= C | É o art. 38, II. Quem só recebe pelo mandato é o eleito para cargo federal, estadual ou distrital.
+:::
+
+:::cp ce
+Servidor investido em mandato de Vereador, com horários compatíveis, recebe as vantagens do cargo e a remuneração do mandato.
+= C | Certo. É a primeira parte do art. 38, III. Se os horários não combinarem, aplica-se a regra do Prefeito.
+:::
+
+:::cp ce
+O servidor eleito Deputado Distrital pode optar pela remuneração do cargo efetivo.
+= E | Errado. O art. 38, I, apenas determina o afastamento. A opção pela remuneração foi prevista para o Prefeito e para o Vereador sem compatibilidade de horários.
+:::
+
+# Tempo de serviço e previdência
+
+:::doc Constituição, art. 38, IV e V
+IV - em qualquer caso que exija o **afastamento** para o exercício de mandato eletivo, seu **tempo de serviço** será contado para **todos os efeitos legais**, **exceto** para promoção por **merecimento**; V - na hipótese de ser segurado de **regime próprio** de previdência social, **permanecerá filiado** a esse regime, no ente federativo de **origem**.
+:::
+
+| Efeito | O tempo afastado conta? |
+|---|---|
+| **Aposentadoria** e disponibilidade | **sim** |
+| Promoção por **antiguidade** | **sim** |
+| Promoção por **merecimento** | **não** |
+
+:::macete Mérito se prova trabalhando
+O eleito não está na repartição para ser **avaliado**. Por isso, o **merecimento** fica parado. O **relógio** da antiguidade continua correndo.
+:::
+
+:::exemplo Quatro anos fora
+Bento passou **quatro** anos como Prefeito. Ao voltar, a prefeitura de origem soma esses anos para **aposentadoria** e para promoção por **antiguidade**. Na lista de **merecimento**, eles não entram. A contribuição foi para o regime próprio do Município em que é **fiscal**.
+:::
+
+:::cp ce
+O tempo de afastamento para mandato eletivo é contado para promoção por antiguidade e por merecimento.
+= E | Errado. O art. 38, IV, exclui a promoção por merecimento. Para os demais efeitos legais, o tempo é contado.
+:::
+
+:::cp me
+Servidor filiado ao regime próprio de previdência do Distrito Federal é eleito Deputado Federal. Durante o mandato, ele
+a) passa a contribuir obrigatoriamente para o regime próprio da União.
+b) fica sem regime de previdência.
+c) perde o tempo de contribuição anterior.
+d) permanece filiado ao regime próprio de origem.
+e) só mantém o vínculo se renunciar ao subsídio.
+= D | É o art. 38, V, com a redação da Emenda Constitucional nº 103/2019.
+:::
+
+# E o militar?
+
+O art. 38 trata do **servidor civil**. O militar alistável segue o art. **14, § 8º**, aplicado à PM pelo art. **42, § 1º**:
+
+| Tempo de serviço | Na candidatura | Se for eleito |
+|---|---|---|
+| **Menos** de 10 anos | **afasta-se** da atividade | já está fora |
+| **Mais** de 10 anos | é **agregado** | passa para a **inatividade** na **diplomação** |
+
+:::macete Dez anos dividem a tropa
+**Menos de dez:** sai de vez. **Mais de dez:** fica **agregado** e, se **ganhar**, vai para a **reserva** no dia do **diploma**, antes mesmo da posse.
+:::
+
+:::doc Lei nº 14.751/2023, art. 22, III
+III - o militar eleito e que tomar posse como **suplente** será **agregado** ao respectivo quadro, enquanto perdurar o mandato temporário, devendo **optar** por uma das remunerações.
+:::
+
+:::atencao Estatuto antigo
+O Estatuto dos Policiais Militares do DF, de 1984, ainda fala em **cinco** anos de serviço. A Constituição de 1988 fixou **dez**, e é ela que vale.
+:::
+
+:::pegadinha Militar não acumula mandato de Vereador
+O art. 42, § 3º, abriu para a PM a acumulação de **cargos** do art. **37, XVI**. Isso não trouxe para a tropa a regra do **Vereador**, que está no art. **38**.
+:::
+
+:::cp ce
+O policial militar com mais de dez anos de serviço, se eleito, passa para a inatividade no ato da diplomação.
+= C | Certo. É o art. 14, § 8º, II, da Constituição, aplicado aos militares estaduais e distritais pelo art. 42, § 1º.
+:::
+
+# Quadro para revisar em um minuto
+
+| Pergunta | Resposta |
+|---|---|
+| Quem **sempre** se afasta? | eleito para mandato federal, estadual, distrital e **Prefeito** |
+| Quem **pode escolher** a remuneração? | **Prefeito** e **Vereador** sem compatibilidade |
+| Quem **pode receber as duas**? | **Vereador** com compatibilidade |
+| O que **não** conta? | tempo para **merecimento** |
+| Quem fica **fora** do art. 38? | empregado de **estatal** e **militar** |
+
+:::exemplo O Vice que é servidor
+Dalva, servidora estadual, é eleita **Vice-Prefeita**. O art. 38 não cita o Vice pelo nome. O STF aplica a ele a regra do **Prefeito**: afasta-se do cargo e escolhe a remuneração.
+:::
+
+:::macete O teto continua ligado
+Quem recebe duas remunerações segue sujeito ao art. **37, XI**. A regra do art. 38 autoriza a **soma** dos vínculos, e não a dispensa do **teto** de cada um.
+:::
+
+:::cp ce
+Aplica-se ao servidor eleito Vice-Prefeito a mesma regra prevista para o Prefeito.
+= C | Certo. O STF estende ao Vice-Prefeito o art. 38, II: afastamento do cargo e opção pela remuneração.
+:::
+
+# Resumo em pontos-chave
+
+- **Federal, estadual e distrital:** afastamento, com a remuneração do mandato.
+- **Prefeito e Vice:** afastamento, com opção.
+- **Vereador:** acumula se os horários permitirem; se não, opta.
+- **Tempo:** conta para tudo, menos merecimento.
+- **Previdência:** permanece no regime próprio de origem.
+- **Militar:** 10 anos como marco; inatividade na diplomação.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O servidor investido em mandato de Vereador será sempre afastado do cargo.
+= E | Errado. Havendo compatibilidade de horários, ele permanece no cargo e recebe as duas remunerações (art. 38, III).
+:::
+
+:::cp me
+Servidora distrital, sem compatibilidade de horários, assume mandato de Vereadora em Município de Goiás. Nesse caso, ela
+a) receberá as duas remunerações, mesmo afastada.
+b) perderá o cargo por abandono.
+c) deverá renunciar ao mandato.
+d) receberá apenas a remuneração de Vereadora, sem opção.
+e) será afastada do cargo e poderá optar pela remuneração.
+= E | A parte final do art. 38, III, manda aplicar a norma do inciso II, que é a do Prefeito.
+:::
+
+:::cp ce
+O afastamento para exercer mandato eletivo interrompe a contagem de tempo para a aposentadoria.
+= E | Errado. O tempo é contado para todos os efeitos legais, com exceção da promoção por merecimento.
+:::
+
+:::cp ce
+Servidor de fundação pública eleito Senador será afastado do cargo.
+= C | Certo. O mandato é federal, e o art. 38, I, determina o afastamento do cargo, emprego ou função.
+:::
+
+:::cp ce
+O policial militar com menos de dez anos de serviço que se candidata deve afastar-se da atividade.
+= C | Certo. É o art. 14, § 8º, I. A agregação é reservada a quem tem mais de dez anos de serviço.
+:::
