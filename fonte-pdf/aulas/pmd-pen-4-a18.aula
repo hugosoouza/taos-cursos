@@ -1,0 +1,246 @@
+---
+id: pmd-pen-4-a18
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a pessoa
+etapa: 18
+total: 25
+rotulo: Aula
+titulo: Crimes contra a honra I: calúnia, difamação e injúria
+tempo: 60
+objetivos: Distinguir calúnia, difamação e injúria ; Saber quando cabe a exceção da verdade ; Reconhecer a injúria real e a injúria racial ; Identificar o momento da consumação
+cobre: 975-4:18
+---
+# Introdução
+
+Falar mal dos outros é um esporte antigo. O Código organizou a modalidade em **três** crimes, e quase toda questão pede a mesma coisa: ler uma frase e dizer se foi **calúnia**, **difamação** ou **injúria**.
+
+A chave está em duas perguntas. O agente atribuiu um **fato** ou uma **qualidade**? Se foi um fato, ele é **crime**? Com essas respostas, o resto se encaixa. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Calúnia** (138): imputar **falsamente** fato definido como **crime**.
+- **Difamação** (139): imputar fato **ofensivo** à reputação, mesmo **verdadeiro**.
+- **Injúria** (140): ofender a **dignidade** ou o **decoro**. Não há fato, há **qualidade** negativa.
+- **Injúria racial**: Lei 7.716/1989, art. **2º-A**. Reclusão de **2 a 5 anos**.
+- Exceção da **verdade**: regra na calúnia, exceção na difamação, **nunca** na injúria.
+:::
+
+# O quadro geral
+
+| | **Calúnia** | **Difamação** | **Injúria** |
+|---|---|---|---|
+| **O que se atribui** | **fato** que é **crime** | **fato** que ofende a reputação | **qualidade** negativa |
+| **Precisa ser falso?** | **sim** | **não** | não se aplica |
+| **Honra atingida** | **objetiva** | **objetiva** | **subjetiva** |
+| **Consumação** | quando **terceiro** toma conhecimento | quando **terceiro** toma conhecimento | quando a **vítima** toma conhecimento |
+| **Pena** | detenção de 6 meses a 2 anos e multa | detenção de 3 meses a 1 ano e multa | detenção de 1 a 6 meses, ou multa |
+
+**Honra objetiva** é a **reputação**: o que os outros pensam. **Honra subjetiva** é a **autoestima**: o que a pessoa sente sobre si.
+
+:::macete Fato, fato, xingamento
+**C**alúnia tem **c**rime. **D**ifamação tem **d**isse-me-disse. **I**njúria é **i**nsulto.
+:::
+
+:::exemplo Uma vítima, três frases
+**1.** "Na segunda-feira, a Lúcia furtou dinheiro do caixa da loja", sabendo ser mentira: **calúnia**. **2.** "Na segunda-feira, a Lúcia chegou bêbada para trabalhar": **difamação**. **3.** "A Lúcia é uma incompetente": **injúria**.
+:::
+
+:::cp ce
+Quem chama o colega de "ladrão", sem indicar nenhum fato, comete calúnia.
+= E | Errado. Falta a imputação de fato determinado. A palavra atribui uma qualidade negativa e ofende a dignidade, o que caracteriza injúria.
+:::
+
+# Calúnia
+
+:::doc Código Penal, art. 138
+Art. 138 - Caluniar alguém, imputando-lhe **falsamente** fato definido como **crime**: Pena - detenção, de seis meses a dois anos, e multa. § 1º - Na mesma pena incorre quem, **sabendo falsa** a imputação, a propala ou divulga. § 2º - É punível a calúnia contra os **mortos**.
+:::
+
+| Exigência | Explicação |
+|---|---|
+| **fato determinado** | uma situação concreta, e não um rótulo |
+| fato definido como **crime** | **contravenção** não serve: será difamação |
+| **falsidade** | o fato não ocorreu, ou a pessoa não foi a autora |
+| **conhecimento** da falsidade | quem **acredita** no que diz não calunia |
+| **intenção** de ofender | brincadeira ou relato de testemunha não bastam |
+
+:::juris O que o STJ exige
+Na edição **130** da Jurisprudência em Teses, o **STJ** reuniu os pontos principais: é preciso a intenção de **ofender**, o agente deve **saber** que a imputação é falsa, e a calúnia não se faz com afirmação **genérica**.
+:::
+
+:::pegadinha Jogo do bicho
+Dizer, falsamente, que o vizinho **explora o jogo do bicho** não é calúnia. O jogo do bicho é **contravenção**. A imputação ofende a reputação e configura **difamação**.
+:::
+
+:::cp ce
+Quem atribui a outra pessoa a prática de um crime, acreditando sinceramente que ela o cometeu, responde por calúnia.
+= E | Errado. A calúnia exige que o agente saiba que a imputação é falsa. O erro sincero sobre a autoria ou sobre o fato afasta o dolo.
+:::
+
+## Calúnia ou denunciação caluniosa
+
+| | **Calúnia** (138) | **Denunciação caluniosa** (339) |
+|---|---|---|
+| **Conduta** | espalhar a falsa acusação | **provocar** investigação ou processo contra inocente |
+| **Atinge** | a **honra** | a **administração da justiça** |
+| **Pena** | detenção de 6 meses a 2 anos e multa | reclusão de **2 a 8 anos** e multa |
+
+:::exemplo Do grupo de mensagens à delegacia
+**Joel** escreve em um grupo que a vizinha furtou sua bicicleta, sabendo que é mentira: **calúnia**. Se **Joel** registra ocorrência contra ela, sabendo que é inocente, e a polícia abre **investigação**: **denunciação caluniosa**.
+:::
+
+## Exceção da verdade
+
+É a chance de o acusado **provar** que o fato é verdadeiro. Se provar, não há falsidade nem calúnia.
+
+A regra é **caber**. O § 3º traz **três** proibições:
+
+| Não cabe quando | Exemplo |
+|---|---|
+| o crime imputado é de ação **privada**, e não houve condenação definitiva | dizer que alguém praticou dano simples |
+| a vítima é o **Presidente da República** ou **chefe de governo estrangeiro** | imputação ao Presidente |
+| a vítima já foi **absolvida** em definitivo do crime | fato julgado, com absolvição |
+
+:::cp me
+O agente divulga que o prefeito recebeu propina para assinar um contrato em data certa, sabendo que a informação é falsa. O crime contra a honra é o de
+a) difamação.
+b) injúria.
+c) calúnia.
+d) injúria real.
+e) desacato.
+= C | A imputação é de fato determinado, falso e definido como crime. Por ser o ofendido funcionário público e a ofensa ligada à função, incide ainda o aumento do art. 141, II.
+:::
+
+# Difamação
+
+:::doc Código Penal, art. 139
+Art. 139 - Difamar alguém, imputando-lhe **fato ofensivo à sua reputação**: Pena - detenção, de três meses a um ano, e multa. Parágrafo único - A exceção da verdade somente se admite se o ofendido é **funcionário público** e a ofensa é relativa ao **exercício de suas funções**.
+:::
+
+O fato pode ser **verdadeiro**. Ninguém tem o direito de espalhar, para ofender, que o colega foi traído ou que deve dinheiro ao cunhado.
+
+A exceção da verdade só cabe na difamação de **funcionário público** sobre a **função**, porque a sociedade tem interesse em saber como o serviço é prestado.
+
+**Pessoa jurídica** pode ser vítima de **difamação**, pois tem reputação. Não sofre **injúria**, porque não tem autoestima.
+
+:::cp ce
+Na difamação, a verdade do fato divulgado afasta, em regra, o crime.
+= E | Errado. A difamação existe mesmo quando o fato é verdadeiro. A exceção da verdade só é admitida se o ofendido é funcionário público e a ofensa se refere às suas funções.
+:::
+
+# Injúria
+
+:::doc Código Penal, art. 140, caput e §§ 1º a 3º
+Art. 140 - Injuriar alguém, ofendendo-lhe a **dignidade ou o decoro**: Pena - detenção, de um a seis meses, ou multa. § 1º - O juiz pode **deixar de aplicar** a pena: I - quando o ofendido, de forma reprovável, **provocou** diretamente a injúria; II - no caso de **retorsão imediata**, que consista em outra injúria. § 2º - Se a injúria consiste em **violência ou vias de fato**, que [...] se considerem **aviltantes**: Pena - detenção, de três meses a um ano, e multa, além da pena correspondente à violência. § 3º Se a injúria consiste na utilização de elementos referentes a **religião** ou à condição de **pessoa idosa ou com deficiência**: Pena - reclusão, de 1 (um) a 3 (três) anos, e multa.
+:::
+
+| Forma | Marca | Pena |
+|---|---|---|
+| **simples** (caput) | insulto | detenção de 1 a 6 meses, ou multa |
+| **real** (§ 2º) | violência que **humilha** | detenção de 3 meses a 1 ano e multa, mais a da violência |
+| **por preconceito** (§ 3º) | **religião**, pessoa **idosa** ou com **deficiência** | reclusão de 1 a 3 anos e multa |
+| **racial** (Lei 7.716/1989) | **raça, cor, etnia ou procedência nacional** | reclusão de 2 a 5 anos e multa |
+
+O § 1º traz **perdão judicial** em duas hipóteses: a vítima **provocou**, ou respondeu ao insulto **na hora**, com outro insulto, a pessoa que havia sido ofendida.
+
+## Injúria racial
+
+:::doc Lei 7.716/1989, art. 2º-A
+Art. 2º-A Injuriar alguém, ofendendo-lhe a dignidade ou o decoro, em razão de **raça, cor, etnia ou procedência nacional**: Pena: reclusão, de **2 (dois) a 5 (cinco) anos**, e multa. Parágrafo único. A pena é aumentada de **metade** se o crime for cometido mediante concurso de **2 (duas) ou mais** pessoas.
+:::
+
+Desde a Lei **14.532/2023**, a injúria racial é forma de **racismo**: **inafiançável** e **imprescritível**, com ação **pública incondicionada**.
+
+:::juris Injúria racial: STF e STJ
+**STF**, HC 154.248 (2021): a injúria racial é **imprescritível**. **STF**, MI 4.733 (embargos julgados em 2023): a ofensa **homofóbica ou transfóbica** a uma pessoa também pode configurar injúria racial. **STJ**, HC 929.002 (Sexta Turma, 4/2/2025): a ofensa a pessoa **branca**, só por essa condição, **não** configura injúria racial, porque a norma protege grupos historicamente discriminados.
+:::
+
+:::pegadinha Religião ficou no Código Penal
+A injúria que usa a **religião** continua no art. 140, § 3º, com pena de **1 a 3 anos**. Raça, cor, etnia e procedência nacional foram para a Lei 7.716/1989, com pena de **2 a 5 anos**.
+:::
+
+:::cp me
+Durante uma discussão, uma pessoa ofende a outra em razão da **cor da pele**, atingindo sua dignidade. A conduta está prevista
+a) no art. 2º-A da Lei 7.716/1989, com reclusão de 2 a 5 anos.
+b) no art. 140, caput, do Código Penal.
+c) no art. 140, § 3º, do Código Penal, com reclusão de 1 a 3 anos.
+d) no art. 139 do Código Penal.
+e) na Lei das Contravenções Penais.
+= A | A Lei 14.532/2023 retirou raça, cor, etnia e procedência nacional do Código Penal e criou o tipo na Lei do Racismo. A ação é pública incondicionada.
+:::
+
+# Quando a ofensa é contra policial
+
+| Situação | Crime |
+|---|---|
+| xinga o policial **na presença** dele, em serviço ou em razão da função | **desacato** (art. 331) |
+| ofende o policial **ausente**, em razão da função | crime contra a **honra**, com aumento de **1/3** (art. 141, II) |
+
+O STF, na ADPF **496**, considerou o **desacato** compatível com a Constituição.
+
+:::atencao Registro fiel das palavras
+No boletim, escreva a **frase** exata, entre aspas, e o contexto. "Proferiu palavras de baixo calão" não permite saber se houve injúria, difamação, calúnia ou desacato.
+:::
+
+# Resumo em pontos-chave
+
+- **Calúnia**: fato, crime e falsidade. **Difamação**: fato ofensivo. **Injúria**: insulto.
+- Calúnia e difamação consumam-se com **terceiro**; injúria, com a **vítima**.
+- Só a **calúnia** pune a ofensa aos **mortos**.
+- Contravenção falsa: **difamação**.
+- Verdade: calúnia, em regra. Difamação, só funcionário e função. Injúria, nunca.
+- Raça e cor: **Lei 7.716/1989**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Espalhar, para ofender, que a vizinha trai o marido com o síndico é conduta que se enquadra como
+a) calúnia.
+b) injúria real.
+c) denunciação caluniosa.
+d) injúria racial.
+e) difamação.
+= E | Há imputação de fato ofensivo à reputação, que não é crime. O adultério deixou de ser crime em 2005. A verdade do fato não afasta a difamação.
+:::
+
+:::cp ce
+A injúria se consuma quando a ofensa chega ao conhecimento da própria vítima.
+= C | Certo. Ela atinge a honra subjetiva. A calúnia e a difamação, ligadas à honra objetiva, consumam-se quando terceira pessoa toma conhecimento.
+:::
+
+:::cp ce
+Admite-se a exceção da verdade no crime de injúria.
+= E | Errado. Não existe fato a ser provado na injúria, apenas uma qualidade negativa. A lei só prevê a exceção na calúnia e, em hipótese limitada, na difamação.
+:::
+
+:::cp me
+O agente joga o conteúdo de um copo no rosto da vítima, em um jantar, para humilhá-la diante de todos. Trata-se de
+a) calúnia.
+b) difamação.
+c) rixa.
+d) injúria real.
+e) maus-tratos.
+= D | O art. 140, § 2º, pune a violência ou as vias de fato aviltantes, usadas para ofender. Se houver lesão, soma-se a pena correspondente à violência.
+:::
+
+:::cp ce
+É punível a calúnia contra os mortos.
+= C | Certo. É o que diz o art. 138, § 2º. Não existe regra igual para a difamação e a injúria. Os familiares do morto é que são atingidos.
+:::
+
+:::cp me
+A pessoa acusada de calúnia pretende provar que o fato é verdadeiro. A exceção da verdade **não** será admitida se
+a) o ofendido é funcionário público.
+b) o ofendido foi absolvido do crime imputado por sentença irrecorrível.
+c) o crime imputado é de ação pública.
+d) a ofensa foi feita por escrito.
+e) o ofendido é pessoa idosa.
+= B | É a proibição do art. 138, § 3º, III. As outras são o crime de ação privada sem condenação definitiva e a imputação ao Presidente da República ou a chefe de governo estrangeiro.
+:::
