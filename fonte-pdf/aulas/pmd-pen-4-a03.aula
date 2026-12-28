@@ -1,0 +1,267 @@
+---
+id: pmd-pen-4-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a pessoa
+etapa: 03
+total: 25
+rotulo: Aula
+titulo: Homicídio III: qualificadoras de motivo e de meio
+tempo: 60
+objetivos: Aplicar as qualificadoras de motivo torpe e fútil ; Resolver a situação do mandante e do executor ; Reconhecer os meios que qualificam ; Separar homicídio com tortura de tortura com morte
+cobre: 975-4:3
+---
+# Introdução
+
+A pena mínima do homicídio **dobra**, de **6** para **12** anos, quando a lei enxerga algo a mais: um motivo repugnante, um meio cruel, uma emboscada. São as **qualificadoras** do § 2º, e cada inciso conta uma história diferente.
+
+São muitos incisos para uma aula só. Nesta, os **motivos** (I e II) e os **meios** (III). O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Homicídio **qualificado**: reclusão de **12 a 30 anos**, e é **hediondo**.
+- **Torpe**: motivo **repugnante**. **Fútil**: motivo **insignificante**.
+- A paga qualifica o **executor**. Para o **mandante**, depende do motivo **dele** (STJ, EAREsp 1.322.867).
+- **Meios**: veneno, fogo, explosivo, asfixia, tortura.
+- **Tortura com morte** é outro crime (Lei 9.455/1997, art. 1º, § 3º).
+:::
+
+# Visão geral do § 2º
+
+| Grupo | Incisos | Natureza |
+|---|---|---|
+| **Motivos** | **I** (torpe, paga) e **II** (fútil) | **subjetiva** |
+| **Meios** | **III** (veneno, fogo, explosivo, asfixia, tortura) | **objetiva** |
+| **Modos** | **IV** (traição, emboscada, dissimulação) | **objetiva** |
+| **Fins** | **V** (ligação com outro crime) | **subjetiva** |
+| **Vítima** | **VII** (autoridades e agentes) e **IX** (menor de 14 anos) | aula 4 |
+| **Arma** e **lugar** | **VIII** (uso restrito ou proibido) e **X** (instituição de ensino) | **objetiva** |
+
+O inciso **VI**, do feminicídio, foi **revogado** pela Lei 14.994/2024. A conduta virou crime próprio, no art. **121-A**.
+
+:::macete Subjetiva é do sujeito
+**Subjetiva**: está na **cabeça** do autor (motivo, fim). **Objetiva**: está na **cena** (meio, modo, arma, lugar).
+:::
+
+# Motivo torpe
+
+:::doc Código Penal, art. 121, § 2º, I e II
+§ 2º Se o homicídio é cometido: I - mediante **paga** ou **promessa de recompensa**, ou por outro **motivo torpe**; II - por motivo **fútil**; [...] Pena - reclusão, de **doze a trinta anos**.
+:::
+
+**Torpe** é o motivo **repugnante**, que causa nojo moral. A lei dá dois exemplos, a **paga** e a **promessa de recompensa**, e abre a porta para outros parecidos.
+
+| Situação | É torpe? |
+|---|---|
+| matar para receber a **herança** | **sim** |
+| matar por **disputa de ponto de droga** | **sim** |
+| matar por **vingança** | **depende** da causa da vingança |
+| matar por **ciúme** | **não** automaticamente; o júri avalia |
+
+:::exemplo Duas vinganças
+**Irineu** mata a testemunha que contou a verdade em um processo contra ele: vingança **torpe**. **Severino** mata o homem que estuprou sua filha: também há vingança, com motivo que pode ser de relevante valor **moral**. A palavra é a mesma, e a causa decide.
+:::
+
+## Homicídio mercenário
+
+É o praticado por **dinheiro** ou **promessa**. Exige ao menos **duas** pessoas: quem **manda** e quem **executa**.
+
+| Ponto | Regra |
+|---|---|
+| **Paga** | recebida **antes** |
+| **Promessa** | para **depois**; qualifica mesmo que **nunca** seja cumprida |
+| **Executor** | responde pela **qualificadora** |
+| **Mandante** | só se o motivo **dele** também for torpe |
+
+:::juris STJ, EAREsp 1.322.867/SP (Terceira Seção, 13/8/2025)
+A qualificadora da **paga ou promessa** é circunstância **pessoal** e **não** se comunica automaticamente ao **mandante**. É preciso provar que a motivação dele também era torpe.
+:::
+
+:::exemplo O pai que contratou
+**Severino** paga a **Tadeu** para matar o estuprador da filha. **Tadeu** matou por dinheiro: homicídio **qualificado**. O motivo de **Severino** é outro e será examinado separadamente. Se o mandante fosse um sócio interessado em ficar com a empresa, o motivo dele também seria **torpe**.
+:::
+
+:::cp ce
+Segundo o STJ, a qualificadora da paga ou promessa de recompensa se aplica automaticamente ao mandante do homicídio.
+= E | Errado. A Terceira Seção, no EAREsp 1.322.867, decidiu que ela é circunstância pessoal. O mandante só responde por motivo torpe se o motivo dele tiver essa qualidade.
+:::
+
+# Motivo fútil
+
+**Fútil** é o motivo **pequeno**, sem proporção com a morte.
+
+| Situação | É fútil? |
+|---|---|
+| matar por **discussão de trânsito** banal | **sim**, em regra |
+| matar porque a vítima **recusou uma bebida** | **sim** |
+| matar por **cobrança de poucos reais** | **sim** |
+| motivo **desconhecido** ou não provado | **não** se presume fútil |
+| **ciúme** | cabe ao **júri** decidir no caso concreto |
+
+:::exemplo A bola no quintal
+**Quirino** mata o vizinho adolescente porque a bola do rapaz caiu várias vezes em seu quintal. O motivo é **insignificante** diante de uma vida: homicídio **qualificado** pelo motivo **fútil**.
+:::
+
+:::pegadinha Motivo injusto e motivo fútil
+Todo homicídio tem motivo **injusto**. Isso não basta para qualificar. O fútil exige **desproporção** gritante.
+:::
+
+:::juris STJ, ciúme e júri
+No AgRg no AREsp 2.293.337/AL (Quinta Turma, 17/12/2024), o tribunal afirmou que cabe aos **jurados** decidir se o **ciúme**, no caso concreto, caracteriza motivo fútil.
+:::
+
+| | **Torpe** | **Fútil** |
+|---|---|---|
+| Ideia | **nojento** | **bobo** |
+| Exemplo | matar por herança | matar por uma vaga de estacionamento |
+| Um **mesmo** motivo pode ser os dois? | **não** | **não** |
+
+:::macete Torpe e fútil
+**Torpe** embrulha o **estômago**. **Fútil** é morte por **bobagem**.
+:::
+
+:::cp me
+Durante uma partida de dominó, o agente mata o adversário porque ele comemorou a vitória. O homicídio é qualificado por
+a) motivo torpe, pela paga.
+b) meio cruel.
+c) emboscada.
+d) motivo fútil.
+e) conexão com outro crime.
+= D | O motivo é insignificante e sem proporção com a morte. Torpe seria um motivo repugnante, como a paga ou a cobiça.
+:::
+
+# Meios que qualificam
+
+:::doc Código Penal, art. 121, § 2º, III
+III - com emprego de **veneno**, **fogo**, **explosivo**, **asfixia**, **tortura** ou outro meio **insidioso** ou **cruel**, ou de que possa resultar **perigo comum**;
+:::
+
+| Meio | Característica | Exemplo |
+|---|---|---|
+| **Insidioso** | **escondido**: a vítima não percebe | veneno na comida, sabotagem do freio |
+| **Cruel** | causa **sofrimento** desnecessário | fogo, tortura, golpes para prolongar a dor |
+| **Perigo comum** | coloca **outras pessoas** em risco | explosivo, incêndio no prédio |
+
+## Veneno
+
+É a substância capaz de matar ao entrar no organismo. A lei pune o modo **escondido**.
+
+:::exemplo Açúcar para quem é diabético
+**Dalva** sabe que o marido tem diabetes grave e troca o adoçante por açúcar durante semanas, para matá-lo. Substância comum pode funcionar como **veneno** para certa vítima. O meio também é **insidioso**.
+:::
+
+Se a vítima é **obrigada**, à força, a engolir o veneno, sabendo do que se trata, o meio deixa de ser insidioso. Pode ser **cruel**.
+
+## Asfixia
+
+| Espécie | Exemplos |
+|---|---|
+| **Mecânica** | estrangulamento, esganadura, enforcamento, sufocação, afogamento |
+| **Tóxica** | gás, confinamento em local sem ar |
+
+## Fogo e explosivo
+
+O **fogo** pode ser meio **cruel** e, conforme o local, gerar **perigo comum**.
+
+:::cp ce
+Matar a vítima por esganadura qualifica o homicídio, porque a esganadura é forma de asfixia.
+= C | Certo. O inciso III menciona a asfixia, que abrange as formas mecânicas, como a esganadura, o estrangulamento e o afogamento.
+:::
+
+:::cp me
+O agente ateia fogo a um apartamento, em prédio cheio de moradores, para matar o ex-sócio, que morre. O emprego do fogo
+a) qualifica o homicídio e pode gerar perigo comum.
+b) é indiferente, porque o que importa é a morte.
+c) transforma o crime em incêndio culposo.
+d) só qualifica se houver mais de uma morte.
+e) caracteriza motivo fútil.
+= A | O inciso III cita o fogo e também o meio de que possa resultar perigo comum. O risco para os demais moradores reforça a gravidade do meio.
+:::
+
+# Homicídio com tortura e tortura com morte
+
+| | **Homicídio qualificado** pela tortura | **Tortura** com resultado morte |
+|---|---|---|
+| Lei | Código Penal, art. 121, § 2º, III | Lei 9.455/1997, art. 1º, § 3º |
+| Intenção | **matar**, usando a tortura como **meio** | **torturar**; a morte vem por **culpa** |
+| Pena | **12 a 30** anos | **8 a 16** anos |
+| Quem julga | **júri** | juiz **singular** |
+
+:::exemplo Duas intenções
+**Caso 1**: criminosos querem **matar** um rival e escolhem fazê-lo aos poucos, com choques. É **homicídio** qualificado. **Caso 2**: um agente aplica choques para arrancar **confissão**, exagera, e a vítima morre sem que ele quisesse ou aceitasse a morte. É **tortura** com resultado morte.
+:::
+
+:::cp me
+O agente submete a vítima a sofrimento físico para obter informação. Sem querer nem assumir o risco da morte, acaba por causá-la. Responde por
+a) homicídio qualificado pela tortura.
+b) tortura com resultado morte.
+c) homicídio culposo.
+d) lesão corporal seguida de morte.
+e) homicídio privilegiado.
+= B | O dolo era de torturar, com o fim de obter informação, e a morte veio por culpa. É a forma do art. 1º, § 3º, da Lei 9.455/1997.
+:::
+
+:::atencao Quantidade de golpes
+Muitos golpes **não** significam, sozinhos, meio cruel. É preciso que o agente aumente o **sofrimento** da vítima de forma desnecessária. A perícia e o exame do corpo ajudam a responder.
+:::
+
+# Resumo em pontos-chave
+
+- Qualificado: **12 a 30** anos, hediondo.
+- **Torpe**: repugnante. **Fútil**: insignificante. Um mesmo motivo não é os dois.
+- Paga: qualifica o **executor**. Mandante: vale o motivo **dele**.
+- Meio **insidioso** (escondido), **cruel** (sofrimento), **perigo comum** (outras pessoas).
+- Quis matar torturando: **homicídio**. Quis torturar e matou: **tortura** com morte.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um filho mata o pai para receber logo a herança. O homicídio é qualificado por
+a) motivo fútil.
+b) meio insidioso.
+c) perigo comum.
+d) traição, em razão do parentesco.
+e) motivo torpe.
+= E | A cobiça que leva a matar é repugnante. Ela se aproxima, na natureza, dos exemplos da lei, que são a paga e a promessa de recompensa.
+:::
+
+:::cp ce
+Se o motivo do homicídio não for descoberto, presume-se que ele foi fútil.
+= E | Errado. A qualificadora precisa de prova. A falta de motivo conhecido não autoriza concluir que ele era insignificante.
+:::
+
+:::cp ce
+A promessa de recompensa qualifica o homicídio mesmo que o mandante não pague o combinado.
+= C | Certo. O executor matou movido pela promessa, e isso basta. O pagamento posterior não é exigido pelo inciso I.
+:::
+
+:::cp me
+São qualificadoras de natureza **objetiva** as que envolvem
+a) o motivo torpe e o motivo fútil.
+b) a paga e a promessa de recompensa.
+c) o emprego de fogo e de asfixia.
+d) a cobiça e a vingança.
+e) o motivo fútil e a paga.
+= C | Fogo e asfixia são meios de execução, ligados à cena do crime. As demais opções tratam do motivo do agente.
+:::
+
+:::cp ce
+O homicídio qualificado pelo motivo fútil é crime hediondo.
+= C | Certo. O art. 1º, I, da Lei 8.072/1990 inclui o homicídio qualificado do art. 121, § 2º, entre os hediondos.
+:::
+
+:::cp me
+O agente sabota os freios do carro da vítima, que morre no acidente sem ter percebido nada. O meio utilizado é
+a) cruel, pelo sofrimento prolongado.
+b) insidioso.
+c) tortura.
+d) asfixia tóxica.
+e) irrelevante para a pena.
+= B | A armadilha foi preparada de forma oculta, sem que a vítima pudesse notar. Essa é a característica do meio insidioso, do inciso III.
+:::
