@@ -1,0 +1,245 @@
+---
+id: pmd-pen-1-a21
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 21
+total: 21
+rotulo: Aula
+titulo: Prazo penal, frações da pena e legislação especial
+tempo: 60
+objetivos: Contar prazos penais no calendário comum ; Separar prazo penal de prazo processual ; Aplicar o desprezo das frações ; Usar as regras gerais do Código nas leis especiais
+cobre: 975-1:21
+---
+# Introdução
+
+Um condenado se apresenta no presídio às 23h50 do dia 10. Para o relógio, cumpriu dez minutos naquele dia. Para o Código Penal, cumpriu o **dia inteiro**. É a contagem mais generosa do Direito, e nenhuma academia de ginástica aceita a mesma tese na hora de cobrar a mensalidade.
+
+Os arts. 10, 11 e 12 encerram a parte de aplicação da lei penal. São curtos e tratam de conta, sobra e alcance. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Prazo penal**: **inclui** o dia do começo (CP, art. 10).
+- **Prazo processual penal**: **exclui** o dia do começo e inclui o do vencimento (CPP, art. 798, § 1º).
+- Prazo penal **não** se prorroga por fim de semana ou feriado.
+- Contagem pelo **calendário comum**: mês é mês, tenha 28 ou 31 dias.
+- **Frações de dia** na pena e **frações da moeda** na multa: **desprezadas** (art. 11).
+- **Regras gerais** do Código valem para as **leis especiais**, salvo regra diversa (art. 12).
+:::
+
+# Prazo penal
+
+:::doc Código Penal, art. 10
+Art. 10 - O dia do **começo inclui-se** no cômputo do prazo. Contam-se os dias, os meses e os anos pelo **calendário comum**.
+:::
+
+São penais os prazos que afetam a **liberdade** ou o **direito de punir**:
+
+- cumprimento de **pena**;
+- **prescrição** (arts. 109 e seguintes);
+- **decadência** (art. 103);
+- período de prova do **sursis** e do **livramento condicional**.
+
+## Como contar
+
+No calendário comum, conta-se de uma data até a **véspera** da data correspondente.
+
+| Prazo | Começa | Termina |
+|---|---|---|
+| **5 dias** | 10 de março | **14** de março |
+| **1 mês** | 10 de março | **9** de abril |
+| **6 meses** | 10 de março | **9** de setembro |
+| **1 ano** | 10 de março de 2026 | **9** de março de 2027 |
+
+
+:::macete Mesmo número menos um
+Em prazo penal de **mês** ou **ano**, ache o mesmo dia no mês ou ano final e **volte um**. Começou no dia 10, acaba no dia **9**.
+:::
+
+:::exemplo Um mês em fevereiro
+Pena de **1 mês** iniciada em **1º de fevereiro de 2027** termina em **28 de fevereiro**: 28 dias. Iniciada em **1º de março**, termina em **31 de março**: 31 dias. O tempo real muda, e a pena é a mesma. O calendário comum não faz a conta de 30 em 30.
+:::
+
+:::pegadinha Domingo não estica prazo penal
+O prazo **penal** termina no dia em que terminar, ainda que seja **domingo** ou **feriado**. Prorrogar para o primeiro dia útil é regra do prazo **processual**.
+:::
+
+:::cp ce
+Iniciado o cumprimento de pena de seis meses em 15 de janeiro, o término ocorre em 14 de julho do mesmo ano.
+= C | Certo. O dia 15 de janeiro é contado (art. 10 do CP). Por isso, os seis meses se completam na véspera do dia 15 de julho.
+:::
+
+:::cp me
+A vítima de crime que depende de representação, sem relação com violência doméstica, soube quem era o autor em 20 de abril de 2026. O prazo de seis meses termina em
+a) 17 de outubro de 2026.
+b) 19 de outubro de 2026.
+c) 20 de outubro de 2026.
+d) 21 de outubro de 2026.
+e) 30 de outubro de 2026.
+= B | A decadência é prazo penal. Conta-se o próprio dia 20 de abril, e o prazo se esgota em 19 de outubro. Na violência doméstica contra a mulher, desde a Lei nº 15.438/2026, são doze meses (CP, art. 103, parágrafo único).
+:::
+
+# Prazo processual: outra conta
+
+:::doc Código de Processo Penal, art. 798, §§ 1º e 3º
+§ 1º Não se computará no prazo o **dia do começo**, incluindo-se, porém, o do **vencimento**.[[br]]§ 3º O prazo que terminar em **domingo ou dia feriado** considerar-se-á **prorrogado** até o dia útil imediato.
+:::
+
+| | Prazo **penal** | Prazo **processual** penal |
+|---|---|---|
+| Dia do começo | **inclui** | **exclui** |
+| Termina em feriado | termina **mesmo assim** | **prorroga** |
+| Base | CP, art. **10** | CPP, art. **798** |
+| Exemplos | pena, prescrição, decadência | recurso, resposta à acusação |
+| Lógica | encurta: favorece a **liberdade** | alonga: favorece a **defesa** |
+
+:::macete Pena inclui, processo exclui
+As duas contas favorecem o **réu**. Na **pena**, contar logo faz o prazo **acabar antes**. No **processo**, começar depois dá **mais tempo** para recorrer.
+:::
+
+:::exemplo Cinco dias, duas respostas
+Marco inicial: **segunda-feira, dia 2**. Prazo **penal** de 5 dias: conta o dia 2 e termina no dia **6**, sexta. Prazo **processual** de 5 dias: começa no dia 3 e termina no dia **7**, sábado. Sem expediente, vai para a **segunda-feira, dia 9**.
+:::
+
+
+Desde a Lei nº **14.365/2022**, os prazos processuais penais ficam **suspensos** entre **20 de dezembro e 20 de janeiro**, salvo nos casos de réu **preso**, da **Lei Maria da Penha** e de medidas **urgentes** (CPP, art. 798-A). Os prazos **penais** seguem correndo.
+
+:::atencao Prisão temporária
+Na prisão **temporária**, o dia do cumprimento do mandado **entra** na conta (Lei nº 7.960/1989, art. 2º, § 8º). A regra é igual à do Código Penal, porque está em jogo a **liberdade**.
+:::
+
+:::cp ce
+No processo penal, o prazo para recorrer inclui o dia da intimação.
+= E | Errado. É prazo processual. O art. 798, § 1º, do CPP exclui o dia do começo e inclui o do vencimento.
+:::
+
+:::cp me
+Compare as duas formas de contagem e assinale a alternativa correta.
+a) Prazo penal exclui o dia do começo, e prazo processual o inclui.
+b) Os dois prazos se prorrogam quando terminam em feriado.
+c) A prescrição segue a regra de contagem do Código de Processo Penal.
+d) O recesso de fim de ano suspende o cumprimento da pena.
+e) Prazo penal que termina em domingo não se prorroga.
+= E | A prorrogação está no art. 798, § 3º, do CPP e vale só para prazos processuais. A prescrição tem natureza penal, e a pena não tira férias.
+:::
+
+# Frações: o que sobra vai embora
+
+:::doc Código Penal, art. 11
+Art. 11 - Desprezam-se, nas penas privativas de liberdade e nas restritivas de direitos, as **frações de dia**, e, na pena de multa, as **frações de cruzeiro**.
+:::
+
+"Cruzeiro" é a moeda de 1984. Hoje se lê **real**: desprezam-se os **centavos**.
+
+| Conta | Resultado bruto | Pena final |
+|---|---|---|
+| 40 dias, aumentados de um terço | 53,33 dias | **53 dias** |
+| 5 meses, aumentados de um sexto | 5 meses e 25 dias | **5 meses e 25 dias** |
+| Multa de R$ 1.237,85 | R$ 1.237,85 | **R$ 1.237,00** |
+
+
+:::pegadinha Fração de mês não se joga fora
+O artigo despreza a fração de **dia**. Meio **mês** não some: vira **15 dias**. Item que manda ignorar frações de mês ou de ano está errado.
+:::
+
+:::exemplo Meio dia a menos
+A conta do juiz fecha em 2 anos, 4 meses e **10 dias e meio**. A pena é de 2 anos, 4 meses e **10 dias**. O meio dia desaparece, **em favor** do réu. Nunca se arredonda para cima.
+:::
+
+:::cp ce
+Se o cálculo da pena resultar em 53 dias e oito horas, o juiz deve fixá-la em 54 dias.
+= E | Errado. As frações de dia são desprezadas (art. 11 do CP). A pena é de 53 dias.
+:::
+
+# Regras gerais e leis especiais
+
+:::doc Código Penal, art. 12
+Art. 12 - As **regras gerais** deste Código aplicam-se aos fatos incriminados por **lei especial**, **se esta não dispuser de modo diverso**.
+:::
+
+A **Parte Geral** (arts. 1º a 120) funciona como o manual comum de todos os crimes, estejam no Código ou fora dele. A lei especial só o afasta quando traz **regra própria**.
+
+| Lei especial | Assunto | O que vale |
+|---|---|---|
+| **Desarmamento** (10.826/2003) | dolo, erro, concurso de pessoas | **Código Penal**: ela não trata disso |
+| **Contravenções** (DL 3.688/1941) | tentativa | regra **própria**: **não** é punível (art. 4º) |
+| **Crimes ambientais** (9.605/1998) | *sursis* | regra **própria**: pena de até **3 anos** (art. 16); no Código, em regra, até **2** (art. 77) |
+| **Código Penal Militar** | quase tudo | tem **Parte Geral própria** |
+
+:::exemplo Drogas e tentativa
+A Lei de Drogas não define o que é **tentativa** nem **concurso de pessoas**. Para saber como punir quem ajudou o traficante a esconder a carga, o juiz abre o **Código Penal**, art. 29. Já a pena de **multa** do tráfico tem quantidade própria na lei especial, bem acima do teto de 360 dias-multa do Código. Prevalece a **especial**.
+:::
+
+:::cp me
+Uma lei especial cria crimes e nada diz sobre a tentativa. Nesse caso,
+a) a tentativa desses crimes não pode ser punida.
+b) o juiz deve criar regra por analogia.
+c) aplica-se a regra do art. 14 do Código Penal.
+d) aplica-se a Lei das Contravenções Penais.
+e) é preciso esperar regulamento.
+= C | É o art. 12 do CP: as regras gerais suprem o silêncio da lei especial. Só haveria regra diferente se a própria lei a trouxesse.
+:::
+
+# Resumo em pontos-chave
+
+- **Art. 10**: prazo penal **inclui** o dia do começo. Calendário comum.
+- Mês e ano: termina na **véspera** do dia correspondente.
+- Pena, prescrição e decadência: prazo **penal**. Não prorroga.
+- **CPP, art. 798**: exclui o começo, inclui o fim, prorroga em domingo e feriado.
+- Prisão temporária: inclui o dia do **cumprimento** do mandado.
+- **Art. 11**: desprezam-se frações de **dia** e de **real**. Fração de mês vira dias.
+- **Art. 12**: Parte Geral vale para lei especial **sem** regra própria.
+- Exemplos de regra própria: tentativa de contravenção e *sursis* ambiental.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Quem é recolhido à prisão às 23h30 para cumprir pena tem esse dia contado por inteiro.
+= C | Certo. O dia do começo entra no cômputo, e a fração de dia não é calculada. Conta-se o dia todo.
+:::
+
+:::cp me
+Pena de um ano, com início em 5 de agosto de 2026, termina em
+a) 4 de agosto de 2027.
+b) 5 de agosto de 2027.
+c) 6 de agosto de 2027.
+d) 30 de julho de 2027.
+e) 31 de julho de 2027.
+= A | O dia 5 de agosto de 2026 é o primeiro da pena. O ano se completa na véspera da mesma data, em 4 de agosto de 2027.
+:::
+
+:::cp ce
+Na pena de multa, os centavos são desprezados.
+= C | Certo. O art. 11 do CP fala em frações de cruzeiro, moeda da época. A leitura atual é a de frações de real.
+:::
+
+:::cp me
+É prazo contado pela regra do art. 10 do Código Penal
+a) o da apelação.
+b) o da resposta à acusação.
+c) o dos embargos de declaração.
+d) o da prescrição.
+e) o do recurso em sentido estrito.
+= D | A prescrição atinge o direito de punir. Os demais são prazos de atos do processo, contados pelo art. 798 do CPP.
+:::
+
+:::cp ce
+As regras gerais do Código Penal aplicam-se à lei especial mesmo quando esta dispõe de modo diverso.
+= E | Errado. O art. 12 ressalva a regra própria da lei especial. É o caso da tentativa de contravenção, que não se pune.
+:::
+
+:::cp me
+O juiz calculou aumento de um terço sobre a pena de 20 dias de detenção. A pena final é de
+a) 20 dias.
+b) 25 dias.
+c) 26 dias.
+d) 27 dias.
+e) 30 dias.
+= C | Vinte dias mais um terço dão 26,66 dias. A fração de dia é desprezada, ainda que esteja mais perto do número seguinte.
+:::

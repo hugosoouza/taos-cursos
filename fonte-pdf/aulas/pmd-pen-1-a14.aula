@@ -1,0 +1,242 @@
+---
+id: pmd-pen-1-a14
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 14
+total: 21
+rotulo: Aula
+titulo: Lei penal no tempo: abolitio criminis e lei mais benéfica
+tempo: 60
+objetivos: Dominar os efeitos da abolitio criminis ; Diferenciar abolitio de continuidade normativo-típica ; Saber quem aplica a lei nova depois do trânsito em julgado ; Conhecer a proibição de combinar leis
+cobre: 975-1:14
+---
+# Introdução
+
+Em 2005, o adultério deixou de ser crime. Quem cumpria pena por isso saiu da cadeia, quem respondia a processo ficou livre dele, e a folha de antecedentes foi limpa. A dívida de aluguel do apartamento secreto, porém, continuou existindo. A lei penal nova apaga muita coisa, mas não tudo.
+
+Esta aula trata das duas leis que voltam no tempo: a que **extingue** o crime e a que **melhora** a situação. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- ***Abolitio criminis***: extingue a **punibilidade** (CP, art. 107, III).
+- Apaga os efeitos **penais**. Os **civis** ficam.
+- Lei mais benéfica alcança até condenação com **trânsito em julgado**.
+- Depois do trânsito, quem aplica é o juízo da **execução** (**Súmula 611** do STF).
+- **Combinar** a parte boa de duas leis: **proibido** (**Súmula 501** do STJ).
+- **Continuidade normativo-típica** **não** é *abolitio*.
+:::
+
+# Abolitio criminis
+
+:::doc Código Penal, art. 2º, caput
+Art. 2º - Ninguém pode ser punido por fato que lei posterior **deixa de considerar crime**, cessando em virtude dela a **execução** e os **efeitos penais** da sentença condenatória.
+:::
+
+| Fase em que o caso está | O que acontece |
+|---|---|
+| Inquérito | é **arquivado** |
+| Processo em andamento | declara-se **extinta a punibilidade** |
+| Condenado cumprindo pena | **solto**, a execução cessa |
+| Pena já cumprida | somem os efeitos penais, como a **reincidência** |
+
+## O que fica e o que some
+
+| Efeito | Depois da *abolitio* |
+|---|---|
+| Prisão e demais penas | **somem** |
+| Reincidência e maus antecedentes | **somem** |
+| Obrigação de **indenizar** a vítima | **fica** (efeito civil) |
+| Sentença como **título** para cobrar no cível | **fica** |
+
+:::macete Pena vai, conta fica
+A *abolitio* rasga a **ficha criminal**, e não o **boleto**. Efeito penal some. Efeito civil permanece.
+:::
+
+:::exemplo Batida e indenização
+Condenado definitivamente por um crime de dano, Otto devia R$ 8 mil à vítima. Uma lei nova deixa de considerar aquela conduta crime. Otto não cumpre mais pena e volta a ser **primário**. A vítima, com a sentença em mãos, continua podendo **cobrar** os R$ 8 mil.
+:::
+
+:::pegadinha Natureza da *abolitio*
+O Código a trata como causa de **extinção da punibilidade** (art. 107, III). Parte da doutrina diz que ela exclui a própria **tipicidade**. Em item que siga o texto da lei, a resposta é **extinção da punibilidade**.
+:::
+
+:::cp me
+Uma lei nova deixa de considerar crime o fato pelo qual Vera foi condenada definitivamente. Em relação a Vera,
+a) cessa a execução, mas permanece a reincidência.
+b) cessam a execução e os efeitos penais, permanecendo a obrigação de reparar o dano.
+c) cessam todos os efeitos, inclusive os civis.
+d) nada muda, porque há trânsito em julgado.
+e) a pena é reduzida à metade.
+= B | É o art. 2º, caput, do CP. O trânsito em julgado não impede o benefício, e a extinção atinge só o que é penal.
+:::
+
+:::cp ce
+A *abolitio criminis* faz desaparecer a reincidência que decorreria da condenação.
+= C | Certo. A reincidência é efeito penal da sentença, e o art. 2º do CP manda cessar esses efeitos.
+:::
+
+# Continuidade normativo-típica
+
+Revogar um **artigo** não é o mesmo que revogar o **crime**. Às vezes a conduta só muda de endereço: sai de um artigo e entra em outro. A proibição **continua**.
+
+| Antes | Depois | O que houve |
+|---|---|---|
+| **Atentado violento ao pudor** (art. 214) | dentro do **estupro** (art. 213), pela Lei nº 12.015/2009 | **continuidade** |
+| **Contrabando** no art. 334 | art. **334-A**, pela Lei nº 13.008/2014 | **continuidade** |
+| **Feminicídio** como qualificadora (art. 121, § 2º, VI) | crime **autônomo** (art. 121-A), pela Lei nº 14.994/2024 | **continuidade** |
+| **Adultério** (art. 240) | nada, pela Lei nº 11.106/2005 | ***abolitio criminis*** |
+| **Sedução** (art. 217, na redação antiga) | nada, pela Lei nº 11.106/2005 | ***abolitio criminis*** |
+
+:::macete Duas exigências para haver *abolitio*
+1. O **artigo** foi revogado. 2. A **conduta** não está em **nenhum** outro artigo. Se só a primeira aconteceu, há continuidade.
+:::
+
+:::exemplo Endereço novo, pena velha
+Um feminicídio cometido em **2023** estava no art. 121, § 2º, VI, com pena de **12 a 30** anos. O inciso foi revogado em 2024, e a conduta foi para o art. 121-A, com **20 a 40**. O autor **não** se livra: houve continuidade. Mas a pena nova é mais grave e **não** o alcança. Ele responde pela pena da época do fato.
+:::
+
+:::cp ce
+A revogação do art. 214 do Código Penal, em 2009, tornou atípicas as condutas antes chamadas de atentado violento ao pudor.
+= E | Errado. Elas passaram para o art. 213, no conceito ampliado de estupro. É caso de continuidade normativo-típica.
+:::
+
+# Lei que melhora
+
+:::doc Código Penal, art. 2º, parágrafo único
+Parágrafo único - A lei posterior, que **de qualquer modo favorecer** o agente, aplica-se aos **fatos anteriores**, ainda que decididos por sentença condenatória **transitada em julgado**.
+:::
+
+"De qualquer modo" é expressão larga: pena menor, regime mais leve, nova **causa de diminuição**, exclusão de **qualificadora**, prescrição mais curta, transformação de crime em contravenção.
+
+:::juris Faca no roubo: a lei que foi e voltou
+- **Até abril de 2018**: roubo com **qualquer arma** tinha aumento de um terço até metade.
+- **Lei nº 13.654/2018**: retirou a **arma branca** da causa de aumento. Foi **mais benéfica** e retroagiu.
+- **Lei nº 13.964/2019**, em vigor em **janeiro de 2020**: devolveu a arma branca ao aumento (art. 157, § 2º, VII). É **mais grave** e **não** retroage.
+:::
+
+## Lei intermediária
+
+A história da faca mostra a **lei intermediária**. O fato ocorreu sob a lei **A**, a sentença sai sob a lei **C**, e no meio existiu a lei **B**, mais branda. Aplica-se a **B**. Ela **retroage** ao fato e **ultra-age** até a sentença. A doutrina chama esse duplo movimento de **dupla extra-atividade**.
+
+:::exemplo Três leis, uma faca
+Roubo com faca em **2017**, sentença em **2021**. Lei do fato: aumento. Lei do meio (2018 a 2019): **sem** aumento. Lei da sentença: aumento. O juiz aplica a **do meio**, a mais favorável, embora ela não vigorasse nem no crime nem no julgamento.
+:::
+
+:::cp me
+Um crime foi praticado sob a lei X, com pena de 2 a 8 anos. Durante o processo vigorou a lei Y, de 1 a 4 anos. Na sentença, vigorava a lei Z, de 3 a 9 anos. O juiz deve aplicar
+a) a lei X, por ser a do dia do fato.
+b) a lei Z, por ser a do dia da sentença.
+c) a lei Y, que retroage ao fato e continua produzindo efeitos depois de revogada.
+d) a média entre as três leis.
+e) a lei X no mínimo e a lei Y no máximo.
+= C | É a lei intermediária mais favorável. O último caminho citado, de misturar limites de leis diferentes, seria combinação, vedada pelos tribunais.
+:::
+
+# Quem aplica a lei mais benéfica
+
+| Momento | Quem aplica |
+|---|---|
+| Processo em **primeiro grau** | o **juiz** da causa |
+| Processo em **recurso** | o **tribunal** |
+| Depois do **trânsito em julgado** | o juízo da **execução** |
+
+:::doc STF, Súmula 611
+**Transitada em julgado** a sentença condenatória, compete ao **juízo das execuções** a aplicação de lei mais benigna.
+:::
+
+:::atencao Não precisa de revisão criminal
+A lei mais benigna não depende de **revisão criminal**. Basta um pedido ao juiz da execução, e ele pode agir **de ofício** (LEP, art. 66, I).
+:::
+
+:::cp ce
+Depois do trânsito em julgado, a aplicação da lei penal mais benigna depende de revisão criminal julgada pelo tribunal.
+= E | Errado. A Súmula 611 do STF entrega essa tarefa ao juízo das execuções, por simples decisão no processo de execução.
+:::
+
+# Combinar leis: não pode
+
+Às vezes a lei nova é melhor em um ponto e pior em outro. A **Lei nº 11.343/2006** aumentou a pena mínima do tráfico de **3** para **5** anos, mas criou uma **redução** para o traficante primário e eventual (art. 33, § 4º). As defesas pediam a pena **velha** com a redução **nova**.
+
+:::doc STJ, Súmula 501
+É cabível a aplicação retroativa da Lei n. 11.343/2006, desde que o resultado da incidência das suas disposições, **na íntegra**, seja mais favorável ao réu do que o advindo da aplicação da Lei n. 6.368/1976, sendo **vedada a combinação de leis**.
+:::
+
+O STF chegou à mesma conclusão no RE **600.817**: o juiz que mistura duas leis cria uma **terceira**, e legislar não é tarefa dele. O caminho certo é **comparar os resultados** e ficar com **uma** lei inteira.
+
+:::macete Nem salada nem rodízio
+Escolha **um** prato e coma inteiro. Pegar o melhor pedaço de cada lei é o que os tribunais proíbem.
+:::
+
+:::cp ce
+O juiz pode aplicar a pena mínima da lei antiga com a causa de diminuição criada pela lei nova, se isso favorecer o réu.
+= E | Errado. É a combinação de leis, vedada pela Súmula 501 do STJ e pelo STF no RE 600.817. Compara-se o resultado de cada lei, aplicada por inteiro.
+:::
+
+# E a mudança de jurisprudência?
+
+O art. 2º fala em **lei**. Decisão judicial que muda de entendimento não é lei nova, e a regra da retroatividade não se aplica de modo automático. A exceção mais lembrada é a decisão do STF com efeito **vinculante**: se o Tribunal declara que certa conduta não é crime, o efeito alcança os casos anteriores, na forma que ele fixar.
+
+# Resumo em pontos-chave
+
+- ***Abolitio criminis***: CP, arts. 2º e 107, III. Extingue a punibilidade.
+- Somem **efeitos penais**. Ficam os **civis**.
+- **Continuidade normativo-típica**: artigo revogado, conduta mantida em outro (arts. 214 e 213; 334 e 334-A).
+- ***Lex mitior***: retroage mesmo com **trânsito em julgado**.
+- **Lei intermediária** mais branda: dupla extra-atividade.
+- Após o trânsito: juízo da **execução** (Súmula 611 do STF).
+- **Combinação de leis**: vedada (Súmula 501 do STJ; RE 600.817).
+- Arma branca no roubo: saiu em 2018, voltou em 2020.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A lei posterior que favorece o agente não se aplica aos fatos já decididos por sentença transitada em julgado.
+= E | Errado. O parágrafo único do art. 2º diz o contrário: a lei benéfica alcança também as condenações definitivas.
+:::
+
+:::cp me
+A *abolitio criminis*, segundo o Código Penal, é causa de
+a) exclusão da culpabilidade.
+b) exclusão da ilicitude.
+c) diminuição da pena.
+d) suspensão condicional da pena.
+e) extinção da punibilidade.
+= E | Está no art. 107, III. A discussão doutrinária sobre a tipicidade existe, mas o texto do Código é esse.
+:::
+
+:::cp ce
+A lei que retirou a arma branca das causas de aumento do roubo, em 2018, beneficiou quem havia roubado com faca antes dela.
+= C | Certo. Foi *novatio legis in mellius*. A volta do aumento, pela Lei nº 13.964/2019, só vale para fatos posteriores.
+:::
+
+:::cp me
+Em 2024, o feminicídio deixou de ser qualificadora do homicídio e passou a crime autônomo. Quanto aos fatos de 2022, ocorreu
+a) continuidade normativo-típica, com aplicação da pena da época do fato.
+b) *abolitio criminis*, com extinção da punibilidade.
+c) retroatividade da pena nova, por se tratar do mesmo crime.
+d) combinação obrigatória das duas leis.
+e) transformação do fato em homicídio simples.
+= A | A conduta seguiu proibida em outro artigo, o que afasta a *abolitio*. Como a pena nova é mais alta, ela não volta para fatos anteriores.
+:::
+
+:::cp ce
+Com a *abolitio criminis*, a vítima perde o direito de cobrar a indenização fixada na sentença.
+= E | Errado. A indenização é efeito civil. O art. 2º do CP só faz cessar a execução e os efeitos penais.
+:::
+
+:::cp me
+Assinale a alternativa que traz situação de *abolitio criminis*.
+a) A passagem do contrabando do art. 334 para o art. 334-A.
+b) A inclusão do atentado violento ao pudor no crime de estupro.
+c) A redução da pena de um crime que continua existindo.
+d) A revogação do adultério, sem previsão da conduta em outro tipo.
+e) A criação de causa de aumento para o roubo com faca.
+= D | Só ali a conduta ficou fora de qualquer tipo penal. O A e o B são continuidade normativo-típica, o C é *lex mitior* e o E é *lex gravior*.
+:::

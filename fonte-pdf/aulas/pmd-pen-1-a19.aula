@@ -1,0 +1,233 @@
+---
+id: pmd-pen-1-a19
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 19
+total: 21
+rotulo: Aula
+titulo: Extraterritorialidade hipercondicionada, pena no estrangeiro e imunidades
+tempo: 60
+objetivos: Aplicar o art. 7º, § 3º ; Diferenciar os efeitos da pena cumprida no exterior ; Distinguir imunidade de diplomata e de cônsul ; Reconhecer as imunidades parlamentares e saber agir na ocorrência
+cobre: 975-1:19
+---
+# Introdução
+
+Blitz no Eixo Monumental, sexta à noite. O condutor baixa o vidro, exala um hálito de festa e mostra um documento do corpo diplomático. No carro seguinte, outro condutor avisa que é vereador e que "não pode ser preso". Um deles tem razão. O bom policial sabe qual antes de tocar nas algemas.
+
+A aula fecha a lei penal no espaço com a última forma de extraterritorialidade e depois trata das **pessoas** que a lei protege pelo cargo. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Hipercondicionada**: **estrangeiro** contra **brasileiro**, fora do Brasil (CP, art. 7º, § 3º).
+- Exige as **cinco** condições do § 2º e **mais duas**: sem **extradição** e com **requisição** do Ministro da Justiça.
+- Pena cumprida lá fora: penas **diversas**, **atenua**; penas **idênticas**, **computa** (art. 8º).
+- **Diplomata**: imunidade penal **ampla**. **Cônsul**: só pelos atos da **função**.
+- **Deputado e senador**: imunidade **material** e **formal**. **Vereador**: só **material**.
+:::
+
+# Hipercondicionada
+
+:::doc Código Penal, art. 7º, § 3º
+§ 3º - A lei brasileira aplica-se também ao crime cometido por **estrangeiro** contra **brasileiro** fora do Brasil, se, **reunidas as condições previstas no parágrafo anterior**:[[br]]a) **não foi pedida** ou **foi negada** a **extradição**;[[br]]b) houve **requisição do Ministro da Justiça**.
+:::
+
+O nome diz tudo: condição sobre condição. São as **cinco** do § 2º e as **duas** do § 3º. O princípio é o da **nacionalidade passiva**, pois o que liga o caso ao Brasil é a **vítima**.
+
+:::exemplo A turista e o agressor
+Em Roma, um italiano fere gravemente uma turista brasileira e foge. Meses depois, ele **entra** no Brasil. O fato é crime nos dois países, admite extradição e não foi julgado. A Itália **não pediu** a extradição. Falta uma peça: a **requisição** do Ministro da Justiça. Com ela, a lei brasileira se aplica.
+:::
+
+| | **Condicionada** | **Hipercondicionada** |
+|---|---|---|
+| Autor | **brasileiro** (alínea b) | **estrangeiro** |
+| Vítima | qualquer pessoa | **brasileiro** |
+| Condições | 5 | 5 + 2 |
+| Ministro da Justiça | não participa | tem de **requisitar** |
+
+:::cp me
+Fora do Brasil, um estrangeiro comete roubo contra um brasileiro. Além das condições do art. 7º, § 2º, a aplicação da lei brasileira depende de
+a) pedido da vítima e autorização do STF.
+b) condenação prévia no estrangeiro.
+c) que a extradição tenha sido concedida.
+d) extradição não pedida ou negada e requisição do Ministro da Justiça.
+e) que o autor passe a residir no Brasil.
+= D | São as duas exigências do § 3º. Se a extradição for concedida, o autor será julgado no outro país, e a lei brasileira perde o motivo de atuar.
+:::
+
+# Pena cumprida no estrangeiro
+
+:::doc Código Penal, art. 8º
+Art. 8º - A pena cumprida no estrangeiro **atenua** a pena imposta no Brasil pelo mesmo crime, quando **diversas**, ou nela é **computada**, quando **idênticas**.
+:::
+
+| Penas | Exemplo | Efeito |
+|---|---|---|
+| **Idênticas** | 3 anos de prisão lá, 8 de prisão aqui | **desconta**: faltam **5** |
+| **Diversas** | multa lá, prisão aqui | o juiz **atenua** a pena daqui |
+
+
+:::macete Igual desconta, diferente dá desconto
+Pena **igual**: **conta** certa, um dia por um dia. Pena **diferente**: um **abatimento** que o juiz calcula.
+:::
+
+O artigo interessa sobretudo à extraterritorialidade **incondicionada**. Na condicionada, quem cumpriu a pena lá fora já não responde aqui (art. 7º, § 2º, d).
+
+:::juris STF e a dupla punição entre países
+No HC **171.118** (2ª Turma, 2019), o STF trancou ação penal contra pessoa já julgada na **Suíça** pelos **mesmos fatos**. Entendeu que os tratados de direitos humanos proíbem nova persecução também **entre países**. Se o item cobrar o **texto do Código**, siga os arts. 7º, § 1º, e 8º. Se citar o **STF**, lembre-se desse precedente.
+:::
+
+:::cp ce
+Se as penas forem idênticas, a cumprida no estrangeiro é computada na pena imposta no Brasil pelo mesmo crime.
+= C | Certo. É a parte final do art. 8º do CP. Sendo diversas, a pena estrangeira apenas atenua a brasileira.
+:::
+
+# Imunidade diplomática
+
+Está na **Convenção de Viena de 1961** (Decreto nº 56.435/1965). Não é privilégio pessoal: serve para que a **missão** funcione sem pressão do país em que está.
+
+:::doc Convenção de Viena sobre Relações Diplomáticas, arts. 29 e 31
+Art. 29. A pessoa do agente diplomático é **inviolável**. Não poderá ser objeto de **nenhuma forma de detenção ou prisão**. [...][[br]]Art. 31. 1. O agente diplomático gozará de **imunidade de jurisdição penal** do Estado acreditado. [...]
+:::
+
+Dois nomes confundem a leitura. **Acreditante** é o país que **envia** o diplomata. **Acreditado** é o que **recebe**.
+
+| Pessoa | Imunidade penal |
+|---|---|
+| **Agente diplomático** | **ampla**, na função ou fora dela |
+| **Família** que vive com ele | **ampla**, se não for **nacional** do país que recebe |
+| **Pessoal administrativo e técnico** da missão | **ampla**, se não for nacional nem residente permanente |
+| **Pessoal de serviço** da missão | só pelos atos da **função** |
+| **Diplomata que é nacional** do país que recebe | só pelos atos **oficiais** |
+
+- O diplomata **continua sujeito** à lei do **seu país** (art. 31, item 4).
+- Quem pode **renunciar** à imunidade é o **Estado acreditante**, e **nunca** o próprio diplomata. A renúncia é sempre **expressa** (art. 32).
+- Ele **não é obrigado** a depor como testemunha (art. 31, item 2).
+
+:::exemplo O carro do corpo diplomático
+Confirmada a condição de diplomata, o condutor alcoolizado **não** pode ser preso nem forçado ao teste. A guarnição **impede** que ele siga dirigindo, cuida da segurança da via, registra tudo e comunica a autoridade, para que o Ministério das Relações Exteriores trate com a missão.
+:::
+
+:::cp ce
+O agente diplomático pode renunciar à própria imunidade penal, desde que o faça por escrito.
+= E | Errado. A renúncia cabe ao Estado acreditante, aquele que ele representa, e tem de ser expressa (Convenção de Viena de 1961, art. 32).
+:::
+
+# Cônsul não é diplomata
+
+O cônsul cuida de passaportes, vistos e documentos. A sua proteção vem da **Convenção de Viena de 1963** (Decreto nº 61.078/1967) e é menor.
+
+| | **Agente diplomático** | **Cônsul** |
+|---|---|---|
+| Convenção | **1961** | **1963** |
+| Imunidade penal | **ampla** | só pelos atos no **exercício das funções** |
+| Prisão antes da condenação | **nunca** | em **crime grave**, por **decisão judicial** |
+| Família | protegida | **sem** imunidade penal |
+
+:::macete Diplomata completo, cônsul no expediente
+O **D**iplomata está coberto o **D**ia inteiro. O **C**ônsul, no que faz pelo **C**argo.
+:::
+
+:::cp me
+Um cônsul estrangeiro agride o vizinho em uma briga de condomínio em Brasília. Quanto a esse fato, ele
+a) tem imunidade absoluta, igual à do embaixador.
+b) responde perante a Justiça brasileira, pois a agressão não é ato da função consular.
+c) só responde se o próprio cônsul renunciar à imunidade.
+d) responde apenas com autorização do Senado Federal.
+e) não responde, porque o condomínio é extensão do consulado.
+= B | A imunidade consular é funcional (Convenção de 1963, art. 43). A briga de vizinhos é ato da vida privada.
+:::
+
+# Imunidades parlamentares
+
+| Imunidade | Conteúdo (CF, art. 53) |
+|---|---|
+| **Material** (inviolabilidade) | não responde, civil e penalmente, por **opiniões, palavras e votos** ligados ao mandato |
+| **Formal**, quanto à **prisão** | desde a **diplomação**, só **flagrante de crime inafiançável**; autos à Casa em **24 horas** |
+| **Formal**, quanto ao **processo** | a Casa pode **sustar** a ação por crime ocorrido **após a diplomação** |
+
+| Quem | Material | Formal |
+|---|---|---|
+| **Deputado federal e senador** | sim | sim |
+| **Deputado estadual e distrital** (arts. 27, § 1º, e 32, § 3º) | sim | sim |
+| **Vereador** (art. 29, VIII) | sim, no **mandato** e no **Município** | **não** |
+
+:::pegadinha Vereador preso em flagrante
+O vereador da blitz errou. Ele pode ser preso em flagrante por **qualquer** crime, afiançável ou não. O que a Constituição protege é a sua **palavra**, ligada ao mandato e dentro do Município.
+:::
+
+- A imunidade **não alcança o corréu** que não é parlamentar (Súmula **245** do STF).
+- Ela **subsiste** no **estado de sítio**. Só pode ser suspensa pelo voto de **dois terços** da Casa, por atos praticados **fora** do Congresso e incompatíveis com a medida (CF, art. 53, § 8º).
+
+:::cp ce
+Deputado distrital pode ser preso em flagrante por crime afiançável, como qualquer cidadão.
+= E | Errado. O art. 32, § 3º, da Constituição estende a ele as regras dos parlamentares. Desde a diplomação, só cabe prisão em flagrante de crime inafiançável.
+:::
+
+## E o Presidente da República
+
+Ele não pode ser **preso** por crime comum antes da **sentença condenatória** e não responde, durante o mandato, por atos **estranhos** à função (CF, art. 86, §§ 3º e 4º).
+
+# Resumo em pontos-chave
+
+- **Art. 7º, § 3º**: estrangeiro contra brasileiro. Condições do § 2º, mais extradição não pedida ou negada e **requisição do Ministro da Justiça**.
+- **Art. 8º**: diversas, **atenua**; idênticas, **computa**.
+- STF, HC **171.118**: vedada a dupla persecução entre países pelos mesmos fatos.
+- **Diplomata**: não pode ser preso; família protegida; renúncia só pelo **Estado acreditante**.
+- **Cônsul**: atos da função; prisão em crime grave, por ordem judicial.
+- **Parlamentares** federais, estaduais e distritais: imunidade material e formal.
+- **Vereador**: só material, no mandato e no Município.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O crime cometido no exterior por estrangeiro contra brasileiro sujeita-se à lei brasileira de forma incondicionada.
+= E | Errado. É a hipótese mais exigente de todas: as cinco condições do § 2º, extradição não pedida ou negada e requisição do Ministro da Justiça.
+:::
+
+:::cp me
+Durante patrulhamento, policiais flagram um vereador da cidade cometendo furto. O vereador
+a) só pode ser preso se o crime for inafiançável.
+b) só pode ser preso com licença da Câmara Municipal.
+c) pode ser preso em flagrante, pois não tem imunidade formal.
+d) deve ser apenas notificado, em razão da imunidade formal.
+e) só responde depois do fim do mandato.
+= C | A Constituição lhe garante somente a inviolabilidade por opiniões, palavras e votos (art. 29, VIII). Furto não é opinião.
+:::
+
+:::cp ce
+A esposa de embaixador estrangeiro, que vive com ele e não é brasileira, também goza de imunidade penal no Brasil.
+= C | Certo. O art. 37 da Convenção de 1961 estende a imunidade aos familiares que vivem com o agente e não são nacionais do país que recebe.
+:::
+
+:::cp me
+Condenado no exterior a dois anos de prisão, já cumpridos, por crime contra a fé pública da União, Tales foi condenado no Brasil, pelo mesmo crime, a cinco anos de reclusão. Pelo Código Penal,
+a) nada mais cumpre, porque já foi punido.
+b) cumpre cinco anos, sem abatimento algum.
+c) cumpre sete anos, pela soma das penas.
+d) tem a pena convertida em multa.
+e) cumpre três anos, pois a pena idêntica é computada.
+= E | É crime do art. 7º, I, b, punível aqui apesar da condenação lá fora. Como as duas penas são privativas de liberdade, desconta-se o tempo cumprido (art. 8º).
+:::
+
+
+:::cp ce
+A imunidade material de deputado federal protege opiniões, palavras e votos relacionados ao exercício do mandato.
+= C | Certo. É a inviolabilidade do art. 53, caput, da Constituição, civil e penal.
+:::
+
+:::cp me
+Assinale a alternativa correta sobre as imunidades.
+a) O Estado acreditante pode renunciar à imunidade do seu diplomata, de forma expressa.
+b) O cônsul não pode ser preso em nenhuma hipótese.
+c) O corréu de deputado também recebe a imunidade parlamentar.
+d) O diplomata que comete crime no Brasil fica livre também da lei do seu país.
+e) A imunidade do vereador vale em todo o território nacional.
+= A | É o art. 32 da Convenção de 1961. O B ignora o crime grave; o C, a Súmula 245 do STF; o D, o art. 31, item 4; e o E, o limite do Município.
+:::

@@ -1,0 +1,240 @@
+---
+id: pmd-pen-1-a10
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 10
+total: 21
+rotulo: Aula
+titulo: Interpretação da lei penal e analogia
+tempo: 60
+objetivos: Classificar a interpretação quanto ao sujeito, ao modo e ao resultado ; Reconhecer a interpretação analógica pela fórmula da lei ; Separar interpretação extensiva, interpretação analógica e analogia ; Saber quando a analogia é proibida
+cobre: 975-1:10
+---
+# Introdução
+
+"Arma" inclui um taco de beisebol? "Casa" inclui quarto de hotel ocupado? "Outro meio cruel" abrange o quê? A lei usa palavras, e palavras têm bordas. **Interpretar** é descobrir até onde cada uma vai.
+
+Só que, em algum ponto, esticar a palavra vira **inventar** lei. Essa fronteira separa a interpretação, permitida, da analogia contra o réu, proibida. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Quanto ao **sujeito**: autêntica, doutrinária e jurisprudencial.
+- Quanto ao **modo**: gramatical, teleológica, histórica e sistemática.
+- Quanto ao **resultado**: declarativa, restritiva e extensiva.
+- **Exposição de motivos** do CP: interpretação **doutrinária**.
+- **Interpretação analógica**: a lei traz exemplos e uma **fórmula genérica**. Pode **prejudicar** o réu.
+- **Analogia**: **não há lei** para o caso. Só **a favor** do réu.
+:::
+
+# Quanto ao sujeito: quem interpreta
+
+| Espécie | Quem faz | Obriga? | Exemplo |
+|---|---|---|---|
+| **Autêntica** (legislativa) | o próprio **legislador** | **sim** | conceito de funcionário público (art. 327) |
+| **Doutrinária** (científica) | os **estudiosos** | não | livros, artigos, pareceres |
+| **Jurisprudencial** (judicial) | os **juízes e tribunais** | em regra não; **súmula vinculante** sim | decisões e súmulas |
+
+A **autêntica** pode ser **contextual**, feita na própria lei, ou **posterior**, feita por lei editada depois.
+
+:::pegadinha A exposição de motivos não é lei
+O texto que apresenta o Código Penal foi escrito pelos autores do projeto. Parece voz do legislador, mas **não foi votado** como lei. Por isso a doutrina o classifica como interpretação **doutrinária**.
+:::
+
+:::cp ce
+O conceito de funcionário público trazido pelo art. 327 do Código Penal é exemplo de interpretação autêntica.
+= C | Certo. O próprio legislador, dentro da lei, esclareceu o termo. É a autêntica contextual.
+:::
+
+# Quanto ao modo: com que ferramenta
+
+| Método | Pergunta | Exemplo |
+|---|---|---|
+| **Gramatical** (literal) | o que as **palavras** dizem? | "matar alguém" exige pessoa |
+| **Teleológico** | para que a lei **serve**? | "casa" protege a intimidade, e alcança quarto de hotel ocupado |
+| **Histórico** | como o texto **surgiu**? | debates e projetos |
+| **Sistemático** | como se encaixa no **conjunto**? | ler um artigo com a Constituição |
+| **Progressivo** (evolutivo) | o que a palavra significa **hoje**? | "documento" e o arquivo digital |
+
+Os métodos se combinam. O **literal** é só o ponto de partida, e não o único aceito em Direito Penal.
+
+# Quanto ao resultado: onde se chega
+
+| Resultado | O que se conclui | Exemplo |
+|---|---|---|
+| **Declarativa** | a lei disse **o que queria** | "várias pessoas" significa mais de duas |
+| **Restritiva** | a lei disse **mais** do que queria; corta-se | "lesão" sem relevância fica fora |
+| **Extensiva** | a lei disse **menos** do que queria; amplia-se | "bigamia" (art. 235) alcança também quem se casa pela terceira vez |
+
+:::macete Disse mais, corta. Disse menos, estica
+**R**estritiva **r**eduz. **E**xtensiva **e**stica até o que a palavra comporta, sem sair do espírito da lei.
+:::
+
+:::atencao Extensiva contra o réu: há debate
+Parte da doutrina rejeita a extensiva que prejudica o acusado e invoca o *in dubio pro reo*. Outra parte a admite, porque ainda se trata de **interpretar** lei existente, e há decisões dos tribunais superiores nesse sentido. O que ninguém admite é a **analogia** contra o réu.
+:::
+
+:::cp me
+Concluir que a lei penal disse menos do que pretendia e ampliar o alcance de uma de suas palavras é interpretação
+a) restritiva.
+b) declarativa.
+c) extensiva.
+d) autêntica posterior.
+e) histórica.
+= C | A classificação usa o resultado. Se a lei disse demais, a interpretação restringe. Se o texto corresponde à vontade, ela apenas declara.
+:::
+
+:::cp ce
+Quanto ao resultado, a interpretação pode ser gramatical, teleológica ou sistemática.
+= E | Errado. Essas são espécies quanto ao modo. Quanto ao resultado, ela é declarativa, restritiva ou extensiva.
+:::
+
+# Interpretação analógica: a lei manda comparar
+
+Aqui a própria lei usa uma receita: **exemplos** mais uma **fórmula genérica**. O legislador não consegue listar tudo e avisa o juiz para incluir o que for **semelhante** aos exemplos.
+
+:::doc Código Penal, art. 121, § 2º, III
+III - com emprego de **veneno, fogo, explosivo, asfixia, tortura** ou outro **meio insidioso ou cruel**, ou de que possa resultar **perigo comum**;
+:::
+
+| Dispositivo | Exemplos | Fórmula genérica |
+|---|---|---|
+| **Art. 121, § 2º, I** | paga ou promessa de recompensa | "ou por outro **motivo torpe**" |
+| **Art. 121, § 2º, III** | veneno, fogo, explosivo, asfixia, tortura | "ou outro **meio insidioso ou cruel**" |
+| **Art. 121, § 2º, IV** | traição, emboscada, dissimulação | "ou outro **recurso que dificulte** ou torne impossível a defesa" |
+| **Art. 171, caput** | artifício, ardil | "ou qualquer **outro meio fraudulento**" |
+| **Art. 28, II** | álcool | "ou substância de **efeitos análogos**" |
+
+Como a ampliação está **prevista em lei**, ela pode ser usada **contra** o réu, sem ferir a legalidade.
+
+:::exemplo Formigas e crueldade
+Um homem amarra a vítima sobre um formigueiro até a morte. Formiga não está na lista do art. 121. O sofrimento prolongado, porém, é **meio cruel**, semelhante à tortura e ao fogo. A fórmula genérica alcança o caso, e o homicídio é **qualificado**.
+:::
+
+:::macete A palavrinha "outro"
+Exemplos seguidos de "**ou outro**", "**ou qualquer outro**" ou "**análogos**" quase sempre apontam para interpretação **analógica**.
+:::
+
+:::cp ce
+A interpretação analógica não pode ser aplicada em prejuízo do réu.
+= E | Errado. Pode, porque é a própria lei que traz a fórmula genérica e autoriza incluir casos semelhantes. A proibição atinge a analogia.
+:::
+
+# Analogia: não há lei para o caso
+
+Analogia **não é interpretação**. É **integração**: preenche uma **lacuna**. O juiz não encontra lei e aplica a do caso parecido, com a ideia de que, onde há a mesma **razão**, deve haver a mesma **regra**.
+
+| Analogia | Efeito | Admitida? |
+|---|---|---|
+| ***In malam partem*** | cria crime, agrava pena, prejudica | **não** |
+| ***In bonam partem*** | beneficia o réu | **sim**, se houver mesmo lacuna |
+
+:::doc STJ, Súmula 442
+É inadmissível aplicar, no furto **qualificado**, pelo concurso de agentes, a **majorante do roubo**.
+:::
+
+A súmula cuida de um pedido curioso. No furto, o concurso de pessoas **dobra** a pena mínima. No roubo, aumenta de **um terço até metade**. As defesas pediam para o furto a regra do roubo, por ser mais branda. O STJ negou: **não há lacuna**, porque o art. 155, § 4º, IV, já regula o caso.
+
+:::pegadinha Favorecer o réu não basta
+A analogia benéfica também exige **lacuna**. Se a lei tratou do assunto, mesmo que de modo severo, o juiz não pode trocar a regra por outra mais simpática.
+:::
+
+:::juris Sinal de TV a cabo
+O STF (HC **97.261**) decidiu que captar clandestinamente sinal de TV por assinatura **não** é furto de energia do art. 155, § 3º. Equiparar o sinal à energia seria analogia contra o réu. O tema mostra a fronteira entre estender a palavra e criar o crime.
+:::
+
+:::exemplo Remição por leitura antes da previsão
+A Lei de Execução Penal prevê remição por **trabalho** e **estudo**. Os tribunais passaram a aceitar a **leitura**, por ser atividade com a mesma finalidade. O resultado **beneficia** o condenado e, por isso, é admitido.
+:::
+
+:::cp me
+Segundo o STJ, a pretensão de aplicar ao furto qualificado pelo concurso de pessoas a causa de aumento prevista para o roubo
+a) é inadmissível, porque o furto tem regra própria.
+b) é admissível, porque toda analogia benéfica é aceita.
+c) é admissível, por interpretação extensiva.
+d) é obrigatória, pela proporcionalidade.
+e) depende do valor da coisa furtada.
+= A | É a Súmula 442. Sem lacuna, não há o que integrar. A analogia favorável só entra quando a lei silencia sobre o caso.
+:::
+
+# As três lado a lado
+
+| | **Extensiva** | **Interpretação analógica** | **Analogia** |
+|---|---|---|---|
+| Existe lei para o caso? | **sim** | **sim** | **não** |
+| O que faz | estica **uma palavra** | usa a **fórmula genérica** | empresta lei de **outro caso** |
+| Natureza | interpretação | interpretação | **integração** |
+| Contra o réu? | discutido, com decisões favoráveis | **sim** | **não** |
+
+:::macete Pergunte primeiro se há lei
+**Tem lei?** É interpretação. Se a lei diz "ou outro", é **analógica**. Se só se ampliou uma palavra, é **extensiva**. **Não tem lei?** É **analogia**, e só a favor.
+:::
+
+:::cp ce
+A analogia é forma de integração do ordenamento, e não de interpretação da lei.
+= C | Certo. Interpretar pressupõe lei existente. Integrar é preencher lacuna, com a regra de um caso semelhante.
+:::
+
+# Resumo em pontos-chave
+
+- **Sujeito**: autêntica (legislador, obriga), doutrinária e jurisprudencial.
+- Exposição de motivos: **doutrinária**.
+- **Modo**: gramatical, teleológico, histórico, sistemático e progressivo.
+- **Resultado**: declarativa, restritiva e extensiva.
+- **Interpretação analógica**: exemplos mais fórmula genérica. Vale contra o réu.
+- **Analogia**: integração. Só *in bonam partem*, e só com **lacuna**.
+- **Súmula 442** do STJ: majorante do roubo não vai para o furto qualificado.
+- STF: sinal de TV a cabo não se equipara a energia (HC 97.261).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A exposição de motivos do Código Penal é exemplo de interpretação autêntica, de observância obrigatória.
+= E | Errado. Ela não foi votada como lei. É tratada como interpretação doutrinária e não obriga o juiz.
+:::
+
+:::cp me
+No homicídio cometido "à traição, de emboscada, ou mediante dissimulação ou outro recurso que dificulte ou torne impossível a defesa do ofendido", a parte final permite
+a) analogia *in malam partem*.
+b) interpretação analógica.
+c) interpretação autêntica posterior.
+d) interpretação restritiva.
+e) aplicação de costume local.
+= B | Há exemplos seguidos de fórmula genérica. A própria lei autoriza o juiz a alcançar recursos semelhantes.
+:::
+
+:::cp ce
+A analogia em favor do réu é admitida no Direito Penal mesmo quando a lei já regula expressamente o caso.
+= E | Errado. Falta a lacuna, que é o pressuposto de toda analogia. Foi essa a razão da Súmula 442 do STJ.
+:::
+
+:::cp me
+O método que busca a finalidade da norma, perguntando o que ela pretende proteger, é o
+a) gramatical.
+b) histórico.
+c) doutrinário.
+d) declarativo.
+e) teleológico.
+= E | *Telos* é fim. O gramatical olha para as palavras, e o histórico, para a origem. Doutrinária é classificação pelo sujeito, e declarativa, pelo resultado.
+:::
+
+:::cp ce
+Aplicar, por semelhança, um tipo penal a conduta não prevista em lei viola o princípio da legalidade.
+= C | Certo. É a analogia *in malam partem*, proibida pela exigência de lei estrita.
+:::
+
+:::cp me
+Assinale a alternativa que associa corretamente o conceito ao exemplo.
+a) Interpretação autêntica: comentário de um professor sobre o art. 121.
+b) Analogia: entender que "casa" abrange quarto de hotel ocupado.
+c) Interpretação restritiva: ampliar a palavra "bigamia".
+d) Interpretação analógica: "ou qualquer outro meio fraudulento", no estelionato.
+e) Interpretação doutrinária: conceito legal de funcionário público.
+= D | O art. 171 traz artifício, ardil e a fórmula genérica. O A é doutrinária, o B é interpretação de termo legal, o C é extensiva e o E é autêntica.
+:::

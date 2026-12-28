@@ -1,0 +1,244 @@
+---
+id: pmd-pen-1-a17
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 17
+total: 21
+rotulo: Aula
+titulo: Lei penal no espaço: territorialidade
+tempo: 60
+objetivos: Definir território em sentido jurídico ; Explicar a territorialidade temperada do art. 5º ; Aplicar a lei a crimes em navios e aeronaves ; Distinguir inviolabilidade de embaixada e território estrangeiro
+cobre: 975-1:17
+---
+# Introdução
+
+Dois passageiros brigam num avião a dez mil metros de altura. Um quebra o nariz do outro sobre o oceano, entre dois continentes, enquanto a comissária tenta salvar o carrinho de café. Que lei cuida disso? A resposta depende de uma coisa que quase nenhum passageiro olha antes de embarcar: a **bandeira** da aeronave.
+
+A regra do espaço cabe numa frase: crime no Brasil, lei do Brasil. O trabalho está em saber até onde vai "o Brasil". O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Regra**: **territorialidade**, e ela é **temperada**, porque respeita tratados (CP, art. 5º).
+- Navio e aeronave brasileiros **públicos** ou **a serviço do governo**: Brasil **em qualquer lugar**.
+- Navio e aeronave brasileiros **privados**: Brasil em **alto-mar** e no espaço aéreo sobre ele.
+- **Estrangeiros privados** em pouso, voo, porto ou mar territorial daqui: lei **brasileira**.
+- **Embaixada** estrangeira no Brasil é **território brasileiro**, com inviolabilidade.
+- **Mar territorial**: **12** milhas.
+:::
+
+# A regra: territorialidade temperada
+
+:::doc Código Penal, art. 5º, caput
+Art. 5º - Aplica-se a lei brasileira, **sem prejuízo de convenções, tratados e regras de direito internacional**, ao crime cometido no **território nacional**.
+:::
+
+| Territorialidade | Como funciona | Adotada? |
+|---|---|---|
+| **Absoluta** | **só** a lei brasileira, em **todos** os crimes daqui | não |
+| **Temperada** (mitigada) | lei brasileira como regra, com exceções vindas de **tratados** | **sim** |
+
+A nacionalidade não importa. O crime cometido em Taguatinga por um italiano contra um japonês segue a lei **brasileira**. A exceção mais conhecida é a do **diplomata** estrangeiro, protegido por convenção internacional. Ela será vista adiante.
+
+:::pegadinha A palavra que denuncia o erro
+Item que diz que o Brasil adotou a territorialidade **absoluta** está errado. O próprio art. 5º abre espaço para o direito internacional.
+:::
+
+:::cp ce
+O Código Penal adota a territorialidade absoluta, de modo que nenhum tratado pode afastar a lei brasileira de crime cometido no Brasil.
+= E | Errado. A regra é temperada. O art. 5º ressalva convenções, tratados e regras de direito internacional, como as que criam a imunidade diplomática.
+:::
+
+# O que é território
+
+Para o Direito Penal, território é todo o espaço em que o Estado exerce **soberania**.
+
+| Parte | Conteúdo |
+|---|---|
+| **Solo e subsolo** | a terra dentro das fronteiras |
+| **Águas interiores** | rios, lagos e baías |
+| **Mar territorial** | **12** milhas marítimas (Lei nº 8.617/1993, art. 1º) |
+| **Espaço aéreo** | a coluna de ar sobre a terra e o mar territorial |
+
+## As outras faixas do mar
+
+| Faixa | Até onde vai | É território? |
+|---|---|---|
+| **Mar territorial** | 12 milhas | **sim** |
+| **Zona contígua** | das 12 às 24 milhas | não, só fiscalização |
+| **Zona econômica exclusiva** | das 12 às 200 milhas | não, só exploração de recursos |
+
+:::macete Doze é nossa casa
+Até **12** milhas, soberania plena. De 12 a 200, o Brasil tem **direitos econômicos**, e não território. É como o estacionamento reservado: a vaga é sua, a rua não.
+:::
+
+:::exemplo Passagem inocente
+Um cargueiro estrangeiro cruza o mar territorial brasileiro sem parar, rumo a outro país. A Lei nº 8.617/1993 (art. 3º) reconhece a ele o direito de **passagem inocente**, desde que não prejudique a paz, a boa ordem ou a segurança do Brasil.
+:::
+
+:::cp me
+O mar territorial brasileiro, parte do território nacional para fins penais, tem a largura de
+a) seis milhas marítimas.
+b) vinte e quatro milhas marítimas.
+c) cem milhas marítimas.
+d) doze milhas marítimas.
+e) duzentas milhas marítimas.
+= D | É o art. 1º da Lei nº 8.617/1993. Vinte e quatro milhas é o limite externo da zona contígua, e duzentas, o da zona econômica exclusiva.
+:::
+
+# Território por extensão
+
+:::doc Código Penal, art. 5º, § 1º
+§ 1º - Para os efeitos penais, consideram-se como **extensão** do território nacional as embarcações e aeronaves brasileiras, de natureza **pública** ou **a serviço do governo brasileiro** **onde quer que se encontrem**, bem como as aeronaves e as embarcações brasileiras, **mercantes ou de propriedade privada**, que se achem, respectivamente, no espaço aéreo correspondente ou em **alto-mar**.
+:::
+
+:::doc Código Penal, art. 5º, § 2º
+§ 2º - É também aplicável a lei brasileira aos crimes praticados a bordo de aeronaves ou embarcações **estrangeiras de propriedade privada**, achando-se aquelas em **pouso** no território nacional ou em **voo** no espaço aéreo correspondente, e estas em **porto** ou **mar territorial** do Brasil.
+:::
+
+| Embarcação ou aeronave | Onde está | Lei brasileira por territorialidade? |
+|---|---|---|
+| Brasileira **pública** ou a serviço do governo | qualquer lugar do mundo | **sim** |
+| Brasileira **privada** | alto-mar ou céu sobre ele | **sim** |
+| Brasileira **privada** | porto ou céu de outro país | **não** |
+| Estrangeira **privada** | porto, mar ou céu do Brasil | **sim** |
+| Estrangeira **pública** | porto, mar ou céu do Brasil | **não** |
+
+:::macete Farda viaja, passeio não
+O que é **público** leva o Brasil junto para **qualquer lugar**. O que é **privado** só leva o Brasil para onde **não há dono**: o alto-mar.
+:::
+
+:::exemplo Quatro cenas
+1. Furto num avião da **Força Aérea Brasileira** parado em Lisboa: lei **brasileira**.
+2. Lesão corporal em navio mercante **brasileiro** em alto-mar: lei **brasileira**.
+3. Furto em avião comercial **português** pousado em Brasília: lei **brasileira**.
+4. Furto em navio de guerra **francês** no porto de Santos: lei **francesa**.
+:::
+
+:::atencao Privado a serviço do governo
+Um jato **particular** fretado para uma missão oficial está **a serviço do governo brasileiro**. Para o art. 5º, ele recebe o mesmo tratamento da aeronave pública, em qualquer parte do mundo.
+:::
+
+:::cp ce
+O crime cometido em aeronave brasileira de propriedade privada, pousada em aeroporto estrangeiro, sujeita-se à lei brasileira pelo princípio da territorialidade.
+= E | Errado. A aeronave privada só é extensão do território em alto-mar ou no espaço aéreo correspondente. Em solo estrangeiro, a lei brasileira só entra por extraterritorialidade condicionada (art. 7º, II, c).
+:::
+
+:::cp me
+A bordo de um navio mercante argentino atracado no porto de Paranaguá, um tripulante chileno agride outro, uruguaio. Aplica-se
+a) a lei argentina, por causa da bandeira do navio.
+b) a lei chilena, por ser a do agressor.
+c) a lei brasileira, porque a embarcação estrangeira privada está em porto do Brasil.
+d) a lei uruguaia, por ser a da vítima.
+e) nenhuma lei, por se tratar de zona internacional.
+= C | É o art. 5º, § 2º, do CP. Se o navio fosse de guerra ou estivesse a serviço oficial do governo argentino, a resposta mudaria.
+:::
+
+# Embaixada não é outro país
+
+A cena do cinema em que o fugitivo cruza o portão da embaixada e "sai do Brasil" é boa para a pipoca e ruim para a prova. A sede da missão diplomática fica em **território brasileiro**. O que ela tem é **inviolabilidade**.
+
+:::doc Convenção de Viena sobre Relações Diplomáticas, art. 22 (Decreto nº 56.435/1965)
+1. Os locais da Missão são **invioláveis**. Os Agentes do Estado acreditado **não poderão** neles penetrar **sem o consentimento** do Chefe da Missão.
+:::
+
+| Pergunta | Resposta |
+|---|---|
+| A embaixada estrangeira em Brasília é solo estrangeiro? | **não** |
+| A lei penal brasileira vale lá dentro? | **sim**, ressalvada a imunidade de quem a tem |
+| A polícia pode entrar? | só com **consentimento** do chefe da missão |
+
+:::exemplo Furto na recepção
+Um visitante brasileiro furta um celular na recepção de uma embaixada no Setor de Embaixadas Sul. O crime ocorreu no **Brasil** e segue a lei **brasileira**. A guarnição só entra se o chefe da missão **autorizar**. Do lado de fora, atua normalmente.
+:::
+
+:::cp ce
+Crime cometido por brasileiro no interior de embaixada estrangeira situada em Brasília considera-se praticado no território nacional.
+= C | Certo. A embaixada é inviolável, mas continua sendo território do Brasil. Aplica-se a territorialidade do art. 5º do CP.
+:::
+
+# Quem julga os crimes a bordo
+
+Definida a lei, falta o juiz. A Constituição dá à **Justiça Federal** os crimes cometidos **a bordo de navios ou aeronaves**, ressalvada a competência da **Justiça Militar** (art. 109, IX).
+
+| Situação | Lugar do julgamento |
+|---|---|
+| **Embarcação** (CPP, art. 89) | primeiro **porto** brasileiro em que tocar após o crime, ou o último, se ela se afastar do país |
+| **Aeronave** (CPP, art. 90) | lugar do **pouso** após o crime ou da **partida** |
+
+:::pegadinha Avião no chão também conta
+A expressão da Constituição é "a bordo". A aeronave **pousada** continua sendo aeronave. O crime cometido dentro dela em solo também vai para a Justiça **Federal**.
+:::
+
+:::cp ce
+Compete à Justiça Estadual julgar o furto cometido dentro de avião comercial em voo entre Brasília e Recife.
+= E | Errado. Pelo art. 109, IX, da Constituição, os crimes a bordo de aeronaves são da Justiça Federal, ressalvada a Militar.
+:::
+
+## Contravenção tem fronteira rígida
+
+A lei brasileira só alcança a **contravenção** praticada no **território nacional** (LCP, art. 2º). As regras de extraterritorialidade da próxima aula valem para **crimes**.
+
+# Resumo em pontos-chave
+
+- **Art. 5º**: territorialidade **temperada**. A nacionalidade dos envolvidos não importa.
+- Território: solo, subsolo, águas interiores, **12 milhas** de mar e espaço aéreo.
+- Brasileiro **público** ou a serviço do governo: Brasil em **qualquer lugar**.
+- Brasileiro **privado**: **alto-mar** e espaço aéreo correspondente.
+- **Estrangeiro privado** aqui: lei brasileira. **Estrangeiro público** aqui: não.
+- **Embaixada**: território brasileiro, **inviolável**.
+- Crimes a bordo: **Justiça Federal**, ressalvada a Militar.
+- **Contravenção**: só no território nacional.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Embarcação brasileira de natureza pública é extensão do território nacional onde quer que se encontre.
+= C | Certo. É a primeira parte do art. 5º, § 1º, do CP. A limitação ao alto-mar só existe para as embarcações privadas.
+:::
+
+:::cp me
+Um crime ocorre em navio de guerra estrangeiro, em visita oficial, ancorado no mar territorial brasileiro. Pela regra do art. 5º do Código Penal,
+a) aplica-se a lei brasileira, porque o navio está em nosso mar.
+b) não se aplica a lei brasileira por territorialidade, pois a embarcação estrangeira é pública.
+c) aplica-se a lei brasileira se o comandante for brasileiro nato.
+d) aplica-se a lei do porto de partida do navio.
+e) aplica-se a lei brasileira somente em caso de contravenção.
+= B | O § 2º só alcança embarcação estrangeira de propriedade privada. O navio militar carrega a soberania do país da bandeira.
+:::
+
+:::cp ce
+A zona econômica exclusiva, até duzentas milhas, integra o território nacional para fins de aplicação da lei penal.
+= E | Errado. Nela o Brasil tem direitos de exploração e gestão dos recursos. A soberania plena vai até doze milhas, no mar territorial.
+:::
+
+:::cp me
+Assinale a alternativa em que o fato se sujeita à lei brasileira pela territorialidade.
+a) Furto em navio mercante brasileiro atracado em porto da Espanha.
+b) Lesão corporal em aeronave militar chilena pousada em Manaus.
+c) Homicídio cometido por brasileiro nas ruas de Paris.
+d) Roubo contra brasileiro em hotel de Santiago.
+e) Dano em aeronave comercial japonesa em voo sobre Minas Gerais.
+= E | A aeronave é estrangeira e privada, em voo no espaço aéreo do Brasil (art. 5º, § 2º). Nas demais, ou o lugar é estrangeiro, ou a aeronave é pública de outro país.
+:::
+
+:::cp ce
+Avião particular contratado para transportar autoridade em missão oficial do governo brasileiro é extensão do território nacional mesmo em aeroporto de outro país.
+= C | Certo. O § 1º do art. 5º equipara à aeronave pública aquela que está a serviço do governo brasileiro, onde quer que se encontre.
+:::
+
+:::cp me
+A lei brasileira é aplicada ao crime cometido no Brasil por turista estrangeiro contra outro turista estrangeiro porque
+a) o critério é o lugar do crime, e não a nacionalidade dos envolvidos.
+b) houve requisição do Ministro da Justiça.
+c) o Brasil adota a personalidade ativa como regra.
+d) os dois países de origem renunciaram ao caso.
+e) a vítima passou a morar no Brasil.
+= A | É a territorialidade do art. 5º. Só um tratado ou regra de direito internacional, como a imunidade diplomática, poderia afastá-la.
+:::

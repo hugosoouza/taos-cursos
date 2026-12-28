@@ -1,0 +1,248 @@
+---
+id: pmd-pen-1-a16
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 16
+total: 21
+rotulo: Aula
+titulo: Tempo e lugar do crime
+tempo: 60
+objetivos: Dominar as teorias do tempo do crime ; Dominar as teorias do lugar do crime ; Aplicar o tempo do crime à menoridade ; Separar lugar do crime de competência
+cobre: 975-1:16
+---
+# Introdução
+
+Um rapaz atira em alguém na véspera de completar 18 anos. A vítima passa três dias no hospital e morre. Quando morre, o atirador já é adulto e já soprou as velinhas. Ele vai a julgamento como adulto? A resposta cabe em um artigo de duas linhas: o crime é praticado no momento da **ação**.
+
+**Quando** e **onde** o crime aconteceu parecem perguntas de repórter. No Direito Penal, elas decidem a lei aplicável, a idade penal e até o país que vai julgar. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **LUTA**: **L**ugar, **U**biquidade; **T**empo, **A**tividade.
+- **Tempo** (art. 4º): momento da **ação ou omissão**.
+- **Lugar** (art. 6º): onde houve a **conduta**, no todo ou em parte, **ou** o **resultado**.
+- **Imputabilidade** se mede no momento da **conduta**.
+- **Prescrição** começa, em regra, na **consumação**.
+- A **ubiquidade** resolve crimes entre **países**. Dentro do Brasil, a competência segue o **CPP**.
+:::
+
+# Tempo do crime
+
+| Teoria | O crime ocorre no momento | Adotada? |
+|---|---|---|
+| **Atividade** | da **ação ou omissão** | **sim** (CP, art. 4º) |
+| **Resultado** | em que o resultado se produz | não |
+| **Mista** (ubiquidade) | de um ou de outro | não |
+
+:::doc Código Penal, art. 4º
+Art. 4º - Considera-se praticado o crime no momento da **ação ou omissão**, ainda que **outro seja o momento do resultado**.
+:::
+
+O momento da conduta é o que define:
+
+- a **lei aplicável**;
+- a **imputabilidade**: idade e saúde mental do agente;
+- as condições da **vítima**, como a idade.
+
+:::exemplo Três dias que mudam tudo
+Ícaro, com **17 anos e 364 dias**, atira em Leo. Leo morre três dias depois, quando Ícaro já tem **18**. Pela teoria da **atividade**, o fato foi praticado quando ele era **menor**. Ícaro é **inimputável** e responde pelo **ato infracional**, no regime do Estatuto da Criança e do Adolescente.
+:::
+
+:::exemplo Agora com a idade da vítima
+Um homem é baleado dias **antes** de completar **60** anos e morre no hospital uma semana **depois** do aniversário. O aumento de pena do homicídio doloso contra pessoa maior de 60 anos (art. 121, § 4º) **não** incide. No momento da ação, ele ainda não tinha essa idade.
+:::
+
+:::cp me
+Aos 17 anos, um adolescente participou de um sequestro. A vítima só foi libertada um mês depois, quando ele já tinha 18 e ainda a mantinha presa. Ele
+a) não responde penalmente, porque era menor no início.
+b) responde apenas por ato infracional.
+c) responde como imputável, porque continuou a conduta depois de completar 18 anos.
+d) só responde se a família da vítima representar.
+e) tem a pena reduzida à metade, por ter começado menor.
+= C | O crime é permanente, e a conduta prosseguiu na maioridade. É diferente do disparo único: aqui, houve ação criminosa também depois dos 18 anos.
+:::
+
+:::cp ce
+Para o Código Penal, o crime se considera praticado no momento em que se produz o resultado.
+= E | Errado. O art. 4º adota a teoria da atividade: vale o momento da ação ou omissão, ainda que o resultado venha depois.
+:::
+
+# Prescrição: relógio próprio
+
+Não leve o art. 4º para a **prescrição**. Ela tem regra especial no art. **111** do Código.
+
+| Situação | A prescrição começa |
+|---|---|
+| Regra geral | no dia da **consumação** |
+| **Tentativa** | no dia em que cessou a **atividade** criminosa |
+| Crime **permanente** | no dia em que cessou a **permanência** |
+| **Bigamia** e falsificação de registro civil | na data em que o fato se tornou **conhecido** |
+| Crimes contra a **dignidade sexual** ou com violência contra **criança e adolescente** | quando a vítima completa **18 anos**, salvo se a ação penal já tiver sido proposta |
+
+:::pegadinha Um crime, dois momentos
+Tiro em **5 de março**, morte em **20 de março**. **Tempo do crime**: 5 de março. **Início da prescrição**: 20 de março, dia da consumação. O item que usar a mesma data para as duas coisas está errado.
+:::
+
+:::cp ce
+No homicídio consumado, a prescrição começa a correr no dia do disparo, por força da teoria da atividade.
+= E | Errado. O art. 111, I, do CP manda contar da consumação, isto é, da morte. A teoria da atividade define o tempo do crime, e não o início da prescrição.
+:::
+
+# Lugar do crime
+
+| Teoria | O crime ocorre no lugar | Adotada? |
+|---|---|---|
+| **Atividade** | da **conduta** | não |
+| **Resultado** | do **resultado** | não |
+| **Ubiquidade** (mista) | da **conduta** ou do **resultado** | **sim** (CP, art. 6º) |
+
+:::doc Código Penal, art. 6º
+Art. 6º - Considera-se praticado o crime no lugar em que ocorreu a **ação ou omissão**, no **todo ou em parte**, bem como onde **se produziu** ou **deveria produzir-se** o **resultado**.
+:::
+
+Lendo com calma, o artigo traz **quatro** possibilidades:
+
+| O que aconteceu aqui | O crime é daqui? |
+|---|---|
+| **toda** a conduta | sim |
+| **parte** da conduta | sim |
+| o **resultado** | sim |
+| nada, mas o resultado **deveria** ocorrer aqui (tentativa) | **sim** |
+
+:::macete LUTA
+**L**ugar: **U**biquidade. **T**empo: **A**tividade. Se trocar as duas, a luta está perdida.
+:::
+
+## Para que serve: crimes à distância
+
+A ubiquidade resolve os crimes que começam num **país** e terminam em outro, chamados de **crimes à distância** ou **de espaço máximo**. Basta um pedaço no Brasil para a lei brasileira se aplicar.
+
+:::exemplo A carta-bomba
+Em Buenos Aires, alguém envia uma carta-bomba para uma pessoa em Brasília. Se ela explode e mata, o **resultado** foi aqui: a lei brasileira se aplica. Se os Correios a interceptam antes da fronteira, o resultado **deveria** ocorrer aqui, e a lei brasileira **também** se aplica, à tentativa.
+:::
+
+:::exemplo Golpe por telefone
+De dentro de um presídio no **Paraguai**, um golpista convence uma moradora de **Ceilândia** a transferir dinheiro. A conduta foi lá, e o prejuízo, aqui. Para o art. 6º, o crime também foi praticado no **Brasil**.
+:::
+
+:::pegadinha Preparação não basta
+Se no Brasil só houve atos de mera **preparação**, sem execução nem resultado, o art. 6º não atua. Ele fala em parte da **ação ou omissão**, já no campo da **execução**.
+:::
+
+:::cp me
+Do exterior, um homem envia veneno em uma encomenda destinada a uma pessoa no Brasil. A encomenda é retida ainda no país de origem. Pela teoria adotada no art. 6º do Código Penal, o crime
+a) considera-se praticado só no exterior, porque nada ocorreu no Brasil.
+b) não existe, por se tratar de tentativa.
+c) só pode ser julgado se a vítima viajar ao exterior.
+d) considera-se praticado também no Brasil, onde deveria ocorrer o resultado.
+e) depende de requisição do Ministro da Justiça para existir.
+= D | O art. 6º alcança o lugar onde o resultado deveria produzir-se. É a parte da ubiquidade pensada para a tentativa.
+:::
+
+# Lugar do crime não é competência
+
+Dentro do Brasil, a pergunta "**qual juiz**" é do **Código de Processo Penal**, e a resposta é outra:
+
+:::doc Código de Processo Penal, art. 70, caput
+Art. 70. A competência será, de regra, determinada pelo lugar em que se **consumar** a infração, ou, no caso de **tentativa**, pelo lugar em que for praticado o **último ato de execução**.
+:::
+
+| | Art. 6º do **CP** | Art. 70 do **CPP** |
+|---|---|---|
+| Pergunta | o **Brasil** pode punir? | qual **comarca** julga? |
+| Teoria | **ubiquidade** | **resultado** (consumação), em regra |
+| Usado em | crimes **à distância** (entre países) | crimes **plurilocais** (dentro do país) |
+
+:::exemplo Tiro em Goiás, morte no DF
+Um homem é baleado em **Luziânia**, levado ao Hospital de Base, em **Brasília**, e morre lá. Pela letra do art. 70, a competência seria do lugar da **morte**. No **homicídio**, porém, a jurisprudência costuma preferir o lugar da **ação**, onde estão as testemunhas e os vestígios.
+:::
+
+:::atencao Estelionato por transferência
+Desde a Lei nº **14.155/2021**, o estelionato por **depósito**, **transferência de valores** ou **cheque sem fundos** é julgado no lugar do **domicílio da vítima** (CPP, art. 70, § 4º).
+:::
+
+:::cp ce
+A teoria da ubiquidade, do art. 6º do Código Penal, é a regra de definição da comarca competente nos crimes ocorridos dentro do Brasil.
+= E | Errado. Internamente, a regra é a do art. 70 do CPP, que olha para o lugar da consumação. A ubiquidade serve aos crimes que envolvem mais de um país.
+:::
+
+# E no Código Penal Militar?
+
+O **tempo** segue a mesma teoria: **atividade** (CPM, art. 5º). O **lugar** tem um detalhe. O art. **6º** do CPM usa a **ubiquidade** para os crimes de **ação** e, nos crimes **omissivos**, considera o fato praticado no lugar em que **deveria** realizar-se a **ação omitida**.
+
+| | Código Penal | Código Penal Militar |
+|---|---|---|
+| **Tempo** | atividade | atividade |
+| **Lugar**, crime de ação | ubiquidade | ubiquidade |
+| **Lugar**, crime omissivo | ubiquidade | lugar onde a ação **deveria** ocorrer (**atividade**) |
+
+:::cp ce
+No Código Penal Militar, o lugar do crime omissivo é aquele em que deveria realizar-se a ação omitida.
+= C | Certo. É a parte final do art. 6º do CPM. No Código Penal comum, a ubiquidade vale para ação e omissão.
+:::
+
+# Resumo em pontos-chave
+
+- **LUTA**: lugar, ubiquidade; tempo, atividade.
+- **Art. 4º**: momento da conduta define lei, idade e saúde mental do agente.
+- Crime **permanente** que segue depois dos 18 anos: responde como **imputável**.
+- **Prescrição**: em regra, da **consumação** (art. 111).
+- **Art. 6º**: conduta no todo ou em parte, resultado produzido **ou que deveria** produzir-se.
+- **À distância**: países diferentes, CP. **Plurilocal**: comarcas diferentes, CPP.
+- CPP, art. **70**: consumação; na tentativa, último ato de execução.
+- Estelionato por transferência: domicílio da **vítima**.
+- CPM: omissivo, lugar da ação **omitida**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Código Penal adota a teoria da atividade para o tempo do crime e a da ubiquidade para o lugar do crime.
+= C | Certo. Arts. 4º e 6º. É a combinação resumida no macete LUTA.
+:::
+
+:::cp me
+Com 17 anos, Téo esfaqueou um colega, que morreu dois meses depois, quando Téo já tinha 18. Téo
+a) responde por homicídio como adulto, porque a morte ocorreu depois dos 18.
+b) é inimputável quanto a esse fato, porque era menor no momento da ação.
+c) responde por tentativa de homicídio como adulto.
+d) responde por homicídio com pena reduzida.
+e) não sofre consequência jurídica alguma.
+= B | Vale o art. 4º do CP. Ele não fica sem resposta: aplica-se o Estatuto da Criança e do Adolescente, com medida socioeducativa.
+:::
+
+:::cp ce
+Se apenas parte da execução ocorreu no Brasil, a lei brasileira não pode ser aplicada.
+= E | Errado. O art. 6º fala em ação ou omissão "no todo ou em parte". Basta uma parcela da execução em território nacional.
+:::
+
+:::cp me
+Na tentativa, segundo o Código de Processo Penal, a competência é, de regra, do lugar
+a) em que foi praticado o último ato de execução.
+b) em que o resultado deveria ocorrer.
+c) em que o agente foi preso.
+d) de residência da vítima.
+e) em que os atos preparatórios começaram.
+= A | É o art. 70, caput, parte final. A expressão "deveria produzir-se o resultado" é do art. 6º do Código Penal e serve a outro problema.
+:::
+
+:::cp ce
+Nos crimes permanentes, a prescrição começa a correr no dia em que cessa a permanência.
+= C | Certo. É o art. 111, III, do Código Penal. Enquanto o crime dura, o prazo não corre.
+:::
+
+:::cp me
+Sobre tempo e lugar do crime, assinale a alternativa correta.
+a) Crime plurilocal é aquele que envolve mais de um país.
+b) O tempo do crime define o dia inicial da prescrição, em regra.
+c) A idade do agente é verificada na data da sentença.
+d) O Código Penal adota a teoria do resultado para o lugar do crime.
+e) Crime à distância é aquele que envolve o território de mais de um país.
+= E | O A inverte os conceitos: plurilocal envolve comarcas do mesmo país. O B esquece o art. 111, o C, o art. 4º, e o D, a ubiquidade do art. 6º.
+:::

@@ -1,0 +1,241 @@
+---
+id: pmd-pen-1-a13
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 13
+total: 21
+rotulo: Aula
+titulo: Lei penal no tempo: vigência e irretroatividade
+tempo: 60
+objetivos: Saber quando a lei penal começa e deixa de valer ; Entender atividade, retroatividade e ultra-atividade ; Aplicar a irretroatividade da lei mais grave ; Resolver casos com a mudança das penas do furto em 2026
+cobre: 975-1:13
+---
+# Introdução
+
+Em 4 de maio de 2026, a pena do furto simples subiu de um dia para o outro: o máximo passou de **quatro** para **seis** anos. Quem furtou na véspera responde pela lei antiga, mesmo que o processo se arraste até 2030. Quem furtou no dia seguinte já pega a nova.
+
+O Direito Penal tem uma regra de ouro para o tempo: a lei mais grave **só anda para a frente**, e a mais branda **anda para os dois lados**. Esta aula trata da primeira metade. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Regra**: aplica-se a lei vigente **no dia da conduta** (*tempus regit actum*).
+- **CF, art. 5º, XL**: a lei penal **não retroagirá**, salvo para **beneficiar** o réu.
+- Lei nova que **cria crime** ou **piora** a situação: **não** retroage.
+- Lei em ***vacatio legis*** ainda **não** pune.
+- **Extra-atividade** é o gênero. **Retroatividade** e **ultra-atividade** são as espécies.
+- Na lei **processual**, a regra é outra: aplicação **imediata** (CPP, art. 2º).
+:::
+
+# A vida de uma lei
+
+| Etapa | O que acontece | Já pune? |
+|---|---|---|
+| **Aprovação e sanção** | Congresso vota, Presidente sanciona | não |
+| **Publicação** | o texto sai no Diário Oficial | não, se houver vacância |
+| ***Vacatio legis*** | intervalo entre publicar e valer | **não** |
+| **Vigência** | a lei produz efeitos | **sim** |
+| **Revogação** | outra lei a retira | depende do caso |
+
+Se a lei não disser nada, a vacância é de **45 dias** em todo o país (LINDB, art. 1º). Muitas leis penais dizem que entram em vigor **na data da publicação**. Nesse caso não há vacância.
+
+A revogação pode ser **total** (**ab-rogação**) ou **parcial** (**derrogação**). E pode ser **expressa**, quando a lei nova diz o que revoga, ou **tácita**, quando é incompatível com a antiga. Só **lei** revoga lei: desuso e costume não têm esse poder.
+
+:::macete AB é tudo, DE é parte
+**Ab**-rogação: **ab**solutamente tudo. **De**rrogação: só **de**terminada parte.
+:::
+
+:::cp ce
+Se a lei penal nada disser sobre o início de sua vigência, ela passa a valer no dia da publicação.
+= E | Errado. No silêncio, vale a regra da LINDB: 45 dias depois de publicada. A vigência imediata precisa estar escrita na própria lei.
+:::
+
+# Atividade e extra-atividade
+
+**Atividade** é a lei agir sobre fatos do **seu próprio tempo**. É a regra. **Extra-atividade** é a lei agir **fora** do período em que vigorou. Só a lei mais **favorável** tem esse poder.
+
+| Movimento | Para onde vai | Exemplo |
+|---|---|---|
+| **Retroatividade** | volta para fatos **anteriores** à vigência | lei nova mais branda atinge crime antigo |
+| **Ultra-atividade** | continua regendo fatos do seu tempo **depois de revogada** | lei antiga mais branda segue aplicada ao crime da época dela |
+
+:::exemplo Furto de abril, sentença de dezembro
+Bruno furtou uma mochila em **10 de abril de 2026**. Em **4 de maio**, entrou em vigor a Lei nº **15.397/2026**, que elevou a pena do furto simples de **1 a 4** para **1 a 6 anos**. Na sentença, em dezembro, o juiz aplica a pena **antiga**. A lei nova é mais grave e **não retroage**. A lei velha, já alterada, **ultra-age** em favor de Bruno.
+:::
+
+:::pegadinha A data que importa
+Não é a da prisão, nem a da denúncia, nem a da sentença. É a da **conduta** (CP, art. 4º). Item que escolhe a lei pela data do julgamento erra o ponto de partida.
+:::
+
+:::cp me
+Durante o processo por crime cometido em 2025, entrou em vigor lei que aumentou a pena desse crime. O juiz deve aplicar
+a) a lei nova, porque estava em vigor na data da sentença.
+b) a lei nova, com redução de um terço.
+c) a lei antiga, somente se o réu for primário.
+d) nenhuma das duas, por falta de previsão legal.
+e) a lei antiga, que é ultra-ativa por ser mais favorável.
+= E | A lei nova é mais grave e não alcança fato passado. A antiga continua regendo o crime cometido na sua vigência, embora já tenha sido alterada.
+:::
+
+:::cp ce
+Retroatividade e ultra-atividade são espécies de extra-atividade da lei penal.
+= C | Certo. Nos dois casos, a lei age fora do seu período de vigência: na primeira, para trás; na segunda, para a frente.
+:::
+
+# A regra da Constituição
+
+:::doc Constituição Federal, art. 5º, XL
+XL - a lei penal **não retroagirá**, salvo para **beneficiar** o réu;
+:::
+
+Toda mudança de lei penal cai em uma de quatro situações:
+
+| Lei nova | Nome | Retroage? |
+|---|---|---|
+| **Cria** crime que não existia | *novatio legis* **incriminadora** | **não** |
+| **Piora** crime que já existia | *novatio legis in pejus* (*lex gravior*) | **não** |
+| **Melhora** a situação | *novatio legis in mellius* (*lex mitior*) | **sim** |
+| **Acaba** com o crime | ***abolitio criminis*** | **sim** |
+
+As duas primeiras são o assunto desta aula. As outras duas ficam para a próxima.
+
+# Lei que cria crime
+
+A conduta era livre e passou a ser crime. Quem a praticou **antes** não pode ser punido.
+
+| Lei | O que passou a ser crime |
+|---|---|
+| **13.718/2018** | **importunação sexual** (art. 215-A) |
+| **14.132/2021** | **perseguição**, o *stalking* (art. 147-A) |
+| **14.811/2024** | **intimidação sistemática**, o *bullying* (art. 146-A) |
+| **15.397/2026** | **cessão de conta laranja** (art. 171, § 2º, VII) |
+
+:::exemplo A conta emprestada
+Em março de 2026, uma pessoa cedeu a conta bancária para passar dinheiro de golpe, sem participar do golpe em si. O dispositivo da **conta laranja** só passou a existir em **4 de maio de 2026**. Por esse artigo, ela não responde. Se ficar provado que ajudou de propósito no estelionato, a discussão será outra: **participação** no crime que já existia.
+:::
+
+:::atencao Crime novo, conduta velha
+Às vezes o "crime novo" só dá **nome próprio** ao que já era punido por outro artigo. Antes de concluir que a conduta era livre, confira se ela não cabia em tipo anterior.
+:::
+
+:::cp ce
+Quem perseguia reiteradamente a ex-namorada em 2019, sem outro crime, pode ser punido pelo art. 147-A do Código Penal, criado em 2021.
+= E | Errado. A lei que cria crime não alcança fatos anteriores. Se a perseguição continuasse depois da vigência, a parte nova poderia ser punida.
+:::
+
+# Lei que piora
+
+São exemplos de lei mais grave: aumentar a **pena**, criar **qualificadora** ou **causa de aumento**, retirar **atenuante**, alongar a **prescrição**, exigir mais tempo para **progredir** de regime e transformar crime comum em **hediondo**.
+
+| Mudança recente | Antes | Depois |
+|---|---|---|
+| **Furto** simples (Lei nº 15.397/2026) | 1 a **4** anos | 1 a **6** anos |
+| **Furto de celular** (mesma lei) | furto simples | **4 a 10** anos |
+| **Roubo** simples (mesma lei) | **4** a 10 anos | **6** a 10 anos |
+| **Feminicídio** (Lei nº 14.994/2024) | **12 a 30** anos | **20 a 40** anos |
+
+:::exemplo Dois celulares, duas penas
+Um celular furtado em 2 de maio de 2026: **furto simples**, com máximo de **4** anos. Outro furtado em 5 de maio de 2026: pena de **4 a 10 anos**. A distância entre os dois fatos é de três dias. A lei aplicável, para cada um, é a do **dia** em que aconteceu.
+:::
+
+:::juris Execução da pena também conta
+A regra vale para normas que endurecem o **cumprimento** da pena. O STJ, na **Súmula 471**, afirmou que os condenados por crime hediondo cometido **antes** da Lei nº 11.464/2007 progridem pela regra **anterior**, mais favorável.
+:::
+
+:::cp me
+Assinale a alternativa que traz lei penal mais grave, que não pode retroagir.
+a) Lei que reduz a pena máxima do furto.
+b) Lei que deixa de prever determinado crime.
+c) Lei que cria causa de diminuição de pena.
+d) Lei que cria causa de aumento de pena para o roubo.
+e) Lei que encurta o prazo da prescrição.
+= D | A causa de aumento piora a situação do acusado. As demais mudanças o favorecem e, por isso, alcançam fatos anteriores.
+:::
+
+:::cp ce
+Lei que aumenta o tempo necessário para a progressão de regime pode ser aplicada a crimes cometidos antes de sua vigência.
+= E | Errado. A progressão integra a execução da pena e tem conteúdo penal. Se a mudança é prejudicial, só vale para fatos posteriores.
+:::
+
+# Lei penal e lei processual não se misturam
+
+| | Lei **penal** | Lei **processual** penal |
+|---|---|---|
+| Trata de | crime, pena, extinção da punibilidade | inquérito, prazos, provas, recursos |
+| Regra no tempo | não retroage, **salvo benefício** | aplica-se **desde logo** (CPP, art. 2º) |
+| Atos já praticados | reavaliados, se a nova for melhor | continuam **válidos** |
+
+Existe ainda a norma **mista** ou **híbrida**, com conteúdo penal e processual ao mesmo tempo. Nela prevalece a regra **penal**: se beneficia, retroage. O STF usou esse raciocínio ao admitir o **acordo de não persecução penal** em processos que já corriam quando a Lei nº 13.964/2019 entrou em vigor (HC **185.913**).
+
+:::exemplo Prazo novo, prova velha
+Uma lei muda o prazo de um recurso no meio do processo. O recurso seguinte já usa o prazo **novo**, ainda que o crime seja antigo. A prova colhida antes, segundo a lei da época, continua **valendo**. É a aplicação imediata.
+:::
+
+:::cp ce
+A lei processual penal aplica-se desde logo, sem prejuízo da validade dos atos praticados sob a lei anterior.
+= C | Certo. É a letra do art. 2º do CPP. O marco é a data do ato processual, e não a do crime.
+:::
+
+# Resumo em pontos-chave
+
+- Regra: lei do **dia da conduta**.
+- *Vacatio*: no silêncio, **45 dias**. Durante ela, não se pune.
+- **Ab-rogação**: total. **Derrogação**: parcial. Só lei revoga lei.
+- **Extra-atividade**: retroatividade e ultra-atividade, só da lei mais **favorável**.
+- ***Novatio legis* incriminadora** e ***in pejus***: não retroagem.
+- Furto simples: até 4 anos antes de 4/5/2026, até **6** depois (Lei nº 15.397/2026).
+- Normas de execução mais duras também não retroagem (Súmula 471 do STJ).
+- Lei **processual**: aplicação imediata. Norma **mista**: segue a regra penal.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A lei penal mais grave nunca pode ser aplicada a fatos praticados antes de sua entrada em vigor.
+= C | Certo. O art. 5º, XL, da Constituição só abre exceção para a lei que beneficia. O crime permanente, estudado adiante, não contraria a regra, porque ainda está sendo praticado.
+:::
+
+:::cp me
+A revogação parcial de uma lei recebe o nome de
+a) ab-rogação.
+b) derrogação.
+c) repristinação.
+d) ultra-atividade.
+e) *vacatio legis*.
+= B | Ab-rogação é a revogação total. Repristinação é a volta da lei revogada, que depende de previsão expressa.
+:::
+
+:::cp ce
+Marcos furtou uma bicicleta em janeiro de 2026 e foi sentenciado em agosto de 2026. A ele se aplica a pena máxima de seis anos prevista na Lei nº 15.397/2026.
+= E | Errado. A lei entrou em vigor em 4 de maio de 2026 e é mais grave. Para o fato de janeiro, continua valendo a pena anterior, com máximo de quatro anos.
+:::
+
+:::cp me
+Lei que cria tipo penal antes inexistente é chamada de
+a) *novatio legis* incriminadora.
+b) *novatio legis in mellius*.
+c) *abolitio criminis*.
+d) lei intermediária.
+e) lei temporária.
+= A | Ela traz crime novo e só atinge fatos futuros. A *in mellius* melhora a situação, e a *abolitio* elimina o crime.
+:::
+
+:::cp ce
+Segundo o STF, a norma sobre acordo de não persecução penal tem natureza mista e pode alcançar processos em andamento quando a lei entrou em vigor.
+= C | Certo. Foi o que se decidiu no HC 185.913. O conteúdo penal benéfico permite a aplicação a fatos anteriores.
+:::
+
+:::cp me
+Quanto à aplicação da lei no tempo, assinale a alternativa correta.
+a) A lei penal em vacância já pode ser aplicada, se já foi publicada.
+b) A lei processual só vale para crimes cometidos depois dela.
+c) A lei penal mais branda, mesmo revogada, continua regendo os fatos do seu tempo.
+d) O desuso revoga a lei penal.
+e) A data da denúncia define a lei penal aplicável.
+= C | É a ultra-atividade. O A ignora a vigência. O B troca a regra do CPP. O D esquece que só lei revoga lei, e o E, que vale a data da conduta.
+:::
