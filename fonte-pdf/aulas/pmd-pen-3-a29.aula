@@ -1,0 +1,242 @@
+---
+id: pmd-pen-3-a29
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 29
+total: 44
+rotulo: Aula
+titulo: Medidas de segurança III: doença posterior, execução e política antimanicomial
+tempo: 60
+objetivos: Resolver o caso da doença mental que surge depois do fato ; Descrever a execução da medida ; Conhecer a Lei 10.216/2001 e a Resolução CNJ 487/2023 ; Comparar prescrição e extinção na medida de segurança
+cobre: 975-3:29
+---
+# Introdução
+
+Nem sempre a doença estava lá no dia do crime. Ela pode aparecer **depois**: durante o processo ou no meio da pena. O Direito Penal separa essas datas com o cuidado de quem confere extrato bancário, porque cada uma leva a uma resposta.
+
+Depois das datas, vêm a **execução** e o movimento que está mudando os antigos "manicômios judiciários". O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Doença **no fato**: absolvição imprópria (art. **26**).
+- Doença **no processo**: o processo **para** (Código de Processo Penal, art. **152**).
+- Doença **na pena**: tratamento (art. **41**) ou conversão em medida (LEP, art. **183**).
+- Execução só com **guia** do juiz.
+- **Lei 10.216/2001**: internação é a **última** opção.
+:::
+
+# A data da doença decide
+
+| Quando a incapacidade surgiu | Consequência |
+|---|---|
+| **no momento do fato** | **absolvição imprópria** e medida de segurança |
+| **depois do fato**, durante o processo | processo **suspenso** até o acusado se restabelecer |
+| **durante a pena**, de forma **passageira** | **tratamento**, e o tempo conta como pena (art. 41) |
+| **durante a pena**, de forma **duradoura** | a pena pode ser **substituída** por medida de segurança (LEP, art. 183) |
+
+:::exemplo Três linhas do tempo
+**Ana** estava em surto quando praticou o fato: recebe **medida de segurança**. **Bia** estava bem no dia do crime e adoeceu durante o processo: o processo **para**. **Cris** foi condenada e adoeceu no segundo ano de pena: vai para **tratamento**, e o juiz avalia a conversão.
+:::
+
+:::cp ce
+Se a doença mental surge depois do crime, durante o processo, o réu deve ser absolvido.
+= E | Errado. A absolvição imprópria exige incapacidade no momento do fato. Surgindo depois, durante o processo, a consequência é a suspensão do andamento.
+:::
+
+## Durante o processo
+
+:::doc Código de Processo Penal, art. 152, caput
+Art. 152. Se se verificar que a doença mental **sobreveio à infração** o processo continuará **suspenso** até que o acusado se restabeleça, observado o § 2º do art. 149.
+:::
+
+O acusado precisa ter condições de se **defender**: entender a acusação, conversar com o advogado e participar dos atos. Medidas **urgentes**, que poderiam ser prejudicadas pela espera, continuam possíveis.
+
+## Durante a pena
+
+:::doc Código Penal, art. 41
+Art. 41 - O condenado a quem **sobrevém** doença mental deve ser recolhido a hospital de custódia e tratamento psiquiátrico ou, à falta, a outro estabelecimento adequado.
+:::
+
+:::doc Lei de Execução Penal, art. 183
+Art. 183. Quando, no curso da execução da pena privativa de liberdade, **sobrevier** doença mental ou perturbação da saúde mental, o Juiz, **de ofício**, a requerimento do Ministério Público, da Defensoria Pública ou da autoridade administrativa, **poderá** determinar a **substituição da pena por medida de segurança**.
+:::
+
+| | **Recolhimento para tratamento** (art. 41) | **Conversão** (LEP, art. 183) |
+|---|---|---|
+| Doença | **transitória** | **duradoura** |
+| O que o condenado cumpre | a **pena**, em local de tratamento | **medida de segurança** no lugar da pena |
+| Limite de tempo | a **pena** aplicada | para o STJ, o **restante da pena** aplicada |
+| Se melhorar | volta ao estabelecimento **comum** | pode voltar a cumprir a pena que **falta** |
+
+:::exemplo Quanto pode durar
+**Júlio** foi condenado a **8 anos**. Depois de cumprir **3**, desenvolveu doença mental grave, e a pena foi convertida em medida de segurança. Ela não pode passar dos **5 anos** que faltavam.
+:::
+
+
+:::pegadinha Dois limites parecidos
+Medida aplicada **na sentença**: limite na pena **máxima em abstrato** (Súmula 527). Medida que veio da **conversão**: limite na pena que o condenado **ainda tinha a cumprir**.
+:::
+
+:::cp me
+Um condenado a 9 anos cumpriu 4 e teve a pena convertida em medida de segurança, por doença mental que surgiu na prisão. O tempo máximo da medida é de
+a) 1 ano.
+b) 3 anos.
+c) 5 anos.
+d) 9 anos.
+e) 40 anos.
+= C | Na conversão do art. 183 da Lei de Execução Penal, a medida respeita o tempo restante da pena aplicada.
+:::
+
+
+# Como a medida é executada
+
+| Etapa | Regra da Lei de Execução Penal |
+|---|---|
+| **Trânsito em julgado** | o juiz manda expedir a **guia** (art. 171) |
+| **Sem guia** | **ninguém** pode ser internado ou submetido a tratamento para cumprir a medida (art. 172) |
+| **Relatório** | enviado até **1 mês** antes do fim do prazo mínimo, com **laudo psiquiátrico** (art. 175) |
+| **Manifestação** | **3 dias** para o Ministério Público e **3 dias** para a defesa |
+| **Decisão** | em **5 dias** |
+| **Saída** | por **ordem judicial**, depois do trânsito em julgado (art. 179) |
+
+:::atencao Internação provisória
+Antes da sentença, o juiz pode usar uma **medida cautelar**: a internação **provisória**, nos crimes com **violência ou grave ameaça**, quando os peritos concluírem pela inimputabilidade ou semi-imputabilidade e houver **risco de reiteração** (Código de Processo Penal, art. 319, VII).
+:::
+
+:::cp ce
+É possível iniciar a execução da medida de segurança sem a guia expedida pelo juiz, em caso de risco.
+= E | Errado. O art. 172 da Lei de Execução Penal exige a guia. Antes da sentença, o instrumento adequado é a medida cautelar de internação provisória, também decidida pelo juiz.
+:::
+
+# Prescrição e extinção
+
+A medida de segurança também **prescreve**. Como o inimputável não recebe pena, falta a pena aplicada para servir de base.
+
+| Situação | Base para calcular a prescrição |
+|---|---|
+| **inimputável** (absolvição imprópria) | pena **máxima em abstrato** do crime |
+| **semi-imputável** (houve condenação) | a pena **aplicada**, que foi substituída |
+
+:::exemplo Base de cálculo
+**Zeca**, inimputável, praticou fato com pena de **1 a 4 anos**. A prescrição é calculada sobre os **4 anos**, o máximo da lei. A tabela de prazos do art. 109 é estudada nas aulas de prescrição.
+:::
+
+O **indulto** também pode alcançar quem cumpre medida de segurança. O STF admitiu essa possibilidade no **Tema 371**.
+
+# A política antimanicomial
+
+A **Lei 10.216/2001** protege a pessoa com transtorno mental e mudou o modelo de atendimento.
+
+| Ideia da lei | Significado |
+|---|---|
+| **Cuidado na comunidade** | tratamento perto da família, em serviços abertos |
+| **Internação como exceção** | só quando os recursos **fora do hospital** se mostrarem **insuficientes** (art. 4º) |
+| **Laudo médico** | exigido para internar, com os motivos (art. 6º) |
+| **Proibição de asilos** | não se interna em local sem assistência integral e sem condições de garantir direitos |
+
+| Tipo de internação (art. 6º) | Quem decide |
+|---|---|
+| **Voluntária** | a própria pessoa **consente** |
+| **Involuntária** | sem consentimento, a pedido de **terceiro**, com laudo médico |
+| **Compulsória** | determinada pela **Justiça** |
+
+:::juris Resolução CNJ 487/2023
+O **Conselho Nacional de Justiça** instituiu a **Política Antimanicomial do Poder Judiciário**. A norma orienta juízes a priorizar o atendimento na **Rede de Atenção Psicossocial** do SUS e a encerrar o modelo dos **hospitais de custódia**. Ela é questionada no **STF** (ADIs 7.389, 7.454 e 7.566 e ADPF 1.076). O relator votou pela **validade** em 2025, houve pedido de vista e, em **novembro de 2026**, o julgamento continuava **suspenso**.
+:::
+
+:::atencao Na hora de responder
+O **Código Penal** ainda fala em "hospital de custódia e tratamento psiquiátrico". Se a questão pedir o **texto da lei**, use essa expressão. Se tratar da **Lei 10.216** ou da **Resolução 487**, a resposta caminha para o atendimento na **comunidade**.
+:::
+
+:::cp me
+Segundo a Lei 10.216/2001, a internação da pessoa com transtorno mental
+a) é a primeira medida em qualquer caso.
+b) só é indicada quando os recursos extra-hospitalares forem insuficientes.
+c) dispensa laudo médico.
+d) deve ocorrer em penitenciária.
+e) é proibida em qualquer hipótese.
+= B | É a regra do art. 4º da lei. A internação exige laudo médico com os motivos e deve ocorrer em serviço com assistência adequada.
+:::
+
+# Apoio policial em crises
+
+A abordagem de uma pessoa em sofrimento mental pede calma e comunicação clara.
+
+| Fazer | Evitar |
+|---|---|
+| falar **devagar**, com **um** policial conduzindo a conversa | gritos e ordens de várias pessoas |
+| manter **distância segura** e afastar curiosos | cercar sem necessidade |
+| acionar o **serviço de saúde** | tratar toda crise como crime |
+| usar força **proporcional**, se houver risco | contenção como castigo |
+
+:::exemplo Mandado de internação
+Uma equipe recebe apoio para cumprir uma **ordem judicial** de internação. Antes de entrar, confere o **documento**, o nome e o endereço, combina a ação com a equipe de **saúde** e registra tudo. O transporte é feito com cuidado, porque a pessoa vai para **tratamento**.
+:::
+
+:::cp ce
+A internação compulsória é a determinada pela Justiça.
+= C | Certo. É a definição da Lei 10.216/2001, que a separa da voluntária, com consentimento, e da involuntária, pedida por terceiro.
+:::
+
+# Resumo em pontos-chave
+
+- Doença no **fato**: medida de segurança. No **processo**: suspensão. Na **pena**: tratamento ou conversão.
+- Na conversão, a medida respeita o **restante da pena**.
+- Execução só com **guia**. Relatório com **laudo** antes do fim do prazo mínimo.
+- Prescrição do inimputável: pela pena **máxima em abstrato**.
+- **Lei 10.216/2001**: comunidade primeiro, internação por **exceção**.
+- **Resolução CNJ 487/2023**: política antimanicomial, em discussão no **STF**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Se a doença mental do acusado surge depois da infração, durante o processo, este
+a) fica suspenso até o restabelecimento do acusado.
+b) é extinto.
+c) prossegue normalmente.
+d) termina com absolvição imprópria.
+e) é enviado ao juizado especial.
+= A | É a regra do art. 152 do Código de Processo Penal. A absolvição imprópria exige a incapacidade no momento do fato.
+:::
+
+:::cp ce
+O juiz da execução pode, de ofício, substituir a pena por medida de segurança quando a doença mental surge durante o cumprimento.
+= C | Certo. É o que permite o art. 183 da Lei de Execução Penal, que também admite pedido do Ministério Público, da Defensoria e da autoridade administrativa.
+:::
+
+:::cp ce
+A internação involuntária é aquela pedida pelo próprio paciente.
+= E | Errado. Essa é a voluntária. A involuntária ocorre sem o consentimento da pessoa e a pedido de terceiro.
+:::
+
+:::cp me
+Ao terminar o prazo mínimo da medida, o relatório enviado ao juiz deve ser acompanhado de
+a) confissão do paciente.
+b) autorização da vítima.
+c) laudo psiquiátrico.
+d) comprovante de pagamento de multa.
+e) certidão de casamento.
+= C | O art. 175, II, da Lei de Execução Penal exige o laudo, que ajuda o juiz a decidir sobre a cessação da periculosidade.
+:::
+
+:::cp ce
+A medida de segurança aplicada a inimputável não está sujeita à prescrição.
+= E | Errado. Ela prescreve. Para o inimputável, o cálculo usa a pena máxima em abstrato prevista para o crime.
+:::
+
+:::cp me
+Condenado cumpre pena quando apresenta crise mental passageira. A solução adequada é
+a) declarar extinta a pena.
+b) anular a condenação.
+c) transferi-lo para o regime disciplinar diferenciado.
+d) encaminhá-lo a tratamento, contando o tempo como pena.
+e) aplicar nova pena.
+= D | É o caso do art. 41 do Código Penal. A conversão do art. 183 da Lei de Execução Penal fica para a doença duradoura.
+:::
