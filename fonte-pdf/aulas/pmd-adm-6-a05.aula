@@ -1,0 +1,262 @@
+---
+id: pmd-adm-6-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Improbidade administrativa
+etapa: 05
+total: 7
+rotulo: Aula
+titulo: Improbidade administrativa V: sanções e indisponibilidade dos bens
+tempo: 60
+objetivos: Comparar as sanções das três espécies ; Aplicar o que o STF decidiu sobre perda da função e proibição de contratar ; Entender a execução após o trânsito em julgado ; Estudar a indisponibilidade dos bens
+cobre: 810-6:5
+---
+# Introdução
+
+Existe um quadro nesta matéria que vale ouro: o das **sanções**. São três colunas, alguns números e um buraco importante na última. Decorar o quadro leva dez minutos. Esquecer leva cinco, e por isso a aula volta a ele várias vezes.
+
+O STF alterou parte dessas regras em **1º de julho de 2026**, e o texto publicado no Planalto ainda mostra a redação da lei. Quando houver diferença, a aula avisa. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Direitos políticos: **14**, **12** e **zero**.
+- Contratar com o poder público: **14**, **12** e **4** anos.
+- Multa: valor do **acréscimo**, valor do **dano** ou **24 vezes** a remuneração.
+- Art. 11: **sem** perda da função e **sem** suspensão dos direitos políticos.
+- Sanções: só depois do **trânsito em julgado**.
+- Ressarcimento **não é** sanção.
+:::
+
+# O quadro das sanções
+
+| Sanção | Art. 9º | Art. 10 | Art. 11 |
+|---|---|---|---|
+| Perda dos bens acrescidos | **sim** | se houver | **não** |
+| Perda da função pública | **sim** | **sim** | **não** |
+| Suspensão dos direitos políticos | até **14** anos | até **12** anos | **não** |
+| Multa civil | **valor do acréscimo** | **valor do dano** | até **24 vezes** a remuneração |
+| Proibição de contratar e receber incentivos | até **14** anos | até **12** anos | até **4** anos |
+
+:::macete Quatorze, doze e quatro
+**Enriquecer**: 14 e 14.[[br]]**Lesar**: 12 e 12.[[br]]**Princípios**: nada de direitos políticos, e **4** para contratar.[[br]]Os prazos da lei são **máximos** ("até"). O juiz pode fixar menos.
+:::
+
+O juiz aplica as sanções **isolada ou cumulativamente**, conforme a **gravidade** do fato (art. 12). Ninguém recebe o pacote completo de forma automática.
+
+:::atencao Princípios sem direitos políticos
+A retirada da suspensão dos direitos políticos no art. 11 foi questionada no STF. O tribunal considerou **constitucional** a escolha do legislador para atos **sem** enriquecimento ilícito e **sem** dano ao erário.
+:::
+
+:::pegadinha Suspensão, e não cassação
+A Constituição, no art. **15, V**, prevê a improbidade como causa de **suspensão** dos direitos políticos. A **cassação** é proibida pelo próprio art. 15.
+:::
+
+:::cp ce
+O agente condenado por ato que atenta contra os princípios da Administração pode ter os direitos políticos suspensos por até quatro anos.
+= E | Errado. O art. 12, III, prevê multa e proibição de contratar por até quatro anos. A suspensão dos direitos políticos só existe nas espécies dos arts. 9º e 10.
+:::
+
+# A multa
+
+| Espécie | Base da multa |
+|---|---|
+| Enriquecimento ilícito | **equivalente** ao acréscimo patrimonial |
+| Lesão ao erário | **equivalente** ao dano |
+| Princípios | **até 24 vezes** a remuneração do agente |
+
+A multa pode ser aumentada **até o dobro** se o valor for **ineficaz** diante da situação econômica do réu (§ 2º). Nos atos de **menor ofensa**, a sanção se limita à **multa**, sem prejuízo do ressarcimento e da perda dos valores obtidos (§ 5º).
+
+:::exemplo Fazendo as contas
+**Everton** recebeu **R$ 30.000,00** indevidos: a multa é de R$ 30.000,00 e pode chegar a **R$ 60.000,00**, se dobrada.[[br]]**Célia**, com remuneração de **R$ 5.000,00**, praticou ato do art. 11: a multa vai até **R$ 120.000,00**.
+:::
+
+
+:::cp me
+Servidor com remuneração mensal de R$ 6.000,00 é condenado por ato que atenta contra os princípios da Administração. Sem o aumento do art. 12, § 2º, a multa civil máxima é de
+a) R$ 24.000,00.
+b) R$ 72.000,00.
+c) R$ 84.000,00.
+d) R$ 144.000,00.
+e) R$ 600.000,00.
+= D | O art. 12, III, prevê multa de até 24 vezes a remuneração percebida pelo agente. O cálculo é 24 vezes R$ 6.000,00, que resulta em R$ 144.000,00.
+:::
+
+
+# Perda da função pública
+
+Aqui o texto da lei e a decisão do STF contam histórias diferentes.
+
+| Fonte | O que diz |
+|---|---|
+| **Texto da lei** (art. 12, § 1º) | a perda atinge **apenas** o vínculo da **mesma qualidade e natureza** do que o agente tinha na época do ato; a extensão a outros seria **excepcional** e só no art. 9º |
+| **STF**, 2026 | a perda alcança, **como regra**, também os **outros vínculos**; o juiz pode **afastar** a extensão, de modo excepcional e **fundamentado** |
+
+:::exemplo Mudou de cadeira
+**Valdir** desviou verba quando era **vereador**. Na data da condenação definitiva, ocupa um cargo **efetivo** em outro órgão. Pelo texto da lei, a perda ficaria presa ao vínculo antigo. Pela leitura do **STF**, ela **alcança** também o cargo atual, salvo se o juiz explicar por que, naquele caso, não deve alcançar.
+:::
+
+O fundamento é a proteção da **probidade**. Quem não serve para uma função pública por desonestidade não passa a servir ao trocar de crachá.
+
+:::juris Aposentado depois da condenação
+O **TJDFT** (6ª Turma Cível, acórdão 2068645, 12 de novembro de 2025) admitiu converter a perda da função em **cassação da aposentadoria**. O caso era de policial civil condenado que se aposentou um ano depois do trânsito em julgado.
+:::
+
+:::cp ce
+Segundo o STF, a perda da função pública por improbidade alcança, em regra, também os outros vínculos do agente com a Administração.
+= C | Certo. O julgamento das ADIs 7.156 e 7.236 inverteu a lógica do art. 12, § 1º. A extensão passou a ser a regra, e o juiz só a afasta com fundamentação específica.
+:::
+
+# Proibição de contratar
+
+A lei dizia que a proibição valia, em regra, só perante o **ente lesado**. A extensão aos demais seria **excepcional** (art. 12, § 4º). O STF derrubou a limitação: a proibição vale perante **todas** as esferas de governo.
+
+:::exemplo Um CNPJ, vários balcões
+Uma empresa é condenada por fraude contra o **DF**. Pela leitura do STF, enquanto durar a sanção, ela também não pode contratar com a **União**, com **Goiás** ou com um **Município**.
+:::
+
+A sanção é registrada no Cadastro Nacional de Empresas Inidôneas e Suspensas, o **CEIS** (§ 8º). Ao punir a empresa, o juiz considera os efeitos **econômicos e sociais**, para viabilizar a manutenção de suas atividades (§ 3º).
+
+:::atencao Lei Anticorrupção e improbidade
+Se o ato da empresa também for punido pela Lei nº **12.846/2013**, as sanções da improbidade **não se aplicam** a ela (art. 3º, § 2º). A lei evita punir **duas vezes** a mesma pessoa jurídica pelo mesmo fato. O sócio e o agente público que agiram com dolo não ficam livres por isso.
+:::
+
+# Quando a sanção começa
+
+As sanções só são executadas depois do **trânsito em julgado** (art. 12, § 9º, e art. 20).
+
+O **§ 10** mandava descontar, da suspensão dos direitos políticos, o tempo entre a decisão colegiada e o trânsito em julgado. O STF declarou o dispositivo **inconstitucional**. O prazo corre **por inteiro** depois do trânsito em julgado.
+
+| Medida | Natureza | Precisa de trânsito em julgado |
+|---|---|---|
+| Perda da função e suspensão dos direitos políticos | **sanção** | **sim** |
+| **Afastamento** do cargo durante o processo | **cautelar** | **não** |
+| **Indisponibilidade** dos bens | **cautelar** | **não** |
+
+## Afastamento cautelar
+
+O juiz pode afastar o agente do cargo, **sem prejuízo da remuneração**, se necessário à instrução ou para evitar novos ilícitos. O prazo é de até **90 dias**, prorrogável **uma vez** por igual período (art. 20, §§ 1º e 2º).
+
+:::cp ce
+O afastamento cautelar do agente público por ordem judicial na ação de improbidade acarreta a perda da remuneração no período.
+= E | Errado. O art. 20, § 1º, prevê afastamento sem prejuízo da remuneração. A medida é cautelar e dura até 90 dias, com uma prorrogação por igual prazo.
+:::
+
+## Vários atos, várias condenações
+
+Na fase de cumprimento, o juiz **unifica** as sanções (art. 18-A):
+
+| Hipótese | Regra |
+|---|---|
+| **Continuidade** do ilícito | maior sanção mais **1/3**, ou a soma, o que for **melhor para o réu** |
+| **Novos** atos ilícitos | **soma** das sanções |
+
+A suspensão dos direitos políticos e a proibição de contratar têm teto de **20 anos**.
+
+:::exemplo A soma que bateu no teto
+**Durval** recebe duas suspensões de direitos políticos por atos distintos: **12** e **10** anos. A soma daria **22**. O limite do art. 18-A reduz o total para **20 anos**.
+:::
+
+
+# Indisponibilidade dos bens
+
+É o **bloqueio** de bens durante o processo, para que ainda haja patrimônio quando a sentença chegar. O bem continua sendo do réu, que fica impedido de **vender ou transferir**.
+
+| Regra do art. 16 | Conteúdo |
+|---|---|
+| **Momento** | pedido **antes** ou **durante** a ação |
+| **Oitiva do réu** | em **5 dias**; pode ser dispensada se frustrar a medida |
+| **Vários réus** | a soma dos bloqueios não passa do valor indicado na inicial (§ 5º) |
+| **Multa civil** | **não** entra no bloqueio (§ 10) |
+| **Ordem** | veículos, imóveis e outros bens primeiro; **contas bancárias** por último (§ 11) |
+| **Protegidos** | até **40 salários mínimos** em aplicações ou conta (§ 13) e o **bem de família**, salvo se fruto do art. 9º (§ 14) |
+
+:::juris STF, 2026: perigo de dano
+A reforma exigia prova concreta do **perigo** e proibia presumir a **urgência** (art. 16, §§ 3º e 4º). O STF afastou essa rigidez. Diante de elementos robustos, o juiz pode, de modo **excepcional** e fundamentado, conceder a medida com base na **evidência** ou na urgência presumida. O bloqueio também pode alcançar o valor do **enriquecimento ilícito**, e não só o do dano.
+:::
+
+:::exemplo Quanto pode ser bloqueado
+A inicial aponta dano de **R$ 200.000,00** e pede multa de igual valor. São dois réus. O bloqueio total vai até **R$ 200.000,00**, somados os bens dos **dois**. A multa fica de fora.
+:::
+
+:::cp me
+Sobre a indisponibilidade de bens na ação de improbidade, assinale a alternativa correta.
+a) O valor da multa civil não pode ser incluído no bloqueio.
+b) O bloqueio transfere a propriedade dos bens ao Estado.
+c) A medida só cabe depois do trânsito em julgado.
+d) As contas bancárias devem ser bloqueadas antes dos demais bens.
+e) A soma dos bloqueios pode chegar ao dobro do dano se houver dois réus.
+= A | O art. 16, § 10, afasta a incidência sobre valores de multa civil. A medida é cautelar, a ordem legal deixa as contas por último e a soma respeita o montante indicado na inicial.
+:::
+
+# Resumo em pontos-chave
+
+- Art. 9º: **14** anos. Art. 10: **12** anos. Art. 11: só multa e **4** anos sem contratar.
+- Perda da função: alcança **outros vínculos**, em regra (STF).
+- Proibição de contratar: vale em **todas** as esferas (STF).
+- Execução: após o **trânsito em julgado**, sem desconto do § 10.
+- Afastamento cautelar: **90 + 90** dias, com remuneração.
+- Teto na unificação: **20 anos**.
+- Bloqueio de bens: cautelar, **sem** incluir a multa.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Na hipótese de ato que importa enriquecimento ilícito, a Lei nº 8.429/1992 prevê suspensão dos direitos políticos por até
+a) 4 anos.
+b) 8 anos.
+c) 10 anos.
+d) 12 anos.
+e) 14 anos.
+= E | O art. 12, I, fixa o limite de 14 anos. Na lesão ao erário, o limite é de 12 anos, e na violação de princípios não há essa sanção.
+:::
+
+:::cp ce
+As sanções da Lei nº 8.429/1992 devem ser sempre aplicadas em conjunto.
+= E | Errado. O art. 12 permite a aplicação isolada ou cumulativa, de acordo com a gravidade do fato. Nos atos de menor ofensa, a sanção se limita à multa.
+:::
+
+:::cp ce
+O ressarcimento integral do dano, quando efetivo, é devido independentemente das sanções aplicadas.
+= C | Certo. O caput do art. 12 inicia com essa ressalva. O ressarcimento recompõe o patrimônio público e não tem natureza de sanção.
+:::
+
+:::cp me
+Empresa condenada por improbidade contra um Município fica proibida de contratar com o poder público. Segundo o STF, a proibição
+a) vale apenas perante o Município lesado.
+b) alcança os entes de todas as esferas de governo.
+c) vale apenas perante a União.
+d) depende de lei de cada ente da Federação.
+e) não pode ser aplicada a pessoa jurídica.
+= B | Nas ADIs 7.156 e 7.236, o STF declarou inconstitucional a limitação ao ente lesado. A sanção produz efeitos em todas as esferas.
+:::
+
+:::cp ce
+A multa civil pode ser aumentada até o dobro se for ineficaz diante da situação econômica do réu.
+= C | Certo. A regra está no art. 12, § 2º. O aumento busca garantir a reprovação e a prevenção do ato.
+:::
+
+:::cp ce
+Após decisão do STF, o tempo entre a condenação colegiada e o trânsito em julgado deve ser descontado da suspensão dos direitos políticos.
+= E | Errado. O STF declarou inconstitucional o art. 12, § 10, que previa esse desconto. O prazo corre por inteiro após o trânsito em julgado.
+:::
+
+:::cp me
+O bem de família do réu em ação de improbidade
+a) pode ser bloqueado em qualquer caso, por interesse público.
+b) nunca pode ser bloqueado, nem se comprado com propina.
+c) só pode ser bloqueado após a perda da função pública.
+d) pode ser bloqueado se for fruto de vantagem patrimonial indevida.
+e) é bloqueado antes dos veículos, pela ordem legal.
+= D | O art. 16, § 14, protege o bem de família e ressalva o imóvel que seja fruto de vantagem indevida, na forma do art. 9º.
+:::
+
+:::cp ce
+Na unificação das sanções, a suspensão dos direitos políticos não pode passar de 20 anos.
+= C | Certo. O art. 18-A, parágrafo único, estabelece esse limite para a suspensão dos direitos políticos e para a proibição de contratar ou de receber incentivos.
+:::

@@ -1,0 +1,284 @@
+---
+id: pmd-adm-6-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Improbidade administrativa
+etapa: 04
+total: 7
+rotulo: Aula
+titulo: Improbidade administrativa IV: violação de princípios
+tempo: 60
+objetivos: Entender a lista taxativa do art. 11 ; Conhecer cada conduta que restou na lei ; Aplicar os requisitos de benefício indevido e lesividade relevante ; Resolver casos de nepotismo, sigilo e violência policial
+cobre: 810-6:4
+---
+# Introdução
+
+Durante quase trinta anos, o art. **11** funcionou como a gaveta da cozinha: tudo o que não tinha lugar ia parar lá. Violou algum princípio, de algum jeito, em algum momento, e a gaveta abria.
+
+A reforma de 2021 arrumou a gaveta. Hoje só cabe nela o que está **escrito** nos incisos. O STF confirmou a mudança em 2026, e ela tem efeito direto em casos de **violência policial**, que serão tratados adiante. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Lista do art. 11: **taxativa**. Arts. 9º e 10: listas de **exemplos**.
+- Precisa de **dolo** e do fim de obter **proveito indevido**, para si ou para outro.
+- Exige **lesividade relevante**.
+- **Não** exige dano ao erário nem enriquecimento.
+- **Nepotismo** está na lista: até o **terceiro grau**.
+- **Tortura** por policial: crime gravíssimo, mas fora da lista do art. 11.
+:::
+
+# O caput e os requisitos
+
+:::doc Lei nº 8.429/1992, art. 11
+Art. 11. Constitui ato de improbidade administrativa que atenta contra os princípios da administração pública a ação ou omissão **dolosa** que viole os deveres de **honestidade**, de **imparcialidade** e de **legalidade**, caracterizada por **uma das seguintes condutas**:
+§ 1º (…) somente haverá improbidade administrativa, na aplicação deste artigo, quando for comprovado na conduta funcional do agente público o fim de obter **proveito ou benefício indevido** para si ou para outra pessoa ou entidade.
+§ 4º Os atos de improbidade de que trata este artigo exigem **lesividade relevante** ao bem jurídico tutelado para serem passíveis de sancionamento e **independem** do reconhecimento da produção de danos ao erário e de enriquecimento ilícito dos agentes públicos.
+:::
+
+Quatro filtros, um depois do outro:
+
+| Filtro | Pergunta |
+|---|---|
+| **1. Tipicidade** | a conduta está em um dos **incisos**? |
+| **2. Dolo** | o agente quis o resultado ilícito? |
+| **3. Fim** | buscava **benefício indevido** para si ou para outrem? |
+| **4. Lesividade** | a ofensa foi **relevante**? |
+
+Além disso, a acusação deve indicar **qual norma** foi violada e demonstrar a ilegalidade de forma objetiva (§ 3º). Dizer apenas que "faltou ética" não serve.
+
+:::atencao Benefício não precisa ser dinheiro
+Aprovar o primo no concurso, proteger um aliado ou prejudicar um concorrente são **benefícios indevidos**. O art. 11 dispensa enriquecimento e dano, e continua pedindo a finalidade ilícita.
+:::
+
+:::cp ce
+A violação de princípios só configura improbidade quando houver dano ao erário.
+= E | Errado. O art. 11, § 4º, afirma que esses atos independem de dano ao erário e de enriquecimento ilícito. Exige-se, porém, lesividade relevante ao bem jurídico.
+:::
+
+# A lista que ficou
+
+| Inciso | Conduta |
+|---|---|
+| **III** | **revelar** fato sigiloso, beneficiando alguém com informação privilegiada ou pondo em risco a segurança |
+| **IV** | **negar publicidade** a ato oficial, fora das exceções legais |
+| **V** | **frustrar a concorrência** em concurso, chamamento ou licitação, para obter benefício |
+| **VI** | **deixar de prestar contas**, podendo fazê-lo, para **ocultar irregularidades** |
+| **VII** | revelar antes da hora medida **política ou econômica** que afete preços |
+| **VIII** | descumprir normas de **parcerias** com entidades privadas |
+| **XI** | **nepotismo**, inclusive **cruzado** |
+| **XII** | **publicidade** com recursos públicos para **enaltecer** o agente |
+
+Foram **revogados** os incisos I, II, IX e X. Os dois primeiros eram genéricos: praticar ato visando **fim proibido** em lei e **retardar** ou deixar de praticar ato de ofício.
+
+:::pegadinha A conduta que saiu da lista
+"Deixar de praticar, indevidamente, ato de ofício" era o antigo inciso **II**. Hoje não é improbidade pelo art. 11. Se o agente **recebeu** para omitir, o caso está no art. **9º, X**. Sem vantagem, a omissão pode ser crime ou infração **disciplinar**.
+:::
+
+:::exemplo Prestação de contas atrasada
+**Célia** atrasa a prestação de contas porque o sistema ficou fora do ar por duas semanas. O inciso VI pede que ela **tivesse condições** de prestar contas e quisesse **ocultar irregularidades**. Faltam os dois elementos. Já **Durval** tem tudo pronto e segura o relatório para esconder notas falsas. O caso dele cabe no inciso.
+:::
+
+:::cp me
+Após a Lei nº 14.230/2021, os atos de improbidade que atentam contra princípios
+a) são quaisquer condutas contrárias à moralidade.
+b) dispensam a prova do dolo.
+c) são apenas os descritos nos incisos do art. 11.
+d) exigem dano ao erário.
+e) abrangem o antigo inciso sobre fim proibido em lei.
+= C | O caput usa a expressão "caracterizada por uma das seguintes condutas". O STF declarou constitucional a lista taxativa em 2026.
+:::
+
+# Sigilo e publicidade
+
+Os incisos **III** e **IV** parecem opostos e se completam. A regra é a **publicidade**; o **sigilo** é a exceção prevista em lei.
+
+| Conduta | Resultado |
+|---|---|
+| Avisar o alvo de uma operação policial na véspera | **III**: põe em risco a segurança e favorece alguém |
+| Esconder de propósito um contrato que deveria ser público, para proteger o contratado | **IV** |
+| Recusar cópia de documento protegido por sigilo legal | conduta **regular** |
+| Contar a investidor uma medida ainda não divulgada que afetará preços | **VII** |
+
+:::exemplo O aviso no grupo
+Um policial sabe que haverá operação em um depósito e manda mensagem ao dono: "amanhã cedo, limpa tudo". Ele revelou fato **sigiloso** que conhecia pela função, para **beneficiar** outra pessoa. Enquadra-se no inciso **III**. A mesma mensagem pode ser crime de violação de sigilo.
+:::
+
+:::cp ce
+O agente que revela operação policial sigilosa para favorecer o investigado pode praticar improbidade por violação de princípios.
+= C | Certo. O art. 11, III, pune a revelação de fato que deva permanecer em segredo quando beneficia alguém com informação privilegiada ou põe em risco a segurança.
+:::
+
+# Concurso e licitação direcionados
+
+O inciso **V** protege a **concorrência** em concurso, chamamento e licitação. A ofensa deve atingir a **imparcialidade** e buscar benefício próprio ou de terceiro.
+
+:::exemplo O gabarito que saiu mais cedo
+**Renata**, da comissão de um concurso, entrega as questões ao namorado. Não houve perda de dinheiro público nem vantagem para ela. A concorrência foi **frustrada** em benefício de terceiro: inciso **V**. O fato também se ajusta ao crime de fraude em certame (Código Penal, art. **311-A**).
+:::
+
+# Nepotismo
+
+:::doc Lei nº 8.429/1992, art. 11, XI
+XI - nomear **cônjuge, companheiro ou parente** em linha reta, colateral ou por afinidade, **até o terceiro grau**, inclusive, da **autoridade nomeante** ou de **servidor da mesma pessoa jurídica** investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em **comissão** ou de **confiança** ou, ainda, de função gratificada (…), compreendido o ajuste mediante **designações recíprocas**;
+:::
+
+O inciso repete, quase por inteiro, a **Súmula Vinculante 13** do STF.
+
+| Parente | Grau | Alcançado |
+|---|---|---|
+| Pai, mãe, filho | 1º | **sim** |
+| Irmão, avô, neto | 2º | **sim** |
+| Tio, sobrinho, bisavô | 3º | **sim** |
+| Sogro, genro, nora | 1º, por afinidade | **sim** |
+| Cunhado | 2º, por afinidade | **sim** |
+| **Primo** | **4º** | **não** |
+
+"**Designações recíprocas**" é o nepotismo **cruzado**: eu nomeio a sua irmã, você nomeia o meu filho, e cada um finge surpresa.
+
+:::atencao Nem toda nomeação de parente é improbidade
+A improbidade ainda pede **dolo** com finalidade ilícita. O § 5º diz que a mera nomeação ou **indicação política** por detentor de mandato não basta. Para **cargos políticos**, como o de secretário, o STJ decidiu que a nomeação de parente não é, por si só, ato ímprobo. É preciso provar o dolo no caso concreto.[[br]]O parente **aprovado em concurso** para cargo efetivo também não entra na vedação: ele foi nomeado pela classificação.
+:::
+
+:::cp me
+Dois diretores de órgãos do mesmo ente combinam que cada um nomeará, para cargo em comissão, o irmão do outro. Segundo a Lei nº 8.429/1992, a situação
+a) é lícita, porque ninguém nomeou o próprio parente.
+b) só é vedada se os irmãos não tiverem curso superior.
+c) configura lesão ao erário por presunção.
+d) não é alcançada, porque irmão é parente de quarto grau.
+e) caracteriza nepotismo por designações recíprocas.
+= E | O art. 11, XI, inclui o ajuste mediante designações recíprocas. Irmão é parente colateral de segundo grau, dentro do limite legal.
+:::
+
+# Publicidade que virou propaganda
+
+A Constituição, no art. **37, § 1º**, admite publicidade de caráter **educativo, informativo ou de orientação social**. Proíbe nomes, símbolos ou imagens que promovam a **autoridade**.
+
+O inciso **XII** pune a publicidade feita **com recursos do erário** que promova **inequívoco enaltecimento** do agente.
+
+:::exemplo Duas placas
+**Placa 1**: "Vacinação de 2 a 20 de maio, no posto do bairro". Informação.[[br]]**Placa 2**, paga pelo órgão: foto do gestor sorrindo, com a frase "Quem ama cuida: obrigado, gestor!". Promoção pessoal. A segunda contraria a Constituição e pode configurar o inciso **XII**.
+:::
+
+# Tortura e violência policial
+
+O tema pede atenção, porque a resposta mudou. Antes da reforma, o STJ entendia que a **tortura** de preso por policiais era improbidade por violação de princípios (REsp 1.177.910/SE, 1ª Seção, 2015). A lista do art. 11 era aberta.
+
+:::juris STJ depois da reforma
+A **1ª Turma**, em **3 de fevereiro de 2026** (REsp 2.232.623/AL, Informativo 876), decidiu que a tortura praticada por agentes públicos **não** se enquadra mais como improbidade do art. 11, porque **não consta** da lista taxativa. A **2ª Turma** já havia decidido assim em dezembro de 2024 (AgInt no AREsp 1.909.025/RJ).[[br]]Em 2024, a 1ª Turma aplicou o mesmo raciocínio a policiais militares de Minas Gerais que agrediram um cidadão com cassetete (REsp 1.848.030).
+:::
+
+Nada disso torna o ato menos grave. Mudou apenas **um** dos caminhos de punição:
+
+| Esfera | Resposta à tortura |
+|---|---|
+| **Penal** | crime da Lei nº 9.455/1997, equiparado a **hediondo**, com **perda do cargo** |
+| **Disciplinar** | processo que pode levar à **exclusão** |
+| **Civil** | **indenização** à vítima, paga pelo Estado, com regresso |
+| **Improbidade** (art. 11) | **não** se aplica, por falta de previsão na lista |
+
+:::pegadinha Cuidado com a data da questão
+Questões anteriores à reforma podem trazer a tortura como improbidade. A resposta atual segue a lista **taxativa** e os julgados de 2024 e 2026.
+:::
+
+:::cp ce
+Segundo decisões do STJ posteriores à Lei nº 14.230/2021, a tortura praticada por policial configura ato de improbidade por violação de princípios.
+= E | Errado. O STJ passou a afastar o enquadramento, porque a tortura não está entre as condutas do art. 11. Permanecem a responsabilidade penal, a disciplinar e a civil.
+:::
+
+# Resumo em pontos-chave
+
+- Lista **taxativa**, confirmada pelo STF.
+- Dolo, **benefício indevido** e **lesividade relevante**.
+- Sem exigência de dano ou de enriquecimento.
+- Revogados: "fim proibido em lei" e "deixar de praticar ato de ofício".
+- Nepotismo: até o **3º grau**, inclusive o **cruzado**. Primo é 4º grau.
+- Promoção pessoal com dinheiro público: inciso **XII**.
+- Tortura: punida em outras esferas, **fora** do art. 11.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Agente público deixa de praticar ato de ofício por simples desleixo, sem receber vantagem. Pela redação atual da Lei nº 8.429/1992, essa conduta
+a) não configura improbidade, sem prejuízo da esfera disciplinar.
+b) configura violação de princípios.
+c) configura enriquecimento ilícito.
+d) configura lesão ao erário, com dano presumido.
+e) configura improbidade culposa.
+= A | O antigo inciso II do art. 11 foi revogado, e o desleixo não corresponde ao dolo exigido. A omissão ainda pode ser apurada como infração disciplinar.
+:::
+
+:::cp ce
+Os atos do art. 11 da Lei nº 8.429/1992 exigem lesividade relevante ao bem jurídico tutelado.
+= C | Certo. O requisito está no § 4º do art. 11. Ofensas mínimas não são passíveis de sancionamento por essa espécie.
+:::
+
+:::cp ce
+A nomeação de primo da autoridade para cargo em comissão está dentro do limite de parentesco do art. 11, XI.
+= E | Errado. O dispositivo vai até o terceiro grau. Primo é parente colateral de quarto grau, fora do limite expresso.
+:::
+
+:::cp me
+Constitui ato de improbidade que atenta contra os princípios da Administração, se presentes o dolo e os demais requisitos,
+a) receber vantagem para tolerar jogo de azar.
+b) permitir a compra de bem por preço superior ao de mercado.
+c) usar veículo público em mudança particular.
+d) negar publicidade a ato oficial fora das hipóteses de sigilo previstas em lei.
+e) agir com descuido na guarda de documentos.
+= D | Negar publicidade está no art. 11, IV. A vantagem e o uso particular pertencem ao art. 9º, e a compra superfaturada, ao art. 10. O descuido não é dolo.
+:::
+
+:::cp me
+Publicidade institucional paga pelo erário traz foto e elogios ao dirigente do órgão, em claro enaltecimento pessoal. A conduta
+a) é permitida, se a obra anunciada existir.
+b) pode configurar improbidade por violação de princípios.
+c) só é vedada em ano eleitoral.
+d) exige prova de enriquecimento ilícito para ser punida.
+e) é lícita, porque a publicidade é princípio constitucional.
+= B | O art. 11, XII, pune a publicidade que contraria o art. 37, § 1º, da Constituição, com enaltecimento inequívoco do agente e recursos públicos.
+:::
+
+:::cp me
+Membro de comissão de licitação adapta o edital, com dolo, para que só a empresa de um amigo possa vencer. O certame é anulado antes de qualquer pagamento. Quanto à improbidade, a conduta
+a) é impunível, porque não houve pagamento.
+b) configura lesão ao erário, com prejuízo presumido.
+c) exige prova de que o servidor recebeu dinheiro.
+d) pode violar princípios, por frustrar a concorrência em benefício de terceiro.
+e) só seria punível se a empresa fosse contratada.
+= D | O art. 11, V, pune a ofensa ao caráter concorrencial da licitação para beneficiar terceiro. O art. 11 independe de dano e de enriquecimento, enquanto o art. 10 exige perda efetiva.
+:::
+
+:::cp ce
+Quem deixa de prestar contas por não ter condições materiais de fazê-lo pratica improbidade.
+= E | Errado. O art. 11, VI, exige que o agente disponha das condições para prestar contas e que busque ocultar irregularidades. Sem esses elementos, a conduta é atípica.
+:::
+
+:::cp ce
+A lista de condutas do art. 11 foi considerada inconstitucional pelo STF por restringir a proteção aos princípios.
+= E | Errado. O STF declarou constitucional a lista taxativa ao julgar as ADIs 7.156 e 7.236. A escolha de quais condutas punir cabe ao legislador.
+:::
+
+:::cp ce
+O nepotismo por designações recíprocas consta expressamente da Lei nº 8.429/1992.
+= C | Certo. O art. 11, XI, encerra com a expressão "compreendido o ajuste mediante designações recíprocas", que descreve o nepotismo cruzado.
+:::
+
+:::cp ce
+Para condenar pelo art. 11, a decisão deve indicar as normas violadas e demonstrar objetivamente a ilegalidade.
+= C | Certo. É a exigência do art. 11, § 3º. A referência genérica à falta de ética não permite a condenação.
+:::
+
+:::cp me
+A respeito da tortura cometida por policial em serviço, à luz da jurisprudência atual do STJ e da legislação, assinale a alternativa correta.
+a) É crime e infração disciplinar, embora não conste da lista do art. 11 da Lei nº 8.429/1992.
+b) Deixou de gerar consequência na esfera disciplinar.
+c) Configura enriquecimento ilícito em qualquer caso.
+d) Só pode ser punida depois da ação de improbidade.
+e) Não gera dever de indenizar a vítima.
+= A | A saída da lista do art. 11 atinge apenas a ação de improbidade. A Lei nº 9.455/1997, o processo disciplinar e o art. 37, § 6º, da Constituição continuam aplicáveis.
+:::

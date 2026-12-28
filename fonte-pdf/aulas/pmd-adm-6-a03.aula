@@ -1,0 +1,263 @@
+---
+id: pmd-adm-6-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Improbidade administrativa
+etapa: 03
+total: 7
+rotulo: Aula
+titulo: Improbidade administrativa III: lesão ao erário
+tempo: 60
+objetivos: Reconhecer o núcleo do art. 10 ; Exigir a perda patrimonial efetiva ; Estudar os incisos por grupos ; Resolver casos de licitação e parcerias
+cobre: 810-6:3
+---
+# Introdução
+
+O cofre público tem uma característica curiosa: quase nunca é arrombado. Ele costuma ser aberto com carimbo, em três vias, com despacho favorável.
+
+O art. **10** cuida do agente que, **de propósito**, faz o dinheiro público sair por onde não devia. Ele pode não ganhar nada com isso. Quem ganha é outra pessoa, e quem perde é o **erário**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Palavra-chave: **perda patrimonial efetiva** e **comprovada**.
+- Verbos típicos: **permitir**, **facilitar**, **concorrer**, **conceder**, **liberar**.
+- Só com **dolo**: a lesão culposa deixou de ser improbidade.
+- Falha de **formalidade** sem perda: não gera ressarcimento.
+- **Dispensar licitação** indevidamente: precisa haver **perda efetiva**.
+- Prejuízo normal da **atividade econômica**: não é improbidade.
+:::
+
+# O núcleo do art. 10
+
+:::doc Lei nº 8.429/1992, art. 10, caput
+Art. 10. Constitui ato de improbidade administrativa que causa **lesão ao erário** qualquer **ação ou omissão dolosa**, que enseje, **efetiva e comprovadamente**, **perda patrimonial**, desvio, apropriação, malbaratamento ou dilapidação dos bens ou haveres das entidades referidas no art. 1º desta Lei, e **notadamente**:
+:::
+
+| Peça | O que significa |
+|---|---|
+| **Ação ou omissão** | fazer ou deixar de fazer |
+| **Dolo** | querer o resultado ilícito |
+| **Perda efetiva** | prejuízo que **aconteceu** |
+| **Comprovada** | demonstrado nos autos, com valor apurável |
+
+**Malbaratar** é vender ou gastar por valor muito abaixo do que vale. **Dilapidar** é destruir ou consumir o patrimônio. A lista do art. 10 também é de **exemplos**, por causa da palavra **notadamente**.
+
+:::pegadinha Culpa no art. 10
+Até 2021, esta era a única espécie que admitia **culpa**. Provas antigas traziam essa resposta. Hoje ela está **errada**: o caput fala em ação ou omissão **dolosa**, e o STF confirmou a exigência.
+:::
+
+:::cp ce
+A lesão ao erário é a única espécie de improbidade que ainda admite a forma culposa.
+= E | Errado. A Lei nº 14.230/2021 retirou a culpa do art. 10. As três espécies exigem dolo, como o STF confirmou no Tema 1.199.
+:::
+
+# A perda precisa ser real
+
+Os §§ 1º e 2º ajudam a separar o ato ímprobo do ato apenas imperfeito.
+
+| Situação | Consequência |
+|---|---|
+| Faltou uma **formalidade**, e o serviço foi prestado pelo preço justo | sem perda efetiva, **não há ressarcimento** (§ 1º) |
+| Estatal lançou produto que **não vendeu** | risco da **atividade econômica**: sem improbidade, salvo dolo com essa finalidade (§ 2º) |
+| Agente combinou preço dobrado com o fornecedor | **perda efetiva** e dolo: improbidade |
+
+O § 1º fala em evitar o **enriquecimento sem causa** do próprio Estado. Se a Administração recebeu o serviço, não pode ficar com ele de graça porque faltou uma assinatura.
+
+:::exemplo Pintura sem assinatura
+Uma escola precisa de pintura. O diretor autoriza o serviço antes da publicação do contrato. A empresa pinta tudo, pelo preço de mercado: **R$ 20.000,00**. Houve falha **formal**, que pode gerar correção e responsabilidade disciplinar. O erário recebeu o que pagou. Falta a **perda efetiva**.
+:::
+
+:::exemplo Agora com superfaturamento
+A mesma pintura vale **R$ 20.000,00**. O diretor e a empresa combinam **R$ 35.000,00**. A perda é de **R$ 15.000,00**, efetiva e comprovável. Com o **dolo**, forma-se a lesão ao erário.
+:::
+
+
+:::cp ce
+A inobservância de formalidade legal que não cause perda patrimonial efetiva não gera imposição de ressarcimento.
+= C | Certo. É a regra do art. 10, § 1º, que também veda o enriquecimento sem causa das entidades públicas.
+:::
+
+# Primeiro grupo: bens que saem do patrimônio público
+
+| Inciso | Conduta |
+|---|---|
+| **I** | facilitar a **incorporação** de bens públicos ao patrimônio de particular |
+| **II** | permitir que particular **use** bens ou verbas sem observar as formalidades |
+| **III** | **doar** bens ou verbas sem observar as formalidades, ainda que para fins **educativos** ou assistenciais |
+| **XII** | permitir ou concorrer para que **terceiro enriqueça** ilicitamente |
+| **XIII** | permitir uso de **veículos, máquinas** ou do trabalho de **servidores** em obra particular |
+
+O inciso **III** surpreende. A causa pode ser nobre, e a doação continua sujeita às **formalidades**. A boa intenção pode afastar o **dolo**, mas não autoriza dispensar a lei.
+
+:::exemplo O trator do vizinho
+**Everton** chefia uma garagem pública. O vizinho pede o trator para nivelar um terreno, e Everton empresta, sabendo que é proibido. O DF paga combustível, operador e desgaste. Everton não ganhou nada. A conduta é a do art. **10, XIII**. Se o terreno fosse **dele**, seria o art. **9º, IV**.
+:::
+
+# Segundo grupo: preço e contrato
+
+| Inciso | Conduta |
+|---|---|
+| **IV** | permitir **venda** ou locação de bem público por preço **inferior** ao de mercado |
+| **V** | permitir **compra** ou locação por preço **superior** ao de mercado |
+| **VI** | realizar operação **financeira** irregular ou aceitar **garantia insuficiente** |
+| **VIII** | **frustrar** a licitude de licitação ou de seleção para parcerias, ou **dispensá-las** indevidamente, com **perda patrimonial efetiva** |
+
+O inciso **VIII** foi reescrito em 2021. O STJ aceitava, na dispensa indevida, o dano **presumido**. A lei agora pede perda patrimonial **efetiva**.
+
+:::exemplo Dispensa sem prejuízo
+O gestor contrata sem licitação fora das hipóteses legais. O preço, porém, era de mercado, e o serviço foi todo entregue. Sem perda **efetiva**, não se aplica o art. **10, VIII**.[[br]]A história não acaba aí. Se ele agiu para favorecer alguém, pode haver violação de princípios (art. **11, V**), além de crime licitatório.
+:::
+
+:::juris TJDFT, acórdão 2014889 (4ª Turma Cível, 26 de junho de 2025)
+O tribunal examinou compras diretas de **café e água**, divididas em partes para fugir do limite da licitação. Entendeu que o **fracionamento** de despesas pode configurar improbidade quando há dolo e dano. O pequeno valor de cada compra não afastou o ato pela ideia de **insignificância**.
+:::
+
+:::cp me
+Depois da Lei nº 14.230/2021, a dispensa indevida de licitação configura lesão ao erário quando
+a) houver qualquer falha formal no processo.
+b) o prejuízo puder ser presumido, sem prova.
+c) o gestor agir com imprudência.
+d) o contratado for empresa privada.
+e) houver dolo e perda patrimonial efetiva.
+= E | O art. 10, VIII, passou a exigir que a conduta acarrete perda patrimonial efetiva. O caput pede dolo e comprovação do prejuízo.
+:::
+
+# Terceiro grupo: despesa, tributo e verba
+
+| Inciso | Conduta |
+|---|---|
+| **VII** | conceder **benefício** administrativo ou fiscal sem as formalidades |
+| **IX** | ordenar ou permitir despesa **não autorizada** em lei ou regulamento |
+| **X** | agir ilicitamente na **arrecadação** de tributo ou na **conservação** do patrimônio |
+| **XI** | **liberar verba** sem observar as normas ou influir em sua aplicação irregular |
+| **XXII** | conceder ou manter benefício de **ISS** contra a regra de alíquota mínima da LC nº 116/2003 |
+
+:::atencao A mudança no inciso X
+A redação antiga falava em agir **negligentemente** na arrecadação. A atual fala em agir **ilicitamente**. A troca acompanha o fim da modalidade culposa.
+:::
+
+# Quarto grupo: consórcios e parcerias
+
+Os incisos **XIV e XV** tratam de consórcios públicos e da gestão associada. Os incisos **XVI a XX** tratam das **parcerias** com entidades privadas, como as da Lei nº 13.019/2014.
+
+| Momento da parceria | Exemplo de conduta |
+|---|---|
+| **Celebração** | firmar sem as formalidades (**XVIII**) |
+| **Repasse** | liberar recursos fora das regras (**XX**) |
+| **Uso** | permitir que particular use a verba para outro fim (**XVII**) |
+| **Contas** | agir para configurar ilícito na análise da prestação (**XIX**) |
+
+Em todos, continua valendo o **caput**: dolo e perda **efetiva e comprovada**.
+
+:::cp ce
+O agente que libera recursos de parceria sem observar as normas, com dolo e prejuízo comprovado, pode responder por lesão ao erário.
+= C | Certo. O art. 10, XX, prevê essa conduta nas parcerias com entidades privadas. O caput exige dolo e perda efetiva e comprovada.
+:::
+
+# Quem paga a conta
+
+A sentença condena ao **ressarcimento** em favor da **pessoa jurídica prejudicada** (art. 18). Duas regras evitam excesso:
+
+- descontam-se os **serviços efetivamente prestados** (art. 18, § 3º);
+- o juiz pode **parcelar** o débito em até **48 vezes**, corrigidas, se o réu provar que não consegue pagar de imediato (art. 18, § 4º).
+
+:::exemplo O desconto do que foi feito
+O DF pagou **R$ 300.000,00** por uma obra. A perícia mostra que só foram executados serviços de **R$ 180.000,00**. O ressarcimento é de **R$ 120.000,00**. Parcelado em **48** vezes, sem contar a correção, daria **R$ 2.500,00** por mês.
+:::
+
+
+:::juris STF, ADIs 7.156 e 7.236: solidariedade
+O art. 17-C, § 2º, vedava qualquer solidariedade entre os réus e limitava a condenação aos **benefícios diretos**. O STF separou os assuntos. As **sanções** são individuais, na medida da participação. O **ressarcimento** pode ser cobrado de forma **solidária**.
+:::
+
+:::exemplo Três réus, um prejuízo
+**Durval**, **Valdir** e uma empresa causaram juntos um dano de **R$ 90.000,00**. A multa e as demais sanções são calculadas para **cada um**. Já o ressarcimento pode ser exigido **por inteiro** de qualquer deles. Quem pagar cobra depois a parte dos demais.
+:::
+
+:::cp me
+Quanto à condenação de vários réus por lesão ao erário, o STF decidiu em 2026 que
+a) as sanções são individuais, e o ressarcimento pode ser solidário.
+b) toda solidariedade é proibida, inclusive no ressarcimento.
+c) as sanções são solidárias, e o ressarcimento é individual.
+d) só o agente público pode ser condenado a ressarcir.
+e) cada réu paga apenas o benefício direto que obteve.
+= A | O STF manteve a vedação de solidariedade para as sanções, que são pessoais, e admitiu a responsabilidade solidária pelo ressarcimento. Também caiu a limitação aos benefícios diretos.
+:::
+
+# Resumo em pontos-chave
+
+- Núcleo: **perda patrimonial efetiva e comprovada**.
+- Só com **dolo**.
+- Falha **formal** sem perda: sem ressarcimento.
+- Licitação dispensada: exige **perda efetiva**.
+- Agente **permite** ou **facilita**, e terceiro ganha.
+- Ressarcimento: desconta o serviço **prestado** e admite **48** parcelas.
+- Vários réus: sanção **individual**, ressarcimento **solidário**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um gestor, sem receber vantagem, autoriza de propósito a venda de imóvel público por metade do valor de mercado, para ajudar um conhecido. A conduta configura
+a) enriquecimento ilícito do gestor.
+b) violação de princípios, por falta de dano.
+c) ato lícito, porque o gestor nada recebeu.
+d) lesão ao erário.
+e) improbidade culposa.
+= D | O art. 10, IV, trata de permitir a alienação por preço inferior ao de mercado. O gestor não auferiu vantagem, mas causou, com dolo, perda efetiva ao patrimônio público.
+:::
+
+:::cp ce
+O prejuízo decorrente do risco normal da atividade econômica configura, por si só, improbidade administrativa.
+= E | Errado. O art. 10, § 2º, afasta a improbidade na mera perda patrimonial decorrente da atividade econômica, salvo ato doloso praticado com essa finalidade.
+:::
+
+:::cp ce
+Na condenação por obra executada em parte, o valor do serviço efetivamente prestado deve ser descontado do ressarcimento.
+= C | Certo. O art. 18, § 3º, manda descontar os serviços efetivamente prestados. O ressarcimento recompõe a perda, sem gerar lucro ao Estado.
+:::
+
+:::cp me
+O débito resultante da condenação por improbidade, se o réu demonstrar incapacidade de pagá-lo de imediato, pode ser parcelado em até
+a) 12 parcelas mensais sem correção.
+b) 24 parcelas mensais corrigidas.
+c) 48 parcelas mensais corrigidas.
+d) 60 parcelas mensais sem correção.
+e) 120 parcelas mensais corrigidas.
+= C | O art. 18, § 4º, autoriza o juiz a parcelar em até 48 parcelas mensais, com correção monetária.
+:::
+
+:::cp ce
+A doação de bens públicos a entidade educativa, feita com dolo e sem as formalidades legais, pode causar lesão ao erário.
+= C | Certo. O art. 10, III, menciona a doação ainda que para fins educativos ou assistenciais. A finalidade nobre não dispensa as formalidades.
+:::
+
+:::cp ce
+Para a condenação por lesão ao erário, basta a possibilidade de prejuízo futuro.
+= E | Errado. O caput do art. 10 exige perda patrimonial efetiva e comprovada. Risco ou possibilidade de prejuízo não preenche o tipo.
+:::
+
+:::cp me
+Assinale a conduta descrita na Lei nº 8.429/1992 como ato que causa lesão ao erário.
+a) Receber presente de empresa interessada em decisão do agente.
+b) Permitir o uso de máquina pública em obra particular de terceiro.
+c) Negar publicidade a ato oficial fora das exceções legais.
+d) Usar verba pública em proveito próprio.
+e) Revelar informação sigilosa que beneficie investidor.
+= B | Permitir o uso por terceiro está no art. 10, XIII. Receber presente e usar verba em proveito próprio pertencem ao art. 9º. As condutas sobre publicidade e sigilo estão no art. 11.
+:::
+
+:::cp me
+Sobre o art. 10 da Lei nº 8.429/1992, assinale a alternativa correta.
+a) A lista de condutas é taxativa.
+b) O agente precisa obter vantagem pessoal.
+c) A omissão dolosa também pode configurar lesão ao erário.
+d) A culpa grave é suficiente.
+e) O ressarcimento independe de perda efetiva.
+= C | O caput fala em ação ou omissão dolosa. A expressão "e notadamente" indica lista de exemplos, e o ressarcimento supõe perda patrimonial efetiva.
+:::
