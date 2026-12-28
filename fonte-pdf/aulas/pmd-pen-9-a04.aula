@@ -1,0 +1,226 @@
+---
+id: pmd-pen-9-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a fé pública
+etapa: 04
+total: 10
+rotulo: Aula
+titulo: Selo, sinal público e documento público (arts. 296 e 297)
+tempo: 60
+objetivos: Aplicar o art. 296 ao uso indevido de símbolos ; Conceituar documento público ; Reconhecer a falsidade material ; Definir a competência
+cobre: 975-9:4
+---
+# Introdução
+
+Um adesivo com brasão no painel, um par de óculos escuros e a frase "sou da casa". Muita carteirada se faz com tão pouco. O que o autor talvez não saiba é que o **brasão** colado ali pode render **reclusão**, mesmo que a impressão seja da gráfica da esquina.
+
+Começa aqui a **falsidade documental**, a parte da unidade mais presente na rua. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **296**: falsificar selo ou sinal público, ou **usar indevidamente** brasões, logotipos e siglas oficiais. **2 a 6 anos** e multa.
+- **297**: falsificar **documento público**. **2 a 6 anos** e multa.
+- Falsidade **material**: mexe na **forma** do documento.
+- Funcionário que se prevalece do cargo: **+1/6** nos dois.
+- Equiparados a público: **título ao portador** ou endossável, ações, livros mercantis, **testamento particular**.
+:::
+
+# Selo ou sinal público
+
+:::doc Código Penal, art. 296
+Art. 296 - **Falsificar**, fabricando-os ou alterando-os: I - **selo público** destinado a autenticar atos oficiais da União, de Estado ou de Município; II - selo ou sinal atribuído por lei a **entidade de direito público**, ou a **autoridade**, ou sinal público de **tabelião**: Pena - reclusão, de dois a seis anos, e multa. § 1º - Incorre nas mesmas penas: I - quem faz **uso** do selo ou sinal falsificado; II - quem utiliza indevidamente o selo ou sinal **verdadeiro** em prejuízo de outrem ou em proveito próprio ou alheio; III - quem altera, falsifica ou faz **uso indevido de marcas, logotipos, siglas** ou quaisquer outros símbolos utilizados ou identificadores de **órgãos ou entidades da Administração Pública**.
+:::
+
+O **selo público** é o instrumento, ou a marca que ele deixa, usado para **autenticar** ato oficial. Não confunda com o selo **tributário** da aula anterior.
+
+| Objeto | Artigo |
+|---|---|
+| selo que **autentica** ato oficial, sinal de tabelião | **296**, I e II |
+| **brasão**, logotipo, sigla de órgão público | **296**, § 1º, III |
+| selo de **controle tributário** | **293**, I |
+
+:::juris O documento com as Armas Nacionais
+No AgRg no HC 501.603, de São Paulo, julgado em 4/2/2020, a Quinta Turma do **STJ** tratou de homem que exibiu documento com as **Armas Nacionais**. Para o art. 296, § 1º, III, **basta o uso indevido** de marcas, logotipos ou siglas. O símbolo não precisa ser **autêntico**.
+:::
+
+:::exemplo O colete da feira
+**Everton**, que não é policial, manda bordar em um colete o **brasão** de órgão policial e passa a "fiscalizar" barracas. O uso indevido do símbolo leva ao exame do art. **296, § 1º, III**. Se ele exige dinheiro com ameaça, soma-se a **extorsão**. Se pratica **ato** da função, a **usurpação** (art. 328).
+:::
+
+:::pegadinha Uniforme e brasão
+**Usar uniforme** ou distintivo de função que não exerce é, em princípio, contravenção (LCP, art. **46**), "se o fato não constitui infração penal mais grave". **Fingir-se** funcionário público também (LCP, art. **45**). O uso indevido de **símbolo oficial** identificador do órgão pode chegar ao art. **296**, de 2 a 6 anos.
+:::
+
+:::cp ce
+O uso indevido de sigla identificadora de órgão da Administração Pública é punido com as mesmas penas da falsificação de selo público.
+= C | Certo. O art. 296, § 1º, III, incluído pela Lei 9.983/2000, alcança marcas, logotipos, siglas e outros símbolos de órgãos ou entidades públicas.
+:::
+
+# Documento público
+
+:::doc Código Penal, art. 297, caput e §§ 1º e 2º
+Art. 297 - **Falsificar, no todo ou em parte, documento público, ou alterar documento público verdadeiro**: Pena - reclusão, de dois a seis anos, e multa. § 1º - Se o agente é **funcionário público**, e comete o crime prevalecendo-se do cargo, aumenta-se a pena de **sexta parte**. § 2º - Para os efeitos penais, **equiparam-se** a documento público o emanado de **entidade paraestatal**, o **título ao portador ou transmissível por endosso**, as **ações** de sociedade comercial, os **livros mercantis** e o **testamento particular**.
+:::
+
+## O que é documento
+
+Para o Direito Penal, é o escrito que tem **autor** identificável, **conteúdo** com sentido e **relevância jurídica**. É **público** quando elaborado por **funcionário público**, no exercício da função e conforme a lei.
+
+| É documento público | Não é, em regra |
+|---|---|
+| RG, **CNH**, CRLV, passaporte | carta anônima |
+| certidão, escritura, diploma de universidade **pública** | contrato entre particulares |
+| ocorrência policial | papel assinado em **branco** |
+| **receita** de médico da rede pública, no serviço | **fotocópia** simples, sem autenticação |
+
+O CPP dá à **fotografia** do documento o mesmo valor do original, desde que devidamente **autenticada** (art. **232**, parágrafo único).
+
+:::juris A folha de respostas
+No AgRg no REsp 1.977.628, de Goiás, julgado em 16/12/2025, a Quinta Turma do **STJ** considerou **documento público**, para fins penais, a **folha de respostas** do Exame de Ordem da OAB. O uso da folha falsificada se ajusta ao art. **304**. Naquele caso, porém, foi **absorvido** pela corrupção ativa.
+:::
+
+## Os equiparados
+
+| Documento | Por quê |
+|---|---|
+| de **entidade paraestatal** | a lei quis a mesma proteção |
+| **cheque**, nota promissória | título **transmissível por endosso** |
+| **ações** de sociedade comercial | circulam e valem dinheiro |
+| **livros mercantis** | provam a vida da empresa |
+| **testamento particular** | trata da última vontade |
+
+A lista é **fechada**: não se amplia por analogia. O **cartão** de crédito ou débito fica fora dela: é equiparado a documento **particular** (art. 298, parágrafo único).
+
+:::pegadinha O cheque
+O cheque sai do talão de um **particular** e, muitas vezes, de banco **privado**. Mesmo assim, enquanto transmissível por **endosso**, é equiparado a documento **público**. A doutrina clássica lembra que, perdida essa característica, ele volta a ser tratado como **particular**.
+:::
+
+:::cp me
+Para os efeitos penais, equipara-se a documento público
+a) o cartão de débito.
+b) o contrato de aluguel.
+c) o testamento particular.
+d) a nota fiscal de loja.
+e) a carta de recomendação.
+= C | A equiparação está no art. 297, § 2º, junto com o documento de entidade paraestatal, o título ao portador ou endossável, as ações e os livros mercantis. O cartão é equiparado a documento particular.
+:::
+
+# Como se falsifica
+
+A falsidade do art. 297 é **material**: atinge a **forma**, o corpo do documento.
+
+| Modo | Exemplo |
+|---|---|
+| falsificar **no todo** | imprimir uma CNH inteira |
+| falsificar **em parte** | acrescentar campo a espelho verdadeiro |
+| **alterar** documento verdadeiro | mudar a **data de validade** ou o nome |
+
+:::exemplo Quatro CNHs
+**1.** Espelho todo impresso em casa: **falsificação total**. **2.** CNH verdadeira com a **fotografia trocada**: **alteração**, falsidade material. **3.** CNH verdadeira, emitida pelo Detran, com **declaração falsa** inserida por quem tinha o dever de preencher: falsidade **ideológica** (299). **4.** CNH verdadeira do **irmão**, usada como própria: documento **alheio** (308).
+:::
+
+- **Consumação**: com a falsificação apta a enganar. O **uso** não é exigido.
+- **Tentativa**: possível.
+- **Autor**: qualquer pessoa. O funcionário que se prevalece do cargo tem **+1/6**.
+- **Prova**: exame pericial, em regra, por ser crime que deixa **vestígio** (CPP, art. 158).
+
+A imitação **grosseira**, que não engana a pessoa comum, afasta o crime de falso.
+
+:::pegadinha Quem encomendou também responde
+Quem fornece **foto e dados** para que outra pessoa produza a CNH falsa colabora com a falsificação e pode responder pelo art. **297**, como coautor ou partícipe. "Eu só paguei" não é defesa.
+:::
+
+:::cp ce
+O crime de falsificação de documento público só se consuma com a apresentação do documento a alguma autoridade.
+= E | Errado. A consumação ocorre com a falsificação ou alteração apta a enganar. O uso é crime próprio, previsto no art. 304.
+:::
+
+# Quem julga a falsificação
+
+Na **falsificação**, olha-se, em regra, para o **órgão que emite** o documento.
+
+| Documento falsificado | Justiça |
+|---|---|
+| **passaporte**, CPF, identidade funcional do Judiciário da **União** | **Federal** |
+| **CNH**, CRLV, RG do DF | **Estadual** ou do **Distrito Federal** |
+| caderneta de inscrição de **amador**, emitida pela Marinha | **Federal** comum (SV **36**) |
+| documento de escola **particular** | **Estadual** (Súmula **104** do STJ) |
+
+:::juris Identidade funcional do Judiciário federal
+No CC 192.033, de São Paulo, julgado em 14/12/2022, a Terceira Seção do **STJ** fixou a competência da **Justiça Federal** para a falsificação de **identidades funcionais** do Poder Judiciário da União, por atingir a fé pública **federal**.
+:::
+
+No crime de **uso**, a regra é outra: conta o órgão a quem o documento foi **apresentado** (Súmula **546** do STJ). O tema volta na aula do art. 304.
+
+:::cp me
+A falsificação de uma CNH, sem que o documento tenha sido usado, é em regra julgada
+a) pela Justiça Federal, em todos os casos.
+b) pela Justiça Militar.
+c) pela Justiça Eleitoral.
+d) pela Justiça comum estadual ou do Distrito Federal.
+e) pelo Tribunal do Júri.
+= D | A CNH é emitida pelo órgão de trânsito do Estado ou do Distrito Federal. Na falsificação, considera-se a entidade responsável pela emissão.
+:::
+
+:::atencao Documento suspeito na blitz
+Confira a **sequência** da numeração, a foto, a grafia, o alinhamento e o **QR Code** pelo aplicativo oficial. Consulte o **sistema**. Faça perguntas simples: data de nascimento, filiação, endereço. **Não** rasure, não fure, não cole nada. Anote como o documento chegou às suas mãos: **entregue** pelo condutor ou **encontrado** em busca. Esse detalhe muda o crime.
+:::
+
+# Resumo em pontos-chave
+
+- **296**: selo, sinal, **brasão** e sigla; uso indevido basta.
+- Selo **tributário** é outro artigo: **293**.
+- **297**: falsidade **material** de documento público.
+- Equiparados: paraestatal, endossável, ações, livros, testamento.
+- Cartão: documento **particular**.
+- Falsificar já consuma; **usar** é o 304.
+- Falsificação: competência pelo **emissor**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Trocar a fotografia de uma carteira de identidade verdadeira configura falsidade material de documento público.
+= C | Certo. A troca altera documento público verdadeiro, conforme a parte final do art. 297. Não se trata de mentira no conteúdo declarado por quem o emitiu.
+:::
+
+:::cp me
+A pena do art. 297 do Código Penal é aumentada de um sexto quando o agente
+a) é funcionário público e se prevalece do cargo.
+b) falsifica mais de um documento.
+c) é reincidente em crime doloso.
+d) usa meio eletrônico.
+e) vende o documento falsificado.
+= A | É a regra do art. 297, § 1º. São dois requisitos: a condição de funcionário público e o uso do cargo para o crime.
+:::
+
+:::cp ce
+O cheque, por ser emitido por particular, nunca recebe o tratamento penal de documento público.
+= E | Errado. O título transmissível por endosso é equiparado a documento público pelo art. 297, § 2º. O cheque se ajusta a essa previsão enquanto endossável.
+:::
+
+:::cp ce
+Segundo o STJ, o crime do art. 296, § 1º, III, exige que o brasão usado seja autêntico.
+= E | Errado. A Quinta Turma decidiu que basta o uso indevido de marcas, logotipos e siglas. A autenticidade do símbolo não é elemento do tipo.
+:::
+
+:::cp me
+A fotocópia simples, sem autenticação, de documento de identidade
+a) é sempre documento público.
+b) é equiparada a documento particular pela lei.
+c) só é documento se for colorida.
+d) é papel público do art. 293.
+e) não é, em regra, documento para o art. 297 do Código Penal.
+= E | Falta à cópia simples a força de documento. O CPP reconhece o valor da fotografia do documento quando devidamente autenticada.
+:::
+
+:::cp ce
+A competência para julgar a falsificação de identidade funcional do Poder Judiciário da União é da Justiça Federal.
+= C | Certo. Foi o que decidiu a Terceira Seção do STJ no CC 192.033, em 14/12/2022, por haver ofensa à fé pública federal.
+:::

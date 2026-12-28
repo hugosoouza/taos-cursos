@@ -1,0 +1,232 @@
+---
+id: pmd-pen-9-a08
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a fé pública
+etapa: 08
+total: 10
+rotulo: Aula
+titulo: Uso de documento falso (art. 304)
+tempo: 60
+objetivos: Reconhecer o que é usar documento falso ; Definir a pena pelo falso de origem ; Aplicar as Súmulas 546 e 200 do STJ ; Resolver o concurso entre falsificar e usar
+cobre: 975-9:8
+---
+# Introdução
+
+O condutor entrega a CNH com um sorriso confiante. Você confere as datas e percebe que, segundo aquele papel, ele foi aprovado na prova de direção aos **nove anos** de idade. A partir da entrega, o papel deixou de ser só um papel falso no bolso: passou a ser **usado**.
+
+O art. **304** está presente na fiscalização de trânsito, na entrevista de emprego e no balcão do banco. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Usar** papel falsificado ou alterado dos arts. **297 a 302**.
+- Pena: a **mesma** da falsificação de origem.
+- Consuma-se com o **uso**. Não precisa enganar nem causar prejuízo.
+- Apresentar porque o policial **pediu** também é uso (STJ).
+- Competência no uso: órgão a quem foi **apresentado** (Súmula **546** do STJ).
+- Quem falsifica e usa responde, em regra, por **um** crime.
+:::
+
+# O tipo penal
+
+:::doc Código Penal, art. 304
+Art. 304 - **Fazer uso** de qualquer dos papéis falsificados ou alterados, a que se referem os **arts. 297 a 302**: Pena - a cominada à falsificação ou à alteração.
+:::
+
+O artigo é **remissivo**: sozinho, ele não diz o que é o papel nem qual é a pena. É preciso buscar o artigo da falsidade.
+
+| Papel usado | Origem | Pena do uso |
+|---|---|---|
+| CNH, RG, CRLV forjados | **297** | 2 a 6 anos, e multa |
+| contrato ou recibo forjado | **298** | 1 a 5 anos, e multa |
+| documento **público** com conteúdo falso | **299** | 1 a 5 anos, e multa |
+| documento **particular** com conteúdo falso | **299** | 1 a 3 anos, e multa |
+| certidão ou atestado que habilita a vantagem, com **forma** falsa | **301, § 1º** | 3 meses a 2 anos |
+| atestado falso dado por **médico** | **302** | 1 mês a 1 ano |
+
+:::pegadinha O que fica de fora
+O art. 304 vai do **297 ao 302**. Usar **moeda** falsa é o próprio art. **289, § 1º**. Usar **papel público** falso é o art. **293, § 1º**. Usar **selo ou sinal** falso é o art. **296, § 1º**. Cada um já traz o seu uso.
+:::
+
+:::pegadinha Documento verdadeiro de outra pessoa
+Mostrar a CNH **verdadeira** do irmão não é art. 304: o documento não é falso. O crime em exame é o do art. **308**, assunto da próxima aula.
+:::
+
+# O que é usar
+
+Usar é empregar o documento **como se fosse verdadeiro**, na finalidade para a qual ele serve. O papel precisa **sair da esfera** da pessoa e ser apresentado a alguém.
+
+:::juris O documento no porta-luvas
+No REsp 2.175.887, de Goiás, relator o Ministro Sebastião Reis Júnior, a Sexta Turma do **STJ** decidiu, em 2024, que **portar** CRLV falso guardado no **porta-luvas**, sem apresentá-lo, **não** configura o art. 304. A lei pune quem **usa**, e não quem apenas traz consigo.
+:::
+
+:::exemplo Entregue ou encontrado
+Na mesma blitz, dois condutores. **Bianca** entrega ao policial uma CNH falsa: **usou**. **Valdir** diz que esqueceu a habilitação em casa. Na busca pessoal, feita por outro motivo legítimo, a CNH falsa é **encontrada** na carteira: não houve uso. Para Valdir, resta apurar quem **falsificou** o documento. Se ele encomendou, com foto e dados, pode responder pelo art. **297**.
+:::
+
+## O policial pediu
+
+A defesa costuma dizer que a apresentação foi forçada, porque houve ordem. O argumento não tem sido aceito.
+
+:::juris Entrega a pedido da polícia
+Em 19/9/2024, a Quinta Turma do **STJ**, relator o Ministro Ribeiro Dantas, decidiu no REsp 2.131.614 que apresentar **CNH falsa** a pedido de policiais configura o art. 304. O agente podia **não** apresentar o documento. A operação que já esperava a apresentação foi tratada como flagrante **esperado**, que é válido.
+:::
+
+O direito de **não produzir prova contra si** protege quem se cala ou não entrega. Ele não dá licença para **enganar** com papel falso. No HC 205.666, noticiado em 1º/9/2011, a Sexta Turma do **STJ** já havia recusado a tese de **autodefesa** para quem apresentou identidade falsa à polícia.
+
+:::cp ce
+Segundo a Sexta Turma do STJ, manter CRLV falso guardado no porta-luvas, sem apresentá-lo, já configura uso de documento falso.
+= E | Errado. No REsp 2.175.887, a Turma exigiu o uso efetivo. O art. 304 não contém o verbo portar, e a simples posse não basta.
+:::
+
+# Consumação e crime impossível
+
+O crime é **formal** e **instantâneo**. Consuma-se quando o documento é **apresentado**. Não interessa se a pessoa enganou alguém ou se conseguiu o que queria.
+
+:::juris Conferir não torna o crime impossível
+No AgRg no REsp 2.196.872, de Rondônia, julgado em 3/9/2025, a Quinta Turma do **STJ** decidiu que a possibilidade de **verificar** a autenticidade do documento não gera **crime impossível**. O uso se consuma com a **apresentação**, sem necessidade de prejuízo.
+:::
+
+| Situação | Conclusão |
+|---|---|
+| policial consulta o sistema e descobre a fraude | crime **consumado** |
+| imitação boa, mas o atendente desconfia | crime **consumado** |
+| imitação **grosseira**, que não engana a pessoa comum | sem potencial de dano: não há o crime de falso |
+
+Usar **cópia simples**, sem autenticação, em regra não configura o crime, porque falta ao papel a força de documento.
+
+A pessoa precisa **saber** da falsidade. O dolo se demonstra pelas circunstâncias: como obteve, quanto pagou, se fez as provas exigidas.
+
+:::exemplo A habilitação sem prova
+**Everton** diz que comprou a CNH "de um despachante, tudo certinho". Não fez exame médico, prova escrita nem prova de direção. Recebeu o documento em um estacionamento. As circunstâncias são **indícios** fortes de que ele **sabia**. Caberá ao juiz avaliá-las.
+:::
+
+:::cp me
+Condutor apresenta CNH falsa de boa qualidade, mas o policial consulta o sistema e constata a fraude no mesmo instante. Quanto ao art. 304, o crime
+a) é impossível, pois o policial podia conferir os dados.
+b) ficou na forma tentada, por não ter enganado o policial.
+c) só existiria se houvesse prejuízo patrimonial.
+d) está consumado, pois bastou a apresentação do documento.
+e) é absorvido pela infração de trânsito.
+= D | O uso de documento falso é formal e se consuma com a apresentação. Segundo o STJ, a possibilidade de verificação da autenticidade não torna o crime impossível.
+:::
+
+# Quem falsifica e depois usa
+
+A mesma pessoa forja o documento e o apresenta. Responde por **um só** crime.
+
+:::juris Só pelo falso
+Na AP 530, de Mato Grosso, julgada em 9/9/2014, a Primeira Turma do **STF** afirmou que o **falsário** que usa o próprio documento responde apenas pela **falsificação**. O uso é desdobramento natural, sem punição própria.
+:::
+
+| Quem | Responde por |
+|---|---|
+| falsifica **e** usa | em regra, só a **falsificação** |
+| usa documento feito **por outro**, sem participar da feitura | **uso** (304) |
+| encomenda, fornece foto e dados, e usa | participou da **falsificação**: em regra, um só crime |
+| usa para aplicar **golpe**, e o papel se esgota nele | **estelionato** absorve (Súmula **17** do STJ) |
+
+:::pegadinha Provar quem falsificou
+Se a prova mostra o **uso**, mas não quem fez o documento, a pessoa responde pelo **304**. Não é preciso identificar o falsário para condenar quem usou.
+:::
+
+# Quem julga
+
+:::juris Súmula 546 do STJ
+"A competência para processar e julgar o crime de uso de documento falso é firmada em razão da entidade ou órgão ao qual foi **apresentado** o documento público, não importando a qualificação do **órgão expedidor**."
+:::
+
+| Documento falso apresentado | Justiça |
+|---|---|
+| CNH falsa à **PMDF** | do **Distrito Federal** |
+| CNH falsa à **Polícia Rodoviária Federal** | **Federal** |
+| passaporte falso à **Polícia Federal** no aeroporto | **Federal** |
+| diploma falso em entrevista de empresa **privada** | **Estadual** ou do **Distrito Federal** |
+
+:::pegadinha Falsificar e usar têm critérios diferentes
+Na **falsificação** sem uso, conta o órgão que **emite** o documento. No **uso**, conta o órgão que o **recebe**. A mesma CNH pode levar a respostas diferentes conforme a pergunta.
+:::
+
+A Súmula **200** do STJ cuida do **lugar**: no uso de **passaporte falso**, é competente o juízo federal do local em que o crime se **consumou**, ou seja, onde o passaporte foi apresentado.
+
+:::cp me
+Motorista apresenta CNH falsa a policial rodoviário federal, em fiscalização na rodovia. Segundo a Súmula 546 do STJ, a competência para julgar o uso é da
+a) Justiça Federal, pelo órgão ao qual o documento foi apresentado.
+b) Justiça Estadual, pelo órgão que expede a CNH.
+c) Justiça Militar, por se tratar de abordagem policial.
+d) Justiça Eleitoral, por envolver documento de identificação.
+e) Justiça do local onde a CNH foi falsificada, sempre estadual.
+= A | No crime de uso, a qualificação do órgão expedidor não importa. A Polícia Rodoviária Federal é órgão da União, o que leva o caso à Justiça Federal.
+:::
+
+# Uso em leis especiais
+
+- Uso de documento falso para fins **eleitorais**: Código Eleitoral, art. **353**.
+- Uso contra a **administração militar**: CPM, art. **315**, que fala em documento falsificado **por outrem**.
+
+:::atencao CNH suspeita na fiscalização
+Registre a **frase** do condutor e a forma da entrega: quem pediu, quem entregou, o que foi dito. Consulte o **sistema** e guarde o resultado da pesquisa. Fotografe frente e verso, sem dobrar ou furar. Pergunte **como** obteve o documento e **quanto** pagou, lembrando que ele pode ficar em silêncio. A apuração do **fornecedor** começa por esses dados.
+:::
+
+# Resumo em pontos-chave
+
+- **304**: usar papel dos arts. **297 a 302**.
+- Pena **emprestada** da falsificação.
+- **Portar** não é usar.
+- Pedido do policial não afasta o crime.
+- Consuma-se com a **apresentação**.
+- Falsificou e usou: em regra, só a **falsificação**.
+- Súmula **546**: vale quem **recebeu** o documento.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A pena do art. 304 do Código Penal é sempre de dois a seis anos de reclusão e multa.
+= E | Errado. O artigo aplica a pena da falsificação de origem. Ela muda conforme o papel usado esteja no art. 297, 298, 299, 300, 301 ou 302.
+:::
+
+:::cp ce
+Apresentar CNH falsa em atendimento a pedido de policiais afasta o crime, segundo o STJ, por falta de espontaneidade.
+= E | Errado. A Quinta Turma decidiu o contrário em 19/9/2024. O agente podia deixar de apresentar o documento, e a entrega configura uso.
+:::
+
+:::cp me
+Segundo a Primeira Turma do STF, na AP 530, quem falsifica o documento e depois o utiliza responde
+a) pelos dois crimes, em concurso material.
+b) apenas pela falsificação.
+c) apenas pelo uso.
+d) por crime continuado.
+e) por nenhum crime, se não houve prejuízo.
+= B | O uso pelo próprio falsário foi tratado como desdobramento da falsificação. A solução evita punir duas vezes a mesma ofensa à fé pública.
+:::
+
+:::cp ce
+Quem usa moeda falsa responde pelo art. 304 do Código Penal.
+= E | Errado. O art. 304 alcança os papéis dos arts. 297 a 302. A introdução de moeda falsa na circulação está no art. 289, § 1º.
+:::
+
+:::cp ce
+A condenação por uso de documento falso não depende de identificar quem o falsificou.
+= C | Certo. O uso é crime autônomo. Basta provar que o documento é falso, que a pessoa sabia disso e que o empregou como verdadeiro.
+:::
+
+:::cp me
+Empregado entrega ao chefe atestado falso dado por médico, sabendo que a doença não existe. A pena do uso será a
+a) da falsificação de documento público, de dois a seis anos.
+b) da moeda falsa, de três a doze anos.
+c) da falsidade de atestado médico, de um mês a um ano de detenção.
+d) da supressão de documento, de um a cinco anos.
+e) da falsa identidade, de três meses a um ano.
+= C | O art. 304 comina a pena da falsidade de origem. O papel foi dado por médico no exercício da profissão, o que remete ao art. 302.
+:::
+
+:::cp ce
+No uso de passaporte falso, a competência territorial é definida pelo lugar em que o crime se consumou.
+= C | Certo. É o conteúdo da Súmula 200 do STJ. Como o uso se consuma com a apresentação, conta o local em que o passaporte foi apresentado.
+:::

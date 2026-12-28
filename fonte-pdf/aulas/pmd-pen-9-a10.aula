@@ -1,0 +1,260 @@
+---
+id: pmd-pen-9-a10
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a fé pública
+etapa: 10
+total: 10
+rotulo: Aula
+titulo: Sinal identificador de veículo e fraude em concurso (arts. 311 e 311-A)
+tempo: 60
+objetivos: Aplicar o art. 311 depois da Lei 14.562/2023 ; Separar a adulteração da infração de trânsito ; Relacionar o crime com a receptação ; Aplicar o art. 311-A
+cobre: 975-9:10
+---
+# Introdução
+
+Duas fitas isolantes, um pouco de má-fé e o "3" vira "8". O condutor acha que economizou uma multa. O Código Penal acha outra coisa: **3 a 6 anos** de reclusão.
+
+A última aula da unidade trata da **adulteração de sinal identificador de veículo**, bastante mudada em 2023, e da **fraude em concurso**, aquela que ofende quem está estudando de verdade. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **311**: adulterar, remarcar ou **suprimir** chassi, monobloco, motor, **placa** ou outro sinal. **3 a 6 anos** e multa.
+- Inclui veículo **elétrico**, **híbrido**, **reboque** e **semirreboque**.
+- **Conduzir** veículo com sinal que **devesse saber** adulterado: mesma pena.
+- Atividade **comercial** ou industrial: **4 a 8 anos** e multa.
+- **311-A**: usar ou divulgar conteúdo **sigiloso** de certame. **1 a 4 anos** e multa. Com **dano** à administração: **2 a 6**.
+- Nos dois artigos, funcionário público: **+1/3**.
+:::
+
+# Adulteração de sinal identificador
+
+:::doc Código Penal, art. 311, caput e § 1º
+Art. 311. **Adulterar, remarcar ou suprimir** número de chassi, monobloco, motor, **placa de identificação**, ou qualquer sinal identificador de veículo automotor, **elétrico, híbrido, de reboque, de semirreboque** ou de suas combinações, bem como de seus componentes ou equipamentos, **sem autorização do órgão competente**: Pena - reclusão, de três a seis anos, e multa. § 1º - Se o agente comete o crime no **exercício da função pública** ou em razão dela, a pena é aumentada de **um terço**.
+:::
+
+| Verbo | Exemplo |
+|---|---|
+| **adulterar** | mudar um caractere da placa |
+| **remarcar** | gravar **novo** número sobre o chassi original |
+| **suprimir** | raspar a numeração do motor |
+
+A Lei **14.562/2023** ampliou o artigo:
+
+| Ponto | Antes | Depois |
+|---|---|---|
+| **suprimir** | verbo ausente do texto | expresso |
+| **reboque e semirreboque** | fora do texto | incluídos |
+| **placa** | tratada como sinal identificador pela jurisprudência | expressa |
+| quem apenas **conduz** ou recebe | exigia provar que participou da adulteração, ou outro crime | figura **própria**, § 2º, III |
+
+Lei penal mais grave **não** volta no tempo. O fato anterior à Lei 14.562/2023 segue o texto antigo.
+
+- **Consumação**: com a adulteração, remarcação ou supressão.
+- **Autor**: qualquer pessoa, inclusive o **dono** do veículo.
+- **Prova**: exame pericial, por ser crime que deixa vestígio.
+
+## Fita, tinta e placa trocada
+
+:::juris Fita adesiva na placa
+No RHC 116.371, do Distrito Federal, julgado em 13/8/2013, relator o Ministro Gilmar Mendes, a Segunda Turma do **STF** manteve o enquadramento no art. 311 de quem alterou a placa com **fita adesiva**. A alteração não precisa ser **definitiva**.
+:::
+
+| Situação | O que se examina |
+|---|---|
+| **fita** ou tinta que muda o caractere | art. **311** |
+| placa de **outro** carro | art. **311** |
+| placa **suja** ou apagada pelo tempo | infração de trânsito (CTB, art. **230**, VI) |
+| rodar **sem placa** | infração (CTB, art. **230**, IV), e o art. **311** se houve **supressão** dolosa para impedir a identificação |
+
+A linha da última situação é discutida na doutrina desde 2023, porque a lei passou a dizer **suprimir** e **placa**. O registro das circunstâncias é o que permite decidir.
+
+:::exemplo Lama, fita e carro clonado
+Três carros param na blitz. O de **Bianca** tem a placa coberta de **lama** depois da estrada de terra: caso de **trânsito**. O de **Everton** tem **fita** preta que transforma "F" em "E": art. **311**. O de **Valdir** usa placa **igual** à de outro carro do mesmo modelo: veículo **clonado**, art. **311**, e resta saber se ele fez a troca ou se recebeu o carro assim.
+:::
+
+:::cp ce
+A colocação de fita adesiva para alterar um caractere da placa não configura o art. 311, por ser alteração temporária.
+= E | Errado. O STF, no RHC 116.371, manteve o enquadramento no art. 311. A lei fala em adulterar, sem exigir que a mudança seja permanente.
+:::
+
+# As figuras equiparadas
+
+:::doc Código Penal, art. 311, § 2º
+§ 2º Incorrem nas mesmas penas do caput deste artigo: I – o **funcionário público** que contribui para o **licenciamento ou registro** do veículo remarcado ou adulterado, fornecendo indevidamente material ou informação oficial; II – aquele que adquire, recebe, transporta, oculta, mantém em depósito, fabrica, fornece [...], possui ou guarda **maquinismo**, aparelho, instrumento ou objeto **especialmente destinado** à falsificação e/ou adulteração [...]; ou III – aquele que adquire, recebe, transporta, **conduz**, oculta, mantém em depósito, desmonta, monta, remonta, vende, expõe à venda, ou de qualquer forma **utiliza**, em proveito próprio ou alheio, veículo [...] com número de chassi ou monobloco, placa de identificação ou qualquer sinal identificador veicular que **devesse saber** estar adulterado ou remarcado.
+:::
+
+| Inciso | Quem | Ideia |
+|---|---|---|
+| **I** | funcionário público | "esquenta" o veículo nos registros |
+| **II** | qualquer pessoa | **petrechos** |
+| **III** | qualquer pessoa | recebe, **conduz**, guarda, vende |
+
+O inciso **III** resolveu um problema antigo. O condutor dizia "comprei assim", e faltava prova de que **ele** havia trocado a placa.
+
+:::juris Quem conduz também responde
+Em caso de Mato Grosso do Sul, noticiado em 10/9/2026, o Ministro Rogerio Schietti aplicou o art. 311, § 2º, **III**, a condutor de veículo adulterado, e a Sexta Turma do **STJ** manteve a decisão. Para essa figura, **não** é preciso provar que a pessoa fez a adulteração. O réu também havia sido condenado por **receptação**.
+:::
+
+A expressão **"devesse saber"** divide a doutrina. Parte vê nela o **dolo eventual**: a pessoa percebe os sinais e segue adiante. Outra parte admite também a culpa. Em qualquer leitura, importam os **indícios**: preço muito baixo, falta de documento, vidros com numeração diferente, vendedor sem endereço.
+
+## Comércio e indústria
+
+:::doc Código Penal, art. 311, §§ 3º e 4º
+§ 3º Praticar as condutas de que tratam os incisos **II ou III** do § 2º deste artigo no exercício de **atividade comercial ou industrial**: Pena - reclusão, de 4 (quatro) a 8 (oito) anos, e multa. § 4º Equipara-se a atividade comercial [...] qualquer forma de comércio **irregular ou clandestino**, inclusive aquele exercido em **residência**.
+:::
+
+:::pegadinha O alcance do parágrafo terceiro
+A forma de **4 a 8 anos** menciona os incisos **II e III** do § 2º. Não menciona o inciso **I**, do funcionário público. Para o agente em função pública, o que o artigo prevê é o aumento de **1/3** do § 1º, ligado ao caput.
+:::
+
+:::exemplo O desmanche do quintal
+Na casa de **Márcio** há três carros desmontados, um jogo de **punções** numeradas, placas soltas e um caderno de vendas. Os punções são **petrechos** do inciso II. As peças com sinal adulterado, guardadas para venda, caem no inciso III. O comércio em **residência** é equiparado ao comercial: pena de **4 a 8 anos**.
+:::
+
+:::cp me
+Pessoa é flagrada conduzindo carro com placa adulterada, comprado sem documento por preço muito baixo. Não há prova de que tenha feito a adulteração. Quanto ao art. 311 do Código Penal,
+a) pode responder pela figura do § 2º, III, que alcança quem conduz veículo com sinal que devesse saber adulterado.
+b) não responde, pois o crime é exclusivo de quem altera o sinal.
+c) responde apenas por infração de trânsito, em qualquer caso.
+d) responde pela forma de quatro a oito anos, por ter comprado o carro.
+e) responde somente se for funcionário público.
+= A | A Lei 14.562/2023 criou figura própria para quem adquire, recebe, conduz ou utiliza o veículo. A forma mais grave do § 3º exige atividade comercial ou industrial.
+:::
+
+# Adulteração e receptação
+
+| Prova existente | O que se examina |
+|---|---|
+| carro **furtado**, a pessoa sabe da origem e **ela** troca a placa | **receptação** (180) e **311**, caput |
+| carro furtado e **já** adulterado, a pessoa sabe dos dois fatos | **receptação** e **311, § 2º, III**; foi a soma do caso do STJ noticiado em 2026 |
+| carro de origem **lícita**, com placa mudada para fugir de multa | só **311** |
+
+Há autores que defendem crime **único** quando a pessoa apenas recebe o carro já adulterado, pelo princípio da especialidade. Os crimes protegem bens diferentes: a receptação, o **patrimônio**; o art. 311, a **fé pública**.
+
+:::pegadinha Autorização do órgão competente
+Remarcar o chassi **com autorização** do órgão de trânsito, porque a gravação foi corroída, não é crime. A falta de autorização faz parte do próprio tipo.
+:::
+
+:::cp ce
+O semirreboque está expressamente protegido pelo art. 311 do Código Penal desde a Lei 14.562/2023.
+= C | Certo. O texto atual menciona veículo automotor, elétrico, híbrido, reboque, semirreboque e suas combinações. A redação anterior não trazia essa lista.
+:::
+
+# Fraude em certame de interesse público
+
+:::doc Código Penal, art. 311-A
+Art. 311-A. **Utilizar ou divulgar, indevidamente**, com o fim de beneficiar a si ou a outrem, ou de comprometer a credibilidade do certame, **conteúdo sigiloso** de: I - **concurso público**; II - avaliação ou exame **públicos**; III - processo seletivo para ingresso no **ensino superior**; ou IV - **exame ou processo seletivo previstos em lei**: Pena - reclusão, de 1 (um) a 4 (quatro) anos, e multa. § 1º Nas mesmas penas incorre quem **permite ou facilita**, por qualquer meio, o acesso de pessoas não autorizadas às informações mencionadas no caput. § 2º Se da ação ou omissão resulta **dano à administração pública**: Pena - reclusão, de 2 (dois) a 6 (seis) anos, e multa. § 3º Aumenta-se a pena de **1/3** (um terço) se o fato é cometido por **funcionário público**.
+:::
+
+O artigo veio com a Lei **12.550/2011**. Protege a **credibilidade** do certame. Consuma-se com a utilização ou divulgação: a **aprovação** do beneficiado não é exigida.
+
+A expressão central é **conteúdo sigiloso**: prova, gabarito ou tema ainda não revelado.
+
+| Conduta | Resultado |
+|---|---|
+| vender o **gabarito** antes da prova | art. **311-A** |
+| receber as respostas por **ponto eletrônico**, vindas de quem teve acesso à prova em sigilo | art. **311-A**, a examinar |
+| funcionário deixa a sala do cofre aberta **de propósito** para alguém fotografar a prova | § **1º**, com **+1/3** |
+| divulgar a prova **depois** da liberação oficial | não há sigilo: **sem** crime |
+| candidato olha a prova do **vizinho** | pode ser eliminado; não é, em regra, o art. 311-A |
+
+:::juris Fraude em concursos do Distrito Federal
+Em notícia de 27/2/2020, o **TJDFT** informou a confirmação, pela 3ª Turma Criminal, de condenações da operação que apurou fraudes em concursos no DF, entre eles os do **Corpo de Bombeiros** e da **Terracap**. Os crimes incluíam **organização criminosa**, o art. **311-A** e **falsificação** de documento público.
+:::
+
+:::exemplo O dano muda a pena
+**Renata** divulga a prova de um concurso, que acaba **anulado** e refeito, com novo gasto de impressão e aplicação. Há **dano** à administração: **2 a 6 anos** e multa. Se Renata é **funcionária pública**, soma-se **1/3**.
+:::
+
+Outros detalhes:
+
+- A pena mínima do caput é de **um ano**: cabe, em tese, a **suspensão condicional do processo** (Lei 9.099/1995, art. 89), se presentes os demais requisitos. Com o aumento de 1/3 ou na forma do § 2º, o mínimo **supera** um ano.
+- **Proibição** de participar de concurso, avaliação ou exame públicos é uma das penas de **interdição** temporária de direitos (CP, art. 47, **V**).
+
+:::cp me
+Funcionário público facilita o acesso de pessoa não autorizada à prova de concurso, sem dano à administração. A pena prevista é de
+a) reclusão, de dois a seis anos, e multa, sem aumento.
+b) detenção, de um a seis meses, ou multa.
+c) reclusão, de um a quatro anos, e multa, aumentada de um sexto.
+d) reclusão, de quatro a oito anos, e multa.
+e) reclusão, de um a quatro anos, e multa, aumentada de um terço.
+= E | Quem permite ou facilita o acesso tem a mesma pena do caput, pelo § 1º. O § 3º aumenta essa pena de um terço para o funcionário público.
+:::
+
+:::atencao Veículo com sinal suspeito
+Compare **placa**, **chassi**, gravação nos **vidros**, etiquetas e dados do sistema. Procure rebite novo, solda, tinta fresca e lixamento perto da numeração. **Não** raspe nem limpe: a perícia pode recuperar o número. Registre a resposta sobre **de quem**, **quando** e por **quanto** comprou o veículo, e guarde o comprovante de pagamento, se houver. Localize o dono do veículo **original**, no caso de clone.
+:::
+
+# Resumo em pontos-chave
+
+- **311**: chassi, motor, **placa**; **3 a 6 anos** e multa.
+- Alteração **temporária** também conta.
+- **Conduzir** com sinal que devesse saber adulterado: § 2º, III.
+- **Petrecho**: § 2º, II. Comércio, mesmo em casa: **4 a 8 anos**.
+- Pode somar com **receptação**.
+- **311-A**: conteúdo **sigiloso**; aprovação não é exigida.
+- Dano à administração: **2 a 6**. Funcionário: **+1/3**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O proprietário não pode ser autor do crime do art. 311 quando altera a placa do próprio carro.
+= E | Errado. O crime é comum e protege a fé pública. A propriedade do veículo não autoriza mudar o sinal identificador sem licença do órgão competente.
+:::
+
+:::cp ce
+Possuir instrumento especialmente destinado à adulteração de chassi é punido com as mesmas penas da adulteração.
+= C | Certo. É a figura do art. 311, § 2º, II. Se a conduta ocorre no exercício de atividade comercial ou industrial, a pena passa a ser de quatro a oito anos.
+:::
+
+:::cp me
+Vender, em oficina clandestina montada em casa, veículos com placas que o vendedor sabe adulteradas é conduta punida, pelo art. 311, com reclusão de
+a) três a seis anos, sem multa.
+b) um a quatro anos, e multa.
+c) quatro a oito anos, e multa.
+d) dois a seis anos, e multa.
+e) um a três anos, e multa.
+= C | O § 4º equipara à atividade comercial o comércio clandestino, inclusive em residência. Por isso se aplica a forma do § 3º do art. 311.
+:::
+
+:::cp ce
+O crime do art. 311-A do Código Penal só se consuma se o candidato beneficiado for aprovado.
+= E | Errado. A consumação ocorre com a utilização ou divulgação indevida do conteúdo sigiloso. O texto não exige aprovação nem nomeação.
+:::
+
+:::cp ce
+O processo seletivo para ingresso no ensino superior está entre os certames protegidos pelo art. 311-A.
+= C | Certo. Está no inciso III. O artigo também menciona concurso público, avaliação ou exame públicos e exame ou processo seletivo previstos em lei.
+:::
+
+:::cp me
+Se a divulgação do conteúdo sigiloso causa dano à administração pública, a pena do art. 311-A é de
+a) reclusão, de um a quatro anos, e multa.
+b) reclusão, de dois a seis anos, e multa.
+c) reclusão, de três a oito anos, e multa.
+d) detenção, de seis meses a dois anos, e multa.
+e) multa, apenas.
+= B | É a forma qualificada do § 2º. A pena de um a quatro anos é a do caput, quando não há esse dano.
+:::
+
+:::cp me
+A alteração que a Lei 14.562/2023 fez no art. 311 do Código Penal incluiu
+a) a pena de detenção para quem adultera a placa.
+b) a exigência de que a adulteração seja definitiva.
+c) a exclusão dos reboques e semirreboques.
+d) a conduta de conduzir veículo com sinal que o agente devesse saber adulterado.
+e) a exigência de que o autor seja comerciante.
+= D | É a figura do § 2º, III. A mesma lei incluiu reboque e semirreboque no texto e criou a forma mais grave para a atividade comercial ou industrial, que não é exigida no caput.
+:::
+
+:::cp ce
+Divulgar a prova de concurso depois da liberação oficial pela banca configura o crime do art. 311-A.
+= E | Errado. O tipo exige conteúdo sigiloso. Depois da liberação oficial, o sigilo acabou, e falta esse elemento.
+:::

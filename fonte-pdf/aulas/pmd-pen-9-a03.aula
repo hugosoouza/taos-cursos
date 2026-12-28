@@ -1,0 +1,225 @@
+---
+id: pmd-pen-9-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a fé pública
+etapa: 03
+total: 10
+rotulo: Aula
+titulo: Papéis públicos falsificados (arts. 293 a 295)
+tempo: 60
+objetivos: Identificar os papéis do art. 293 ; Aplicar o § 1º ao comércio sem selo ; Reconhecer a forma privilegiada ; Diferenciar petrechos e contrabando
+cobre: 975-9:3
+---
+# Introdução
+
+O maço de cigarros tem, no topo, uma tirinha colorida que quase ninguém lê e todo mundo rasga. É o **selo de controle**, prova de que o produto passou pelo Fisco. Quando ele é falso, ou nem existe, o problema deixa de ser só de pulmão.
+
+O capítulo II protege os **papéis públicos**: selos, guias, recibos, passes. A lista é longa, mas poucos pontos resolvem as questões. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **293**: falsificar **selo tributário**, guia, alvará de arrecadação, passe de transporte público. **2 a 8 anos** e multa.
+- **Vender** produto com selo falso ou **sem selo** obrigatório: mesma pena, na atividade **comercial**.
+- Comércio em **rua, praça ou residência** também conta (§ **5º**).
+- **294**: petrechos, **1 a 3 anos** e multa.
+- **295**: funcionário público, **+1/6**.
+:::
+
+# Falsificação de papéis públicos
+
+:::doc Código Penal, art. 293, caput
+Art. 293 - **Falsificar, fabricando-os ou alterando-os**: I - **selo destinado a controle tributário**, papel selado ou qualquer papel de emissão legal destinado à arrecadação de tributo; II - papel de crédito público que não seja moeda de curso legal; III - vale postal; IV - cautela de penhor, caderneta de depósito de caixa econômica ou de outro estabelecimento mantido por entidade de direito público; V - talão, recibo, guia, alvará ou qualquer outro documento relativo a **arrecadação de rendas públicas** ou a depósito ou caução por que o poder público seja responsável; VI - **bilhete, passe** ou conhecimento de **empresa de transporte** administrada pela União, por Estado ou por Município: Pena - reclusão, de dois a oito anos, e multa.
+:::
+
+| Inciso | Papel | Exemplo atual |
+|---|---|---|
+| **I** | selo de controle tributário | selo de **cigarro** e de bebida |
+| **II** | papel de crédito público | **título** da dívida pública |
+| **III** | vale postal | hoje, regra própria na Lei **6.538/1978**, art. **36** |
+| **IV** | cautela de penhor, caderneta | documento de joia penhorada em caixa econômica |
+| **V** | guia, recibo, alvará de arrecadação | **guia de imposto** com autenticação bancária falsa |
+| **VI** | bilhete ou passe | passe de empresa de transporte administrada pelo **poder público** |
+
+:::exemplo A guia paga que ninguém pagou
+**Everton**, despachante, recebe dinheiro de clientes para quitar **IPVA**. Fica com o valor e entrega **guias** com autenticação bancária **falsa**. A falsificação da guia se ajusta ao inciso **V**. A relação com o **estelionato** contra o cliente será examinada: se o papel falso se esgota no golpe, pode ser absorvido (Súmula **17** do STJ).
+:::
+
+:::pegadinha Alvará não é qualquer alvará
+O inciso V fala do alvará relativo à **arrecadação** de rendas públicas ou a depósito de responsabilidade do poder público. O **alvará de funcionamento** falso é **documento público** comum: art. **297**.
+:::
+
+:::cp ce
+A falsificação de guia de recolhimento de tributo está prevista no art. 293 do Código Penal.
+= C | Certo. O inciso V menciona talão, recibo, guia, alvará ou outro documento relativo à arrecadação de rendas públicas.
+:::
+
+# Uso, comércio e mercadoria sem selo
+
+O § 1º pune com a **mesma pena** de quem falsifica. A redação é da Lei **11.035/2004**.
+
+| Inciso | Quem alcança |
+|---|---|
+| **I** | quem **usa, guarda, possui** ou detém qualquer dos papéis falsificados |
+| **II** | quem importa, adquire, vende, troca, fornece ou põe em circulação **selo falso** |
+| **III, a** | quem, no comércio ou na indústria, lida com **produto** com **selo falso** |
+| **III, b** | quem, no comércio ou na indústria, lida com **produto sem selo**, quando ele é **obrigatório** |
+
+:::doc Código Penal, art. 293, § 5º
+§ 5º Equipara-se a atividade comercial, para os fins do inciso III do § 1º, qualquer forma de **comércio irregular ou clandestino**, inclusive o exercido em **vias, praças** ou outros logradouros públicos e em **residências**.
+:::
+
+:::exemplo Três vendedores
+**Durval** expõe, em banca de **calçada**, vinte pacotes de cigarro **sem selo**: § 1º, III, **b**, combinado com o § **5º**. **Conceição** guarda em casa, **para vender**, bebida com selo **falsificado**: inciso III, **a**. **Valdir** comprou **um** maço sem selo e **fuma**: não exerce atividade comercial, e o inciso III não o alcança.
+:::
+
+:::juris Não precisa esperar o lançamento do tributo
+No REsp 1.332.401, do Espírito Santo, julgado em 19/8/2014, a Sexta Turma do **STJ** decidiu que o crime do art. 293, § 1º, III, b, é **formal**. Vender ou manter em depósito o produto sem selo já consuma. A **Súmula Vinculante 24**, que exige o lançamento definitivo do tributo, **não** se aplica: ela vale para os crimes tributários **materiais**.
+:::
+
+## Selo e contrabando
+
+| Situação | O que se examina |
+|---|---|
+| cigarro **nacional** sem selo, à venda | art. **293**, § 1º, III, b |
+| cigarro **estrangeiro** de importação proibida, trazido ou vendido | **contrabando**, art. **334-A** |
+| produto estrangeiro permitido, com imposto **sonegado** na entrada | **descaminho**, art. **334** |
+
+O contrabando é estudado na próxima unidade. O sinal para separar é a **origem** do produto e a **proibição** de importar.
+
+:::cp me
+Vendedor ambulante oferece, em praça, maços de cigarro nacional sem o selo de controle tributário exigido. Segundo o Código Penal, ele
+a) não responde, por não ter empresa registrada.
+b) pode responder pelo art. 293, pois o comércio clandestino em via pública é equiparado à atividade comercial.
+c) só responde se houver lançamento definitivo do tributo.
+d) responde por moeda falsa.
+e) pratica apenas infração administrativa, em qualquer caso.
+= B | O § 5º equipara o comércio irregular em vias e praças à atividade comercial. O STJ dispensa a constituição definitiva do crédito tributário.
+:::
+
+# Carimbo apagado e forma mais leve
+
+## Reutilizar papel já usado
+
+O § 2º pune quem **suprime**, em papel **legítimo**, o **carimbo** ou sinal de que ele já foi usado, para aproveitá-lo **de novo**. O § 3º pune quem **usa** o papel assim alterado. Pena de **1 a 4 anos** e multa.
+
+:::exemplo O selo lavado
+**Everton** remove, com produto químico, a marca de **inutilização** de selos de controle legítimos, para colá-los em outros produtos. O papel é **verdadeiro**, e a fraude está em fazê-lo valer duas vezes: art. 293, **§ 2º**.
+:::
+
+## Recebeu de boa-fé
+
+O § 4º repete a ideia da moeda falsa. Quem recebeu o papel de **boa-fé**, descobriu a falsidade e mesmo assim o **usa** ou devolve à circulação tem pena de detenção de **6 meses a 2 anos, ou multa**.
+
+| | Moeda (289, § 2º) | Papel público (293, § 4º) |
+|---|---|---|
+| **Pena** | detenção, 6 meses a 2 anos, **e** multa | detenção, 6 meses a 2 anos, **ou** multa |
+| **Boa-fé** | ao **receber** | ao **receber** |
+| **Ciência** | ao **restituir** | ao **usar** ou restituir |
+
+:::cp ce
+Quem recebe de boa-fé papel público falsificado e o utiliza depois de conhecer a falsidade tem pena menor que a do falsificador.
+= C | Certo. É a forma do art. 293, § 4º, com detenção de seis meses a dois anos, ou multa. O caput prevê reclusão de dois a oito anos e multa.
+:::
+
+# Petrechos e funcionário público
+
+:::doc Código Penal, arts. 294 e 295
+Art. 294 - **Fabricar, adquirir, fornecer, possuir ou guardar** objeto **especialmente destinado** à falsificação de qualquer dos papéis referidos no artigo anterior: Pena - reclusão, de um a três anos, e multa. Art. 295 - Se o agente é **funcionário público**, e comete o crime **prevalecendo-se do cargo**, aumenta-se a pena de **sexta parte**.
+:::
+
+O art. **295** vale para os crimes dos arts. **293 e 294**. Dois requisitos andam juntos: **ser** funcionário público e **usar** o cargo para o crime. O servidor que falsifica selos em casa, sem ligação com a função, **não** tem o aumento.
+
+:::exemplo Conta do sexto
+Funcionário que se prevaleceu do cargo, com pena de **3 anos**, ou 36 meses: um sexto é 6 meses. Resultado: **3 anos e 6 meses**.
+:::
+
+:::macete O sexto da fé pública
+**+1/6** para o funcionário que se prevalece do cargo aparece nos arts. **295, 296, 297 e 299**. No art. **311**, o aumento é de **1/3**. No art. **311-A**, também de **1/3**.
+:::
+
+| Petrecho para | Artigo | Pena |
+|---|---|---|
+| **moeda** | 291 | 2 a 6 anos, e multa |
+| **papéis públicos** do art. 293 | 294 | 1 a 3 anos, e multa |
+| **adulterar veículo** | 311, § 2º, II | 3 a 6 anos, e multa |
+
+# Quem julga
+
+A competência acompanha **quem emite** ou arrecada. Selo de tributo **federal**, como o do cigarro, atinge a União e leva à **Justiça Federal**. Guia de imposto **distrital** ou passe de empresa do **DF** fica na Justiça do Distrito Federal.
+
+:::pegadinha Passe de empresa privada
+O inciso VI fala em empresa de transporte **administrada** por ente público. A lei não cita as empresas particulares. Falsificar bilhete de empresa **privada** leva ao exame de falsificação de documento **particular** (298) ou de estelionato, conforme o caso.
+:::
+
+:::cp me
+Servidor público, valendo-se do cargo, falsifica guias de arrecadação de tributo. A pena é
+a) aumentada de um sexto.
+b) aumentada de um terço.
+c) aplicada em dobro.
+d) aumentada de metade.
+e) igual à do particular.
+= A | O art. 295 determina o aumento de sexta parte para o funcionário público que comete o crime prevalecendo-se do cargo.
+:::
+
+:::atencao Carga sem selo
+Registre a **quantidade** exata, a marca, o país indicado na embalagem e onde o produto estava: vitrine, depósito, veículo. Procure **selos soltos**, rolos, cola e máquina de lacrar. Anote sinais de **venda**: preço, troco, clientes, caderno. É isso que separa o comerciante do consumidor. Guarde amostras com lacre para a **perícia**.
+:::
+
+# Resumo em pontos-chave
+
+- **293**: selos, guias, passes; **2 a 8 anos** e multa.
+- Produto **sem selo** obrigatório, no comércio: mesma pena.
+- Comércio de **rua** e de **casa** conta.
+- Crime **formal**: SV 24 não se aplica (STJ).
+- Reutilizar papel carimbado: **1 a 4 anos**.
+- Boa-fé ao receber: **6 meses a 2 anos, ou multa**.
+- Petrechos: **294**. Funcionário: **+1/6**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A pessoa que compra um maço de cigarros sem selo, para consumo próprio, responde pelo art. 293, § 1º, III, do Código Penal.
+= E | Errado. O inciso III exige que a conduta ocorra no exercício de atividade comercial ou industrial, ainda que irregular. O consumidor não se ajusta a essa hipótese.
+:::
+
+:::cp me
+Retirar o carimbo de inutilização de papel público legítimo, para usá-lo de novo, é punido com reclusão de
+a) dois a oito anos, e multa.
+b) três a doze anos, e multa.
+c) um a três anos, e multa.
+d) dois a seis anos, e multa.
+e) um a quatro anos, e multa.
+= E | É a pena do art. 293, § 2º. O papel é verdadeiro, e a fraude está em ocultar que já foi utilizado.
+:::
+
+:::cp ce
+Falsificar alvará de funcionamento de bar é crime do art. 293, V, do Código Penal.
+= E | Errado. O inciso V trata do alvará ligado à arrecadação de rendas públicas ou a depósito de responsabilidade do poder público. O alvará de funcionamento é documento público, protegido pelo art. 297.
+:::
+
+:::cp ce
+Possuir máquina destinada especialmente à falsificação de selos de controle tributário é crime, mesmo que nenhum selo tenha sido produzido.
+= C | Certo. O art. 294 pune a posse do objeto como crime autônomo, com reclusão de um a três anos e multa.
+:::
+
+:::cp me
+Segundo o STJ, o crime de manter em depósito, para venda, produto sem o selo tributário obrigatório
+a) é material e depende do lançamento definitivo do tributo.
+b) só se consuma com a venda ao consumidor.
+c) é formal e não depende do lançamento definitivo do tributo.
+d) exige empresa formalmente registrada.
+e) é absorvido pela infração administrativa.
+= C | A Sexta Turma afastou a Súmula Vinculante 24 nesse caso. O crime se consuma com a prática de uma das condutas descritas no tipo.
+:::
+
+:::cp ce
+O aumento do art. 295 do Código Penal incide sempre que o autor for funcionário público, mesmo sem uso do cargo.
+= E | Errado. O texto exige que o funcionário cometa o crime prevalecendo-se do cargo. A simples condição pessoal não basta.
+:::

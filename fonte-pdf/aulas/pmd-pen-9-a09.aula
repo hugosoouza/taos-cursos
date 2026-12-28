@@ -1,0 +1,246 @@
+---
+id: pmd-pen-9-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a fé pública
+etapa: 09
+total: 10
+rotulo: Aula
+titulo: Falsa identidade e outras falsidades (arts. 306 a 310)
+tempo: 60
+objetivos: Aplicar o art. 307 e a Súmula 522 do STJ ; Separar os arts. 304, 307 e 308 ; Diferenciar recusa e falsidade de dados ; Conhecer os arts. 306, 309 e 310
+cobre: 975-9:9
+---
+# Introdução
+
+"Nome?" "Márcio." "Completo?" Silêncio de três segundos. "Márcio... da Silva... Silva." O irmão mais velho, que está em casa jantando, acaba de ganhar uma passagem pela polícia sem saber.
+
+Dar o nome de outra pessoa é um clássico da abordagem, e tem artigo próprio. A aula trata da **falsa identidade** e das outras falsidades do capítulo IV. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **307**: **atribuir-se** ou atribuir a terceiro falsa identidade. Detenção de **3 meses a 1 ano, ou multa**.
+- **308**: usar **documento verdadeiro alheio**, ou **ceder** documento para outro usar. Detenção de **4 meses a 2 anos, e multa**.
+- Os dois são **subsidiários**: cedem ao crime mais grave.
+- Mentir o nome à polícia é crime, mesmo em **autodefesa** (Súmula **522** do STJ).
+- **Recusar** a identificação é contravenção (LCP, art. **68**).
+:::
+
+# Falsa identidade
+
+:::doc Código Penal, art. 307
+Art. 307 - **Atribuir-se ou atribuir a terceiro falsa identidade** para obter **vantagem**, em proveito próprio ou alheio, ou para causar **dano** a outrem: Pena - detenção, de três meses a um ano, ou multa, se o fato não constitui **elemento de crime mais grave**.
+:::
+
+**Identidade** é o conjunto de dados que individualiza a pessoa: nome, idade, filiação, estado civil, naturalidade. A identidade falsa pode ser de pessoa **real** ou **inventada**.
+
+A conduta é **falar** ou escrever, sem usar documento. Se houver documento, o artigo muda.
+
+- **Finalidade**: obter vantagem, de qualquer espécie, ou causar dano. **Escapar da prisão** é vantagem.
+- **Autor**: qualquer pessoa.
+- Crime de **menor potencial ofensivo**.
+
+## Autodefesa não é desculpa
+
+:::juris Súmula 522 do STJ
+"A conduta de **atribuir-se falsa identidade** perante autoridade policial é **típica**, ainda que em situação de alegada **autodefesa**."
+:::
+
+O **STF** chegou à mesma conclusão no **Tema 478** (RE 640.139), julgado em setembro de 2011: a autodefesa não protege quem dá identidade falsa à autoridade policial para **esconder maus antecedentes**.
+
+| O que a pessoa faz | Consequência |
+|---|---|
+| **cala-se** sobre os **fatos** | direito ao **silêncio** (CF, art. 5º, LXIII) |
+| **nega** o crime, mesmo mentindo sobre o fato | não há crime de falsa identidade |
+| **recusa** os dados de identidade, exigidos com justificativa | contravenção (LCP, art. **68**) |
+| dá dados **falsos** de identidade, com o fim do art. 307 | **falsa identidade** |
+
+:::pegadinha Silêncio sobre o fato e sobre o nome
+O direito ao silêncio alcança a versão do **fato**. A identificação é outra coisa. Recusar à autoridade, quando justificadamente pedidos, os dados da própria identidade é contravenção punida com **multa**. Se a pessoa faz declarações **inverídicas**, o parágrafo único do art. 68 prevê prisão simples de **1 a 6 meses** e multa, se não houver infração penal **mais grave**.
+:::
+
+## Quando se consuma
+
+:::juris Tema 1.255 do STJ
+No REsp 2.083.968, de Minas Gerais, julgado em 14/5/2025, a Terceira Seção do **STJ** decidiu, por unanimidade, que a falsa identidade é crime **formal**. Consuma-se quando a pessoa **fornece os dados inexatos**, sem depender de resultado. Contar o nome verdadeiro **depois**, na delegacia, não é arrependimento eficaz.
+:::
+
+:::exemplo O nome do irmão
+Na abordagem, **Everton**, com mandado de prisão em aberto, diz chamar-se **Durval**, nome do irmão. O policial consulta, desconfia da idade e insiste. Vinte minutos depois, já na delegacia, Everton admite quem é. O crime do art. **307** se consumou na **primeira** resposta. A correção tardia não apaga o fato, embora possa ser considerada pelo juiz na pena.
+:::
+
+:::cp ce
+Segundo o STJ, revelar o nome verdadeiro na delegacia, depois de ter dado nome falso aos policiais, afasta o crime de falsa identidade.
+= E | Errado. No Tema 1.255, a Terceira Seção definiu que o crime é formal e se consuma com o fornecimento dos dados inexatos. A retificação posterior não é arrependimento eficaz.
+:::
+
+:::cp me
+Pessoa abordada por policiais, sem apresentar documento algum, diz ter o nome do primo para esconder um mandado de prisão. Ela responde por
+a) uso de documento falso.
+b) falsidade ideológica.
+c) fato atípico, por exercício da autodefesa.
+d) supressão de documento.
+e) falsa identidade.
+= E | A identidade falsa foi atribuída verbalmente, para obter vantagem. A Súmula 522 do STJ afasta a tese de autodefesa, e não houve documento apresentado.
+:::
+
+# Documento verdadeiro de outra pessoa
+
+:::doc Código Penal, art. 308
+Art. 308 - **Usar, como próprio**, passaporte, título de eleitor, caderneta de reservista ou qualquer documento de **identidade alheia** ou **ceder** a outrem, para que dele se utilize, documento dessa natureza, próprio ou de terceiro: Pena - detenção, de quatro meses a dois anos, e multa, se o fato não constitui elemento de crime mais grave.
+:::
+
+O documento é **autêntico**. A mentira é dizer que ele pertence a quem o mostra. A lei pune os **dois lados**: quem **usa** e quem **cede**.
+
+O verbo **ceder** exige consciência de que o documento será usado como identidade por outra pessoa. O irmão que teve a carteira **furtada** não cedeu nada.
+
+:::exemplo A festa de Célia
+**Célia** tem dezenove anos e empresta o RG para que uma amiga de aparência semelhante entre em evento com controle de idade. A amiga mostra o documento na portaria **como próprio**. As duas condutas estão no art. **308**: uma **cedeu**, a outra **usou**. Se a amiga for menor de dezoito anos, sua conduta é **ato infracional**.
+:::
+
+## Três artigos lado a lado
+
+| Pergunta | 307 | 308 | 304 |
+|---|---|---|---|
+| **Há documento?** | não | sim | sim |
+| **O documento é falso?** | não se aplica | **não**, é verdadeiro e alheio | **sim** |
+| **Exemplo** | diz o nome do irmão | mostra a CNH **do irmão** | mostra CNH **falsificada** |
+| **Pena** | 3 meses a 1 ano, **ou** multa | 4 meses a 2 anos, **e** multa | a da falsificação |
+
+:::pegadinha Trocou a foto
+Se a pessoa **cola a própria foto** na carteira do irmão, o documento deixa de ser autêntico. Houve **alteração** de documento público, art. **297**, e quem apenas o usa responde pelo **304**. O 308 fica para o documento **intacto**.
+:::
+
+## O caráter subsidiário
+
+Os arts. 307 e 308 trazem a ressalva "se o fato não constitui elemento de crime **mais grave**".
+
+| Fato | Resultado |
+|---|---|
+| finge ser cobrador da empresa e **recebe** o dinheiro | **estelionato** (171) |
+| finge ser funcionário e **pratica ato** da função | **usurpação** de função pública (328) |
+| finge ser médico e atende | **exercício ilegal** da medicina (282), a examinar |
+| **só finge** ser funcionário público | contravenção (LCP, art. **45**), a examinar |
+
+:::cp ce
+O uso, como próprio, de documento verdadeiro pertencente a outra pessoa é punido no art. 308 do Código Penal.
+= C | Certo. O documento é autêntico, mas alheio. O mesmo artigo pune quem cede o documento para que outro o utilize.
+:::
+
+# Marca ou sinal de fiscalização
+
+O art. **306** protege **marcas e sinais** que o poder público usa para garantir ou fiscalizar algo.
+
+| Marca ou sinal | Pena |
+|---|---|
+| contraste de **metal precioso** ou fiscalização **alfandegária** (caput) | reclusão, **2 a 6 anos**, e multa |
+| fiscalização **sanitária**, autenticar ou fechar objetos, comprovar formalidade legal (parágrafo único) | reclusão **ou detenção**, **1 a 3 anos**, e multa |
+
+O caput pune quem **falsifica** e também quem **usa** a marca falsificada por outrem.
+
+:::exemplo O carimbo da carcaça
+Em um depósito, **Valdir** aplica em peças de carne sem inspeção um **carimbo falso** da fiscalização sanitária. A marca imitada é a do parágrafo único do art. **306**. A venda de carne imprópria leva ainda ao exame dos crimes contra o **consumidor** e a **saúde pública**.
+:::
+
+# Fraudes ligadas a estrangeiro
+
+| Conduta | Artigo | Pena |
+|---|---|---|
+| o **estrangeiro** usa nome que não é o seu para **entrar ou permanecer** no país | **309**, caput | detenção, 1 a 3 anos, e multa |
+| **qualquer pessoa** atribui a estrangeiro **falsa qualidade** para promover sua entrada | **309**, parágrafo único | reclusão, 1 a 4 anos, e multa |
+| figurar como dono de bem de estrangeiro, quando a lei **proíbe** a ele essa propriedade | **310** | detenção, 6 meses a 3 anos, e multa |
+
+O caput do art. 309 é crime **próprio**: só o estrangeiro. O parágrafo único é **comum**.
+
+O art. 310 é o do popular **laranja**, mas com limite: só vale quando a lei **veda** ao estrangeiro ter aquele bem. O laranja comum, que empresta o nome para esconder patrimônio ilícito de outro, leva ao exame da **lavagem de dinheiro** (Lei 9.613/1998).
+
+:::pegadinha Entrada ilegal com lucro
+Promover, para obter **vantagem econômica**, a entrada **ilegal** de estrangeiro no Brasil é crime próprio: **promoção de migração ilegal**, art. **232-A** do Código, de 2 a 5 anos e multa.
+:::
+
+:::cp me
+Quanto aos arts. 309 e 310 do Código Penal, é correto afirmar que
+a) o estrangeiro que usa nome alheio para permanecer no país pratica o crime do art. 309, caput.
+b) o art. 309, parágrafo único, só pode ser praticado por estrangeiro.
+c) o art. 310 alcança todo empréstimo de nome, entre brasileiros ou não.
+d) o art. 309 exige que o estrangeiro cause prejuízo patrimonial.
+e) o art. 310 é punido com reclusão de dois a seis anos.
+= A | O caput do art. 309 cuida do próprio estrangeiro que usa nome que não é o seu para entrar ou permanecer. O parágrafo único alcança qualquer pessoa, e o art. 310 depende de vedação legal ao estrangeiro.
+:::
+
+:::atencao Dúvida sobre quem é a pessoa
+Peça nome completo, **data de nascimento** e **nome da mãe**, e repita as perguntas em outra ordem depois. Compare com a **foto** do sistema. Registre a resposta falsa entre **aspas**, com horário. Persistindo a dúvida, a Lei **12.037/2009** disciplina a **identificação criminal** do civilmente identificado, feita na delegacia. Esse registro evita que o irmão inocente responda pelo fato.
+:::
+
+# Resumo em pontos-chave
+
+- **307**: mente a identidade **sem documento**.
+- **308**: usa ou **cede** documento **verdadeiro**.
+- **304**: usa documento **falso**.
+- Súmula **522** e Tema **478**: autodefesa não alcança o nome falso.
+- Tema **1.255**: crime formal, sem arrependimento eficaz.
+- Recusa de dados: LCP, art. **68**.
+- **306**: marca de fiscalização. **309** e **310**: estrangeiro.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O investigado que permanece calado sobre os fatos comete falsa identidade.
+= E | Errado. O silêncio sobre os fatos é direito constitucional. O art. 307 exige atribuir a si ou a terceiro identidade falsa, para obter vantagem ou causar dano.
+:::
+
+:::cp me
+Condutor apresenta ao policial a CNH verdadeira e intacta do irmão gêmeo, dizendo ser sua. O crime em exame é o de
+a) uso de documento falso, do art. 304.
+b) falsificação de documento público, do art. 297.
+c) uso de documento de identidade alheia, do art. 308.
+d) falsidade ideológica, do art. 299.
+e) adulteração de sinal identificador, do art. 311.
+= C | A CNH não foi falsificada nem alterada. A fraude está em usá-la como própria, o que se ajusta ao art. 308 do Código Penal.
+:::
+
+:::cp ce
+A falsa identidade do art. 307 é punida com detenção de três meses a um ano, ou multa.
+= C | Certo. A lei usa a conjunção "ou", de modo que a multa pode ser aplicada sozinha. O artigo só incide se o fato não for elemento de crime mais grave.
+:::
+
+:::cp ce
+Atribuir identidade falsa a terceiro, com o fim de causar dano, é conduta fora do alcance do art. 307.
+= E | Errado. O texto menciona expressamente atribuir-se ou atribuir a terceiro falsa identidade. As finalidades são obter vantagem ou causar dano a outrem.
+:::
+
+:::cp me
+Agente finge ser cobrador de uma empresa, engana o cliente e fica com o dinheiro. Quanto à falsa identidade, ela
+a) é somada ao estelionato em todos os casos.
+b) absorve o estelionato, por ser especial.
+c) transforma o fato em contravenção.
+d) cede ao estelionato, por integrar crime mais grave.
+e) exige que o cliente seja funcionário público.
+= D | O art. 307 é subsidiário. Quando a falsa identidade é o meio de enganar a vítima no estelionato, aplica-se o crime mais grave.
+:::
+
+:::cp ce
+Quem cede o próprio documento de identidade para que outra pessoa o use como dela não comete crime, pois o documento é verdadeiro.
+= E | Errado. O art. 308 pune tanto quem usa quanto quem cede o documento de identidade para esse fim. A autenticidade do papel é justamente o que diferencia essa figura do art. 304.
+:::
+
+:::cp me
+Aplicar, em produto não fiscalizado, marca falsificada da fiscalização sanitária corresponde ao crime do
+a) art. 289, moeda falsa.
+b) art. 306, parágrafo único, do Código Penal.
+c) art. 293, papéis públicos.
+d) art. 307, falsa identidade.
+e) art. 310, bens de estrangeiro.
+= B | O parágrafo único trata da marca usada pela autoridade para fiscalização sanitária, com pena de um a três anos e multa. O caput cuida do metal precioso e da alfândega, com pena maior.
+:::
+
+:::cp ce
+Recusar à autoridade os dados da própria identidade, justificadamente solicitados, é contravenção penal.
+= C | Certo. É o art. 68 da Lei das Contravenções Penais, com pena de multa. Se a pessoa der dados falsos com o fim previsto no Código, examina-se o art. 307.
+:::
