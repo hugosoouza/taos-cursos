@@ -1,0 +1,223 @@
+---
+id: pmd-pen-5-a19
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 19
+total: 30
+rotulo: Aula
+titulo: Apropriação indébita (art. 168)
+tempo: 60
+objetivos: Identificar os requisitos da apropriação indébita ; Diferenciar apropriação, furto e estelionato ; Aplicar as causas de aumento ; Conhecer os efeitos da devolução
+cobre: 975-5:19
+---
+# Introdução
+
+No furto, a coisa sai **sem** licença. Na apropriação indébita, ela sai pela porta da frente, com bom-dia e até contrato assinado. O problema aparece na hora de **voltar**.
+
+O art. 168 depende de um detalhe de **tempo**: a má intenção vem **depois** da posse. É esse ponto que o separa do furto e do estelionato. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Posse ou detenção **lícita** e **sem vigilância**.
+- Dolo **posterior** ao recebimento da coisa.
+- Pena: reclusão de **1 a 4 anos** e multa.
+- Aumento de **1/3**: depósito necessário, certas funções, **ofício, emprego ou profissão**.
+- Devolver antes da denúncia **não** extingue a punibilidade.
+:::
+
+# O tipo do art. 168
+
+:::doc Código Penal, art. 168, caput
+Art. 168 - **Apropriar-se** de coisa alheia **móvel**, de que tem a **posse** ou a **detenção**: Pena - reclusão, de um a quatro anos, e multa.
+:::
+
+Apropriar-se é passar a agir como **dono**. O nome técnico é **inversão do ânimo da posse**: quem tinha a coisa em nome de outro começa a tratá-la como sua.
+
+| Requisito | Conteúdo |
+|---|---|
+| **entrega** voluntária e regular | ninguém foi enganado nem ameaçado |
+| posse ou detenção **desvigiada** | o agente tem liberdade sobre a coisa |
+| **boa-fé** inicial | no começo, não havia intenção de ficar com ela |
+| **inversão** posterior | vende, esconde, nega a devolução, usa como dono |
+
+| Forma de apropriação | Exemplo | Consumação |
+|---|---|---|
+| **ato de disposição** | vender, doar ou empenhar o objeto emprestado | no **ato** de disposição |
+| **negativa de restituição** | recusar-se a devolver, sem direito para isso | na **recusa** |
+
+:::exemplo O carro que não voltou
+**Nivaldo** aluga um carro por seis dias. No quarto, decide ficar com ele, **desliga** o rastreador e muda de telefone. Recebeu o veículo de forma **lícita** e só depois passou a tratá-lo como seu: **apropriação indébita**.
+:::
+
+:::juris Locação de veículo no DF
+Em decisão divulgada em julho de 2025 (processo 0735968-75.2023.8.07.0001), a Primeira Turma Criminal do **TJDFT** manteve a condenação de homem que não devolveu carro alugado e desligou o rastreador. A Turma entendeu haver **crime**, e não simples **descumprimento de contrato**.
+:::
+
+:::cp ce
+Na apropriação indébita, a intenção de ficar com a coisa surge depois de o agente a receber licitamente.
+= C | Certo. É o que distingue o crime do estelionato, em que a fraude vem antes da entrega. No art. 168, a posse começa regular.
+:::
+
+# Atraso, dívida e crime
+
+Atrasar a devolução **não** é, por si só, crime. É preciso prova da **vontade** de se apropriar.
+
+| Situação | Tratamento em regra |
+|---|---|
+| esquece de devolver o livro emprestado | **sem** dolo, não há crime |
+| **usa** a coisa além do combinado e devolve | uso indevido: questão **civil** |
+| recebe dinheiro em **empréstimo** e não paga | **civil**: o dinheiro emprestado passou à propriedade de quem o recebeu |
+| recebe dinheiro para **entregar** a terceiro e o gasta como seu | **apropriação indébita** |
+
+:::pegadinha Dinheiro pode ser objeto do crime
+A coisa **fungível**, em regra, é transferida como **propriedade** no empréstimo, e isso afasta o crime. Quando o dinheiro é entregue com **destino certo**, como pagar uma conta, quem o recebeu apenas o **detém**. Gastá-lo como seu pode ser apropriação.
+:::
+
+:::cp me
+Uma pessoa recebe do vizinho dinheiro para pagar uma conta dele e, já com a quantia, resolve usá-la em proveito próprio. Há
+a) apropriação indébita.
+b) furto simples.
+c) estelionato.
+d) fato atípico, porque dinheiro é coisa fungível.
+e) receptação.
+= A | O dinheiro foi entregue com destinação certa, sem transferência da propriedade. A decisão de ficar com ele surgiu depois do recebimento regular.
+:::
+
+# Furto, estelionato ou apropriação?
+
+| | **Furto** | **Estelionato** | **Apropriação** |
+|---|---|---|---|
+| **Como** a coisa chega ao agente | ele a **subtrai** | a vítima, **enganada**, entrega | a vítima entrega **regularmente** |
+| **Quando** surge o dolo | antes de subtrair | **antes** da entrega | **depois** da entrega |
+| **Vigilância** | o dono ainda controla a coisa | não é o ponto central | posse **desvigiada** |
+
+:::exemplo Três clientes, um notebook
+**Caso 1**: na loja, sob o olhar do vendedor, **Nivaldo** pega o notebook para testar e **sai correndo**. A posse era **vigiada**: **furto**. **Caso 2**: aluga o aparelho com documento **falso**, já decidido a sumir: **estelionato**. **Caso 3**: aluga de boa-fé e, na segunda semana, o **vende**: **apropriação**.
+:::
+
+:::macete A linha do tempo
+Intenção **antes** e com mentira: estelionato. Intenção **depois** e com posse livre: apropriação. Sem entrega livre: furto.
+:::
+
+:::cp ce
+O empregado que trabalha no caixa sob fiscalização direta do dono e retira dinheiro escondido pratica necessariamente apropriação indébita.
+= E | Errado. Se o empregado apenas manuseia o dinheiro sob vigilância, a posse não é livre, e a tendência é o furto, com exame do abuso de confiança.
+:::
+
+# Causas de aumento
+
+:::doc Código Penal, art. 168, § 1º
+§ 1º - A pena é aumentada de **um terço**, quando o agente recebeu a coisa: I - em **depósito necessário**; II - na qualidade de **tutor, curador, síndico, liquidatário, inventariante, testamenteiro ou depositário judicial**; III - em razão de **ofício, emprego ou profissão**.
+:::
+
+| Hipótese | Exemplo |
+|---|---|
+| **depósito necessário** | bens guardados às pressas com alguém durante enchente |
+| **função** do inciso II | inventariante que vende bem do espólio como se fosse seu |
+| **ofício, emprego ou profissão** | advogado, mecânico, corretor, empregado com posse livre |
+
+O "**síndico**" do inciso II é, para a doutrina, o antigo síndico da **falência**, hoje chamado **administrador judicial**. O síndico de **condomínio** é lembrado no inciso **III**, conforme o caso.
+
+:::juris Equipamento do trabalho remoto
+Em decisão divulgada em junho de 2026 (processo 0711986-23.2023.8.07.0004), a Terceira Turma Criminal do **TJDFT** manteve a condenação de ex-empregado que ficou com **notebook** e **monitor** da empresa. Ele entregou outros aparelhos quase dois anos depois da demissão. O tribunal **não** viu restituição **voluntária**.
+:::
+
+:::exemplo O acerto que não chegou
+**Regina** é advogada, recebe em nome da cliente o valor de um acordo e o usa para trocar de carro. Recebeu a quantia em razão da **profissão**: art. 168, § 1º, **III**. O mínimo passa de 12 para **16 meses**.
+:::
+
+
+:::cp me
+O mecânico recebe uma moto para conserto e, dias depois, vende-a como se fosse sua. Responde por
+a) apropriação indébita simples.
+b) furto qualificado.
+c) apropriação indébita com aumento de um terço.
+d) receptação qualificada.
+e) estelionato simples.
+= C | A posse foi obtida em razão do ofício, o que atrai o art. 168, § 1º, III. A intenção de se apropriar surgiu depois da entrega regular.
+:::
+
+# E se devolver?
+
+| Momento da devolução | Efeito |
+|---|---|
+| voluntária, **até o recebimento** da denúncia | **arrependimento posterior**: redução de 1/3 a 2/3 (art. 16) |
+| **depois** do recebimento e antes do julgamento | **atenuante** (art. 65, III, "b") |
+| em qualquer desses casos | **não** extingue a punibilidade |
+
+:::juris Ressarcimento não apaga o crime
+No HC 86.649, a Primeira Turma do **STF** (8/11/2005) decidiu que o ressarcimento **antes da denúncia** não extingue a punibilidade da apropriação indébita, por falta de previsão legal. O caso envolvia advogado que não havia repassado valor ao cliente.
+:::
+
+# Outros pontos
+
+| Tema | Regra |
+|---|---|
+| **Ação penal** | pública **incondicionada** |
+| **Privilégio** | cabe: primário e coisa de pequeno valor (art. **170**) |
+| **Fiança** pelo delegado | forma simples: **cabe**; com o aumento de 1/3, a máxima **passa** de 4 anos |
+| **Suspensão condicional do processo** | forma simples, em tese: **cabe**; com o aumento, a mínima passa de 1 ano |
+| **Funcionário público**, bem recebido em razão do **cargo** | **peculato** (art. 312) |
+| **Bens da pessoa idosa** | Estatuto da Pessoa Idosa, art. **102** |
+
+:::atencao Descumprimento ou crime?
+Reúna o **contrato**, o prazo, as cobranças, as respostas do envolvido e sinais de que ele agiu como **dono**: anúncio de venda, rastreador desligado, mudança sem aviso. São esses fatos que levam a discussão do balcão para o inquérito.
+:::
+
+# Resumo em pontos-chave
+
+- Entrega **regular**, posse **livre**, dolo **depois**.
+- **1 a 4 anos** e multa; mais **1/3** nas hipóteses do § 1º.
+- Atraso, sozinho, não basta.
+- Dinheiro com **destino certo** pode ser objeto do crime.
+- Devolver **não** extingue a punibilidade.
+- Funcionário e cargo: **peculato**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Uma pessoa aluga um equipamento com documento falso, já decidida a não devolvê-lo. O crime é de
+a) apropriação indébita simples.
+b) estelionato.
+c) apropriação indébita com aumento de pena.
+d) furto simples.
+e) dano.
+= B | A fraude e a intenção existiam antes da entrega. Na apropriação indébita, a posse nasce regular e a vontade de se apropriar vem depois.
+:::
+
+:::cp ce
+O ressarcimento integral antes da denúncia extingue a punibilidade da apropriação indébita.
+= E | Errado. Não há previsão legal para isso, como decidiu o STF no HC 86.649. A reparação voluntária pode reduzir a pena pelo arrependimento posterior.
+:::
+
+:::cp ce
+A apropriação indébita admite a aplicação do privilégio previsto para o furto de pequeno valor.
+= C | Certo. O art. 170 do Código Penal manda aplicar o art. 155, § 2º, aos crimes do capítulo. São necessárias a primariedade e o pequeno valor da coisa.
+:::
+
+:::cp me
+O servidor público que se apropria de bem particular que está em sua posse em razão do cargo responde por
+a) apropriação indébita simples.
+b) furto.
+c) concussão.
+d) estelionato.
+e) peculato.
+= E | O art. 312 do Código Penal alcança bem público ou particular, desde que a posse decorra do cargo. A regra especial afasta o art. 168.
+:::
+
+:::cp ce
+O simples atraso na devolução de um objeto emprestado comprova o dolo de apropriação.
+= E | Errado. É preciso demonstrar que o agente passou a agir como dono. O atraso, isolado, pode ser mero descumprimento de obrigação civil.
+:::
+
+:::cp ce
+A apropriação indébita praticada por quem recebeu a coisa em razão da profissão tem a pena aumentada de um terço.
+= C | Certo. É a causa de aumento do art. 168, § 1º, III, que também menciona o ofício e o emprego.
+:::

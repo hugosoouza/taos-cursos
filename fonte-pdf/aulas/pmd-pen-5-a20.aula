@@ -1,0 +1,230 @@
+---
+id: pmd-pen-5-a20
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 20
+total: 30
+rotulo: Aula
+titulo: Apropriação indébita previdenciária (art. 168-A)
+tempo: 60
+objetivos: Identificar as condutas do art. 168-A ; Conhecer a posição do STJ sobre dolo, consumação e insignificância ; Aplicar os efeitos do pagamento ; Entender a regra do devedor contumaz
+cobre: 975-5:20
+---
+# Introdução
+
+O salário veio com o **desconto** da previdência. O empregado viu no contracheque. A Previdência é que não viu o dinheiro. Entre um e outro, alguém ficou com a diferença.
+
+Esse é o art. 168-A, crime de colarinho branco com linguagem de contador. A aula traduz o texto e organiza os efeitos do **pagamento**, com a mudança trazida em **2026** pela Lei Complementar **225**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Núcleo: **deixar de repassar** contribuição **recolhida** dos contribuintes.
+- Pena: reclusão de **2 a 5 anos** e multa.
+- Crime **omissivo**; o STJ **dispensa** dolo específico.
+- **Insignificância**: não se aplica, segundo o STJ.
+- Pagamento integral **extingue** a punibilidade, salvo para o **devedor contumaz**.
+- Competência: em regra, **Justiça Federal**.
+:::
+
+# O tipo do art. 168-A
+
+:::doc Código Penal, art. 168-A, caput
+Art. 168-A. **Deixar de repassar** à previdência social as contribuições **recolhidas dos contribuintes**, no prazo e forma legal ou convencional: Pena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.
+:::
+
+| Conduta equiparada (§ 1º) | Tradução |
+|---|---|
+| **I** - deixar de recolher contribuição **descontada** de pagamento a segurados, a terceiros ou arrecadada do público | descontou do salário e não recolheu |
+| **II** - deixar de recolher contribuição que integrou **custos** ou despesas contábeis de produtos ou serviços | embutiu no preço e não recolheu |
+| **III** - deixar de pagar **benefício** ao segurado, quando a empresa **já foi reembolsada** | recebeu da previdência e não repassou ao segurado |
+
+:::exemplo O desconto que parou no caminho
+**Aurélio** administra uma empresa. Todo mês, **desconta** a contribuição dos empregados e usa o valor para pagar fornecedores. Nada vai para a previdência. O dinheiro **não era** dele nem da empresa: art. **168-A**, § 1º, I.
+:::
+
+:::pegadinha Dever não é o crime
+Deixar de pagar tributo **próprio** é inadimplência, em princípio. O art. 168-A pune quem fica com o que **descontou** de outra pessoa, recebeu do público, embutiu nos custos ou deveria repassar ao segurado.
+:::
+
+:::cp ce
+O empregador que desconta a contribuição previdenciária do salário e deixa de recolhê-la no prazo legal pratica a conduta do art. 168-A.
+= C | Certo. É a hipótese do § 1º, I. O valor descontado do empregado deveria ter sido recolhido à previdência social.
+:::
+
+# Quem responde
+
+A empresa deve o tributo. Quem responde pelo **crime** é a pessoa **física** que tinha poder de **decidir** sobre o recolhimento.
+
+| Situação | Responsabilidade penal |
+|---|---|
+| sócio que **administra** e decide não recolher | **pode** responder |
+| sócio só de **contrato social**, sem gestão | figurar no contrato **não** basta |
+| contador que apenas **executa** ordens | depende de prova de participação **consciente** |
+
+:::exemplo O sócio de papel
+**Dirce** tem 5% das cotas e nunca trabalhou na empresa. **Aurélio** assina os pagamentos. A denúncia não pode incluir **Dirce** só porque seu nome aparece no contrato: seria responsabilidade **objetiva**.
+:::
+
+# Dolo e consumação
+
+:::juris O que diz a Jurisprudência em Teses do STJ, edição 87
+**Dolo**: o crime é omissivo próprio e **dispensa** o dolo específico, isto é, a intenção de ficar com o dinheiro para si. **Constituição do débito**: trata-se de crime **material**, que exige a **constituição definitiva** do débito na via administrativa.
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Natureza** | omissivo próprio |
+| **Dolo** | vontade consciente de não repassar |
+| **Início da ação penal** | depois da decisão administrativa **definitiva** sobre a exigência |
+| **Representação fiscal** | segue ao Ministério Público após essa decisão (Lei 9.430/1996, art. 83) |
+| **Vários meses** sem repasse | em regra, **crime continuado** |
+
+:::pegadinha 168-A e 337-A não formam continuidade
+A **sonegação** de contribuição previdenciária (art. 337-A) usa **fraude**, como omitir empregado da folha. No Tema **1.353**, de 10/6/2026, a Terceira Seção do STJ fixou que **não** há continuidade delitiva entre ela e a apropriação previdenciária. Tese anterior, de 2017, dizia o contrário.
+:::
+
+E as **dificuldades financeiras**? Podem afastar a culpabilidade, por **inexigibilidade de conduta diversa**, em situações excepcionais. A defesa precisa **provar** a crise com documentos. Dizer que "a empresa ia mal" não resolve.
+
+:::cp me
+Sobre o elemento subjetivo do art. 168-A, segundo a jurisprudência do STJ,
+a) é necessária a prova de enriquecimento pessoal.
+b) basta a culpa.
+c) é dispensável o dolo específico.
+d) é necessária a intenção de falir a empresa.
+e) a responsabilidade do sócio é objetiva.
+= C | A consciência e a vontade de deixar de repassar os valores bastam. Não se exige a finalidade de ficar com o dinheiro para si, mas a conduta tem de ser dolosa.
+:::
+
+:::cp ce
+No Tema 1.353, o STJ admitiu a continuidade delitiva entre a apropriação indébita previdenciária e a sonegação de contribuição previdenciária.
+= E | Errado. A tese fixada em 2026 é a oposta: não há continuidade delitiva entre os arts. 168-A e 337-A do Código Penal.
+:::
+
+# Pagamento e punibilidade
+
+O momento do pagamento é descrito por **mais de uma** lei.
+
+| Norma | O que prevê |
+|---|---|
+| CP, **168-A, § 2º** | extinção se o agente **espontaneamente** declara, confessa, paga e informa **antes** do início da **ação fiscal** |
+| CP, **168-A, § 3º** | primário e de bons antecedentes: juiz pode **deixar de aplicar a pena** ou aplicar só **multa**, nas hipóteses da lei |
+| Lei **10.684/2003, art. 9º, § 2º** | extinção com o **pagamento integral**, sem fixar prazo |
+| Lei **9.430/1996, art. 83, § 2º** | **parcelamento** pedido **antes do recebimento da denúncia** suspende a pretensão punitiva |
+
+:::juris Até quando dá para pagar?
+Com base no art. 9º, § 2º, da Lei 10.684, a Primeira Turma do **STF** (HC 116.828, 13/8/2013) reconheceu a extinção com o pagamento **antes do trânsito em julgado**. No HC 362.478 (14/9/2017), sobre débito tributário, a Quinta Turma do **STJ** a admitiu **a qualquer tempo**, mesmo **depois** do trânsito.
+:::
+
+:::macete Leia o comando da questão
+"Segundo o **Código Penal**": antes do início da **ação fiscal** (§ 2º). "Segundo a **Lei 10.684** ou a **jurisprudência**": pagamento integral, mesmo depois.
+:::
+
+:::exemplo Três momentos
+**Hipótese 1**: **Aurélio** confessa e paga antes de qualquer fiscalização. Extinção pelo próprio § **2º**. **Hipótese 2**: ele paga tudo durante o processo. Extinção pela Lei **10.684**. **Hipótese 3**: ele **parcela** antes do recebimento da denúncia. A pretensão punitiva fica **suspensa**, e a prescrição **não corre** no período.
+:::
+
+:::cp ce
+Pelo art. 168-A, § 2º, do Código Penal, a extinção da punibilidade ocorre com a declaração, a confissão e o pagamento espontâneos antes do início da ação fiscal.
+= C | Certo. É o texto do dispositivo, que também exige a prestação das informações devidas. Outras leis ampliam o momento em que o pagamento integral produz efeito.
+:::
+
+## O devedor contumaz
+
+:::doc Código Penal, art. 168-A, § 5º (Lei Complementar 225/2026)
+§ 5º A extinção de punibilidade de que trata o § 2º deste artigo **não se aplica** ao agente declarado **devedor contumaz** em decisão administrativa **definitiva** e **inscrito** no Cadastro Informativo dos créditos não quitados do setor público federal (**Cadin**).
+:::
+
+A mesma lei levou a restrição para a Lei 10.684 e para o art. 83 da Lei 9.430. **Devedor contumaz** é o que apresenta inadimplência **substancial**, **reiterada** e **injustificada** de tributos.
+
+| Requisito | Observação |
+|---|---|
+| decisão administrativa **definitiva** | com defesa assegurada |
+| inscrição no **Cadin** | os dois requisitos são cumulativos |
+| **deixar** de ser contumaz depois | não apaga a restrição para os atos do período (§ 6º) |
+
+Por ser mais severa, a regra **não** alcança fatos **anteriores** à sua vigência.
+
+:::cp me
+O pagamento integral **não** extingue a punibilidade da apropriação indébita previdenciária, conforme a Lei Complementar 225/2026, quando o agente é
+a) sócio minoritário da empresa.
+b) primário e de bons antecedentes.
+c) devedor de uma única contribuição.
+d) declarado devedor contumaz em decisão definitiva e inscrito no Cadin.
+e) beneficiário de parcelamento em dia.
+= D | O art. 168-A, § 5º, exige os dois requisitos: a declaração em decisão administrativa definitiva e a inscrição no cadastro.
+:::
+
+# Insignificância e competência
+
+:::juris STJ, edição 220 da Jurisprudência em Teses
+**Não** se aplica o princípio da insignificância aos crimes dos arts. **168-A** e **337-A**, porque eles protegem a **subsistência** da Previdência Social. Material antigo pode citar o limite de R$ 10.000,00, orientação que foi abandonada.
+:::
+
+| Tema | Regra |
+|---|---|
+| **Competência** | Justiça **Federal**, quando atinge a previdência social geral |
+| **Ação penal** | pública **incondicionada** |
+| **Fiança** pelo delegado | **não** cabe: pena máxima superior a 4 anos |
+| **Acordo de não persecução** | cabível, em tese: sem violência e mínima inferior a 4 anos |
+
+:::atencao E o policial militar com isso?
+A apuração é fiscal e federal. Se um trabalhador relatar o problema na rua, oriente-o a guardar **contracheques**, consultar o extrato previdenciário e procurar a **Receita Federal** ou a **Polícia Federal**.
+:::
+
+# Resumo em pontos-chave
+
+- **Deixar de repassar** o que foi descontado ou recolhido.
+- **2 a 5 anos** e multa.
+- Sem dolo específico; com débito **definitivo**.
+- 168-A e 337-A: **sem** continuidade.
+- Pagamento integral extingue, **salvo** devedor contumaz.
+- Sem insignificância, segundo o STJ.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Segundo o STJ, o princípio da insignificância não se aplica à apropriação indébita previdenciária.
+= C | Certo. A edição 220 da Jurisprudência em Teses registra essa posição. O bem protegido é a subsistência da Previdência Social, e não só o valor de cada débito.
+:::
+
+:::cp me
+A pena do art. 168-A é de
+a) reclusão de 2 a 5 anos e multa.
+b) reclusão de 1 a 4 anos e multa.
+c) detenção de 6 meses a 2 anos.
+d) reclusão de 2 a 12 anos e multa.
+e) detenção de 1 mês a 1 ano, ou multa.
+= A | É a pena do caput e das condutas equiparadas do § 1º. A faixa de um a quatro anos é a da apropriação indébita comum.
+:::
+
+:::cp ce
+O nome no contrato social basta para que o sócio responda pelo crime do art. 168-A.
+= E | Errado. A responsabilidade penal é pessoal e subjetiva. É preciso demonstrar que ele tinha poder de decisão sobre o recolhimento e que agiu com dolo.
+:::
+
+:::cp me
+O parcelamento do débito, pedido antes do recebimento da denúncia,
+a) extingue imediatamente a punibilidade.
+b) suspende a pretensão punitiva durante o período.
+c) não produz efeito penal.
+d) transforma o crime em contravenção.
+e) faz a prescrição correr em dobro.
+= B | É o que prevê o art. 83, § 2º, da Lei 9.430/1996. A prescrição não corre na suspensão, e a extinção vem com o pagamento integral. O devedor contumaz fica fora dessa regra.
+:::
+
+:::cp ce
+A empresa que já foi reembolsada pela previdência e deixa de pagar o benefício ao segurado realiza conduta equiparada à do caput do art. 168-A.
+= C | Certo. É a hipótese do § 1º, III. O valor já tinha sido reembolsado e deveria chegar ao segurado.
+:::
+
+:::cp ce
+A ação penal por apropriação indébita previdenciária pode ser proposta antes de qualquer decisão administrativa definitiva sobre o débito, segundo a jurisprudência do STJ.
+= E | Errado. O tribunal trata o crime como material e exige a constituição definitiva do débito na via administrativa.
+:::

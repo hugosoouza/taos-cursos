@@ -1,0 +1,234 @@
+---
+id: pmd-pen-5-a18
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 18
+total: 30
+rotulo: Aula
+titulo: Dano (arts. 163 a 167)
+tempo: 60
+objetivos: Identificar o dano simples e o qualificado ; Aplicar a jurisprudência sobre patrimônio público ; Definir a ação penal ; Reconhecer as leis especiais que afastam o Código Penal
+cobre: 975-5:18
+---
+# Introdução
+
+O autor do dano não leva nada para casa. Ele **estraga**. É o crime patrimonial em que o patrimônio não muda de mãos, apenas acaba no lixo.
+
+Para quem trabalha na rua, a parte mais útil está na forma **qualificada**: viatura, delegacia, ônibus, poste. A lei mudou em **2017** para citar o **Distrito Federal**, e muito material antigo ainda ensina o contrário. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Verbos: **destruir**, **inutilizar** ou **deteriorar**.
+- O Código Penal **não** pune o dano **culposo**.
+- Patrimônio do **Distrito Federal**: dano **qualificado**, desde a Lei **13.531/2017**.
+- Bem público: o STJ exige **dolo específico** de causar o dano.
+- Queixa: dano **simples** e o do inciso **IV**.
+:::
+
+# Dano simples
+
+:::doc Código Penal, art. 163, caput
+Art. 163 - **Destruir, inutilizar ou deteriorar** coisa **alheia**: Pena - detenção, de um a seis meses, ou multa.
+:::
+
+| Verbo | Efeito | Exemplo |
+|---|---|---|
+| **destruir** | a coisa **deixa** de existir como tal | quebrar um vaso em pedaços |
+| **inutilizar** | ela existe, mas **não serve** ao fim | arrancar o motor de uma bomba |
+| **deteriorar** | perde parte do **valor** ou da função | riscar a pintura do carro |
+
+A coisa pode ser **móvel** ou **imóvel**. É por isso que quebrar a parede do vizinho cabe aqui, embora a parede não caiba no furto.
+
+:::pegadinha Foi sem querer
+O Código Penal **não** prevê dano **culposo**. Quem bate no carro do outro por **descuido** responde na esfera **civil**. O Código Penal **Militar** e leis especiais têm regras próprias.
+:::
+
+:::pegadinha Esconder não é destruir
+O art. 163 **não** traz o verbo **fazer desaparecer**. Quem joga o celular do desafeto em um rio, de modo que se estrague, pratica dano. Quem apenas o **esconde**, sem estragar nem querer para si, não se encaixa bem no tipo. O Código Penal **Militar**, art. 259, inclui o desaparecimento.
+:::
+
+:::cp ce
+O motorista que, por imprudência, amassa o portão do vizinho pratica o crime de dano do Código Penal.
+= E | Errado. O art. 163 só existe na forma dolosa. O prejuízo causado por imprudência gera, em regra, obrigação civil de indenizar.
+:::
+
+# Dano qualificado
+
+:::doc Código Penal, art. 163, parágrafo único
+Parágrafo único - Se o crime é cometido: I - com **violência à pessoa** ou **grave ameaça**; II - com emprego de substância **inflamável ou explosiva**, se o fato não constitui crime mais grave; III - contra o patrimônio da União, de Estado, do **Distrito Federal**, de Município ou de autarquia, fundação pública, empresa pública, sociedade de economia mista ou empresa **concessionária** de serviços públicos; IV - por motivo **egoístico** ou com **prejuízo considerável** para a vítima: Pena - detenção, de seis meses a três anos, e multa, além da pena correspondente à violência.
+:::
+
+| Inciso | Ponto de atenção |
+|---|---|
+| **I** | a violência é **contra pessoa**; soma-se a pena dela |
+| **II** | crime **subsidiário**: se houver perigo comum, examine o **incêndio** (250) ou a **explosão** (251) |
+| **III** | patrimônio **público** e de **concessionárias** |
+| **IV** | motivo **egoístico** ou prejuízo **considerável** para aquela vítima |
+
+:::exemplo Motivo egoístico
+**Tadeu** e **Marta** disputam um prêmio de fotografia. Na véspera, ele **quebra** a câmera dela para não perder. O motivo busca **vantagem futura** para si, e não simples raiva: inciso **IV**.
+:::
+
+:::cp me
+Durante uma discussão, uma pessoa ameaça a outra com uma barra de ferro para que não impeça a destruição do computador dela. O dano é
+a) simples, porque não houve agressão.
+b) qualificado, pelo motivo egoístico.
+c) culposo.
+d) absorvido pela ameaça.
+e) qualificado, pelo emprego de grave ameaça.
+= E | A grave ameaça foi usada para executar o dano. O art. 163, parágrafo único, I, prevê detenção de seis meses a três anos, multa e a pena da violência, se houver.
+:::
+
+# Patrimônio público
+
+## O Distrito Federal na lista
+
+Até 2017, o inciso III **não** mencionava o Distrito Federal, as empresas públicas, as autarquias e as fundações públicas. O STJ recusava a ampliação por **analogia** contra o réu.
+
+| Data do fato | Bem do **Distrito Federal** |
+|---|---|
+| **antes** da Lei 13.531, de 7/12/2017 | dano **simples**, segundo o STJ |
+| **depois** da vigência da lei | dano **qualificado** |
+
+:::juris A regra para fatos antigos
+Nos EREsp 1.896.620, a Terceira Seção do **STJ** (2/3/2023) reafirmou que, na redação **anterior**, os entes não listados ficavam fora da qualificadora, por ser vedada a analogia **in malam partem**.
+:::
+
+## A intenção de danificar
+
+:::juris O dolo exigido
+No HC 916.770, a Sexta Turma do **STJ** (30/4/2025) afastou o dano qualificado no caso de motorista que perdeu o controle do carro durante a **fuga** e atingiu a viatura. A condenação exige o propósito **específico** de deteriorar o patrimônio público. Imprudência e risco assumido **não** bastaram.
+:::
+
+O mesmo raciocínio aparece quanto ao **preso** que danifica a cela apenas para **fugir**: segundo a Jurisprudência em Teses do STJ (edição 87), falta o dolo específico de causar prejuízo.
+
+| Conduta | Tendência na jurisprudência do STJ |
+|---|---|
+| detido **chuta** e quebra o vidro da viatura, por raiva | **dano qualificado** |
+| preso serra a grade para **fugir** | **atípico** quanto ao dano |
+| motorista em fuga **bate** na viatura por descontrole | sem dolo específico, **não** há dano qualificado |
+
+:::exemplo O banco de trás da viatura
+Conduzido por outro fato, **Tadeu** se irrita e desfere **chutes** contra a porta interna da viatura da PMDF até quebrá-la, dizendo que vai "dar prejuízo". O alvo era o próprio bem: dano **qualificado** contra patrimônio do **Distrito Federal**.
+:::
+
+**Insignificância**: segundo o STJ (edição 220 da Jurisprudência em Teses), ela **não** se aplica, em regra, ao dano qualificado contra o patrimônio público.
+
+:::cp ce
+Para fatos atuais, o dano doloso contra viatura pertencente ao Distrito Federal é qualificado.
+= C | Certo. A Lei 13.531/2017 incluiu o Distrito Federal no art. 163, parágrafo único, III. O dolo de danificar o bem precisa ser demonstrado.
+:::
+
+:::cp ce
+Segundo o STJ, o risco assumido por motorista em fuga, que perde o controle e atinge a viatura, basta para a condenação por dano qualificado.
+= E | Errado. No HC 916.770, o tribunal exigiu o propósito específico de deteriorar o patrimônio público. A direção imprudente ou o risco assumido não foram considerados suficientes.
+:::
+
+# Ação penal
+
+:::doc Código Penal, art. 167
+Art. 167 - Nos casos do **art. 163**, do **inciso IV** do seu parágrafo e do **art. 164**, somente se procede mediante **queixa**.
+:::
+
+| Crime | Ação penal |
+|---|---|
+| dano **simples** | **privada** |
+| qualificado por violência, inflamável ou patrimônio público (**I a III**) | **pública** incondicionada |
+| qualificado por motivo egoístico ou prejuízo considerável (**IV**) | **privada** |
+| animais em propriedade alheia (**164**) | **privada** |
+
+:::macete Interesse de quem?
+Só entre particulares, sem violência nem fogo: **queixa**. Entrou violência, inflamável ou bem **público**: ação **pública**.
+:::
+
+# Os artigos vizinhos
+
+| Artigo | Conduta | Pena |
+|---|---|---|
+| **164** | introduzir ou deixar **animais** em propriedade alheia, sem consentimento, com **prejuízo** | detenção de 15 dias a 6 meses, ou multa |
+| **165** | danificar coisa **tombada** | detenção de 6 meses a 2 anos, e multa |
+| **166** | alterar aspecto de local especialmente **protegido** | detenção de 1 mês a 1 ano, ou multa |
+
+Os arts. 165 e 166 são considerados pela doutrina majoritária **revogados tacitamente** pela Lei 9.605/1998, que trata do mesmo tema com penas próprias.
+
+| Lei 9.605/1998 | Conduta | Pena |
+|---|---|---|
+| **art. 62** | destruir, inutilizar ou deteriorar bem especialmente **protegido** | reclusão de 1 a 3 anos, e multa; admite forma **culposa** |
+| **art. 63** | alterar edificação ou local protegido, sem autorização | reclusão de 1 a 3 anos, e multa |
+| **art. 65** | **pichar** ou conspurcar edificação ou monumento urbano | detenção de 3 meses a 1 ano, e multa |
+
+:::pegadinha Pichação e grafite
+**Pichar** edificação urbana é crime **ambiental**, do art. 65 da Lei 9.605. O **grafite** artístico, com consentimento do proprietário ou autorização do órgão competente, **não** é crime (art. 65, § 2º).
+:::
+
+:::cp me
+A pichação de um edifício urbano não tombado configura
+a) dano simples do Código Penal, necessariamente.
+b) fato atípico.
+c) crime do art. 65 da Lei 9.605/1998.
+d) crime do art. 164 do Código Penal.
+e) alteração de limites.
+= C | A Lei dos Crimes Ambientais tem tipo específico para pichar ou conspurcar edificação ou monumento urbano. Se o bem é tombado, a pena é maior.
+:::
+
+:::atencao Registro que sustenta o dano
+**Fotografe** o bem, descreva o **antes** e o **depois**, anote falas do autor e acione a **perícia**. Diga por que a ação foi **dirigida** ao bem. Sem isso, o dano qualificado contra a viatura pode virar apenas o conserto dela.
+:::
+
+# Resumo em pontos-chave
+
+- Destruir, inutilizar ou deteriorar coisa **alheia**, móvel ou imóvel.
+- Só na forma **dolosa**, no Código Penal.
+- **DF** na lista desde 2017.
+- Bem público: **dolo específico** e, em regra, sem insignificância.
+- Queixa: caput, inciso **IV** e art. **164**.
+- Pichação: Lei **9.605**, art. **65**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O dano qualificado que se processa mediante queixa é o praticado
+a) contra o patrimônio do Distrito Federal.
+b) com prejuízo considerável para a vítima.
+c) com violência à pessoa.
+d) com substância inflamável.
+e) contra empresa concessionária de serviço público.
+= B | O art. 167 menciona o inciso IV, que reúne motivo egoístico e prejuízo considerável. Nos incisos I a III, a ação é pública incondicionada.
+:::
+
+:::cp ce
+O crime de dano pode recair sobre bem imóvel.
+= C | Certo. A lei fala em coisa alheia, sem exigir que seja móvel. Nesse ponto, o dano difere do furto e do roubo.
+:::
+
+:::cp ce
+O preso que danifica a grade da cela com o único fim de fugir pratica, segundo o STJ, dano qualificado.
+= E | Errado. A Jurisprudência em Teses do STJ registra que falta o dolo específico de causar prejuízo ao patrimônio público. A fuga pode ter consequências na execução penal.
+:::
+
+:::cp me
+Alguém incendeia, de propósito, uma moto alheia em local isolado, sem expor pessoas ou outros bens a perigo. A solução adequada é
+a) incêndio, necessariamente.
+b) dano culposo.
+c) dano simples, porque a coisa era móvel.
+d) dano qualificado pelo emprego de substância inflamável.
+e) fato atípico.
+= D | Sem perigo comum, não há o crime de incêndio do art. 250. O art. 163, parágrafo único, II, aplica-se quando o fato não constitui crime mais grave.
+:::
+
+:::cp ce
+Deixar animais entrarem em propriedade alheia, sem consentimento, é crime ainda que não haja prejuízo.
+= E | Errado. O art. 164 exige que do fato resulte prejuízo. A ação penal depende de queixa.
+:::
+
+:::cp ce
+O dano simples tem ação penal privada.
+= C | Certo. É o que determina o art. 167 do Código Penal. A vítima tem, em regra, seis meses para oferecer a queixa, contados do dia em que souber quem é o autor.
+:::
