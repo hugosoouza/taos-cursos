@@ -1,0 +1,241 @@
+---
+id: pmd-adm-5-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Responsabilidade civil do Estado
+etapa: 02
+total: 4
+rotulo: Aula
+titulo: Responsabilidade civil do Estado II: excludentes, omissão e custódia
+tempo: 60
+objetivos: Diferenciar excludente de atenuante ; Distinguir omissão genérica e específica ; Aplicar os precedentes sobre presos e foragidos ; Reconhecer hipóteses de responsabilidade agravada
+cobre: 810-5:2
+---
+# Introdução
+
+Responsabilidade objetiva não quer dizer que o Estado paga tudo, até o guarda-chuva perdido no metrô. O **risco administrativo** aceita defesa. O ente público pode mostrar que **não causou** o dano ou que a vítima **contribuiu** para ele.
+
+A aula trata dessas defesas e de um assunto delicado: quando o Estado responde por **não agir**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Culpa **exclusiva** da vítima: **exclui**.
+- Culpa **concorrente**: **reduz**.
+- Caso fortuito e força maior: **excluem**, se rompem o nexo.
+- Omissão **genérica**: em regra, exige **falha do serviço**.
+- Omissão **específica**: dever concreto de impedir o dano.
+- Preso que morre: há dever **específico** de proteção (Tema **592**).
+:::
+
+# Excludentes e atenuante
+
+| Situação | Efeito | Exemplo |
+|---|---|---|
+| Culpa **exclusiva da vítima** | **exclui** | pessoa se lança de propósito contra viatura em marcha regular |
+| Fato exclusivo de **terceiro** | **exclui** | carro particular empurra a viatura contra um muro |
+| **Caso fortuito** e **força maior** | **excluem**, sem falha do serviço | raio imprevisível atinge o local |
+| Culpa **concorrente** | **reduz** a indenização | viatura em excesso de velocidade e motorista que avança o sinal |
+
+O que a excludente faz é **romper o nexo causal**. Se outra causa explica sozinha o dano, a conduta estatal deixa de ser a sua origem.
+
+:::doc Código Civil, art. 945
+Se a vítima tiver **concorrido culposamente** para o evento danoso, a sua indenização será fixada tendo-se em conta a **gravidade de sua culpa** em confronto com a do autor do dano.
+:::
+
+:::exemplo Meio a meio
+Uma viatura entra em cruzamento em velocidade incompatível. **Renata** avança o sinal enquanto procura uma música melhor. As duas condutas contribuíram. Se o juiz fixar a participação em **50%** para cada lado e o prejuízo for de **R$ 20.000**, a indenização será de **R$ 10.000**.
+:::
+
+
+:::atencao Quem prova
+O **ônus** de provar a excludente é do **Estado**. A vítima prova conduta, dano e nexo.
+:::
+
+:::cp ce
+A culpa concorrente da vítima afasta por completo a responsabilidade do Estado.
+= E | Errado. A culpa concorrente reduz o valor da indenização. O afastamento ocorre se a vítima foi a única causadora do dano.
+:::
+
+:::cp me
+Homem invade área isolada, ignora barreiras e avisos e salta de propósito diante de viatura que trafegava de forma regular. A defesa adequada do ente público é a
+a) culpa concorrente.
+b) culpa exclusiva da vítima.
+c) irresponsabilidade do Estado.
+d) ausência de lei formal.
+e) prescrição em dez dias.
+= B | A conduta da vítima explica sozinha o resultado e rompe o nexo causal. Se o motorista também tivesse contribuído, haveria culpa concorrente.
+:::
+
+# Quando o Estado deixa de agir
+
+A **omissão** divide opiniões. A doutrina costuma separar duas situações:
+
+| | Omissão genérica | Omissão específica |
+|---|---|---|
+| **Dever** | geral, para com todos | **concreto**, naquela situação |
+| **Exemplo** | assalto em rua comum | agressão a preso dentro da cela |
+| **Exame** | em regra, **falha do serviço** | responsabilidade **objetiva**, segundo o STF |
+
+O **STJ** tem precedentes que tratam a responsabilidade por **omissão** como **subjetiva**: a vítima mostra a **negligência**, o dano e o nexo (Jurisprudência em Teses, edição 61). O **STF** examina se havia **dever específico** de agir e possibilidade de evitar o dano.
+
+:::exemplo Dois buracos na mesma rua
+O temporal abre um buraco às 14h, e **Valdir** cai nele às 14h05. O poder público não teve tempo de saber nem de agir. Outro buraco está ali há **quatro meses**, com três protocolos abertos e uma planta crescendo dentro. A queda no segundo buraco revela **falha do serviço**.
+:::
+
+:::juris Fogos de artifício: Tema 366 do STF
+Em **11 de março de 2020**, o STF decidiu que o Estado responde por danos ligados ao comércio de fogos se violou **dever específico** de agir. Isso ocorre quando concede licença **sem as cautelas** legais ou quando **sabia** das irregularidades do particular.
+:::
+
+:::cp ce
+O Estado responde de forma automática por todo crime cometido por particular em via pública.
+= E | Errado. O dever geral de segurança não transforma o Estado em garantidor universal. É preciso demonstrar a falha do serviço ou o dever específico de agir naquele caso.
+:::
+
+# Pessoas sob custódia
+
+Quem está preso não pode escolher o portão, a comida nem o vizinho de cela. O Estado assume dever **específico** de proteger a **integridade física e moral** (CF, art. 5º, **XLIX**).
+
+| Situação | Orientação |
+|---|---|
+| **Morte de detento** por descumprimento do dever de proteção | Estado **responde**, Tema **592** do STF |
+| Morte **inevitável**, sem falha nem possibilidade de agir | pode ficar **afastado** o nexo |
+| **Suicídio** de preso | STJ reconhece responsabilidade **objetiva**; o STF examina se era possível evitar |
+| Condições **degradantes** de prisão | **indenização**, inclusive moral, Tema **365** |
+
+:::exemplo Um aviso no livro de plantão
+Um preso informa que está ameaçado de morte. O pedido de transferência é anotado e **esquecido**. Dois dias depois, ele é morto na mesma cela. O Estado conhecia o risco e tinha meios para agir. O caso se encaixa no **dever específico** de proteção.
+:::
+
+## Fuga e crime posterior
+
+:::juris Tema 362 do STF
+O Estado **não** responde de forma objetiva pelo crime praticado por **foragido** do sistema prisional quando não há **nexo causal direto** entre a fuga e o crime.
+:::
+
+| Fato | Nexo direto |
+|---|---|
+| Na fuga, o preso toma um carro na porta do presídio | **sim** |
+| Meses depois, em outra cidade, o foragido pratica roubo | **não** |
+
+:::cp me
+Dois anos depois de fugir, condenado comete roubo em outro Estado. Segundo o STF, sem ligação direta entre a fuga e o crime, o ente público
+a) responde sempre, porque deixou o preso fugir.
+b) responde só se o roubo ocorrer à noite.
+c) não responde de forma objetiva pelo dano.
+d) responde por risco integral.
+e) responde se a vítima não tiver seguro.
+= C | É o Tema 362. O longo tempo e a distância dos fatos indicam que a fuga não foi a causa direta do roubo.
+:::
+
+# Hipóteses de tratamento especial
+
+| Caso | Regra |
+|---|---|
+| **Dano nuclear** | responde **sem** exame de culpa (CF, art. 21, XXIII, d) |
+| **Dano ambiental** | responsabilidade **objetiva**; o STJ aplica o **risco integral** |
+| **Atentado terrorista** ou ato de guerra contra aeronave brasileira | a **União** pode assumir a responsabilidade perante terceiros, conforme a Lei nº **10.744/2003** |
+
+:::pegadinha Omissão ambiental
+O poder público que deixa de fiscalizar pode responder pelo dano ambiental se a omissão foi **determinante** para ele ocorrer ou piorar. A Súmula **652** do STJ fala em responsabilidade **solidária**, com execução **subsidiária**: primeiro se cobra de quem **poluiu**.
+:::
+
+:::cp ce
+Presos submetidos a condições degradantes podem receber indenização por danos morais do Estado.
+= C | Certo. É a tese do Tema 365 do STF. O dever de manter padrões mínimos de humanidade decorre da Constituição e da custódia.
+:::
+
+# A chuva e a manutenção
+
+A **força maior** nem sempre encerra a conversa. O ente precisa mostrar que o evento, **sozinho**, produziu o dano.
+
+| Fato | Tendência da análise |
+|---|---|
+| Chuva sem precedentes derruba árvore **sadia** e vistoriada | força maior **afasta** o nexo |
+| Chuva comum derruba árvore com risco **já avisado** ao órgão | **falha do serviço** |
+| Bueiro entupido há meses transforma chuva comum em **alagamento** | **falha do serviço** |
+
+:::exemplo A árvore com ficha médica
+Dois laudos dizem que a árvore está podre. Um terceiro sugere "urgência". Ela cai sobre o carro de **Márcio** em uma tarde de vento moderado. O órgão alega força maior. O vento estava lá, mas os três **laudos** também estavam.
+:::
+
+# Resumo em pontos-chave
+
+- **Exclusiva** exclui; **concorrente** reduz.
+- Excludente: rompe o **nexo**.
+- Omissão específica: **dever concreto** de agir.
+- Morte de detento: Tema **592**.
+- Foragido: exige nexo **direto**, Tema **362**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O caso fortuito que rompe o nexo causal pode afastar a responsabilidade do Estado.
+= C | Certo. O risco administrativo admite essa defesa. Se houve também falha do serviço que contribuiu para o dano, a responsabilidade pode permanecer.
+:::
+
+:::cp me
+Prejuízo total de R$ 30.000, com culpa concorrente fixada pelo juiz em 40% para a vítima. O ente público deve pagar
+a) R$ 12.000.
+b) R$ 15.000.
+c) R$ 18.000.
+d) R$ 30.000.
+e) R$ 40.000.
+= C | A parte da vítima corresponde a R$ 12.000. Restam 60% de R$ 30.000, ou R$ 18.000.
+:::
+
+
+:::cp ce
+A morte de detento por descumprimento do dever estatal de proteção gera responsabilidade do Estado.
+= C | Certo. É o Tema 592 do STF. O Estado deve preservar a integridade física e moral de quem está sob custódia.
+:::
+
+:::cp me
+Município concede licença a loja de fogos sem fazer a vistoria exigida em lei, e o depósito explode. Conforme o Tema 366 do STF, o poder público
+a) não responde, porque a loja é particular.
+b) responde apenas se for sócio da loja.
+c) responde só depois da condenação do dono.
+d) não responde, porque houve licença.
+e) pode responder, porque violou dever específico de agir.
+= E | A licença foi concedida sem as cautelas legais. A falha concreta liga a omissão estatal ao dano.
+:::
+
+:::cp me
+Árvore com risco de queda atestado em laudo, e nunca removida pelo órgão responsável, cai em dia de vento comum e fere um pedestre. O ente público
+a) não responde, porque vento é sempre força maior.
+b) não responde, porque a árvore não é agente público.
+c) responde só se o servidor for preso.
+d) pode responder, porque a falha do serviço contribuiu para o dano.
+e) responde apenas se o pedestre for contribuinte local.
+= D | O risco era conhecido, e havia medida possível. A força maior afasta a responsabilidade se for a causa exclusiva do dano.
+:::
+
+:::cp me
+Quem deve provar a culpa exclusiva da vítima na ação de indenização é
+a) o ente público que a alega.
+b) a própria vítima.
+c) o Ministério Público, em todos os casos.
+d) a seguradora do veículo.
+e) o perito, por conta própria.
+= A | A excludente é fato que afasta o dever de indenizar, e sua prova cabe a quem a invoca. A vítima demonstra conduta, dano e nexo.
+:::
+
+:::cp ce
+Na culpa exclusiva da vítima, a indenização é reduzida pela metade.
+= E | Errado. A culpa exclusiva afasta o dever de indenizar. A redução ocorre na culpa concorrente, conforme a participação de cada um.
+:::
+
+:::cp me
+Assinale a situação que melhor indica falha do serviço por omissão.
+a) Raio inesperado atinge uma árvore saudável.
+b) Briga de vizinhos ocorre dentro de residência.
+c) Particular dirige embriagado e bate em um poste.
+d) Vítima ignora barreira e avisos em área isolada.
+e) Buraco sinalizado por moradores em vários protocolos permanece aberto por meses.
+= E | O poder público conhecia o problema, teve tempo e não agiu. Os outros casos envolvem fato natural, de terceiro ou da própria vítima.
+:::

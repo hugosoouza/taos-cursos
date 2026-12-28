@@ -1,0 +1,207 @@
+---
+id: pmd-adm-5-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Responsabilidade civil do Estado
+etapa: 03
+total: 4
+rotulo: Aula
+titulo: Responsabilidade civil do Estado III: ação, regresso, prazos e atividade policial
+tempo: 60
+objetivos: Identificar quem deve ser processado pela vítima ; Aplicar o direito de regresso ; Conhecer os prazos de prescrição ; Resolver casos de operações, manifestações, leis e decisões judiciais
+cobre: 810-5:3
+---
+# Introdução
+
+A vítima tem um dano, um recibo do conserto e muita vontade de processar **alguém**. O primeiro impulso é escolher a pessoa que estava ali, de uniforme. O STF tem outra resposta: a ação é contra o **ente público**.
+
+Esta aula trata do caminho da indenização, do **regresso**, dos **prazos** e das situações ligadas à atividade policial. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Vítima processa o **Estado**, e não o agente: Tema **940**.
+- Regresso: exige **dolo ou culpa**.
+- Prazo contra a Fazenda: **5 anos**.
+- Bala perdida em operação: perícia **inconclusiva** não livra o Estado.
+- Lei e decisão judicial: em regra, **sem** indenização.
+- **Erro judiciário** e prisão além do tempo: Estado **indeniza**.
+:::
+
+# Contra quem propor a ação
+
+:::juris Tema 940 do STF
+A ação por danos causados por agente público deve ser ajuizada contra o **Estado** ou a pessoa jurídica de direito privado prestadora de serviço público. O **autor do ato** é **parte ilegítima**, assegurado o **regresso** contra o responsável nos casos de **dolo ou culpa**.
+:::
+
+A orientação é conhecida como **dupla garantia**:
+
+- garante à **vítima** um devedor com patrimônio e responsabilidade objetiva;
+- garante ao **agente** responder só perante o ente a que está ligado.
+
+:::exemplo A petição com o nome do soldado
+**Célia** tem o portão danificado em uma ocorrência e propõe ação contra o policial que dirigia a viatura. O juiz reconhece a **ilegitimidade** dele. A ação correta é contra o **Distrito Federal**, pois a PMDF é órgão. Se houve imprudência, o DF cobra do policial **depois**.
+:::
+
+Na ação da vítima, o ente público **não é obrigado** a chamar o agente ao processo. A falta desse chamado não impede o **regresso** posterior (STJ, Jurisprudência em Teses, edição 61).
+
+:::cp ce
+Segundo o STF, a vítima pode escolher entre processar o Estado ou diretamente o agente público.
+= E | Errado. O Tema 940 afasta a ação direta contra o autor do ato. O agente responde em regresso, perante o ente, se agiu com dolo ou culpa.
+:::
+
+# Ação de regresso
+
+| Requisito | O que significa |
+|---|---|
+| **Condenação** ou pagamento | o ente assumiu o prejuízo |
+| **Dolo ou culpa** | conduta reprovável do agente |
+| **Nexo** | a conduta causou o dano indenizado |
+
+O valor cobrado se limita ao que o ente **perdeu**. O regresso pode atingir os **herdeiros**, até o limite da herança, e continua possível se o servidor **deixar o cargo**.
+
+:::exemplo O freio que falhou
+O DF indeniza o dono de um carro atingido por viatura. A perícia mostra que o **freio** falhou sem aviso e que o motorista seguiu os procedimentos. O DF pagou, porque a responsabilidade é objetiva. O **regresso** contra o motorista não procede: faltam **dolo e culpa**.
+:::
+
+As esferas **civil, penal e administrativa** são, em regra, **independentes**. A absolvição criminal que reconhece a **inexistência do fato** ou a **negativa de autoria** repercute nas outras. A absolvição por **falta de provas** não impede a indenização.
+
+:::cp me
+Depois de indenizar a vítima, o Distrito Federal poderá cobrar o valor do policial se
+a) a vítima autorizar por escrito.
+b) houver aumento de arrecadação.
+c) o policial tiver menos de três anos de serviço.
+d) provar dolo ou culpa dele.
+e) a responsabilidade do policial for objetiva.
+= D | O art. 37, § 6º, da Constituição condiciona o regresso ao dolo ou à culpa. Perante o Estado, a responsabilidade do agente é subjetiva.
+:::
+
+# Prazos
+
+| Pretensão | Prazo |
+|---|---|
+| Vítima contra a **Fazenda Pública** | **5 anos** (Decreto nº **20.910/1932**, art. 1º) |
+| Vítima contra **prestadora privada** de serviço público | **5 anos** (Lei nº **9.494/1997**, art. 1º-C) |
+| Estado contra quem causou dano por ilícito **civil** | **prescreve**, Tema **666** do STF |
+| Ressarcimento por ato **doloso de improbidade** | **imprescritível**, Tema **897** do STF |
+| Perseguição política com violação de direitos fundamentais na ditadura | **imprescritível**, Súmula **647** do STJ |
+
+:::doc Decreto nº 20.910/1932, art. 1º
+As dívidas passivas da União, dos Estados e dos Municípios, bem assim todo e qualquer direito ou ação contra a Fazenda federal, estadual ou municipal, **seja qual for a sua natureza**, prescrevem em **cinco anos** contados da data do **ato ou fato** do qual se originarem.
+:::
+
+:::pegadinha O Código Civil fala em três
+O art. 206, § 3º, V, do Código Civil traz **três anos** para a reparação civil comum. Contra a **Fazenda Pública**, o STJ aplica os **cinco anos** do decreto (Tema **553**).
+:::
+
+:::cp ce
+A ação de indenização contra o Distrito Federal prescreve, em regra, em cinco anos.
+= C | Certo. O prazo vem do Decreto nº 20.910/1932, que prevalece sobre os três anos do Código Civil. O STJ fixou essa orientação no Tema 553.
+:::
+
+# Atividade policial
+
+:::juris Operações: Tema 1.237 do STF
+O Estado responde, na esfera cível, por **morte ou ferimento** decorrente de operações de segurança pública. Cabe a ele provar **excludente**. A perícia **inconclusiva** sobre a origem do disparo não basta, sozinha, para afastar a responsabilidade.
+:::
+
+:::juris Manifestações: Tema 1.055 e o caso do Paraná
+O Estado responde de forma objetiva pelo **jornalista** ferido por policiais em cobertura de tumulto. A culpa exclusiva da vítima cabe se ele **descumprir** advertência clara sobre área de grave risco.[[br]]Em **29 de outubro de 2025** (RE 1.467.145/PR, Informativo 1.197), o STF aplicou a mesma lógica a pessoas feridas em protesto. A simples **presença** na manifestação não faz presumir culpa da vítima.
+:::
+
+O policial que age em **legítima defesa** pode não ter praticado crime. Ainda assim, o Estado pode ter de indenizar o **terceiro** inocente atingido.
+
+:::exemplo O tiro que passou do alvo
+Em confronto real, a guarnição reage a tiros. Um disparo atinge uma pessoa dentro de casa. A conduta dos policiais pode ter sido **justificada**. A vítima, que assistia à novela, não tem de suportar sozinha o prejuízo. O Estado responde pelo dano a **terceiro**.
+:::
+
+:::cp me
+Morador é ferido em operação policial com troca de tiros. A perícia não consegue dizer de qual arma saiu o disparo. Segundo o Tema 1.237 do STF, a perícia inconclusiva
+a) prova a culpa exclusiva da vítima.
+b) transfere a indenização ao fabricante da arma.
+c) não basta, sozinha, para afastar a responsabilidade do Estado.
+d) impede qualquer ação de indenização.
+e) obriga a vítima a provar a culpa do policial.
+= C | Cabe ao ente público demonstrar a excludente. A dúvida sobre a origem do disparo não pode ser colocada nas costas da vítima.
+:::
+
+# Leis, decisões e outros casos
+
+| Origem do dano | Regra |
+|---|---|
+| **Lei** geral e constitucional | em regra, sem indenização |
+| Lei **inconstitucional** ou de **efeitos concretos** que causa dano | pode haver indenização |
+| **Decisão judicial** comum | em regra, sem indenização |
+| **Erro judiciário** e prisão **além do tempo** da sentença | Estado **indeniza** (CF, art. 5º, **LXXV**) |
+| Ato de **notário ou registrador** no serviço | Estado responde de forma **objetiva**, com **dever** de regresso, Tema **777** |
+| Fala de **parlamentar** coberta pela imunidade | Estado **não** responde, Tema **950** |
+| Prova de concurso **cancelada por fraude**, organizada por entidade privada | Estado responde de forma **subsidiária** por danos materiais, Tema **512** |
+
+:::atencao O cartório e o regresso obrigatório
+No Tema **777**, de **27 de fevereiro de 2019**, o STF disse que o Estado tem **dever** de buscar o regresso contra o notário que agiu com dolo ou culpa, sob pena de **improbidade administrativa**.
+:::
+
+:::cp ce
+O condenado que fica preso além do tempo fixado na sentença tem direito a indenização do Estado.
+= C | Certo. A Constituição prevê essa hipótese no art. 5º, LXXV, ao lado do erro judiciário.
+:::
+
+# Resumo em pontos-chave
+
+- Ação da vítima: contra o **ente**, Tema **940**.
+- Regresso: **dolo ou culpa**.
+- Prazo contra a Fazenda: **5 anos**.
+- Operação policial: Estado prova a **excludente**.
+- Erro judiciário: indenização **expressa** na Constituição.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A absolvição criminal do policial por falta de provas impede a condenação do Estado na esfera cível.
+= E | Errado. As esferas são independentes, e a falta de provas no processo penal não nega o fato nem a autoria. A responsabilidade civil do Estado segue critérios próprios.
+:::
+
+:::cp me
+Tabelião causa dano a cliente por erro no exercício da função. Conforme o Tema 777 do STF, o Estado
+a) não responde, porque o serviço é privado.
+b) responde só se o cartório falir.
+c) responde e fica proibido de cobrar do tabelião.
+d) responde por risco integral, sem direito de defesa.
+e) responde de forma objetiva e deve buscar o regresso se houver dolo ou culpa.
+= E | A função notarial é delegada pelo poder público. O tribunal tratou o regresso como dever, e não como simples faculdade.
+:::
+
+:::cp ce
+A presença da vítima em uma manifestação faz presumir sua culpa exclusiva pelo ferimento causado por policial.
+= E | Errado. No RE 1.467.145, o STF rejeitou essa presunção. Cabe ao Estado demonstrar, em cada caso, a excludente de responsabilidade.
+:::
+
+:::cp me
+Servidor causa dano ao patrimônio público em acidente comum, sem improbidade. A pretensão de ressarcimento do Estado, segundo o Tema 666 do STF,
+a) está sujeita à prescrição.
+b) é sempre imprescritível.
+c) depende de emenda constitucional.
+d) só alcança os herdeiros.
+e) extingue-se com a exoneração.
+= A | O ilícito civil comum prescreve. A imprescritibilidade reconhecida no Tema 897 se refere ao ato doloso de improbidade administrativa.
+:::
+
+:::cp me
+Em ação por dano causado por servidor em serviço, o ente público demandado
+a) perde o regresso se não chamar o servidor na contestação.
+b) pode buscar o regresso depois, ainda que não chame o servidor ao processo.
+c) deve ser excluído se o servidor confessar.
+d) responde apenas se o servidor for condenado antes.
+e) só paga se houver dolo do servidor.
+= B | O chamamento não é obrigatório, segundo o STJ. A relação entre o ente e o agente pode ser discutida em ação própria.
+:::
+
+:::cp ce
+O direito de regresso se extingue quando o servidor pede exoneração.
+= E | Errado. O desligamento não apaga o dano causado. Observada a prescrição, o ente pode cobrar de quem agiu com dolo ou culpa.
+:::

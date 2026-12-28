@@ -1,0 +1,231 @@
+---
+id: pmd-adm-4-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Atos administrativos
+etapa: 02
+total: 6
+rotulo: Aula
+titulo: Atos administrativos II: forma, motivo, objeto e motivação
+tempo: 60
+objetivos: Identificar forma, motivo e objeto do ato ; Distinguir motivo de motivação ; Aplicar a teoria dos motivos determinantes ; Reconhecer o mérito administrativo e seus limites
+cobre: 810-4:2
+---
+# Introdução
+
+"Porque sim" funciona com criança cansada, às dez da noite. No serviço público, a frase tem vida curta. O cidadão que recebe um "não" quer saber **por quê**, e a lei muitas vezes concorda com ele.
+
+A aula anterior tratou de quem age e para quê. Faltam **forma**, **motivo** e **objeto**. No caminho aparece uma dupla de nomes parecidos: **motivo** e **motivação**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Motivo**: a razão de fato e de direito. **Motivação**: a exposição dela.
+- **Motivos determinantes**: o motivo declarado prende a Administração.
+- **Mérito**: motivo e objeto, nos atos **discricionários**.
+- Judiciário: controla **legalidade**, sem trocar o mérito.
+- Vício de forma: **sanável**, se ela não for essencial.
+- Motivo falso: vício que **não** se convalida.
+:::
+
+# Forma
+
+**Forma** é o modo como o ato aparece no mundo. A regra é a forma **escrita**. Existem outras, quando a situação pede:
+
+| Forma | Exemplo |
+|---|---|
+| **Escrita** | portaria, decreto, auto de infração |
+| **Verbal** | ordem do superior em uma ocorrência |
+| **Gestual** | braço do agente de trânsito |
+| **Sonora ou visual** | apito, semáforo, placa |
+
+Em sentido **amplo**, a forma inclui o **procedimento** exigido por lei. Demitir servidor estável sem o processo devido atinge esse elemento.
+
+:::doc Lei nº 9.784/1999, art. 22, caput
+Os atos do processo administrativo **não dependem de forma determinada** senão quando a **lei** expressamente a exigir.
+:::
+
+:::exemplo O semáforo também manda
+A luz vermelha não assina papel, não carimba e não aceita recurso no cruzamento. Mesmo assim, transmite uma **ordem** da autoridade de trânsito. É ato administrativo em forma de **sinal**.
+:::
+
+:::cp ce
+Todo ato administrativo precisa ser escrito, sob pena de inexistência.
+= E | Errado. A forma escrita é a regra, e há atos verbais, gestuais, sonoros e visuais. A ordem dada em situação urgente e o sinal de trânsito são exemplos.
+:::
+
+# Motivo
+
+**Motivo** é o conjunto de razões de **fato** e de **direito** que autoriza ou exige o ato.
+
+| Ato | Motivo de fato | Motivo de direito |
+|---|---|---|
+| Multa de trânsito | avanço do sinal vermelho | artigo do Código de Trânsito |
+| Aposentadoria compulsória | servidor atingiu a idade | regra constitucional |
+| Interdição de prédio | risco de desabamento | norma de segurança das edificações |
+
+O motivo pode ser **vinculado**, quando a lei descreve a situação que obriga o ato, ou **discricionário**, quando deixa espaço para avaliar.
+
+O vício ocorre se o fato **não existiu** ou se ele **não corresponde** ao que a norma exige.
+
+## Móvel não é motivo
+
+**Móvel** é a intenção íntima do agente. O chefe pode assinar uma boa portaria de péssimo humor. O humor não importa se o motivo é real e a finalidade é a da lei. Se a intenção mudar o **fim** do ato, o problema será de **finalidade**.
+
+# Motivação
+
+**Motivação** é a **exposição escrita** das razões do ato. O motivo é o fato. A motivação conta o fato e indica a norma.
+
+:::doc Lei nº 9.784/1999, art. 50, I a VIII
+Os atos administrativos deverão ser **motivados**, com indicação dos fatos e dos fundamentos jurídicos, quando: I - **neguem, limitem ou afetem** direitos ou interesses; II - imponham ou agravem deveres, encargos ou **sanções**; III - decidam processos administrativos de **concurso** ou seleção pública; IV - **dispensem** ou declarem a **inexigibilidade** de processo licitatório; V - decidam **recursos** administrativos; VI - decorram de **reexame de ofício**; VII - deixem de aplicar **jurisprudência** firmada sobre a questão ou discrepem de **pareceres**, laudos, propostas e relatórios oficiais; VIII - importem **anulação, revogação, suspensão ou convalidação** de ato administrativo.
+:::
+
+A motivação deve ser **explícita, clara e congruente** (§ 1º). Pode adotar os fundamentos de um **parecer** anterior, que passa a integrar o ato. Isso se chama motivação **por referência** ou **aliunde**.
+
+| | Motivo | Motivação |
+|---|---|---|
+| **O que é** | razão que **existe** | texto que **explica** |
+| **Se falta** | vício de **motivo** | vício de **forma** |
+| **Está em todo ato** | sim | a exigência depende da lei; é a **regra** |
+
+:::pegadinha Exoneração de cargo em comissão
+O cargo em comissão é de **livre** nomeação e exoneração (CF, art. 37, II). A exoneração dispensa motivação. Se a autoridade resolve **escrever** o motivo, porém, passa a responder pela verdade dele.
+:::
+
+:::cp me
+A ausência de motivação em ato que a lei manda motivar é vício de
+a) competência.
+b) finalidade.
+c) objeto.
+d) forma.
+e) mérito.
+= D | A motivação é a exposição das razões e integra a forma do ato. Se a razão existe e não foi escrita, o defeito é diferente da inexistência do motivo.
+:::
+
+# Teoria dos motivos determinantes
+
+Quando a Administração **declara** o motivo, a validade do ato fica **ligada** a ele. Se o motivo é falso ou não existiu, o ato é inválido. Isso vale até para ato que **dispensava** motivação.
+
+:::exemplo A crise que não existia
+**Renata** ocupa cargo em comissão. A autoridade poderia exonerá-la sem explicar. Resolveu escrever: "exonerada por **corte de gastos**". Na semana seguinte, nomeia outra pessoa para o mesmo cargo, com a mesma remuneração. O motivo declarado era **falso**, e a exoneração pode ser anulada.
+:::
+
+:::juris Motivação que chega depois
+Na 1ª Turma do STJ, em **3 de setembro de 2013** (AgRg no RMS 40.427/DF, Informativo 529), a **remoção** sem motivação foi mantida em caráter **excepcional**. A Administração provou que o motivo **já existia** antes do ato, era **adequado** e foi a razão **real** da decisão. Inventar motivo depois não serve.
+:::
+
+:::cp ce
+A teoria dos motivos determinantes não se aplica ao ato cuja motivação era dispensável.
+= E | Errado. Se a autoridade declara o motivo, fica vinculada a ele. A exoneração de cargo em comissão baseada em fato falso pode ser anulada por essa razão.
+:::
+
+# Objeto
+
+**Objeto** é o **conteúdo** do ato: aquilo que ele cria, modifica, extingue ou declara. Na interdição, é a proibição de usar o local. Na nomeação, é a atribuição do cargo.
+
+Ele deve ser **lícito**, **possível**, **determinado** ou determinável e **moral**. Se a lei prevê só advertência e o chefe aplica suspensão, o objeto está em desacordo com a norma.
+
+# Mérito administrativo
+
+**Mérito** é o juízo de **conveniência e oportunidade** feito nos atos **discricionários**. Ele mora no **motivo** e no **objeto**.
+
+| | Ato vinculado | Ato discricionário |
+|---|---|---|
+| **Margem de escolha** | não há | existe, nos limites da **lei** |
+| **Tem mérito** | não | sim |
+| **Pode ser anulado** | sim | sim |
+| **Pode ser revogado** | em regra, não | sim |
+| **Exemplo** | licença para dirigir | autorização de uso de praça |
+
+O **Judiciário** pode examinar competência, finalidade, forma, existência do motivo, legalidade do objeto, **razoabilidade** e **proporcionalidade**. Não pode trocar uma escolha legítima pela que o juiz acha melhor.
+
+:::exemplo Terça ou quinta
+O órgão autoriza uma feira às **terças**. O juiz prefere quinta, porque fica no caminho de casa. Se as duas opções são legais, a escolha é da **Administração**. Se a autorização foi dada só a parentes do chefe, há ilegalidade, e o Judiciário pode agir.
+:::
+
+:::cp ce
+O Judiciário pode anular ato discricionário que viole a proporcionalidade.
+= C | Certo. O exame da proporcionalidade integra o controle de legalidade em sentido amplo. O juiz invalida o ato ilegal, sem escolher outra solução conveniente no lugar do administrador.
+:::
+
+# Diagnóstico rápido de vícios
+
+| Situação | Elemento com vício |
+|---|---|
+| Punição por fato que não aconteceu | **motivo** |
+| Punição sem o processo exigido | **forma** |
+| Punição com sanção não prevista em lei | **objeto** |
+| Punição para se vingar do servidor | **finalidade** |
+| Punição assinada por quem não podia punir | **competência** |
+
+Um mesmo ato pode reunir **mais de um** vício. A pergunta deve ser feita peça por peça.
+
+# Resumo em pontos-chave
+
+- Forma: em regra **escrita**.
+- Motivo: **razão**. Motivação: **exposição**.
+- Motivo declarado **vincula** a validade.
+- Objeto: **conteúdo** do ato.
+- Mérito: **conveniência e oportunidade**, em motivo e objeto.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A conveniência e a oportunidade, nos atos discricionários, estão ligadas aos elementos
+a) motivo e objeto.
+b) competência e forma.
+c) finalidade e competência.
+d) forma e finalidade.
+e) competência e objeto.
+= A | Esses dois elementos podem admitir escolha. Competência, finalidade e forma seguem a definição legal.
+:::
+
+:::cp ce
+A Administração pode motivar um ato por referência a parecer anterior.
+= C | Certo. O art. 50, § 1º, da Lei nº 9.784/1999 admite a declaração de concordância com fundamentos de parecer, informação ou decisão. Esses fundamentos passam a integrar o ato.
+:::
+
+:::cp me
+Servidor é punido por falta ocorrida em dia no qual ele estava, comprovadamente, internado em hospital. O fato atribuído não existiu. O vício está
+a) na forma.
+b) na competência.
+c) no motivo.
+d) no silêncio administrativo.
+e) na publicidade.
+= C | O fato que sustentava a punição não ocorreu. A inexistência do motivo invalida o ato, ainda que a autoridade fosse competente.
+:::
+
+:::cp ce
+Conforme a Lei nº 9.784/1999, a decisão que nega direito do interessado dispensa motivação.
+= E | Errado. O art. 50, I, exige motivação quando o ato nega, limita ou afeta direitos ou interesses. O cidadão precisa conhecer as razões para poder contestá-las.
+:::
+
+:::cp me
+Assinale a afirmação correta sobre o controle judicial do ato discricionário.
+a) O juiz não pode examinar ato discricionário.
+b) O juiz pode verificar se o motivo declarado é verdadeiro.
+c) O juiz pode trocar uma opção legal por outra que prefira.
+d) O juiz só examina ato depois de autorização do Governador.
+e) O juiz revoga o ato inconveniente do Executivo.
+= B | A existência do motivo é questão de legalidade. A revogação por conveniência cabe à Administração, e a escolha legítima entre opções legais não é refeita pelo juiz.
+:::
+
+:::cp me
+Autoridade exonera ocupante de cargo em comissão e declara, sem necessidade, um motivo. Provado que ele é falso, o ato
+a) é válido, porque a motivação era dispensável.
+b) transforma o cargo em efetivo.
+c) só pode ser revogado pelo Legislativo.
+d) é válido, se tiver sido publicado.
+e) pode ser anulado, pela teoria dos motivos determinantes.
+= E | A declaração prende a validade do ato à veracidade do motivo. Sem qualquer motivação, a exoneração seria possível pela natureza do cargo.
+:::
+
+:::cp ce
+O objeto do ato administrativo é o seu conteúdo.
+= C | Certo. Ele corresponde ao efeito jurídico imediato, como a proibição de usar o local interditado. Deve estar de acordo com a lei.
+:::

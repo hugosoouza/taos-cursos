@@ -1,0 +1,232 @@
+---
+id: pmd-adm-5-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Responsabilidade civil do Estado
+etapa: 01
+total: 4
+rotulo: Aula
+titulo: Responsabilidade civil do Estado I: teorias, regra constitucional e requisitos
+tempo: 60
+objetivos: Conhecer a evolução das teorias sobre a responsabilidade do Estado ; Aplicar o art. 37, § 6º, da Constituição ; Identificar quem responde de forma objetiva ; Reconhecer conduta, dano e nexo causal
+cobre: 810-5:1
+---
+# Introdução
+
+Houve um tempo em que o rei não errava. Pelo menos era o que o rei dizia, e ninguém queria estragar o jantar. Se a carruagem oficial passasse por cima da barraca de frutas, o feirante ficava com o prejuízo e um punhado de suco.
+
+O Direito andou. Hoje o Estado **responde** pelos danos que seus agentes causam, e a vítima nem precisa provar culpa. Esta aula mostra como se chegou aí e o que o art. **37, § 6º**, da Constituição exige. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Teoria adotada como regra: **risco administrativo**.
+- Responsabilidade do Estado: **objetiva**, sem prova de culpa.
+- Requisitos: **conduta**, **dano** e **nexo causal**.
+- Alcança empresa **privada** prestadora de **serviço público**.
+- Vítima **não usuária** do serviço também é protegida.
+- Ato **lícito** também pode gerar indenização.
+:::
+
+# De onde veio a regra
+
+| Teoria | Ideia | O que a vítima provava |
+|---|---|---|
+| **Irresponsabilidade** | o Estado não respondia | nada adiantava |
+| **Culpa civil** | o Estado respondia como um particular | **culpa do agente** |
+| **Culpa administrativa** | bastava a **falha do serviço** | serviço que não funcionou, funcionou mal ou atrasou |
+| **Risco administrativo** | quem age em nome de todos assume o risco | **conduta, dano e nexo** |
+| **Risco integral** | responde até sem excludentes comuns | dano e ligação com a atividade |
+
+A culpa administrativa também é chamada de **culpa anônima** ou **falta do serviço**. A vítima não precisa dizer **qual** servidor falhou. Precisa mostrar que o **serviço** falhou.
+
+A lógica do **risco administrativo** é a **divisão do custo**. A atividade do Estado beneficia a todos. Se ela causa dano a uma pessoa, o prejuízo é repartido entre todos, por meio dos cofres públicos.
+
+:::exemplo O caminhão e o portão
+Um caminhão do DF manobra e derruba o portão de **Conceição**. O veículo servia à coletividade, e só ela ficou com a casa aberta. Pela teoria do risco, o **Distrito Federal** paga o portão. Conceição não precisa provar que o motorista estava distraído com a rádio.
+:::
+
+:::cp ce
+A teoria adotada como regra no Brasil para a atuação dos agentes públicos é a do risco integral.
+= E | Errado. A regra é o risco administrativo, que admite excludentes e atenuantes. O risco integral é reservado a situações especiais.
+:::
+
+# O texto da Constituição
+
+:::doc Constituição Federal, art. 37, § 6º
+§ 6º As pessoas jurídicas de direito **público** e as de direito **privado prestadoras de serviços públicos** responderão pelos danos que seus **agentes**, **nessa qualidade**, causarem a **terceiros**, assegurado o direito de **regresso** contra o responsável nos casos de **dolo ou culpa**.
+:::
+
+Existem **duas** relações no mesmo parágrafo:
+
+| | Vítima contra o Estado | Estado contra o agente |
+|---|---|---|
+| **Tipo** | **objetiva** | **subjetiva** |
+| **Precisa provar culpa** | **não** | **sim**, dolo ou culpa |
+| **Nome** | ação de **indenização** | ação de **regresso** |
+
+O **Código Civil** repete a ideia para as pessoas jurídicas de direito público interno no art. **43**.
+
+# Quem responde de forma objetiva
+
+| Pessoa | Entra na regra do art. 37, § 6º |
+|---|---|
+| União, Estados, **DF** e Municípios | **sim** |
+| **Autarquias** e fundações públicas de direito público | **sim** |
+| Estatal que presta **serviço público** | **sim** |
+| **Concessionária** e permissionária de serviço público | **sim** |
+| Estatal que explora **atividade econômica** | **não**; segue, em regra, o Direito Privado |
+
+:::juris Tema 130 do STF
+A responsabilidade da empresa privada prestadora de serviço público é **objetiva** em relação a **usuários** e a **não usuários** do serviço. O ciclista atingido por ônibus urbano está protegido da mesma forma que o passageiro.
+:::
+
+:::exemplo O ônibus e a bicicleta
+**Márcio** pedala para casa. Um ônibus da concessionária muda de faixa e o derruba. Márcio não comprou passagem, e isso não importa. A **empresa** responde de forma objetiva, porque presta **serviço público**. O **DF**, titular do serviço, pode responder de forma **subsidiária**, se a concessionária não tiver como pagar.
+:::
+
+:::cp me
+Concessionária de transporte coletivo atropela pedestre que não usava o serviço. Segundo o STF, a responsabilidade da empresa é
+a) objetiva, porque alcança também terceiros não usuários.
+b) subjetiva, porque o pedestre não era passageiro.
+c) inexistente, porque a empresa é privada.
+d) exclusiva do motorista.
+e) dependente de condenação criminal.
+= A | É a conclusão do Tema 130. O serviço público prestado define o regime, e a proteção alcança terceiros em geral.
+:::
+
+:::cp ce
+Banco estatal que explora atividade econômica responde pela regra do art. 37, § 6º, da Constituição.
+= E | Errado. O dispositivo alcança pessoas de direito público e prestadoras de serviço público. O banco que explora atividade econômica segue, em regra, o Direito Privado.
+:::
+
+# Os três requisitos
+
+## Conduta de agente público, nessa qualidade
+
+**Agente** é palavra ampla: servidor efetivo, comissionado, temporário, militar, mesário e quem mais exerça função pública. O ato pode ser **lícito** ou **ilícito**.
+
+A expressão "**nessa qualidade**" pede ligação entre o dano e a função:
+
+| Situação | Há ligação com a função |
+|---|---|
+| Policial em serviço danifica um carro na ocorrência | **sim** |
+| Policial de folga se identifica e intervém em crime, com arma da corporação | **sim**, conforme o caso |
+| Servidor briga com o cunhado no churrasco | **não** |
+
+:::juris De folga, com e sem ligação
+O **TJDFT** (5ª Turma Cível, processo 0705814-57.2022.8.07.0018, noticiado em 2025) condenou o DF por disparo de policial à paisana. Ele se identificou, usou arma da corporação e tentava impedir um suposto roubo.[[br]]Na **1ª Turma do STF**, em **16 de novembro de 2004** (RE 363.423/SP), o resultado foi outro: o policial de folga atirou por motivo **sentimental**, embora com arma da corporação. Faltou ligação com a função.
+:::
+
+:::pegadinha A arma não decide sozinha
+O uso da arma da corporação é um **dado**, e não a resposta. O exame é sobre a atuação **na qualidade** de agente público.
+:::
+
+## Dano
+
+O dano pode ser **material**, **moral** ou **estético**. Na atuação **lícita**, costuma-se exigir dano **anormal** e **específico**: aquele que passa dos incômodos comuns e atinge pessoas determinadas.
+
+:::exemplo Obra na rua
+A obra regular do viaduto causa poeira em todo o bairro por uma semana: incômodo comum. A mesma obra deixa a oficina de **Durval** sem acesso por **oito meses**. O dano dele é **anormal** e **específico**. A obra pode ser legal e, ainda assim, gerar indenização.
+:::
+
+## Nexo causal
+
+É a **ligação** entre a conduta e o dano. Sem nexo, não há responsabilidade, nem objetiva. A objetiva dispensa a prova da **culpa**, e não a da **causa**.
+
+:::cp ce
+A atuação lícita do Estado nunca gera dever de indenizar.
+= E | Errado. O ato lícito pode causar dano anormal e específico a uma pessoa. A indenização reparte entre todos o custo da atividade que beneficia a coletividade.
+:::
+
+# Três acidentes, três respostas
+
+| Acidente | Regime | Quem paga primeiro |
+|---|---|---|
+| Ambulância do DF bate em carro parado | **objetivo** | **Distrito Federal** |
+| Caminhão do **DETRAN-DF** derruba um poste particular | **objetivo** | a **autarquia** |
+| Carro de empresa privada, sem ligação com serviço público, atinge uma loja | Direito **Privado** | a **empresa** |
+
+:::exemplo O terceiro que também é servidor
+**Bianca**, servidora, está na calçada quando uma viatura solta uma peça e quebra seus óculos. O fato de ela trabalhar para o Estado não a exclui da proteção. A palavra "**terceiros**" alcança quem sofre o dano, seja servidor ou não.
+:::
+
+# Resumo em pontos-chave
+
+- Regra: risco **administrativo**.
+- Estado: **objetiva**. Agente: **subjetiva**, em regresso.
+- Requisitos: **conduta, dano e nexo**.
+- Prestadora de serviço público: **também** responde.
+- Agente **nessa qualidade**: ligação com a função.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Viatura da PMDF colide com carro particular regularmente estacionado. Na ação de indenização contra o Distrito Federal, o proprietário deve provar
+a) a culpa do motorista da viatura.
+b) o dolo do comandante.
+c) a existência de condenação criminal.
+d) a conduta estatal, o dano e o nexo causal.
+e) a falta de licitação na compra da viatura.
+= D | A responsabilidade é objetiva, pelo risco administrativo. O exame da culpa do motorista interessa à ação de regresso.
+:::
+
+:::cp ce
+Na teoria da culpa administrativa, a vítima precisa identificar o servidor que falhou.
+= E | Errado. Essa teoria também é conhecida como culpa anônima. Basta demonstrar que o serviço não funcionou, funcionou mal ou atrasou.
+:::
+
+:::cp me
+Assinale a teoria que afasta até mesmo as excludentes comuns de responsabilidade.
+a) Risco administrativo.
+b) Culpa administrativa.
+c) Risco integral.
+d) Culpa civil.
+e) Irresponsabilidade do Estado.
+= C | O risco integral é excepcional e não admite as defesas usuais. O risco administrativo admite, por exemplo, a culpa exclusiva da vítima.
+:::
+
+:::cp ce
+A responsabilidade objetiva dispensa a prova do nexo causal.
+= E | Errado. O que se dispensa é a prova de dolo ou culpa. A ligação entre a conduta e o dano continua indispensável.
+:::
+
+:::cp me
+Servidor, em férias, quebra a janela do vizinho em discussão sobre barulho. A vítima deve cobrar
+a) do ente público, porque a responsabilidade é objetiva.
+b) do próprio servidor, como particular.
+c) do órgão em que ele trabalha.
+d) do chefe imediato, por falta de vigilância.
+e) da União, de forma subsidiária.
+= B | O dano não tem relação com a função pública. A Constituição exige que o agente atue nessa qualidade.
+:::
+
+:::cp me
+Autarquia distrital causa dano a particular na prestação de seu serviço. Em regra, responde em primeiro lugar
+a) o Distrito Federal, de forma exclusiva.
+b) o diretor da autarquia, com bens pessoais.
+c) a União, de forma solidária.
+d) a vítima, que assumiu o risco.
+e) a própria autarquia, de forma objetiva.
+= E | A autarquia tem personalidade jurídica e patrimônio próprios. O ente que a criou pode responder de forma subsidiária.
+:::
+
+:::cp me
+Assinale a teoria que se baseia na falta do serviço, sem exigir a identificação do servidor.
+a) Culpa administrativa.
+b) Irresponsabilidade.
+c) Culpa civil do agente.
+d) Risco integral.
+e) Imputação penal objetiva.
+= A | A vítima demonstra que o serviço não funcionou, funcionou mal ou atrasou. A culpa é atribuída ao serviço, de forma anônima.
+:::
+
+:::cp ce
+O mesário que atua nas eleições é agente público para fins de responsabilidade civil do Estado.
+= C | Certo. O conceito de agente é amplo e alcança quem exerce função pública, ainda que de forma transitória e sem remuneração.
+:::

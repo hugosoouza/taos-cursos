@@ -1,0 +1,249 @@
+---
+id: pmd-adm-5-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Responsabilidade civil do Estado
+etapa: 04
+total: 4
+rotulo: Aula
+titulo: Responsabilidade civil do Estado: aula resumo
+tempo: 60
+objetivos: Revisar requisitos, excludentes e regresso ; Resolver casos em sequência lógica ; Comparar os precedentes do STF ; Evitar trocas entre hipóteses parecidas
+cobre: 810-5:4
+---
+# Introdução
+
+Quase todo caso de responsabilidade do Estado cabe em uma conversa curta: "Quem fez? O que aconteceu? Uma coisa causou a outra? A vítima ajudou?" Parece reunião de condomínio, com a vantagem de que aqui alguém registra a ata.
+
+Esta revisão monta um **roteiro** e o aplica a casos. As situações e as questões foram escritas para o curso. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Estado: **objetiva**. Agente: **subjetiva**.
+- **CDN**: conduta, dano e nexo.
+- **Exclusiva** exclui; **concorrente** reduz.
+- Vítima contra o **ente**; ente contra o **agente**.
+- Contra a Fazenda: **5 anos**.
+- Detento, foragido e operação: cada um tem sua **tese**.
+:::
+
+# Roteiro em seis perguntas
+
+| Pergunta | Se a resposta for não |
+|---|---|
+| O causador é **ente público** ou **prestadora de serviço público**? | regra do Direito **Privado** |
+| O agente atuou **nessa qualidade**? | responde a **pessoa**, como particular |
+| Houve **dano**? | não há o que indenizar |
+| Existe **nexo causal**? | não há responsabilidade |
+| O ente provou **excludente**? | o dever de indenizar permanece |
+| O agente teve **dolo ou culpa**? | não há **regresso** |
+
+:::pegadinha A culpa entra só no fim
+A culpa do **agente** aparece na última pergunta, a do **regresso**. Quem a coloca no começo exige da vítima uma prova que a Constituição dispensou.
+:::
+
+:::cp ce
+Para obter indenização do Estado, a vítima deve provar que o agente agiu com culpa.
+= E | Errado. A responsabilidade do Estado é objetiva. A culpa do agente interessa ao direito de regresso do ente público.
+:::
+
+# Caso 1: a viatura, o muro e o vizinho
+
+Durante acompanhamento a um suspeito, uma viatura derrapa e derruba o muro de **Durval**. O policial dirigia com cuidado, e havia óleo na pista, derramado minutos antes por um caminhão.
+
+| Pergunta | Análise |
+|---|---|
+| Conduta | condução de viatura **em serviço** |
+| Dano | muro destruído |
+| Nexo | a viatura atingiu o muro |
+| Excludente | depende da prova de que o óleo foi a causa **exclusiva** |
+| Regresso | sem culpa do policial, **não** há |
+
+Durval propõe a ação contra o **Distrito Federal**. Se o DF não provar a excludente, paga. Pode também cobrar do responsável pelo **óleo**, se conseguir identificá-lo.
+
+:::cp me
+Se o ente público paga a indenização e fica provado que o policial agiu com todo o cuidado exigido, a ação de regresso contra ele
+a) procede, porque a responsabilidade do agente é objetiva.
+b) não procede, por falta de dolo e de culpa.
+c) procede pela metade do valor.
+d) depende da vontade da vítima.
+e) procede se houver previsão no orçamento.
+= B | O regresso exige dolo ou culpa do agente. O pagamento feito pelo ente decorre da responsabilidade objetiva e não prova a culpa do servidor.
+:::
+
+# Caso 2: três fatos no sistema prisional
+
+| Fato | Resposta | Tese |
+|---|---|---|
+| Preso ameaçado pede proteção, é ignorado e morre | Estado **responde** | Tema **592** |
+| Cela com lotação e higiene degradantes | Estado **indeniza** | Tema **365** |
+| Foragido comete crime um ano depois, longe dali | **não** responde de forma objetiva | Tema **362** |
+
+:::macete Dentro, dentro, fora
+**Dentro** do presídio há **custódia**: o dever de proteção é específico. **Fora** dele, muito depois da fuga, é preciso achar o nexo **direto**.
+:::
+
+:::cp ce
+O Tema 362 do STF afirma que o Estado responde por todo crime cometido por foragido.
+= E | Errado. A tese vai no sentido contrário: sem nexo causal direto entre a fuga e o crime, não há responsabilidade objetiva do Estado.
+:::
+
+# Caso 3: a empresa, o banco e o cartório
+
+| Quem causou o dano | Regime |
+|---|---|
+| **Concessionária** de energia, no serviço | **objetivo**, até para não usuário (Tema **130**) |
+| **Banco estatal**, na atividade econômica | em regra, Direito **Privado** |
+| **Cartório**, no serviço delegado | **Estado** responde de forma objetiva (Tema **777**) |
+| **Empreiteira** particular, em obra pública | o exame depende da causa do dano e da falha de cada um |
+
+:::exemplo O fio na calçada
+A concessionária deixa um cabo energizado sobre a calçada. **Bianca**, que mora em outra cidade e só estava de passagem, sofre choque. Ela não é cliente nem recebe a conta de luz. A empresa responde de forma **objetiva**, porque a proteção alcança **terceiros**.
+:::
+
+:::cp me
+Assinale a pessoa jurídica que, em regra, não se submete ao regime do art. 37, § 6º, da Constituição na atividade indicada.
+a) Autarquia que fiscaliza o trânsito.
+b) Concessionária que fornece energia.
+c) Distrito Federal na segurança pública.
+d) Empresa pública que opera metrô.
+e) Sociedade de economia mista que explora atividade bancária.
+= E | O dispositivo alcança pessoas de direito público e prestadoras de serviço público. A atividade bancária é exploração econômica.
+:::
+
+# Caso 4: a conta com participação da vítima
+
+O prejuízo de **Everton** foi de **R$ 50.000**. O juiz conclui que a viatura contribuiu com **70%** e ele com **30%**.
+
+- Parte do ente público: 70% de R$ 50.000 = **R$ 35.000**.
+- Parte que fica com Everton: 30% de R$ 50.000 = **R$ 15.000**.
+
+
+A **exclusiva** levaria a indenização a zero. A **concorrente** faz a divisão conforme a participação de cada um.
+
+:::cp ce
+Se a vítima contribuiu com 30% para o dano de R$ 50.000, a indenização pode ser fixada em R$ 35.000.
+= C | Certo. A culpa concorrente reduz a indenização na proporção da participação da vítima. Os 70% restantes correspondem a R$ 35.000.
+:::
+
+# Precedentes em uma tabela
+
+| Tese | Ideia central |
+|---|---|
+| Tema **130** | concessionária: **não usuário** protegido |
+| Tema **366** | fogos: dever **específico** violado |
+| Tema **512** | concurso com fraude: Estado responde de forma **subsidiária** |
+| Tema **777** | cartório: Estado responde e **deve** buscar regresso |
+| Tema **940** | ação contra o **ente** |
+| Tema **950** | fala parlamentar **imune**: sem indenização do Estado |
+| Tema **1.055** | jornalista ferido: responsabilidade **objetiva** |
+| Tema **1.237** | operação: perícia inconclusiva **não** basta |
+
+:::pegadinha Subsidiária no concurso
+No Tema **512**, a banca **privada** que organizou a prova responde primeiro pelos danos materiais, como taxa e viagem. O Estado aparece de forma **subsidiária**.
+:::
+
+# Prazos em três linhas
+
+| Quem cobra | Prazo |
+|---|---|
+| **Vítima** contra a Fazenda Pública | **5 anos** |
+| **Estado**, por ilícito civil comum | **prescreve** |
+| **Estado**, por improbidade **dolosa** | ressarcimento **imprescritível** |
+
+:::exemplo O recibo na gaveta
+O dano ocorreu em **março de 2020**. A vítima guardou os recibos e só procurou o Judiciário em **junho de 2026**. Passaram mais de **cinco anos** do fato. Se nada suspendeu nem interrompeu o prazo, a pretensão contra o Distrito Federal **prescreveu**.
+:::
+
+# Caso 5: o protesto na esplanada
+
+Durante uma manifestação, uma equipe de choque lança artefatos para dispersar um grupo que atira pedras. **Renata**, que segurava um cartaz longe do tumulto, é ferida no rosto. Um jornalista também é atingido.
+
+| Alegação do ente público | Análise |
+|---|---|
+| "Ela estava na manifestação" | a **presença** não faz presumir culpa (RE **1.467.145**) |
+| "O jornalista aceitou o risco" | só a **desobediência** a advertência clara pode levar à excludente (Tema **1.055**) |
+| "Os policiais agiram dentro da lei" | o dano a **terceiro** ainda pode ser indenizado |
+
+Se o ente provar que a vítima atirava pedras e deu causa **sozinha** ao resultado, a situação muda. A prova é **dele**.
+
+# Resumo em pontos-chave
+
+- Seis perguntas: **ente, qualidade, dano, nexo, excludente e regresso**.
+- Risco **administrativo**: admite defesa.
+- Risco **integral**: exceção.
+- Dever **específico**: marca a omissão que gera responsabilidade objetiva.
+- **Ato lícito** também pode causar dano indenizável.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Ferido em operação policial, um morador deve propor a ação de indenização contra
+a) a PMDF, como pessoa jurídica.
+b) os policiais que participaram da operação.
+c) o Distrito Federal, se a operação foi realizada pela PMDF.
+d) o comandante-geral, como pessoa física.
+e) o fabricante da munição, em qualquer caso.
+= C | A PMDF é órgão, sem personalidade jurídica. O Tema 940 do STF direciona a ação ao ente público, com regresso contra o agente que agiu com dolo ou culpa.
+:::
+
+:::cp ce
+O risco administrativo admite a culpa exclusiva da vítima como defesa.
+= C | Certo. Essa é uma das diferenças em relação ao risco integral. A prova da excludente cabe ao ente público.
+:::
+
+:::cp ce
+Parlamentar que ofende alguém em fala coberta pela imunidade material gera responsabilidade objetiva do Estado.
+= E | Errado. No Tema 950, julgado em setembro de 2025, o STF afastou essa responsabilidade. Fora da imunidade, a resposta é pessoal do parlamentar.
+:::
+
+:::cp me
+O cancelamento de provas por indícios de fraude, em concurso organizado por entidade privada, causa despesas aos candidatos. Pelo Tema 512 do STF, o Estado responde de forma
+a) subsidiária.
+b) solidária.
+c) exclusiva.
+d) regressiva.
+e) integral.
+= A | A responsável principal é a organizadora privada. O Estado responde pelos danos materiais se ela não puder pagar.
+:::
+
+:::cp me
+Jornalista é ferido por policiais durante cobertura de tumulto. A culpa exclusiva da vítima pode ser reconhecida, conforme o Tema 1.055 do STF, se ele
+a) estava no local a trabalho.
+b) não usava crachá de empresa pública.
+c) publicou crítica ao governo.
+d) descumpriu advertência clara sobre área delimitada de grave risco.
+e) registrou imagens dos policiais.
+= D | Fora dessa hipótese, a responsabilidade do Estado é objetiva. A cobertura jornalística é atividade protegida pela Constituição.
+:::
+
+:::cp me
+Vítima de dano causado por servidor em serviço ajuíza ação contra o ente público sete anos depois do fato, sem causa de suspensão ou interrupção. A pretensão, em regra,
+a) está prescrita.
+b) pode ser exercida, porque é imprescritível.
+c) depende de autorização do servidor.
+d) só pode ser proposta contra o órgão.
+e) transfere-se ao Ministério Público.
+= A | O prazo contra a Fazenda Pública é de cinco anos, contados do ato ou fato, conforme o Decreto nº 20.910/1932.
+:::
+
+:::cp ce
+O dano causado por obra pública regular pode ser indenizado, se for anormal e específico.
+= C | Certo. A licitude da obra não obriga uma pessoa a suportar sozinha um prejuízo que ultrapassa os incômodos comuns.
+:::
+
+:::cp me
+Perante a vítima e perante o ente público, as responsabilidades do Estado e do agente são, nessa ordem,
+a) subjetiva e objetiva.
+b) objetiva e objetiva.
+c) subjetiva e subjetiva.
+d) integral e subsidiária.
+e) objetiva e subjetiva.
+= E | A vítima não prova culpa ao cobrar do Estado. O ente, no regresso, deve provar o dolo ou a culpa do agente.
+:::
