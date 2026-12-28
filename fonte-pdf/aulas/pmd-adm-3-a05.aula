@@ -1,0 +1,209 @@
+---
+id: pmd-adm-3-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Organização administrativa
+etapa: 05
+total: 9
+rotulo: Aula
+titulo: Organização administrativa V: empresas públicas e sociedades de economia mista
+tempo: 60
+objetivos: Conceituar as duas empresas estatais ; Comparar capital, forma e foro ; Separar atividade econômica e serviço público ; Reconhecer as regras para dirigentes
+cobre: 810-3:5
+---
+# Introdução
+
+O Estado de terno e gravata, com logotipo, aplicativo e vontade de fechar o trimestre no azul: assim se apresenta a **empresa estatal**. Ela pode ser banco, companhia de saneamento ou metrô. Tem jeito de empresa, mas não esquece de onde veio.
+
+Esta aula compara **empresa pública** e **sociedade de economia mista**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- As duas: pessoas de direito **privado**, com criação **autorizada** por lei.
+- Empresa pública: capital **100% público**, **qualquer** forma.
+- Economia mista: maioria do capital **votante** público, sempre **S.A.**
+- Foro da **empresa pública federal**: Justiça **Federal**.
+- Foro da **economia mista**: Justiça **Estadual**, em regra.
+- Estatal **não** entra em falência nem em recuperação judicial.
+:::
+
+# Conceitos legais
+
+:::doc Lei nº 13.303/2016, arts. 3º e 4º
+Art. 3º **Empresa pública** é a entidade dotada de personalidade jurídica de direito **privado**, com criação **autorizada por lei** e com patrimônio próprio, cujo capital social é **integralmente** detido pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios.
+Art. 4º **Sociedade de economia mista** é a entidade dotada de personalidade jurídica de direito **privado**, com criação **autorizada por lei**, sob a forma de **sociedade anônima**, cujas ações com direito a **voto** pertençam em sua **maioria** à União, aos Estados, ao Distrito Federal, aos Municípios ou a entidade da administração indireta.
+:::
+
+| | Empresa pública | Sociedade de economia mista |
+|---|---|---|
+| **Capital** | só **público** | público e **privado** |
+| **Controle** | público | público, pela maioria do capital **votante** |
+| **Forma** | **qualquer** forma admitida | sempre **sociedade anônima** |
+| **Exemplo no DF** | METRÔ-DF, NOVACAP | BRB, CAESB |
+| **Exemplo federal** | Correios, Caixa | Banco do Brasil, Petrobras |
+
+:::macete Duas perguntas
+Tem sócio **particular**? É economia **mista**.[[br]]Todo o capital é **público**? É empresa **pública**, mesmo que haja mais de um sócio público.
+:::
+
+## Mais de um sócio público
+
+A empresa pública pode reunir **outras** pessoas públicas e entidades da administração indireta. A condição é que a **maioria do capital votante** continue com o ente instituidor (art. 3º, parágrafo único).
+
+:::exemplo Sociedade entre vizinhos
+O DF tem 80% do capital votante de uma empresa, e uma autarquia distrital tem 20%. Todo o capital é público. A empresa segue sendo **pública**. Se **Valdir**, empresário, comprar 1% das ações, o capital deixa de ser integralmente público.
+:::
+
+:::cp ce
+A empresa pública pode adotar a forma de sociedade limitada.
+= C | Certo. A lei não impõe forma única à empresa pública. A obrigação de ser sociedade anônima recai sobre a sociedade de economia mista.
+:::
+
+:::cp ce
+Na sociedade de economia mista, todo o capital precisa pertencer ao poder público.
+= E | Errado. O capital pode ter participação privada. O poder público mantém a maioria das ações com direito a voto.
+:::
+
+# Para que o Estado cria empresas
+
+A Constituição admite a exploração direta de **atividade econômica** quando necessária aos imperativos da **segurança nacional** ou a **relevante interesse coletivo**, conforme a lei (art. **173**). Também existem estatais que prestam **serviço público** (art. **175**).
+
+| | Atividade econômica | Serviço público |
+|---|---|---|
+| **Exemplo** | banco | saneamento |
+| **Aproximação** | maior com o regime **privado** | maior com o regime **público** |
+| **Privilégio fiscal** | não pode ter o que o setor privado **não tem** (art. 173, § 2º) | depende do serviço e da concorrência |
+| **Responsabilidade por dano** | em regra, pelo Direito **Privado** | **objetiva**, pelo art. 37, § 6º |
+
+:::pegadinha A mesma forma, regras diferentes
+Dizer que a entidade é **sociedade de economia mista** não resolve tudo. Um **banco** e uma companhia de **saneamento** podem ter a mesma forma e seguir regras diferentes em bens, tributos e responsabilidade.
+:::
+
+:::cp me
+Banco constituído como sociedade anônima tem 60% das ações com direito a voto nas mãos do Distrito Federal e o restante com particulares. A entidade é
+a) empresa pública.
+b) autarquia.
+c) sociedade de economia mista.
+d) fundação pública.
+e) órgão da administração direta.
+= C | Há capital privado, e a maioria do capital votante é pública. A forma de sociedade anônima completa o conceito legal.
+:::
+
+# Onde a ação tramita
+
+| Entidade | Justiça competente, em regra |
+|---|---|
+| Empresa pública **federal** | **Federal** (CF, art. **109, I**) |
+| Sociedade de economia mista **federal** | **Estadual** (Súmula **556** do STF e Súmula **42** do STJ) |
+| Estatal do **DF**, de Estado ou de Município | **Estadual** ou do Distrito Federal |
+
+Causas **trabalhistas** com empregados celetistas vão para a Justiça do **Trabalho**. O art. 109, I, também ressalva falência, acidente do trabalho e as Justiças Eleitoral e do Trabalho.
+
+:::cp ce
+As causas cíveis comuns da sociedade de economia mista federal tramitam, em regra, na Justiça Estadual.
+= C | Certo. O art. 109, I, da Constituição menciona a empresa pública federal, e não a sociedade de economia mista. As Súmulas 556 do STF e 42 do STJ seguem essa linha.
+:::
+
+# Falência
+
+:::juris Tema 1.101 do STF
+No RE **1.249.945**, concluído em **outubro de 2025**, o STF considerou constitucional o art. **2º, I**, da Lei nº **11.101/2005**. A lei de falência e recuperação judicial **não** se aplica às empresas estatais. O tribunal ligou a conclusão à exigência de **lei** para criar e extinguir essas entidades (Informativo 1.195).
+:::
+
+O resultado alcança inclusive a estatal que atua em **concorrência** com empresas privadas. Ela pode ter dívida, e muita. O caminho não é a falência decretada pelo juiz.
+
+:::cp me
+Sociedade de economia mista que atua em mercado concorrencial acumula dívidas e pede recuperação judicial com base na Lei nº 11.101/2005. Segundo o STF, a lei
+a) aplica-se, porque a entidade tem forma de empresa.
+b) aplica-se, se o ente controlador autorizar.
+c) aplica-se às empresas públicas, mas não às de economia mista.
+d) não se aplica somente aos bancos.
+e) não se aplica às estatais, mesmo quando há concorrência.
+= E | O Tema 1.101 validou a exclusão do art. 2º, I. A extinção da estatal depende de lei, e não de sentença de falência.
+:::
+
+# Quem pode dirigir
+
+A Lei das Estatais exige dos administradores **reputação ilibada**, **notório conhecimento**, experiência e formação compatível (art. **17**). Também **proíbe** a indicação, entre outros, de:
+
+- **Ministro**, Secretário e titular de mandato **parlamentar**;
+- quem participou, nos últimos **36 meses**, da estrutura decisória de **partido** ou da organização de **campanha**;
+- quem exerce cargo em organização **sindical**.
+
+:::juris Restrições válidas
+Na ADI **7.331**, em **9 de maio de 2024**, o STF manteve a **constitucionalidade** das vedações à indicação de políticos, inclusive o prazo de 36 meses. Preservou as nomeações feitas **antes** da decisão, inclusive durante a liminar que havia suspendido as restrições.
+:::
+
+# Onde as duas se encontram
+
+Empresa pública e sociedade de economia mista têm vários pontos em comum:
+
+- integram a administração **indireta**;
+- contratam por **concurso**, em regra;
+- fazem **licitação** pela Lei nº 13.303/2016;
+- prestam contas ao **Tribunal de Contas**;
+- têm criação e extinção ligadas à **lei**.
+
+:::exemplo O anúncio de emprego
+O gerente de uma estatal quer contratar o sobrinho como técnico permanente. "É empresa, é CLT, posso escolher." Não pode. O emprego público exige **concurso** (CF, art. 37, II). O sobrinho pode se inscrever, estudar e levar caneta preta, como todo mundo.
+:::
+
+# Resumo em pontos-chave
+- Estatais: direito **privado**, lei **autoriza**.
+- Empresa pública: capital **público**, forma **livre**.
+- Economia mista: **S.A.**, com voto público majoritário.
+- Empresa pública federal: Justiça **Federal**.
+- Estatal: sem **falência**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A entrada de um sócio particular é compatível com o conceito de empresa pública, se ele tiver poucas ações.
+= E | Errado. O capital da empresa pública é integralmente público. Qualquer participação particular é incompatível com esse conceito legal.
+:::
+
+:::cp me
+Assinale a característica exclusiva da sociedade de economia mista, em comparação com a empresa pública.
+a) Personalidade jurídica de direito privado.
+b) Obrigação de adotar a forma de sociedade anônima.
+c) Criação autorizada por lei.
+d) Presença na administração indireta.
+e) Sujeição a concurso para empregos permanentes.
+= B | As outras características são comuns às duas. A forma societária obrigatória e a possibilidade de capital privado diferenciam a economia mista.
+:::
+
+:::cp me
+Empresa pública federal é ré em ação cível de cobrança proposta por fornecedor. A competência, em regra, é da Justiça
+a) Federal.
+b) Estadual.
+c) Eleitoral.
+d) do Trabalho.
+e) Militar da União.
+= A | O art. 109, I, da Constituição inclui a empresa pública federal. Para a sociedade de economia mista federal, a competência é, em regra, da Justiça Estadual.
+:::
+
+:::cp me
+Uma empresa tem 70% do capital votante do Distrito Federal e 30% de uma autarquia distrital, sem sócio particular. Ela é
+a) sociedade de economia mista.
+b) fundação pública.
+c) consórcio público.
+d) empresa pública.
+e) organização da sociedade civil.
+= D | Todo o capital é público, e a maioria do capital votante está com o ente político. A Lei nº 13.303/2016 admite a participação de entidade da administração indireta.
+:::
+
+:::cp ce
+A exploração direta de atividade econômica pelo Estado é livre, bastando a vontade do governante.
+= E | Errado. O art. 173 da Constituição exige segurança nacional ou relevante interesse coletivo, conforme definidos em lei, ressalvados os casos previstos na própria Constituição.
+:::
+
+:::cp ce
+O STF declarou inconstitucional o prazo de 36 meses que afasta dirigentes partidários da administração de estatais.
+= E | Errado. Na ADI 7.331, o tribunal manteve a vedação. Só preservou as nomeações feitas antes da decisão, inclusive durante a liminar.
+:::

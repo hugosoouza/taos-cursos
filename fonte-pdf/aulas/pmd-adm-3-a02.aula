@@ -1,0 +1,232 @@
+---
+id: pmd-adm-3-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Organização administrativa
+etapa: 02
+total: 9
+rotulo: Aula
+titulo: Organização administrativa II: órgãos públicos
+tempo: 60
+objetivos: Explicar a teoria do órgão ; Classificar órgãos por posição, estrutura e atuação ; Reconhecer a capacidade processual excepcional ; Aplicar a reserva de lei na criação
+cobre: 810-3:2
+---
+# Introdução
+
+Você liga para a repartição, e a voz responde: "Aqui é o **Setor de Protocolo**". O setor não tem voz, CPF nem café favorito. Quem fala é uma pessoa. Para o Direito, porém, a resposta é do **Estado**.
+
+A **teoria do órgão** explica essa mágica administrativa. Depois dela, esta aula classifica os órgãos e mostra quando um deles pode ir ao juiz. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Teoria adotada: a do **órgão**, ou da **imputação volitiva**.
+- **Mandato** e **representação**: teorias superadas.
+- Órgão **independente**: previsto na Constituição, no topo.
+- Secretaria e Ministério: órgãos **autônomos**.
+- **Colegiado**: decisão conjunta. **Singular**: um só agente.
+- Câmara de Vereadores: personalidade **judiciária**, e não jurídica.
+:::
+
+# A teoria do órgão
+
+Três teorias tentaram explicar a ligação entre o agente e o Estado:
+
+| Teoria | Ideia | Problema |
+|---|---|---|
+| **Mandato** | o agente seria procurador do Estado | o Estado não teria como assinar a procuração sozinho |
+| **Representação** | o agente seria como tutor de incapaz | o Estado não é incapaz |
+| **Órgão** | a vontade do agente é **imputada** à pessoa jurídica | é a teoria **adotada** |
+
+O nome mais ligado à teoria é o do jurista alemão **Otto Gierke**.
+
+:::exemplo A assinatura que não é só sua
+**Márcio**, servidor competente, assina uma licença. No dia seguinte, sai de férias. O interessado não precisa correr até a praia para renovar o documento. O ato é da **pessoa jurídica**, e continua válido sem Márcio na mesa.
+:::
+
+## Funcionário de fato
+
+Às vezes a investidura do agente tem **defeito**, mas a aparência é de regularidade. Para proteger o cidadão de **boa-fé**, os efeitos do ato podem ser mantidos. É a figura do **agente de fato**.
+
+:::pegadinha Usurpador não é agente de fato
+Quem **finge** ser servidor e se apropria da função, sem investidura alguma, é **usurpador**. O Código Penal prevê crime no art. **328**. A teoria da aparência não legitima o golpe.
+:::
+
+:::cp ce
+Segundo a teoria do órgão, o ato praticado pelo agente no exercício da função é imputado à pessoa jurídica a que ele pertence.
+= C | Certo. É a ideia de imputação volitiva. Por isso o cidadão se relaciona juridicamente com o Estado, e não com a pessoa que assinou.
+:::
+
+# Características
+
+O órgão:
+
+- **não** tem personalidade jurídica;
+- integra a estrutura de uma **pessoa** jurídica;
+- reúne **competências**, cargos e agentes;
+- não se confunde com quem ocupa o cargo.
+
+A troca do comandante não extingue o batalhão. A saída de um servidor não apaga a competência do setor.
+
+# Classificação pela posição
+
+| Tipo | Traço | Exemplos |
+|---|---|---|
+| **Independente** | no topo, com origem na Constituição, sem subordinação hierárquica | Governadoria, Câmara Legislativa, tribunais |
+| **Autônomo** | logo abaixo, com ampla autonomia administrativa e financeira | ministérios, secretarias |
+| **Superior** | direção e controle, sem essa autonomia ampla | departamentos, gabinetes |
+| **Subalterno** | execução de tarefas, com pouca decisão | seções de expediente |
+
+:::macete A escada
+**I**ndependente, **A**utônomo, **S**uperior, **S**ubalterno. Quanto mais perto do chão, menor a margem de decisão.
+:::
+
+:::atencao Superior não é o primeiro
+A palavra engana. O órgão **superior** ocupa o **terceiro** degrau. Acima dele estão o **autônomo** e o **independente**.
+:::
+
+:::cp me
+Na classificação dos órgãos pela posição estatal, uma Secretaria de Estado é exemplo de órgão
+a) autônomo.
+b) independente.
+c) superior.
+d) subalterno.
+e) singular, porque não possui servidores.
+= A | A secretaria se liga diretamente à chefia do Executivo e tem ampla autonomia administrativa e financeira. O órgão independente está acima dela.
+:::
+
+# Classificação pela estrutura e pela atuação
+
+| Critério | Tipos |
+|---|---|
+| **Estrutura** | **simples**, sem outros órgãos dentro; **composto**, com órgãos menores |
+| **Atuação** | **singular**, decide um agente; **colegiado**, decide um grupo |
+
+:::exemplo A comissão e o batalhão
+Uma comissão de cinco membros vota e registra a decisão da **maioria**: é órgão **colegiado**. Um batalhão com companhias em sua estrutura é órgão **composto**. O fato de o batalhão ter muita gente não o torna colegiado. O critério é **como se decide**.
+:::
+
+:::cp ce
+Órgão com muitos servidores é, por esse motivo, órgão colegiado.
+= E | Errado. Colegiado é o órgão que decide pela manifestação conjunta de seus membros. Um órgão com centenas de servidores pode ser singular.
+:::
+
+# Órgão pode ir a juízo
+
+Em **regra**, a ação envolve a **pessoa jurídica**. O órgão não processa nem é processado em nome próprio.
+
+:::juris A exceção da personalidade judiciária
+A Súmula **525** do STJ afirma que a **Câmara de Vereadores** não tem personalidade jurídica, mas tem personalidade **judiciária**: pode ir a juízo só para defender seus direitos **institucionais**.
+:::
+
+| Situação | Quem figura no processo |
+|---|---|
+| Câmara defende sua **prerrogativa** de funcionar | a própria **Câmara** |
+| Cobrança de dívida comum da Câmara | o **Município** |
+| Indenização por dano causado por viatura da PMDF | o **Distrito Federal** |
+
+A mesma ideia vale para órgãos de estatura **constitucional** quando defendem suas atribuições. A exceção não transforma cada seção de almoxarifado em litigante.
+
+:::cp me
+Câmara Municipal deseja propor ação para impedir que o Prefeito interfira em suas atribuições constitucionais. Conforme a Súmula 525 do STJ, ela
+a) não pode atuar, porque lhe falta personalidade jurídica.
+b) pode atuar em qualquer causa, inclusive patrimonial.
+c) só pode atuar se for transformada em autarquia.
+d) pode atuar em juízo para defender seus direitos institucionais.
+e) deve ser representada pelo partido do presidente.
+= D | A falta de personalidade jurídica é a regra, e a súmula reconhece a personalidade judiciária para esse tipo de defesa.
+:::
+
+# Criação e extinção
+
+:::doc Constituição Federal, art. 84, VI, a
+VI - dispor, mediante **decreto**, sobre:
+a) organização e funcionamento da administração federal, quando **não implicar aumento de despesa nem criação ou extinção de órgãos públicos**;
+:::
+
+| Medida | Instrumento |
+|---|---|
+| **Criar** ou **extinguir** órgão | **lei** |
+| Reorganizar o **funcionamento**, sem aumento de despesa | **decreto** |
+| Extinguir cargo **vago** | **decreto** |
+
+A iniciativa da lei sobre órgãos do Executivo é do **chefe do Executivo** (art. 61, § 1º, II, e, aplicado de modo **simétrico** aos demais entes). Na administração da Câmara e do Senado, a Constituição prevê **resolução** de cada Casa (arts. 51, IV, e 52, XIII).
+
+:::cp ce
+O Governador pode criar uma nova secretaria por decreto autônomo, se houver interesse público.
+= E | Errado. A criação de órgão exige lei. O decreto autônomo trata de organização e funcionamento, sem criar nem extinguir órgão e sem aumentar despesa.
+:::
+
+# Quatro órgãos, quatro fichas
+
+| Órgão | Posição | Atuação |
+|---|---|---|
+| Câmara Legislativa | **independente** | **colegiado** |
+| Secretaria de Segurança | **autônomo** | **singular** |
+| Departamento dentro da secretaria | **superior** | singular, em regra |
+| Seção que recebe documentos | **subalterno** | singular, em regra |
+
+Os critérios se **somam**. Um órgão pode ser, ao mesmo tempo, independente, composto e colegiado. Uma resposta não exclui as outras, porque cada critério olha para um aspecto.
+
+:::exemplo O secretário e o conselho
+Na secretaria, a palavra final de certo assunto é do **secretário**: atuação singular. No conselho ligado a ela, a decisão sai por **votação**: atuação colegiada. Os dois funcionam no mesmo prédio e dividem a garrafa de café. A classificação muda, porque muda o modo de decidir.
+:::
+
+# Resumo em pontos-chave
+- Teoria do órgão: vontade **imputada** à pessoa jurídica.
+- Posição: **independente, autônomo, superior, subalterno**.
+- Estrutura: **simples** ou **composto**.
+- Atuação: **singular** ou **colegiado**.
+- Criar órgão: **lei**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A teoria da representação é a adotada no Brasil para explicar a atuação dos agentes públicos.
+= E | Errado. A teoria adotada é a do órgão. A representação trataria o Estado como incapaz, o que não corresponde à sua condição jurídica.
+:::
+
+:::cp me
+Conselho que decide por votação de seus sete membros é, quanto à atuação funcional, órgão
+a) singular.
+b) simples.
+c) colegiado.
+d) subalterno.
+e) independente.
+= C | A decisão resulta da vontade conjunta dos membros. Simples se refere à estrutura, e independente à posição estatal.
+:::
+
+:::cp ce
+O órgão superior ocupa a posição mais alta na classificação dos órgãos pela posição estatal.
+= E | Errado. No topo estão os órgãos independentes, seguidos dos autônomos. Os superiores vêm depois, com poder de direção e controle em sua área.
+:::
+
+:::cp me
+A vítima de dano causado por agente de uma secretaria do Distrito Federal deve propor a ação de indenização contra
+a) a secretaria.
+b) o Distrito Federal.
+c) o prédio onde ocorreu o fato.
+d) a União, em qualquer caso.
+e) o Governador, como pessoa física.
+= B | A secretaria é órgão e não tem personalidade jurídica. Responde a pessoa jurídica a que ela pertence.
+:::
+
+:::cp me
+Assinale o instrumento adequado para criar um novo órgão na estrutura do Poder Executivo do Distrito Federal.
+a) Portaria do secretário interessado.
+b) Decreto autônomo do Governador.
+c) Contrato administrativo.
+d) Resolução de conselho profissional.
+e) Lei, de iniciativa do Governador.
+= E | A criação de órgão é matéria de lei, com iniciativa do chefe do Executivo. O decreto autônomo não cria nem extingue órgão.
+:::
+
+:::cp ce
+O ato de agente de fato pode ter seus efeitos mantidos para proteger terceiro de boa-fé.
+= C | Certo. A proteção se apoia na aparência de regularidade e na segurança jurídica. O usurpador, que não tem investidura, não se confunde com o agente de fato.
+:::

@@ -1,0 +1,218 @@
+---
+id: pmd-adm-3-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Organização administrativa
+etapa: 09
+total: 9
+rotulo: Aula
+titulo: Organização administrativa e terceiro setor: aula resumo
+tempo: 60
+objetivos: Classificar entidades e órgãos sem hesitar ; Comparar criação, regime e controle ; Ligar cada parceria ao seu instrumento ; Resolver casos com mais de um tema
+cobre: 810-3:9
+---
+# Introdução
+
+Chegou a reunião de família da Administração: órgãos, autarquias, fundações, estatais, consórcios e, na mesa ao lado, o terceiro setor. Todos se conhecem, alguns têm nome parecido, e sempre aparece um primo que jura ser da casa.
+
+Esta revisão coloca **crachá** em cada um. Os casos e as questões foram escritos para o curso. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Tem personalidade?** Se não tem, é **órgão**.
+- **A lei criou ou autorizou?** Criou: **autarquia**.
+- **Há sócio particular?** Economia **mista**.
+- **É privada e sem fins lucrativos?** Pode ser **terceiro setor**.
+- **Há hierarquia?** Só **dentro** da mesma pessoa.
+- **Qual o instrumento?** Gestão, parceria, colaboração, fomento ou cooperação.
+:::
+
+# Quem está dentro e quem está fora
+
+| Administração direta | Administração indireta | Fora da Administração |
+|---|---|---|
+| PMDF | DETRAN-DF, **autarquia** | SENAI, **Sistema S** |
+| Secretaria de Saúde | METRÔ-DF, **empresa pública** | **organização social** |
+| Governadoria | BRB, **economia mista** | **OSCIP** |
+| | fundação **pública** | **concessionária** privada |
+
+:::cp ce
+A concessionária privada de serviço público passa a integrar a administração indireta enquanto durar o contrato.
+= E | Errado. Ela executa o serviço por delegação e continua sendo pessoa privada. A administração indireta reúne entidades criadas ou autorizadas por lei para esse fim.
+:::
+
+# Quadro das entidades
+
+| | Autarquia | Empresa pública | Economia mista |
+|---|---|---|---|
+| **Direito** | público | privado | privado |
+| **Lei** | cria | autoriza | autoriza |
+| **Capital** | não se aplica | só público | público e privado |
+| **Forma** | própria da lei | qualquer | sociedade anônima |
+| **Pessoal** | estatutário, em regra | CLT | CLT |
+
+A **fundação pública** pode ter regime parecido com o da **autarquia** ou regime **privado**, conforme o ato de criação e a atividade (Tema **545** do STF).
+
+:::cp me
+Entidade de direito privado, com criação autorizada por lei, capital inteiramente do Distrito Federal e forma de sociedade limitada, é
+a) empresa pública.
+b) autarquia.
+c) sociedade de economia mista.
+d) fundação de direito público.
+e) organização social.
+= A | O capital só público e a forma livre indicam a empresa pública. A sociedade de economia mista exige a forma de sociedade anônima.
+:::
+
+# Caso 1: a secretaria que virou duas
+
+O DF divide uma secretaria e cria, por **lei**, uma subsecretaria. No mês seguinte, outra lei cria uma **autarquia** para cuidar dos parques.
+
+| Medida | Nome | Controle |
+|---|---|---|
+| Nova subsecretaria | **desconcentração** | **hierárquico** |
+| Nova autarquia | **descentralização** | **finalístico** |
+
+:::cp ce
+A criação de uma autarquia para cuidar de parques é exemplo de desconcentração.
+= E | Errado. Surge outra pessoa jurídica, o que caracteriza descentralização por serviços. A desconcentração distribui tarefas entre órgãos da mesma pessoa.
+:::
+
+# Caso 2: a dívida do banco e a dívida da autarquia
+
+Um **banco** estatal, que disputa clientes com bancos privados, e uma **autarquia** perdem ações na Justiça.
+
+| Devedor | Pagamento |
+|---|---|
+| Autarquia | **precatório** ou requisição de pequeno valor |
+| Banco estatal em concorrência | regras **comuns** de execução |
+
+Nenhum dos dois vai à **falência** pela Lei nº 11.101/2005. O banco é estatal e está excluído pelo art. 2º, I, validado pelo STF no Tema **1.101**. A autarquia é pessoa de direito **público**.
+
+:::cp me
+Assinale a afirmação correta sobre dívida judicial de sociedade de economia mista que atua em concorrência.
+a) Segue o regime de precatório, por integrar a administração indireta.
+b) Não segue o regime de precatório.
+c) É paga pelo ente controlador, como devedor principal.
+d) Fica extinta se a empresa tiver prejuízo.
+e) Autoriza o juiz a decretar a falência da estatal.
+= B | O Tema 253 do STF afasta o precatório nessa hipótese. A lei de falências também não se aplica às empresas estatais.
+:::
+
+# Caso 3: o empregado e a carta
+
+**Célia**, concursada de uma estatal, é dispensada sem explicação. A empresa diz que é livre, porque segue a CLT. O Tema **1.022** do STF pede **motivação formal**, com fundamento razoável. Não pede processo administrativo.
+
+:::pegadinha Motivar não é provar justa causa
+A estatal precisa **explicar** por escrito. A explicação não precisa se encaixar em falta grave da CLT. Fechamento de unidade, por exemplo, pode ser motivo razoável.
+:::
+
+:::cp ce
+A dispensa de empregado concursado de estatal exige motivação em ato formal.
+= C | Certo. É a tese do Tema 1.022 do STF, que vale para empresas públicas e sociedades de economia mista. O tribunal não exigiu processo administrativo.
+:::
+
+# Caso 4: cinco parcerias
+
+| Situação | Instrumento |
+|---|---|
+| OS administra um museu | contrato de **gestão** |
+| OSCIP executa projeto ambiental | termo de **parceria** |
+| DF propõe oficina a uma OSC, com verba | termo de **colaboração** |
+| OSC propõe festival, com verba | termo de **fomento** |
+| OSC oferece voluntários, sem verba | **acordo de cooperação** |
+
+:::exemplo O pedido na recepção
+**Durval**, dirigente de associação, chega à secretaria e pede "aquele termo do dinheiro". A servidora pergunta: "A **ideia** foi nossa ou sua?" Ele mostra o projeto que escreveu. O caminho é o **fomento**. Se o edital com o plano tivesse saído da secretaria, seria **colaboração**.
+:::
+
+:::cp me
+A administração pública elabora plano de atendimento a idosos e escolhe, por chamamento, organização da sociedade civil para executá-lo com recursos públicos. O instrumento é o
+a) termo de fomento.
+b) acordo de cooperação.
+c) contrato de gestão.
+d) termo de colaboração.
+e) contrato de consórcio.
+= D | O plano partiu da administração, e há repasse de recursos. O termo de fomento seria usado para proposta da própria organização.
+:::
+
+# Caso 5: a empresa que não pagou
+
+A empresa de vigilância contratada pelo órgão deixa de pagar salários. O contrato tem **dedicação exclusiva** de mão de obra.
+
+| Situação da fiscalização | Encargo trabalhista | Encargo previdenciário |
+|---|---|---|
+| Falha **comprovada** | resposta **subsidiária** | resposta **solidária** |
+| Sem falha comprovada | só a **empresa** | só a **empresa** |
+
+A regra está no art. **121** da Lei nº 14.133/2021. O órgão que cobra comprovantes, suspende pagamento e aplica sanção tem como mostrar que **fiscalizou**.
+
+# Datas e teses para guardar
+
+| Decisão do STF | Ideia central |
+|---|---|
+| Tema **569** | Sistema S **sem** concurso obrigatório |
+| ADI **1.923** | OS com critérios **objetivos** e controle externo |
+| Tema **545** | fundação: **criação** e **atividade** |
+| Tema **1.022** | estatal: dispensa **motivada** |
+| Tema **1.101** | estatal **fora** da lei de falências |
+| Tema **1.118** | terceirização: exige **prova** da negligência |
+
+# Resumo em pontos-chave
+- Órgão **não** tem personalidade.
+- Autarquia **nasce** da lei. Estatal **depende** dela e do registro.
+- Vinculação **não** é hierarquia.
+- Terceiro setor **coopera**, sem integrar a Administração.
+- O instrumento revela a **parceria**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Assinale a correspondência correta entre entidade e instrumento.
+a) OSCIP e contrato de rateio.
+b) Autarquia e termo de fomento.
+c) Consórcio público e termo de parceria.
+d) Sistema S e contrato de concessão, em todos os casos.
+e) Organização social e contrato de gestão.
+= E | A Lei nº 9.637/1998 liga a organização social ao contrato de gestão. A OSCIP celebra termo de parceria.
+:::
+
+:::cp me
+Assinale a entidade cujo empregado permanente deve ser admitido por concurso público.
+a) Serviço social autônomo do Sistema S.
+b) Organização social.
+c) Sociedade de economia mista.
+d) OSCIP.
+e) Concessionária privada de serviço público.
+= C | A economia mista integra a administração indireta e segue o art. 37, II, da Constituição. As outras são pessoas privadas de fora da Administração.
+:::
+
+:::cp me
+Na desconcentração, a relação entre os órgãos é de
+a) vinculação, entre pessoas jurídicas distintas.
+b) concessão, por prazo determinado.
+c) parceria, sem fins lucrativos.
+d) sociedade, com divisão de capital.
+e) hierarquia, dentro da mesma pessoa jurídica.
+= E | As competências são distribuídas internamente, e a estrutura continua escalonada. A vinculação aparece na descentralização por serviços.
+:::
+
+:::cp ce
+A agência reguladora é pessoa jurídica de direito público.
+= C | Certo. Ela é autarquia de regime especial, com autonomia reforçada e dirigentes com mandato. A natureza pública decorre de sua condição de autarquia.
+:::
+
+:::cp ce
+O SENAI integra a administração indireta da União.
+= E | Errado. Ele é serviço social autônomo, pessoa privada que coopera com o Estado. O STF confirmou essa posição no Tema 569.
+:::
+
+:::cp ce
+A PMDF é órgão da administração direta do Distrito Federal, sem personalidade jurídica própria.
+= C | Certo. Por essa razão, a ação de indenização por dano causado no serviço é proposta contra o Distrito Federal.
+:::

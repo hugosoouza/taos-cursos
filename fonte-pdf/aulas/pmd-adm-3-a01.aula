@@ -1,0 +1,228 @@
+---
+id: pmd-adm-3-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Organização administrativa
+etapa: 01
+total: 9
+rotulo: Aula
+titulo: Organização administrativa I: centralizar, descentralizar e desconcentrar
+tempo: 60
+objetivos: Distinguir órgão, entidade e autoridade ; Separar descentralização e desconcentração ; Reconhecer as formas de descentralização ; Explicar o controle sobre a administração indireta
+cobre: 810-3:1
+---
+# Introdução
+
+A padaria do bairro cresceu. O dono pode **dividir** a cozinha em setor de pães e setor de bolos, ou pode **abrir outra empresa** só para os bolos. Nos dois casos sai bolo. No papel, são decisões bem diferentes: na primeira há **uma** pessoa jurídica; na segunda, **duas**.
+
+O Estado faz a mesma escolha todos os dias, com menos cobertura de chocolate. Os nomes são **desconcentração** e **descentralização**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Órgão**: sem personalidade. **Entidade**: com personalidade.
+- **Desconcentração**: divide **dentro** da mesma pessoa. Há hierarquia.
+- **Descentralização**: passa para **outra** pessoa. Há controle, sem hierarquia.
+- **Outorga**: por **lei**, para a administração indireta.
+- **Delegação** a particular: só a **execução**.
+- **PMDF**: órgão da administração **direta**.
+:::
+
+# As peças da organização
+
+:::doc Lei nº 9.784/1999, art. 1º, § 2º
+I - **órgão** - a unidade de atuação integrante da estrutura da Administração **direta** e da estrutura da Administração **indireta**;
+II - **entidade** - a unidade de atuação dotada de **personalidade jurídica**;
+III - **autoridade** - o servidor ou agente público dotado de **poder de decisão**.
+:::
+
+| | Órgão | Entidade |
+|---|---|---|
+| **Personalidade jurídica** | não tem | tem |
+| **Responde em nome próprio** | não, em regra | sim |
+| **Exemplo no DF** | PMDF, secretaria | DETRAN-DF, BRB |
+
+Ter **personalidade jurídica** significa poder ser titular de direitos e deveres: contratar, ter patrimônio, processar e ser processado.
+
+:::exemplo A batida da viatura
+Uma viatura da PMDF atinge o carro de **Conceição**. A ação de indenização é proposta contra o **Distrito Federal**. A PMDF é **órgão** e não tem personalidade própria. Se o carro oficial fosse do **DETRAN-DF**, a ré seria a própria **autarquia**.
+:::
+
+:::cp ce
+O órgão público é uma unidade de atuação dotada de personalidade jurídica própria.
+= E | Errado. Essa é a definição de entidade. O órgão integra a estrutura de uma pessoa jurídica e atua em nome dela.
+:::
+
+# Centralização e descentralização
+
+| Forma | Quem executa a atividade |
+|---|---|
+| **Centralização** | o próprio ente político, por seus **órgãos** |
+| **Descentralização** | **outra pessoa**, física ou jurídica |
+
+Quando a Secretaria de Saúde atende o cidadão em um posto, o Distrito Federal age de forma **centralizada**. Quando uma autarquia fiscaliza o trânsito, há **descentralização**.
+
+## As formas de descentralizar
+
+| Forma | Como ocorre | O que é transferido |
+|---|---|---|
+| Por **serviços**, técnica ou **outorga** | lei cria ou autoriza entidade da **indireta** | titularidade e execução, na lição tradicional |
+| Por **colaboração** ou **delegação** | contrato ou ato, em favor de **particular** | só a **execução** |
+| **Territorial** | criação de Território Federal | capacidade administrativa geral |
+
+O prazo também ajuda. A outorga costuma ser por tempo **indeterminado**. A concessão de serviço público tem prazo **determinado**.
+
+:::pegadinha Titularidade fica
+Na concessão de uma linha de transporte, a empresa passa a **executar** o serviço. O **titular** continua sendo o poder público, que regula, fiscaliza e pode retomar o serviço nos casos legais.
+:::
+
+:::cp me
+Lei cria autarquia para executar, com autonomia, serviço que antes era prestado por uma secretaria. O caso é de
+a) desconcentração.
+b) descentralização por colaboração.
+c) centralização.
+d) avocação.
+e) descentralização por serviços.
+= E | Surgiu outra pessoa jurídica, criada por lei, para exercer a atividade. A colaboração envolveria a execução por particular, mediante contrato ou ato.
+:::
+
+# Concentração e desconcentração
+
+**Desconcentrar** é distribuir competências entre **órgãos** da **mesma** pessoa jurídica. O critério pode variar:
+
+| Critério | Exemplo |
+|---|---|
+| **Matéria** | secretaria de saúde, secretaria de educação |
+| **Hierarquia** | comando, batalhão, companhia |
+| **Território** | unidades por região administrativa |
+
+A **concentração** é o movimento inverso: órgãos são extintos ou reunidos, e as tarefas ficam em **menos** unidades.
+
+:::macete A letra que salva
+Des**CO**ncentração cria **órgãos**: a letra **o** aparece em "**co**".[[br]]Des**CE**ntralização cria ou usa **entidades**: a letra **e** aparece em "**ce**".
+:::
+
+A **administração indireta** também pode desconcentrar. Se o DETRAN-DF abre uma nova diretoria, continua existindo **uma** autarquia, com mais órgãos internos.
+
+:::cp ce
+Uma autarquia que cria nova diretoria em sua estrutura realiza desconcentração.
+= C | Certo. A competência foi distribuída dentro da mesma pessoa jurídica. A desconcentração pode ocorrer na administração direta e na indireta.
+:::
+
+# Quem manda e quem controla
+
+| | Desconcentração | Descentralização |
+|---|---|---|
+| **Pessoas jurídicas** | uma | mais de uma |
+| **Relação** | **hierarquia** | **vinculação** |
+| **Nome do controle** | hierárquico | **tutela**, finalístico ou supervisão |
+| **Alcance** | amplo, dentro da lei | nos **limites** da lei |
+
+:::exemplo Batalhão e autarquia
+O comando-geral pode dar ordem ao **batalhão**: há hierarquia. O secretário não manda do mesmo modo no **diretor da autarquia**. Pode cobrar metas e fiscalizar a finalidade, nos termos da lei. Para mudar uma decisão técnica, precisa de **base legal**.
+:::
+
+:::cp me
+A relação entre o Distrito Federal e uma autarquia por ele criada é de
+a) subordinação hierárquica plena.
+b) vinculação, com controle finalístico.
+c) independência, sem qualquer controle.
+d) mandato, regido pelo Direito Civil.
+e) desconcentração territorial.
+= B | A autarquia é outra pessoa jurídica. O ente verifica o cumprimento das finalidades, conforme a lei, e não exerce hierarquia.
+:::
+
+# As combinações possíveis
+
+As ideias podem aparecer juntas. A prestação pode ser:
+
+- **centralizada e desconcentrada**: o DF age por várias secretarias;
+- **descentralizada e desconcentrada**: a autarquia age por várias diretorias;
+- **centralizada e concentrada**: um só órgão reúne as tarefas.
+
+:::atencao Criação de órgão
+Dividir competências por **órgão novo** exige **lei** (CF, art. **48, XI**, e art. **61, § 1º, II, e**). O decreto do art. 84, VI, reorganiza o que existe, sem criar nem extinguir órgão e sem aumentar despesa.
+:::
+
+# Três notícias, três respostas
+
+| Notícia | Classificação |
+|---|---|
+| "Governo divide secretaria em três subsecretarias" | **desconcentração** |
+| "Lei cria instituto com patrimônio próprio para gerir parques" | **descentralização** por serviços |
+| "Empresa assume rodovia por trinta anos após licitação" | **descentralização** por colaboração |
+
+A pergunta que resolve é uma só: **apareceu outra pessoa jurídica na execução?** Se não, houve distribuição interna. Se sim, falta descobrir se ela pertence à administração **indireta** ou se é **particular** contratado.
+
+:::exemplo O instituto dos parques
+Uma lei fictícia cria o Instituto dos Parques, com sede, receita e servidores próprios. **Bianca** escorrega em um brinquedo mal conservado e quer indenização. A ação é contra o **instituto**, que é entidade. No mês anterior, o parque era cuidado por um departamento da secretaria, e a ação seria contra o **Distrito Federal**.
+:::
+
+# Resumo em pontos-chave
+- Órgão: **sem** personalidade. Entidade: **com** personalidade.
+- Desconcentração: **mesma** pessoa, hierarquia.
+- Descentralização: **outra** pessoa, vinculação.
+- Outorga: **lei**. Colaboração: **contrato ou ato**.
+- PMDF: **órgão** do Distrito Federal.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A divisão da PMDF em comandos e batalhões exemplifica
+a) desconcentração, com relação de hierarquia.
+b) descentralização por serviços.
+c) descentralização por colaboração.
+d) criação de várias pessoas jurídicas.
+e) tutela administrativa entre entidades.
+= A | As unidades pertencem à mesma pessoa jurídica, o Distrito Federal. Não surge entidade nova, e existe subordinação.
+:::
+
+:::cp ce
+Na concessão de serviço público, o poder público transfere à concessionária a titularidade do serviço.
+= E | Errado. A concessão transfere a execução, por prazo determinado. A titularidade permanece com o poder público.
+:::
+
+:::cp me
+Empresa particular vence licitação e passa a prestar transporte coletivo por contrato de concessão. A forma de organização é a
+a) desconcentração por matéria.
+b) descentralização territorial.
+c) descentralização por colaboração.
+d) centralização administrativa.
+e) outorga legal a autarquia.
+= C | A atividade passou a ser executada por outra pessoa, em razão de contrato. Não houve criação de órgão nem de autarquia.
+:::
+
+:::cp ce
+Existe hierarquia entre o Distrito Federal e as entidades de sua administração indireta.
+= E | Errado. A relação é de vinculação. O controle finalístico verifica a atuação da entidade nos limites previstos em lei.
+:::
+
+:::cp me
+Sobre a descentralização e a desconcentração, assinale a afirmação correta.
+a) A desconcentração cria nova entidade com patrimônio próprio.
+b) A descentralização por serviços mantém a atividade nos órgãos do ente político.
+c) A descentralização por colaboração depende de criação de autarquia.
+d) A desconcentração ocorre dentro de uma só pessoa jurídica.
+e) A desconcentração é proibida na administração indireta.
+= D | A distribuição interna de competências gera órgãos, e não pessoas novas. As autarquias também podem ter diretorias e departamentos.
+:::
+
+:::cp ce
+O batalhão que causa dano a particular responde em juízo em nome próprio.
+= E | Errado. O batalhão é órgão, sem personalidade jurídica. A ação é proposta contra o Distrito Federal, pessoa jurídica a que ele pertence.
+:::
+
+:::cp me
+Assinale o par em que os dois elementos são entidades.
+a) Secretaria e batalhão.
+b) Ministério e autarquia.
+c) Autarquia e empresa pública.
+d) Diretoria e sociedade de economia mista.
+e) Departamento e seção.
+= C | Autarquia e empresa pública têm personalidade jurídica própria. Secretaria, batalhão, ministério, diretoria, departamento e seção são órgãos.
+:::
