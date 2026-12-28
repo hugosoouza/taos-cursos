@@ -1,0 +1,237 @@
+---
+id: pmd-const-8-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Executivo
+etapa: 03
+total: 04
+rotulo: Aula
+titulo: Responsabilidade do Presidente da República
+tempo: 60
+objetivos: Distinguir crime comum e crime de responsabilidade ; Seguir as etapas do processo ; Conhecer as imunidades do Presidente ; Saber o que não vale para o Governador
+cobre: 20838-8:3
+---
+# Introdução
+
+Na República, ninguém está acima da lei, e o Presidente também não. Só que, para julgá-lo, a Constituição montou um percurso com **duas portas**: uma leva ao **STF**, e a outra, ao **Senado**. Antes de qualquer uma, há a **Câmara**, que decide se a porta abre.
+
+São os arts. **85 e 86**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Câmara **autoriza** por **2/3**.
+- **Crime comum:** STF. **Responsabilidade:** Senado.
+- **Suspensão** do cargo por até **180 dias**.
+- **Prisão:** só depois de **sentença condenatória**, nas infrações comuns.
+- Atos **estranhos** à função: não responde **durante** o mandato.
+- **Governador** não tem as mesmas proteções.
+:::
+
+# Dois tipos de crime
+
+| | **Crime comum** | **Crime de responsabilidade** |
+|---|---|---|
+| O que é | infração **penal** | infração **político-administrativa** |
+| Onde está | Código Penal e leis penais | art. **85** e Lei nº **1.079/1950** |
+| Quem julga | **STF** | **Senado** |
+| Consequência | **pena** criminal | **perda do cargo** e **inabilitação** por **8 anos** |
+| Exemplo | corrupção | atentar contra o livre exercício do Judiciário |
+
+:::doc Constituição, art. 85
+São crimes de responsabilidade os atos do Presidente da República que atentem contra a **Constituição Federal** e, especialmente, contra: I - a **existência da União**; II - o **livre exercício** do Poder Legislativo, do Poder Judiciário, do Ministério Público e dos Poderes constitucionais das unidades da Federação; III - o exercício dos **direitos** políticos, individuais e sociais; IV - a **segurança interna** do País; V - a **probidade** na administração; VI - a **lei orçamentária**; VII - o cumprimento das **leis** e das **decisões judiciais**.
+:::
+
+:::pegadinha A lista é de exemplos
+A palavra *especialmente* mostra que a lista **não** esgota os casos. A **definição** dos crimes e o processo ficam para **lei especial** (parágrafo único).
+:::
+
+:::juris Súmula Vinculante 46
+A **definição** dos crimes de responsabilidade e as normas de **processo e julgamento** são da competência legislativa **privativa da União**.
+:::
+
+- Por isso, nem **Constituição estadual** nem a **Lei Orgânica do DF** podem criar crimes de responsabilidade.
+
+:::cp ce
+Constituição estadual pode definir novos crimes de responsabilidade do Governador.
+= E | Errado. A Súmula Vinculante 46 reserva o tema à lei da União. Várias normas estaduais e distritais já foram derrubadas por esse motivo.
+:::
+
+:::cp ce
+O ato do Presidente que atente contra o cumprimento das decisões judiciais é crime de responsabilidade.
+= C | Certo. É o art. 85, VII, que menciona também o cumprimento das leis.
+:::
+
+# A porta de entrada
+
+:::doc Constituição, art. 86, caput
+Admitida a acusação contra o Presidente da República, por **dois terços** da **Câmara dos Deputados**, será ele submetido a julgamento perante o **Supremo Tribunal Federal**, nas infrações penais **comuns**, ou perante o **Senado Federal**, nos crimes de **responsabilidade**.
+:::
+
+| Etapa | Crime **comum** | Crime de **responsabilidade** |
+|---|---|---|
+| Quem acusa | **PGR**, em regra | **qualquer cidadão** (Lei nº 1.079/1950) |
+| Câmara | autoriza por **2/3** | autoriza por **2/3** |
+| Decisão seguinte | o STF **recebe** ou não a denúncia | o Senado **instaura** ou não o processo |
+| Suspensão do cargo | com o **recebimento** da denúncia | com a **instauração** no Senado |
+| Julgamento | Plenário do **STF** | Senado, sob a presidência do Presidente do **STF** |
+| Condenação | regras do processo penal | **2/3** do Senado |
+
+:::macete Câmara abre, a outra Casa ou o STF julga
+**342** Deputados autorizam. **54** Senadores condenam. Os dois números são **dois terços**.
+:::
+
+:::juris STF, ADPF 378
+A autorização da Câmara **não obriga** o Senado. O Senado faz o próprio juízo e decide, por maioria **simples**, se **instaura** o processo. Só então o Presidente é **afastado**.
+:::
+
+:::exemplo Duas acusações, dois caminhos
+O PGR acusa o Presidente de **corrupção**. A Câmara autoriza, o STF recebe a denúncia, e ele é **suspenso**. Em outro caso, um cidadão o acusa de atentar contra a **lei orçamentária**. A Câmara autoriza, o **Senado** instaura o processo, e a suspensão começa **aí**.
+:::
+
+:::pegadinha A suspensão não vem da Câmara
+O voto da Câmara, sozinho, **não** afasta o Presidente. O afastamento depende do **STF** (recebimento) ou do **Senado** (instauração).
+:::
+
+:::cp me
+Nos crimes de responsabilidade, o Presidente da República ficará suspenso de suas funções
+a) após a instauração do processo pelo Senado Federal.
+b) após a autorização da Câmara dos Deputados.
+c) após o recebimento da denúncia pelo Supremo Tribunal Federal.
+d) com o simples protocolo da acusação.
+e) somente após a condenação.
+= A | É o art. 86, § 1º, II. O recebimento da denúncia ou queixa pelo STF é o marco da suspensão nas infrações penais comuns.
+:::
+
+# Os 180 dias
+
+:::doc Constituição, art. 86, § 2º
+Se, decorrido o prazo de **cento e oitenta dias**, o julgamento **não estiver concluído**, cessará o **afastamento** do Presidente, sem prejuízo do regular **prosseguimento** do processo.
+:::
+
+:::exemplo No dia 181
+O Presidente foi afastado, e o julgamento não terminou em **180 dias**. Ele **volta** ao cargo. O processo **continua** e pode terminar em condenação, com ele já em exercício.
+:::
+
+:::pegadinha Volta o Presidente, não some o processo
+Item que diga que o processo é **arquivado** depois de 180 dias está errado. O prazo limita o **afastamento**, e não o julgamento.
+:::
+
+:::cp ce
+Decorridos cento e oitenta dias sem julgamento, o processo contra o Presidente da República é arquivado.
+= E | Errado. Cessa apenas o afastamento. O processo segue normalmente (art. 86, § 2º).
+:::
+
+# As imunidades do Presidente
+
+| Proteção | Regra |
+|---|---|
+| **Autorização** da Câmara | sem 2/3, o processo não avança durante o mandato |
+| **Prisão** | nas infrações comuns, só depois da **sentença condenatória** (§ 3º) |
+| **Atos estranhos** à função | não responde por eles **na vigência do mandato** (§ 4º) |
+
+:::macete A última é um freio, não uma borracha
+O § 4º **adia** a responsabilização. Terminado o mandato, o ex-Presidente responde pelo fato, na Justiça **comum**. Durante o mandato, entende-se que a **prescrição** fica suspensa.
+:::
+
+| Fato | Durante o mandato |
+|---|---|
+| Corrupção na escolha de fornecedor do governo | responde, com autorização da Câmara: é ligado à **função** |
+| Agressão a um parente, em festa de família | **não** responde agora: ato **estranho** à função |
+| Crime cometido **antes** da posse, sem ligação com o cargo | **não** responde agora |
+| Dívida de aluguel, cobrada em ação **civil** | responde: a proteção é só **penal** |
+
+:::pegadinha O Presidente não tem imunidade por palavras
+A inviolabilidade por **opiniões, palavras e votos** é dos **parlamentares** (art. 53). A Constituição **não** a deu ao Presidente. A proteção dele é a dos §§ 3º e 4º do art. 86.
+:::
+
+:::pegadinha Nem em flagrante
+O parlamentar pode ser preso em **flagrante** de crime inafiançável. Para o **Presidente**, nas infrações comuns, a Constituição não abre essa exceção: exige **sentença condenatória**.
+:::
+
+:::cp ce
+Durante o mandato, o Presidente da República não pode ser responsabilizado por atos estranhos ao exercício de suas funções.
+= C | Certo. É o art. 86, § 4º. A proteção é temporária: encerrado o mandato, ele pode responder pelo fato.
+:::
+
+:::cp ce
+O Presidente da República pode ser preso preventivamente por infração penal comum, com autorização da Câmara dos Deputados.
+= E | Errado. O art. 86, § 3º, afasta a prisão enquanto não houver sentença condenatória, com ou sem autorização da Câmara.
+:::
+
+# E o Governador?
+
+O Governador responde perante o **STJ** nos crimes comuns (art. 105, I, a), mas o STF **não** lhe estendeu as proteções do Presidente:
+
+| Tema | Presidente | Governador |
+|---|---|---|
+| Crime **comum** | **STF** | **STJ** |
+| Autorização prévia do Legislativo | **sim**, 2/3 | **não** é necessária |
+| Só preso após sentença condenatória | **sim** | **não** |
+| Livre de responder por atos estranhos no mandato | **sim** | **não** |
+| Afastamento com o recebimento da denúncia | **automático** | depende de decisão **fundamentada** do STJ |
+
+:::juris STF e a Lei Orgânica do DF
+O STF declarou **inconstitucionais** trechos do art. **103** da Lei Orgânica do DF: a exigência de autorização da **CLDF** para o processo por crime comum e a proibição de **prisão** do Governador antes da sentença condenatória.
+:::
+
+:::exemplo Prisão no cargo
+O STJ reúne provas de que um Governador, no cargo, destrói documentos de uma investigação. Pode decretar a **prisão preventiva** dele, se os requisitos legais estiverem presentes, **sem** pedir licença ao Legislativo local.
+:::
+
+:::cp me
+Em relação ao Governador do Distrito Federal, o processo por crime comum
+a) corre no Supremo Tribunal Federal, com autorização da Câmara Legislativa.
+b) corre no Superior Tribunal de Justiça, sem necessidade de autorização da Câmara Legislativa.
+c) corre no Superior Tribunal de Justiça, com autorização de dois terços da Câmara Legislativa.
+d) corre no Tribunal de Justiça do Distrito Federal e dos Territórios.
+e) não pode ser iniciado antes do fim do mandato.
+= B | A competência está no art. 105, I, a, da Constituição. O STF afastou a exigência de autorização prévia do Poder Legislativo local.
+:::
+
+# Resumo em pontos-chave
+
+- **Câmara:** autoriza por 2/3 (342).
+- **Comum:** STF. **Responsabilidade:** Senado, com 2/3 para condenar.
+- **Suspensão:** recebimento no STF ou instauração no Senado, por até 180 dias.
+- **Prisão:** só após sentença condenatória.
+- **Atos estranhos:** responde depois do mandato.
+- **Súmula Vinculante 46:** crime de responsabilidade é matéria da União.
+- **Governador:** STJ, sem autorização prévia e sem as imunidades do Presidente.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Presidente da República é julgado pelo Supremo Tribunal Federal nos crimes de responsabilidade.
+= E | Errado. Nos crimes de responsabilidade, o julgamento é do Senado Federal. O STF julga as infrações penais comuns (art. 86).
+:::
+
+:::cp ce
+Atentar contra a probidade na administração é crime de responsabilidade do Presidente.
+= C | Certo. É o art. 85, V, entre os sete temas destacados pela Constituição.
+:::
+
+:::cp me
+A condenação do Presidente da República por crime de responsabilidade acarreta
+a) pena de reclusão, fixada pelo Senado Federal.
+b) multa, aplicada pela Câmara dos Deputados.
+c) perda do cargo, com inabilitação, por oito anos, para o exercício de função pública.
+d) suspensão do cargo por cento e oitenta dias.
+e) cassação definitiva dos direitos políticos.
+= C | É o art. 52, parágrafo único, sem prejuízo das demais sanções judiciais cabíveis. A condenação exige dois terços dos votos do Senado.
+:::
+
+:::cp ce
+A admissão da acusação contra o Presidente da República exige o voto de dois terços da Câmara dos Deputados.
+= C | Certo. É o art. 86, que se aplica às infrações comuns e aos crimes de responsabilidade.
+:::
+
+:::cp ce
+O Governador de Estado só pode ser preso depois de sentença condenatória, assim como o Presidente da República.
+= E | Errado. Para o STF, essa proteção é exclusiva do Presidente e não pode ser estendida aos Governadores por norma local.
+:::
