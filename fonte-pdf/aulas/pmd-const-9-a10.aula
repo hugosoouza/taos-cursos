@@ -1,0 +1,218 @@
+---
+id: pmd-const-9-a10
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 10
+total: 17
+rotulo: Aula
+titulo: STF e STJ: competências recursais e súmula vinculante
+tempo: 60
+objetivos: Distinguir recurso ordinário, extraordinário e especial ; Entender repercussão geral e relevância ; Aplicar as regras da súmula vinculante ; Saber quando cabe reclamação
+cobre: 20838-9:10
+---
+# Introdução
+
+Perder uma causa dá vontade de ir *até o Supremo*. A frase é boa para discussão de bar, mas o caminho é estreito: o STF e o STJ **não** reexaminam a prova nem funcionam como terceira e quarta tentativas. Cada um só abre a porta para um tipo de problema.
+
+A aula cobre os recursos dos arts. **102, II e III**, e **105, II e III**, e a **súmula vinculante** do art. **103-A**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **RE:** STF, ofensa à **Constituição**, com **repercussão geral**.
+- **REsp:** STJ, ofensa à **lei federal**, com **relevância**.
+- **Lei local** contra **lei federal:** **STF**. **Ato** local contra lei federal: **STJ**.
+- **Crime político:** recurso ordinário ao **STF**.
+- **Súmula vinculante:** só do **STF**, por **2/3**.
+:::
+
+# Três tipos de recurso
+
+| Recurso | Vai para | Discute |
+|---|---|---|
+| **Ordinário** | **STF** ou **STJ** | fatos **e** direito, em casos listados |
+| **Extraordinário** (RE) | **STF** | só questão **constitucional** |
+| **Especial** (REsp) | **STJ** | só questão de **lei federal** |
+
+:::macete Extraordinário é da Constituição, especial é da lei
+**E**xtraordinário: o que há de mais alto, a **Constituição**, no **STF**. **Especial**: a **lei federal**, no **STJ**.
+:::
+
+:::juris Reexame de prova
+Pela Súmula **279** do STF e pela Súmula **7** do STJ, **não** cabe recurso extraordinário nem especial para simples **reexame de prova**. Os dois tribunais discutem o **Direito**, e não se a testemunha mentiu.
+:::
+
+:::exemplo O recurso que não passa
+Condenado por roubo, Davi quer que o STJ **reavalie** o depoimento da vítima. O recurso especial **não** serve para isso. Se o argumento fosse que o tribunal aplicou **pena** contrária ao texto do Código Penal, haveria questão de **lei federal**.
+:::
+
+:::cp ce
+O recurso especial é o meio adequado para o reexame das provas do processo.
+= E | Errado. A Súmula 7 do STJ afasta essa possibilidade. O recurso especial discute a aplicação da lei federal.
+:::
+
+# Recurso ordinário
+
+| Decisão | STF (art. 102, II) | STJ (art. 105, II) |
+|---|---|---|
+| ***Habeas corpus*** **negado** | por **Tribunal Superior**, em única instância | por **TRF** ou **TJ**, em única **ou última** instância |
+| **Mandado de segurança** **negado** | por **Tribunal Superior**, em única instância | por **TRF** ou **TJ**, em única instância |
+| ***Habeas data*** e **mandado de injunção** **negados** | por **Tribunal Superior** | |
+| **Crime político** | **sim** | |
+| Estado **estrangeiro** ou organismo internacional **contra** Município ou pessoa residente no País | | **sim** |
+
+:::pegadinha Só para quem perdeu
+O recurso ordinário em *habeas corpus* e mandado de segurança cabe quando a decisão é **denegatória**. Se a ordem foi **concedida**, a parte contrária usa outros recursos.
+:::
+
+:::exemplo Do juiz federal ao STF, sem parar no TRF
+O **crime político** é julgado pelo **juiz federal** (art. 109, IV). O recurso ordinário vai **direto** ao **STF** (art. 102, II, b). É um dos caminhos mais curtos da Constituição.
+:::
+
+:::cp me
+O recurso contra a sentença do juiz federal que julgou crime político é dirigido ao
+a) Supremo Tribunal Federal.
+b) Superior Tribunal de Justiça.
+c) Tribunal Regional Federal.
+d) Superior Tribunal Militar.
+e) Tribunal Superior Eleitoral.
+= A | É o art. 102, II, b, que prevê o recurso ordinário. O juiz federal é competente pelo art. 109, IV.
+:::
+
+# Extraordinário e especial
+
+| **Extraordinário** (art. 102, III) | **Especial** (art. 105, III) |
+|---|---|
+| contraria dispositivo da **Constituição** | contraria **tratado** ou **lei federal**, ou lhes nega vigência |
+| declara a **inconstitucionalidade** de tratado ou lei federal | dá à lei federal **interpretação divergente** da de outro tribunal |
+| julga válida **lei ou ato** local contestado em face da **Constituição** | julga válido **ato** de governo local contestado em face de **lei federal** |
+| julga válida **lei local** contestada em face de **lei federal** | |
+
+:::pegadinha Lei local e ato local
+Os dois se discutem *em face de lei federal*, mas em tribunais diferentes. **Lei** local contra lei federal: **STF**, porque é preciso saber **quem podia legislar**, assunto da Constituição. **Ato** local contra lei federal: **STJ**.
+:::
+
+:::macete Lei com lei, Supremo; ato com lei, Justiça
+**Lei** local x **lei** federal: **STF**. **Ato** local x **lei** federal: **STJ**.
+:::
+
+Cada um tem também um **filtro**:
+
+| | **Repercussão geral** | **Relevância** |
+|---|---|---|
+| Recurso | extraordinário | especial |
+| Tribunal | **STF** | **STJ** |
+| Para **recusar** | **2/3** dos membros | **2/3** do órgão competente |
+| Presunção | casos fixados em lei | **ações penais**, **improbidade**, causas acima de **500** salários mínimos, inelegibilidade e outros |
+| Origem | EC nº **45/2004** | EC nº **125/2022** e Lei nº **15.484/2026** |
+
+:::atencao O filtro do STJ agora vale
+A relevância entrou na Constituição em **2022**, mas dependia de lei. A **Lei nº 15.484**, de agosto de **2026**, criou o art. **1.035-A** do Código de Processo Civil. Quem recorre deve demonstrá-la em **tópico específico**. Nas hipóteses do art. 105, § 3º, como as **ações penais**, ela é **presumida**.
+:::
+
+:::exemplo A lei do DF e a lei da União
+Uma **lei** do DF trata de assunto que a União já regulou. O TJDFT a considera **válida**. Quem discorda leva o caso ao **STF**. Se, em vez da lei, a disputa fosse sobre uma **portaria** do DF contrária à lei federal, o caminho seria o **STJ**.
+:::
+
+- O recurso extraordinário cabe até contra decisão de **turma recursal** dos juizados. O **especial**, **não**: a Constituição exige decisão de **TRF** ou de **TJ** (Súmula **203** do STJ).
+
+:::cp ce
+Cabe recurso extraordinário contra decisão que julga válida lei local contestada em face de lei federal.
+= C | Certo. É o art. 102, III, d. O recurso especial é cabível quando se trata de ato de governo local, e não de lei.
+:::
+
+:::cp ce
+Nas ações penais, presume-se a relevância da questão discutida no recurso especial.
+= C | Certo. É o art. 105, § 3º, I, da Constituição, repetido no art. 1.035-A, § 4º, do Código de Processo Civil.
+:::
+
+:::cp ce
+Cabe recurso especial contra decisão de turma recursal dos juizados especiais.
+= E | Errado. O art. 105, III, exige decisão de Tribunal Regional Federal ou de Tribunal de Justiça. É o sentido da Súmula 203 do STJ.
+:::
+
+# Súmula vinculante
+
+:::doc Constituição, art. 103-A
+O **Supremo Tribunal Federal** poderá, de **ofício** ou por **provocação**, mediante decisão de **dois terços** dos seus membros, após **reiteradas decisões** sobre matéria **constitucional**, aprovar **súmula** que, a partir de sua **publicação** na imprensa oficial, terá **efeito vinculante** em relação aos demais órgãos do **Poder Judiciário** e à **administração pública** direta e indireta, nas esferas federal, estadual e municipal, bem como proceder à sua **revisão** ou **cancelamento** [...]
+:::
+
+| Requisito | Detalhe |
+|---|---|
+| Quem edita | **só** o **STF** |
+| Quórum | **2/3**: **oito** Ministros |
+| Matéria | **constitucional** |
+| Antes dela | decisões **reiteradas** e controvérsia **atual** que gere insegurança |
+| Quem pode provocar | os legitimados da **ADI** e outros previstos em **lei** |
+
+:::pegadinha Quem não fica vinculado
+A súmula vincula o **Judiciário** e a **Administração**. **Não** vincula o **Legislativo**, na função de fazer leis, nem o próprio **STF**, que pode revê-la.
+:::
+
+:::exemplo A algema e a súmula
+A **Súmula Vinculante 11** limita o uso de **algemas** e exige justificativa **por escrito**. Como vincula a **Administração**, o policial militar do DF precisa observá-la, embora ela não seja uma lei.
+:::
+
+- Contra ato ou decisão que a **contrarie**, cabe **reclamação** ao **STF** (§ 3º). Se for ato **administrativo**, o STF o **anula**. Se for decisão **judicial**, ele a **cassa** e manda proferir outra.
+
+:::macete Oito em onze
+**Dois terços** de **onze** dá mais de **sete**: são **oito** votos.
+:::
+
+:::cp ce
+Qualquer Tribunal Superior pode editar súmula com efeito vinculante para a administração pública.
+= E | Errado. A competência do art. 103-A é exclusiva do STF, por decisão de dois terços de seus membros e em matéria constitucional.
+:::
+
+:::cp ce
+Cabe reclamação ao STF contra ato administrativo que contrarie súmula vinculante.
+= C | Certo. É o art. 103-A, § 3º. Julgada procedente a reclamação, o ato administrativo será anulado.
+:::
+
+# Resumo em pontos-chave
+
+- **RE:** STF, Constituição, repercussão geral.
+- **REsp:** STJ, lei federal, relevância (Lei nº 15.484/2026).
+- **Ordinário:** decisões denegatórias e crime político (STF).
+- **Lei local x lei federal:** STF. **Ato local x lei federal:** STJ.
+- **Prova:** não se reexamina em RE nem em REsp.
+- **Súmula vinculante:** STF, 2/3, matéria constitucional.
+- **Descumprimento:** reclamação ao STF.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A demonstração da repercussão geral é exigida no recurso extraordinário.
+= C | Certo. É o art. 102, § 3º. O STF só pode recusar o recurso, por esse motivo, com dois terços de seus membros.
+:::
+
+:::cp me
+Tribunais dão interpretações diferentes ao mesmo artigo do Código Penal. A uniformização cabe ao
+a) Supremo Tribunal Federal, em recurso extraordinário.
+b) Conselho Nacional de Justiça, por resolução.
+c) Senado Federal, por resolução.
+d) Superior Tribunal de Justiça, em recurso especial.
+e) Superior Tribunal Militar, em apelação.
+= D | É o art. 105, III, c. O Código Penal é lei federal, e a sua uniformização é a função central do STJ.
+:::
+
+:::cp ce
+A súmula vinculante impede o Congresso Nacional de aprovar lei sobre o mesmo tema.
+= E | Errado. O efeito vinculante do art. 103-A alcança o Judiciário e a Administração, mas não a função de legislar.
+:::
+
+:::cp ce
+O recurso ordinário ao STJ em habeas corpus cabe quando a decisão do Tribunal de Justiça for denegatória.
+= C | Certo. É o art. 105, II, a. Se a ordem for concedida, não cabe recurso ordinário da parte contrária.
+:::
+
+:::cp ce
+A súmula vinculante é aprovada pela maioria absoluta dos Ministros do STF.
+= E | Errado. O art. 103-A exige dois terços dos membros, o que corresponde a oito Ministros.
+:::

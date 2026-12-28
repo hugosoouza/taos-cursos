@@ -1,0 +1,245 @@
+---
+id: pmd-const-9-a13
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 13
+total: 17
+rotulo: Aula
+titulo: Justiça Eleitoral
+tempo: 60
+objetivos: Conhecer os órgãos da Justiça Eleitoral ; Decorar a composição do TSE e dos TREs ; Aplicar as regras de mandato ; Saber quando cabe recurso
+cobre: 20838-9:13
+---
+# Introdução
+
+A Justiça Eleitoral é a única que **organiza** o evento, **fiscaliza** o evento e ainda **julga** a confusão do evento. E faz isso sem ter juiz próprio: todos são emprestados de outros lugares, por prazo certo.
+
+São os arts. **118 a 121**, curtos e cheios de números. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Quatro** órgãos: **TSE**, **TREs**, **Juízes** e **Juntas** Eleitorais.
+- **TSE:** **no mínimo 7** (3 do STF, 2 do STJ, 2 advogados).
+- **TRE:** **7** (2 desembargadores, 2 juízes de direito, 1 do TRF, 2 advogados).
+- Mandato de **2 anos**, no máximo **2 biênios** seguidos.
+- Organização e competência: **lei complementar**.
+:::
+
+# Os quatro órgãos
+
+| Órgão | Onde | Papel principal |
+|---|---|---|
+| **TSE** | Brasília, com jurisdição nacional | eleição **presidencial** e uniformização |
+| **TRE** | capital de cada **Estado** e **DF** | eleições de Governador, Senador e Deputados |
+| **Juiz Eleitoral** | **zona** eleitoral | alistamento e eleições **municipais** |
+| **Junta Eleitoral** | formada para cada eleição | **apuração** e diplomação nas eleições municipais |
+
+- No **DF** há **TRE**, mas **não** há eleição municipal.
+
+:::pegadinha Junta é órgão do Judiciário
+A **Junta Eleitoral** está no art. **118**, ao lado dos tribunais. É o único órgão da lista formado também por **cidadãos** que não são juízes, conforme o **Código Eleitoral**.
+:::
+
+:::pegadinha Zona não é órgão
+**Zona**, **seção** e **cartório** eleitoral são divisões administrativas. Os órgãos são só os **quatro** do art. 118.
+:::
+
+As funções vão além do julgamento:
+
+| Função | Exemplo |
+|---|---|
+| **Administrativa** | cadastro de eleitores, urnas, logística |
+| **Jurisdicional** | registro de candidatura, cassação, crimes eleitorais |
+| **Normativa** | **resoluções** do TSE, para dar cumprimento à lei |
+| **Consultiva** | respostas a **consultas** em tese |
+
+:::exemplo O PM no dia da votação
+No domingo da eleição, o policial militar do DF atua perto da seção e recebe orientações do **Juiz Eleitoral** sobre a ordem dos trabalhos. A força armada fica a **cem metros** da seção e só se aproxima ou entra por ordem do **presidente da mesa** (Código Eleitoral, art. **141**).
+:::
+
+:::cp me
+É órgão da Justiça Eleitoral, conforme o art. 118 da Constituição,
+a) a zona eleitoral.
+b) o Ministério Público Eleitoral.
+c) a Junta Eleitoral.
+d) o partido político.
+e) o cartório eleitoral.
+= C | São órgãos o TSE, os TREs, os Juízes Eleitorais e as Juntas Eleitorais. O Ministério Público Eleitoral pertence ao Ministério Público.
+:::
+
+:::cp ce
+As Juntas Eleitorais são órgãos da Justiça Eleitoral.
+= C | Certo. É o art. 118, IV. Elas têm papel ligado principalmente à apuração dos votos.
+:::
+
+# Quem compõe o TSE
+
+| Quantos | De onde vêm | Como chegam |
+|---|---|---|
+| **3** | Ministros do **STF** | **eleição**, por voto secreto |
+| **2** | Ministros do **STJ** | **eleição**, por voto secreto |
+| **2** | **advogados**, de lista de **seis** nomes feita pelo **STF** | **nomeação** pelo **Presidente** da República |
+
+
+| Cargo no TSE | Quem ocupa |
+|---|---|
+| **Presidente** e **Vice** | Ministros do **STF** |
+| **Corregedor** Eleitoral | Ministro do **STJ** |
+
+:::macete 3 - 2 - 2
+**Três** do **STF**, **dois** do **STJ**, **dois** da **advocacia**. O **STF** preside, o **STJ** corrige.
+:::
+
+:::pegadinha Quem indica o advogado não é a OAB
+A lista de seis nomes é feita pelo **STF**, e não pela OAB. Também **não** passa pelo **Senado**.
+:::
+
+:::pegadinha Mínimo de sete no TSE
+O art. 119 fala em **no mínimo** sete membros. Para o TRE, o art. 120 traz a composição **fechada**, que soma **sete**.
+:::
+
+:::cp ce
+Os dois advogados que integram o TSE são indicados em lista elaborada pela Ordem dos Advogados do Brasil.
+= E | Errado. A indicação é feita pelo STF, e a nomeação, pelo Presidente da República (art. 119, II).
+:::
+
+:::cp me
+O Corregedor Eleitoral do Tribunal Superior Eleitoral é escolhido entre os
+a) Ministros do Supremo Tribunal Federal.
+b) advogados de notável saber jurídico.
+c) desembargadores dos Tribunais Regionais Eleitorais.
+d) Ministros do Superior Tribunal de Justiça.
+e) Ministros do Tribunal Superior do Trabalho.
+= D | É o art. 119, parágrafo único. A Presidência e a Vice-Presidência cabem a Ministros do STF.
+:::
+
+# Quem compõe o TRE
+
+| Quantos | De onde vêm | Quem escolhe |
+|---|---|---|
+| **2** | **desembargadores** do TJ | o **TJ**, por eleição secreta |
+| **2** | **juízes de direito** | o **TJ**, por eleição secreta |
+| **1** | juiz do **TRF** ou, onde não houver sede, **juiz federal** | o **TRF** |
+| **2** | **advogados**, de lista de **seis** nomes feita pelo **TJ** | o **Presidente** da República |
+
+
+- **Presidente** e **Vice** do TRE: os **desembargadores**.
+
+:::macete 2 - 2 - 1 - 2
+**D**ois **d**esembargadores, dois juízes de **direito**, **um** federal, dois **advogados**.
+:::
+
+:::exemplo O TRE do Distrito Federal
+Como **Brasília** é sede do **TRF da 1ª Região**, a vaga federal do TRE do DF é ocupada por juiz do próprio **TRF**. As vagas da Justiça local são de desembargadores e juízes do **TJDFT**.
+:::
+
+:::pegadinha O Governador não nomeia
+Mesmo no **TRE**, que fica no Estado, os advogados são nomeados pelo **Presidente da República**. A Justiça Eleitoral pertence à **União**.
+:::
+
+:::cp ce
+Os advogados que integram os Tribunais Regionais Eleitorais são nomeados pelo Governador do Estado.
+= E | Errado. O art. 120, § 1º, III, atribui a nomeação ao Presidente da República, a partir de seis nomes indicados pelo Tribunal de Justiça.
+:::
+
+:::cp ce
+O Presidente do Tribunal Regional Eleitoral é eleito entre os desembargadores.
+= C | Certo. É o art. 120, § 2º, que se aplica também à Vice-Presidência.
+:::
+
+# Mandato e garantias
+
+:::doc Constituição, art. 121, §§ 1º e 2º
+§ 1º Os membros dos tribunais, os juízes de direito e os integrantes das juntas eleitorais, no exercício de suas funções, e no que lhes for aplicável, gozarão de **plenas garantias** e serão **inamovíveis**. § 2º Os juízes dos tribunais eleitorais, **salvo motivo justificado**, servirão por **dois anos**, no mínimo, e **nunca** por mais de **dois biênios consecutivos** [...]
+:::
+
+| Regra | Conteúdo |
+|---|---|
+| Tempo mínimo | **2** anos |
+| Tempo máximo | **2** biênios seguidos: **4** anos |
+| Substitutos | escolhidos na **mesma** ocasião e pelo **mesmo** processo |
+| Organização e competência | **lei complementar** (art. 121, caput) |
+
+:::pegadinha Não há vitaliciedade eleitoral
+O membro do TSE ou do TRE tem **mandato**. A vitaliciedade que o juiz possui é a do **cargo de origem**, e não a da função eleitoral.
+:::
+
+:::exemplo Quatro anos e adeus
+Uma advogada serviu ao TRE por **dois biênios** seguidos. Não pode ser reconduzida para o terceiro **consecutivo**. A regra evita que a mesma pessoa decida todas as eleições de uma região.
+:::
+
+:::cp ce
+Os juízes dos tribunais eleitorais podem servir por três biênios consecutivos.
+= E | Errado. O art. 121, § 2º, limita a permanência a dois biênios consecutivos.
+:::
+
+# Quando cabe recurso
+
+| Decisão do | Regra | Exceções |
+|---|---|---|
+| **TSE** | **irrecorrível** | contrariar a **Constituição**; **negar** *habeas corpus* ou mandado de segurança |
+| **TRE** | recurso só em **cinco** casos | contra a Constituição ou a lei; **divergência** entre tribunais; **inelegibilidade** ou expedição de diploma em eleição federal ou estadual; perda de **diploma** ou mandato federal ou estadual; **negar** *habeas corpus*, mandado de segurança, *habeas data* ou mandado de injunção |
+
+- Do TSE, o recurso vai ao **STF**. Do TRE, ao **TSE**.
+
+:::macete Recorre quem teve o remédio negado
+Tanto no TSE quanto no TRE, decisão que **nega** *habeas corpus* ou mandado de segurança abre recurso.
+:::
+
+:::pegadinha Quem julga o crime eleitoral
+Crime eleitoral é julgado pela Justiça **Eleitoral**, e, para o STF, os crimes **comuns conexos** vão junto. O **militar** que comete crime eleitoral também responde ali.
+:::
+
+:::cp ce
+São irrecorríveis as decisões do TSE, salvo as que contrariarem a Constituição e as denegatórias de habeas corpus ou mandado de segurança.
+= C | Certo. É o art. 121, § 3º. O recurso, nesses casos, é dirigido ao STF.
+:::
+
+# Resumo em pontos-chave
+
+- **Órgãos:** TSE, TREs, Juízes e Juntas.
+- **TSE:** 3 do STF, 2 do STJ e 2 advogados.
+- **TRE:** 2 desembargadores, 2 juízes de direito, 1 federal e 2 advogados.
+- **Advogados:** nomeados pelo Presidente da República.
+- **Mandato:** 2 anos, até 2 biênios seguidos.
+- **Competência:** lei complementar.
+- **Recursos:** exceção no TSE e cinco casos no TRE.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Lei complementar disporá sobre a organização e a competência dos tribunais e juízes eleitorais.
+= C | Certo. É o art. 121, caput, que menciona também as juntas eleitorais.
+:::
+
+:::cp me
+O Tribunal Superior Eleitoral compõe-se, no mínimo, de
+a) cinco membros.
+b) sete membros.
+c) onze membros.
+d) quinze membros.
+e) trinta e três membros.
+= B | É o art. 119. São três Ministros do STF, dois do STJ e dois advogados.
+:::
+
+:::cp ce
+O Presidente do TSE é escolhido entre os Ministros do Superior Tribunal de Justiça.
+= E | Errado. O art. 119, parágrafo único, reserva a Presidência e a Vice-Presidência a Ministros do STF. Do STJ sai o Corregedor.
+:::
+
+:::cp ce
+Haverá um Tribunal Regional Eleitoral na capital de cada Estado e no Distrito Federal.
+= C | Certo. É o art. 120, caput. O Distrito Federal tem o seu próprio tribunal eleitoral.
+:::
+
+:::cp ce
+Os integrantes das juntas eleitorais não gozam de garantias no exercício das funções.
+= E | Errado. O art. 121, § 1º, assegura a eles plenas garantias, no que for aplicável, e a inamovibilidade.
+:::

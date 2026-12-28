@@ -1,0 +1,236 @@
+---
+id: pmd-const-9-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 05
+total: 17
+rotulo: Aula
+titulo: Autonomia dos tribunais, juizados e reserva de plenário
+tempo: 60
+objetivos: Distinguir autonomia administrativa e financeira ; Saber o que o tribunal decide sozinho e o que depende de lei ; Aplicar a reserva de plenário ; Conhecer os juizados e a justiça de paz
+cobre: 20838-9:5
+---
+# Introdução
+
+Imagine um juiz que precisasse pedir ao Governador o papel da impressora antes de julgar o próprio Governador. A **autonomia** existe para evitar essa cena: o Judiciário cuida da própria casa e do próprio orçamento.
+
+São os arts. **96 a 99**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- O tribunal **elege** seus dirigentes e faz o **regimento**.
+- **Criar** cargo e **mudar** número de membros: precisa de **lei**.
+- Orçamento: o tribunal **elabora a proposta**, dentro da **LDO**.
+- **Reserva de plenário:** **maioria absoluta** para declarar lei inconstitucional.
+- **Juiz de paz:** **eleito**, mandato de **4** anos, **sem** jurisdição.
+:::
+
+# Autonomia administrativa
+
+| O tribunal faz **sozinho** (art. 96, I) | Depende de **lei**, por proposta dele (art. 96, II) |
+|---|---|
+| **Eleger** os órgãos diretivos | **Criar** e extinguir **cargos** |
+| Elaborar o **regimento interno** | Fixar a **remuneração** |
+| Organizar **secretarias** e serviços | **Alterar o número** de membros dos tribunais **inferiores** |
+| **Prover** cargos de juiz e de servidor | **Criar** ou extinguir tribunais **inferiores** |
+| Conceder **licenças** e **férias** | Alterar a **organização** e a **divisão** judiciárias |
+
+:::macete Mexeu no bolso ou no mapa, pede lei
+**Dinheiro** (cargo e remuneração) e **mapa** (divisão judiciária e número de membros): **lei**. A rotina da casa, o tribunal resolve por **ato próprio**.
+:::
+
+:::pegadinha Quem propõe não é o Governador
+O projeto de lei que cria cargo no TJ é de iniciativa do próprio **Tribunal de Justiça**. Se um Deputado ou o Governador o apresentar, há **vício de iniciativa**.
+:::
+
+:::atencao Eleição nos tribunais muito grandes
+A **EC nº 134/2024** criou regra para os Tribunais de Justiça com **mais de 170** desembargadores em exercício: os dirigentes são eleitos pelo **Pleno**, por maioria **absoluta** e voto **secreto**, para mandato de **2** anos, com **uma** recondução.
+:::
+
+:::cp ce
+O Tribunal de Justiça pode criar cargos para os seus serviços auxiliares por meio de resolução.
+= E | Errado. A criação de cargos depende de lei, proposta pelo próprio tribunal ao Poder Legislativo (art. 96, II, b).
+:::
+
+:::cp ce
+Compete privativamente aos tribunais eleger seus órgãos diretivos e elaborar seus regimentos internos.
+= C | Certo. É o art. 96, I, a. O regimento deve respeitar as normas de processo e as garantias das partes.
+:::
+
+# Autonomia financeira
+
+:::doc Constituição, art. 99, caput e § 1º
+Ao Poder Judiciário é assegurada **autonomia administrativa e financeira**. § 1º Os tribunais elaborarão suas **propostas orçamentárias** dentro dos limites estipulados **conjuntamente** com os demais Poderes na **lei de diretrizes orçamentárias**.
+:::
+
+| Quem encaminha a proposta | Âmbito |
+|---|---|
+| Presidentes do **STF** e dos **Tribunais Superiores** | **União** |
+| Presidentes dos **Tribunais de Justiça** | **Estados** e **DF e Territórios** |
+
+| Se o tribunal | O Executivo |
+|---|---|
+| **Não** envia a proposta no prazo | usa os valores da lei orçamentária **vigente**, ajustados à LDO (§ 3º) |
+| Envia **fora dos limites** da LDO | faz os **ajustes** necessários (§ 4º) |
+
+- O dinheiro chega em **duodécimos**, até o dia **20** de cada mês (art. 168).
+
+:::pegadinha Elabora a proposta, não a lei
+O tribunal **propõe**. O orçamento é aprovado pelo **Legislativo**, como o de todos. E o Executivo só pode cortar a proposta do Judiciário quando ela **desrespeita** a LDO.
+:::
+
+:::exemplo Proposta dentro do limite
+O tribunal envia proposta que respeita a **LDO**. O Governador acha o valor alto e o reduz antes de mandar o projeto à Assembleia. **Não pode.** Deve encaminhar a proposta como veio. Se quiser, discute com o **Legislativo**.
+:::
+
+:::cp me
+Se o tribunal não encaminhar a proposta orçamentária no prazo da lei de diretrizes orçamentárias, o Poder Executivo
+a) deixará o Judiciário sem orçamento no ano seguinte.
+b) elaborará livremente a proposta do tribunal.
+c) considerará os valores aprovados na lei orçamentária vigente, ajustados aos limites.
+d) pedirá intervenção federal.
+e) aplicará multa ao Presidente do tribunal.
+= C | É o art. 99, § 3º, solução que evita a paralisação dos serviços da Justiça.
+:::
+
+# Reserva de plenário
+
+:::doc Constituição, art. 97
+Somente pelo voto da **maioria absoluta** de seus membros ou dos membros do respectivo **órgão especial** poderão os **tribunais** declarar a **inconstitucionalidade** de lei ou ato normativo do Poder Público.
+:::
+
+| Situação | Precisa do Plenário? |
+|---|---|
+| **Turma** ou câmara quer declarar a lei **inconstitucional** | **sim** |
+| **Juiz de primeiro grau** deixa de aplicar lei inconstitucional | **não**, a regra é dos **tribunais** |
+| Órgão do tribunal reconhece que a lei é **constitucional** | **não** |
+| Já existe decisão do **Plenário** do tribunal ou do **STF** sobre o tema | **não** |
+
+:::juris Súmula Vinculante 10
+Viola a cláusula de reserva de plenário a decisão de **órgão fracionário** de tribunal que, embora **não declare expressamente** a inconstitucionalidade de lei ou ato normativo do poder público, **afasta sua incidência**, no todo ou em parte.
+:::
+
+:::exemplo O drible da Turma
+Uma Turma do tribunal acha a lei inconstitucional, mas não diz isso: apenas escreve que ela *não se aplica ao caso*. O efeito é o mesmo. A decisão viola o art. **97** e pode ser cassada pelo **STF**, em **reclamação**.
+:::
+
+:::macete Tribunal precisa de maioria, juiz decide sozinho
+Parece estranho, mas é assim: o juiz de primeiro grau pode afastar a lei **sozinho**. O **tribunal** precisa da **maioria absoluta** do Pleno ou do órgão especial.
+:::
+
+:::cp ce
+Órgão fracionário de tribunal pode afastar a incidência de lei, no todo ou em parte, desde que não declare expressamente a sua inconstitucionalidade.
+= E | Errado. A Súmula Vinculante 10 considera essa prática violação da reserva de plenário do art. 97.
+:::
+
+:::cp ce
+O juiz de primeiro grau pode deixar de aplicar lei que considere inconstitucional.
+= C | Certo. O controle difuso cabe a qualquer juiz. A reserva de plenário do art. 97 se dirige aos tribunais.
+:::
+
+# Juizados e justiça de paz
+
+| | **Juizados especiais** | **Justiça de paz** |
+|---|---|---|
+| Quem atua | juízes **togados**, ou togados e **leigos** | **cidadãos eleitos** |
+| O que faz | causas cíveis de **menor complexidade** e infrações penais de **menor potencial ofensivo** | **casamentos**, habilitação e **conciliação** |
+| Jurisdição | **sim** | **não** |
+| Recurso | **turma** de juízes de **primeiro grau** | |
+| Mandato | | **4 anos**, voto direto, universal e secreto |
+| Remuneração | | **sim** |
+
+- Procedimento dos juizados: **oral** e **sumaríssimo**, com **transação** nos casos da lei.
+- **Custas e emolumentos** vão **exclusivamente** para o custeio dos serviços da Justiça (art. 98, § 2º).
+
+:::pegadinha Juiz de paz não julga
+Ele celebra casamento e **concilia**, **sem** caráter jurisdicional. Também não faz concurso: a Constituição prevê **eleição**.
+:::
+
+:::exemplo Som alto e termo circunstanciado
+Uma ocorrência de infração de **menor potencial ofensivo** termina em **termo circunstanciado**. O caso vai ao **Juizado Especial Criminal**, onde pode haver acordo. Se houver recurso, quem julga é uma **turma recursal**, e não o Tribunal de Justiça.
+:::
+
+:::cp me
+A justiça de paz, conforme a Constituição, é composta de
+a) cidadãos eleitos pelo voto direto, universal e secreto, com mandato de quatro anos.
+b) juízes de carreira, aprovados em concurso.
+c) advogados indicados pela OAB, com mandato de dois anos.
+d) servidores do tribunal designados pelo Presidente.
+e) membros do Ministério Público aposentados.
+= A | É o art. 98, II, que lhe atribui a celebração de casamentos e funções conciliatórias, sem caráter jurisdicional.
+:::
+
+# O caso do TJDFT
+
+O tribunal que julga no DF tem a mesma autonomia, mas pertence à **União** (art. 21, XIII). Isso muda três respostas:
+
+| Pergunta | TJ de um Estado | **TJDFT** |
+|---|---|---|
+| Quem aprova a lei que cria cargos? | **Assembleia** Legislativa | **Congresso Nacional** |
+| Quem sanciona? | **Governador** | **Presidente** da República |
+| De onde sai o dinheiro? | orçamento do **Estado** | orçamento da **União** |
+
+- O TJDFT tem **48** desembargadores, conforme a lei federal que organiza a Justiça do DF (Lei nº **11.697/2008**, art. 4º).
+
+:::pegadinha A CLDF não faz lei sobre o TJDFT
+A **Câmara Legislativa** não pode criar vara, cargo ou despesa para o TJDFT. A organização judiciária do DF é competência **privativa da União** (art. 22, XVII).
+:::
+
+:::exemplo A nova vara
+O DF cresce, e falta juiz em uma região administrativa. O **TJDFT** propõe a mudança, o **Congresso** aprova a lei, e o **Presidente** a sanciona. O Governador e a CLDF podem **pedir**, mas não decidem.
+:::
+
+:::cp ce
+Compete à Câmara Legislativa aprovar a lei que cria cargos de juiz no Tribunal de Justiça do Distrito Federal e dos Territórios.
+= E | Errado. A organização judiciária do Distrito Federal é matéria privativa da União (art. 22, XVII). A lei é federal, por proposta do próprio Tribunal.
+:::
+
+# Resumo em pontos-chave
+
+- **Sozinho:** dirigentes, regimento, secretarias, licenças.
+- **Por lei:** cargos, remuneração, número de membros e divisão judiciária.
+- **Orçamento:** proposta própria, dentro da LDO; duodécimos até o dia 20.
+- **Reserva de plenário:** maioria absoluta do Pleno ou do órgão especial.
+- **Súmula Vinculante 10:** afastar a lei sem declarar também viola a regra.
+- **Juizados:** menor complexidade e menor potencial ofensivo.
+- **Juiz de paz:** eleito, 4 anos, sem jurisdição.
+- **TJDFT:** autonomia igual, com lei e orçamento da União.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Ao Poder Judiciário é assegurada autonomia administrativa e financeira.
+= C | Certo. É o art. 99. A autonomia protege a independência das decisões contra pressões dos outros Poderes.
+:::
+
+:::cp ce
+As custas e os emolumentos podem ser destinados a despesas gerais do Estado.
+= E | Errado. O art. 98, § 2º, determina a destinação exclusiva ao custeio dos serviços ligados às atividades específicas da Justiça.
+:::
+
+:::cp me
+A declaração de inconstitucionalidade de lei por tribunal exige o voto
+a) de dois terços dos membros do tribunal.
+b) da maioria absoluta dos membros do tribunal ou do respectivo órgão especial.
+c) da maioria simples da turma julgadora.
+d) da unanimidade do órgão especial.
+e) de três quintos dos juízes presentes.
+= B | É o art. 97, conhecido como cláusula de reserva de plenário. A turma e a câmara são órgãos fracionários e não têm esse poder.
+:::
+
+:::cp ce
+Compete ao Governador propor à Assembleia Legislativa a criação de cargos de juiz.
+= E | Errado. A iniciativa é do Tribunal de Justiça (art. 96, II, b), em respeito à autonomia do Judiciário.
+:::
+
+:::cp ce
+Os recursos dos juizados especiais podem ser julgados por turmas de juízes de primeiro grau.
+= C | Certo. É o art. 98, I. São as turmas recursais, que não se confundem com as turmas dos tribunais.
+:::
