@@ -1,0 +1,252 @@
+---
+id: pmd-pen-1-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 02
+total: 21
+rotulo: Aula
+titulo: Sujeitos e objetos do crime
+tempo: 60
+objetivos: Identificar quem pode praticar e quem pode sofrer o crime ; Entender a responsabilidade penal da pessoa jurídica ; Separar sujeito passivo formal e material ; Distinguir objeto jurídico de objeto material
+cobre: 975-1:2
+---
+# Introdução
+
+Todo crime tem um elenco. Alguém age, alguém sofre, alguma coisa é atingida e, por trás de tudo, existe um **bem** que a lei quis proteger. Separar esses quatro papéis parece burocracia, mas é o que permite responder se cabe crime contra empresa, contra morto, contra animal ou contra si mesmo.
+
+A aula trata dos **sujeitos** (ativo e passivo) e dos **objetos** (jurídico e material). O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Sujeito ativo**: quem pratica a infração. Em regra, a **pessoa física**.
+- **Pessoa jurídica** responde por crime **ambiental**, sem precisar da dupla imputação.
+- **Sujeito passivo formal** (ou constante): o **Estado**, em todos os crimes.
+- **Sujeito passivo material** (ou eventual): o titular do bem atingido.
+- **Objeto jurídico** é o bem protegido; **objeto material** é a pessoa ou coisa sobre a qual recai a conduta.
+- **Morto** e **animal** não são vítimas no sentido penal.
+:::
+
+# Sujeito ativo
+
+É quem realiza a conduta descrita na lei ou concorre para ela. Entram os **autores**, os **coautores** e os **partícipes**. Só a pessoa humana pratica conduta com vontade, e por isso a regra é a **pessoa física**. O nome muda conforme a fase do caso:
+
+| Fase | Como a pessoa é chamada |
+|---|---|
+| Investigação | **investigado** ou **indiciado** |
+| Depois da denúncia ou queixa recebida | **acusado**, **réu** ou, na ação privada, **querelado** |
+| Depois da condenação | **condenado** ou, na execução, **apenado** |
+
+## Quem pode ser autor de cada crime
+
+| Espécie | Exigência | Exemplo |
+|---|---|---|
+| **Comum** | nenhuma: qualquer pessoa | homicídio, furto, roubo |
+| **Próprio** | uma **qualidade** especial do agente | peculato (funcionário público) |
+| **De mão própria** | só a própria pessoa executa, **sem substituto** | falso testemunho |
+
+:::exemplo O funcionário e o amigo dele
+Uma servidora desvia dinheiro da repartição com ajuda de um amigo que **não** é servidor e **sabe** que ela é. Os dois respondem por **peculato**. A condição de funcionário é **elementar** do crime e, pelo art. **30** do Código Penal, comunica-se a quem participa.
+:::
+
+# A pessoa jurídica pode cometer crime?
+
+A Constituição trata do assunto em dois lugares:
+
+| Dispositivo | Matéria | Já existe lei com crime para a empresa? |
+|---|---|---|
+| Art. **225, § 3º** | condutas lesivas ao **meio ambiente** | **sim**: Lei nº 9.605/1998, art. 3º |
+| Art. **173, § 5º** | atos contra a **ordem econômica e financeira** e a **economia popular** | não há lei com pena **criminal** para a pessoa jurídica |
+
+:::doc Lei nº 9.605/1998, art. 3º
+As pessoas jurídicas serão responsabilizadas **administrativa, civil e penalmente** conforme o disposto nesta Lei, nos casos em que a infração seja cometida por decisão de seu **representante legal ou contratual**, ou de seu **órgão colegiado**, no **interesse ou benefício** da sua entidade.
+:::
+
+São dois requisitos somados: **quem decidiu** (o comando da empresa) e **para quem** (em proveito dela). Se um empregado polui por conta própria, para resolver um problema pessoal, a empresa não responde criminalmente.
+
+:::juris Fim da dupla imputação obrigatória
+O STF (RE **548.181**) decidiu que a pessoa jurídica pode ser processada por crime ambiental **mesmo sem** que a pessoa física responsável seja acusada junto. O STJ, que exigia a presença dos dois, passou a seguir esse entendimento.
+:::
+
+As penas da pessoa jurídica são adequadas a ela: **multa**, **restritivas de direitos** (como suspensão de atividades) e **prestação de serviços à comunidade** (Lei nº 9.605/1998, art. 21). Prisão, por razões que dispensam explicação, não está na lista.
+
+:::cp me
+Uma empresa lançou resíduos tóxicos em um rio por decisão da diretoria, para economizar no tratamento. O Ministério Público denunciou apenas a empresa. Segundo o STF, a denúncia
+a) é admissível, porque não se exige a acusação conjunta da pessoa física.
+b) é inviável, porque pessoa jurídica não pratica crime.
+c) é inviável, porque se exige a acusação conjunta do diretor.
+d) é admissível somente se a empresa for pública.
+e) é admissível, mas apenas para aplicar pena de detenção.
+= A | A Constituição autoriza a responsabilidade penal da pessoa jurídica no crime ambiental, e o RE 548.181 dispensou a dupla imputação. A pena, porém, tem de ser compatível: multa, restritivas ou prestação de serviços.
+:::
+
+:::cp ce
+A pessoa jurídica pode responder criminalmente por homicídio culposo de empregado.
+= E | Errado. A Constituição só autorizou crime de pessoa jurídica nas matérias dos arts. 225, § 3º, e 173, § 5º, e a lei só regulou o ambiental. Pela morte do empregado respondem as pessoas físicas responsáveis.
+:::
+
+# Sujeito passivo
+
+É o **titular do bem** ofendido. Existem dois ao mesmo tempo:
+
+| Sujeito passivo | Outros nomes | Quem é |
+|---|---|---|
+| **Formal** | constante, mediato, geral | o **Estado**, que tem a lei desobedecida |
+| **Material** | eventual, imediato, particular | a pessoa que teve o **bem** atingido |
+
+No furto de uma bicicleta, o Estado é o sujeito passivo **formal**, e o dono da bicicleta é o **material**. No peculato, o Estado ocupa **as duas** posições, porque o patrimônio atingido também é dele.
+
+## Quem pode ser vítima
+
+| Situação | Pode ser sujeito passivo? |
+|---|---|
+| **Pessoa jurídica** | sim, no que for compatível: furto, dano, **difamação** |
+| **Nascituro** | sim, no **aborto** |
+| **Coletividade** | sim, nos crimes **vagos** (sem personalidade jurídica): tráfico, por exemplo |
+| **Morto** | **não**: não é titular de direitos |
+| **Animal** | **não**: é o objeto material; a vítima é a coletividade |
+
+:::pegadinha Calúnia contra morto e destruição de cadáver
+O Código Penal pune a **calúnia contra os mortos** (art. 138, § 2º) e a **destruição de cadáver** (art. 211). Isso não transforma o falecido em vítima. Para a doutrina, no primeiro caso a vítima é a **família**, interessada na memória. No segundo, é a **coletividade** e, com ela, a família.
+:::
+
+:::exemplo Maus-tratos a um cão
+Uma pessoa espanca o próprio cão. Há crime do art. **32** da Lei nº 9.605/1998. O cão é o **objeto material**, porque a conduta recai sobre ele. A vítima, em termos técnicos, é a **coletividade**. O cachorro tem a proteção da lei, mas não assina a petição.
+:::
+
+## Ninguém é autor e vítima do mesmo crime
+
+O Direito Penal não pune quem só ofende bem **próprio**. Autolesão, sozinha, não é crime. Parece haver exceção em dois lugares, mas não há:
+
+- **Fraude contra seguro** (art. 171, § 2º, V): quem se machuca para receber a indenização é punido porque a vítima é a **seguradora**.
+- **Rixa** (art. 137): cada participante é autor da própria conduta e vítima da conduta **dos outros**.
+
+:::atencao Sujeito passivo e prejudicado são ideias diferentes
+**Prejudicado** é quem sofre dano patrimonial com o crime. No homicídio, a **vítima** é o morto. Os filhos que dependiam dele são **prejudicados** e podem pedir indenização.
+:::
+
+:::cp ce
+No crime de peculato, o Estado é ao mesmo tempo sujeito passivo formal e material.
+= C | Certo. Ele é sempre o sujeito passivo formal. Como o bem atingido é a administração pública, também ocupa a posição de titular do interesse violado.
+:::
+
+:::cp me
+Assinale a alternativa que indica corretamente quem pode ser sujeito passivo de crime.
+a) O morto, no crime de calúnia.
+b) O animal, no crime de maus-tratos.
+c) O próprio autor, na autolesão.
+d) A pessoa jurídica, no crime de furto.
+e) O cadáver, no crime de vilipêndio.
+= D | Empresa tem patrimônio e pode ser furtada. Morto e cadáver não são titulares de direitos. O animal é objeto material. Na autolesão, falta ofensa a bem de outra pessoa.
+:::
+
+# Objeto jurídico e objeto material
+
+| | Objeto **jurídico** | Objeto **material** |
+|---|---|---|
+| O que é | o **bem ou interesse** protegido | a **pessoa ou coisa** sobre a qual recai a conduta |
+| Dá para tocar? | não: é um valor | em regra, sim |
+| Existe em todo crime? | **sempre** | **nem sempre** |
+| No furto de um celular | o **patrimônio** | o **celular** |
+| No homicídio | a **vida** | a **pessoa** morta |
+| Na lesão corporal | a **integridade corporal** e a saúde | o corpo da vítima |
+
+:::macete Duas perguntas
+"**O que a lei quer proteger?**" leva ao objeto **jurídico**. "**Em cima de que o agente agiu?**" leva ao objeto **material**.
+:::
+
+## Crimes sem objeto material
+
+O **ato obsceno** (art. 233) ofende o pudor público sem recair sobre pessoa ou coisa determinada. O **falso testemunho** por afirmação oral também não recai sobre coisa alguma. O bem jurídico está lá, e o objeto material não.
+
+## Quando o objeto falta de vez
+
+Se o objeto material é **absolutamente impróprio**, o crime é **impossível** (CP, art. 17). Quem atira em quem já estava morto não comete homicídio, porque não havia vida para tirar.
+
+:::pegadinha Corpo de delito não é objeto material
+**Corpo de delito** é o conjunto de **vestígios** deixados pelo crime. Num homicídio a tiros, inclui o projétil, a mancha de sangue e o cadáver. O **objeto material** é só a pessoa atingida. **Instrumento** do crime é o meio usado, como a arma.
+:::
+
+## Crimes que protegem mais de um bem
+
+Quando a lei protege dois ou mais bens de uma vez, o crime é **pluriofensivo**. O **roubo** protege o **patrimônio** e, por causa da violência ou da grave ameaça, a **integridade** e a **liberdade** da pessoa. No **latrocínio**, entra a **vida**. O furto protege um só bem e é **monofensivo**.
+
+:::cp ce
+Todo crime tem objeto material.
+= E | Errado. O que existe em todo crime é o objeto jurídico. Há crimes sem pessoa ou coisa sobre a qual a conduta recaia, como o ato obsceno.
+:::
+
+:::cp me
+No furto de uma motocicleta pertencente a uma entregadora, o objeto jurídico, o objeto material e o sujeito passivo material são, respectivamente,
+a) a motocicleta, o patrimônio e o Estado.
+b) o patrimônio, a motocicleta e a entregadora.
+c) a entregadora, a motocicleta e o patrimônio.
+d) o patrimônio, a entregadora e a motocicleta.
+e) a motocicleta, a entregadora e o Estado.
+= B | O bem protegido é o patrimônio, a conduta recai sobre a motocicleta e a titular do bem é a entregadora. O Estado aparece como sujeito passivo formal.
+:::
+
+# Resumo em pontos-chave
+
+- **Sujeito ativo**: quem pratica ou concorre. Regra: pessoa física.
+- Crime **comum** (qualquer um), **próprio** (qualidade especial) e de **mão própria** (sem substituto).
+- **Pessoa jurídica**: crime **ambiental**, por decisão do comando e em benefício da entidade. Sem dupla imputação obrigatória (RE 548.181).
+- **Sujeito passivo formal**: Estado, sempre. **Material**: titular do bem.
+- Pessoa jurídica, nascituro e coletividade podem ser vítimas. **Morto** e **animal** não.
+- Ninguém é autor e vítima do mesmo crime. **Prejudicado** é quem sofre o prejuízo civil.
+- **Objeto jurídico**: bem protegido, sempre presente. **Objeto material**: pessoa ou coisa, nem sempre presente.
+- Corpo de delito são os **vestígios**.
+- Crime **pluriofensivo** atinge mais de um bem, como o roubo.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O sujeito passivo formal do crime de roubo é a pessoa que teve seus bens subtraídos.
+= E | Errado. Quem teve o bem subtraído é o sujeito passivo material. O formal, ou constante, é o Estado.
+:::
+
+:::cp me
+O bem ou interesse protegido pela norma penal recebe o nome de
+a) objeto material.
+b) corpo de delito.
+c) objeto jurídico.
+d) sujeito passivo eventual.
+e) instrumento do crime.
+= C | Todo crime tem um. O objeto material é a pessoa ou coisa atingida, e o corpo de delito são os vestígios.
+:::
+
+:::cp ce
+Particular que ajuda funcionário público a cometer peculato, conhecendo essa condição, também responde por peculato.
+= C | Certo. A condição de funcionário é elementar do crime e se comunica aos demais, na forma do art. 30 do Código Penal.
+:::
+
+:::cp me
+Crime vago é aquele em que
+a) a autoria não foi descoberta.
+b) o tipo penal usa expressões imprecisas.
+c) não existe bem jurídico protegido.
+d) a pena não está prevista em lei.
+e) o sujeito passivo é uma coletividade sem personalidade jurídica.
+= E | O exemplo clássico é o tráfico de drogas, que atinge a saúde pública. Autoria desconhecida não muda a classificação, e tipo impreciso é problema de taxatividade.
+:::
+
+:::cp ce
+A responsabilidade penal da pessoa jurídica por crime ambiental exclui a das pessoas físicas que participaram do fato.
+= E | Errado. O parágrafo único do art. 3º da Lei nº 9.605/1998 diz o contrário: a responsabilidade da pessoa jurídica não exclui a das pessoas físicas, autoras, coautoras ou partícipes.
+:::
+
+:::cp me
+Lúcia quebrou o próprio braço para receber o valor de um seguro. No crime de fraude para recebimento de indenização, a vítima é
+a) a própria Lúcia.
+b) a seguradora.
+c) o hospital que a atendeu.
+d) a família de Lúcia.
+e) o corretor que vendeu a apólice.
+= B | O art. 171, § 2º, V, do CP protege o patrimônio da seguradora. Lúcia não é punida pela autolesão, e sim pela fraude.
+:::

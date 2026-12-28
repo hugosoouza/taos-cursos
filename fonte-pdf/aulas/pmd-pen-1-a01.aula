@@ -1,0 +1,256 @@
+---
+id: pmd-pen-1-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 01
+total: 21
+rotulo: Aula
+titulo: Infração penal: crime e contravenção
+tempo: 60
+objetivos: Entender o que é o Direito Penal e para que serve ; Separar crime de contravenção penal ; Dominar as regras próprias das contravenções ; Conhecer os conceitos material, formal e analítico de crime
+cobre: 975-1:1
+---
+# Introdução
+
+O Direito Penal é a matéria que o policial leva no bolso. Antes de dar voz de prisão, alguém precisa responder a uma pergunta curta: isto que aconteceu é **infração penal**? Se for, ainda falta saber se é **crime** ou **contravenção**. A resposta muda a pena, o procedimento e até o que acontece com quem tentou e não conseguiu.
+
+Esta primeira aula monta o alicerce: o que é o Direito Penal, quais são as espécies de infração e como a doutrina define crime. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- O Brasil adota o sistema **bipartido** (ou dicotômico): **crime** (sinônimo de delito) e **contravenção penal**.
+- A diferença está na **pena**: crime tem **reclusão ou detenção**; contravenção tem **prisão simples ou multa**.
+- **Tentativa** de contravenção **não** é punida.
+- Contravenção se apura por **ação pública incondicionada**, regra da própria lei.
+- Limite de cumprimento: **40 anos** para crime e **5 anos** para prisão simples.
+- Porte de drogas para uso não tem pena de prisão e, mesmo assim, o STF já o tratou como crime.
+:::
+
+# O que é o Direito Penal
+
+O **Direito Penal** é o ramo do **direito público** que define as **infrações penais** e prevê as **sanções** correspondentes: **penas** e **medidas de segurança**. É a ferramenta mais pesada do Estado, porque alcança a liberdade da pessoa.
+
+Para a doutrina majoritária, a missão dele é **proteger bens jurídicos** essenciais: vida, integridade física, liberdade, patrimônio, dignidade sexual, administração pública. Conduta apenas feia, antipática ou imoral fica fora.
+
+| Expressão | O que significa |
+|---|---|
+| **Direito Penal objetivo** | o conjunto das normas penais em vigor |
+| **Direito Penal subjetivo** | o **direito de punir** do Estado (*jus puniendi*) |
+| **Direito Penal comum** | vale para todos: Código Penal e leis especiais |
+| **Direito Penal especial** | aplicado por Justiça especializada, como o **Penal Militar** |
+| **Direito Penal substantivo** | o próprio Direito Penal (material) |
+| **Direito Penal adjetivo** | nome antigo do **Processo Penal** |
+
+:::exemplo Mesmo autor, duas matérias
+Um soldado de folga furta o celular de um desconhecido no metrô: crime **comum**, do Código Penal. O mesmo soldado leva para casa um equipamento do quartel: crime **militar**, do Código Penal Militar. A pessoa é uma só. A matéria que você vai estudar para responder são duas.
+:::
+
+:::atencao O Estado tem o monopólio do direito de punir
+Mesmo quando a lei deixa a **ação penal** nas mãos da vítima (ação privada), ela recebe só o direito de **acusar**. O direito de **punir** continua sendo do Estado. Quem resolve castigar o ladrão por conta própria comete outro crime.
+:::
+
+# Crime e contravenção: a diferença que a lei dá
+
+O sistema brasileiro é **bipartido**. Infração penal é o gênero. Crime e contravenção são as duas espécies. O critério está na **Lei de Introdução ao Código Penal** (Decreto-Lei nº 3.914/1941), logo no art. 1º.
+
+:::doc Lei de Introdução ao Código Penal, art. 1º
+Considera-se crime a infração penal que a lei comina pena de **reclusão ou de detenção**, quer isoladamente, quer alternativa ou cumulativamente com a pena de multa; contravenção, a infração penal a que a lei comina, isoladamente, pena de **prisão simples ou de multa**, ou ambas, alternativa ou cumulativamente.
+:::
+
+O legislador olhou para a **pena**, e não para a essência da conduta. Por isso a doutrina diz que não existe diferença **ontológica** (de natureza) entre crime e contravenção. A diferença é de **grau**: a contravenção é a infração considerada menos grave, apelidada de **crime anão**.
+
+| | Crime | Contravenção |
+|---|---|---|
+| Pena privativa de liberdade | **reclusão** ou **detenção** | **prisão simples** |
+| Multa | nunca vem sozinha, pelo critério do art. 1º | pode ser a **única** pena |
+| Tentativa | em regra, **punida** (CP, art. 14, II) | **não punida** (LCP, art. 4º) |
+| Tempo máximo de cumprimento | **40 anos** (CP, art. 75) | **5 anos** (LCP, art. 10) |
+| Fato ocorrido no exterior | pode ser alcançado (CP, art. 7º) | **só** o praticado no Brasil (LCP, art. 2º) |
+| Ação penal | varia conforme o crime | **pública incondicionada** (LCP, art. 17) |
+| Elemento subjetivo | dolo ou culpa, conforme o tipo | a lei fala em ação ou omissão **voluntária** (LCP, art. 3º) |
+
+*LCP* é a **Lei das Contravenções Penais**, o Decreto-Lei nº **3.688/1941**.
+
+:::pegadinha Não punida não é impossível
+Dá para **tentar** praticar uma contravenção no mundo dos fatos: o sujeito arma o soco e é contido antes. O que a lei faz é declarar que essa tentativa **não é punível**. Item que troca "não é punível" por "é impossível de ocorrer" pede atenção.
+:::
+
+:::cp me
+Segundo o critério da Lei de Introdução ao Código Penal, distingue-se o crime da contravenção
+a) pela existência de violência na conduta.
+b) pelo valor do prejuízo causado à vítima.
+c) pela Justiça competente para julgar.
+d) pela presença de dolo ou de culpa.
+e) pela espécie de pena cominada.
+= E | O art. 1º olha só para a pena: reclusão ou detenção no crime, prisão simples ou multa na contravenção. Violência ou valor do dano não mudam a espécie da infração.
+:::
+
+:::cp ce
+A tentativa de contravenção penal é punida com a pena da contravenção consumada, reduzida de um a dois terços.
+= E | Errado. A redução de um a dois terços é a regra dos crimes (CP, art. 14, parágrafo único). O art. 4º da Lei das Contravenções diz que a tentativa de contravenção não é punível.
+:::
+
+# Contravenções que aparecem na rua
+
+| Contravenção | Artigo da LCP | Situação típica |
+|---|---|---|
+| **Vias de fato** | 21 | empurrão ou tapa que **não** deixa lesão |
+| **Perturbação do trabalho ou do sossego alheios** | 42 | som alto, algazarra |
+| **Jogo de azar** | 50 | exploração em lugar público ou aberto ao público |
+| **Exercício ilegal da profissão** | 47 | trabalhar sem preencher as condições da lei |
+| **Omissão de cautela com animais** | 31 | deixar solto animal perigoso |
+
+:::exemplo Empurrão, soco e o boletim
+Dois vizinhos discutem. Um empurra o outro, que não se machuca: **vias de fato**, contravenção. Se o empurrão tivesse causado um corte no braço, seria **lesão corporal**, crime do art. 129 do Código Penal. A mesma cena muda de espécie por causa do **resultado**.
+:::
+
+## Prisão simples
+
+A **prisão simples** tem três marcas no art. 6º da LCP:
+
+1. É cumprida **sem rigor penitenciário**.
+2. Em estabelecimento especial ou seção especial de prisão comum.
+3. Em regime **semiaberto ou aberto**. O fechado não existe para ela.
+
+O condenado a prisão simples fica sempre **separado** dos condenados a reclusão ou detenção.
+
+## Reincidência: a ordem importa
+
+O art. 63 do Código Penal fala em novo **crime** depois de condenação definitiva por **crime**. O art. 7º da LCP cuida de quem pratica **contravenção**. Juntando os dois:
+
+| Condenação definitiva anterior | Fato novo | Reincidente? |
+|---|---|---|
+| **Crime** (no Brasil ou no exterior) | crime | **sim** |
+| **Crime** (no Brasil ou no exterior) | contravenção | **sim** |
+| **Contravenção** (no Brasil) | contravenção | **sim** |
+| **Contravenção** (no Brasil) | **crime** | **não** |
+
+:::macete A linha estranha
+A única combinação que escapa é **contravenção primeiro, crime depois**. Nenhum dos dois artigos cobriu esse caso, e lacuna não se preenche contra o réu.
+:::
+
+:::cp me
+Caio foi condenado definitivamente por contravenção penal no Brasil e, um ano depois, praticou furto. Quanto a esse furto, Caio
+a) é reincidente, porque toda condenação anterior gera reincidência.
+b) é reincidente, desde que a contravenção tenha sido punida com multa.
+c) não é reincidente, porque furto não admite reincidência.
+d) não é reincidente, por falta de previsão legal para essa sequência.
+e) é reincidente somente se o juiz da execução declarar.
+= D | O art. 63 do CP exige condenação anterior por crime. O art. 7º da LCP só trata de quem pratica nova contravenção. Contravenção seguida de crime ficou fora dos dois.
+:::
+
+:::cp ce
+Um brasileiro que pratica, em outro país, fato definido como contravenção penal no Brasil fica sujeito à lei brasileira.
+= E | Errado. O art. 2º da LCP restringe a lei brasileira à contravenção praticada no território nacional. A extraterritorialidade do art. 7º do Código Penal vale para crimes.
+:::
+
+# E o porte de drogas para uso?
+
+O art. **28** da Lei nº 11.343/2006 pune quem tem droga para consumo pessoal com **advertência**, **prestação de serviços** e **medida educativa**. Sem reclusão, sem detenção, sem prisão simples. Pelo critério do art. 1º, parecia que o fato tinha deixado de ser infração.
+
+- **2007:** o STF (RE **430.105**) decidiu que houve **despenalização**, e não descriminalização. O art. 28 continuou sendo **crime**, porque a lei posterior pode criar penas diferentes das previstas em 1941.
+- **2024:** no **Tema 506**, o STF decidiu que o porte de **maconha** para uso pessoal **não é infração penal**. Continua **ilícito**, com consequências **administrativas**. A presunção de uso vai até **40 gramas** ou **6 plantas fêmeas**, e pode ser afastada por provas de tráfico.
+
+:::juris Cuidado com o recorte
+O Tema 506 trata só da **maconha**. Para as demais drogas, o art. 28 segue como norma **penal**. Item que diz "o porte de qualquer droga para uso deixou de ser crime" está errado.
+:::
+
+:::cp ce
+Segundo o STF, o porte de cocaína para consumo pessoal deixou de ser infração penal com o julgamento do Tema 506.
+= E | Errado. O julgamento de 2024 se limitou à maconha. Para a cocaína, o art. 28 da Lei de Drogas continua valendo como norma penal, ainda que sem pena de prisão.
+:::
+
+# Os três conceitos de crime
+
+| Conceito | Pergunta que responde | Resposta |
+|---|---|---|
+| **Material** | por que é crime? | porque **lesa ou expõe a perigo** um bem jurídico relevante |
+| **Formal** (ou legal) | onde está escrito? | é o que a **lei** define e ameaça com pena |
+| **Analítico** | de que é feito? | **fato típico**, **ilícito** (antijurídico) e **culpável** |
+
+O conceito **analítico** desmonta o crime em peças. A corrente que soma as três peças é a **tripartida**, majoritária. A corrente **bipartida** trabalha com fato típico e ilícito, e coloca a **culpabilidade** como pressuposto da pena.
+
+| Peça | O que examina |
+|---|---|
+| **Fato típico** | conduta, resultado, nexo causal e tipicidade |
+| **Ilicitude** | se o fato contraria o direito ou se havia permissão (legítima defesa, por exemplo) |
+| **Culpabilidade** | imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa |
+
+:::exemplo O teste em ordem
+Uma policial atira em quem apontava uma arma para ela, e a pessoa morre. Há conduta, morte, nexo e tipo (matar alguém): **fato típico**. Na segunda peça, aparece a **legítima defesa**: o fato é **lícito**. A análise para ali. Não há crime, e nem se chega à culpabilidade.
+:::
+
+:::pegadinha Bipartido em dois lugares
+O **sistema** de infrações é bipartido: crime e contravenção. O **conceito analítico** de crime é, para a maioria, **tripartido**. As duas palavras convivem na mesma prova e falam de coisas diferentes.
+:::
+
+# Resumo em pontos-chave
+
+- Direito Penal: ramo público que define infrações e sanções (**penas** e **medidas de segurança**) e protege **bens jurídicos**.
+- Objetivo é a norma; subjetivo é o **direito de punir**, sempre do Estado.
+- Infração penal é gênero. Espécies: **crime** (ou delito) e **contravenção**. Sistema **bipartido**.
+- Critério: **pena**. Reclusão ou detenção, crime. Prisão simples ou multa, contravenção.
+- Contravenção: tentativa **não punível**, só no território **nacional**, ação **incondicionada**, limite de **5 anos**.
+- Prisão simples: sem rigor penitenciário, semiaberto ou aberto.
+- Contravenção seguida de crime **não** gera reincidência.
+- Maconha para uso pessoal: ilícito **administrativo** desde 2024 (Tema 506). Outras drogas seguem no art. 28 como norma penal.
+- Conceitos: **material** (lesão a bem), **formal** (lei) e **analítico** (típico, ilícito e culpável).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+No Direito brasileiro, crime e delito são tratados como sinônimos, e a contravenção é a outra espécie de infração penal.
+= C | Certo. É o sistema bipartido. Países de sistema tripartido separam crime, delito e contravenção, mas esse não é o caso do Brasil.
+:::
+
+:::cp me
+A pena privativa de liberdade própria das contravenções penais é
+a) a prisão simples.
+b) a detenção.
+c) a reclusão.
+d) a prisão temporária.
+e) a internação.
+= A | A prisão simples está nos arts. 5º e 6º da LCP. Detenção e reclusão são penas de crime, prisão temporária é medida cautelar e internação é medida de segurança.
+:::
+
+:::cp ce
+O conceito material de crime leva em conta a lesão ou o perigo de lesão a um bem jurídico.
+= C | Certo. O material olha para a substância do fato. O que se limita ao texto da lei é o conceito formal.
+:::
+
+:::cp me
+Para a corrente majoritária, o conceito analítico de crime é composto por
+a) conduta, dolo e punibilidade.
+b) fato típico, ilicitude e culpabilidade.
+c) fato típico, pena e processo.
+d) dano, vítima e autoria.
+e) ilicitude, tentativa e consumação.
+= B | É a teoria tripartida. A punibilidade fica fora do conceito: é a consequência do crime, isto é, a possibilidade jurídica de aplicar a pena.
+:::
+
+:::cp ce
+Uma contravenção punida apenas com multa deixa de ser infração penal.
+= E | Errado. A multa pode ser a única pena da contravenção, e a lei diz isso no art. 1º da Lei de Introdução. Ela continua sendo infração penal.
+:::
+
+:::cp me
+Sobre as contravenções penais, assinale a alternativa correta.
+a) A prisão simples pode ser cumprida em regime fechado, com rigor penitenciário.
+b) A duração da prisão simples pode chegar a quarenta anos.
+c) A ação penal é pública e a autoridade deve proceder de ofício.
+d) A tentativa é punida com a mesma pena da infração consumada.
+e) A lei brasileira alcança a contravenção praticada em qualquer país.
+= C | É o art. 17 da LCP. O A contraria o art. 6º (semiaberto ou aberto, sem rigor). O B usa o limite dos crimes: aqui são cinco anos. O D esbarra no art. 4º, e o E, no art. 2º.
+:::
+
+:::cp ce
+Quem empurra outra pessoa sem causar lesão pode responder por vias de fato, que é contravenção penal.
+= C | Certo. É o art. 21 da LCP. Se houver ofensa à integridade corporal ou à saúde, o fato passa a ser lesão corporal, crime do art. 129 do CP.
+:::

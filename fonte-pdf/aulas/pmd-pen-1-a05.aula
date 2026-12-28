@@ -1,0 +1,248 @@
+---
+id: pmd-pen-1-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 05
+total: 21
+rotulo: Aula
+titulo: Princípios: culpabilidade, pessoalidade, individualização e humanidade
+tempo: 60
+objetivos: Aplicar a proibição da responsabilidade penal objetiva ; Saber o que passa e o que não passa aos herdeiros ; Conhecer as três fases da individualização da pena ; Decorar as penas proibidas e a única exceção
+cobre: 975-1:5
+---
+# Introdução
+
+A aula anterior perguntou **o que** pode ser crime. Esta pergunta **quem** pode ser punido e **como**. Quatro princípios respondem: ninguém é punido sem dolo ou culpa, ninguém paga pelo crime do irmão, cada condenado recebe uma pena feita para o caso dele e nenhuma pena pode ser cruel.
+
+Três deles estão escritos no art. 5º da Constituição, em incisos vizinhos. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Culpabilidade**: sem **dolo ou culpa** não há crime. Fica proibida a **responsabilidade objetiva**.
+- **Pessoalidade** (inciso **XLV**): a **pena** não passa do condenado. **Reparação do dano** e **perdimento de bens** podem alcançar sucessores, até o limite da herança.
+- **Individualização** (inciso **XLVI**): na **lei**, na **sentença** e na **execução**.
+- **Humanidade** (inciso **XLVII**): cinco penas proibidas. **Morte** só em guerra **declarada**.
+- **Multa** é pena: **não** passa aos herdeiros.
+:::
+
+# Culpabilidade: a palavra com três sentidos
+
+| Sentido | O que quer dizer |
+|---|---|
+| **Princípio** | não há crime sem **dolo ou culpa** |
+| **Elemento** do conceito analítico | imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa |
+| **Medida** da pena | grau de reprovação que o juiz avalia na dosagem (CP, art. 59) |
+
+Como princípio, a culpabilidade proíbe a **responsabilidade penal objetiva**, que seria punir pelo simples resultado. O Código Penal traduz a ideia em dois artigos:
+
+:::doc Código Penal, arts. 18, parágrafo único, e 19
+Parágrafo único - Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica **dolosamente**.[[br]]
+Art. 19 - Pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado **ao menos culposamente**.
+:::
+
+:::exemplo A manobra e o imprevisível
+Um motorista dirige dentro do limite, sóbrio e atento. Uma pessoa se joga de repente de um viaduto sobre o carro e morre. O carro participou do resultado, mas o motorista não agiu com **dolo** nem com **culpa**. Não há crime, por mais triste que seja a cena.
+:::
+
+:::pegadinha No direito civil é outra conversa
+Fora do Direito Penal, a responsabilidade **objetiva** existe e é comum. O **Estado** indeniza danos causados por seus agentes sem que a vítima prove culpa (CF, art. 37, § 6º). A proibição desta aula vale para a **pena**.
+:::
+
+:::atencao Embriaguez e *actio libera in causa*
+O art. 28, II, do Código Penal diz que a embriaguez **voluntária ou culposa** não exclui a imputabilidade. A justificativa é a teoria da *actio libera in causa*: a decisão livre aconteceu **antes**, no momento de beber. Parte da doutrina vê ali um resto de responsabilidade objetiva.
+:::
+
+:::cp ce
+O sócio de uma empresa pode ser condenado por crime ocorrido no estabelecimento apenas porque consta no contrato social.
+= E | Errado. Isso seria responsabilidade penal objetiva. A acusação precisa mostrar que ele contribuiu para o fato com dolo ou, quando a lei admitir, com culpa.
+:::
+
+:::cp ce
+O resultado que agrava especialmente a pena só pode ser atribuído a quem o causou ao menos culposamente.
+= C | Certo. É a letra do art. 19 do Código Penal, que afasta a punição por resultado agravador imprevisível.
+:::
+
+# Pessoalidade ou intranscendência
+
+:::doc Constituição Federal, art. 5º, XLV
+XLV - nenhuma pena passará da pessoa do condenado, podendo a **obrigação de reparar o dano** e a **decretação do perdimento de bens** ser, nos termos da lei, estendidas aos **sucessores** e contra eles executadas, até o limite do **valor do patrimônio transferido**;
+:::
+
+| O que o morto devia | Passa aos herdeiros? | Limite |
+|---|---|---|
+| **Pena de prisão** | **não** | não se aplica |
+| **Pena restritiva de direitos** | **não** | não se aplica |
+| **Multa** penal | **não**, porque é **pena** | não se aplica |
+| **Reparação do dano** | **sim** | valor da **herança** |
+| **Perdimento de bens** | **sim** | valor da **herança** |
+
+Com a morte, extingue-se a **punibilidade** (CP, art. 107, I). O que sobra é a consequência patrimonial.
+
+:::exemplo Herança de 40, dívida de 100
+Um condenado por estelionato morre devendo **R$ 100 mil** à vítima, a título de reparação. Deixa **R$ 40 mil** de herança. Os filhos respondem até **R$ 40 mil**. Os R$ 60 mil restantes não podem ser cobrados do salário nem da casa deles.
+:::
+
+
+:::pegadinha A multa continua sendo pena
+Desde 1996, a multa não paga é cobrada como **dívida de valor** (CP, art. 51). Mesmo assim, o STF afirmou, na **ADI 3.150**, que ela **não perdeu** a natureza de sanção penal. Por isso, não se transmite aos sucessores.
+:::
+
+:::cp me
+Condenado por roubo, Davi morreu antes de pagar a pena de multa e a indenização fixada para a vítima. Deixou um imóvel para a filha. A filha
+a) responde pela multa e pela indenização, sem limite de valor.
+b) responde pela multa, até o valor da herança, mas não pela indenização.
+c) não responde por nenhuma das duas, porque a morte extingue tudo.
+d) responde pela prisão restante, convertida em multa.
+e) responde pela indenização, até o valor da herança, mas não pela multa.
+= E | A multa é pena, e pena não passa do condenado. A reparação do dano pode alcançar a sucessora, até o limite do patrimônio transferido.
+:::
+
+# Individualização da pena
+
+:::doc Constituição Federal, art. 5º, XLVI
+XLVI - a lei regulará a individualização da pena e adotará, entre outras, as seguintes:[[br]]
+a) privação ou restrição da liberdade;[[br]]
+b) perda de bens;[[br]]
+c) multa;[[br]]
+d) prestação social alternativa;[[br]]
+e) suspensão ou interdição de direitos;
+:::
+
+A expressão "**entre outras**" mostra que a lista é **exemplificativa**. A pena passa por três momentos:
+
+| Fase | Quem faz | O que decide |
+|---|---|---|
+| **Legislativa** | legislador | cria limites **mínimo e máximo** e as circunstâncias |
+| **Judicial** | juiz da sentença | fixa a pena **do caso** e o regime inicial |
+| **Executória** | juiz da execução | progressão, livramento, remição |
+
+:::macete LJE
+**L**ei, **J**uiz, **E**xecução. A pena nasce larga na lei, ganha medida na sentença e se ajusta no cumprimento.
+:::
+
+:::juris Regime sempre fechado não pode
+O STF declarou **inconstitucional** o regime **integralmente** fechado para crimes hediondos (HC **82.959**, de 2006). Depois, fez o mesmo com o regime **inicial** fechado obrigatório (HC **111.840**, de 2012). A lei não pode tratar todos os condenados de modo idêntico, sem olhar o caso.
+:::
+
+:::cp ce
+A individualização da pena termina quando o juiz profere a sentença condenatória.
+= E | Errado. Ela continua na execução, com progressão de regime, livramento condicional e remição, conforme o comportamento de cada condenado.
+:::
+
+# Humanidade das penas
+
+:::doc Constituição Federal, art. 5º, XLVII
+XLVII - não haverá penas:[[br]]
+a) de **morte**, salvo em caso de **guerra declarada**, nos termos do art. 84, XIX;[[br]]
+b) de caráter **perpétuo**;[[br]]
+c) de **trabalhos forçados**;[[br]]
+d) de **banimento**;[[br]]
+e) **cruéis**;
+:::
+
+| Pena proibida | Exceção? | Detalhe |
+|---|---|---|
+| **Morte** | **sim**: guerra **declarada** | por **fuzilamento** (CPM, art. 56) |
+| **Perpétua** | não | limite de cumprimento de **40 anos** (CP, art. 75) |
+| **Trabalhos forçados** | não | o trabalho do preso previsto na LEP é outra coisa |
+| **Banimento** | não | expulsar **brasileiro** do país |
+| **Cruéis** | não | tortura, açoite, mutilação |
+
+:::macete Quatro sem exceção
+Das cinco, só a **morte** tem ressalva. Se o item criar exceção para as demais, está errado.
+:::
+
+:::pegadinha Expulsão não é banimento
+**Banimento** é mandar embora o **nacional**, e está proibido. **Expulsão** atinge o **estrangeiro** e é medida da Lei de Migração. **Extradição** é a entrega a outro país para responder a processo ou cumprir pena.
+:::
+
+A **medida de segurança** também não pode ser eterna. O STJ limita a duração ao **máximo da pena** prevista para o crime (**Súmula 527**).
+
+O mesmo valor aparece em outros incisos do art. 5º:
+
+- **XLVIII**: estabelecimentos distintos, conforme a natureza do delito, a idade e o sexo.
+- **XLIX**: respeito à **integridade física e moral** dos presos.
+- **L**: condições para que as presidiárias fiquem com os filhos durante a **amamentação**.
+
+:::juris Presídio degradante gera indenização
+O STF decidiu que o Estado deve indenizar o preso submetido a condições degradantes (**Tema 365**) e responde pela morte do detento quando descumpre o dever de proteção (**Tema 592**).
+:::
+
+:::exemplo Castigo no pátio
+Um agente público obriga o preso a permanecer horas de joelhos, sob o sol, "para aprender". Não há pena, sentença ou norma que autorize isso. A conduta fere a integridade física e moral e pode configurar **tortura** (Lei nº 9.455/1997, art. 1º, § 1º).
+:::
+
+:::cp me
+A Constituição admite, como exceção, a pena
+a) de morte, em caso de guerra declarada.
+b) de caráter perpétuo, para crimes hediondos.
+c) de banimento, para crimes contra a soberania.
+d) de trabalhos forçados, durante o estado de sítio.
+e) cruel, quando a vítima for criança.
+= A | Só a alínea a do inciso XLVII tem ressalva. Nas demais vedações, a Constituição não abriu exceção, nem no estado de sítio.
+:::
+
+# Resumo em pontos-chave
+
+- **Culpabilidade**: exige dolo ou culpa. Proíbe responsabilidade penal **objetiva** (CP, arts. 18 e 19).
+- Três sentidos: princípio, elemento do crime e medida da pena.
+- **Pessoalidade** (XLV): pena não passa; reparação e perdimento passam até o valor da herança.
+- **Multa** é pena (ADI 3.150) e não passa.
+- **Individualização** (XLVI): legislativa, judicial e executória. Lista de penas exemplificativa.
+- Regime fechado obrigatório é inconstitucional (HC 82.959 e HC 111.840).
+- **Humanidade** (XLVII): morte (salvo guerra declarada), perpétua, trabalhos forçados, banimento e cruéis.
+- Medida de segurança tem limite no máximo da pena (Súmula 527 do STJ).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O perdimento de bens pode ser executado contra os sucessores do condenado, até o limite do patrimônio transferido.
+= C | Certo. Está no inciso XLV do art. 5º, ao lado da obrigação de reparar o dano. São as duas consequências que alcançam a herança.
+:::
+
+:::cp me
+Punir alguém apenas por ter dado causa ao resultado, sem dolo nem culpa, viola o princípio da
+a) fragmentariedade.
+b) culpabilidade.
+c) anterioridade.
+d) humanidade.
+e) adequação social.
+= B | É a responsabilidade penal objetiva, proibida no Direito Penal. A fragmentariedade seleciona bens, e a humanidade cuida do tipo de pena.
+:::
+
+:::cp ce
+A pena de morte é proibida no Brasil em qualquer hipótese.
+= E | Errado. A Constituição ressalva a guerra declarada, na forma do art. 84, XIX. O Código Penal Militar regula os casos.
+:::
+
+:::cp me
+A concessão de progressão de regime a um condenado que preencheu os requisitos legais é exemplo de individualização da pena na fase
+a) legislativa.
+b) judicial.
+c) executória.
+d) investigativa.
+e) administrativa.
+= C | A progressão é decidida pelo juiz da execução. Na fase legislativa são fixados os limites, e na judicial o juiz fixa a pena e o regime inicial.
+:::
+
+:::cp ce
+A enumeração de penas do inciso XLVI do art. 5º é taxativa, de modo que a lei não pode prever outras espécies.
+= E | Errado. O texto diz "entre outras". A lei pode criar penas diferentes, desde que respeite as vedações do inciso XLVII.
+:::
+
+:::cp me
+Sobre os princípios relativos à pena, assinale a alternativa correta.
+a) A multa não paga pelo condenado morto é cobrada da herança.
+b) O regime inicial fechado é obrigatório nos crimes hediondos, segundo o STF.
+c) O banimento de brasileiro é admitido em caso de guerra declarada.
+d) A medida de segurança não pode durar mais que o máximo da pena prevista para o crime, segundo o STJ.
+e) A responsabilidade penal objetiva é aceita nos crimes culposos.
+= D | É a Súmula 527 do STJ. O A ignora que a multa é pena. O B foi declarado inconstitucional no HC 111.840. O C leva para o banimento uma ressalva que é só da pena de morte.
+:::

@@ -1,0 +1,235 @@
+---
+id: pmd-pen-1-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 03
+total: 21
+rotulo: Aula
+titulo: Princípio da legalidade
+tempo: 60
+objetivos: Conhecer a base constitucional e legal do princípio ; Dominar os quatro desdobramentos da legalidade ; Saber quais atos normativos podem criar crimes ; Resolver casos sobre anterioridade, taxatividade e analogia
+cobre: 975-1:3
+---
+# Introdução
+
+O art. 1º do Código Penal tem duas frases. São elas que impedem um juiz de condenar alguém porque a conduta "deveria ser crime", um governador de criar pena por decreto e um policial de prender por algo que só será proibido no mês que vem.
+
+É o princípio da **legalidade**, o mais importante da matéria. A aula mostra de onde ele vem, em quantas partes se divide e o que a jurisprudência fez nos casos difíceis. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Base: **CF, art. 5º, XXXIX**, e **CP, art. 1º**.
+- Quatro garantias: lei **escrita**, **prévia**, **certa** e **estrita**.
+- Só **lei em sentido estrito** cria crime e pena. **Medida provisória** está fora.
+- **Costume** não cria nem revoga crime.
+- **Analogia** contra o réu é proibida; a favor, é permitida.
+- O princípio vale também para **contravenções** e **medidas de segurança**.
+:::
+
+# De onde vem
+
+:::doc Constituição Federal, art. 5º, XXXIX, e Código Penal, art. 1º
+XXXIX - não há crime sem lei **anterior** que o defina, nem pena sem **prévia** cominação legal;[[br]]
+Art. 1º - Não há crime sem lei **anterior** que o defina. Não há pena sem **prévia** cominação legal.
+:::
+
+A fórmula em latim é ***nullum crimen, nulla poena sine lege***. O princípio está no art. 5º da Constituição e, por ser direito individual, é **cláusula pétrea**. Também está no **Pacto de São José da Costa Rica** (art. 9º).
+
+Os textos falam em "crime" e "pena", mas a leitura é ampla: a legalidade alcança as **contravenções** e as **medidas de segurança**. Ninguém é internado por ordem judicial sem previsão em lei.
+
+Os fundamentos do princípio são três:
+
+| Fundamento | Ideia |
+|---|---|
+| **Político** | limita o poder do Estado e protege contra a arbitrariedade |
+| **Democrático** | quem define crime é o **Parlamento**, eleito pelo povo |
+| **Jurídico** | a pessoa precisa **conhecer antes** o que é proibido |
+
+# As quatro garantias
+
+| Garantia | Pergunta | O que proíbe |
+|---|---|---|
+| Lei **escrita** (*lex scripta*) | está em lei? | crime criado por **costume** |
+| Lei **prévia** (*lex praevia*) | já valia no dia do fato? | **retroatividade** contra o réu |
+| Lei **certa** (*lex certa*) | dá para entender? | tipo **vago**, sem limite |
+| Lei **estrita** (*lex stricta*) | descreve exatamente isto? | **analogia** contra o réu |
+
+:::macete EPCE
+**E**scrita, **P**révia, **C**erta e **E**strita. Diante de um caso, faça as quatro perguntas nessa ordem.
+:::
+
+Para boa parte da doutrina, a legalidade reúne duas ideias centrais: a **reserva legal** (tem de ser lei) e a **anterioridade** (tem de vir antes).
+
+:::cp ce
+O princípio da legalidade, por ser cláusula pétrea, não pode ser abolido por emenda constitucional.
+= C | Certo. Ele está entre os direitos e garantias individuais do art. 5º, protegidos pelo art. 60, § 4º, IV, da Constituição.
+:::
+
+# Reserva legal: quem pode criar crime
+
+Compete **privativamente à União** legislar sobre direito penal (CF, art. 22, I). Uma **lei complementar** pode autorizar os **Estados** a legislar sobre **questões específicas** (art. 22, parágrafo único), e o mesmo vale para o **Distrito Federal**.
+
+| Instrumento | Pode criar crime ou pena? | Por quê |
+|---|---|---|
+| **Lei ordinária federal** | **sim** | é o caminho normal |
+| **Lei complementar federal** | **sim** | processo mais rigoroso, admitido |
+| **Medida provisória** | **não** | CF, art. 62, § 1º, I, *b* |
+| **Lei delegada** | **não** | direitos individuais não se delegam (art. 68, § 1º, II) |
+| **Decreto, portaria, resolução** | **não** | não são lei em sentido estrito |
+| **Lei estadual, distrital ou municipal** | **não**, em regra | competência da União |
+| **Tratado internacional**, sozinho | **não** | é preciso lei interna que defina o crime e a pena |
+| **Costume** | **não** | não é lei escrita |
+
+:::pegadinha Medida provisória que favorece o réu
+A Constituição proíbe medida provisória sobre direito penal e não faz ressalva. O STF, porém, tem precedente que aceitou os efeitos **benéficos** de uma delas (RE **254.818**). Se o item seguir o texto constitucional, a resposta é a **vedação**. Se citar a jurisprudência do STF e o benefício ao réu, a resposta muda.
+:::
+
+:::juris Organização criminosa antes de 2013
+Antes da Lei nº 12.850/2013, tentou-se usar o conceito de organização criminosa da **Convenção de Palermo** para punir pessoas no Brasil. O STF recusou: tratado não supre a falta de **lei interna** que defina o crime.
+:::
+
+:::exemplo O decreto do governador
+Durante uma crise, um governador publica decreto que pune com detenção quem ficar na rua depois das 22 horas. O decreto não cria crime algum. Falta **lei**, falta **competência** e falta **processo legislativo**. Se alguém descumprir, a prisão por esse suposto crime é ilegal.
+:::
+
+:::cp me
+Assinale a alternativa que indica instrumento capaz de criar um novo tipo penal no Brasil.
+a) Medida provisória convertida em decreto.
+b) Resolução do Conselho Nacional de Justiça.
+c) Lei ordinária federal.
+d) Lei distrital aprovada por unanimidade.
+e) Portaria do Ministério da Justiça.
+= C | A lei ordinária federal é o instrumento normal. O D esbarra na competência privativa da União, e nenhum dos outros é lei em sentido estrito.
+:::
+
+:::cp ce
+Segundo o texto da Constituição, é vedada a edição de medida provisória sobre matéria relativa a direito penal.
+= C | Certo. É o art. 62, § 1º, I, b. A vedação alcança também o processo penal e o processo civil.
+:::
+
+# Anterioridade: a lei vem antes do fato
+
+A lei precisa estar **em vigor** no momento da conduta. Estar aprovada, sancionada ou publicada não basta, se ainda corre a ***vacatio legis***.
+
+:::exemplo O dia que faltou
+Uma lei publicada em 10 de março cria um crime e entra em vigor **30 dias depois**. Alguém pratica a conduta em 25 de março. **Não há crime**: a lei existia no papel, mas ainda não estava em vigor.
+:::
+
+O reverso da anterioridade está no inciso **XL** do art. 5º: a lei penal **não retroage, salvo para beneficiar o réu**. Lei nova mais grave vale só dali em diante. Lei nova mais branda volta no tempo. O assunto tem aulas próprias adiante.
+
+:::cp ce
+Uma conduta praticada durante a vacatio legis da lei que a tornou crime já pode ser punida.
+= E | Errado. A lei em vacância ainda não produz efeitos. Sem lei em vigor no dia do fato, falta a anterioridade exigida pelo art. 1º do CP.
+:::
+
+# Taxatividade: lei que se entende
+
+O tipo penal tem de ser **claro e preciso**. Uma lei que punisse "quem se comportar mal" seria inútil como aviso e perigosa como poder. A taxatividade se dirige ao **legislador**, que deve redigir bem, e ao **juiz**, que não pode esticar o texto.
+
+| Técnica | É admitida? | Exemplo |
+|---|---|---|
+| **Tipo aberto**, que o juiz completa com valoração | sim, dentro de limites | crimes **culposos** |
+| **Elementos normativos** | sim | "documento", "funcionário público", "sem justa causa" |
+| **Norma penal em branco** | sim, se o **núcleo** estiver na lei | tráfico: a lista de drogas vem em **portaria** |
+| **Fórmula vaga**, sem limite | **não** | punir "atos contrários aos bons costumes" |
+
+:::juris Vadiagem e mendicância
+Em 2009, a Lei nº 11.983 revogou a contravenção de **mendicância**. A de vadiagem continua no texto da LCP (art. 59), mas a doutrina a critica por punir um **modo de ser**, e não um fato.
+:::
+
+:::pegadinha Norma em branco respeita a legalidade
+O complemento por portaria não viola a reserva legal, desde que a lei traga a **conduta proibida** e a **pena**. A portaria só esclarece um elemento, como a lista de substâncias.
+:::
+
+# Lei estrita: analogia só a favor
+
+**Analogia** é aplicar a um caso **sem lei** a regra feita para um caso parecido. No Direito Penal, a que **prejudica** o réu (*in malam partem*) é proibida. A que **favorece** (*in bonam partem*) é aceita.
+
+:::juris Homofobia e transfobia
+Em 2019, o STF enquadrou a homofobia e a transfobia na **Lei nº 7.716/1989** até que o Congresso legisle (**ADO 26** e **MI 4.733**). O Tribunal afirmou que **não** usou analogia. Fez interpretação conforme do conceito de **racismo**, em sua dimensão **social**.
+:::
+
+:::exemplo Cola eletrônica
+O STF entendeu, no Inquérito 1.145, que a cola eletrônica em concurso não se encaixava em estelionato nem em falsidade ideológica. A conduta era reprovável, mas **faltava lei**. O Congresso resolveu em 2011, com o art. **311-A** do Código Penal (fraudes em certames de interesse público). A lei nova só alcança fatos **posteriores**.
+:::
+
+:::cp me
+Ao julgar uma conduta reprovável que não se encaixa em nenhum tipo penal, mas se parece com um crime previsto em lei, o juiz deve
+a) condenar por analogia, com pena reduzida.
+b) condenar com base nos costumes locais.
+c) suspender o processo até que se edite lei específica.
+d) absolver, porque é vedada a analogia contra o réu.
+e) aplicar a lei que vier a ser publicada durante o processo.
+= D | A lei estrita impede preencher a lacuna contra o réu. Nem o costume nem a lei futura resolvem: o primeiro não é lei escrita, e a segunda não é anterior.
+:::
+
+:::cp ce
+A analogia em favor do réu é admitida no Direito Penal.
+= C | Certo. O que a legalidade proíbe é a analogia que cria crime ou agrava a situação do acusado. A que beneficia não ofende a garantia.
+:::
+
+# Resumo em pontos-chave
+
+- **CF, art. 5º, XXXIX**, e **CP, art. 1º**. Cláusula pétrea.
+- Alcança crimes, **contravenções**, penas e **medidas de segurança**.
+- **Escrita**: costume não cria nem revoga crime.
+- **Prévia**: lei em vigor no dia do fato; *vacatio* não conta.
+- **Certa**: tipo claro. Tipos abertos e norma em branco são admitidos com limites.
+- **Estrita**: analogia só *in bonam partem*.
+- Criam crime: lei **ordinária** e lei **complementar** federais.
+- Não criam: medida provisória, lei delegada, decreto, portaria, tratado sozinho, lei estadual (em regra).
+- Homofobia e transfobia: Lei do Racismo, por interpretação conforme (ADO 26).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O costume pode revogar um tipo penal que a população deixou de respeitar.
+= E | Errado. Só lei revoga lei. A tolerância social com o jogo do bicho, por exemplo, não apagou a contravenção.
+:::
+
+:::cp me
+A exigência de que a lei penal descreva a conduta proibida de forma clara e precisa corresponde
+a) à anterioridade.
+b) à taxatividade.
+c) à fragmentariedade.
+d) à intranscendência.
+e) à adequação social.
+= B | É a lei certa. A anterioridade cuida do tempo, a fragmentariedade cuida da escolha dos bens e a intranscendência impede que a pena passe do condenado.
+:::
+
+:::cp ce
+O Distrito Federal pode criar crimes por lei distrital, porque acumula as competências de Estado e de Município.
+= E | Errado. Direito penal é competência privativa da União. Só lei complementar federal poderia autorizar legislação sobre questões específicas.
+:::
+
+:::cp me
+Uma lei que aumenta a pena de um crime foi publicada em 1º de junho, com entrada em vigor em 1º de julho. O crime praticado em 20 de junho
+a) será punido pela pena antiga.
+b) será punido pela pena nova, porque a lei já estava publicada.
+c) não poderá ser punido, por conflito entre as leis.
+d) será punido pela média das duas penas.
+e) será punido pela pena nova, se a sentença sair depois de julho.
+= A | No dia do fato, a lei nova estava em vacância. Como é mais grave, também não pode voltar para alcançá-lo. O que conta é a data da conduta, e não a da sentença.
+:::
+
+:::cp ce
+O princípio da legalidade se aplica às medidas de segurança.
+= C | Certo. Embora o texto fale em pena, a garantia protege contra qualquer sanção penal sem lei anterior.
+:::
+
+:::cp me
+Sobre a reserva legal, assinale a alternativa correta.
+a) Lei delegada pode criar contravenções, mas não crimes.
+b) Decreto do Presidente da República pode fixar pena em caso de urgência.
+c) Lei complementar federal não pode conter tipos penais.
+d) Portaria pode criar crime, se a lei autorizar.
+e) Tratado internacional não dispensa lei interna para a definição de crime.
+= E | Foi a posição do STF sobre a Convenção de Palermo. O C erra porque a lei complementar tem processo mais rigoroso e pode conter crime. O D confunde o complemento da norma em branco com a criação do tipo.
+:::
