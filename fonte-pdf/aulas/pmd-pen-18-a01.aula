@@ -1,0 +1,218 @@
+---
+id: pmd-pen-18-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Estatuto do Desarmamento (Lei nº 10.826/2003)
+etapa: 01
+total: 13
+rotulo: Aula
+titulo: Estatuto do Desarmamento I: visão geral, Sinarm, Sigma e a diferença entre posse e porte
+tempo: 60
+objetivos: Conhecer o sistema de controle de armas ; Separar as competências da Polícia Federal e do Exército ; Diferenciar Sinarm e Sigma ; Distinguir posse, porte e transporte
+cobre: 975-18:1
+---
+# Introdução
+
+Uma arma de fogo legal no Brasil tem mais documentos do que muito carro. Tem cadastro, certificado, prazo de validade, endereço certo e, para sair de casa, precisa de outra autorização. Entender essa papelada é o primeiro passo para saber quando existe **crime**.
+
+A Lei nº **10.826**, de 22 de dezembro de **2003**, é o **Estatuto do Desarmamento**. Os detalhes estão no Decreto nº **11.615/2023**, alterado pelo Decreto nº **12.345/2024**. Esta aula apresenta o sistema e a distinção que sustenta todo o resto: **posse** e **porte**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Sinarm**: Ministério da Justiça, no âmbito da **Polícia Federal**, com circunscrição em **todo** o território nacional.
+- **Sigma**: sistema **militar**; inclui as armas das **PMs e dos bombeiros**.
+- **Posse**: arma **dentro** da residência ou do local de trabalho do titular.
+- **Porte**: arma **fora** desses lugares.
+- **Registro** é obrigatório para **toda** arma de fogo.
+- Porte: em regra, **proibido**.
+:::
+
+# A estrutura da lei
+
+| Capítulo | Artigos | Assunto |
+|---|---|---|
+| I | 1º e 2º | **Sinarm** |
+| II | 3º a 5º | **Registro** |
+| III | 6º a 11-A | **Porte** |
+| IV | 12 a 21-A | **Crimes** e penas |
+| V e VI | 22 a 37 | Disposições gerais e finais |
+
+O decreto é essencial. A lei usa expressões como arma de uso **permitido**, **restrito** e **proibido**, mas a definição está no **regulamento**. Por isso os crimes dos arts. 12, 14 e 16 são chamados de **normas penais em branco**: dependem de outra norma para ter o conteúdo completo.
+
+:::juris O decreto é constitucional
+Na **ADC 85**, julgada em **24 de junho de 2025**, o STF declarou, por unanimidade, a constitucionalidade dos Decretos nº 11.366/2023 e nº **11.615/2023**. O Tribunal reafirmou que **não existe** direito fundamental ao acesso irrestrito a armas de fogo.
+:::
+
+# O Sinarm
+
+:::doc Lei nº 10.826/2003, art. 1º
+Art. 1º O **Sistema Nacional de Armas** – Sinarm, instituído no **Ministério da Justiça**, no âmbito da **Polícia Federal**, tem circunscrição em **todo o território nacional**.
+:::
+
+As competências do art. **2º** giram em torno de três verbos: **identificar**, **cadastrar** e **informar**.
+
+| O que o Sinarm faz | Exemplo |
+|---|---|
+| **Identifica** a arma e o dono | características e propriedade, mediante cadastro |
+| **Cadastra** a vida da arma | produção, importação, venda, transferência |
+| **Cadastra** ocorrências | extravio, furto, roubo, apreensão |
+| **Cadastra** pessoas e empresas | armeiros, produtores, varejistas, importadores |
+| **Cadastra** a "impressão digital" da arma | raiamento do cano e microestriamento do projétil |
+| **Informa** as Secretarias de Segurança | registros e autorizações de porte no território |
+
+O Sinarm também **concede licença** para a atividade de **armeiro** (art. 2º, VIII).
+
+:::exemplo A arma que muda de dono
+A pistola de Márcio foi **furtada**. O fato entra no cadastro. Meses depois, a Polícia Militar **apreende** a arma com outra pessoa. A apreensão também é cadastrada. Pela numeração, o sistema mostra a origem e a ocorrência anterior.
+:::
+
+:::cp me
+Compete ao Sistema Nacional de Armas
+a) registrar as armas próprias das Forças Armadas.
+b) cadastrar as apreensões de armas de fogo, inclusive as vinculadas a procedimentos policiais.
+c) julgar os crimes previstos no Estatuto do Desarmamento.
+d) autorizar a fabricação de armas pelas Forças Armadas.
+e) fixar a pena de multa dos crimes de porte ilegal.
+= B | É a competência do art. 2º, VII. As armas das Forças Armadas e Auxiliares constam de registros próprios, conforme o parágrafo único do mesmo artigo.
+:::
+
+:::cp ce
+O Sinarm funciona no âmbito da Polícia Federal e tem circunscrição em todo o território nacional.
+= C | Certo. É o que diz o art. 1º da Lei nº 10.826/2003, que também o situa no Ministério da Justiça.
+:::
+
+# O Sigma
+
+O parágrafo único do art. 2º retira do Sinarm as armas das **Forças Armadas e Auxiliares**. As **polícias militares** e os **corpos de bombeiros militares** são forças auxiliares do Exército (CF, art. 144, § 6º). Suas armas ficam no **Sigma**, o Sistema de Gerenciamento Militar de Armas.
+
+| | Sinarm | Sigma |
+|---|---|---|
+| Âmbito | **Polícia Federal** | **Comando do Exército** |
+| Cidadão com arma para defesa | sim | não |
+| Polícia Civil e Polícia Penal | sim | não |
+| **PMDF e CBMDF** | não | **sim** |
+| Forças Armadas e GSI | não | **sim** |
+
+Os dois sistemas devem **conversar** entre si e com o **Sinesp**, para que a investigação tenha acesso aos dados (Decreto nº 11.615/2023, art. 3º, §§ 3º e 4º).
+
+:::pegadinha Polícia Civil e Polícia Militar
+As duas são polícias do Distrito Federal, mas as armas vão para sistemas **diferentes**. Armas da **Polícia Civil** entram no **Sinarm**. Armas da **Polícia Militar** e do **Corpo de Bombeiros** entram no **Sigma**.
+:::
+
+:::cp ce
+As armas de fogo da Polícia Militar do Distrito Federal são cadastradas no Sinarm.
+= E | Errado. As armas das polícias militares, que são forças auxiliares, são cadastradas no Sigma, conforme o art. 3º, § 1º, do Decreto nº 11.615/2023.
+:::
+
+# Quem decide o quê
+
+| Assunto | Órgão | Fonte |
+|---|---|---|
+| Autorização de compra de arma de uso **permitido** | Polícia Federal, pelo Sinarm | art. 4º, § 1º |
+| **Certificado de registro** | Polícia Federal | art. 5º, § 1º |
+| Registro de arma de uso **restrito** | Comando do **Exército** | art. 3º, parágrafo único |
+| **Porte** de uso permitido para defesa pessoal | Polícia Federal, após autorização do Sinarm | art. 10 |
+| Porte de **trânsito** de colecionador, atirador e caçador | Comando do **Exército** | arts. 9º e 24 |
+| Porte de segurança de **autoridade estrangeira** em visita | **Ministério da Justiça** | art. 9º |
+| Produção, importação e comércio de armas | Comando do **Exército** | art. 24 |
+
+O decreto previu a **migração** para a Polícia Federal do controle de caça excepcional, tiro desportivo e colecionamento, por **acordo** entre os Ministérios (art. 6º). A Polícia Federal assumiu essas atribuições em **1º de julho de 2025**. O texto da **lei**, porém, continua citando o Comando do Exército. Em questão literal, siga a lei.
+
+:::cp me
+Conforme a Lei nº 10.826/2003, as armas de fogo de uso restrito serão registradas
+a) na Secretaria de Segurança Pública.
+b) no Ministério da Justiça.
+c) na Polícia Civil do domicílio.
+d) no Comando do Exército.
+e) no Tribunal de Justiça.
+= D | É a regra do art. 3º, parágrafo único. A arma de uso permitido segue a regra geral, com certificado expedido pela Polícia Federal.
+:::
+
+# Posse, porte e transporte
+
+| Situação | Documento | Autoriza |
+|---|---|---|
+| **Posse** | Certificado de Registro (**CRAF**) | manter a arma na **residência**, em dependência dela ou no **local de trabalho**, se for titular ou responsável legal |
+| **Porte** | autorização de **porte** | **circular** com a arma, conforme os limites do documento |
+| **Transporte** | **guia de tráfego** | levar a arma **desmuniciada**, no trajeto autorizado |
+
+:::pegadinha O registro não autoriza a sair
+Quem tem apenas o **registro** pode manter a arma em **casa**. Se colocá-la na cintura e for ao mercado, pratica em tese o crime de **porte ilegal** (art. 14), mesmo com o certificado no bolso.
+:::
+
+O **local de trabalho** só serve para quem é **titular** ou **responsável legal** do estabelecimento. O empregado comum não pode guardar ali a própria arma com base no registro.
+
+:::exemplo Três pessoas na mesma padaria
+Conceição é **dona** da padaria e guarda no escritório sua arma registrada: **posse regular**. Valdir é **atendente** e leva a arma dele, também registrada, para o balcão: **porte ilegal**, em tese. Durval, cliente, tem **autorização de porte** válida e leva a arma de forma discreta: situação **regular**, observadas as restrições de local.
+:::
+
+:::cp ce
+O certificado de registro autoriza o empregado a manter sua arma no local de trabalho, ainda que não seja titular nem responsável legal pelo estabelecimento.
+= E | Errado. O art. 5º exige que o proprietário da arma seja o titular ou o responsável legal pelo estabelecimento ou empresa.
+:::
+
+:::cp me
+Bianca tem arma de uso permitido registrada em seu nome, sem autorização de porte. Ela pode, com base no certificado de registro,
+a) manter a arma no interior de sua residência.
+b) levar a arma na bolsa quando for ao trabalho como empregada.
+c) conduzir a arma municiada no próprio carro.
+d) emprestar a arma ao vizinho por alguns dias.
+e) portar a arma em outro estado.
+= A | O certificado vale em todo o território nacional, mas autoriza apenas a manutenção da arma na residência, em dependência dela ou no local de trabalho de que o proprietário seja titular ou responsável legal.
+:::
+
+## Área rural
+
+Para quem mora em área **rural**, considera-se residência **toda a extensão** do imóvel rural (art. 5º, § 5º, incluído pela Lei nº 13.870/2019). O proprietário pode ir com a arma até o curral ou a divisa. Na **estrada**, fora do imóvel, precisa de porte.
+
+:::cp ce
+Para o morador de área rural, o registro autoriza a manutenção da arma em toda a extensão do imóvel rural.
+= C | Certo. É a previsão do art. 5º, § 5º, do Estatuto, incluído em 2019.
+:::
+
+# Resumo em pontos-chave
+
+- **Sinarm**: Polícia Federal. **Sigma**: Exército, com PMs e bombeiros.
+- Uso **restrito**: registro no **Comando do Exército**.
+- **CRAF** autoriza **posse**; circular exige **porte**.
+- Local de trabalho: só **titular** ou **responsável legal**.
+- Imóvel rural: **toda** a extensão.
+- Decreto nº **11.615/2023**: constitucional, segundo o STF.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Os crimes de posse e de porte ilegal de arma são normas penais em branco, pois dependem de regulamento para definir o que é uso permitido, restrito ou proibido.
+= C | Certo. A classificação das armas está em ato do Poder Executivo, conforme o art. 23 da lei, hoje detalhada no Decreto nº 11.615/2023.
+:::
+
+:::cp me
+A guia de tráfego emitida para o transporte de arma de fogo
+a) autoriza o porte em todo o território nacional.
+b) substitui o certificado de registro.
+c) permite levar a arma municiada na cintura.
+d) dispensa qualquer cadastro anterior da arma.
+e) não autoriza o porte e exige a arma desmuniciada no percurso definido.
+= E | O art. 21, parágrafo único, do Decreto nº 11.615/2023 limita a guia ao transporte, com a arma desmuniciada e acondicionada, no trajeto autorizado.
+:::
+
+:::cp me
+Célia tem fazenda e arma de uso permitido registrada. Com base apenas no registro, ela pode levar a arma
+a) da fazenda até a cidade mais próxima.
+b) à fazenda do vizinho, em visita.
+c) do depósito ao curral, dentro do próprio imóvel rural.
+d) pela estrada pública que corta a região.
+e) à festa da comunidade rural.
+= C | Para o morador de área rural, a residência abrange toda a extensão do respectivo imóvel. Fora dele, é preciso porte ou guia de tráfego, conforme o caso.
+:::
+
+:::cp ce
+O STF reconheceu direito fundamental ao acesso irrestrito a armas de fogo para defesa pessoal.
+= E | Errado. Ao julgar a ADC 85, em 2025, o STF reafirmou a inexistência desse direito e validou as restrições do Decreto nº 11.615/2023.
+:::

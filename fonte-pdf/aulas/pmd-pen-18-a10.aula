@@ -1,0 +1,222 @@
+---
+id: pmd-pen-18-a10
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Estatuto do Desarmamento (Lei nº 10.826/2003)
+etapa: 10
+total: 13
+rotulo: Aula
+titulo: Estatuto do Desarmamento X: porte ilegal de arma de uso permitido
+tempo: 60
+objetivos: Conhecer as condutas do art. 14 ; Aplicar o perigo abstrato e seus limites ; Resolver casos de munição isolada e arma inapta ; Avaliar o porte compartilhado e a busca pessoal
+cobre: 975-18:10
+---
+# Introdução
+
+"A arma não é minha, estou guardando para um amigo." O amigo quase nunca tem sobrenome, telefone ou endereço. A frase tenta ajudar, mas entrega o crime: **manter sob guarda** está na lista do art. 14, ao lado de portar.
+
+Esta aula trata do **porte ilegal** de arma de uso **permitido** e das dúvidas que aparecem na rua: arma sem munição, munição sem arma, arma quebrada e arma de dois donos. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Art. 14: **reclusão** de **2 a 4 anos**, e multa.
+- São **13 verbos**: portar é apenas um deles.
+- Perigo **abstrato**: arma desmuniciada configura o crime.
+- Laudo de arma **totalmente inapta**: crime impossível.
+- Munição isolada: crime, com exceção para casos de **ínfima** quantidade.
+- O crime é **afiançável**, segundo o STF.
+:::
+
+# O texto e os verbos
+
+:::doc Lei nº 10.826/2003, art. 14, caput
+Art. 14. **Portar**, deter, adquirir, fornecer, receber, ter em depósito, **transportar**, ceder, ainda que gratuitamente, **emprestar**, remeter, empregar, **manter sob guarda** ou ocultar arma de fogo, acessório ou munição, de uso **permitido**, sem autorização e em desacordo com determinação legal ou regulamentar:
+Pena – **reclusão**, de **2 (dois) a 4 (quatro) anos**, e multa.
+:::
+
+O tipo é **misto alternativo**. Quem compra, transporta e esconde a **mesma** arma no mesmo contexto comete **um** crime, não três.
+
+| Verbo | Cena |
+|---|---|
+| **Portar** | revólver na cintura |
+| **Transportar** | arma sob o banco do carro |
+| **Emprestar** | ceder a arma ao primo por um fim de semana |
+| **Ocultar** | esconder a arma em um terreno |
+| **Manter sob guarda** | guardar a arma de outra pessoa fora das hipóteses do art. 12 |
+
+:::cp ce
+Emprestar arma de fogo de uso permitido, sem autorização, está entre as condutas do art. 14.
+= C | Certo. O verbo emprestar consta do tipo. A cessão gratuita também foi incluída de forma expressa.
+:::
+
+# Perigo abstrato
+
+O legislador não esperou o tiro. O **porte** já é punido porque a arma em circulação ameaça a segurança de todos. O STJ dispensa a prova de risco concreto e trata o art. 14 como crime de **mera conduta**.
+
+- Arma **desmuniciada**: há crime.
+- Arma **desmontada**, com peças disponíveis: o crime também é possível.
+- Falta de **perícia**: não impede a condenação, se outras provas forem suficientes.
+
+:::pegadinha Dispensar o laudo não é ignorar o laudo
+A perícia não é obrigatória para o art. 14. Mas, se o laudo existir e concluir que a arma é **totalmente incapaz** de disparar, a conclusão pesa. Nesse caso, o STJ reconhece o **crime impossível** (Jurisprudência em Teses, edição 108).
+:::
+
+| Resultado do laudo | Consequência |
+|---|---|
+| Apta | crime |
+| Defeito que **dificulta**, mas não impede o disparo | crime |
+| **Totalmente** inapta | crime impossível (CP, art. 17) |
+
+:::juris Feita em casa, mas dispara
+Em **23 de setembro de 2026**, a 3ª Turma Criminal do TJDFT manteve a punição pelo porte de arma **artesanal** que efetuava disparos (acórdão 2182226). Fabricação caseira não significa ineficácia.
+:::
+
+:::cp me
+Segundo o STJ, o porte de arma de fogo de uso permitido desmuniciada, sem autorização,
+a) configura crime de perigo abstrato.
+b) é atípico, por falta de munição.
+c) constitui mera infração administrativa.
+d) depende da prova de ameaça a uma vítima.
+e) só é punível se houver laudo de disparo recente.
+= A | O tribunal dispensa a prova de risco concreto. A falta de munição não retira a proibição do art. 14.
+:::
+
+# Munição sem arma
+
+A regra acompanha o texto: **munição** está no tipo. Um cartucho pode levar à condenação. A exceção vem dos tribunais e exige análise **caso a caso**.
+
+| Caso | Resultado |
+|---|---|
+| **3** cartuchos, sem arma e sem outro crime (STJ, AgRg no AREsp 1.627.349/SC) | insignificância **aplicada** |
+| **2** munições, junto com **tráfico** (STJ, AgRg no HC 554.858/SC) | insignificância **afastada** |
+| **15** munições (STJ, AgRg no AREsp 1.616.940/MG) | insignificância **afastada** |
+
+O STF também já afastou a punição por munição isolada em casos específicos, como no **RHC 143.449/MS**.
+
+:::macete Quando a exceção tem chance
+- quantidade **ínfima**;
+- **sem** arma por perto;
+- **sem** ligação com outro crime;
+- histórico do agente e contexto **favoráveis**.
+:::
+
+O policial **não** aplica a exceção na rua. Ele apreende, registra a quantidade e descreve o contexto. A avaliação cabe às autoridades seguintes.
+
+:::cp ce
+O STJ reconhece a insignificância sempre que houver munição desacompanhada de arma.
+= E | Errado. A regra é a tipicidade. A atipicidade é excepcional e depende da quantidade ínfima e do contexto.
+:::
+
+:::cp ce
+Se um laudo concluir que a arma é totalmente incapaz de disparar, o STJ admite o reconhecimento de crime impossível.
+= C | Certo. É a orientação da edição 108 da Jurisprudência em Teses. A inaptidão deve ser total, demonstrada por perícia.
+:::
+
+# Porte compartilhado
+
+Uma arma, quatro pessoas no carro. Os quatro respondem? Só se cada um **sabia** da arma e tinha **disponibilidade** sobre ela.
+
+:::juris O carro não condena todo mundo
+Em **17 de junho de 2026**, a 2ª Turma Criminal do TJDFT decidiu que o porte compartilhado exige **vínculo subjetivo** entre os envolvidos e possibilidade de uso da arma por eles (acórdão 2140348). Estar no mesmo veículo não basta.
+:::
+
+:::exemplo Quatro no carro
+Na abordagem, a equipe encontra um revólver sob o banco do carona, onde está Durval. Bianca, no banco de trás, diz que pegou carona havia dez minutos. O relatório deve informar **onde** estava a arma, **quem** a alcançava, o que cada um **disse** e se houve gesto para escondê-la. Esses dados separam o autor de quem só estava no carro.
+:::
+
+:::cp me
+Para que duas pessoas respondam pelo porte da mesma arma, é necessário demonstrar que ambas
+a) estavam no mesmo veículo.
+b) conheciam a arma e tinham disponibilidade sobre ela.
+c) eram parentes.
+d) tinham antecedentes criminais.
+e) compraram a arma juntas.
+= B | O TJDFT exige vínculo subjetivo e disponibilidade. A presença no mesmo carro, isolada, não demonstra esses elementos.
+:::
+
+# Fiança e regime jurídico
+
+O parágrafo único do art. 14 declarava o crime **inafiançável**, salvo se a arma estivesse registrada em nome do agente. O STF o declarou **inconstitucional** em 2007, na **ADI 3.112**. Com pena máxima de **quatro anos**, a fiança pode ser concedida pelo **delegado** (CPP, art. 322), se nenhuma vedação legal incidir.
+
+Se o autor for **integrante** de órgão do art. 6º, ou **reincidente específico**, a pena aumenta da **metade** (art. 20).
+
+:::atencao Arma branca não entra no Estatuto
+Faca e canivete não são armas de fogo. O porte de arma branca é discutido no art. **19** da Lei das Contravenções Penais, assunto de outra unidade.
+:::
+
+# Quando a autorização existe, mas não cobre o fato
+
+A pessoa pode ter registro e, ainda assim, praticar porte ilegal. O **CRAF** autoriza manter a arma em casa ou no trabalho. Sair com ela exige **porte** ou **guia de tráfego**.
+
+| Documento | O que cobre | O que não cobre |
+|---|---|---|
+| **CRAF** | posse no endereço permitido | andar armado na rua |
+| **Guia de tráfego** | trajeto e finalidade indicados, arma **desmuniciada** | desvio para outro destino |
+| **Porte funcional** | arma conforme a lei e as normas do órgão | arma particular **sem registro** |
+
+Na esfera policial, o STJ considerou **típica** a conduta do agente que mantinha arma **sem registro** (RHC 70.141, 6ª Turma). O cargo autoriza portar arma, mas não dispensa o controle sobre ela.
+
+:::cp ce
+O certificado de registro da arma de fogo autoriza seu titular a circular armado pela cidade.
+= E | Errado. O registro autoriza manter a arma na residência ou no local de trabalho, nos limites do art. 5º. Circular armado depende de autorização de porte.
+:::
+
+:::cp me
+Atirador desportivo com guia de tráfego válida para o clube é abordado em um bar, longe do trajeto, com a arma municiada na cintura. A situação
+a) é regular, porque a arma tem registro.
+b) é regular, porque a guia vale para qualquer lugar.
+c) configura omissão de cautela.
+d) pode configurar porte ilegal, pois está fora dos limites da guia.
+e) configura posse irregular em local de trabalho.
+= D | A guia permite transportar a arma desmuniciada, no trajeto e na finalidade indicados. O TJDFT já manteve condenação de atirador que estava fora da finalidade autorizada.
+:::
+
+# A busca que encontrou a arma
+
+A arma apreendida em busca **ilegal** pode ser perdida como prova. O art. **244** do CPP exige **fundada suspeita**. No DF, a Portaria Conjunta SSP/PMDF nº **1**, de **11 de fevereiro de 2026**, trata o porte **aparente** de arma, ostensivo ou velado, como critério objetivo de fundada suspeita. Descreva o que foi **visto antes** da busca: o volume na cintura, o gesto, o cabo à mostra.
+
+:::cp ce
+O achado da arma torna válida a busca pessoal feita sem motivo anterior.
+= E | Errado. A fundada suspeita deve existir antes da busca. O resultado positivo não corrige a falta de motivo.
+:::
+
+# Resumo em pontos-chave
+- Art. 14: uso **permitido**, 2 a 4 anos de **reclusão**.
+- Vários verbos, mesma arma, mesmo contexto: **um** crime.
+- Desmuniciada: **crime**. Totalmente inapta: crime **impossível**.
+- Munição isolada: crime, com exceção **restrita**.
+- Porte compartilhado: **ciência** e **disponibilidade**.
+- Cabe **fiança**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Quem adquire e, logo em seguida, transporta a mesma arma de uso permitido, sem autorização, comete dois crimes do art. 14 em concurso material.
+= E | Errado. O tipo é misto alternativo. A prática de mais de um verbo, no mesmo contexto e com a mesma arma, forma crime único.
+:::
+
+:::cp ce
+A perícia da arma é dispensável para a configuração do art. 14, segundo o STJ.
+= C | Certo. O tribunal considera o crime de mera conduta e admite outras provas. Se houver laudo de inaptidão total, ele deve ser considerado.
+:::
+
+:::cp me
+Renata aceita guardar na bolsa, durante uma festa, o revólver de uso permitido de um amigo, sabendo que não há autorização. Ela
+a) não pratica crime, porque a arma pertence ao amigo.
+b) responde somente se o amigo for menor de idade.
+c) pratica posse irregular, do art. 12.
+d) comete apenas contravenção penal.
+e) pratica o crime do art. 14, por portar e manter a arma sob guarda.
+= E | O tipo não exige propriedade. Em uma festa, fora da casa e do local de trabalho nos termos do art. 12, a conduta é de porte.
+:::
+
+:::cp ce
+O porte ilegal de arma de uso permitido admite fiança.
+= C | Certo. O STF declarou inconstitucional a proibição do parágrafo único do art. 14 na ADI 3.112.
+:::

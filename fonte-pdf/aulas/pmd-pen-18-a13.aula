@@ -1,0 +1,215 @@
+---
+id: pmd-pen-18-a13
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Estatuto do Desarmamento (Lei nº 10.826/2003)
+etapa: 13
+total: 13
+rotulo: Aula
+titulo: Estatuto do Desarmamento XIII: concurso de crimes, fiança e revisão com casos
+tempo: 60
+objetivos: Definir quando cabe fiança nos crimes de arma ; Aplicar o Tema 1.259 e o art. 21-A ; Resolver concurso e absorção entre crimes ; Enquadrar ocorrências completas
+cobre: 975-18:13
+---
+# Introdução
+
+Chegou a aula de juntar as peças. Nas anteriores, cada artigo vinha sozinho e bem-comportado. Na ocorrência real, eles chegam juntos: arma, munição, droga, um carro e três versões diferentes para a mesma história.
+
+Esta aula fecha o Estatuto com **fiança**, **acordo**, **competência** e **concurso de crimes**. Depois, resolve casos completos. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Arts. 12, 13, 14 e 15: fiança pelo **delegado**.
+- Art. 16, caput e § 1º: fiança só pelo **juiz**.
+- Art. 16, § 2º, 17 e 18: **inafiançáveis**, por hediondez.
+- Art. 21 do Estatuto: **inconstitucional**.
+- Arma **ligada** ao tráfico: majorante da Lei de Drogas, no Tema 1.259.
+- Arma **sem** ligação com o tráfico: **dois** crimes.
+:::
+
+# Fiança
+
+O delegado concede fiança quando a pena máxima **não supera quatro anos** (CPP, art. 322). Acima disso, decide o **juiz**. Crimes hediondos **não** admitem fiança (CPP, art. 323, II).
+
+| Crime | Pena máxima | Fiança |
+|---|---|---|
+| **12** posse | 3 anos | delegado ou juiz |
+| **13** omissão de cautela | 2 anos | delegado ou juiz |
+| **14** porte | 4 anos | delegado ou juiz |
+| **15** disparo | 4 anos | delegado ou juiz |
+| **16**, caput e § 1º | 6 anos | só o juiz |
+| **16, § 2º**, **17** e **18** | 12, 12 e 16 anos | não cabe |
+
+A tabela considera o crime **sozinho**, sem causa de aumento e sem concurso. O art. 324 do CPP traz outros impedimentos, como a presença dos motivos da prisão **preventiva**.
+
+:::juris ADI 3.112
+Em **2 de maio de 2007**, o STF declarou inconstitucionais três regras do Estatuto: as que proibiam **fiança** no porte e no disparo (parágrafos únicos dos arts. 14 e 15) e a que proibia **liberdade provisória** nos arts. 16, 17 e 18 (**art. 21**). A prisão antes da condenação depende de motivo **concreto**.
+:::
+
+:::pegadinha Inafiançável não é preso para sempre
+O comércio ilegal não admite **fiança**. Mesmo assim, o juiz pode conceder **liberdade provisória sem fiança**, se não houver razão para a preventiva. São institutos diferentes.
+:::
+
+:::cp me
+Considerados isoladamente, sem causa de aumento, admite fiança arbitrada pelo delegado de polícia o crime de
+a) porte ilegal de arma de fogo de uso restrito.
+b) porte ilegal de arma de fogo de uso permitido.
+c) comércio ilegal de arma de fogo.
+d) tráfico internacional de arma de fogo.
+e) posse ilegal de arma de fogo de uso proibido.
+= B | A pena máxima do art. 14 é de quatro anos, limite do art. 322 do CPP. No art. 16, caput, o máximo é de seis anos, e a decisão cabe ao juiz.
+:::
+
+:::cp ce
+A liberdade provisória é proibida por lei nos crimes de comércio ilegal e tráfico internacional de arma, regra validada pelo STF.
+= E | Errado. O STF declarou inconstitucional o art. 21 na ADI 3.112. O juiz examina a necessidade da prisão no caso concreto.
+:::
+
+# Acordos e penas alternativas
+
+| Instituto | Critério | Crimes de arma |
+|---|---|---|
+| **Transação penal** | pena máxima até 2 anos | art. **13** |
+| **Suspensão do processo** | pena mínima até 1 ano | arts. **12** e **13** |
+| **ANPP** | mínima **inferior a 4** anos, sem violência | arts. **12, 14, 15** e **16**, caput e § 1º |
+
+O **ANPP** depende de confissão e de avaliação do Ministério Público (CPP, art. 28-A). Onde cabe **transação**, o ANPP não se aplica. Reincidente, em regra, também fica fora. O art. 16, § 2º, tem mínima de **quatro** anos: não atende ao requisito.
+
+:::cp ce
+O crime do art. 16, § 2º, do Estatuto do Desarmamento atende ao requisito de pena mínima do acordo de não persecução penal.
+= E | Errado. O acordo exige pena mínima inferior a quatro anos. No § 2º, a mínima é exatamente de quatro anos.
+:::
+
+# Arma e tráfico de drogas
+
+A equipe encontra droga e arma no mesmo lugar. A pergunta que resolve o caso é: **para que servia a arma?**
+
+:::juris Tema 1.259 do STJ
+Em **27 de novembro de 2024**, a Terceira Seção definiu: se a arma era usada para **garantir** o tráfico, aplica-se a **majorante** do art. **40, IV**, da Lei nº 11.343/2006, que **absorve** o crime de arma. Sem esse vínculo, os crimes são **autônomos**, em **concurso material**.
+:::
+
+| Prova | Solução no Tema 1.259 |
+|---|---|
+| Arma na mão de quem vigia o ponto de venda | majorante do **art. 40, IV** |
+| Arma guardada para outra pessoa, sem relação com a droga | **dois** crimes |
+| Arma em outro endereço, para uso pessoal | **dois** crimes |
+
+Em **26 de agosto de 2026**, a 6ª Turma manteve **dois** crimes no caso de quem guardava arma de **terceiro**, sem ligação com o tráfico (AgRg no HC 1.092.822/RS).
+
+:::atencao A mudança de 2026
+A Lei nº **15.358/2026** criou o art. **21-A** do Estatuto, com aumento de **2/3** nos crimes dos arts. 12, 14 e 16 ligados ao tráfico. A mesma lei prevê **concurso material** quando o crime de drogas com arma é praticado por integrante de organização criminosa **ultraviolenta**, grupo paramilitar ou milícia, no contexto dessa atuação (Lei nº 11.343/2006, art. 40-A, parágrafo único). O Tema 1.259 foi julgado **antes** dessas regras. Leia o enunciado: ele pode pedir a **tese** ou o **texto da lei**.
+:::
+
+:::cp me
+Conforme a tese do Tema 1.259 do STJ, quando a arma apreendida era utilizada para assegurar o tráfico de drogas, aplica-se
+a) somente o crime de arma, que absorve o tráfico.
+b) o concurso formal entre três crimes.
+c) a majorante do art. 40, IV, da Lei de Drogas, que absorve o crime de arma.
+d) a atipicidade da arma.
+e) o concurso material, sempre.
+= C | O critério é a ligação entre a arma e o tráfico. O concurso material da tese vale para a falta dessa ligação, o que afasta a opção E.
+:::
+
+# Outros concursos
+
+| Situação | Solução |
+|---|---|
+| Arma usada no **roubo** | o emprego já aumenta a pena do roubo (CP, art. 157) |
+| Porte **anterior** e independente do homicídio | crimes **autônomos** |
+| Porte só como **meio** do homicídio | porte **absorvido** |
+| Arma e munições, mesmo contexto e mesmo artigo | crime **único** |
+| Posse antiga e **disparo** em outro momento | crimes **autônomos** |
+
+:::cp ce
+O porte ilegal é sempre absorvido pelo homicídio cometido com a mesma arma.
+= E | Errado. A absorção depende da relação entre as condutas. A 5ª Turma do STJ admite o crime autônomo quando a arma não foi portada apenas para o homicídio.
+:::
+
+# Competência
+
+A regra é a Justiça **comum** estadual ou do Distrito Federal. O art. **18** vai para a Justiça **Federal**. O militar em serviço pode responder na Justiça **Militar**, conforme o art. 9º do CPM. O registro da arma no Sinarm, órgão federal, **não** transforma o porte ilegal em crime federal.
+
+:::cp ce
+Compete, em regra, à Justiça Federal julgar o porte ilegal de arma, porque o Sinarm é administrado pela Polícia Federal.
+= E | Errado. O controle administrativo federal não desloca a competência. A regra é a Justiça comum estadual ou do Distrito Federal.
+:::
+
+# Casos completos
+
+:::exemplo Caso 1: a gaveta do quarto
+Com mandado, a equipe encontra na casa de Valdir um revólver .38 sem registro, numeração **íntegra**, desmuniciado. **Solução:** art. **12**. A falta de munição não afasta o crime. Cabe fiança pelo delegado.
+:::
+
+:::exemplo Caso 2: a mochila no ônibus
+Durval leva na mochila uma pistola **9x19 mm** com numeração **raspada**. **Solução:** art. **16**. A arma é restrita e também está raspada, mas o contexto é um só. Não cabe fiança pelo delegado, e o crime não é hediondo.
+:::
+
+:::exemplo Caso 3: o vendedor de internet
+Márcio anuncia armas havia meses, tem estoque e entrega uma pistola .40 a policial disfarçado, depois de investigação documentada. **Solução:** art. **17, § 2º**, com aumento do art. **19**, porque a arma é de uso restrito. O crime é hediondo.
+:::
+
+:::cp me
+No caso 2, a circunstância de a pistola ser de uso restrito e ter numeração raspada, no mesmo contexto, leva, em tese, a
+a) crime do art. 14, por ter ocorrido em transporte coletivo.
+b) crime hediondo do art. 16, § 2º.
+c) crime do art. 12, por estar dentro da mochila.
+d) simples infração administrativa.
+e) crime do art. 16, sem somar dois delitos pela mesma arma.
+= E | Uma única arma, no mesmo contexto, forma um só crime do art. 16. A hediondez da posse e do porte está limitada às armas de uso proibido.
+:::
+
+# Resumo em pontos-chave
+- Fiança do delegado: arts. **12 a 15**.
+- Liberdade provisória: sempre passa pelo exame do **caso concreto**.
+- ANPP: mínima **inferior** a 4 anos.
+- Tema 1.259: **ligação** com o tráfico decide.
+- Art. 21-A: **2/3**, só para fatos posteriores à lei.
+- Competência federal: em regra, só o art. **18**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A posse irregular de arma de uso permitido tem pena mínima compatível com a suspensão condicional do processo.
+= C | Certo. A mínima do art. 12 é de um ano, limite do art. 89 da Lei nº 9.099/1995. Os demais requisitos ainda precisam ser verificados.
+:::
+
+:::cp ce
+Pela tese do Tema 1.259 do STJ, a arma guardada sem relação com o tráfico leva a crimes autônomos.
+= C | Certo. Sem o vínculo com o tráfico, aplica-se o concurso material entre o crime de arma e o de drogas.
+:::
+
+:::cp me
+Célia é abordada na rua com um revólver .38 de numeração íntegra, municiado, sem registro e sem porte. Não há outro crime nem causa de aumento. O enquadramento e a fiança são
+a) art. 12, com fiança apenas pelo juiz.
+b) art. 16, caput, com fiança pelo delegado.
+c) art. 14, sem possibilidade de fiança.
+d) art. 14, com fiança que pode ser arbitrada pelo delegado.
+e) art. 16, § 1º, IV, sem possibilidade de fiança.
+= D | Arma permitida, íntegra e na rua: porte do art. 14. A pena máxima de quatro anos permite a fiança pelo delegado, e o STF afastou a antiga proibição.
+:::
+
+:::cp me
+O diretor de uma empresa de segurança toma ciência do roubo de uma arma da empresa e, de propósito, não faz ocorrência nem comunica a Polícia Federal. Passadas as 24 horas previstas, ele responde por
+a) crime do art. 13, parágrafo único, do Estatuto do Desarmamento.
+b) porte ilegal de arma de uso permitido.
+c) comércio ilegal de arma de fogo.
+d) fato atípico, porque a arma foi roubada por terceiro.
+e) crime do art. 16, § 1º, I.
+= A | A lei pune o proprietário ou diretor responsável que deixa de registrar ocorrência e de comunicar à Polícia Federal o extravio, inclusive por roubo.
+:::
+
+:::cp ce
+O policial militar que pratica porte ilegal de arma está sujeito a aumento de metade da pena.
+= C | Certo. O art. 20, I, aplica o aumento aos crimes dos arts. 14 a 18 praticados por integrante dos órgãos do art. 6º.
+:::
+
+:::cp ce
+O art. 21-A do Estatuto do Desarmamento aplica-se a fatos ocorridos em 2025.
+= E | Errado. O artigo foi incluído em março de 2026 e agrava a pena. A lei penal mais grave não retroage, conforme o art. 5º, XL, da Constituição.
+:::
