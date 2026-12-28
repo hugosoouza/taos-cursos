@@ -1,0 +1,236 @@
+---
+id: pmd-pen-16-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes de trânsito (Lei nº 9.503/1997)
+etapa: 05
+total: 5
+rotulo: Aula
+titulo: Crimes de trânsito V: racha, direção sem habilitação, entrega do veículo e fraude (arts. 308 a 312-B)
+tempo: 60
+objetivos: Caracterizar o racha e a exibição de manobras ; Separar os arts. 309 e 310 ; Identificar a fraude no local do sinistro ; Aplicar as regras de substituição da pena
+cobre: 975-16:5
+---
+# Introdução
+
+Todo bairro tem um: o carro rebaixado, o som alto, a borracha queimando no asfalto e o celular filmando para as redes. O vídeo que rende curtidas também rende **processo**. No Distrito Federal, já rendeu a perda de um **BMW**.
+
+Esta aula fecha a unidade com os arts. **308 a 312-B**: racha, falta de habilitação, entrega do carro, velocidade incompatível, fraude e substituição da pena. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Racha: detenção, **6 meses a 3 anos**. Lesão grave: reclusão, **3 a 6**. Morte: reclusão, **5 a 10**.
+- **309**, dirigir sem habilitação: exige **perigo de dano**.
+- **310**, entregar o carro: **não** exige perigo (**Súmula 575** do STJ).
+- **311**, velocidade incompatível: exige **perigo de dano** e local sensível.
+- **312**, mexer no local: vale **antes** mesmo de abrir o inquérito.
+- Restritiva de direitos: serviço ligado a **vítimas de trânsito**.
+:::
+
+# Racha e exibição de manobras
+
+:::doc Código de Trânsito Brasileiro, art. 308
+Art. 308. Participar, na direção de veículo automotor, em **via pública**, de **corrida, disputa ou competição** automobilística ou ainda de **exibição ou demonstração de perícia em manobra** de veículo automotor, **não autorizada** pela autoridade competente, gerando **situação de risco** à incolumidade pública ou privada:
+:::
+
+| Situação | Pena de prisão |
+|---|---|
+| **Básica** | detenção, **6 meses a 3 anos** |
+| **Lesão grave**, sem dolo quanto ao resultado (§ 1º) | reclusão, **3 a 6 anos** |
+| **Morte**, sem dolo quanto ao resultado (§ 2º) | reclusão, **5 a 10 anos** |
+
+Em todas, há ainda **multa** e **suspensão ou proibição** do direito de dirigir.
+
+Os §§ 1º e 2º são formas **preterdolosas**: o agente quis participar do racha, mas **não** quis nem aceitou a lesão ou a morte. Se **assumiu o risco** do resultado, responde pelo crime **doloso** do Código Penal. A 1ª Turma do STF admitiu o **dolo eventual** em caso de racha no **HC 101.698**, julgado em 18 de outubro de 2011.
+
+A manobra **solitária** também conta. Desde a Lei nº **13.546/2017**, o tipo inclui a **exibição de perícia**, como o cavalo de pau e o drift. Não é necessária uma disputa com outro carro.
+
+:::pegadinha Situação de risco
+O texto pede **situação de risco** à incolumidade pública ou privada, sem exigir vítima ou dano. Os tribunais divergem no rótulo: o STF, no HC 101.698, falou em perigo **concreto**, e a decisão de 2026 do TJDFT, citada abaixo, em perigo **abstrato**. Em prova, a resposta mais segura é a **letra da lei**.
+:::
+
+:::juris O drift que custou o carro
+A 3ª Turma Criminal do **TJDFT** manteve, em **26 de agosto de 2026**, a condenação de um motorista que fazia **drift** e **cavalo de pau** em vias movimentadas de Brasília e publicava os vídeos (acórdão 2169542). A turma dispensou perícia e resultado lesivo e confirmou a **perda do veículo**, usado como instrumento do crime. A alegação de que a família precisava do carro não mudou o resultado.
+:::
+
+:::cp me
+Durante racha não autorizado, um participante provoca, sem querer nem aceitar o resultado, a morte de um espectador. A pena privativa de liberdade é de
+a) reclusão, de 5 a 10 anos.
+b) detenção, de 6 meses a 3 anos.
+c) detenção, de 2 a 4 anos.
+d) reclusão, de 3 a 6 anos.
+e) reclusão, de 5 a 8 anos.
+= A | É a regra do art. 308, § 2º, do CTB. A faixa de três a seis anos é da lesão grave, e a de cinco a oito anos é do homicídio culposo com álcool.
+:::
+
+:::cp ce
+O cavalo de pau feito por um único motorista em via pública, sem autorização e com risco às pessoas, pode configurar o art. 308 do CTB.
+= C | Certo. O tipo inclui a exibição ou demonstração de perícia em manobra, e não apenas a disputa entre veículos.
+:::
+
+# Dirigir sem habilitação
+
+:::doc Código de Trânsito Brasileiro, art. 309
+Art. 309. Dirigir veículo automotor, em **via pública**, **sem a devida** Permissão para Dirigir ou Habilitação ou, ainda, se **cassado** o direito de dirigir, **gerando perigo de dano**:
+Penas - detenção, de **seis meses a um ano, ou multa**.
+:::
+
+O crime é de perigo **concreto**. O boletim precisa descrever **o que** o condutor fez de perigoso.
+
+| Fato | Enquadramento |
+|---|---|
+| Sem habilitação, em baixa velocidade e condução regular | **infração** do art. 162, I |
+| Sem habilitação, em zigue-zague entre carros | **crime** do art. 309 |
+| Sem habilitação, em **propriedade privada fechada** | fora do art. 309, que exige **via pública** |
+
+Dois julgamentos do **TJDFT**, em agosto de **2026**, mostram a diferença:
+
+- Motociclista em **zigue-zague**, em via movimentada, perdeu o equilíbrio e caiu: **condenação** mantida (acórdão 2168041).
+- Motociclista envolvido em colisão, com **versões divergentes**, sem perícia nem testemunha independente: **absolvição**, porque o perigo não foi provado (acórdão 2164159).
+
+:::pegadinha Esqueceu ou não tem
+Quem **possui** habilitação e apenas deixou o documento em casa **não** comete o crime. O art. 309 pune quem **não tem** a devida permissão ou habilitação ou teve o direito **cassado**.
+:::
+
+:::cp ce
+Dirigir sem habilitação em via pública, de forma regular e sem gerar perigo, configura o crime do art. 309 do CTB.
+= E | Errado. O tipo exige perigo de dano. Sem ele, há infração administrativa do art. 162, I.
+:::
+
+# Entregar o veículo
+
+O art. **310** pune quem **permite, confia ou entrega** a direção a pessoa:
+
+- **não habilitada**, com habilitação **cassada** ou com o direito de dirigir **suspenso**;
+- que, por estado de **saúde** física ou mental, ou por **embriaguez**, não esteja em condições de dirigir com segurança.
+
+A pena é de detenção, de **6 meses a 1 ano, ou multa**.
+
+:::juris Súmula 575 do STJ
+Entregar a direção a pessoa nas situações do art. 310 é crime **independentemente** de lesão ou de **perigo de dano concreto** na condução. A orientação também foi fixada no **Tema 901**.
+:::
+
+| | Quem dirige (309) | Quem entrega (310) |
+|---|---|---|
+| Perigo exigido | **concreto** | **abstrato** |
+| Exemplo | adolescente em manobra arriscada | pai que cede a chave |
+| Direção regular, sem risco | não há crime do art. 309 | **há** crime do art. 310 |
+
+:::exemplo O carro emprestado
+Em **março de 2024**, uma proprietária permitiu que um homem **sem habilitação** dirigisse seu carro. A PM abordou o veículo, e não houve batida. A **3ª Turma Recursal** do DF manteve a condenação em **2026** e afirmou que cabe ao dono **verificar** se o condutor é habilitado (acórdão 2164541).
+:::
+
+O **adolescente** que dirige não comete crime, e sim **ato infracional**, se presentes os elementos do art. 309. O adulto que entregou a chave responde pelo art. **310**.
+
+:::cp me
+Pai entrega o carro ao filho de 16 anos, que dirige devagar por duas quadras, sem criar perigo, até ser abordado. O pai
+a) não comete crime, pois o filho dirigiu com cuidado.
+b) comete o crime do art. 309 do CTB, na condição de condutor.
+c) comete apenas infração leve.
+d) só responderia se houvesse vítima.
+e) comete o crime do art. 310 do CTB, que dispensa perigo concreto.
+= E | A Súmula 575 do STJ afasta a exigência de lesão ou de perigo concreto para o crime de quem entrega a direção.
+:::
+
+# Velocidade incompatível
+
+O art. **311** pune quem trafega em velocidade **incompatível com a segurança**, **gerando perigo de dano**, nas proximidades de:
+
+- **escolas** e **hospitais**;
+- **estações** de embarque e desembarque;
+- **logradouros estreitos**;
+- locais com grande **movimentação** ou concentração de pessoas.
+
+A pena é de detenção, de **6 meses a 1 ano, ou multa**. O crime **não** depende de ultrapassar o limite da placa. Trafegar a 40 km/h entre alunos que saem da escola pode ser incompatível, ainda que a via permita essa velocidade.
+
+:::cp ce
+O art. 311 do CTB exige que o condutor ultrapasse em 50 km/h o limite da via.
+= E | Errado. O tipo fala em velocidade incompatível com a segurança, em locais como escolas e hospitais, com perigo de dano. O excesso de 50 km/h aparece no art. 291, § 1º, III.
+:::
+
+# Fraude no local do sinistro
+
+O art. **312** pune quem **inova artificiosamente** o estado de **lugar, coisa ou pessoa**, em sinistro com **vítima**, para induzir a erro o **policial**, o **perito** ou o **juiz**. A pena é de detenção, de **6 meses a 1 ano, ou multa**.
+
+O parágrafo único antecipa a proteção: há crime **ainda que não iniciados** o procedimento preparatório, o inquérito ou o processo.
+
+:::exemplo A troca de lugar
+Depois de um sinistro com feridos, o condutor embriagado pede que a esposa, sóbria, **sente no banco do motorista** e diga que dirigia. A mudança da posição das pessoas, para enganar o policial, pode configurar o art. **312**.
+:::
+
+:::atencao Remover o veículo com ordem é diferente
+Mover o carro para socorrer a vítima ou por **determinação do agente**, para liberar a via, não é fraude. Falta a intenção de induzir a erro. Antes de mover, registre fotos e marcações.
+:::
+
+:::cp ce
+A fraude do art. 312 do CTB só existe se o inquérito policial já estiver instaurado no momento da alteração.
+= E | Errado. O parágrafo único aplica o crime ainda que o procedimento, o inquérito ou o processo não tenham sido iniciados.
+:::
+
+# A substituição da pena
+
+Quando o juiz troca a prisão por restritiva de direitos nos crimes dos arts. **302 a 312**, a pena deve ser de **prestação de serviço** em atividade ligada às vítimas (art. **312-A**):
+
+- equipes de **resgate** dos bombeiros, aos fins de semana, e unidades móveis de atendimento;
+- **pronto-socorro** da rede pública que receba vítimas de trânsito;
+- clínicas de **recuperação** de sinistrados;
+- outras atividades de resgate, atendimento e recuperação.
+
+O art. **312-B** afasta o art. **44, I**, do Código Penal nos casos de **homicídio culposo com álcool** (302, § 3º) e **lesão grave ou gravíssima com álcool** (303, § 2º). É esse inciso que permite a substituição em crime culposo **qualquer que seja a pena**. A intenção declarada foi impedir a troca da prisão. Parte da doutrina critica a redação, por não trazer vedação expressa.
+
+:::cp me
+Nos crimes de trânsito dos arts. 302 a 312 do CTB, a pena restritiva de direitos que substituir a prisão deve ser de
+a) pagamento de cestas básicas, em todos os casos.
+b) limitação de fim de semana em casa de albergado.
+c) prestação de serviço em qualquer repartição, à escolha do réu.
+d) prestação de serviço em atividade ligada ao atendimento ou à recuperação de vítimas de trânsito.
+e) perda do veículo em favor da vítima.
+= D | É o que prevê o art. 312-A do CTB, que lista resgate, pronto-socorro, clínicas e outras atividades de atendimento e recuperação.
+:::
+
+# Resumo em pontos-chave
+
+- **308**: racha ou manobra; **3 a 6** com lesão grave, **5 a 10** com morte.
+- **309**: perigo **concreto**. **310**: perigo **abstrato**.
+- **311**: local sensível, velocidade incompatível e perigo de dano.
+- **312**: alterar o local com vítima para enganar.
+- **312-A**: serviço ligado às vítimas.
+- **312-B**: regra mais dura para o álcool com morte ou lesão grave.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Quem entrega o veículo a pessoa embriagada comete crime ainda que ela não cause qualquer acidente.
+= C | Certo. O art. 310 do CTB inclui a embriaguez entre as situações, e a Súmula 575 do STJ dispensa lesão e perigo concreto.
+:::
+
+:::cp me
+Assinale a alternativa que apresenta crime de trânsito cujo tipo penal exige, de forma expressa, perigo de dano.
+a) Entregar a direção a pessoa não habilitada.
+b) Conduzir com capacidade psicomotora alterada por álcool.
+c) Dirigir em via pública sem habilitação.
+d) Afastar-se do local do sinistro para fugir à responsabilidade.
+e) Violar a suspensão judicial do direito de dirigir.
+= C | O art. 309 traz a expressão gerando perigo de dano, também presente no art. 311. As outras condutas não a mencionam.
+:::
+
+:::cp ce
+A lesão grave causada em racha, sem dolo quanto ao resultado, é punida com reclusão de três a seis anos.
+= C | Certo. É a forma do art. 308, § 1º, do CTB.
+:::
+
+:::cp me
+Condutor sóbrio e habilitado passa em alta velocidade, abaixo do limite da placa, pela porta de uma escola no horário de saída, e quase atinge alunos. O fato pode configurar
+a) fato atípico, porque o limite da placa foi respeitado.
+b) o crime de velocidade incompatível com a segurança, do art. 311 do CTB.
+c) o crime do art. 310 do CTB, por entrega do veículo.
+d) o crime do art. 306 do CTB, por alteração da capacidade.
+e) o crime do art. 312 do CTB, por fraude.
+= B | O tipo exige velocidade incompatível, local sensível e perigo de dano. O respeito ao número da placa não afasta o crime se a velocidade era insegura naquele momento.
+:::

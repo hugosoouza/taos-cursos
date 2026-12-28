@@ -1,0 +1,214 @@
+---
+id: pmd-pen-16-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes de trânsito (Lei nº 9.503/1997)
+etapa: 01
+total: 5
+rotulo: Aula
+titulo: Crimes de trânsito I: regras gerais, Lei nº 9.099/1995 e suspensão do direito de dirigir (arts. 291 a 293)
+tempo: 60
+objetivos: Identificar quando um fato é crime de trânsito ; Aplicar o art. 291 e suas exceções ; Diferenciar infração administrativa e crime ; Dominar prazos da suspensão penal
+cobre: 975-16:1
+---
+# Introdução
+
+A blitz é um dos cenários mais comuns do policiamento. Ali, o mesmo gesto pode virar **multa**, **crime** ou os dois ao mesmo tempo. Passar no sinal vermelho é infração. Dirigir embriagado é infração **e** crime. Saber separar as contas evita erro na rua e na prova.
+
+A parte penal do Código de Trânsito Brasileiro (CTB) vai do art. **291** ao **312-B**. Esta aula trata das regras gerais: que lei se aplica, quando a vítima precisa representar e como funciona a suspensão imposta pelo **juiz**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Aos crimes do CTB aplicam-se o **Código Penal**, o **CPP** e a Lei nº **9.099/1995**, no que couber.
+- Lesão **culposa** no trânsito: ação **condicionada à representação**, em regra.
+- Exceções: **álcool ou droga**, **racha** e **50 km/h acima** do limite.
+- Suspensão penal: de **2 meses a 5 anos**.
+- Entrega da habilitação: **48 horas** após a intimação.
+- A suspensão **não corre** com o condenado preso.
+:::
+
+# Crime de trânsito e infração de trânsito
+
+| | Infração administrativa | Crime de trânsito |
+|---|---|---|
+| Quem aplica | **autoridade de trânsito** | **juiz** |
+| Consequência | multa, suspensão administrativa, cassação | detenção, reclusão, multa penal, suspensão judicial |
+| Defesa | recurso administrativo | processo penal |
+| Exemplo | dirigir sem habilitação, sem gerar perigo | dirigir sem habilitação **gerando perigo de dano** |
+
+As duas responsabilidades são **independentes**. O condutor embriagado pode receber a multa do art. **165** e responder pelo crime do art. **306**.
+
+O CTB chama o antigo acidente de **sinistro** desde a Lei nº **14.599/2023**. A palavra aparece assim nos crimes atuais.
+
+:::cp ce
+A aplicação de multa administrativa pelo art. 165 do CTB impede o processo pelo crime de embriaguez ao volante.
+= E | Errado. As esferas administrativa e penal são independentes. O mesmo fato pode gerar multa, suspensão administrativa e processo criminal.
+:::
+
+# Que lei se aplica
+
+:::doc Código de Trânsito Brasileiro, art. 291
+Art. 291. Aos crimes cometidos na **direção de veículos automotores**, previstos neste Código, aplicam-se as normas gerais do **Código Penal** e do **Código de Processo Penal**, se este Capítulo não dispuser de modo diverso, bem como a Lei nº **9.099**, de 26 de setembro de 1995, **no que couber**.
+:::
+
+O CTB é lei **especial**. Só na falta de regra própria se busca o Código Penal.
+
+**Veículo automotor** é o que circula por seus próprios meios, com motor de propulsão. Carro, moto, ônibus e caminhão entram. A **bicicleta** comum e a **carroça** não são veículos automotores. Quem mata por imprudência pedalando responde pelo homicídio culposo do **Código Penal** (art. 121, § 3º), e não pelo art. 302 do CTB.
+
+:::exemplo Bicicleta e carro
+Bianca, de bicicleta, derruba um pedestre por distração e causa lesão. O crime é a **lesão culposa** do art. 129, § 6º, do **Código Penal**. Se estivesse de **moto**, seria o art. **303** do CTB.
+:::
+
+:::cp me
+Ciclista, por imprudência, atropela e mata um idoso. Quanto à classificação do fato, trata-se de homicídio culposo previsto
+a) no Código Penal, pois a bicicleta não é veículo automotor.
+b) no art. 302 do CTB, pois ocorreu em via pública.
+c) no art. 304 do CTB, por omissão de socorro.
+d) na Lei nº 9.099/1995, por ser infração menor.
+e) no art. 308 do CTB, por exibição de perícia.
+= A | O art. 302 do CTB exige a direção de veículo automotor. A bicicleta comum não tem motor de propulsão, e o fato se enquadra no art. 121, § 3º, do Código Penal.
+:::
+
+# A Lei nº 9.099/1995 na lesão culposa
+
+O § 1º do art. 291 manda aplicar à **lesão corporal culposa** no trânsito três institutos:
+
+| Artigo da Lei nº 9.099/1995 | Instituto | O que é |
+|---|---|---|
+| **74** | **composição civil** | acordo sobre o dano; homologado, leva à renúncia à representação |
+| **76** | **transação penal** | proposta do Ministério Público de pena restritiva de direitos ou multa |
+| **88** | **representação** | autorização da vítima para o processo |
+
+## As três exceções
+
+Os institutos **não** se aplicam se o agente estiver:
+
+- sob influência de **álcool** ou de outra substância psicoativa que determine dependência;
+- participando, em via pública, de **corrida, disputa ou competição**, ou de **exibição de perícia**, sem autorização;
+- em velocidade **superior à máxima** da via em **50 km/h**.
+
+Nesses casos, a ação é **pública incondicionada**, e o § 2º determina a instauração de **inquérito policial**.
+
+:::pegadinha Cinquenta quilômetros não são cinquenta por cento
+A exceção penal fala em **50 km/h acima** do limite. O art. 218 do CTB, que é infração administrativa, fala em **mais de 50%**. Em via de 60 km/h, a 100 km/h o condutor passou de 50%, porém está só **40 km/h** acima.
+:::
+
+:::exemplo A conta da velocidade
+Via com limite de **60 km/h**. Durval trafega a **115 km/h** e causa lesão culposa leve. Está **55 km/h** acima. A vítima **não** precisa representar, e deve haver **inquérito**.
+:::
+
+:::cp me
+Depende de representação da vítima a ação penal pela lesão corporal culposa na direção de veículo quando o condutor
+a) estava sob influência de álcool.
+b) avançou o sinal vermelho por distração, sóbrio e em velocidade regular.
+c) disputava corrida não autorizada em via pública.
+d) trafegava 60 km/h acima do limite da via.
+e) fazia exibição de manobras não autorizada em via pública.
+= B | As demais situações são exceções do art. 291, § 1º, do CTB. O avanço do sinal, por si só, não está na lista, e vale a regra da representação.
+:::
+
+:::cp ce
+Se o condutor que causa lesão culposa estava sob influência de álcool, a vítima pode impedir o processo ao deixar de representar.
+= E | Errado. A influência de álcool afasta o art. 88 da Lei nº 9.099/1995. A ação é pública incondicionada, conforme o art. 291, § 1º, I, do CTB.
+:::
+
+## E os outros crimes
+
+O art. 291, § 1º, trata da **lesão culposa**. O **homicídio culposo**, a **embriaguez**, a **fuga do local** e os demais são de ação pública **incondicionada**. O STF já decidiu nesse sentido quanto à embriaguez, no **RHC 82.517**, porque o bem protegido é a **incolumidade pública**, sem vítima determinada.
+
+Alguns crimes do CTB têm pena máxima de até **2 anos** e são de **menor potencial ofensivo**, como os dos arts. 304, 305, 307, 309, 310, 311 e 312. Nesses casos, a regra é a lavratura de **termo circunstanciado**.
+
+O art. **306** tem pena máxima de **3 anos** e fica **fora** dos juizados. Como a pena mínima é de **6 meses**, pode caber a **suspensão condicional do processo** (Lei nº 9.099/1995, art. 89).
+
+:::cp ce
+A embriaguez ao volante é infração penal de menor potencial ofensivo.
+= E | Errado. A pena máxima do art. 306 do CTB é de três anos, acima do limite de dois anos do art. 61 da Lei nº 9.099/1995.
+:::
+
+## A pena-base
+
+O § **4º** do art. 291 manda o juiz seguir o art. **59** do Código Penal, com especial atenção à **culpabilidade** e às **circunstâncias e consequências** do crime.
+
+# Suspensão ou proibição de dirigir
+
+| Medida | Para quem |
+|---|---|
+| **Suspensão** | quem **já tem** permissão ou habilitação |
+| **Proibição de obter** | quem **ainda não tem** o documento |
+
+:::doc Código de Trânsito Brasileiro, arts. 292 e 293
+Art. 292. A suspensão ou a proibição de se obter a permissão ou a habilitação para dirigir veículo automotor pode ser imposta **isolada ou cumulativamente** com outras penalidades.
+Art. 293. A penalidade de suspensão ou de proibição [...] tem a duração de **dois meses a cinco anos**.
+:::
+
+- **Entrega**: transitada em julgado a condenação, o réu é intimado a entregar o documento à autoridade **judiciária** em **48 horas** (§ 1º).
+- **Início**: a suspensão **não** começa enquanto o condenado estiver **recolhido** a estabelecimento prisional por condenação penal (§ 2º).
+- **Descumprimento**: quem não entrega o documento no prazo comete o crime do art. **307, parágrafo único**.
+
+O juiz deve graduar o prazo de acordo com o caso. Em **2026**, a 3ª Turma Criminal do **TJDFT** reduziu a suspensão fixada em desproporção com a pena de prisão (acórdão 2170002).
+
+:::juris O motorista profissional
+Quem vive do volante também pode ter a habilitação suspensa. O STF, no **Tema 486**, julgado em **12 de fevereiro de 2020**, considerou **constitucional** a suspensão aplicada ao motorista profissional condenado por homicídio culposo no trânsito.
+:::
+
+:::cp me
+A suspensão judicial do direito de dirigir, prevista no art. 293 do CTB, tem duração de
+a) 12 meses, em todos os casos.
+b) 6 meses a 1 ano.
+c) 5 a 10 anos.
+d) 2 meses a 5 anos.
+e) 1 a 2 meses.
+= D | É a faixa do art. 293, caput. O prazo fixo de doze meses aparece na infração administrativa do art. 165.
+:::
+
+:::cp ce
+A suspensão judicial começa a correr mesmo que o condenado esteja preso por condenação penal.
+= E | Errado. O art. 293, § 2º, determina que a penalidade não se inicia enquanto o sentenciado estiver recolhido a estabelecimento prisional por condenação penal.
+:::
+
+# Resumo em pontos-chave
+
+- Regras gerais: **CTB** primeiro; **CP, CPP e Lei nº 9.099** no que couber.
+- Homicídio e lesão culposos do CTB exigem a direção de veículo **automotor**.
+- Lesão culposa: **representação**, salvo **álcool, racha e +50 km/h**.
+- Nas exceções: ação **incondicionada** e **inquérito**.
+- Suspensão penal: **2 meses a 5 anos**; entrega em **48 horas**.
+- Motorista **profissional** também se sujeita à suspensão.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A suspensão do direito de dirigir pode ser imposta pelo juiz de forma isolada ou junto com outras penalidades.
+= C | Certo. É o teor do art. 292 do CTB.
+:::
+
+:::cp me
+Transitada em julgado a condenação que impôs a suspensão, o réu será intimado a entregar o documento de habilitação à autoridade judiciária em
+a) 5 dias.
+b) 10 dias.
+c) 24 horas.
+d) 30 dias.
+e) 48 horas.
+= E | O prazo está no art. 293, § 1º. A falta de entrega pelo condenado configura o crime do art. 307, parágrafo único.
+:::
+
+:::cp ce
+Em via com limite de 80 km/h, o condutor que trafega a 120 km/h e causa lesão culposa leve, sóbrio e fora de disputa, depende de representação da vítima para ser processado.
+= C | Certo. O excesso foi de 40 km/h, abaixo dos 50 km/h exigidos pelo art. 291, § 1º, III, do CTB. Mantém-se a regra da representação.
+:::
+
+:::cp me
+Conduta que é, ao mesmo tempo, infração administrativa e crime previsto no CTB pode gerar
+a) apenas multa, pois a via administrativa exclui a penal.
+b) apenas pena de prisão, pois a via penal anula a multa.
+c) sanção administrativa e condenação penal, por serem esferas independentes.
+d) nenhuma punição, por excesso de normas.
+e) punição somente se houver vítima ferida.
+= C | É o caso da direção sob influência de álcool: o condutor sofre as medidas do art. 165 e pode responder pelo crime do art. 306.
+:::

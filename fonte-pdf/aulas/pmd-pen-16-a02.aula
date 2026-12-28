@@ -1,0 +1,239 @@
+---
+id: pmd-pen-16-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes de trânsito (Lei nº 9.503/1997)
+etapa: 02
+total: 5
+rotulo: Aula
+titulo: Crimes de trânsito II: medida cautelar, multa reparatória e agravantes (arts. 294 a 300)
+tempo: 60
+objetivos: Aplicar a suspensão cautelar do art. 294 ; Conferir os efeitos da reincidência ; Entender a multa reparatória ; Memorizar as agravantes do art. 298
+cobre: 975-16:2
+---
+# Introdução
+
+Um motorista é flagrado em racha três vezes no mesmo mês. O processo ainda está no começo. Esperar a sentença para tirar esse condutor da rua pode custar caro. O CTB permite que o juiz **antecipe** a retirada, como medida **cautelar**.
+
+Esta aula cobre os arts. **294 a 300**: suspensão antes da condenação, reincidência, multa reparatória e agravantes. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Cautelar: em **qualquer fase** da investigação ou da ação penal, para garantia da **ordem pública**.
+- Recurso contra a cautelar: **recurso em sentido estrito**, **sem** efeito suspensivo.
+- Reincidente em crime do CTB: o juiz **aplicará** a suspensão.
+- Multa reparatória: vai para a **vítima** e **não supera** o prejuízo.
+- Agravantes: **sete** incisos no art. 298.
+- Arts. 299 e 300: **vetados**.
+:::
+
+# Suspensão cautelar
+
+:::doc Código de Trânsito Brasileiro, art. 294
+Art. 294. Em **qualquer fase** da investigação ou da ação penal, havendo necessidade para a garantia da **ordem pública**, poderá o juiz, como medida **cautelar**, de ofício, ou a requerimento do **Ministério Público** ou ainda mediante representação da **autoridade policial**, decretar, em decisão **motivada**, a suspensão da permissão ou da habilitação para dirigir veículo automotor, ou a proibição de sua obtenção.
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Quem decreta** | o **juiz** |
+| **Quem pede** | Ministério Público ou autoridade policial; o texto também prevê a atuação **de ofício** |
+| **Fundamento** | garantia da **ordem pública** |
+| **Forma** | decisão **motivada** |
+| **Recurso** | **sentido estrito**, sem efeito suspensivo |
+
+:::atencao De ofício no texto do CTB
+Desde a Lei nº 13.964/2019, o Código de Processo Penal exige **provocação** para as cautelares pessoais (art. 282, § 2º). O art. 294 do CTB **não** teve o texto alterado e ainda traz a expressão **de ofício**. Em item que cite a letra do CTB, vale essa redação.
+:::
+
+O recurso **sem efeito suspensivo** significa que a ordem vale desde logo. O condutor recorre, mas continua **sem dirigir**.
+
+:::juris Habeas corpus não serve para recuperar a carteira
+O STJ entende que a suspensão da habilitação, sozinha, não ameaça a **liberdade de locomoção**. Por isso, o **habeas corpus** não é a via adequada (Jurisprudência em Teses, edição 114). A pessoa continua livre para ir e vir, só não pode conduzir.
+:::
+
+:::cp me
+A decisão que decreta a suspensão cautelar da habilitação, prevista no art. 294 do CTB, pode ser impugnada por
+a) apelação, com efeito suspensivo.
+b) agravo em execução, com efeito suspensivo.
+c) recurso ao Conselho Nacional de Trânsito.
+d) recurso em sentido estrito, sem efeito suspensivo.
+e) recurso administrativo à JARI, sem prazo.
+= D | É a regra do art. 294, parágrafo único, do CTB. O mesmo recurso cabe contra a decisão que nega o pedido do Ministério Público.
+:::
+
+:::cp ce
+A suspensão cautelar da habilitação só pode ser decretada depois do recebimento da denúncia.
+= E | Errado. O art. 294 autoriza a medida em qualquer fase da investigação ou da ação penal.
+:::
+
+# Três suspensões que se confundem
+
+| Suspensão | Quem impõe | Fundamento | Duração |
+|---|---|---|---|
+| **Cautelar** | juiz, antes da condenação | art. **294** | enquanto houver necessidade |
+| **Penal** | juiz, na condenação | arts. **292 e 293** | **2 meses a 5 anos** |
+| **Administrativa** | órgão de trânsito | arts. 165, 261 e outros | na embriaguez, **12 meses** |
+
+A distinção tem efeito prático. O crime do art. **307**, por violar a suspensão, só ocorre quando a restrição foi imposta pela **Justiça**. Quem dirige com a suspensão **administrativa** comete infração **gravíssima** (art. 162, II), mas a conduta é **atípica** quanto ao art. 307, conforme o STJ.
+
+## Comunicação
+
+A suspensão ou proibição será **sempre** comunicada pela autoridade judiciária ao **Contran** e ao órgão de trânsito do **Estado** em que o réu for domiciliado ou residente (art. **295**). Sem essa comunicação, a restrição não apareceria na consulta feita na abordagem.
+
+# Reincidência
+
+Se o réu for **reincidente** na prática de crime **previsto no CTB**, o juiz **aplicará** a suspensão, sem prejuízo das demais sanções (art. **296**).
+
+:::pegadinha Aplicará não é poderá
+Desde a Lei nº **11.705/2008**, o texto traz comando **obrigatório**. A reincidência que aciona o art. 296 é em crime **do CTB**. Quem tem condenação anterior por furto é reincidente pelo Código Penal, mas não atende a essa condição específica.
+:::
+
+:::exemplo Duas condenações no trânsito
+Valdir tem condenação definitiva por **fuga do local** (art. 305). Dois anos depois, é condenado por **direção sem habilitação com perigo** (art. 309), crime cuja pena não menciona suspensão. Por ser reincidente em crime do CTB, o juiz deve impor a **suspensão ou proibição**.
+:::
+
+:::cp ce
+Ao condenar réu reincidente em crime previsto no CTB, o juiz deve aplicar a suspensão da permissão ou da habilitação.
+= C | Certo. O art. 296, na redação da Lei nº 11.705/2008, usa a forma aplicará.
+:::
+
+# Multa reparatória
+
+:::doc Código de Trânsito Brasileiro, art. 297
+Art. 297. A penalidade de **multa reparatória** consiste no pagamento, mediante **depósito judicial** em favor da **vítima**, ou seus **sucessores**, de quantia calculada com base no disposto no § 1º do art. 49 do Código Penal, sempre que houver **prejuízo material** resultante do crime.
+:::
+
+| | Multa penal comum | Multa reparatória |
+|---|---|---|
+| Destino | **fundo penitenciário** | **vítima** ou sucessores |
+| Exige prejuízo material | não | **sim** |
+| Limite próprio | regras dos arts. 49 e 60 do CP | **prejuízo demonstrado** no processo |
+| Reflexo no cível | nenhum | é **descontada** da indenização |
+
+:::exemplo O conserto da moto
+O crime causou prejuízo **material** de **R$ 8.000**. A multa reparatória não pode passar desse valor. Se o juiz a fixar em **R$ 5.000** e, depois, a Justiça cível reconhecer indenização de **R$ 12.000**, por danos materiais e morais, o réu ainda deverá **R$ 7.000**.
+:::
+
+:::cp me
+Sobre a multa reparatória, é correto afirmar que
+a) é destinada ao órgão de trânsito.
+b) não pode superar o prejuízo demonstrado no processo.
+c) dispensa a existência de prejuízo material.
+d) impede a ação de indenização no juízo cível.
+e) é aplicada pelo policial no local do sinistro.
+= B | O limite está no art. 297, § 1º, do CTB. O valor vai para a vítima ou seus sucessores e é descontado de eventual indenização civil.
+:::
+
+:::cp ce
+O valor pago a título de multa reparatória será descontado da indenização civil do dano.
+= C | Certo. É o que prevê o art. 297, § 3º, do CTB.
+:::
+
+# As agravantes do art. 298
+
+O caput diz que estas circunstâncias **sempre** agravam as penalidades:
+
+| Inciso | Circunstância |
+|---|---|
+| **I** | dano potencial para **duas ou mais pessoas** ou grande risco de **grave dano patrimonial** a terceiros |
+| **II** | veículo **sem placas**, com placas **falsas ou adulteradas** |
+| **III** | condutor **sem** permissão ou habilitação |
+| **IV** | habilitação de **categoria diferente** da do veículo |
+| **V** | **profissão** ou atividade que exija cuidados especiais com transporte de **passageiros ou de carga** |
+| **VI** | veículo com equipamentos ou características **adulterados** que afetem a segurança ou o funcionamento conforme os limites de velocidade |
+| **VII** | sobre **faixa** destinada a **pedestres** |
+
+:::macete Quem, com quê e onde
+- **Quem**: sem habilitação, com categoria errada ou profissional do transporte.
+- **Com quê**: placa irregular ou veículo adulterado.
+- **Onde e contra quem**: faixa de pedestres e risco a duas ou mais pessoas.
+:::
+
+## O mesmo fato não pesa duas vezes
+
+A agravante **não** se aplica quando o mesmo dado já é **elemento** do crime ou **causa de aumento**. É a proibição do **bis in idem**.
+
+| Crime | Dado já usado pela lei | Agravante afastada |
+|---|---|---|
+| Direção sem habilitação (art. 309) | falta de habilitação | inciso **III** |
+| Homicídio culposo com aumento por falta de habilitação (art. 302, § 1º, I) | falta de habilitação | inciso **III** |
+| Homicídio culposo com aumento por faixa de pedestres (art. 302, § 1º, II) | local do fato | inciso **VII** |
+
+O STJ admite a agravante do inciso **I** nos crimes **culposos** de trânsito, quando há potencial dano a duas ou mais pessoas ou grave risco patrimonial (Jurisprudência em Teses, edição 239).
+
+:::exemplo Embriaguez e placa falsa
+Everton dirige **embriagado** um carro com **placa adulterada**. Responde pelo art. **306**, com a agravante do art. 298, II. A condução de veículo com placa adulterada também pode configurar **crime próprio** no **Código Penal** (art. 311, § 2º, III), a ser analisado em separado.
+:::
+
+:::cp me
+Constitui agravante dos crimes de trânsito, conforme o art. 298 do CTB, ter o condutor cometido a infração
+a) com o licenciamento vencido.
+b) sem usar o cinto de segurança.
+c) com habilitação emitida em outro Estado.
+d) durante o período noturno.
+e) utilizando veículo sem placas, com placas falsas ou adulteradas.
+= E | É a hipótese do art. 298, II, do CTB. As outras situações podem ter consequência administrativa em certos casos, mas não estão na lista de agravantes.
+:::
+
+:::cp ce
+Na condenação pelo crime do art. 309 do CTB, a falta de habilitação deve ser usada também como agravante do art. 298, III.
+= E | Errado. A falta de habilitação já é elemento do crime do art. 309. Usá-la de novo para agravar a pena seria bis in idem.
+:::
+
+:::cp ce
+A agravante do dano potencial para duas ou mais pessoas é incompatível com os crimes culposos de trânsito, segundo o STJ.
+= E | Errado. O STJ admite essa agravante nos crimes culposos, conforme a edição 239 da Jurisprudência em Teses.
+:::
+
+# Arts. 299 e 300
+
+Os dois artigos foram **vetados** e não produzem efeito. O art. **300** tratava do **perdão judicial**. O veto não impediu o benefício, porque o art. 291 manda aplicar as normas gerais do **Código Penal**. O homicídio culposo e a lesão culposa no trânsito admitem o perdão quando as consequências atingem o próprio agente de forma tão **grave** que a pena se torne desnecessária (CP, arts. 121, § 5º, e 129, § 8º).
+
+O STJ exige o exame de **cada vítima**. No **REsp 1.444.699**, decidiu que o perdão concedido pela morte de uma pessoa ligada ao condutor **não** se estende automaticamente à outra vítima do mesmo sinistro.
+
+# Resumo em pontos-chave
+
+- **294**: cautelar em qualquer fase; recurso sem efeito suspensivo.
+- **295**: comunicação ao Contran e ao órgão estadual.
+- **296**: reincidente em crime do CTB, suspensão **obrigatória**.
+- **297**: multa para a **vítima**, limitada ao prejuízo.
+- **298**: sete agravantes, sem **bis in idem**.
+- **299 e 300**: vetados; o perdão judicial vem do Código Penal.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O juiz pode decretar a suspensão cautelar da habilitação após representação da autoridade policial.
+= C | Certo. O art. 294 do CTB prevê a representação da autoridade policial e o requerimento do Ministério Público.
+:::
+
+:::cp me
+Motorista profissional de ônibus comete crime de trânsito durante o trabalho, em situação que não configura causa de aumento. A profissão que exige cuidados especiais com passageiros
+a) é causa de diminuição da pena.
+b) impede a suspensão da habilitação.
+c) é circunstância agravante prevista no CTB.
+d) torna o crime doloso.
+e) não tem relevância penal.
+= C | É a hipótese do art. 298, V, do CTB. Se a condição de transporte de passageiros já for usada como causa de aumento, não será contada de novo.
+:::
+
+:::cp ce
+O veto ao art. 300 do CTB impede o perdão judicial no homicídio culposo de trânsito.
+= E | Errado. O art. 291 do CTB manda aplicar as normas gerais do Código Penal, que prevê o perdão judicial no art. 121, § 5º.
+:::
+
+:::cp me
+A suspensão imposta pelo juiz deve ser comunicada
+a) ao Contran e ao órgão de trânsito do Estado de domicílio ou residência do réu.
+b) apenas à vítima do sinistro.
+c) à seguradora do veículo.
+d) ao Congresso Nacional.
+e) apenas à autoescola que formou o condutor.
+= A | É o que determina o art. 295 do CTB. A comunicação permite que a restrição conste nos registros consultados na fiscalização.
+:::
