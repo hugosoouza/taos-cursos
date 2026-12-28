@@ -1,0 +1,268 @@
+---
+id: pmd-adm-6-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Improbidade administrativa
+etapa: 01
+total: 7
+rotulo: Aula
+titulo: Improbidade administrativa I: conceito, dolo e sujeitos
+tempo: 60
+objetivos: Relacionar a Constituição à Lei nº 8.429/1992 ; Entender por que só há improbidade com dolo ; Identificar quem pode praticar e quem pode sofrer o ato ; Aplicar o Tema 1.199 do STF
+cobre: 810-6:1
+---
+# Introdução
+
+Nem todo servidor que erra é desonesto. Há quem preencha o formulário errado por cansaço, por pressa ou porque o sistema caiu de novo. E há quem preencha errado porque o cunhado vende a mercadoria.
+
+A Lei de Improbidade foi feita para o **segundo** caso. Desde a reforma de 2021, ela só alcança a conduta **dolosa**. Em **1º de julho de 2026**, o STF terminou de julgar as ações contra essa reforma e mudou vários pontos do texto. Esta unidade já traz o resultado. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Improbidade exige **dolo**. Culpa, mesmo grave, não basta.
+- Dolo é querer o **resultado ilícito**, e não apenas agir por vontade própria.
+- Três espécies: **enriquecimento ilícito**, **lesão ao erário** e **violação de princípios**.
+- Agente público é conceito **amplo**: inclui quem trabalha **sem remuneração** e por **pouco tempo**.
+- O **particular** responde se **induzir** ou **concorrer** dolosamente.
+- A responsabilidade é **civil**, e não penal.
+:::
+
+# Da Constituição para a lei
+
+:::doc Constituição Federal, art. 37, § 4º
+§ 4º Os atos de improbidade administrativa importarão a **suspensão dos direitos políticos**, a **perda da função pública**, a **indisponibilidade dos bens** e o **ressarcimento ao erário**, na forma e gradação previstas em lei, sem prejuízo da **ação penal** cabível.
+:::
+
+A lei que cumpre essa ordem é a **Lei nº 8.429/1992**. Ela foi muito alterada pela **Lei nº 14.230/2021**. Quem estuda por material antigo encontra regras que já não existem.
+
+| Tema | Antes de 2021 | Hoje |
+|---|---|---|
+| **Culpa** | bastava na lesão ao erário | **não basta** em nenhuma espécie |
+| **Violação de princípios** | lista de exemplos | lista **taxativa** |
+| **Prescrição** | contada, em geral, da saída do cargo | **8 anos** contados do **fato** |
+| **Espécies** | havia um tipo próprio para o ISS, no art. 10-A | conduta passou para o art. **10, XXII** |
+
+A improbidade é ilícito **civil**. A parte final do § 4º deixa claro: o mesmo fato pode gerar também **ação penal**. E pode gerar processo **disciplinar**, porque as instâncias são independentes.
+
+:::exemplo Um fato, três caminhos
+**Valdir**, servidor do almoxarifado, vende pneus da repartição e fica com o dinheiro. O fato pode levar a:[[br]]1. processo **disciplinar**, com demissão;[[br]]2. ação **penal**, por peculato;[[br]]3. ação de **improbidade**, com as sanções da Lei nº 8.429/1992.[[br]]O valor devolvido em um caminho é descontado nos outros, para que o prejuízo não seja cobrado duas vezes (art. 12, § 6º).
+:::
+
+:::juris Súmula 651 do STJ
+A autoridade administrativa pode aplicar a pena de **demissão** por improbidade **sem esperar** condenação judicial à perda da função pública. São caminhos diferentes: a demissão é pena disciplinar, e a perda da função é sanção aplicada pelo juiz.
+:::
+
+:::cp ce
+A demissão de servidor por improbidade, em processo disciplinar, depende de prévia condenação judicial à perda da função.
+= E | Errado. A Súmula 651 do STJ permite a demissão pela autoridade administrativa sem prévia condenação judicial. As instâncias são independentes.
+:::
+
+# O dolo
+
+:::doc Lei nº 8.429/1992, art. 1º
+§ 1º Consideram-se atos de improbidade administrativa as condutas **dolosas** tipificadas nos arts. 9º, 10 e 11 desta Lei, ressalvados tipos previstos em leis especiais.
+§ 2º Considera-se dolo a vontade **livre e consciente de alcançar o resultado ilícito** tipificado nos arts. 9º, 10 e 11 desta Lei, **não bastando a voluntariedade** do agente.
+§ 3º O mero exercício da função ou desempenho de competências públicas, sem comprovação de ato doloso com fim ilícito, **afasta** a responsabilidade por ato de improbidade administrativa.
+:::
+
+O § 2º faz uma distinção fina. **Voluntariedade** é agir porque quis: o servidor assinou, e ninguém segurou a mão dele. **Dolo** é querer o **resultado ilícito**: ele assinou **para** favorecer o amigo.
+
+| Situação | O que houve | Improbidade |
+|---|---|---|
+| Fiscal confunde duas obras parecidas e atesta a errada | engano | **não** |
+| Fiscal atesta sem ir ao local, por preguiça | **negligência** | **não**, por si só |
+| Fiscal atesta obra que sabe inexistente, para liberar o pagamento ao parceiro | **dolo** | **sim** |
+
+:::atencao Não ser improbidade não é sair ileso
+O fiscal negligente do segundo caso pode responder a processo **disciplinar** e ter de **indenizar** o prejuízo. O que não cabe é a condenação pela Lei nº 8.429/1992.
+:::
+
+O dolo raramente vem confessado. Ele pode ser demonstrado pelo **conjunto** das provas. Em abril de 2026, o **TJDFT** (acórdão 2115879) reconheceu o dolo em uma obra de contenção em Vicente Pires. Os atestos de execução foram dados sem vistoria, e a obra, paga por inteiro, só tinha sido feita em parte.
+
+:::cp me
+Para a Lei nº 8.429/1992, o dolo exigido na improbidade é
+a) a simples voluntariedade da conduta.
+b) a imprudência grave no exercício da função.
+c) a violação objetiva de qualquer norma interna.
+d) a presunção que decorre do prejuízo ao erário.
+e) a vontade livre e consciente de alcançar o resultado ilícito.
+= E | O art. 1º, § 2º, define o dolo dessa forma e afirma que a voluntariedade não basta. Nem a culpa grave nem o prejuízo, sozinhos, suprem essa exigência.
+:::
+
+# Tema 1.199: a lei nova e os casos antigos
+
+Quando a reforma acabou com a improbidade culposa, havia milhares de processos em andamento. O STF definiu o que fazer com eles em **18 de agosto de 2022**.
+
+:::juris Tema 1.199 do STF
+1. É preciso provar o **dolo** nas três espécies de improbidade.[[br]]2. O fim da modalidade culposa é **irretroativo**: não atinge a **coisa julgada** nem a execução das penas já definitivas.[[br]]3. A lei nova se aplica aos atos culposos antigos **sem condenação transitada em julgado**. O juiz deve verificar se houve dolo.[[br]]4. O novo regime de **prescrição** é **irretroativo**: os novos marcos valem a partir da publicação da lei.
+:::
+
+| Processo por ato **culposo** antigo | Efeito da reforma |
+|---|---|
+| Já havia condenação **transitada em julgado** | condenação **mantida** |
+| Ainda cabia recurso | cai a condenação por **culpa**; o juiz examina se houve dolo |
+
+:::exemplo Dois prefeitos, duas datas
+Dois ex-prefeitos de cidades vizinhas foram condenados por **culpa** em contratos parecidos. O processo do primeiro transitou em julgado em **2018**. O do segundo ainda tinha recurso pendente em **2022**. A reforma **não** ajuda o primeiro. O segundo só pode ser condenado se ficar provado o **dolo**.
+:::
+
+:::cp ce
+A Lei nº 14.230/2021 desfez as condenações por improbidade culposa que já haviam transitado em julgado.
+= E | Errado. Pelo Tema 1.199, a revogação da modalidade culposa é irretroativa e respeita a coisa julgada. Ela alcança os processos ainda sem condenação definitiva.
+:::
+
+# Quando o agente segue uma interpretação
+
+O Direito nem sempre tem uma só resposta. O art. 1º, **§ 8º**, protege quem age com base em **divergência interpretativa** apoiada em jurisprudência. O texto dizia que valia até jurisprudência não pacificada.
+
+:::juris STF, ADIs 7.156 e 7.236 (1º de julho de 2026)
+O § 8º é **constitucional**, com uma leitura mais exigente. A proteção pede apoio em jurisprudência do **STF** ou dos **Tribunais Superiores** ou, na falta dela, em decisão **colegiada** de segundo grau **transitada em julgado**. Ela não cobre **dolo**, fraude ou **erro grosseiro**.
+:::
+
+:::pegadinha Uma sentença achada na internet
+O gestor não fica protegido porque encontrou uma decisão isolada que lhe agrada. A leitura do STF pede jurisprudência **qualificada** e **boa-fé**.
+:::
+
+# Quem pratica o ato
+
+:::doc Lei nº 8.429/1992, arts. 2º e 3º
+Art. 2º Para os efeitos desta Lei, consideram-se agente público o **agente político**, o **servidor público** e **todo aquele** que exerce, ainda que **transitoriamente ou sem remuneração**, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades referidas no art. 1º desta Lei.
+Art. 3º As disposições desta Lei são aplicáveis, no que couber, àquele que, mesmo **não sendo agente público**, **induza ou concorra dolosamente** para a prática do ato de improbidade.
+:::
+
+| Pessoa | Alcançada pela lei |
+|---|---|
+| Policial **militar** do DF | **sim** |
+| Estagiário e mesário | **sim**, exercem função pública |
+| Prefeito e secretário | **sim**, são agentes políticos |
+| Empresário que combina a fraude com o servidor | **sim**, como particular que concorre |
+| ONG que recebe recursos por convênio | **sim**, quanto a esses recursos (art. 2º, parágrafo único) |
+
+:::juris Tema 576 do STF
+O processo de **prefeito** por crime de responsabilidade (Decreto-Lei nº 201/1967) **não impede** que ele responda também por improbidade. A autonomia das instâncias vale para ele. O **Presidente da República** tem regime próprio: o art. 85, V, da Constituição trata o ato contra a probidade como crime de responsabilidade.
+:::
+
+## O particular não vai sozinho
+
+O STJ entende que não cabe ação de improbidade **só** contra o particular, sem um agente público também processado (Jurisprudência em Teses, edição 38). A razão está no próprio conceito: o ato é praticado **na** Administração.
+
+:::atencao Agente processado em outra ação
+A **1ª Turma** do STJ, em **19 de outubro de 2021** (AREsp 1.402.806/TO, Informativo 714), aceitou a ação contra os particulares quando os agentes públicos já respondiam por fatos **conexos** em outro processo. Faltava o agente naquela ação, e não na história.
+:::
+
+## Sócios e diretores
+
+O art. 3º, § 1º, só permitia responsabilizar sócios, cotistas, diretores e colaboradores se tivessem **participação** e **benefícios diretos**. O STF, em 2026, derrubou a exigência de benefício **direto**. Basta a participação **dolosa** comprovada, na medida dela.
+
+:::cp me
+Durval, dono de uma empresa, combina com um servidor a entrega de metade do material pago pelo DF. Segundo a Lei nº 8.429/1992, Durval
+a) não responde, porque a lei só alcança servidores efetivos.
+b) responde apenas se exercer cargo em comissão.
+c) só pode ser processado na esfera penal.
+d) responde por improbidade, porque concorreu dolosamente para o ato.
+e) responde ainda que não soubesse da fraude.
+= D | O art. 3º estende a lei ao particular que induz ou concorre dolosamente. O desconhecimento da fraude afastaria o dolo.
+:::
+
+# Quem sofre o ato
+
+A lei protege a **probidade** e o **patrimônio** de:
+
+- **administração direta e indireta** dos três Poderes, em todos os entes (art. 1º, § 5º);
+- entidade **privada** que receba **subvenção, benefício ou incentivo** público (§ 6º);
+- entidade **privada** para cuja **criação ou custeio** o erário concorra (§ 7º).
+
+No § 7º há um limite: o **ressarcimento** só vai até a repercussão do ilícito sobre a **contribuição pública**.
+
+:::exemplo O limite do ressarcimento
+Uma associação tem receita de **R$ 100.000,00**, e **R$ 40.000,00** vieram do DF para o custeio. O diretor desvia um valor da conta comum. O ressarcimento cobrado pela Lei de Improbidade alcança o que atingiu a **parte pública**. O restante a associação cobra pelas regras do Direito Civil.
+:::
+
+## Herdeiro e empresa sucessora
+
+O **sucessor** ou **herdeiro** de quem causou dano ou enriqueceu ilicitamente só tem uma obrigação: **reparar**, até o limite da **herança** ou do patrimônio transferido (art. 8º). Multa e proibição de contratar não passam para ele.
+
+A empresa que resulta de **fusão** ou **incorporação** segue a mesma lógica, salvo **simulação** ou evidente intuito de **fraude** (art. 8º-A).
+
+:::cp ce
+O herdeiro do agente ímprobo responde pela reparação do dano até o limite do patrimônio que recebeu.
+= C | Certo. É o que prevê o art. 8º. A obrigação do sucessor é apenas de reparar e não ultrapassa o valor da herança ou do patrimônio transferido.
+:::
+
+# Resumo em pontos-chave
+
+- Base: art. **37, § 4º**, da Constituição e Lei nº **8.429/1992**.
+- Só com **dolo**, nas **três** espécies.
+- Dolo: querer o **resultado ilícito**.
+- Coisa julgada anterior por **culpa**: mantida.
+- Agente público: conceito **amplo**, com ou sem remuneração.
+- Particular: **induzir** ou **concorrer** com dolo.
+- Herdeiro: só **repara**, até o limite da herança.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um fiscal de contrato, por descuido, deixa de conferir uma nota, e o DF paga serviço não prestado. Não há prova de que ele quisesse favorecer alguém. Quanto a ele,
+a) há improbidade culposa por lesão ao erário.
+b) não há improbidade, mas pode haver responsabilidade disciplinar e civil.
+c) há improbidade por violação de princípios, que dispensa dolo.
+d) há improbidade, porque o prejuízo faz presumir o dolo.
+e) nenhuma responsabilidade é possível, em qualquer esfera.
+= B | A negligência não configura improbidade desde a Lei nº 14.230/2021. As outras instâncias continuam abertas, porque seguem requisitos próprios.
+:::
+
+:::cp ce
+Quem exerce função pública de forma transitória e sem remuneração pode responder por improbidade.
+= C | Certo. O art. 2º inclui expressamente quem exerce função transitoriamente ou sem remuneração, por qualquer forma de vínculo.
+:::
+
+:::cp ce
+A ação de improbidade tem natureza penal, e por isso impede a ação criminal pelo mesmo fato.
+= E | Errado. A responsabilidade é civil e convive com a ação penal, como afirma o art. 37, § 4º, da Constituição.
+:::
+
+:::cp me
+Segundo o Tema 1.199 do STF, a nova disciplina da prescrição trazida pela Lei nº 14.230/2021
+a) é irretroativa, com marcos contados a partir da publicação da lei.
+b) retroage para beneficiar qualquer réu, inclusive o já condenado.
+c) só vale para atos de enriquecimento ilícito.
+d) foi declarada inconstitucional por inteiro.
+e) depende de regulamento de cada ente da Federação.
+= A | O STF fixou que o regime prescricional novo não retroage. O fim da modalidade culposa, por sua vez, alcança os processos sem trânsito em julgado.
+:::
+
+:::cp me
+Sobre a responsabilidade de quem recebe herança do agente ímprobo, é correto afirmar que o sucessor
+a) fica com os direitos políticos suspensos.
+b) paga a multa civil com seus próprios bens, sem limite.
+c) deve reparar o dano até o limite do patrimônio transferido.
+d) perde o cargo público que ocupar.
+e) não tem obrigação alguma.
+= C | O art. 8º limita a obrigação do sucessor à reparação e ao valor recebido. As sanções pessoais não se transmitem.
+:::
+
+:::cp ce
+Entidade privada que recebe incentivo fiscal de ente público está fora da proteção da Lei nº 8.429/1992.
+= E | Errado. O art. 1º, § 6º, inclui os atos praticados contra o patrimônio de entidade privada que receba subvenção, benefício ou incentivo, fiscal ou creditício.
+:::
+
+:::cp ce
+O agente que segue jurisprudência consolidada dos Tribunais Superiores, de boa-fé, não comete improbidade só porque o entendimento mudou depois.
+= C | Certo. O art. 1º, § 8º, protege a divergência interpretativa. O STF manteve a regra e exigiu apoio em jurisprudência qualificada, sem dolo ou erro grosseiro.
+:::
+
+:::cp me
+Após o julgamento das ADIs 7.156 e 7.236 pelo STF, o diretor de empresa privada responde pelo ato de improbidade se
+a) participou dolosamente do ato, ainda que o benefício tenha sido indireto.
+b) recebeu benefício direto, ainda que nada soubesse.
+c) constar do contrato social, sem outro requisito.
+d) tiver sido antes condenado na esfera penal.
+e) ocupar também cargo público efetivo.
+= A | O STF afastou a exigência de benefício direto do art. 3º, § 1º. A participação dolosa continua necessária, e a responsabilidade segue a medida dela.
+:::

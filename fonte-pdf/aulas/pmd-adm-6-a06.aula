@@ -1,0 +1,273 @@
+---
+id: pmd-adm-6-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Improbidade administrativa
+etapa: 06
+total: 7
+rotulo: Aula
+titulo: Improbidade administrativa VI: ação, acordo e prescrição
+tempo: 60
+objetivos: Percorrer o caminho da denúncia à sentença ; Saber quem pode propor a ação ; Estudar o acordo de não persecução civil ; Contar a prescrição segundo o STF
+cobre: 810-6:6
+---
+# Introdução
+
+Uma denúncia chega ao protocolo. Tem três páginas, um pen drive e a frase "todo mundo sabe". A partir daí começa um caminho longo, com inquérito, ação, recursos e um relógio que não para.
+
+Esta aula percorre o caminho e termina no **relógio**: a prescrição, ponto em que o STF mudou a conta em 2026. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Qualquer pessoa** pode representar.
+- Ação: **Ministério Público** e também a **pessoa jurídica interessada** (STF).
+- Acordo: **ressarcimento integral** e **devolução** da vantagem, com **homologação** judicial.
+- Prescrição: **8 anos**, contados do **fato**.
+- Depois da interrupção: **8 anos** de novo, e não 4 (STF).
+- Limite total: **20 anos** (STF).
+- Ressarcimento por ato **doloso**: **imprescritível**.
+:::
+
+# A denúncia
+
+:::doc Lei nº 8.429/1992, art. 14
+Art. 14. **Qualquer pessoa** poderá representar à autoridade administrativa competente para que seja instaurada investigação destinada a apurar a prática de ato de improbidade.
+§ 1º A representação, que será **escrita ou reduzida a termo e assinada**, conterá a **qualificação** do representante, as informações sobre o **fato** e sua autoria e a **indicação das provas** de que tenha conhecimento.
+:::
+
+- Faltou formalidade: a autoridade **rejeita** a representação, em despacho fundamentado. A pessoa ainda pode procurar o **Ministério Público** (§ 2º).
+- Requisitos presentes: a apuração é **imediata** (§ 3º).
+- A comissão do processo comunica o **Ministério Público** e o **Tribunal de Contas** (art. 15).
+
+:::atencao Acusar inocente é crime
+Representar por improbidade contra agente ou terceiro que o autor **sabe inocente** é crime, com detenção de **seis a dez meses** e multa. Quem o faz ainda pode ter de **indenizar** (art. 19). É o único crime previsto na Lei nº 8.429/1992.
+:::
+
+O Ministério Público apura por meio do **inquérito civil**: até **365 dias** corridos, com **uma** prorrogação por igual período (art. 23, § 2º). O investigado tem oportunidade de se manifestar por escrito e juntar documentos (art. 22, parágrafo único).
+
+:::cp ce
+Somente servidores públicos podem representar à autoridade para que se apure ato de improbidade.
+= E | Errado. O art. 14 dá essa possibilidade a qualquer pessoa. A representação deve trazer a qualificação do autor, o fato e as provas conhecidas.
+:::
+
+# A ação
+
+## Quem pode propor
+
+A reforma de 2021 deixou a ação só com o **Ministério Público**. O STF corrigiu o rumo.
+
+:::juris STF, ADIs 7.042 e 7.043 (31 de agosto de 2022)
+A legitimidade é **concorrente** entre o **Ministério Público** e a **pessoa jurídica interessada**, ou seja, a que sofreu o prejuízo. As duas também podem celebrar o acordo de não persecução civil.
+:::
+
+| Legitimado | Pode propor |
+|---|---|
+| Ministério Público | **sim** |
+| Distrito Federal, lesado pelo ato | **sim** |
+| Cidadão, sozinho | **não**; pode representar ou propor **ação popular**, que é outra ação |
+| **Defensoria Pública** | **não**, segundo a 1ª Turma do STJ (19 de agosto de 2025, Informativo 859) |
+
+## Onde e como
+
+A ação corre no foro do **local do dano** ou da **pessoa jurídica prejudicada** (art. 17, § 4º-A), no **procedimento comum**. Não há foro especial por função: a ação é **civil**.
+
+| Etapa | Regra |
+|---|---|
+| **Petição inicial** | individualiza a conduta e traz elementos mínimos de prova (§ 6º) |
+| **Contestação** | prazo comum de **30 dias** (§ 7º) |
+| **Solução consensual** | prazo de defesa pode parar por até **90 dias** (§ 10-A) |
+| **Interrogatório** | direito do réu; **silêncio** não é confissão (§ 18) |
+| **Revelia** | **não** presume verdadeiros os fatos (§ 19, I) |
+| **Ônus da prova** | **não** pode ser invertido contra o réu (§ 19, II), regra mantida pelo STF |
+| **Reexame obrigatório** | **não** existe (§ 19, IV) |
+
+:::exemplo O réu que não apareceu
+**Márcio** é citado e não apresenta defesa. Em uma ação comum de cobrança, os fatos poderiam ser tidos como verdadeiros. Na improbidade, **não**. O autor continua obrigado a **provar** a conduta e o dolo.
+:::
+
+## O juiz e o nome jurídico do ato
+
+A reforma prendia o juiz ao artigo escolhido na inicial. O STF derrubou essas travas (art. 17, §§ 10-C, 10-D e 10-F, I). Os **fatos** continuam sendo os da inicial. O **enquadramento** pode ser corrigido, desde que o réu tenha se defendido daqueles fatos.
+
+:::exemplo Mesmo fato, outro artigo
+A inicial descreve que **Everton** usou máquina pública na obra de um vizinho e aponta o art. **9º**. A prova confirma tudo, mas mostra que Everton **nada ganhou**. O juiz pode condenar pelo art. **10, XIII**, porque os fatos são os mesmos. Não poderia condená-lo por outro desvio, que ninguém narrou.
+:::
+
+:::cp ce
+Segundo o STF, o juiz da ação de improbidade pode dar aos fatos narrados enquadramento legal diferente do indicado na petição inicial.
+= C | Certo. O STF declarou inconstitucionais as regras que vinculavam o juiz à capitulação do autor. Os fatos submetidos ao contraditório devem ser os mesmos.
+:::
+
+# Absolvição criminal
+
+As instâncias são independentes. O art. 21, § 3º, dá efeito às sentenças civis e penais que concluam pela **inexistência** da conduta ou pela **negativa de autoria**. O § 4º ia além: **qualquer** absolvição confirmada por órgão colegiado travaria a improbidade. O STF restringiu.
+
+| Motivo da absolvição criminal definitiva | Impede a improbidade |
+|---|---|
+| O fato **não existiu** | **sim** |
+| O réu **não foi** o autor | **sim** |
+| Houve causa de **exclusão da ilicitude**, como legítima defesa | **sim** |
+| **Falta de provas** | **não** |
+| O fato **não é crime** | **não**, por si só |
+
+:::cp me
+Agente é absolvido no processo criminal, com trânsito em julgado, por insuficiência de provas. Quanto à ação de improbidade pelos mesmos fatos, segundo o STF,
+a) ela pode prosseguir, porque a falta de provas não afasta o fato nem a autoria.
+b) ela é extinta de forma automática.
+c) ela fica suspensa por oito anos.
+d) ela passa para o juízo criminal.
+e) ela só continua se o réu concordar.
+= A | O STF restringiu o art. 21, § 4º, às absolvições definitivas por inexistência do fato, negativa de autoria ou exclusão da ilicitude. A insuficiência de provas não está entre elas.
+:::
+
+# Acordo de não persecução civil
+
+:::doc Lei nº 8.429/1992, art. 17-B, caput
+Art. 17-B. O Ministério Público poderá, conforme as circunstâncias do caso concreto, celebrar acordo de não persecução civil, desde que dele advenham, **ao menos**, os seguintes resultados:
+I - o **integral ressarcimento** do dano;
+II - a **reversão** à pessoa jurídica lesada da **vantagem indevida** obtida, ainda que oriunda de agentes privados.
+:::
+
+| Requisito | Regra |
+|---|---|
+| **Ente lesado** | é **ouvido**, antes ou depois da ação |
+| **Órgão do MP** | aprova em até **60 dias**, se o acordo for **anterior** à ação |
+| **Juiz** | **homologa sempre**, antes ou depois da ação |
+| **Tribunal de Contas** | a oitiva obrigatória, em 90 dias, foi **derrubada** pelo STF |
+| **Momento** | investigação, ação ou **execução** da sentença |
+| **Descumprimento** | **5 anos** sem poder fazer novo acordo |
+
+:::exemplo Até o último minuto
+**Bianca** foi condenada e o processo está na fase de execução. Ela propõe devolver tudo, com a multa ajustada. O acordo ainda é possível: o art. 17-B, § 4º, admite a celebração **no momento da execução** da sentença. Precisa, como sempre, de **homologação judicial**.
+:::
+
+:::cp ce
+O acordo de não persecução civil celebrado antes do ajuizamento da ação dispensa homologação judicial.
+= E | Errado. O art. 17-B, § 1º, III, exige homologação judicial em qualquer caso, antes ou depois do ajuizamento.
+:::
+
+# Prescrição
+
+:::doc Lei nº 8.429/1992, art. 23, caput
+Art. 23. A ação para a aplicação das sanções previstas nesta Lei prescreve em **8 (oito) anos**, contados a partir da **ocorrência do fato** ou, no caso de infrações **permanentes**, do dia em que **cessou** a permanência.
+:::
+
+| Evento | Efeito |
+|---|---|
+| **Inquérito civil** ou processo administrativo | **suspende** por até **180 dias** corridos |
+| **Ajuizamento** da ação | **interrompe** |
+| Publicação da sentença **condenatória** | **interrompe** |
+| Acórdão que **confirma** a condenação ou **reforma** a improcedência | **interrompe** |
+
+**Suspender** é apertar a pausa: o tempo já corrido conta. **Interromper** é zerar o relógio.
+
+:::juris STF, 2026: oito, oito e vinte
+O § 5º mandava recomeçar o prazo "**pela metade**", ou seja, em 4 anos. O STF declarou a expressão **inconstitucional**. Depois de cada interrupção, o prazo volta a correr por **8 anos**. O tribunal também fixou o limite total de **20 anos** para a pretensão de aplicar sanções.
+:::
+
+:::exemplo Contando com o STF
+Fato em **março de 2023**. A ação pode ser proposta até **março de 2031**, sem contar suspensões.[[br]]A ação é ajuizada em **maio de 2027**: o prazo é interrompido e recomeça. A sentença condenatória deve ser publicada até **maio de 2035**.[[br]]Pelo texto antigo, o limite seria maio de 2031.
+:::
+
+
+Se o prazo se completa entre um marco e outro, ocorre a **prescrição intercorrente**. O juiz a reconhece, até **de ofício**, depois de ouvir o Ministério Público (§ 8º).
+
+## O que não prescreve
+
+:::juris Tema 897 do STF
+São **imprescritíveis** as ações de **ressarcimento** ao erário fundadas na prática de ato **doloso** tipificado na Lei de Improbidade Administrativa.
+:::
+
+| Pretensão | Prescreve |
+|---|---|
+| Aplicar **sanções** | **sim**, em 8 anos |
+| **Ressarcimento** por improbidade **dolosa** | **não** |
+| Reparação por ilícito **civil** comum | **sim** (Tema 666) |
+
+:::pegadinha Prescreveu a multa, ficou a dívida
+Passados os prazos, o agente não recebe mais multa nem perde os direitos políticos. O **ressarcimento** pelo ato doloso continua exigível.
+:::
+
+:::cp me
+Quanto à prescrição na Lei nº 8.429/1992, considerado o entendimento do STF, assinale a alternativa correta.
+a) Após a interrupção, o prazo recomeça por quatro anos.
+b) O prazo conta da saída do agente do cargo.
+c) O inquérito civil interrompe o prazo por cinco anos.
+d) O ressarcimento por ato doloso prescreve em oito anos.
+e) Após a interrupção, o prazo recomeça por oito anos.
+= E | O STF retirou a expressão que reduzia o prazo pela metade. O termo inicial é o fato, o inquérito suspende por até 180 dias e o ressarcimento por ato doloso é imprescritível.
+:::
+
+# Resumo em pontos-chave
+
+- Representação: **qualquer pessoa**, identificada e assinada.
+- Ação: **MP** e **pessoa jurídica interessada**.
+- Contestação: **30 dias**. Revelia não presume os fatos.
+- Acordo: ressarcir, devolver a vantagem e **homologar**.
+- Prescrição: **8 anos** do fato, mais **8** após cada interrupção, teto de **20**.
+- Inquérito: suspende por até **180 dias**.
+- Ressarcimento por dolo: **imprescritível**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O Distrito Federal sofreu prejuízo por ato de improbidade de um servidor. Segundo o STF, a ação de improbidade
+a) só pode ser proposta pelo Ministério Público.
+b) só pode ser proposta pelo Distrito Federal.
+c) pode ser proposta pelo Distrito Federal ou pelo Ministério Público.
+d) pode ser proposta por qualquer cidadão.
+e) depende de autorização do Tribunal de Contas.
+= C | Nas ADIs 7.042 e 7.043, o STF reconheceu a legitimidade concorrente da pessoa jurídica interessada. O cidadão pode representar, mas não propor essa ação.
+:::
+
+:::cp ce
+Na ação de improbidade, a falta de contestação faz presumir verdadeiros os fatos alegados pelo autor.
+= E | Errado. O art. 17, § 19, I, afasta a presunção de veracidade em caso de revelia. O autor precisa provar a conduta e o dolo.
+:::
+
+:::cp ce
+O acordo de não persecução civil deve assegurar, ao menos, o ressarcimento integral do dano e a reversão da vantagem indevida.
+= C | Certo. São os resultados mínimos do art. 17-B. O acordo pode prever também outras medidas em favor do interesse público.
+:::
+
+:::cp me
+Um ato de improbidade instantâneo ocorreu em agosto de 2024. Sem causas de suspensão, a ação para aplicar as sanções deve ser proposta até
+a) agosto de 2028.
+b) agosto de 2029.
+c) agosto de 2034.
+d) agosto de 2032.
+e) agosto de 2044.
+= D | O art. 23 fixa oito anos a partir do fato. De agosto de 2024, o prazo chega a agosto de 2032.
+:::
+
+
+:::cp ce
+A instauração de inquérito civil suspende a prescrição por até 180 dias corridos.
+= C | Certo. É a regra do art. 23, § 1º. Concluído o procedimento ou esgotado esse prazo, a contagem volta a correr de onde parou.
+:::
+
+:::cp ce
+A absolvição criminal por qualquer fundamento encerra a ação de improbidade.
+= E | Errado. O STF restringiu esse efeito às absolvições definitivas por inexistência do fato, negativa de autoria ou exclusão da ilicitude.
+:::
+
+:::cp me
+Depois de oito anos do fato, sem ação proposta nem suspensão, descobre-se que um agente desviou dolosamente verba pública. É correto afirmar que
+a) nada mais pode ser cobrado do agente.
+b) as sanções prescreveram, mas o ressarcimento ainda pode ser cobrado.
+c) as sanções podem ser aplicadas, porque o prazo conta da descoberta.
+d) só a suspensão dos direitos políticos ainda é possível.
+e) o ressarcimento depende de condenação criminal.
+= B | O prazo do art. 23 conta do fato e atinge as sanções. O Tema 897 do STF torna imprescritível o ressarcimento fundado em ato doloso de improbidade.
+:::
+
+:::cp ce
+Quem representa por improbidade contra pessoa que sabe inocente pratica crime previsto na própria Lei nº 8.429/1992.
+= C | Certo. O art. 19 prevê detenção de seis a dez meses e multa, além da obrigação de indenizar o denunciado.
+:::
