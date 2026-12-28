@@ -1,0 +1,221 @@
+---
+id: pmd-adm-1-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Regime jurídico e princípios
+etapa: 02
+total: 4
+rotulo: Aula
+titulo: Princípios I: legalidade e impessoalidade
+tempo: 60
+objetivos: Diferenciar legalidade do particular e do administrador ; Aplicar reserva de lei a concursos ; Reconhecer as aplicações da impessoalidade ; Identificar desvio de finalidade e promoção pessoal
+cobre: 810-1:2
+---
+# Introdução
+
+O prefeito manda pintar os bancos da praça com as cores da campanha. A tinta é boa, o banco ficou bonito e o pombo não reclamou. Mesmo assim há problema: a praça não é comitê eleitoral. Boa vontade e bom gosto não substituem **lei** nem **finalidade pública**.
+
+Esta aula trata das duas primeiras letras do **LIMPE**: **legalidade** e **impessoalidade**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Particular: faz o que a lei **não proíbe**. Administrador: o que a lei **permite ou manda**.
+- **Decreto regulamentar** não cria obrigação nova.
+- Psicotécnico, idade e altura em concurso: precisam de **lei**.
+- Impessoalidade: **finalidade**, **igualdade** e **imputação** ao órgão.
+- Nome e foto de autoridade em propaganda oficial: **vedados**.
+- Punir por meio de **remoção**: desvio de finalidade.
+:::
+
+# O caput do art. 37
+
+:::doc Constituição Federal, art. 37, caput
+Art. 37. A administração pública **direta e indireta** de **qualquer dos Poderes** da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de **legalidade, impessoalidade, moralidade, publicidade e eficiência** e, também, ao seguinte:
+:::
+
+Três informações do texto merecem atenção:
+
+- alcança a administração **indireta**, inclusive empresas estatais;
+- vale para os **três** Poderes, quando administram;
+- a palavra "**também**" mostra que a lista **não** é fechada.
+
+:::cp ce
+Empresa pública que explora atividade econômica está fora do alcance dos princípios do art. 37 da Constituição.
+= E | Errado. O caput abrange toda a administração indireta. A forma empresarial altera parte das regras, mas não afasta os princípios.
+:::
+
+# Legalidade
+
+| | Particular | Administrador |
+|---|---|---|
+| **Base** | CF, art. **5º, II** | CF, art. **37**, caput |
+| **Regra** | liberdade, salvo **proibição** | atuação, se houver **permissão ou ordem** |
+| **Silêncio da lei** | pode agir | **não** pode agir |
+
+Hoje a ideia é mais ampla. O administrador se submete à lei **e ao Direito**: Constituição, tratados, princípios e regulamentos. A doutrina usa o nome **juridicidade**. A Lei nº 9.784/1999 fala em "atuação conforme a **lei e o Direito**" (art. 2º, parágrafo único, I).
+
+:::exemplo A multa do aviso no portão
+**Valdir**, administrador de um parque, fixa por aviso uma **multa** de R$ 300 para quem entrar com bola. A ideia pode até evitar vidraças quebradas. Sem lei que preveja a sanção, a multa é **inválida**.
+:::
+
+## Lei, decreto e edital
+
+| Instrumento | Função |
+|---|---|
+| **Lei** | cria direitos e obrigações |
+| **Decreto regulamentar** (CF, 84, IV) | detalha para **fiel execução** da lei |
+| **Decreto autônomo** (CF, 84, VI) | organiza a administração, **sem** aumento de despesa nem criação ou extinção de órgãos; extingue cargos **vagos** |
+| **Edital** | aplica ao concurso o que a lei permite |
+
+:::juris Concurso e reserva de lei
+**Súmula Vinculante 44:** só por **lei** se pode sujeitar a **exame psicotécnico** a habilitação de candidato a cargo público.[[br]]**Súmula 683 do STF:** o limite de **idade** só se legitima quando puder ser justificado pela **natureza das atribuições** do cargo.
+:::
+
+Para os militares do DF, requisitos como altura e idade estão na **lei**. O edital os repete e detalha a forma de comprovação.
+
+:::cp me
+O edital de um concurso para a polícia exige exame psicotécnico, sem previsão em lei. Conforme o STF, a exigência é
+a) inválida, porque só a lei pode sujeitar o candidato a esse exame.
+b) válida, porque o edital é a lei do concurso.
+c) válida, desde que aplicada por psicólogo.
+d) inválida, porque o exame é proibido em qualquer concurso.
+e) válida, por causa da hierarquia militar.
+= A | É a aplicação da Súmula Vinculante 44. O edital vincula, mas não cria exigência sem base legal. O exame é possível quando a lei o prevê e os critérios são objetivos.
+:::
+
+:::cp ce
+O decreto regulamentar pode criar penalidade que a lei regulamentada não previu, se isso facilitar a fiscalização.
+= E | Errado. O decreto do art. 84, IV, serve à fiel execução da lei. A criação de sanção depende de lei.
+:::
+
+# Impessoalidade
+
+O princípio funciona em **três** direções:
+
+| Direção | Conteúdo | Violação |
+|---|---|---|
+| **Finalidade** | buscar o fim **público** previsto na regra | remover servidor por **vingança** |
+| **Igualdade** | tratar iguais de modo igual | escolher fornecedor por **amizade** |
+| **Imputação** | o ato é do **órgão** | placa com o **nome** do governante |
+
+## Finalidade e desvio
+
+Quando a autoridade usa um ato para fim diferente do previsto, ocorre **desvio de finalidade**, uma espécie de **abuso de poder**. Na ação popular, a Lei nº **4.717/1965** considera nulo o ato lesivo praticado com esse vício (art. 2º).
+
+:::exemplo Transferência com data suspeita
+**Bianca** denuncia irregularidade na segunda-feira. Na terça, é removida para uma unidade distante. A ordem diz apenas "**necessidade do serviço**". Se as provas mostrarem que o motivo era puni-la, há desvio de finalidade. **Remoção** organiza o serviço. **Punição** exige processo.
+:::
+
+O desvio pode atender a interesse **particular** ou até a outro interesse **público**, diferente daquele que a lei fixou para o ato. Nos dois casos, a finalidade legal foi trocada.
+
+:::cp me
+Comandante remove policial para outra unidade com o único objetivo de puni-lo por uma discussão pessoal. O ato apresenta
+a) excesso de publicidade.
+b) desvio de finalidade.
+c) simples falha de eficiência, sem reflexo na validade.
+d) exercício regular do poder disciplinar.
+e) vício que só o Poder Legislativo pode reconhecer.
+= B | A remoção não é sanção disciplinar. Usá-la como castigo contraria a finalidade da regra e a impessoalidade, o que permite a anulação.
+:::
+
+## Igualdade
+
+O concurso e a licitação são as aplicações mais visíveis: as regras são conhecidas antes, e a escolha não depende de simpatia. Tratar com igualdade não impede **diferenciar** quando houver razão justa e base legal, como a reserva de vagas para pessoas com deficiência.
+
+:::juris Tatuagem e concurso
+No Tema **838** (RE **898.450**), o STF decidiu que o edital não pode restringir candidato por ter **tatuagem**, salvo situação **excepcional**, em razão de **conteúdo** que viole valores constitucionais. O tamanho e a visibilidade, sozinhos, não bastam.
+:::
+
+:::cp ce
+Segundo o STF, a simples existência de tatuagem visível autoriza a exclusão de candidato em concurso policial.
+= E | Errado. O Tema 838 só admite restrição excepcional, ligada ao conteúdo que viole valores constitucionais. Visibilidade e tamanho não são suficientes.
+:::
+
+## Imputação e propaganda
+
+:::doc Constituição Federal, art. 37, § 1º
+§ 1º A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter **educativo, informativo ou de orientação social**, dela não podendo constar **nomes, símbolos ou imagens** que caracterizem **promoção pessoal** de autoridades ou servidores públicos.
+:::
+
+A regra traduz a **teoria do órgão**: quem age é a instituição, por meio de uma pessoa. Quando **Everton**, soldado, assina uma notificação de trânsito no serviço, o ato é imputado ao órgão competente.
+
+A mesma lógica explica por que o ato do **funcionário de fato**, investido de forma irregular, pode ser mantido em proteção ao cidadão de **boa-fé**. A aparência de regularidade contou para quem foi atendido.
+
+:::pegadinha A palavra que engana
+O § 1º começa com "**publicidade**", no sentido de **propaganda**. A proibição de promoção pessoal protege, antes de tudo, a **impessoalidade**.
+:::
+
+:::juris A Lei Orgânica do DF no STF
+O art. 22, § 5º, da LODF deixava que **cada Poder** definisse, por norma interna, quando a divulgação de atos e obras **não** seria promoção pessoal. Na ADI **6.522/DF**, julgada em **14 de maio de 2021**, o STF declarou a regra **inconstitucional**: o critério já está na Constituição e não pode ser delegado (Informativo 1.017). Parlamentar pode divulgar a própria atuação em **espaço seu** ou do partido, sem confundi-la com a propaganda do órgão.
+:::
+
+Desde **2021**, a propaganda paga com recursos públicos que promova **inequívoco enaltecimento** do agente também aparece na Lei de Improbidade (art. 11, **XII**), se houver **dolo** e os demais requisitos.
+
+:::cp ce
+Ofende a impessoalidade a campanha oficial de vacinação que exibe o nome e a foto do governante com finalidade de promoção.
+= C | Certo. O art. 37, § 1º, veda elementos que caracterizem promoção pessoal. A campanha deve informar, educar ou orientar.
+:::
+
+# Dois princípios, um caso
+
+| Caso | Princípio mais atingido |
+|---|---|
+| Taxa criada por **aviso** no balcão | legalidade |
+| **Fila** furada para um amigo | impessoalidade |
+| Punição **sem previsão** legal | legalidade |
+| Remoção como **vingança** | impessoalidade |
+
+# Resumo em pontos-chave
+- Administração: só com **base legal**.
+- Regulamento: **detalha**, não inova.
+- Concurso: exigência restritiva depende de **lei**.
+- Impessoalidade: **finalidade, igualdade e imputação**.
+- Propaganda oficial: **sem** promoção pessoal.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O decreto autônomo pode extinguir cargo público federal quando ele estiver vago.
+= C | Certo. É o que autoriza o art. 84, VI, b, da Constituição. Se o cargo estiver ocupado, a extinção exige lei.
+:::
+
+:::cp me
+Assinale a situação que respeita o princípio da impessoalidade.
+a) Nome do secretário pintado na frota do órgão.
+b) Preferência no atendimento a parentes de servidores.
+c) Escolha de participantes de curso por critérios objetivos divulgados antes.
+d) Remoção de servidor para puni-lo por desavença.
+e) Contratação do fornecedor indicado por um amigo da chefia.
+= C | Critérios objetivos e prévios afastam favor e perseguição. Os outros casos trazem promoção pessoal, privilégio ou desvio de finalidade.
+:::
+
+:::cp ce
+Na ausência de lei sobre o assunto, o administrador tem a mesma liberdade de ação do particular.
+= E | Errado. O silêncio da lei libera o particular, conforme o art. 5º, II. O administrador precisa de base legal para agir.
+:::
+
+:::cp ce
+Segundo o STF, cada Poder do Distrito Federal pode definir, por norma interna, os casos em que o nome do governante em obra pública não configura promoção pessoal.
+= E | Errado. Na ADI 6.522/DF, o tribunal declarou inconstitucional essa delegação, que constava da Lei Orgânica do DF. O limite vem do art. 37, § 1º, da Constituição.
+:::
+
+:::cp me
+Na redação do art. 37, § 1º, da Constituição, a publicidade dos órgãos públicos deve ter caráter
+a) comercial, com finalidade de lucro.
+b) eleitoral, durante o mandato.
+c) sigiloso, até a conclusão da obra.
+d) educativo, informativo ou de orientação social.
+e) pessoal, se autorizada pelo servidor retratado.
+= D | O texto traz esses três propósitos e veda nomes, símbolos ou imagens que caracterizem promoção pessoal.
+:::
+
+:::cp ce
+Os princípios da administração pública previstos no caput do art. 37 formam lista fechada.
+= E | Errado. O próprio texto usa a palavra também. Há outros princípios na Constituição e em leis, como a segurança jurídica e a motivação.
+:::

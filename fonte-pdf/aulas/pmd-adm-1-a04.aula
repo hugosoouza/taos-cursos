@@ -1,0 +1,215 @@
+---
+id: pmd-adm-1-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Regime jurídico e princípios
+etapa: 04
+total: 4
+rotulo: Aula
+titulo: Princípios III: razoabilidade, motivação, autotutela e segurança jurídica
+tempo: 60
+objetivos: Aplicar os testes da proporcionalidade ; Reconhecer quando a motivação é obrigatória ; Distinguir anulação, revogação e tutela ; Usar o prazo de cinco anos e a proteção da confiança
+cobre: 810-1:4
+---
+# Introdução
+
+Cinco minutos de atraso na formatura, dez anos sem uma única falta, e alguém resolve aplicar a punição mais pesada do regulamento. A lei prevê punição? Prevê. O desconforto que a cena provoca também tem nome jurídico: **desproporção**.
+
+Esta aula reúne os princípios que não estão no caput do art. 37, mas aparecem na **Lei nº 9.784/1999**, em outras leis e na jurisprudência. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Proporcionalidade: **adequação, necessidade** e **equilíbrio**.
+- Motivo é o **fato** e o fundamento. Motivação é a **exposição** deles.
+- Ato **ilegal**: anula. Ato **inconveniente**: revoga.
+- Prazo para anular ato **favorável**: **5 anos**, salvo **má-fé**.
+- **Autotutela** é sobre os próprios atos. **Tutela** é sobre a administração indireta.
+- Nova interpretação **não** retroage.
+:::
+
+# Onde estão esses princípios
+
+:::doc Lei nº 9.784/1999, art. 2º, caput
+Art. 2º A Administração Pública obedecerá, dentre outros, aos princípios da **legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência**.
+:::
+
+A lei é **federal**, mas o Distrito Federal adotou suas regras pela **Lei distrital nº 2.834/2001**. Para Estados e Municípios sem norma própria sobre o prazo de revisão dos atos, a Súmula **633** do STJ admite a aplicação **subsidiária**.
+
+:::pegadinha Expresso onde
+Motivação e razoabilidade estão **expressas** na Lei nº **9.784/1999**. **Não** estão no **caput do art. 37**. Leia a fonte que o enunciado indica.
+:::
+
+# Razoabilidade e proporcionalidade
+
+A lei manda observar "**adequação entre meios e fins**" e proíbe sanções "em medida **superior** àquelas **estritamente necessárias**" (art. 2º, parágrafo único, VI).
+
+| Teste | O que verifica |
+|---|---|
+| **Adequação** | o meio **serve** para o objetivo |
+| **Necessidade** | não há meio igualmente eficaz e **menos gravoso** |
+| **Proporcionalidade** em sentido estrito | o ganho **compensa** o sacrifício |
+
+:::exemplo Três formas de liberar a rua
+Um carro parado irregularmente impede a passagem de uma ambulância. A equipe pode localizar o dono na padaria ao lado, remover o veículo ou destruí-lo. Se o dono está a dez metros e responde de imediato, falta **necessidade** para o guincho. Destruir o carro não passa nem no exame do **equilíbrio**.
+:::
+
+O Judiciário pode anular ato **desproporcional**. Ele controla a **juridicidade**, sem trocar uma escolha legítima da Administração por outra de sua preferência.
+
+:::cp ce
+Uma medida que alcança o objetivo, mas é mais gravosa que outra igualmente eficaz, falha no teste da necessidade.
+= C | Certo. A necessidade exige o meio menos restritivo entre os que têm a mesma eficácia. A adequação, sozinha, não basta.
+:::
+
+# Motivação
+
+| Conceito | Significado |
+|---|---|
+| **Motivo** | situação de **fato** e de **direito** que leva ao ato |
+| **Motivação** | **exposição** escrita desse motivo |
+
+O art. **50** da Lei nº 9.784/1999 exige motivação, entre outros casos, quando o ato:
+
+- **nega**, limita ou afeta direitos;
+- impõe ou agrava **deveres** e **sanções**;
+- decide **concurso** ou recurso;
+- **dispensa** licitação;
+- **anula**, revoga, suspende ou convalida ato.
+
+Ela deve ser **explícita, clara e congruente**. Pode consistir na **concordância** com parecer anterior, que passa a fazer parte do ato. É a motivação ***aliunde***.
+
+:::juris Motivo falso derruba o ato
+Pela **teoria dos motivos determinantes**, a Administração fica presa ao motivo que declara. A exoneração de cargo em comissão **dispensa** motivação. Se a autoridade, porém, declara um motivo **falso**, o ato pode ser **anulado**.
+:::
+
+:::cp me
+Autoridade exonera ocupante de cargo em comissão e declara, por escrito, que a razão é a extinção do setor. Fica provado que o setor nunca foi extinto. O ato
+a) é válido, porque a exoneração desse cargo dispensa motivo.
+b) é válido, porque o motivo não integra o ato administrativo.
+c) pode ser anulado, pela teoria dos motivos determinantes.
+d) só pode ser revogado pelo Poder Judiciário.
+e) converte-se em demissão disciplinar.
+= C | A Administração não precisava justificar. Ao fazê-lo, vinculou a validade do ato à veracidade do motivo indicado.
+:::
+
+:::cp ce
+A concordância com fundamentos de parecer anterior pode servir de motivação do ato administrativo.
+= C | Certo. A regra está no art. 50, § 1º, da Lei nº 9.784/1999. O parecer passa a integrar o ato.
+:::
+
+# Autotutela e tutela
+
+:::doc Lei nº 9.784/1999, arts. 53 e 54
+Art. 53. A Administração **deve anular** seus próprios atos, quando eivados de vício de **legalidade**, e **pode revogá-los** por motivo de **conveniência ou oportunidade**, respeitados os direitos adquiridos.
+Art. 54. O direito da Administração de anular os atos administrativos de que decorram efeitos **favoráveis** para os destinatários **decai em cinco anos**, contados da data em que foram praticados, salvo comprovada **má-fé**.
+:::
+
+| | Anulação | Revogação |
+|---|---|---|
+| **Causa** | ilegalidade | conveniência ou oportunidade |
+| **Quem faz** | Administração ou Judiciário | Administração |
+| **Efeito**, em regra | retroage | vale dali em diante |
+
+:::juris Rever exige ouvir
+No Tema **138**, julgado em **21 de setembro de 2011**, o STF decidiu que o Estado pode desfazer ato que considera ilegal. Se o ato já produziu **efeitos concretos**, o desfazimento depende de **processo administrativo** regular.
+:::
+
+A **autotutela** alcança atos da **própria** entidade. A **tutela**, ou controle finalístico, é a supervisão que a administração **direta** exerce sobre a **indireta**, nos limites da lei. Não há hierarquia entre uma secretaria e uma autarquia.
+
+:::exemplo Seis anos de gratificação
+**Everton** recebe, de boa-fé, uma gratificação por erro da Administração. O primeiro pagamento ocorreu há **seis** anos. Em efeitos patrimoniais **contínuos**, o prazo conta do **primeiro pagamento** (art. 54, § 1º). Os cinco anos passaram, e o direito de anular, em regra, **decaiu**.
+:::
+
+:::cp ce
+O controle exercido por uma secretaria sobre autarquia a ela vinculada decorre de hierarquia e, por isso, permite rever qualquer ato da entidade.
+= E | Errado. Trata-se de tutela, ou controle finalístico, exercida nos limites da lei. Entre administração direta e indireta há vinculação, sem hierarquia.
+:::
+
+# Segurança jurídica e confiança
+
+O princípio protege a **estabilidade** das relações e a **boa-fé** de quem confiou na Administração.
+
+| Aplicação | Fonte |
+|---|---|
+| **Vedada** a aplicação retroativa de nova **interpretação** | Lei nº 9.784/1999, art. 2º, parágrafo único, XIII |
+| **Decadência** de cinco anos | Lei nº 9.784/1999, art. 54 |
+| **Consequências** práticas consideradas na decisão | LINDB, art. 20 |
+| **Transição** quando nova orientação impuser dever novo | LINDB, art. 23 |
+| Validade examinada pelas orientações da **época** | LINDB, art. 24 |
+
+No Tema **445**, de **19 de fevereiro de 2020**, o STF aplicou essa ideia aos **Tribunais de Contas**: eles têm **cinco anos** para julgar a legalidade da concessão inicial de aposentadoria, reforma ou pensão. O prazo corre da **chegada** do processo ao tribunal.
+
+# Continuidade e especialidade
+
+- **Continuidade:** serviço público essencial não pode parar. Aos **militares** a Constituição proíbe a **greve** e a sindicalização (arts. 42, § 1º, e 142, § 3º, IV). O STF estendeu a vedação da greve aos policiais **civis** e aos servidores que atuam **diretamente** na segurança pública (Tema **541**).
+- **Especialidade:** a entidade da administração indireta atua nos fins **definidos** em sua criação.
+- **Presunção de legitimidade:** o ato se presume conforme o Direito, até **prova em contrário**.
+
+:::cp me
+A Administração muda a interpretação de uma norma e quer aplicá-la a decisões já concluídas, para retirar vantagens concedidas regularmente. Conforme a Lei nº 9.784/1999, isso é
+a) obrigatório, por força da autotutela.
+b) vedado, porque nova interpretação não se aplica de forma retroativa.
+c) permitido, se houver economia de recursos.
+d) permitido, desde que publicado no diário oficial.
+e) vedado apenas a partir do décimo ano.
+= B | A vedação está no art. 2º, parágrafo único, XIII. O art. 24 da LINDB segue a mesma linha, ao mandar considerar as orientações da época.
+:::
+
+# Resumo em pontos-chave
+- Três testes: **adequação, necessidade, equilíbrio**.
+- Motivo declarado **vincula**.
+- Anular é **dever**. Revogar é **possibilidade**.
+- Ato favorável: **cinco anos**, salvo má-fé.
+- Efeito concreto: rever só com **processo**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O prazo decadencial do art. 54 da Lei nº 9.784/1999 protege também quem obteve o ato favorável por comprovada má-fé.
+= E | Errado. O próprio artigo ressalva a má-fé comprovada. A proteção se destina a quem confiou legitimamente na Administração.
+:::
+
+:::cp me
+Os princípios da motivação e da razoabilidade estão expressos
+a) no art. 2º da Lei nº 9.784/1999.
+b) no caput do art. 37 da Constituição.
+c) na Súmula Vinculante 13.
+d) somente na doutrina, sem previsão em lei.
+e) apenas em regulamentos militares.
+= A | A lista do art. 2º traz onze princípios, entre eles esses dois. O caput do art. 37 reúne outros cinco.
+:::
+
+:::cp me
+O Tribunal de Contas recebeu, há sete anos, o processo de concessão inicial de uma aposentadoria e ainda não o julgou. Conforme o Tema 445 do STF, o prazo para esse julgamento é de
+a) dois anos, contados da publicação da aposentadoria.
+b) dez anos, contados do pedido do servidor.
+c) cinco anos, contados do nascimento do servidor.
+d) cinco anos, contados da chegada do processo ao tribunal.
+e) duração indefinida, por se tratar de ato complexo.
+= D | O STF fixou o limite com base na segurança jurídica e na confiança legítima. O marco inicial é a chegada do processo à Corte de Contas.
+:::
+
+:::cp me
+A supervisão que o ente político exerce sobre suas autarquias, nos limites da lei, para verificar o cumprimento das finalidades é chamada de
+a) autotutela.
+b) avocação.
+c) delegação.
+d) subordinação hierárquica.
+e) tutela.
+= E | Na tutela, ou controle finalístico, há vinculação entre pessoas jurídicas distintas. A autotutela recai sobre atos da própria entidade.
+:::
+
+:::cp ce
+Policiais civis têm direito de greve reconhecido pelo STF, desde que mantenham 30% do efetivo.
+= E | Errado. No Tema 541, o STF vedou o exercício do direito de greve aos policiais civis e aos servidores que atuem diretamente na área de segurança pública.
+:::
+
+:::cp ce
+A Administração pode anular ato ilegal que já gerou efeitos concretos sem ouvir o interessado, por força da autotutela.
+= E | Errado. No Tema 138, o STF exigiu processo administrativo regular nessa situação, com contraditório e ampla defesa.
+:::

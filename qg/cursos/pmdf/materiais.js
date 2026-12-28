@@ -1,7 +1,14 @@
 /* PDFs da PMDF por assunto (a = números das videoaulas do Gran cobertas pelo PDF).
    Gerado por fonte-pdf/gerar.py a partir de fonte-pdf/aulas/pmd-*.aula. Não edite à mão. */
-window.TATICO_PDF = {"810-1": [{"n": "Princípios de Direito Administrativo", "f": "pmd-adm-1-e1.pdf", "a": [1, 2, 3, 4]}],
- "810-2": [{"n": "Poderes administrativos", "f": "pmd-adm-2-e1.pdf", "a": [1, 2, 3, 4, 5]}],
+window.TATICO_PDF = {"810-1": [{"n": "Regime jurídico-administrativo", "f": "pmd-adm-1-a01.pdf", "a": [1]},
+  {"n": "Princípios I: legalidade e impessoalidade", "f": "pmd-adm-1-a02.pdf", "a": [2]},
+  {"n": "Princípios II: moralidade, publicidade e eficiência", "f": "pmd-adm-1-a03.pdf", "a": [3]},
+  {"n": "Princípios III: razoabilidade, motivação, autotutela e segurança jurídica", "f": "pmd-adm-1-a04.pdf", "a": [4]}],
+ "810-2": [{"n": "Poderes administrativos I: vinculação, discricionariedade e abuso", "f": "pmd-adm-2-a01.pdf", "a": [1]},
+  {"n": "Poderes administrativos II: poder hierárquico, delegação e avocação", "f": "pmd-adm-2-a02.pdf", "a": [2]},
+  {"n": "Poderes administrativos III: poder disciplinar e poder regulamentar", "f": "pmd-adm-2-a03.pdf", "a": [3]},
+  {"n": "Poderes administrativos IV: poder de polícia", "f": "pmd-adm-2-a04.pdf", "a": [4]},
+  {"n": "Poderes administrativos: aula resumo com casos", "f": "pmd-adm-2-a05.pdf", "a": [5]}],
  "810-3": [{"n": "Administração Pública: conceito, estrutura, poderes e deveres do administrador", "f": "pmd-adm-3-e1.pdf", "a": [1, 2, 3]},
   {"n": "Administração direta e indireta", "f": "pmd-adm-3-e2.pdf", "a": [4, 5, 6, 9]},
   {"n": "Terceiro setor, reforma do Estado e terceirização", "f": "pmd-adm-3-e3.pdf", "a": [7, 8, 9]},

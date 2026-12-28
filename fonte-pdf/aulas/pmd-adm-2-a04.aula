@@ -1,0 +1,209 @@
+---
+id: pmd-adm-2-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Administrativo
+materia_curta: Direito Administrativo
+assunto: Poderes e deveres da Administração
+etapa: 04
+total: 5
+rotulo: Aula
+titulo: Poderes administrativos IV: poder de polícia
+tempo: 60
+objetivos: Conceituar poder de polícia ; Diferenciar polícia administrativa e judiciária ; Aplicar o ciclo e os atributos ; Usar as decisões do STF e do STJ sobre delegação
+cobre: 810-2:4
+---
+# Introdução
+
+O churrasco da esquina começou ao meio-dia. Às duas da manhã, a caixa de som ainda acredita que é carnaval, a fumaça entrou em três apartamentos e a calçada virou estacionamento. O dono tem direito de festejar. Os vizinhos têm direito de dormir, respirar e passar.
+
+O **poder de polícia** organiza essa convivência. Ele vai muito além das instituições policiais. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Poder de polícia: **limita** ou **disciplina** direito em favor do interesse público.
+- Quem tem: **vários** órgãos, e não só as polícias.
+- Ciclo: **ordem, consentimento, fiscalização, sanção**.
+- **Licença**: vinculada. **Autorização**: discricionária e precária.
+- **Multa** pode ser imposta sem juiz. A **cobrança** forçada segue via judicial.
+- Tema **532**: estatal pode aplicar sanção, se cumprir as **condições** da tese.
+:::
+
+# Conceito legal
+
+:::doc Código Tributário Nacional, art. 78
+Art. 78. Considera-se poder de polícia atividade da administração pública que, **limitando ou disciplinando direito, interesse ou liberdade**, regula a prática de ato ou abstenção de fato, em razão de **interesse público** concernente à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder Público, à tranquilidade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.
+:::
+
+O conceito aparece na lei **tributária** porque o exercício **regular** desse poder permite cobrar **taxa** (CF, art. **145, II**).
+
+| Situação | Interesse protegido |
+|---|---|
+| Interdição de cozinha com comida estragada | **higiene** e saúde |
+| Multa por excesso de velocidade | **segurança** |
+| Fiscalização de ruído | **tranquilidade** |
+
+# Polícia administrativa e judiciária
+
+| | Administrativa | Judiciária |
+|---|---|---|
+| **Foco** | atividades, bens e direitos | autoria e prova de **infração penal** |
+| **Caráter** predominante | **preventivo** | **repressivo** |
+| **Quem exerce** | vários órgãos, inclusive a **PM** | Polícia **Civil** e Polícia **Federal** |
+
+A **Polícia Militar** faz polícia **ostensiva** e preserva a ordem pública (CF, art. **144, § 5º**). Isso não impede a prisão em **flagrante**. O **inquérito policial militar**, nos crimes militares, é atividade **investigativa**, apesar de ser feito na esfera militar.
+
+:::pegadinha Preventivo não quer dizer só preventivo
+A polícia administrativa também **reprime**, quando aplica multa ou interdita um local. A classificação considera o caráter **predominante**.
+:::
+
+:::cp ce
+O poder de polícia é exercido somente pelas instituições de segurança pública.
+= E | Errado. Vigilância sanitária, órgão ambiental, trânsito e fiscalização urbana também o exercem. Polícia administrativa é conceito mais amplo que órgão policial.
+:::
+
+# Ciclo de polícia
+
+| Fase | O que acontece | Exemplo no trânsito |
+|---|---|---|
+| **Ordem** | a norma cria o limite | velocidade máxima prevista |
+| **Consentimento** | o Estado autoriza a atividade | carteira de habilitação |
+| **Fiscalização** | o órgão verifica | radar ou abordagem |
+| **Sanção** | o infrator é punido | multa |
+
+Nem todo caso passa por todas as fases. Muita atividade não precisa de **consentimento**, e a **sanção** só surge se houver infração.
+
+| Licença | Autorização |
+|---|---|
+| ato **vinculado** | ato **discricionário** |
+| quem cumpre os requisitos tem **direito** | avalia conveniência, na forma da lei |
+| tende à **estabilidade** | em regra, **precária** |
+
+:::cp me
+No ciclo de polícia, a instalação de equipamento para verificar se os motoristas respeitam o limite de velocidade corresponde à fase de
+a) ordem.
+b) consentimento.
+c) sanção.
+d) regulamentação legislativa.
+e) fiscalização.
+= E | O equipamento verifica o cumprimento da norma. A fixação do limite é a ordem, e a multa aplicada depois é a sanção.
+:::
+
+:::exemplo O food truck do Everton
+A lei exige condições sanitárias para vender comida: é a **ordem**. **Everton** apresenta os documentos e recebe a anuência: é o **consentimento**. A equipe confere a temperatura do freezer: é a **fiscalização**. O freezer está desligado "para economizar", e vem a multa: é a **sanção**. O ciclo ficou completo, e a conta de luz saiu cara.
+:::
+
+# Atributos
+
+| Atributo | Significado | Limite |
+|---|---|---|
+| **Discricionariedade** | escolha do momento e do meio, em muitos casos | há atos **vinculados**, como a licença |
+| **Autoexecutoriedade** | executar a medida **sem** ordem judicial prévia | previsão em **lei** ou **urgência** |
+| **Coercibilidade** | impor a medida mesmo contra a vontade | **proporcionalidade** |
+
+:::atencao O caso da multa
+A Administração pode **aplicar** a multa sem pedir licença ao juiz. Se o devedor não pagar, a **cobrança forçada** depende, em regra, de **execução fiscal**. O atributo da autoexecutoriedade não permite entrar na conta da pessoa e retirar o valor.
+:::
+
+:::exemplo O ralo da cozinha
+A fiscalização encontra carne estragada e esgoto dentro do restaurante. O risco é **imediato**. A interdição pode ocorrer na hora, com registro e defesa posterior. Se o problema fosse apenas uma placa fora do tamanho, a mesma medida poderia ser **desproporcional**.
+:::
+
+:::cp ce
+A autoexecutoriedade está presente em todos os atos de polícia, inclusive na cobrança forçada de multa.
+= E | Errado. O atributo depende de lei ou de urgência. A cobrança forçada da multa não paga segue, em regra, a via judicial da execução fiscal.
+:::
+
+# Delegação
+
+:::juris Tema 532 do STF
+No RE **633.782**, julgado em **2020**, o STF admitiu a delegação, por **lei**, a pessoa jurídica de direito **privado** da administração **indireta**, de capital **majoritariamente público**, que preste **exclusivamente** serviço público de atuação própria do Estado e em regime **não concorrencial**. A decisão alcança a aplicação de **multa de trânsito**.
+:::
+
+| Quem recebe | Resultado |
+|---|---|
+| Autarquia, pessoa jurídica de direito **público** | pode receber competência por **lei** |
+| Estatal nas condições do Tema **532** | pode **consentir, fiscalizar e sancionar** |
+| Empresa **particular** de fora da Administração | não aplica **sanção** de polícia |
+
+A **ordem** de polícia, por ser normativa, ficou fora da delegação às estatais. No REsp **1.950.332/RJ**, de **2023**, a 1ª Turma do STJ não admitiu que associação privada, fora da administração pública, recebesse a função **sancionadora** do poder de polícia (Informativo 790).
+
+Particular pode prestar **apoio material**, como instalar e manter equipamento. A decisão administrativa continua com quem tem competência.
+
+:::juris Guardas municipais
+Tema **472**: guarda municipal pode exercer **polícia de trânsito** e aplicar multa prevista em lei.[[br]]Tema **656**: pode fazer policiamento **ostensivo e comunitário**, respeitados os outros órgãos e sem atividade de polícia **judiciária**.
+:::
+
+:::cp me
+Segundo o Tema 532 do STF, a lei pode delegar a aplicação de multa de trânsito a sociedade de economia mista que
+a) tenha capital majoritariamente público e preste só serviço próprio do Estado, sem concorrência.
+b) explore atividade econômica em concorrência com empresas privadas.
+c) tenha capital majoritariamente privado.
+d) receba também competência para criar infrações.
+e) atue por contrato verbal com o Município.
+= A | A tese reúne lei, integração à administração indireta, capital majoritariamente público e atuação exclusiva em serviço próprio do Estado, em regime não concorrencial.
+:::
+
+# Defesa e prazo
+
+A sanção exige **processo**. Na multa de trânsito, a Súmula **312** do STJ exige **duas** notificações: a da **autuação** e a da aplicação da **pena**.
+
+Na esfera **federal**, a Lei nº **9.873/1999** fixa **cinco anos** para a ação punitiva no exercício do poder de polícia. Se o fato também for **crime**, vale o prazo da lei penal. A lei não trata de infração **funcional**.
+
+# Resumo em pontos-chave
+- Polícia administrativa: **vários** órgãos.
+- Ciclo: **ordem, consentimento, fiscalização, sanção**.
+- Autoexecutoriedade: **lei** ou **urgência**.
+- Estatal: Tema **532** e suas condições.
+- Particular: apoio **material**, sem sanção.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O exercício regular do poder de polícia pode ser fato gerador de taxa.
+= C | Certo. É o que autoriza o art. 145, II, da Constituição. O art. 78 do Código Tributário Nacional traz o conceito desse poder.
+:::
+
+:::cp me
+Policial militar, em policiamento ostensivo, bloqueia temporariamente uma rua para proteger pedestres durante evento. A medida se relaciona, de forma predominante, à polícia
+a) judiciária, voltada a produzir prova penal.
+b) administrativa, de caráter preventivo.
+c) disciplinar, dirigida a servidores.
+d) legislativa, que cria norma geral.
+e) privada, a serviço do organizador.
+= B | A restrição temporária protege a segurança das pessoas. Não há investigação de infração penal nem punição de servidor.
+:::
+
+:::cp me
+Fiscais encontram alimento estragado, com risco imediato à saúde, e interditam a cozinha sem ordem judicial prévia. O atributo mais evidente é a
+a) vinculação absoluta de todos os atos de polícia.
+b) indelegabilidade ao servidor público.
+c) autoexecutoriedade.
+d) irretroatividade da lei penal.
+e) presunção absoluta de culpa.
+= C | A urgência permite executar a medida diretamente. A defesa e o controle judicial posterior continuam possíveis.
+:::
+
+:::cp me
+Conforme a Lei nº 9.873/1999, a ação punitiva da Administração Federal no exercício do poder de polícia prescreve, em regra, em
+a) um ano.
+b) dois anos.
+c) dez anos.
+d) cinco anos.
+e) vinte anos.
+= D | O prazo conta da prática do ato ou, na infração permanente ou continuada, do dia em que cessou. Se o fato também constituir crime, aplica-se o prazo da lei penal.
+:::
+
+:::cp ce
+A imposição de multa de trânsito exige notificação da autuação e notificação da aplicação da pena.
+= C | Certo. É o conteúdo da Súmula 312 do STJ. As duas comunicações permitem que o interessado se defenda em cada momento.
+:::
+
+:::cp ce
+O Tema 532 do STF permite que a lei transfira a empresa estatal o poder de criar normas gerais de polícia.
+= E | Errado. A fase de ordem, que é normativa, não foi incluída. A delegação admitida alcança consentimento, fiscalização e sanção.
+:::
