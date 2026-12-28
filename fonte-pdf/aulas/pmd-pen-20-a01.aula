@@ -1,0 +1,207 @@
+---
+id: pmd-pen-20-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes ambientais (Lei nº 9.605/1998)
+etapa: 01
+total: 4
+rotulo: Aula
+titulo: Crimes ambientais I: quem responde, pessoa jurídica e competência
+tempo: 60
+objetivos: Conhecer a base constitucional dos crimes ambientais ; Identificar quem responde, por ação ou omissão ; Aplicar os requisitos da responsabilidade penal da pessoa jurídica ; Definir a ação penal e a Justiça competente
+cobre: 975-20:1
+---
+# Introdução
+
+A natureza não faz boletim de ocorrência. O rio não telefona para o 190, a árvore não aponta suspeito e o tamanduá raramente comparece para depor. Alguém precisa ver, registrar e provar por eles, e em boa parte das vezes esse alguém está de farda.
+
+Esta aula abre a **Lei nº 9.605/1998**: quem pode responder, como uma **empresa** é processada criminalmente e **onde** o processo corre. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Pessoa jurídica **responde penalmente** por crime ambiental.
+- **Dois** requisitos: decisão de quem representa **e** interesse ou benefício da entidade.
+- Processar a empresa **não** exige processar a pessoa física.
+- Quem **sabia** e **podia evitar** também responde.
+- Ação penal: sempre **pública incondicionada**.
+- Regra de competência: Justiça **estadual** ou do **DF**.
+:::
+
+# O que a Constituição diz
+
+:::doc Constituição Federal, art. 225, § 3º
+§ 3º As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas **físicas ou jurídicas**, a sanções **penais** e **administrativas**, **independentemente** da obrigação de **reparar** os danos causados.
+:::
+
+O mesmo fato pode gerar **três** consequências, que caminham em separado:
+
+| Esfera | Quem decide | Exemplo |
+|---|---|---|
+| **Penal** | juiz criminal | condenação por poluição |
+| **Administrativa** | órgão ambiental | multa e embargo da obra |
+| **Civil** | juiz cível | recuperar a área degradada |
+
+Pagar a multa do órgão ambiental não apaga o crime. Recuperar a área também não, embora possa pesar na pena e em benefícios processuais.
+
+:::cp ce
+O pagamento da multa administrativa aplicada pelo órgão ambiental impede a ação penal pelo mesmo fato.
+= E | Errado. As esferas penal, administrativa e civil são independentes. O art. 225, § 3º, da Constituição prevê sanções penais e administrativas ao lado do dever de reparar.
+:::
+
+# Pessoas físicas
+
+:::doc Lei nº 9.605/1998, art. 2º
+Art. 2º Quem, de qualquer forma, concorre para a prática dos crimes previstos nesta Lei, incide nas penas a estes cominadas, na medida da sua **culpabilidade**, bem como o **diretor**, o **administrador**, o membro de conselho e de órgão técnico, o **auditor**, o **gerente**, o preposto ou mandatário de pessoa jurídica, que, **sabendo** da conduta criminosa de outrem, **deixar de impedir** a sua prática, quando **podia agir** para evitá-la.
+:::
+
+A primeira parte repete a regra do concurso de pessoas. A segunda cria um **dever de agir** para quem ocupa posição de comando na empresa. A responsabilidade por omissão pede **dois** dados:
+
+- o dirigente **sabia** da conduta criminosa;
+- ele **podia** agir para impedir.
+
+:::pegadinha Cargo não é culpa
+Ser diretor **não** basta para a condenação. A responsabilidade penal da pessoa física é **subjetiva**: exige dolo ou, nos crimes que admitem a forma culposa, culpa. Enunciado que diga que o administrador responde "em razão do cargo, ainda que desconheça o fato" está errado.
+:::
+
+:::exemplo O cano atrás do galpão
+Uma fábrica despeja óleo em um córrego. **Renata**, gerente, recebe relatório com fotos, poderia fechar a saída e nada faz. **Márcio**, diretor financeiro, nunca soube do caso. Renata pode responder pela **omissão**. Para Márcio, falta o conhecimento exigido pelo art. 2º.
+:::
+
+:::cp me
+Conforme a Lei nº 9.605/1998, o gerente de pessoa jurídica responde pelo crime ambiental praticado por outra pessoa quando
+a) ocupa o cargo na data do fato, ainda que desconheça a conduta.
+b) é sócio majoritário, qualquer que seja sua participação.
+c) deixa de pagar a multa imposta à empresa.
+d) sabendo da conduta criminosa, deixa de impedi-la, embora pudesse agir para evitá-la.
+e) foi contratado depois de encerrada a conduta.
+= D | O art. 2º reúne ciência e possibilidade de agir. Sem esses dados, haveria responsabilidade pelo simples cargo, o que o Direito Penal não aceita.
+:::
+
+# Pessoa jurídica no banco dos réus
+
+:::doc Lei nº 9.605/1998, art. 3º
+Art. 3º As pessoas jurídicas serão responsabilizadas **administrativa, civil e penalmente** conforme o disposto nesta Lei, nos casos em que a infração seja cometida por decisão de seu **representante legal ou contratual**, ou de seu **órgão colegiado**, no **interesse ou benefício** da sua entidade.
+Parágrafo único. A responsabilidade das pessoas jurídicas **não exclui** a das pessoas físicas, autoras, co-autoras ou partícipes do mesmo fato.
+:::
+
+| Requisito | Falta quando |
+|---|---|
+| **Decisão** do representante ou do órgão colegiado | empregado age por conta própria, contra ordem da empresa |
+| **Interesse ou benefício** da entidade | dirigente usa a estrutura só para lucro pessoal, em prejuízo dela |
+
+Os requisitos são **cumulativos**. Com um só, a empresa não responde criminalmente pelo art. 3º.
+
+:::juris Dupla imputação dispensada
+No RE **548.181**, a 1ª Turma do STF afastou, em **2013**, a exigência da chamada **dupla imputação**. A empresa pode ser processada mesmo que a pessoa física não tenha sido identificada ou tenha sido absolvida. O STJ passou a seguir essa orientação.
+:::
+
+:::cp ce
+Segundo o STF, a condenação da pessoa jurídica por crime ambiental depende da denúncia simultânea da pessoa física responsável.
+= E | Errado. No RE 548.181, a 1ª Turma do STF afastou a dupla imputação obrigatória. A responsabilidade de uma também não exclui a da outra.
+:::
+
+## Extinção da empresa
+
+No REsp **1.977.172/PR**, de **24 de agosto de 2022**, a 3ª Seção do STJ decidiu que a extinção **legal** e **sem fraude** da pessoa jurídica extingue também a sua **punibilidade**, porque a pena não passa da pessoa do condenado. A **fraude** muda o quadro: fechar a empresa para fugir do processo não oferece esse abrigo.
+
+## Penas da empresa
+
+Não há cela para CNPJ. O art. **21** prevê três espécies, aplicadas de forma **isolada, cumulativa ou alternativa**:
+
+| Pena | Conteúdo |
+|---|---|
+| **Multa** | critérios do Código Penal, com aumento até o **triplo** se ineficaz |
+| **Restritivas** de direitos | suspensão de atividades, interdição e proibição de contratar com o Poder Público |
+| **Prestação de serviços** | custear projetos, recuperar áreas, manter espaços públicos ou contribuir com entidades |
+
+A proibição de contratar com o Poder Público vai a, no máximo, **10 anos** (art. 22, § 3º).
+
+:::atencao A empresa de fachada
+Se a pessoa jurídica foi criada ou usada, **preponderantemente**, para permitir, facilitar ou ocultar crime ambiental, a lei determina a **liquidação forçada**. O patrimônio é perdido em favor do **Fundo Penitenciário Nacional** (art. 24).
+:::
+
+A **desconsideração** da pessoa jurídica, no art. **4º**, tem outra finalidade: alcançar o patrimônio dos sócios quando a personalidade da empresa for **obstáculo ao ressarcimento** do dano.
+
+:::cp ce
+A pessoa jurídica criada com a finalidade preponderante de ocultar crime ambiental pode ter decretada sua liquidação forçada.
+= C | Certo. A medida está no art. 24. O patrimônio é considerado instrumento do crime e perdido em favor do Fundo Penitenciário Nacional.
+:::
+
+:::cp me
+A Lei nº 9.605/1998 prevê, como pena aplicável à pessoa jurídica,
+a) a detenção do sócio que tiver a maior participação.
+b) a prestação de fiança por seu diretor.
+c) a perda automática da nacionalidade brasileira.
+d) o recolhimento domiciliar de seus empregados.
+e) a prestação de serviços à comunidade, como o custeio de programas ambientais.
+= E | A prestação de serviços está nos arts. 21, III, e 23. O recolhimento domiciliar é pena restritiva para pessoa física, no art. 8º, V.
+:::
+
+# Ação penal e competência
+
+Pelo art. **26**, a ação penal é **pública incondicionada** em **todos** os crimes da lei. Ninguém precisa representar, e o acordo com o dono do animal ou do terreno não encerra o caso.
+
+| Situação | Quem julga |
+|---|---|
+| **Regra**, inclusive no DF | Justiça **estadual** ou do **DF** |
+| Dano a bem ou interesse **direto** da União, como parque **nacional** | Justiça **Federal** |
+| Crime ambiental **transnacional** com animais silvestres ameaçados, exóticos ou protegidos por tratado | Justiça **Federal** (STF, Tema **648**) |
+
+:::juris Espécie ameaçada, sem fronteira no meio
+O Tema **1.443** do STF (RE **1.577.260**) discute se o crime contra espécie da lista **nacional** de ameaçadas vai à Justiça Federal **sem** transnacionalidade. O Plenário determinou a **suspensão** nacional dos processos criminais sobre o assunto em **dezembro de 2025**, e o tema seguia pendente em 2026.[[br]]No CC **217.180**, de **10 de dezembro de 2025**, a 3ª Seção do STJ havia decidido, por 5 a 4, que constar da lista nacional **não basta** para levar o caso à Justiça Federal.
+:::
+
+:::cp ce
+Os crimes da Lei nº 9.605/1998 são de ação penal pública incondicionada.
+= C | Certo. É a regra expressa do art. 26. A guarnição que constata o crime não depende da vontade do proprietário ou do tutor do animal para agir.
+:::
+
+:::cp me
+Policiais encontram, em chácara particular do Distrito Federal, corte ilegal de árvores, sem dano a bem da União e sem ligação com o exterior. Em regra, a competência é da
+a) Justiça do Distrito Federal.
+b) Justiça Federal, porque toda a fauna e a flora pertencem à União.
+c) Justiça Militar, porque houve atuação da polícia militar.
+d) Justiça do Trabalho, se houver empregados no local.
+e) Justiça Eleitoral, em ano de eleição.
+= A | A proteção do meio ambiente cabe a todos os entes. A Justiça Federal só atua se houver interesse direto da União ou outra hipótese do art. 109 da Constituição.
+:::
+
+# Resumo em pontos-chave
+- Três esferas independentes: **penal, administrativa e civil**.
+- Omissão do dirigente: **sabia** e **podia** impedir.
+- Empresa: **decisão** da direção mais **interesse ou benefício**.
+- Dupla imputação: **dispensada** pelo STF.
+- Ação penal: **pública incondicionada**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Empregado que, contra ordem expressa da empresa e em proveito próprio, corta árvores protegidas gera, por si só, a responsabilidade penal da pessoa jurídica.
+= E | Errado. Faltam os dois requisitos do art. 3º: a decisão do representante ou do órgão colegiado e o interesse ou benefício da entidade.
+:::
+
+:::cp me
+O diretor de uma mineradora foi absolvido por falta de provas de autoria. Quanto à empresa, denunciada no mesmo processo, a absolvição
+a) leva à absolvição automática, pela dupla imputação.
+b) não impede, por si só, a condenação, conforme o STF no RE 548.181.
+c) transforma o crime em infração administrativa.
+d) transfere a pena para os demais sócios.
+e) depende de confirmação do órgão ambiental.
+= B | O STF separou as responsabilidades. A condenação da empresa ainda exige a prova dos requisitos do art. 3º.
+:::
+
+:::cp ce
+A personalidade da pessoa jurídica pode ser desconsiderada quando for obstáculo ao ressarcimento de prejuízos à qualidade do meio ambiente.
+= C | Certo. É o texto do art. 4º. A medida tem finalidade reparatória e não se confunde com a liquidação forçada do art. 24.
+:::
+
+:::cp ce
+Toda exportação ilegal de animal silvestre ameaçado de extinção é julgada pela Justiça estadual.
+= E | Errado. O caráter transnacional leva o caso à Justiça Federal, conforme o Tema 648 do STF, quando há espécie ameaçada, exótica ou protegida por compromisso internacional.
+:::
