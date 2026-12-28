@@ -1,0 +1,211 @@
+---
+id: pmd-pen-12-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Lei de Abuso de Autoridade (Lei nº 13.869/2019)
+etapa: 02
+total: 11
+rotulo: Aula
+titulo: Sujeitos do crime e o policial militar
+tempo: 60
+objetivos: Identificar quem é agente público para a lei ; Resolver o concurso entre agente público e particular ; Definir a competência quando o autor é policial militar ; Reconhecer as vítimas possíveis
+cobre: 975-12:2
+---
+# Introdução
+
+O mesário da eleição trabalha um domingo, ganha um lanche e volta para casa sem salário. Mesmo assim, por algumas horas, ele é **agente público**. A Lei de Abuso de Autoridade foi desenhada com essa largura, e entender quem cabe nela é o objetivo desta aula.
+
+A outra pergunta importa para quem vai vestir a farda: quando o autor é **policial militar em serviço**, quem julga? A resposta mudou em **2017**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Sujeito ativo: **qualquer agente público**, servidor ou não, de qualquer Poder. A lista do art. 2º é **exemplificativa**.
+- Vale para vínculo **transitório** e **sem remuneração**.
+- O **particular** não pratica o crime sozinho, mas responde se concorrer com agente público e **souber** dessa condição.
+- Policial militar em serviço: em regra, **Justiça Militar**, desde a Lei nº **13.491/2017**. A Súmula 172 do STJ ficou superada.
+:::
+
+# Quem pode cometer
+
+:::doc Lei nº 13.869/2019, art. 2º
+Art. 2º É sujeito ativo do crime de abuso de autoridade **qualquer agente público, servidor ou não**, da administração direta, indireta ou fundacional de qualquer dos Poderes da União, dos Estados, do Distrito Federal, dos Municípios e de Território, compreendendo, **mas não se limitando a**:
+I - servidores públicos e **militares** ou pessoas a eles equiparadas;
+II - membros do Poder **Legislativo**;
+III - membros do Poder **Executivo**;
+IV - membros do Poder **Judiciário**;
+V - membros do **Ministério Público**;
+VI - membros dos tribunais ou conselhos de **contas**.
+:::
+
+O trecho **mas não se limitando a** resolve muita questão: a lista é de exemplos. Um empregado de empresa pública não aparece em nenhum inciso, e mesmo assim está alcançado, porque integra a administração indireta.
+
+O parágrafo único completa a definição. É agente público quem exerce mandato, cargo, emprego ou função, **ainda que transitoriamente ou sem remuneração**, por eleição, nomeação, designação, contratação ou **qualquer outra forma** de vínculo.
+
+| Pessoa | É agente público para a lei? | Motivo |
+|---|---|---|
+| Policial militar | **sim** | inciso I |
+| Deputado, juiz, promotor | **sim** | incisos II, IV e V |
+| Conselheiro de tribunal de contas | **sim** | inciso VI |
+| Contratado temporário | **sim** | vínculo transitório |
+| Mesário e jurado | **sim** | função sem remuneração |
+| Policial **aposentado**, sem vínculo atual | **não**, em regra | não exerce função |
+| Segurança de loja | **não** | vínculo privado |
+
+:::atencao E o aposentado que mostra a carteira?
+Quem já deixou o cargo não exerce função pública. Se finge ainda exercê-la, o caminho costuma ser outro crime, como a **usurpação de função pública** (CP, art. 328), conforme o que praticou.
+:::
+
+:::cp me
+Considerando o art. 2º da Lei nº 13.869/2019, pode ser sujeito ativo de abuso de autoridade
+a) somente o servidor estável aprovado em concurso.
+b) o vigilante particular de um supermercado, atuando sozinho.
+c) somente quem recebe remuneração dos cofres públicos.
+d) somente o agente expressamente citado nos incisos do artigo.
+e) o contratado por prazo determinado para exercer função pública.
+= E | O parágrafo único alcança vínculos transitórios, com ou sem remuneração. A lista dos incisos é exemplificativa, e o vigilante particular, sozinho, não exerce função pública.
+:::
+
+:::cp ce
+Os membros do Poder Legislativo não respondem pela Lei nº 13.869/2019, pois estão sujeitos apenas a julgamento político.
+= E | Errado. O art. 2º, II, inclui expressamente os membros do Poder Legislativo entre os sujeitos ativos.
+:::
+
+# Crimes próprios e o particular
+
+Os crimes da lei são **próprios**: exigem uma qualidade especial do autor, a de agente público. Alguns pedem uma qualidade ainda mais estreita. O art. 9º, parágrafo único, por exemplo, dirige-se à **autoridade judiciária**.
+
+O particular pode entrar na história de carona. O art. **30** do Código Penal diz que as circunstâncias pessoais se comunicam quando são **elementares** do crime. Ser agente público é elementar. Logo, o particular que **conhece** essa condição e colabora responde pelo **mesmo crime**.
+
+:::exemplo O amigo empolgado
+Durval, policial, quer entrar à força na casa de um desafeto, sem mandado nem flagrante. Chama Márcio, que é motorista de aplicativo e **sabe** que o amigo é policial e está usando a função. Os dois arrombam a porta. **Márcio responde por abuso de autoridade** em concurso com Durval.
+
+Se Márcio **ignorasse** que o amigo era agente público, a condição não se comunicaria. Ele responderia pelo que quis praticar, como a **violação de domicílio** do art. 150 do CP.
+:::
+
+Sem agente público algum na cena, não há abuso de autoridade. A Câmara Criminal do TJDFT reafirmou essa ideia em 2025 (processo nº 0729797-37.2025, acórdão nº 2062038): se a conduta não é atribuída a agente público, o crime não se forma.
+
+:::cp me
+Uma pessoa sem vínculo com o Estado ajuda um policial, cuja condição conhece, a constranger um preso com violência a exibir-se à curiosidade pública. Essa pessoa
+a) não responde por crime algum, por ser particular.
+b) só pode responder por contravenção penal.
+c) responde pelo crime de abuso de autoridade em concurso com o policial.
+d) responde por abuso de autoridade, ainda que ignorasse a condição do policial.
+e) só responderia se fosse contratada pela administração.
+= C | A condição de agente público é elementar do crime e se comunica ao particular que a conhece, conforme o art. 30 do CP. Sem esse conhecimento, a comunicação não ocorre.
+:::
+
+:::cp ce
+O particular pode ser o único autor de crime de abuso de autoridade, desde que atinja direito fundamental da vítima.
+= E | Errado. São crimes próprios de agente público. O particular responde quando concorre com um agente público e conhece essa condição.
+:::
+
+# As vítimas
+
+Além do Estado, a vítima pode ser **qualquer pessoa** atingida: nacional ou estrangeiro, criança ou adulto, preso ou livre, e até outro agente público. Alguns artigos restringem o grupo:
+
+| Crime | Quem pode ser atingido |
+|---|---|
+| Art. **13** | **preso** ou **detento** |
+| Art. **15-A** | vítima de infração penal ou **testemunha de crimes violentos** |
+| Art. **24** | funcionário ou empregado de **instituição hospitalar** |
+| Art. **32** | interessado, defensor ou **advogado** |
+
+Essa diferença tem efeito concreto. A 2ª Câmara do Tribunal de Justiça Militar de São Paulo decidiu, em 28 de maio de 2026, que o art. 13 exige a condição de **preso ou detento**: a força excessiva contra quem está apenas sendo **abordado** foi enquadrada em outro crime, a **violência arbitrária** do art. 322 do Código Penal (processo nº 0800381-87.2025.9.26.0010).
+
+:::cp ce
+O agente público pode ser vítima de crime de abuso de autoridade praticado por outro agente público.
+= C | Certo. A lei não limita as vítimas a particulares. Um policial abordado abusivamente fora de serviço, por exemplo, pode ser o atingido.
+:::
+
+# O policial militar e a Justiça Militar
+
+Até **2017**, o abuso de autoridade não era crime militar, porque não estava no Código Penal Militar. O STJ chegou a editar a Súmula **172**, que mandava o caso para a Justiça **comum**, ainda que o militar estivesse em serviço.
+
+A Lei nº **13.491/2017** mudou o art. **9º, II**, do CPM. Passaram a ser crimes militares, em tempo de paz, os previstos no CPM **e os previstos na legislação penal**, quando praticados nas situações que o artigo descreve, como a do **militar em serviço contra civil**.
+
+:::juris STJ, CC 161.898-MG (3ª Seção, 13/2/2019, Informativo 642)
+Com a Lei nº 13.491/2017, o abuso de autoridade cometido por militar em serviço pode ser **crime militar**, de competência da **Justiça Militar**. A regra de competência aplica-se de imediato, inclusive a fatos anteriores, mas a Justiça Militar deve observar a **lei penal mais benéfica** vigente na época do fato. A Súmula 172 perdeu a base que a sustentava.
+:::
+
+| Situação do policial militar | Competência em regra |
+|---|---|
+| **Em serviço** ou atuando em razão da função, contra **civil** | **Justiça Militar** estadual ou do DF |
+| Fato **particular**, sem nenhuma situação do art. 9º do CPM | Justiça **comum** |
+| **Civil** que participou com o militar | Justiça **comum** (a Justiça Militar **estadual** não julga civil) |
+
+O último item decorre do art. **125, § 4º**, da Constituição, que dá à Justiça Militar estadual competência para julgar **militares dos Estados**. A mesma regra vale para o Distrito Federal, cuja Justiça Militar funciona no TJDFT.
+
+:::atencao Dolosos contra a vida
+Se o militar do Estado ou do DF comete crime **doloso contra a vida** de civil, a competência é do **Tribunal do Júri** (CF, art. 125, § 4º, e CPM, art. 9º, § 1º). Essa exceção não puxa para o júri, sozinha, os casos de simples abuso de autoridade.
+:::
+
+:::cp me
+Um policial militar do Distrito Federal, em serviço, constrange com violência um preso civil a situação vexatória não autorizada em lei. Preenchidas as condições do art. 9º do CPM, o processo e o julgamento competem, em regra,
+a) à Justiça comum, por força da Súmula 172 do STJ, plenamente aplicável.
+b) ao Tribunal do Júri, por envolver violência contra civil.
+c) à Justiça Militar da União, porque a vítima é civil.
+d) à Justiça Militar, pois a legislação penal comum pode configurar crime militar.
+e) à Corregedoria, já que o fato é apenas disciplinar.
+= D | Desde a Lei nº 13.491/2017, o art. 9º, II, do CPM inclui os crimes da legislação penal. A Súmula 172 ficou superada, e o júri só recebe os crimes dolosos contra a vida de civil.
+:::
+
+:::cp ce
+A Lei nº 13.491/2017 permitiu que crimes previstos fora do Código Penal Militar sejam considerados militares, se praticados nas condições do art. 9º desse Código.
+= C | Certo. O inciso II do art. 9º passou a mencionar também os crimes previstos na legislação penal.
+:::
+
+# Resumo em pontos-chave
+
+- Agente público é conceito **amplo**: servidor ou não, com ou sem salário, vínculo permanente ou transitório.
+- A lista do art. 2º é **exemplificativa** e cita os militares no inciso I.
+- Particular responde só em **concurso** e se **conhecer** a condição do agente.
+- Vítimas: o Estado e a pessoa atingida. O art. 13 exige **preso ou detento**.
+- PM em serviço contra civil: em regra, **Justiça Militar**. Civil coautor vai para a Justiça comum.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A enumeração de sujeitos ativos no art. 2º da Lei nº 13.869/2019 é
+a) exemplificativa, pois a própria lei usa a expressão mas não se limitando a.
+b) taxativa, por se tratar de norma penal.
+c) restrita aos agentes da segurança pública.
+d) restrita à administração direta.
+e) dependente de regulamento de cada Poder.
+= A | A redação deixa claro que os incisos são exemplos. O caput alcança a administração direta, indireta e fundacional de todos os Poderes.
+:::
+
+:::cp ce
+O jurado, por atuar sem remuneração e por tempo curto, não se enquadra no conceito de agente público da Lei nº 13.869/2019.
+= E | Errado. O parágrafo único do art. 2º inclui quem exerce função ainda que transitoriamente ou sem remuneração.
+:::
+
+:::cp me
+Um policial militar e um civil praticaram juntos crime de abuso de autoridade durante o serviço do primeiro. Quanto à competência da Justiça Militar do Distrito Federal, é correto afirmar que ela
+a) alcança os dois, por conexão obrigatória.
+b) alcança o policial militar, mas não o civil.
+c) alcança somente o civil.
+d) não alcança nenhum dos dois.
+e) depende de autorização do comandante-geral.
+= B | O art. 125, § 4º, da Constituição limita a Justiça Militar estadual aos militares. O civil responde na Justiça comum, com separação dos processos.
+:::
+
+:::cp ce
+Empregado de empresa pública do Distrito Federal pode ser sujeito ativo de abuso de autoridade.
+= C | Certo. O art. 2º menciona a administração indireta, e o parágrafo único inclui quem exerce emprego em entidade abrangida pelo caput.
+:::
+
+:::cp me
+A decisão do STJ no CC 161.898-MG, sobre a Lei nº 13.491/2017, afirma que a nova regra de competência
+a) só vale para fatos posteriores a 2019.
+b) retirou da Justiça Militar todos os crimes contra civis.
+c) impede a aplicação de qualquer benefício penal ao militar.
+d) transferiu para a Justiça Militar o julgamento de civis.
+e) se aplica de imediato, preservada a lei penal mais benéfica da época do fato.
+= E | A Terceira Seção aplicou a competência imediatamente, inclusive a processos em curso, com a ressalva da lei penal mais favorável ao réu.
+:::

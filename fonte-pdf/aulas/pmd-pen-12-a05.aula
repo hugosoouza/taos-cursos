@@ -1,0 +1,212 @@
+---
+id: pmd-pen-12-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Lei de Abuso de Autoridade (Lei nº 13.869/2019)
+etapa: 05
+total: 11
+rotulo: Aula
+titulo: Esferas penal, civil e administrativa
+tempo: 60
+objetivos: Aplicar a independência das instâncias ; Reconhecer quando a decisão penal vincula as outras esferas ; Diferenciar os tipos de absolvição ; Relacionar abuso, indenização e responsabilidade do Estado
+cobre: 975-12:5
+---
+# Introdução
+
+Um único tapa pode render três processos. O primeiro discute o **crime**. O segundo, a **indenização**. O terceiro, a **punição disciplinar**. Eles correm em salas diferentes, com juízes ou autoridades diferentes, e nem sempre terminam do mesmo jeito.
+
+Esta aula explica como essas esferas convivem e em que momento a palavra do juiz criminal **fecha** a discussão nas outras. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- As penas da lei aplicam-se **independentemente** das sanções civis e administrativas.
+- Decidida no crime a **existência do fato** ou a **autoria**, não se discute mais isso nas outras esferas.
+- Absolvição por **falta de provas** **não** vincula.
+- **Estado de necessidade, legítima defesa, estrito cumprimento do dever legal** e **exercício regular de direito** reconhecidos no crime fazem coisa julgada no cível e no disciplinar.
+:::
+
+# Três esferas, três perguntas
+
+:::doc Lei nº 13.869/2019, art. 6º
+Art. 6º As penas previstas nesta Lei serão aplicadas **independentemente** das sanções de natureza civil ou administrativa cabíveis.
+Parágrafo único. As notícias de crimes previstos nesta Lei que descreverem **falta funcional** serão informadas à **autoridade competente** com vistas à apuração.
+:::
+
+| Esfera | O que se pergunta | Resultado possível |
+|---|---|---|
+| **Penal** | houve crime da lei? | detenção, multa, restritivas e efeitos |
+| **Civil** | houve dano a reparar? | indenização |
+| **Administrativa** | houve falta funcional? | sanção disciplinar |
+
+Punir nas três não é punir **três vezes pelo mesmo motivo**: cada esfera protege um interesse próprio. O que se proíbe é repetir a punição **dentro** da mesma esfera.
+
+O parágrafo único cria uma **ponte**. Quem recebe a notícia de um crime de abuso e enxerga falta funcional deve **comunicar** o fato ao órgão competente. No caso do policial militar, é a corporação que apura a transgressão.
+
+:::cp ce
+A existência de processo penal por abuso de autoridade impede a abertura de processo disciplinar sobre o mesmo fato até o trânsito em julgado.
+= E | Errado. O art. 6º consagra a independência das esferas. A apuração disciplinar não precisa esperar o fim do processo penal.
+:::
+
+# Quando o juiz criminal fecha a discussão
+
+:::doc Lei nº 13.869/2019, arts. 7º e 8º
+Art. 7º As responsabilidades civil e administrativa são **independentes** da criminal, não se podendo mais questionar sobre a **existência** ou a **autoria** do fato quando essas questões tenham sido **decididas no juízo criminal**.
+Art. 8º Faz **coisa julgada** em âmbito cível, assim como no administrativo-disciplinar, a sentença penal que reconhecer ter sido o ato praticado em **estado de necessidade**, em **legítima defesa**, em **estrito cumprimento de dever legal** ou no **exercício regular de direito**.
+:::
+
+A independência é a regra, mas é **relativa**. O processo penal tem exigência maior de prova. Se ele chega à certeza sobre o que aconteceu, as outras esferas respeitam essa certeza.
+
+O ponto decisivo é ler o **motivo** da absolvição:
+
+| Motivo da absolvição penal | Vincula o cível e o disciplinar? |
+|---|---|
+| O fato **não existiu** | **sim** |
+| O réu **não foi o autor** | **sim** |
+| **Excludente de ilicitude** reconhecida (art. 8º) | **sim** |
+| **Faltaram provas** | **não** |
+| O fato **não é crime** (falta a finalidade específica, por exemplo) | **não** |
+| Extinção da punibilidade por **prescrição** | **não** |
+
+:::exemplo A mesma viatura, duas sentenças
+**Primeiro caso.** O juiz absolve Everton porque as câmeras provaram que ele estava em **outra cidade**. A autoria foi **negada com certeza**. Não cabe puni-lo na esfera disciplinar pelo mesmo ato.
+
+**Segundo caso.** O juiz absolve Everton porque as testemunhas se contradisseram e **restou dúvida**. A corporação pode examinar as provas e concluir que houve falta funcional. O comandante não está preso à dúvida do juiz.
+:::
+
+:::atencao Falta residual
+Pode sobrar uma falta disciplinar **fora** do que o juiz analisou. A Súmula **18** do STF admite a punição administrativa pela **falta residual**, não compreendida na absolvição criminal. Exemplo: o policial é absolvido da agressão, mas ficou provado que abandonou o posto na mesma noite.
+:::
+
+:::cp me
+Um policial foi absolvido no processo por abuso de autoridade porque ficou provado que não foi ele o autor do fato. No processo disciplinar pelo mesmo fato, a administração
+a) pode puni-lo livremente, pois as esferas são sempre independentes.
+b) não pode mais discutir a autoria, já decidida no juízo criminal.
+c) deve aguardar cinco anos para decidir.
+d) pode puni-lo se a sanção for leve.
+e) deve puni-lo, porque a absolvição só vale na esfera cível.
+= B | O art. 7º impede rediscutir a existência ou a autoria do fato quando decididas no juízo criminal. A independência das esferas cede nesse ponto.
+:::
+
+:::cp ce
+A absolvição criminal por insuficiência de provas impede a responsabilização civil e disciplinar do agente.
+= E | Errado. A dúvida do juiz criminal não afirma que o fato não ocorreu nem que o réu não é o autor. Só essas certezas, ou a excludente do art. 8º, vinculam as outras esferas.
+:::
+
+# As excludentes do art. 8º
+
+As quatro situações do art. 8º são as **excludentes de ilicitude** do art. 23 do Código Penal. Quando a sentença penal reconhece uma delas, o ato foi **lícito**, e essa conclusão vale para o cível e o disciplinar.
+
+| Excludente | Exemplo na atividade policial |
+|---|---|
+| **Estado de necessidade** | arrombar a porta para retirar pessoa de incêndio |
+| **Legítima defesa** | conter com força moderada quem ataca com faca |
+| **Estrito cumprimento de dever legal** | conduzir preso em flagrante, com a força necessária |
+| **Exercício regular de direito** | atuação autorizada pela lei, sem excesso |
+
+O **excesso** derruba a proteção. A 1ª Turma Criminal do TJDFT, ao manter em 2026 a condenação de dois policiais militares por agressão em abordagem, afastou o estrito cumprimento do dever legal porque a conduta **extrapolou** a legalidade, a necessidade e a proporcionalidade (processo nº 0733219-74.2022.8.07.0016).
+
+:::pegadinha A lista tem só quatro nomes
+O art. 8º menciona só as quatro excludentes de **ilicitude**. Uma absolvição por **falta de prova** ou por ausência da **finalidade específica** não entra nele.
+:::
+
+:::cp me
+Faz coisa julgada no âmbito cível e no administrativo-disciplinar, conforme o art. 8º da Lei nº 13.869/2019, a sentença penal que reconhece ter sido o ato praticado
+a) sem finalidade específica.
+b) com insuficiência de provas da autoria.
+c) em período alcançado pela prescrição.
+d) em legítima defesa.
+e) por agente público temporário.
+= D | O art. 8º lista estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito. As demais situações não estão no dispositivo.
+:::
+
+# A indenização
+
+Na esfera civil, a Constituição (art. **37, § 6º**) faz o **Estado** responder pelos danos que seus agentes, nessa qualidade, causam a terceiros. A responsabilidade é **objetiva**: não depende de provar dolo ou culpa do agente. O Estado pode cobrar depois do agente, em **regresso**, se houver **dolo ou culpa**.
+
+O STF decidiu, no **Tema 940**, que a ação de indenização deve ser proposta contra o **Estado**, e não diretamente contra o agente público, que é **parte ilegítima** nessa ação.
+
+Três casos do Distrito Federal mostram como os tribunais pesam a situação:
+
+| Caso | Decisão |
+|---|---|
+| Motociclista leva **tapa no rosto** em abordagem na Estrutural (2024), registrada em vídeo | a 1ª Turma Recursal elevou a indenização de R$ 5 mil para **R$ 10 mil** (notícia de março de 2026) |
+| Homem resiste à revista, luta e tenta pegar a **arma** de um policial. É contido com disparo de elastômetro | **sem indenização**: não houve desproporção (1ª Turma Recursal, notícia de fevereiro de 2025) |
+| Condutor é tratado com rispidez em **blitz** no Paranoá, apesar do teste zerado | condenação de R$ 10 mil em primeiro grau, reduzida para **R$ 1 mil** pela 1ª Turma Recursal, que viu **concorrência da vítima** (processo nº 0745511-86.2025.8.07.0016) |
+
+No último caso, o Distrito Federal alegou que uma **sindicância** da corporação havia sido arquivada. A sentença respondeu que a falta de punição administrativa **não** afasta, sozinha, a responsabilidade civil. É a independência das esferas em funcionamento.
+
+:::cp ce
+O arquivamento de sindicância sobre a conduta do policial afasta, por si só, o dever do Estado de indenizar o particular.
+= E | Errado. As esferas são independentes. A responsabilidade civil do Estado é examinada pelo art. 37, § 6º, da Constituição, e o arquivamento administrativo não a exclui sozinho.
+:::
+
+:::cp me
+Uma pessoa sofreu dano causado por policial militar em serviço, em abordagem abusiva. De acordo com o STF, a ação de indenização deve ser proposta
+a) somente contra o policial, por ser ele o autor do dano.
+b) contra o comandante da unidade, por hierarquia.
+c) contra o ente público, que pode exercer o direito de regresso.
+d) somente depois da condenação penal definitiva.
+e) somente se a vítima provar o dolo do policial.
+= C | O Tema 940 fixou que a ação deve ser dirigida ao Estado, sendo o agente parte ilegítima. A responsabilidade é objetiva, e o regresso exige dolo ou culpa do agente.
+:::
+
+# Resumo em pontos-chave
+
+- As três esferas são **independentes**, com comunicação da falta funcional ao órgão competente.
+- Vinculam: **inexistência do fato**, **negativa de autoria** e **excludentes de ilicitude** reconhecidas no crime.
+- Não vinculam: falta de provas, atipicidade e prescrição.
+- **Falta residual** pode ser punida (Súmula 18 do STF).
+- Indenização: ação contra o **Estado** (Tema 940), com regresso contra o agente em caso de dolo ou culpa.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+As penas da Lei nº 13.869/2019 são aplicadas
+a) somente depois de esgotada a via administrativa.
+b) em substituição às sanções disciplinares.
+c) somente quando não houver dever de indenizar.
+d) somente se a corporação reconhecer a falta funcional.
+e) independentemente das sanções civis ou administrativas cabíveis.
+= E | É a regra do art. 6º. Não há ordem entre as esferas nem exclusão de uma pela outra.
+:::
+
+:::cp ce
+As notícias de crimes de abuso de autoridade que descreverem falta funcional devem ser informadas à autoridade competente para apuração.
+= C | Certo. É o que determina o art. 6º, parágrafo único.
+:::
+
+:::cp ce
+A sentença penal que absolve porque o fato não constitui crime impede a apuração de falta disciplinar pela mesma conduta.
+= E | Errado. A atipicidade penal não nega que o fato ocorreu. A conduta pode não ser crime e ainda assim violar dever funcional.
+:::
+
+:::cp me
+Sentença penal definitiva reconheceu que um policial agiu em estrito cumprimento de dever legal ao conduzir um preso em flagrante. No processo disciplinar pelo mesmo ato, essa conclusão
+a) faz coisa julgada e deve ser respeitada.
+b) não tem valor algum.
+c) só vale se confirmada pelo comandante.
+d) só vale na esfera cível.
+e) obriga a administração a aplicar advertência.
+= A | O art. 8º atribui coisa julgada no cível e no administrativo-disciplinar à sentença penal que reconhece uma das quatro excludentes.
+:::
+
+:::cp ce
+Reconhecida a prescrição do crime de abuso de autoridade, fica automaticamente afastado o dever de indenizar a vítima.
+= E | Errado. A prescrição penal extingue a punibilidade, mas não afirma que o fato não existiu nem que o réu não é o autor. A questão civil segue suas próprias regras.
+:::
+
+:::cp me
+Um policial foi absolvido do crime por falta de provas da agressão, mas o processo disciplinar demonstrou que ele abandonou o posto naquela noite. Quanto ao abandono, a administração
+a) não pode puni-lo, porque toda absolvição penal vincula a corporação.
+b) só pode puni-lo se o Ministério Público recorrer.
+c) só pode puni-lo se houver pedido da vítima.
+d) pode puni-lo, por se tratar de falta residual não compreendida na absolvição.
+e) deve aguardar nova denúncia criminal.
+= D | É a aplicação da Súmula 18 do STF. O abandono do posto não foi examinado na sentença penal, e a absolvição por falta de provas também não vincularia a via disciplinar.
+:::

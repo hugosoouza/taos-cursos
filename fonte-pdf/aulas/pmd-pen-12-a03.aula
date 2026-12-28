@@ -1,0 +1,212 @@
+---
+id: pmd-pen-12-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Lei de Abuso de Autoridade (Lei nº 13.869/2019)
+etapa: 03
+total: 11
+rotulo: Aula
+titulo: Ação penal, procedimento e benefícios processuais
+tempo: 60
+objetivos: Aplicar a regra da ação pública incondicionada ; Contar o prazo da ação privada subsidiária ; Separar os crimes de menor potencial ofensivo ; Identificar os benefícios processuais possíveis
+cobre: 975-12:3
+---
+# Introdução
+
+A vítima do abuso chega à delegacia, conta tudo e, no dia seguinte, volta para dizer que perdoou o policial. O perdão pode fazer bem à alma, mas não interrompe o processo. Nos crimes desta lei, quem decide sobre a acusação é o **Ministério Público**.
+
+Esta aula percorre o caminho processual do abuso de autoridade: a ação penal do art. 3º, o rito do art. 39 e os benefícios que cada pena permite. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Todos os crimes: ação penal **pública incondicionada**.
+- Se o MP perde o prazo: ação privada **subsidiária**, em **6 meses**.
+- Os 6 meses contam do **fim do prazo para a denúncia**, e não do fato.
+- Pena máxima de **2 anos**: menor potencial ofensivo.
+- Aplicam-se o **CPP** e a **Lei nº 9.099/1995**, no que couber.
+:::
+
+# A ação penal
+
+:::doc Lei nº 13.869/2019, art. 3º
+Art. 3º Os crimes previstos nesta Lei são de **ação penal pública incondicionada**.
+§ 1º Será admitida **ação privada** se a ação penal pública **não for intentada no prazo legal**, cabendo ao Ministério Público aditar a queixa, repudiá-la e oferecer denúncia substitutiva, intervir em todos os termos do processo, fornecer elementos de prova, interpor recurso e, a todo tempo, no caso de negligência do querelante, **retomar a ação como parte principal**.
+§ 2º A ação privada subsidiária será exercida no prazo de **6 (seis) meses**, contado da data em que se **esgotar o prazo para oferecimento da denúncia**.
+:::
+
+**Incondicionada** quer dizer que o Estado age sem depender de representação da vítima. A pessoa comunica o fato se quiser, mas o processo não para porque ela desistiu.
+
+| Pergunta | Resposta |
+|---|---|
+| Precisa de representação? | **Não** |
+| Existe prazo de decadência para a vítima autorizar? | **Não**, porque não há autorização a dar |
+| O perdão da vítima encerra o caso? | **Não** |
+| A autoridade pode agir de ofício? | **Sim**, ao saber do crime |
+
+O texto do art. 3º foi vetado na sanção e depois promulgado, com a derrubada do veto. Está **em vigor**.
+
+:::cp ce
+A retratação da vítima, antes do oferecimento da denúncia, impede a ação penal por crime de abuso de autoridade.
+= E | Errado. A ação é pública incondicionada. Não há representação a ser retirada, e a vontade da vítima não interrompe a persecução.
+:::
+
+# Quando o Ministério Público fica inerte
+
+A ação privada **subsidiária da pública** é uma garantia da Constituição (art. **5º, LIX**). Ela nasce quando o Ministério Público **não se manifesta** no prazo legal. O CPP fixa, em regra, **5 dias** para denunciar o investigado **preso** e **15 dias** para o **solto** (art. 46).
+
+:::atencao Inércia não é discordância
+Se o promotor pede o **arquivamento** ou requisita novas diligências, ele **não ficou inerte**. A subsidiária não serve para substituir a opinião do MP por outra. Serve para o caso de **silêncio**.
+:::
+
+Mesmo com a queixa apresentada, o Ministério Público não sai de cena:
+
+- pode **aditar** a queixa;
+- pode **repudiá-la** e oferecer **denúncia substitutiva**;
+- participa de **todos os atos**, apresenta provas e recorre;
+- **retoma** a ação se o querelante for negligente.
+
+Por isso não há **perempção** com perda da ação: a negligência do querelante devolve o processo ao MP, e a natureza da ação continua **pública**.
+
+:::exemplo Contando os seis meses
+O inquérito chega ao MP em **2 de março**, com investigado **solto**. O promotor não se manifesta e o prazo termina. É **dessa data**, a do fim do prazo da denúncia, que começam a correr os 6 meses da vítima.
+
+Passados os 6 meses, a vítima **perde** a subsidiária. O Ministério Público, porém, **ainda pode denunciar**, enquanto o crime não prescrever.
+:::
+
+:::cp me
+Em caso de crime de abuso de autoridade, o prazo de seis meses para a ação privada subsidiária é contado
+a) do dia em que o fato foi praticado.
+b) do dia em que a vítima soube quem era o autor.
+c) do dia em que o inquérito foi instaurado.
+d) do dia em que se esgotar o prazo para oferecimento da denúncia.
+e) do dia em que a sentença se tornou definitiva.
+= D | É a regra do art. 3º, § 2º. A contagem a partir do conhecimento da autoria serve para a representação e para a queixa comum, não para a subsidiária.
+:::
+
+:::cp me
+O promotor de justiça, dentro do prazo legal, analisou o inquérito sobre abuso de autoridade e promoveu o seu arquivamento, de forma fundamentada. A vítima, inconformada, pretende oferecer queixa subsidiária. Essa pretensão
+a) não é cabível, pois não houve inércia do Ministério Público.
+b) é cabível, pois toda discordância autoriza a queixa.
+c) é cabível, desde que apresentada em 15 dias.
+d) não é cabível, pois a Lei nº 13.869/2019 proíbe a ação subsidiária.
+e) é cabível apenas se o autor for policial militar.
+= A | A ação subsidiária exige que a ação pública não tenha sido intentada no prazo por inércia. A vítima pode pedir a revisão do arquivamento no próprio Ministério Público, nos termos do art. 28 do CPP.
+:::
+
+:::cp ce
+Esgotado o prazo de seis meses sem queixa subsidiária, o Ministério Público também perde o direito de oferecer denúncia.
+= E | Errado. O prazo atinge somente a iniciativa do ofendido. O Ministério Público pode denunciar enquanto não ocorrer a prescrição.
+:::
+
+# O procedimento
+
+:::doc Lei nº 13.869/2019, art. 39
+Art. 39. Aplicam-se ao processo e ao julgamento dos delitos previstos nesta Lei, **no que couber**, as disposições do **Código de Processo Penal** e da Lei nº **9.099**, de 26 de setembro de 1995.
+:::
+
+A lei não criou rito próprio. O caminho depende da **pena máxima**. A Lei nº 9.099/1995 (art. 61) considera de **menor potencial ofensivo** a infração com pena máxima **não superior a 2 anos**.
+
+| Grupo | Pena | Artigos | Caminho na Justiça comum |
+|---|---|---|---|
+| **Mais leve** | detenção de **3 meses a 1 ano** e multa | **15-A** | Juizado Especial Criminal |
+| **Intermediário** | detenção de **6 meses a 2 anos** e multa | **12, 16, 18, 20, 27, 29, 31, 32, 33, 37, 38** | Juizado Especial Criminal |
+| **Mais grave** | detenção de **1 a 4 anos** e multa | **9º, 10, 13, 15, 19, 21, 22, 23, 24, 25, 28, 30, 36** | vara criminal |
+
+Observe que **nenhum** crime da lei prevê **reclusão**. São todos punidos com **detenção e multa**.
+
+:::macete Como separar os grupos
+Os crimes de **1 a 4 anos** atingem em cheio a liberdade, a casa, o corpo ou a prova: prender, invadir, constranger preso, forjar, usar prova ilícita. Os de **6 meses a 2 anos** ferem deveres de **informar, identificar, dar acesso e não demorar**.
+:::
+
+:::cp me
+É crime de menor potencial ofensivo, considerada a pena cominada na Lei nº 13.869/2019,
+a) invadir imóvel alheio sem determinação judicial.
+b) manter presos de ambos os sexos na mesma cela.
+c) obter prova por meio manifestamente ilícito.
+d) constranger preso, com violência, a produzir prova contra si.
+e) deixar de identificar-se ao preso por ocasião da captura.
+= E | O art. 16 tem pena máxima de 2 anos. Os demais, dos arts. 22, 21, 25 e 13, têm pena máxima de 4 anos.
+:::
+
+# Os benefícios possíveis
+
+| Instituto | Requisito ligado à pena | Onde cabe, em tese |
+|---|---|---|
+| **Transação penal** (Lei nº 9.099, art. 76) | pena máxima até **2 anos** | grupos leve e intermediário |
+| **Suspensão condicional do processo** (art. 89) | pena **mínima** até **1 ano** | todos os grupos |
+| **Acordo de não persecução penal** (CPP, art. 28-A) | pena mínima **inferior a 4 anos**, sem violência ou grave ameaça, com confissão | grupo de 1 a 4 anos, se **não** houver violência ou grave ameaça |
+
+Os benefícios dependem ainda dos outros requisitos de cada lei. E há uma ordem: o acordo de não persecução **não se aplica** quando couber **transação penal** (CPP, art. 28-A, § 2º, I).
+
+Exemplo: constranger o preso **com violência** (art. 13) afasta o acordo de não persecução. Divulgar gravação sem relação com a prova (art. 28) não envolve violência e pode, em tese, admitir o acordo.
+
+:::pegadinha Na Justiça Militar, a Lei nº 9.099 não entra
+O art. **90-A** da Lei nº 9.099/1995 diz que ela **não se aplica no âmbito da Justiça Militar**. Se o abuso do policial em serviço for **crime militar**, a tabela dos juizados não resolve o caso. A lei que você acabou de ver no art. 39 vale **no que couber**.
+:::
+
+:::cp ce
+Um crime da Lei nº 13.869/2019 punido com detenção de 1 a 4 anos admite, em tese, a suspensão condicional do processo na Justiça comum.
+= C | Certo. O art. 89 da Lei nº 9.099/1995 exige pena mínima igual ou inferior a 1 ano. A pena mínima de 1 ano atende a esse requisito, sem prejuízo dos demais.
+:::
+
+:::cp ce
+Os crimes da Lei nº 13.869/2019 punidos com até 2 anos de detenção são julgados pelo Juizado Especial Criminal mesmo quando configuram crime militar.
+= E | Errado. O art. 90-A da Lei nº 9.099/1995 afasta a aplicação dessa lei na Justiça Militar.
+:::
+
+# Resumo em pontos-chave
+
+- Ação penal: **pública incondicionada** em todos os crimes.
+- Subsidiária: só com **inércia** do MP, em **6 meses** contados do fim do prazo da denúncia.
+- O MP pode aditar, repudiar a queixa, recorrer e **retomar** a ação.
+- Penas: sempre **detenção e multa**, em três faixas.
+- Até 2 anos: menor potencial ofensivo na Justiça comum.
+- Na Justiça **Militar**, não se aplica a Lei nº 9.099/1995.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Os crimes previstos na Lei nº 13.869/2019 são de ação penal
+a) pública condicionada à representação do ofendido.
+b) pública incondicionada.
+c) pública condicionada à requisição do Ministro da Justiça.
+d) privada personalíssima.
+e) privada exclusiva, com prazo de seis meses.
+= B | O art. 3º adota a ação pública incondicionada para todos os crimes da lei. A ação privada só aparece como subsidiária, na inércia do Ministério Público.
+:::
+
+:::cp ce
+Apresentada a queixa subsidiária, o Ministério Público pode repudiá-la e oferecer denúncia substitutiva.
+= C | Certo. É uma das faculdades previstas no art. 3º, § 1º, ao lado do aditamento e da retomada da ação.
+:::
+
+:::cp me
+Em relação às penas da Lei nº 13.869/2019, assinale a alternativa correta.
+a) Os crimes mais graves são punidos com reclusão.
+b) A violência institucional é punida apenas com multa.
+c) Todos os crimes são punidos com detenção e multa.
+d) As penas máximas chegam a oito anos.
+e) Os crimes contra presos são punidos apenas com advertência.
+= C | Há três faixas: 3 meses a 1 ano, 6 meses a 2 anos e 1 a 4 anos, sempre de detenção, com multa. Nenhum crime prevê reclusão.
+:::
+
+:::cp ce
+Em caso de negligência do querelante na ação subsidiária, o Ministério Público retoma a ação como parte principal.
+= C | Certo. O art. 3º, § 1º, prevê expressamente a retomada, a todo tempo.
+:::
+
+:::cp me
+Um servidor civil, sem violência ou grave ameaça, praticou crime da Lei nº 13.869/2019 punido com detenção de 6 meses a 2 anos e preenche os requisitos para a transação penal. Quanto ao acordo de não persecução penal,
+a) é obrigatório e substitui a transação penal.
+b) não se aplica, porque é cabível a transação penal.
+c) só poderia ser proposto pela vítima.
+d) não se aplica, porque a pena mínima é de 4 anos.
+e) cabe em conjunto com a transação penal, pelo mesmo fato.
+= B | O art. 28-A, § 2º, I, do CPP afasta o acordo quando for cabível a transação penal de competência dos juizados especiais criminais.
+:::

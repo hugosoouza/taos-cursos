@@ -1,0 +1,212 @@
+---
+id: pmd-pen-12-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Lei de Abuso de Autoridade (Lei nº 13.869/2019)
+etapa: 09
+total: 11
+rotulo: Aula
+titulo: Violação de domicílio por agente público (art. 22)
+tempo: 60
+objetivos: Aplicar as condutas do art. 22 ; Definir casa e as entradas permitidas pela Constituição ; Usar os horários de 5h e 21h ; Avaliar consentimento e fundadas razões segundo os tribunais
+cobre: 975-12:9
+---
+# Introdução
+
+A porta de uma casa custa pouco na loja de material de construção. Para o Direito, ela vale muito: do lado de fora, o policial atua com a farda. Do lado de dentro, precisa de **ordem judicial**, **flagrante**, **desastre**, **socorro** ou **consentimento**.
+
+O art. **22** é o artigo da lei mais próximo do patrulhamento. Esta aula junta o texto legal com o que o STF e o STJ exigem para entrar. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Entrar **ou permanecer** sem ordem judicial e fora da lei: **detenção de 1 a 4 anos** e multa.
+- **Coagir** alguém a abrir a porta: mesma pena.
+- Mandado de busca domiciliar **após as 21h** ou **antes das 5h**: mesma pena.
+- Não há crime para **socorro**, **flagrante** ou **desastre**, com **fundados indícios**.
+- **Consentimento** duvidoso: cabe ao **Estado** provar que foi válido.
+:::
+
+# O texto do crime
+
+:::doc Lei nº 13.869/2019, art. 22
+Art. 22. **Invadir ou adentrar**, clandestina ou astuciosamente, ou **à revelia da vontade do ocupante**, imóvel alheio ou suas dependências, ou nele **permanecer** nas mesmas condições, **sem determinação judicial** ou fora das condições estabelecidas em lei:
+Pena - detenção, de **1 (um) a 4 (quatro) anos**, e multa.
+§ 1º Incorre na mesma pena, na forma prevista no caput deste artigo, quem:
+I - **coage** alguém, mediante violência ou grave ameaça, a **franquear-lhe o acesso** a imóvel ou suas dependências;
+II - (VETADO);
+III - cumpre **mandado de busca e apreensão domiciliar** após as **21h** (vinte e uma horas) ou antes das **5h** (cinco horas).
+§ 2º **Não haverá crime** se o ingresso for para prestar **socorro**, ou quando houver **fundados indícios** que indiquem a necessidade do ingresso em razão de situação de **flagrante delito** ou de **desastre**.
+:::
+
+| Conduta | Exemplo |
+|---|---|
+| **Entrar** à revelia do ocupante | arrombar sem mandado nem flagrante |
+| Entrar com **astúcia** | dizer que é da companhia de água |
+| **Permanecer** | entrar com autorização e recusar-se a sair |
+| **Coagir** a abrir | ameaçar prender a mãe se ela não abrir a porta |
+| Cumprir mandado em **horário proibido** | busca iniciada às 22h |
+
+Este artigo substituiu a regra do Código Penal que aumentava a pena da violação de domicílio cometida por funcionário público. O art. **150, § 2º**, foi **revogado**. Hoje, para o agente público que abusa do poder, o caminho é o art. 22.
+
+:::juris Motivo pessoal na porta
+Em **16 de dezembro de 2025**, a 1ª Câmara do TJM/MG considerou **abuso de autoridade** a invasão de domicílio praticada por militar por **motivo pessoal**, e aplicou a agravante de a vítima ser **idosa** (processo nº 2000063-21.2024.9.13.0004).
+:::
+
+:::cp ce
+O policial que ingressa com autorização do morador e se recusa a sair quando a autorização é retirada, sem hipótese legal que justifique a permanência, pode praticar o crime do art. 22.
+= C | Certo. O caput pune também quem permanece no imóvel à revelia da vontade do ocupante, sem ordem judicial e fora das condições legais.
+:::
+
+# O que é casa
+
+O art. 22 fala em **imóvel alheio ou suas dependências**. A Constituição fala em **casa**, e o conceito é amplo. O Código Penal, no art. **150, § 4º**, inclui:
+
+- qualquer **compartimento habitado**;
+- o **aposento ocupado** de habitação coletiva, como o quarto de hotel;
+- o compartimento **não aberto ao público** onde alguém exerce **profissão**, como a sala interna do consultório.
+
+O balcão da padaria aberta não é casa. O escritório nos fundos, fechado ao público, é.
+
+# As portas da Constituição
+
+:::doc Constituição Federal, art. 5º, XI
+XI - a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar **sem consentimento do morador**, salvo em caso de **flagrante delito** ou **desastre**, ou para prestar **socorro**, ou, **durante o dia**, por **determinação judicial**;
+:::
+
+| Hipótese | De dia | À noite |
+|---|---|---|
+| **Consentimento** | sim | sim |
+| **Flagrante delito** | sim | sim |
+| **Desastre** | sim | sim |
+| **Socorro** | sim | sim |
+| **Ordem judicial** | **sim** | **não** |
+
+## Que horas são?
+
+A Constituição diz **durante o dia**, sem relógio. A Lei nº 13.869/2019 considerou crime cumprir mandado de busca **após as 21h** ou **antes das 5h**. Ficou a dúvida: às 5h30, ainda escuro, pode?
+
+A **Terceira Seção do STJ** respondeu que **sim** em decisão noticiada em dezembro de 2025 (**RHCs 196.496 e 196.481**): são válidas as buscas cumpridas **entre 5h e 21h**, **com ou sem luz solar**. Prevaleceu o critério da lei de 2019. Um ministro ficou vencido, propondo das 6h às 20h.
+
+Na mesma linha, a 3ª Turma Criminal do TJDFT não viu nulidade em ordem cumprida às **5h53** (processo nº 0702021-28.2025.8.07.9000).
+
+:::atencao O que o horário não limita
+A proibição das 21h às 5h é para **mandado de busca e apreensão domiciliar**. Em **flagrante, socorro ou desastre**, a entrada é permitida **a qualquer hora**.
+:::
+
+:::cp me
+Uma equipe inicia o cumprimento de mandado de busca e apreensão domiciliar às 5h20, antes do nascer do sol. De acordo com a Terceira Seção do STJ, o ato
+a) é nulo, porque a busca só pode começar às 6h.
+b) é nulo, porque a Constituição exige luz solar.
+c) é válido, pois ocorreu entre 5h e 21h, ainda que sem luz solar.
+d) é crime do art. 22, § 1º, III.
+e) só seria válido com a presença do Ministério Público.
+= C | Nos RHCs 196.496 e 196.481, o STJ adotou o intervalo da Lei nº 13.869/2019, independentemente da luz do sol. O crime do § 1º, III, exige cumprimento após as 21h ou antes das 5h.
+:::
+
+:::cp ce
+É vedado ao policial entrar em residência às 23h para socorrer morador que pede ajuda, sem mandado judicial.
+= E | Errado. O socorro autoriza a entrada em qualquer horário, segundo o art. 5º, XI, da Constituição. O art. 22, § 2º, afirma que não há crime nessa hipótese.
+:::
+
+# Flagrante: indícios antes da porta
+
+O art. 22, § 2º, fala em **fundados indícios**. O STF usa expressão parecida no **Tema 280** (RE 603.616):
+
+:::juris STF, Tema 280 de repercussão geral
+A entrada forçada em domicílio **sem mandado** só é lícita, mesmo à noite, quando amparada em **fundadas razões**, **devidamente justificadas a posteriori**, que indiquem que **dentro da casa** ocorre situação de **flagrante delito**, sob pena de responsabilidade disciplinar, civil e penal do agente e de **nulidade** dos atos praticados.
+:::
+
+Dois tempos importam. As razões existem **antes** de entrar. A justificativa é registrada **depois**. Achar droga lá dentro **não conserta** uma entrada sem motivo.
+
+| Antes de entrar | Fundadas razões? |
+|---|---|
+| Gritos de socorro e barulho de agressão | **sim** |
+| Pessoa vista escondendo arma e correndo para dentro | em regra, **sim** |
+| Só uma **denúncia anônima**, sem verificação | em regra, **não** |
+| Nervosismo de quem está no portão | **não**, isoladamente |
+
+Lembre também a divisão da aula 1: a busca pode ser considerada **ilícita** e a prova cair, **sem** que haja crime do agente, se faltou a finalidade específica ou houve simples divergência na avaliação dos fatos.
+
+# Consentimento sem teatro
+
+O **consentimento** abre a porta em qualquer hora, mas precisa ser **livre** e **informado**. O STJ construiu limites:
+
+| Decisão | O que ficou definido |
+|---|---|
+| **HC 598.051/SP** (6ª Turma, 2021) | o ônus de provar o consentimento é do **Estado** |
+| **AgRg no HC 821.494/MG** (6ª Turma, 6/2/2024) | havendo dúvida, a prova deve ser feita com **registro em áudio e vídeo**, preservado durante o processo |
+| **HC 663.055/MT** (6ª Turma, 22/3/2022, Informativo 731) | autorização para **prender** não autoriza **vasculhar** a casa inteira |
+| **HC 924.393/SP** (6ª Turma, junho de 2026, por empate favorável ao réu) | o consentimento vale para a **finalidade informada**. Encerrada a verificação, a revista não continua |
+
+A validade do consentimento está em discussão também no **STF**, no **Tema 1.208** (RE 1.368.160), pendente de julgamento em meados de 2026. Vale conferir o andamento perto da prova.
+
+:::exemplo A autorização que tinha limite
+Bianca chama a polícia por suspeita de invasão na sua casa e autoriza a equipe a **verificar os cômodos**. Não há ninguém. Um policial, então, abre gavetas e a geladeira por **curiosidade**. A finalidade autorizada acabou quando se constatou que não havia invasor. O resto da busca não tem consentimento.
+:::
+
+:::cp me
+Policiais entraram em uma casa com consentimento do morador para prender um foragido. Encontrado e detido o homem na sala, revistaram gavetas e caixas dos quartos. Conforme decidiu a Sexta Turma do STJ no HC 663.055/MT, a revista
+a) é lícita, pois o consentimento vale para qualquer finalidade.
+b) é lícita, se for encontrado objeto ilícito.
+c) é ilícita apenas se realizada à noite.
+d) é ilícita, pois o ingresso para prender não autoriza vasculhar indistintamente a residência.
+e) é lícita, porque a prisão dispensa mandado de busca em toda a casa.
+= D | A decisão reconheceu desvio de finalidade. O achado posterior não legitima a busca exploratória que não tinha autorização nem relação com o ato permitido.
+:::
+
+:::cp ce
+Havendo dúvida sobre o consentimento do morador, cabe a ele provar que não autorizou a entrada dos policiais.
+= E | Errado. A Sexta Turma do STJ atribui ao Estado o ônus de comprovar a legalidade e a voluntariedade do consentimento.
+:::
+
+# Resumo em pontos-chave
+
+- Art. 22: **entrar** ou **permanecer** sem ordem e fora da lei. **1 a 4 anos** e multa.
+- Equiparados: **coagir** a abrir e cumprir mandado de busca **após 21h** ou **antes das 5h**.
+- STJ: busca **entre 5h e 21h** é válida, com ou sem sol.
+- Flagrante, desastre e socorro: **qualquer hora**, com fundados indícios.
+- Fundadas razões existem **antes** da entrada e são justificadas **depois**.
+- Consentimento: livre, provado pelo **Estado** e limitado à **finalidade** informada.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Configura crime equiparado ao do caput do art. 22 da Lei nº 13.869/2019, presente a finalidade específica,
+a) entrar para socorrer vítima de incêndio.
+b) coagir o morador, com grave ameaça, a franquear o acesso à casa.
+c) cumprir mandado de busca domiciliar às 20h.
+d) cumprir mandado de busca domiciliar às 6h.
+e) entrar após ver, pela janela, uma agressão em andamento.
+= B | O § 1º, I, pune a coação para obter acesso. Socorro e flagrante estão no § 2º, e os horários de 6h e 20h ficam entre 5h e 21h.
+:::
+
+:::cp ce
+Mandado de busca e apreensão domiciliar cumprido às 21h30, com a finalidade específica exigida pela lei, configura crime do art. 22, § 1º, III.
+= C | Certo. O dispositivo proíbe o cumprimento após as 21h ou antes das 5h.
+:::
+
+:::cp ce
+Encontrar droga no interior da casa valida, por si só, a entrada feita sem mandado e sem indício anterior.
+= E | Errado. O Tema 280 do STF exige fundadas razões de que o flagrante ocorre dentro da casa. O resultado da busca não supre a falta de motivo anterior.
+:::
+
+:::cp me
+Conforme a Constituição, o ingresso em domicílio por determinação judicial, sem consentimento do morador, pode ocorrer
+a) a qualquer hora.
+b) somente à noite.
+c) apenas em dias úteis.
+d) somente se houver também flagrante.
+e) durante o dia.
+= E | O art. 5º, XI, permite a entrada por determinação judicial durante o dia. Flagrante, desastre e socorro não têm limite de horário.
+:::
+
+:::cp ce
+O quarto de hotel ocupado pelo hóspede recebe a proteção dada à casa.
+= C | Certo. O art. 150, § 4º, II, do CP inclui no conceito de casa o aposento ocupado de habitação coletiva. A entrada sem consentimento depende das hipóteses constitucionais.
+:::
