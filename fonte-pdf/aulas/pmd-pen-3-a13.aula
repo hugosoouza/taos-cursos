@@ -1,0 +1,224 @@
+---
+id: pmd-pen-3-a13
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 13
+total: 44
+rotulo: Aula
+titulo: Aplicação da pena I: sistema trifásico
+tempo: 60
+objetivos: Reconhecer as três fases do cálculo da pena ; Separar elementar, qualificadora, agravante e majorante ; Respeitar os limites de cada fase ; Evitar a dupla punição pelo mesmo dado
+cobre: 975-3:13
+---
+# Introdução
+
+Receita de bolo não funciona se a cobertura entrar antes do forno. A pena também tem **ordem**. O juiz não olha para o réu, sente a gravidade no ar e escolhe um número redondo. Ele segue três etapas, e cada ingrediente tem o seu momento.
+
+Esta aula apresenta a receita completa. As próximas cinco detalham cada etapa. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Sistema **trifásico** (art. 68): **pena-base**, **agravantes e atenuantes**, **causas de aumento e diminuição**.
+- **1ª e 2ª** fases: a pena **não** sai dos limites do tipo.
+- **3ª** fase: **pode** sair, para cima ou para baixo.
+- **Qualificadora** muda a pena **de partida**. **Majorante** é **fração**, na 3ª fase.
+- O mesmo dado **não** pode pesar **duas** vezes (*bis in idem*).
+:::
+
+# As três fases
+
+:::doc Código Penal, art. 68, caput
+Art. 68 - A **pena-base** será fixada atendendo-se ao critério do art. 59 deste Código; **em seguida** serão consideradas as circunstâncias **atenuantes e agravantes**; **por último**, as **causas de diminuição e de aumento**.
+:::
+
+| Fase | O que entra | Onde está | Resultado |
+|---|---|---|---|
+| **1ª** | circunstâncias **judiciais** | art. **59** | pena-**base** |
+| **2ª** | **agravantes** e **atenuantes** | arts. **61 a 66** | pena **intermediária** ou provisória |
+| **3ª** | causas de **aumento** e de **diminuição** | Parte Geral e Especial | pena **definitiva** |
+
+O método é atribuído a **Nelson Hungria** e, por isso, também é chamado de sistema **Hungria**. Desde a Lei 14.688/2023, o **Código Penal Militar** (art. 77) usa a mesma sequência.
+
+:::exemplo Uma conta com as três fases
+Roubo com arma de fogo de uso permitido. Pena do tipo: **6 a 10 anos**. Sem nada contra o réu, a **pena-base** fica em **6**. Não há agravantes nem atenuantes: a intermediária continua em **6**. Na 3ª fase, a arma de fogo aumenta **2/3**: 6 mais 4, igual a **10 anos**.
+:::
+
+
+:::cp ce
+Na terceira fase da aplicação da pena, o juiz analisa as circunstâncias judiciais do art. 59.
+= E | Errado. Elas formam a pena-base, na primeira fase. A terceira é a das causas de aumento e de diminuição.
+:::
+
+# Quem é quem
+
+A parte mais difícil não é a conta, e sim colocar cada dado na **caixa** certa.
+
+| Elemento | O que faz | Como reconhecer | Exemplo |
+|---|---|---|---|
+| **Elementar** | forma o **crime** | sem ela, o crime não existe ou muda | "coisa **alheia**", no furto |
+| **Qualificadora** | cria **nova** pena mínima e máxima | a lei escreve outra **faixa** de pena | furto com **arrombamento**: 2 a 8 anos |
+| **Causa de aumento** | multiplica a pena por **fração** | "aumenta-se de **metade**" | furto **noturno** |
+| **Agravante** | piora a pena, **sem** fração na lei | lista dos arts. 61 e 62 | crime contra **criança** |
+| **Judicial** | peso definido pelo **juiz** | os **oito** itens do art. 59 | grande **prejuízo** da vítima |
+
+:::macete Faixa, fração ou nada
+- A lei trouxe nova **faixa** ("reclusão, de 2 a 8 anos")? **Qualificadora**.
+- Trouxe **fração** ("de um terço até metade")? Causa de **aumento** ou de **diminuição**.
+- Disse apenas que **agrava** ou **atenua**? **2ª fase**.
+:::
+
+:::exemplo Quatro furtos
+Pena do furto simples: **1 a 6 anos**. Praticado de **madrugada**, durante o repouso: aumento de **metade**, na 3ª fase. Com **rompimento** de obstáculo: faixa de **2 a 8 anos**, desde o início. Contra uma vítima de **70 anos**: **agravante**, na 2ª fase. Com prejuízo que levou a vítima à falência: **consequências**, na 1ª fase.
+:::
+
+:::cp me
+A lei prevê, para determinada forma de um crime, pena de reclusão de quatro a dez anos, no lugar da faixa de um a seis anos da forma simples. Trata-se de
+a) causa de aumento de pena.
+b) qualificadora.
+c) agravante genérica.
+d) circunstância judicial.
+e) atenuante.
+= B | A nova faixa, com mínimo e máximo próprios, é a marca da qualificadora. Ela define o ponto de partida, antes da primeira fase.
+:::
+
+# Os limites de cada fase
+
+| Fase | Pode ficar abaixo do mínimo? | Pode passar do máximo? |
+|---|---|---|
+| **1ª** | **não** (art. 59, II) | **não** |
+| **2ª** | **não** (Súmula **231 do STJ**) | **não** |
+| **3ª** | **sim** | **sim** |
+
+:::juris Súmula 231 do STJ
+A incidência da circunstância **atenuante** não pode conduzir à redução da pena **abaixo do mínimo** legal.
+:::
+
+Em **agosto de 2024**, a **Terceira Seção do STJ** reexaminou a súmula (REsp 1.869.764/MS) e a **manteve**. O STF tem a mesma posição, no **Tema 158**.
+
+:::exemplo Por que a terceira fase é diferente
+Uma **tentativa** de furto simples parte de **1 ano**, o mínimo. A redução da tentativa vai de **1/3 a 2/3** e ocorre na **3ª** fase. Com 1/2, a pena vira **6 meses**. Ficou abaixo do mínimo, e está certo: a própria lei manda **diminuir**.
+:::
+
+:::cp ce
+Uma causa de diminuição de pena pode levar a pena para abaixo do mínimo previsto no tipo.
+= C | Certo. As causas de diminuição atuam na terceira fase, em que os limites do tipo podem ser ultrapassados. É o que ocorre com a tentativa.
+:::
+
+:::cp ce
+Segundo súmula do STJ, uma atenuante pode reduzir a pena para abaixo do mínimo legal, desde que o réu seja primário.
+= E | Errado. A Súmula 231 não admite a redução abaixo do mínimo por atenuante, sem exceção para o réu primário.
+:::
+
+# O mesmo dado não pesa duas vezes
+
+É a proibição do ***bis in idem***. Se a circunstância já **forma** ou **qualifica** o crime, não pode voltar na 1ª ou na 2ª fase. O próprio art. **61** avisa: as agravantes valem "quando **não constituem ou qualificam** o crime".
+
+| Situação | Certo ou errado? |
+|---|---|
+| **feminicídio** e, de novo, agravante por violência contra a mulher | **errado**: a condição já está no tipo |
+| **infanticídio** e agravante de crime contra **descendente** | **errado**: a vítima já é o próprio filho, no tipo |
+| condenação antiga usada como **antecedente** e também como **reincidência** | **errado** (Súmula **241 do STJ**) |
+| **duas** condenações: uma como antecedente e outra como reincidência | **certo**: são dados **diferentes** |
+
+:::juris Súmula 241 do STJ
+A **reincidência** penal não pode ser considerada como circunstância **agravante** e, **simultaneamente**, como circunstância **judicial**.
+:::
+
+:::exemplo Homicídio com duas qualificadoras
+Um homem mata por **motivo torpe** e com **emprego de veneno**. São **duas** qualificadoras. Uma delas basta para levar a pena à faixa do homicídio **qualificado**. A outra **sobra** e pode ser usada como **agravante**, se estiver no art. 61, ou como circunstância judicial. Não há *bis in idem*, porque cada dado entrou **uma** vez.
+:::
+
+:::cp me
+Um réu tem uma única condenação definitiva anterior. O juiz a usa para elevar a pena-base, como maus antecedentes, e para agravar a pena, como reincidência. O procedimento é
+a) correto, porque são fases distintas.
+b) correto, se a condenação anterior for por crime grave.
+c) incorreto, porque condenações anteriores nunca influenciam a pena.
+d) incorreto, por usar o mesmo fato em duas fases.
+e) correto, desde que o Ministério Público peça.
+= D | A Súmula 241 do STJ proíbe o uso simultâneo. Havendo só uma condenação, ela vale na segunda fase, se gerar reincidência.
+:::
+
+# A sequência completa da sentença
+
+As três fases calculam a prisão. Depois delas, o juiz ainda tem trabalho.
+
+| Ordem | Etapa |
+|---|---|
+| 1 | definir a **faixa** de pena: tipo simples, qualificado ou privilegiado |
+| 2 | as **três fases** |
+| 3 | fixar a **multa**, se prevista |
+| 4 | aplicar a regra do **concurso de crimes**, se houver |
+| 5 | fixar o **regime** inicial, com desconto da prisão provisória |
+| 6 | verificar a **substituição** por restritiva de direitos |
+| 7 | se não couber, examinar a **suspensão condicional** da pena |
+
+:::exemplo O que o registro policial tem com isso
+A guarnição anota que a vítima tem **68 anos**, que a janela foi **arrombada** e que eram **três** agentes. A idade vira **agravante**. O arrombamento e o concurso de pessoas são **qualificadoras** do furto. Um dado que não chega ao processo não chega à pena.
+:::
+
+:::atencao Tudo precisa de fundamentação
+A Constituição exige decisões **motivadas** (art. **93, IX**). O réu tem direito de saber por que recebeu **aquela** pena. Expressões genéricas, como "crime grave" ou "conduta reprovável", não bastam para aumentar.
+:::
+
+# Resumo em pontos-chave
+
+- **1ª** fase: art. **59**. **2ª**: agravantes e atenuantes. **3ª**: aumentos e diminuições.
+- **Qualificadora**: nova faixa. **Majorante**: fração. **Agravante**: sem fração na lei.
+- 1ª e 2ª fases: **dentro** dos limites. 3ª: pode **ultrapassar**.
+- **Súmula 231**: atenuante não rompe o mínimo. Mantida pelo STJ em 2024.
+- **Súmula 241**: a mesma condenação não vale como antecedente e reincidência.
+- Depois das fases: multa, concurso de crimes, regime, substituição e *sursis*.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Conforme o art. 68 do Código Penal, a ordem correta na aplicação da pena é
+a) agravantes, circunstâncias judiciais e causas de aumento.
+b) causas de aumento, circunstâncias judiciais e agravantes.
+c) circunstâncias judiciais, agravantes e atenuantes, causas de diminuição e aumento.
+d) circunstâncias judiciais, causas de aumento e agravantes.
+e) atenuantes, causas de diminuição e circunstâncias judiciais.
+= C | O juiz fixa a pena-base pelo art. 59, passa às circunstâncias legais e termina com as causas em fração.
+:::
+
+:::cp ce
+A qualificadora é aplicada na terceira fase, como fração sobre a pena intermediária.
+= E | Errado. Ela define nova faixa de pena e serve como ponto de partida. As frações da terceira fase são as causas de aumento e de diminuição.
+:::
+
+:::cp ce
+O Código Penal Militar também adota o sistema trifásico para o cálculo da pena.
+= C | Certo. É o que diz o art. 77 do CPM, com a redação da Lei 14.688/2023.
+:::
+
+:::cp me
+A pena pode ultrapassar o máximo previsto no tipo em razão
+a) de causa de aumento de pena.
+b) das circunstâncias judiciais.
+c) da reincidência.
+d) dos maus antecedentes.
+e) de agravante genérica.
+= A | Somente na terceira fase a pena pode passar do máximo ou ficar abaixo do mínimo.
+:::
+
+:::cp ce
+Se o crime tem duas qualificadoras, a que não foi usada para qualificar pode ser considerada em outra fase.
+= C | Certo. Uma delas basta para mudar a faixa de pena. A outra pode atuar como agravante, se estiver prevista em lei, ou como circunstância judicial, sem dupla punição.
+:::
+
+:::cp me
+Um furto simples é punido com reclusão de um a seis anos. Fixada a pena-base no mínimo, o juiz reconhece apenas a atenuante da confissão. A pena intermediária será de
+a) dez meses.
+b) oito meses.
+c) seis meses.
+d) um ano e dois meses.
+e) um ano.
+= E | A confissão deve ser reconhecida, e a Súmula 231 do STJ impede que ela leve a pena para abaixo do mínimo.
+:::

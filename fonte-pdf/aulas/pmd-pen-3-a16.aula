@@ -1,0 +1,255 @@
+---
+id: pmd-pen-3-a16
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 16
+total: 44
+rotulo: Aula
+titulo: Aplicação da pena IV: reincidência
+tempo: 60
+objetivos: Verificar se há reincidência a partir das datas ; Contar o período depurador ; Reconhecer condenações que não geram reincidência ; Listar os efeitos da reincidência
+cobre: 975-3:16
+---
+# Introdução
+
+Todo mundo conhece alguém que promete "foi a última vez" com a mesma cara da penúltima. O Direito Penal tem uma versão formal dessa desconfiança: a **reincidência**. Ela não nasce de fama nem de quantidade de passagens pela delegacia. Nasce de **datas**.
+
+Nesta aula, a calculadora divide espaço com o calendário. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Novo crime** depois do **trânsito em julgado** de condenação por crime anterior (art. **63**).
+- Passados **5 anos** do **cumprimento** ou da **extinção** da pena, ela desaparece (art. **64, I**).
+- **Não** geram: crimes militares **próprios** e crimes **políticos** (art. 64, II).
+- **Contravenção** seguida de **crime**: **não** há reincidência.
+- **Passagem** pela polícia **não** é reincidência.
+:::
+
+# O conceito
+
+:::doc Código Penal, art. 63
+Art. 63 - Verifica-se a reincidência quando o agente comete **novo crime**, **depois de transitar em julgado** a sentença que, no País ou no **estrangeiro**, o tenha condenado por **crime anterior**.
+:::
+
+Tudo depende de **três** datas, nesta ordem.
+
+| Ordem | Data |
+|---|---|
+| 1ª | prática do **primeiro** crime |
+| 2ª | **trânsito em julgado** da condenação por ele |
+| 3ª | prática do **novo** crime |
+
+:::exemplo Quando a ordem muda
+**Caso 1**: furto em 2023, condenação definitiva em 2024, roubo em 2025. O roubo veio **depois** do trânsito: **reincidente**. **Caso 2**: furto em 2023, roubo em 2024, condenação definitiva pelo furto em 2025. O roubo veio **antes**: **não** é reincidente. O furto pode pesar como mau **antecedente**.
+:::
+
+:::macete Primário, reincidente e "tecnicamente primário"
+Só existem **duas** condições na lei: **primário** ou **reincidente**. Quem tem maus antecedentes sem reincidência continua **primário**. É o que se costuma chamar de **tecnicamente primário**.
+:::
+
+:::exemplo Dez passagens
+Na abordagem, a consulta mostra **dez** passagens por furto, todas em investigação ou em processo. O homem é **primário**. Sem condenação **definitiva**, não há reincidência, nem mau antecedente (Súmula **444 do STJ**).
+:::
+
+:::cp me
+Um homem pratica furto em março de 2024 e estelionato em agosto de 2024. A condenação pelo furto transita em julgado em fevereiro de 2025. No julgamento do estelionato, ele será considerado
+a) reincidente, pois já tinha cometido um crime.
+b) reincidente específico, por serem crimes patrimoniais.
+c) reincidente, pois a condenação já é definitiva na data da sentença.
+d) inimputável.
+e) primário, pois o segundo crime ocorreu antes do trânsito em julgado.
+= E | Compara-se a data do novo crime com a do trânsito em julgado. O furto pode ser considerado mau antecedente, sem gerar reincidência.
+:::
+
+# Crimes e contravenções
+
+A Lei das Contravenções Penais (art. **7º**) completa o quadro.
+
+| Condenação definitiva anterior | Novo fato | Reincidente? |
+|---|---|---|
+| **crime**, no Brasil ou no exterior | **crime** | **sim** |
+| **crime**, no Brasil ou no exterior | **contravenção** | **sim** |
+| **contravenção**, no **Brasil** | **contravenção** | **sim** |
+| **contravenção**, no **exterior** | contravenção | **não** |
+| **contravenção** | **crime** | **não** |
+
+:::pegadinha A lacuna da lei
+Condenado por **contravenção** que depois pratica **crime** não é reincidente. O art. 63 exige condenação por **crime** anterior, e a Lei das Contravenções só trata de quem pratica nova **contravenção**. A condenação antiga ainda pode valer como **mau antecedente**.
+:::
+
+:::cp ce
+Condenado definitivamente por vias de fato, um homem pratica, no ano seguinte, um crime de furto. Ele é reincidente.
+= E | Errado. Vias de fato é contravenção. Condenação por contravenção seguida de crime não gera reincidência, por falta de previsão legal.
+:::
+
+# O que não gera reincidência
+
+:::doc Código Penal, art. 64
+Art. 64 - Para efeito de reincidência: I - **não prevalece** a condenação anterior, se entre a data do **cumprimento** ou **extinção** da pena e a infração **posterior** tiver decorrido período de tempo **superior a 5 (cinco) anos**, **computado** o período de prova da **suspensão** ou do **livramento condicional**, se não ocorrer **revogação**; II - não se consideram os crimes **militares próprios** e **políticos**.
+:::
+
+| Condenação anterior | Gera reincidência em crime comum? |
+|---|---|
+| crime militar **próprio** (deserção, abandono de posto) | **não** |
+| crime militar **impróprio** (furto no quartel) | **sim** |
+| crime **político** | **não** |
+| porte de droga para **uso pessoal** (Lei 11.343, art. 28) | **não**, segundo o STJ e a 2ª Turma do STF |
+| sentença de **perdão judicial** | **não** (art. **120**) |
+| condenação apenas à **multa** | **sim** |
+| **transação penal** no Juizado | **não**: não há condenação |
+
+:::exemplo O desertor
+Condenado por **deserção**, um ex-militar pratica um roubo depois de cumprir a pena. A deserção só pode ser cometida por militar: crime militar **próprio**. No roubo, ele é **primário**. Se a condenação fosse por **furto** em quartel, crime que existe também na lei comum, seria **reincidente**.
+:::
+
+:::pegadinha Condenação à multa
+O *sursis* pode ser concedido a quem só tem condenação anterior à multa (art. 77, § 1º). Isso não significa que a multa deixe de gerar **reincidência**. Ela gera, porque o art. 63 fala em condenação por **crime**, sem olhar para o tipo de pena.
+:::
+
+# O período depurador
+
+Os **5 anos** começam no **fim** da pena, e não na condenação.
+
+| Início da contagem | Situação |
+|---|---|
+| dia em que a pena foi **cumprida** | cumprimento normal |
+| dia em que a pena foi **extinta** | por exemplo, prescrição da pena ou indulto |
+| **começo** do período de prova | *sursis* ou livramento **sem** revogação |
+
+:::exemplo Conta comum
+Pena cumprida em **10/3/2020**. Novo furto em **15/2/2025**: ainda não se passaram 5 anos. **Reincidente**. Se o furto tivesse ocorrido em **20/3/2025**, a condenação antiga já não contaria para a reincidência.
+:::
+
+:::exemplo Conta com livramento condicional
+Um condenado obteve **livramento condicional** em **1/6/2019**. Faltavam 2 anos de pena, encerrados em **1/6/2021**, sem revogação. Os 5 anos contam desde **1/6/2019**. A partir de junho de **2024**, a condenação deixa de gerar reincidência.
+:::
+
+:::atencao O antecedente continua
+O fim dos 5 anos apaga a **reincidência**, e não o passado. No **Tema 150**, o STF decidiu que a condenação antiga ainda **pode** ser considerada como **mau antecedente**, na 1ª fase.
+:::
+
+:::cp ce
+O prazo de cinco anos para afastar a reincidência é contado do trânsito em julgado da condenação.
+= E | Errado. Conta-se do cumprimento ou da extinção da pena. O período de prova do sursis ou do livramento, sem revogação, entra na contagem.
+:::
+
+:::cp me
+Um homem terminou de cumprir pena por roubo em janeiro de 2018. Em maio de 2026, praticou estelionato. A condenação por roubo
+a) gera reincidência, pois roubo é crime grave.
+b) não gera reincidência, mas pode ser valorada como mau antecedente.
+c) gera reincidência específica.
+d) não pode ser usada para nenhum fim.
+e) gera reincidência, se houver certidão do cartório.
+= B | Passaram-se mais de cinco anos do cumprimento da pena. O Tema 150 do STF admite o uso como antecedente.
+:::
+
+# Genérica e específica
+
+| Espécie | Situação |
+|---|---|
+| **Genérica** | crimes **diferentes** |
+| **Específica** | crimes **iguais** ou, em algumas leis, da mesma **categoria** |
+
+Para a agravante, as duas valem **igual**.
+
+:::juris STJ, Tema 1.172
+A reincidência **específica**, como **único** fundamento, só justifica aumento superior a **1/6** em casos **excepcionais**, com fundamentação **detalhada** baseada em dados concretos.
+:::
+
+A diferença pesa em **outros** pontos: o reincidente no mesmo crime não obtém **restritiva de direitos** (art. 44, § 3º), e o reincidente específico em crime hediondo não tem **livramento condicional** (art. 83, V).
+
+# Como se prova
+
+A **folha de antecedentes** basta (Súmula **636 do STJ**). Não é indispensável a certidão judicial.
+
+:::juris STJ, Tema 1.208
+A reincidência pode ser reconhecida pelo juiz da **execução penal**, para efeito da concessão de benefícios, ainda que a **sentença** condenatória não a tenha mencionado.
+:::
+
+# Para que serve saber
+
+A reincidência é uma das palavras com mais **efeitos** no Código.
+
+| Tema | Efeito |
+|---|---|
+| **Pena** | agravante **preponderante** (61, I, e 67) |
+| **Regime** | regra mais dura (33, § 2º) |
+| **Restritiva** de direitos | impede, com a exceção do § 3º (44, II) |
+| ***Sursis*** | impede, se em crime **doloso** (77, I) |
+| **Livramento** | exige mais tempo: **metade** da pena, no doloso (83, II) |
+| **Progressão** | percentuais maiores (LEP, 112) |
+| **Prescrição** da pena | prazo **aumentado** de **1/3** (110) |
+| **Preventiva** | condenação anterior por crime **doloso** a autoriza (CPP, 313, II) |
+
+:::juris STF, RE 453.000
+O Plenário decidiu, em **2013**, que a agravante da reincidência é **constitucional**. Não se pune de novo o crime antigo. O novo fato é mais censurável porque o agente ignorou uma condenação definitiva.
+:::
+
+:::cp ce
+O STF considera constitucional a agravante da reincidência.
+= C | Certo. No RE 453.000, com repercussão geral, a Corte afastou a tese de dupla punição pelo crime antigo.
+:::
+
+# Resumo em pontos-chave
+
+- Reincidência: novo crime **depois** do **trânsito em julgado**.
+- **5 anos** depois do **fim** da pena, ela some. O antecedente pode ficar.
+- Prova do *sursis* e do livramento **conta** nos 5 anos, sem revogação.
+- **Não** geram: militar **próprio**, **político**, art. 28 da Lei de Drogas, perdão judicial.
+- **Contravenção** seguida de **crime**: não.
+- **Multa** gera reincidência.
+- **Tema 1.172**: específica, em regra, também **1/6**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Não gera reincidência a condenação definitiva anterior por
+a) crime punido somente com multa.
+b) crime cometido no exterior.
+c) crime político.
+d) crime militar impróprio.
+e) crime culposo.
+= C | O art. 64, II, afasta os crimes políticos e os militares próprios. Os impróprios, que também existem na lei comum, são considerados.
+:::
+
+:::cp ce
+Quem responde a vários inquéritos por furto é reincidente.
+= E | Errado. A reincidência exige condenação definitiva por crime anterior. Inquéritos também não servem como maus antecedentes, segundo a Súmula 444 do STJ.
+:::
+
+:::cp ce
+Condenado por crime que, depois, pratica contravenção é reincidente.
+= C | Certo. É a regra do art. 7º da Lei das Contravenções Penais, que considera a condenação anterior por qualquer crime.
+:::
+
+:::cp me
+O período de prova do livramento condicional, sem revogação,
+a) interrompe o prazo de cinco anos.
+b) suspende o prazo de cinco anos.
+c) é contado em dobro.
+d) é computado no prazo de cinco anos.
+e) não tem relação com a reincidência.
+= D | É o que determina o art. 64, I, do Código Penal. A mesma regra vale para a suspensão condicional da pena.
+:::
+
+:::cp ce
+Uma condenação definitiva pelo porte de droga para uso pessoal não gera reincidência, conforme a jurisprudência do STJ.
+= C | Certo. As Turmas criminais do STJ consideram desproporcional o efeito, já que nem a contravenção, punida com prisão simples, gera reincidência em crime posterior.
+:::
+
+:::cp me
+Segundo o STJ, a reincidência específica, como único fundamento,
+a) em regra, não autoriza aumento superior a um sexto.
+b) obriga o aumento de um terço.
+c) dobra a pena-base.
+d) impede qualquer atenuante.
+e) deve ser desconsiderada.
+= A | É a orientação do Tema 1.172. Frações maiores exigem situação excepcional e fundamentação detalhada.
+:::

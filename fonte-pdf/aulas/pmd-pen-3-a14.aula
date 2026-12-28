@@ -1,0 +1,257 @@
+---
+id: pmd-pen-3-a14
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 14
+total: 44
+rotulo: Aula
+titulo: Aplicação da pena II: circunstâncias judiciais
+tempo: 60
+objetivos: Identificar as oito circunstâncias do art. 59 ; Aplicar as súmulas sobre antecedentes ; Calcular a pena-base conforme o STJ ; Reconhecer fundamentos inválidos
+cobre: 975-3:14
+---
+# Introdução
+
+A primeira fase é o momento em que o juiz deixa de olhar só para o crime e olha também para a **história**: quem é esse réu, por que fez isso, como fez, o que sobrou para a vítima. É parecido com a conversa da família sobre o novo genro, com uma diferença: na sentença, fofoca **não** é prova.
+
+A lista está no art. **59**, com **oito** itens. Em **dezembro de 2026**, o STJ definiu **quanto** cada um pesa. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- São **oito** circunstâncias. A pena parte do **mínimo** e sobe conforme as negativas.
+- **Inquérito** e **ação em curso** não são maus antecedentes (Súmula **444 do STJ**).
+- Condenação antiga, depois dos **5 anos**, ainda pode ser mau **antecedente** (STF, Tema **150**).
+- **Comportamento da vítima** nunca **piora** a pena.
+- Padrão de aumento: **1/6** do mínimo **ou 1/8** do intervalo, o que for **melhor** para o réu (STJ, Tema **1.351**).
+:::
+
+# As oito circunstâncias
+
+:::doc Código Penal, art. 59, caput
+Art. 59 - O juiz, atendendo à **culpabilidade**, aos **antecedentes**, à **conduta social**, à **personalidade** do agente, aos **motivos**, às **circunstâncias** e **conseqüências** do crime, bem como ao **comportamento da vítima**, estabelecerá, conforme seja necessário e suficiente para reprovação e prevenção do crime:
+:::
+
+| Circunstância | O que se avalia | Exemplo que pode pesar |
+|---|---|---|
+| **Culpabilidade** | grau de **reprovação** da conduta | plano elaborado durante semanas |
+| **Antecedentes** | condenações **definitivas** anteriores | condenação que não gera reincidência |
+| **Conduta social** | vida na **família**, no trabalho, no bairro | intimidação constante da vizinhança |
+| **Personalidade** | traços **comprovados** do caráter | crueldade demonstrada nos autos |
+| **Motivos** | a **razão** do crime | motivo que não seja agravante nem qualificadora |
+| **Circunstâncias** | **modo**, tempo e lugar | invasão da casa com crianças presentes |
+| **Consequências** | dano **além** do normal | prejuízo que obrigou a vítima a fechar o negócio |
+| **Comportamento da vítima** | se **contribuiu** para o fato | só pode ser neutro ou **favorável** ao réu |
+
+:::macete Quatro do agente, três do fato, uma da vítima
+**Agente**: culpabilidade, antecedentes, conduta social e personalidade. **Fato**: motivos, circunstâncias e consequências. **Vítima**: comportamento.
+:::
+
+:::cp ce
+O comportamento da vítima pode ser usado para aumentar a pena-base.
+= E | Errado. Segundo o STJ, essa circunstância é neutra ou favorece o réu. Nunca é usada contra ele.
+:::
+
+# Culpabilidade
+
+Aqui, culpabilidade não é o elemento do crime, já reconhecido na condenação. É o **grau** de censura.
+
+:::juris STJ, Tema 1.318
+A **premeditação** pode ser valorada como **culpabilidade** negativa, se não fizer parte do tipo nem servir de base para agravante ou qualificadora. O aumento **não** é automático: o juiz precisa explicar por que, naquele caso, a conduta foi mais reprovável.
+:::
+
+:::pegadinha Frases que não servem
+"O réu tinha consciência da ilicitude" e "podia agir de outra forma" descrevem os **requisitos** de qualquer condenação. Não justificam aumento. O mesmo vale para "agiu com dolo".
+:::
+
+# Antecedentes
+
+É a circunstância com mais jurisprudência.
+
+| Registro do réu | É mau antecedente? |
+|---|---|
+| **inquérito** em andamento | **não** (Súmula 444) |
+| **ação penal** em curso | **não** (Súmula 444) |
+| condenação definitiva por fato **anterior**, com trânsito **depois** do novo crime | **sim** |
+| condenação com pena extinta há **mais de 5 anos** | **pode** ser (Tema 150) |
+| condenação por fato **posterior** ao crime em julgamento | **não** |
+| ato infracional da adolescência | **não** é antecedente criminal |
+
+:::juris As decisões que mais importam
+- **Súmula 444 do STJ**: é vedada a utilização de inquéritos policiais e ações penais **em curso** para agravar a **pena-base**.
+- **Súmula 636 do STJ**: a **folha de antecedentes** criminais é documento **suficiente** para comprovar os maus antecedentes e a reincidência.
+- **STF, Tema 150**: o prazo de **5 anos** da reincidência não se aplica aos **maus antecedentes**.
+- **STJ, Tema 1.077**: condenações definitivas servem **apenas** como antecedentes. **Não** podem ser usadas para dizer que o réu tem má **personalidade** ou **conduta social**.
+:::
+
+:::exemplo Três datas
+Um homem comete **furto** em **janeiro** e **estelionato** em **março**. A condenação pelo furto se torna definitiva em **junho**. Quando for julgado pelo estelionato, ele **não** é reincidente, porque em março ainda não havia condenação definitiva. O furto, no entanto, pode contar como **mau antecedente**.
+:::
+
+:::cp me
+Ao fixar a pena-base, o juiz afirma que o réu tem maus antecedentes porque responde a três ações penais ainda sem sentença. A fundamentação é
+a) válida, porque três ações revelam habitualidade.
+b) válida, se forem crimes da mesma espécie.
+c) inválida, porque antecedentes são analisados na terceira fase.
+d) válida, porque a folha de antecedentes é suficiente.
+e) inválida, pois ações em curso não podem agravar a pena-base.
+= E | É o teor da Súmula 444 do STJ. A Súmula 636 trata da prova de condenações, e não autoriza o uso de processos em andamento.
+:::
+
+# Conduta social e personalidade
+
+| | **Conduta social** | **Personalidade** |
+|---|---|---|
+| Olha para | o **convívio** | o **modo de ser** |
+| Fontes | testemunhas, relatos do meio | elementos concretos do processo |
+| Não serve | condenação anterior; o fato de ser **usuário** de drogas, por si | condenação anterior; impressão pessoal do juiz |
+
+:::exemplo Desempregado e tatuado
+A sentença afirma que o réu tem má conduta social porque está **desempregado** e tem **tatuagens**. Nada disso é desvalor. A pena-base não pode subir por causa da pobreza ou da aparência.
+:::
+
+# Motivos, circunstâncias e consequências
+
+A regra é a mesma para as três: só pesa o que vai **além** do normal daquele crime.
+
+| Crime | Não pesa, por ser próprio do tipo | Pode pesar |
+|---|---|---|
+| **furto** | querer **lucro** fácil | furtar a cadeira de rodas de quem a usava |
+| **roubo** | a vítima sentir **medo** | trauma **comprovado**, com tratamento |
+| **homicídio** | a **morte** da vítima | deixar **filhos menores** órfãos |
+
+:::juris STJ, Tema 1.394
+A existência de **filhos menores** deixados pela vítima de homicídio é fundamento **válido** para elevar a pena-base, como **consequência** do crime.
+:::
+
+:::exemplo O trauma com prova
+Depois de um roubo, a vítima precisou de **oito meses** de acompanhamento psicológico e deixou o emprego. Os laudos estão no processo. O dano passa do esperado para o crime: as **consequências** podem ser negativas. Sem **prova**, a frase "a vítima ficou abalada" não basta.
+:::
+
+:::cp ce
+A obtenção de lucro fácil justifica o aumento da pena-base no crime de furto.
+= E | Errado. O desejo de vantagem é próprio dos crimes patrimoniais e já foi considerado pelo legislador ao fixar a pena.
+:::
+
+# Comportamento da vítima
+
+Se a vítima **provocou** ou facilitou o crime, isso pode **favorecer** o réu. Se em nada contribuiu, a circunstância é **neutra**.
+
+:::juris STF, ADPF 1.107
+Em **2024**, o STF proibiu que a **vida sexual pregressa** ou o **modo de vida** da vítima sejam explorados na apuração e no julgamento de crimes contra a dignidade sexual e de violência contra a mulher. Também vedou ao juiz valorar esses dados na **fixação da pena** dos crimes **sexuais**.
+:::
+
+:::pegadinha Neutra não é negativa
+"A vítima não contribuiu para o crime" **não** autoriza aumento. É a situação comum. A sentença que transforma a frase em circunstância desfavorável está errada.
+:::
+
+# Quanto aumentar
+
+A lei não traz a fração. Em **9/12/2026**, a Terceira Seção do STJ julgou o **Tema 1.351** (REsp 2.174.222) e fixou o padrão.
+
+| Ponto | O que foi decidido |
+|---|---|
+| **Padrão** | **1/6** da pena **mínima** ou **1/8** do **intervalo** entre mínimo e máximo |
+| **Qual dos dois?** | o mais **benéfico** ao réu |
+| **Pode ser diferente?** | **sim**, com fundamentação concreta sobre a gravidade |
+| **Pena no mínimo** | dispensa a análise **uma a uma** das oito circunstâncias |
+| **No tempo** | não alcança processos já transitados em julgado |
+
+:::exemplo Uma circunstância negativa no roubo
+Pena do roubo: **6 a 10 anos**. Pelo **1/6** do mínimo: **12 meses**. Pelo **1/8** do intervalo de 4 anos (48 meses): **6 meses**. O mais benéfico é **1/8**. Pena-base: **6 anos e 6 meses**.
+:::
+
+:::exemplo Uma circunstância negativa no furto
+Pena do furto simples: **1 a 6 anos**. Pelo **1/6** do mínimo: **2 meses**. Pelo **1/8** do intervalo de 5 anos (60 meses): **7 meses e 15 dias**. Agora, o mais benéfico é **1/6**. Pena-base: **1 ano e 2 meses**.
+:::
+
+
+:::atencao Julgamento recente
+As teses foram fixadas em **dezembro de 2026**. Confira a redação do acórdão publicado antes da prova. O ponto central é a escolha do critério **mais favorável**, com indicação expressa da fração e da base de cálculo usadas.
+:::
+
+:::cp me
+Um crime tem pena de dois a oito anos. Há uma circunstância judicial negativa, de gravidade comum. Pelo padrão fixado pelo STJ no Tema 1.351, a pena-base será de
+a) dois anos e quatro meses.
+b) dois anos e nove meses.
+c) dois anos e seis meses.
+d) três anos.
+e) dois anos.
+= A | Um sexto do mínimo são quatro meses. Um oitavo do intervalo de seis anos são nove meses. Aplica-se o critério mais benéfico ao réu.
+:::
+
+# Drogas: uma regra especial
+
+No tráfico, a **natureza** e a **quantidade** da substância, a personalidade e a conduta social **preponderam** sobre o art. 59 (Lei 11.343, art. **42**).
+
+:::juris STJ, Temas 1.154 e 1.241
+Em **2026**, a Terceira Seção decidiu que natureza e quantidade são valoradas **em conjunto**. De preferência, elas definem a fração do tráfico **privilegiado**, na **3ª** fase. Se o benefício não for aplicado, podem elevar a **pena-base**. Usá-las para aumentar a pena-base **e** para reduzir a fração do privilégio é *bis in idem*.
+:::
+
+:::cp ce
+No tráfico privilegiado, a quantidade da droga pode elevar a pena-base e, ao mesmo tempo, diminuir a fração do benefício.
+= E | Errado. Nos Temas 1.154 e 1.241, o STJ considerou bis in idem o uso do mesmo dado nas duas etapas.
+:::
+
+# Resumo em pontos-chave
+
+- **Oito** circunstâncias: quatro do **agente**, três do **fato**, uma da **vítima**.
+- **Súmula 444**: inquéritos e ações em curso, **não**.
+- **Tema 150**: condenação antiga pode ser mau antecedente.
+- **Tema 1.077**: condenação não prova má personalidade nem conduta social.
+- **Tema 1.318**: premeditação pode pesar, com explicação.
+- **Tema 1.394**: filhos menores órfãos, consequência do homicídio.
+- **Tema 1.351**: **1/6** do mínimo ou **1/8** do intervalo, o **melhor** para o réu.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Uma condenação definitiva, com pena extinta há oito anos, segundo o STF,
+a) gera reincidência.
+b) não produz nenhum efeito na dosimetria.
+c) demonstra personalidade voltada ao crime.
+d) pode ser considerada mau antecedente.
+e) impede o regime aberto em qualquer caso.
+= D | Passados cinco anos da extinção da pena, não há reincidência. O Tema 150 admite a valoração como maus antecedentes.
+:::
+
+:::cp ce
+A folha de antecedentes criminais é suficiente para provar maus antecedentes e reincidência.
+= C | Certo. É o conteúdo da Súmula 636 do STJ. Não é indispensável a certidão do cartório.
+:::
+
+:::cp ce
+Condenações definitivas anteriores podem ser usadas para afirmar que o réu tem má personalidade.
+= E | Errado. O Tema 1.077 do STJ limita o uso das condenações aos antecedentes, vedado o emprego na personalidade e na conduta social.
+:::
+
+:::cp me
+Assinale a opção que indica fundamento válido para elevar a pena-base de um homicídio.
+a) A morte da vítima.
+b) A vítima ter deixado filhos menores órfãos.
+c) O réu estar desempregado.
+d) A vítima não ter provocado o crime.
+e) O réu ter agido com dolo.
+= B | O Tema 1.394 do STJ reconhece a orfandade como consequência negativa. A morte e o dolo já integram o tipo, e a falta de provocação é neutra.
+:::
+
+:::cp ce
+Segundo o STJ, a premeditação aumenta a pena-base automaticamente em qualquer crime.
+= E | Errado. O Tema 1.318 exige fundamentação específica e veda o aumento quando a premeditação for própria do tipo ou base de agravante ou qualificadora.
+:::
+
+:::cp me
+Entre as circunstâncias judiciais do art. 59, está
+a) a reincidência.
+b) a confissão espontânea.
+c) a conduta social.
+d) a tentativa.
+e) a menoridade relativa.
+= C | A reincidência é agravante, a confissão e a menoridade são atenuantes, e a tentativa é causa de diminuição.
+:::
