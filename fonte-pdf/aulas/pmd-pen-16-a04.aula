@@ -1,0 +1,212 @@
+---
+id: pmd-pen-16-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes de trânsito (Lei nº 9.503/1997)
+etapa: 04
+total: 5
+rotulo: Aula
+titulo: Crimes de trânsito IV: omissão de socorro, fuga, embriaguez e violação da suspensão (arts. 304 a 307)
+tempo: 60
+objetivos: Diferenciar omissão de socorro e fuga do local ; Conferir os limites da embriaguez ao volante ; Aplicar as regras de 2026 do Contran ; Reconhecer o crime de violar a suspensão
+cobre: 975-16:4
+---
+# Introdução
+
+O bafômetro apitou, e a conversa muda de tom. O motorista diz que comeu bombom de licor, pede para esperar, cita o primo advogado. O policial que conhece a regra fica tranquilo: sabe quando cabe **reteste**, quando há **infração** e quando há **crime**.
+
+As regras da fiscalização mudaram em **agosto de 2026**, com a Resolução nº **1.031** do Contran, que substituiu a antiga Resolução nº 432/2013. Esta aula já usa o texto novo. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Crime de embriaguez: **0,34 mg/L** ou mais no etilômetro, na forma do Contran, ou **6 dg/L** de sangue, ou **sinais**.
+- Infração: a partir de **0,05 mg/L**, já descontado o erro do aparelho.
+- **Recusa**: infração do art. 165-A. Não é crime.
+- Art. 306: perigo **abstrato**. Não precisa haver batida nem vítima.
+- Omissão de socorro: vale até com **morte instantânea** ou **ferimentos leves**.
+- Fugir do local: art. 305, **constitucional** segundo o STF.
+:::
+
+# Omissão de socorro
+
+:::doc Código de Trânsito Brasileiro, art. 304
+Art. 304. Deixar o **condutor do veículo**, na ocasião do **sinistro**, de prestar **imediato socorro** à vítima, ou, **não podendo fazê-lo diretamente**, por justa causa, deixar de **solicitar auxílio** da autoridade pública:
+Penas - **detenção, de seis meses a um ano, ou multa**, se o fato não constituir elemento de crime **mais grave**.
+:::
+
+O parágrafo único mantém o crime mesmo que:
+
+- **terceiros** tenham prestado o socorro no lugar do condutor;
+- a vítima tenha tido **morte instantânea**;
+- os **ferimentos** sejam **leves**.
+
+| Quem se omitiu | Enquadramento |
+|---|---|
+| Condutor **culpado** pela lesão ou morte | arts. **302** ou **303**, com **aumento** por omissão |
+| Condutor **envolvido**, sem culpa | art. **304** do CTB |
+| Pessoa que **passava** e não ajudou, sem envolvimento | art. **135** do **Código Penal** |
+
+:::exemplo Quem bateu sem culpa
+Um pedestre se joga na frente do carro de Conceição, que dirigia com cuidado. Ela não tem culpa pela lesão, mas **vai embora** sem ajudar nem chamar socorro. Responde pelo art. **304**.
+:::
+
+:::cp me
+Condutora envolvida em sinistro, sem culpa pelo resultado, deixa o local sem socorrer a vítima e sem pedir auxílio, embora pudesse fazê-lo. Ela pratica
+a) homicídio culposo com aumento de pena.
+b) fato atípico, por não ter culpa no sinistro.
+c) o crime de omissão de socorro do art. 304 do CTB.
+d) omissão de socorro do Código Penal, por ser pedestre.
+e) apenas infração administrativa leve.
+= C | O art. 304 alcança o condutor envolvido no sinistro. Quem tem culpa pelo resultado responde pelos arts. 302 ou 303, com o aumento por omissão.
+:::
+
+:::cp ce
+Não há omissão de socorro do art. 304 do CTB se terceiros atenderem a vítima logo após a recusa do condutor.
+= E | Errado. O parágrafo único do art. 304 mantém o crime ainda que a omissão seja suprida por terceiros.
+:::
+
+# Fuga do local
+
+O art. **305** pune o condutor que se **afasta do local** do sinistro **para fugir à responsabilidade** penal ou civil. A pena é de detenção, de **6 meses a 1 ano, ou multa**.
+
+O crime exige **finalidade**: escapar da responsabilidade. Quem se afasta para buscar socorro ou por **ameaça real** de agressão não age com esse fim.
+
+:::juris Fugir não é direito ao silêncio
+No **Tema 907** (RE 971.959), julgado em **14 de novembro de 2018**, o STF considerou o art. 305 **constitucional**. O condutor deve **permanecer** no local, mas não é obrigado a **confessar**. O tribunal ressalvou as situações que excluem a tipicidade ou a ilicitude.
+:::
+
+| | Omissão de socorro (304) | Fuga do local (305) |
+|---|---|---|
+| Exige vítima | **sim** | não, basta o sinistro |
+| Bem protegido | vida e saúde | administração da Justiça e reparação |
+| Conduta | não ajudar | sair para não responder |
+
+:::cp ce
+O condutor que bate em um carro estacionado, sem ferir ninguém, e foge para não pagar o prejuízo pode responder pelo art. 305 do CTB.
+= C | Certo. O artigo menciona a responsabilidade penal ou civil e não exige vítima ferida.
+:::
+
+# Embriaguez ao volante
+
+:::doc Código de Trânsito Brasileiro, art. 306
+Art. 306. Conduzir veículo automotor com **capacidade psicomotora alterada** em razão da influência de **álcool** ou de **outra substância psicoativa** que determine dependência:
+Penas - **detenção, de seis meses a três anos, multa e suspensão ou proibição** de se obter a permissão ou a habilitação para dirigir veículo automotor.
+:::
+
+É crime de perigo **abstrato**. A lei presume o risco. Não é preciso provar zigue-zague, batida ou quase atropelamento.
+
+## Os números
+
+| Medida | Infração (art. 165) | Crime (art. 306) |
+|---|---|---|
+| **Etilômetro** | **0,05 mg/L** ou mais, já descontado o erro | **0,34 mg/L** ou mais, na regra do Contran |
+| **Sangue** | qualquer concentração | **6 dg/L** ou mais |
+| **Outras drogas** | resultado **positivo** no aparelho certificado | resultado positivo, exame ou sinais, na forma do Contran |
+| **Sinais** | pelo menos **dois**, descritos no auto ou em termo próprio | sinais de alteração da capacidade |
+
+:::pegadinha 0,30 na lei e 0,34 no aparelho
+O art. 306, § 1º, I, fala em **0,3 miligrama** por litro de ar. O Contran trabalha com **0,34** por causa da **margem de erro** do etilômetro. Se o item pedir o **texto do CTB**, responda **0,3**. Se tratar do **resultado do aparelho** segundo a resolução, responda **0,34**.
+:::
+
+## O que mudou em 2026
+
+A Resolução nº 1.031, publicada em **19 de agosto de 2026**, organizou a abordagem:
+
+- **Pré-teste**: é só triagem. **Não** serve para autuar.
+- **Reteste**: cabe quando motivo **técnico ou operacional** prejudica o resultado, inclusive resíduo de álcool na boca.
+- **Drogas**: aparelho certificado pode indicar a **presença** da substância.
+- **Morte no sinistro**: o exame é obrigatório na perícia oficial.
+- **Veículo**: fica retido até a chegada de condutor **habilitado** em condições de dirigir.
+
+:::exemplo O bombom de licor
+Renata sopra o etilômetro logo depois de comer um bombom de licor e informa isso ao agente. O álcool pode estar só na **boca**. A resolução prevê **nova avaliação** antes da conclusão. Se o reteste confirmar concentração de crime, a explicação do doce perde força.
+:::
+
+## A recusa
+
+Ninguém é obrigado a **produzir prova contra si**. O motorista pode recusar o etilômetro, mas a recusa tem preço:
+
+- é **infração autônoma** do art. **165-A**, gravíssima, com multa multiplicada por **dez** e suspensão por **12 meses**;
+- o STF, no **Tema 1.079**, julgado em 19 de maio de 2022, considerou a sanção **constitucional**;
+- a recusa **não prova** a embriaguez, e o crime pode ser demonstrado por **vídeo, testemunhas, exame clínico, perícia** e outros meios lícitos, com direito à **contraprova**.
+
+A resolução separa os casos: recusa **sem** pelo menos dois sinais leva ao art. 165-A; com **dois ou mais** sinais, a autuação é pelo art. **165**, e o caso também é tratado como crime do art. 306.
+
+:::juris Condenação sem bafômetro no DF
+Em **12 de agosto de 2026**, a 2ª Turma Criminal do **TJDFT** manteve a condenação de uma motorista que **recusou** o etilômetro e deixou o local do sinistro. Depoimentos e **sinais externos** bastaram. A turma registrou que a recusa, em si, não era prova da embriaguez (acórdão 2162848).
+:::
+
+:::cp me
+Na fiscalização, o condutor recusa o etilômetro. Apresenta fala arrastada, forte odor de álcool e não consegue ficar em pé, tudo gravado em vídeo. Quanto ao crime do art. 306 do CTB, é correto afirmar que
+a) fica afastado, pois o teste é a única prova admitida.
+b) está provado apenas pela recusa, que vale como confissão.
+c) depende de haver vítima ferida.
+d) só existiria se o condutor tivesse batido o carro.
+e) pode ser provado pelo vídeo, por testemunhas e pelos sinais registrados.
+= E | O art. 306, § 2º, admite vídeo, prova testemunhal, exame clínico, perícia e outros meios lícitos. A recusa não é confissão e tem consequência administrativa própria.
+:::
+
+:::cp ce
+A recusa ao etilômetro é crime de desobediência.
+= E | Errado. A recusa configura a infração administrativa do art. 165-A do CTB, considerada constitucional pelo STF no Tema 1.079.
+:::
+
+:::cp ce
+Para condenar pela embriaguez ao volante, é indispensável provar que o motorista expôs alguém a perigo concreto.
+= E | Errado. O STJ considera o art. 306 crime de perigo abstrato, que dispensa a prova de risco concreto.
+:::
+
+## Embriaguez e outros crimes
+
+| Combinação | Resultado |
+|---|---|
+| Embriaguez + **sem habilitação** com perigo | dois crimes: **Súmula 664** do STJ, sem consunção |
+| Embriaguez + **lesão leve** | dois crimes autônomos |
+| Embriaguez + **morte culposa** | forma qualificada do art. **302, § 3º** |
+
+# Violar a suspensão
+
+O art. **307** pune quem **viola** a suspensão ou a proibição de obter a habilitação imposta com fundamento no CTB. A pena é de detenção, de **6 meses a 1 ano, e multa**, com **nova imposição** do **mesmo prazo** de suspensão ou proibição.
+
+Também comete o crime o **condenado** que não entrega o documento em **48 horas** (parágrafo único).
+
+:::atencao Suspensão pela Justiça
+O STJ entende que a conduta é **atípica** quando a restrição violada veio do **órgão de trânsito**. Quem dirige com a carteira suspensa administrativamente comete **infração** do art. 162, II, e pode ter a habilitação **cassada** (art. 263, I). O crime do art. 307 pressupõe a suspensão **judicial**.
+:::
+
+:::cp ce
+Dirigir com a habilitação suspensa por pontos, em processo administrativo, configura o crime do art. 307 do CTB, segundo o STJ.
+= E | Errado. A tese do STJ é de atipicidade quando a suspensão decorre de restrição administrativa.
+:::
+
+# Resumo em pontos-chave
+
+- **304**: condutor que não socorre; vale com morte instantânea.
+- **305**: sair para fugir da responsabilidade; constitucional.
+- **306**: 0,3 mg/L na lei, **0,34** no aparelho; 6 dg/L de sangue; ou sinais.
+- Recusa: **infração**, não crime.
+- Perigo **abstrato** e prova **ampla**.
+- **307**: só a suspensão **judicial**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O crime de embriaguez ao volante pode ser caracterizado por concentração igual ou superior a 6 decigramas de álcool por litro de sangue.
+= C | Certo. É um dos critérios do art. 306, § 1º, I, do CTB.
+:::
+
+:::cp me
+Motorista sem habilitação dirige embriagado, em zigue-zague, e quase atinge pedestres. Conforme a Súmula 664 do STJ,
+a) não há absorção entre a embriaguez e a direção sem habilitação.
+b) a embriaguez absorve a direção sem habilitação.
+c) a direção sem habilitação absorve a embriaguez.
+d) o fato é apenas infração administrativa.
+e) só haverá crime se os pedestres representarem.
+= A | Os crimes dos arts. 306 e 309 protegem situações diferentes e são punidos separadamente.
+:::
