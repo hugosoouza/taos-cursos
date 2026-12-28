@@ -1,0 +1,262 @@
+---
+id: pmd-pen-3-a19
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 19
+total: 44
+rotulo: Aula
+titulo: Suspensão condicional da pena I: requisitos e espécies
+tempo: 60
+objetivos: Definir a suspensão condicional da pena ; Verificar os requisitos do art. 77 ; Distinguir o sursis simples, o especial, o etário e o humanitário ; Separar o sursis da pena da suspensão condicional do processo
+cobre: 975-3:19
+---
+# Introdução
+
+Imagine receber uma condenação e ouvir, na mesma sentença, que por enquanto ninguém vai buscar você em casa. Existe uma lista de regras, existe um prazo e existe um juiz com boa memória. Se tudo correr bem, a prisão **nunca** começa. Esse é o ***sursis***, palavra francesa que significa suspensão e que os corredores do fórum pronunciam de umas seis maneiras diferentes.
+
+Nesta aula ficam os **requisitos** e as **espécies**. Condições, revogação e extinção vêm na próxima. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Regra: pena de até **2 anos**, suspensa por **2 a 4 anos**.
+- **Maior de 70 anos** ou **saúde**: pena de até **4 anos**, suspensa por **4 a 6 anos**.
+- Impede: reincidência em crime **doloso**. Condenação anterior a **multa** não impede.
+- É **subsidiário**: só entra se não couber a **restritiva de direitos**.
+- Sursis da **pena** (art. 77) é diferente de suspensão do **processo** (Lei 9.099/1995).
+:::
+
+# O que é o sursis
+
+O juiz **condena**, **fixa a pena** e **suspende a execução** dela por um período, chamado **período de prova**. Durante esse tempo, o condenado cumpre condições em liberdade. Ao fim, sem revogação, a pena privativa de liberdade está **extinta**.
+
+| Pergunta | Resposta |
+|---|---|
+| Há condenação? | **Sim**. A sentença é condenatória e gera os efeitos próprios |
+| Há prisão? | **Não**, enquanto o benefício durar |
+| O que fica suspenso? | a **execução** da pena privativa de liberdade |
+| Quem concede? | o juiz ou o tribunal que **condena** |
+
+:::atencao Sursis não é absolvição
+Quem recebe o benefício foi **condenado**. A condenação definitiva pode gerar **reincidência**, obrigação de **indenizar** e **suspensão dos direitos políticos** enquanto durarem seus efeitos (Constituição, art. 15, III).
+:::
+
+:::cp ce
+A concessão do sursis afasta a condenação e impede que ela gere reincidência.
+= E | Errado. O benefício suspende apenas a execução da pena. A condenação existe e, depois de definitiva, pode gerar reincidência.
+:::
+
+# Requisitos do art. 77
+
+:::doc Código Penal, art. 77, caput
+Art. 77 - A execução da pena privativa de liberdade, **não superior a 2 (dois) anos**, poderá ser suspensa, por **2 (dois) a 4 (quatro) anos**, desde que:
+
+I - o condenado não seja **reincidente em crime doloso**;
+
+II - a **culpabilidade**, os **antecedentes**, a **conduta social** e **personalidade** do agente, bem como os **motivos** e as **circunstâncias** autorizem a concessão do benefício;
+
+III - **Não seja indicada ou cabível a substituição** prevista no art. 44 deste Código.
+:::
+
+Separando os requisitos em dois grupos, a leitura fica mais simples.
+
+| Tipo | Requisito |
+|---|---|
+| **Objetivos** | pena **privativa de liberdade**, de até **2 anos**, sem cabimento da **restritiva de direitos** |
+| **Subjetivos** | condenado **não reincidente em crime doloso** e com circunstâncias pessoais e do fato **favoráveis** |
+
+## A pena que interessa
+
+Conta a pena **aplicada na sentença**, já com todos os aumentos e diminuições. Se houve concurso de crimes, vale o resultado **final**. A pena máxima que a lei prevê para o crime não entra nessa conta.
+
+:::exemplo Um mês faz diferença
+**Marcelo** foi condenado a **2 anos**. **Rogério**, a **2 anos e 1 mês**. Os dois têm menos de 70 anos e boa saúde. Pelo limite da pena, **Marcelo** pode receber o sursis simples. **Rogério**, não.
+:::
+
+## A reincidência que impede
+
+Só atrapalha a reincidência em crime **doloso**. O condenado precisa ter praticado novo crime **doloso** depois de condenação definitiva por outro crime **doloso**.
+
+| Condenação anterior | Novo crime | Impede o sursis? |
+|---|---|---|
+| **dolosa** | **doloso** | **sim** |
+| **culposa** | doloso | não, por este requisito |
+| dolosa | **culposo** | não, por este requisito |
+| dolosa, punida só com **multa** | doloso | **não** (77, § 1º) |
+
+:::doc Código Penal, art. 77, § 1º
+§ 1º - A condenação anterior a pena de **multa** não impede a concessão do benefício.
+:::
+
+:::pegadinha Reincidente nem sempre fica de fora
+A frase "o reincidente não tem direito ao sursis" está **errada**. O impedimento é a reincidência em crime **doloso**, e a condenação anterior só a **multa** fica fora dele.
+:::
+
+:::cp me
+Um homem foi condenado em definitivo, anos atrás, por lesão corporal culposa. Agora recebe pena de 1 ano e 8 meses por crime doloso praticado com violência, sem que caiba a substituição da pena. Quanto à reincidência, o sursis
+a) é proibido, porque qualquer reincidência impede o benefício.
+b) é possível, porque a condenação anterior foi por crime culposo.
+c) é proibido, porque a pena supera 1 ano.
+d) só é possível se ele tiver mais de 70 anos.
+e) depende de autorização da vítima.
+= B | O art. 77, I, exige que o condenado não seja reincidente em crime doloso. Condenação anterior por crime culposo não preenche esse impedimento.
+:::
+
+## O lugar do sursis na sentença
+
+O inciso III coloca o sursis em **segundo plano**. Primeiro o juiz verifica se cabe a pena **restritiva de direitos** do art. 44. Só depois pensa na suspensão. Por isso se diz que ele é **subsidiário**.
+
+| Ordem | Pergunta do juiz |
+|---|---|
+| **1º** | qual é a **pena final**? |
+| **2º** | qual é o **regime** inicial? |
+| **3º** | cabe **substituir** por restritiva de direitos ou multa? |
+| **4º** | se não cabe, é possível **suspender** a execução? |
+
+Na prática, o benefício aparece mais em crimes com **violência ou grave ameaça à pessoa** e pena curta. Neles o art. 44 fecha a porta da substituição, e o art. 77 ainda deixa uma janela aberta.
+
+:::exemplo Violência doméstica
+**Otávio** foi condenado a **1 ano e 6 meses** por lesão corporal contra a companheira. A **Súmula 588 do STJ** proíbe a troca por restritiva de direitos. Com requisitos favoráveis, o juiz pode analisar o **sursis**.
+:::
+
+# As quatro espécies
+
+:::doc Código Penal, art. 77, § 2º
+§ 2º - A execução da pena privativa de liberdade, **não superior a quatro anos**, poderá ser suspensa, por **quatro a seis anos**, desde que o condenado seja **maior de setenta anos** de idade, ou **razões de saúde** justifiquem a suspensão.
+:::
+
+| Espécie | Pena | Período de prova | O que a caracteriza |
+|---|---|---|---|
+| **Simples** | até **2** anos | **2 a 4** anos | no 1º ano, **serviços à comunidade** ou **limitação de fim de semana** |
+| **Especial** | até **2** anos | **2 a 4** anos | **reparou o dano** e tem o art. 59 **inteiramente favorável**: condições mais leves |
+| **Etário** | até **4** anos | **4 a 6** anos | condenado **maior de 70** anos |
+| **Humanitário** | até **4** anos | **4 a 6** anos | **razões de saúde** |
+
+:::macete Dobrou a pena, subiu a prova
+Sursis comum: **2** de pena e **2 a 4** de prova. Etário ou humanitário: **4** de pena e **4 a 6** de prova. O começo do período de prova **repete** o limite da pena.
+:::
+
+:::exemplo Aos 74 anos
+**Dona Celeste**, de **74 anos**, foi condenada a **3 anos** por crime que não admitia substituição. O sursis simples não serve, porque a pena passa de 2 anos. O **etário** serve: a execução pode ser suspensa por **4 a 6 anos**.
+:::
+
+:::pegadinha Setenta, e não sessenta
+O Estatuto da Pessoa Idosa considera idosa a pessoa com **60 anos** ou mais. O sursis etário exige mais de **70**. A mesma idade aparece na atenuante do art. 65, I.
+:::
+
+:::cp ce
+O condenado maior de 70 anos pode ter suspensa, por quatro a seis anos, a execução de pena de até quatro anos.
+= C | Certo. É o sursis etário do art. 77, § 2º. A mesma regra vale quando razões de saúde justificam a suspensão.
+:::
+
+# Sursis da pena e suspensão do processo
+
+Os nomes são parecidos e o resultado é bem diferente. A **suspensão condicional do processo** está no art. 89 da **Lei 9.099/1995** e acontece **antes** de qualquer condenação.
+
+| | **Sursis da pena** | **Suspensão do processo** |
+|---|---|---|
+| Onde está | CP, art. **77** | Lei 9.099/1995, art. **89** |
+| Critério | pena **aplicada** de até **2** anos | pena **mínima** prevista de até **1** ano |
+| Momento | na **condenação** | no **início** do processo |
+| Há condenação? | **sim** | **não** |
+| Prazo | **2 a 4** anos (ou 4 a 6) | **2 a 4** anos |
+| Fim sem revogação | extinta a **pena** | extinta a **punibilidade**, sem condenação |
+
+:::exemplo Dois acusados, dois caminhos
+**Lia** responde por crime com pena mínima de **1 ano**, não tem processos nem condenações, e aceita a proposta do Ministério Público: o **processo** para. **Bruno** foi processado até o fim e condenado a **2 anos**: a **pena** é suspensa. Só **Bruno** tem uma condenação.
+:::
+
+:::cp me
+Sobre a diferença entre a suspensão condicional da pena e a suspensão condicional do processo, é correto afirmar que
+a) apenas a primeira pressupõe condenação.
+b) ambas exigem pena mínima de até um ano.
+c) a segunda só pode ser concedida depois da sentença condenatória.
+d) a primeira está prevista na Lei 9.099/1995.
+e) as duas geram reincidência.
+= A | O sursis da pena é concedido a quem foi condenado. A suspensão do processo ocorre no início da ação, sem julgamento de culpa.
+:::
+
+# Casos com regra própria
+
+| Situação | Regra |
+|---|---|
+| **Crime ambiental** (Lei 9.605/1998, art. 16) | pena de até **3 anos** |
+| **Contravenção penal** (Decreto-Lei 3.688/1941, art. 11) | suspensão por **1 a 3 anos** |
+| **Tráfico** (Lei 11.343/2006, art. 44) | a lei **veda** o sursis |
+| **Crime militar** (CPM, art. 84) | pena de até **2 anos**; prova de **3 a 5** anos na reclusão e de **2 a 4** na detenção |
+
+:::macete Ambiental, três
+A natureza ganhou um ano a mais: nos crimes ambientais, o limite da pena sobe de **2** para **3 anos**.
+:::
+
+:::atencao Direito do réu ou favor do juiz?
+A lei diz que a pena "**poderá**" ser suspensa. Mesmo assim, presentes os requisitos, o entendimento dominante é que o juiz deve conceder, e a **recusa** precisa ser **fundamentada**. O condenado, por sua vez, pode **não aceitar** o benefício e preferir cumprir a pena.
+:::
+
+:::cp ce
+Nos crimes ambientais da Lei 9.605/1998, a suspensão condicional pode alcançar condenação a pena privativa de liberdade de até três anos.
+= C | Certo. O art. 16 da lei ampliou o limite geral de dois anos previsto no art. 77 do Código Penal.
+:::
+
+# Resumo em pontos-chave
+
+- Sursis: há **condenação**, e a **execução** da pena fica suspensa.
+- Simples e especial: pena até **2 anos**, prova de **2 a 4**.
+- Etário (**+70**) e humanitário (**saúde**): pena até **4 anos**, prova de **4 a 6**.
+- Impede a reincidência em crime **doloso**. A condenação anterior a **multa** não impede.
+- **Subsidiário**: antes dele vem a restritiva de direitos.
+- **Processo** suspenso (Lei 9.099): pena mínima até **1 ano** e nenhuma condenação.
+- Ambiental: até **3 anos**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+No sursis simples, a pena aplicada e o período de prova são, respectivamente, de
+a) até 1 ano e de 1 a 3 anos.
+b) até 4 anos e de 2 a 4 anos.
+c) até 2 anos e de 4 a 6 anos.
+d) até 3 anos e de 3 a 5 anos.
+e) até 2 anos e de 2 a 4 anos.
+= E | São os limites do art. 77, caput. O período de quatro a seis anos pertence ao sursis etário e ao humanitário.
+:::
+
+:::cp ce
+A condenação anterior a pena de multa impede a concessão do sursis.
+= E | Errado. O art. 77, § 1º, afirma o contrário: a condenação anterior a multa não impede o benefício.
+:::
+
+:::cp ce
+O sursis é cabível mesmo quando o juiz já substituiu a pena por restritiva de direitos.
+= E | Errado. O art. 77, III, só admite a suspensão quando não for indicada ou cabível a substituição do art. 44.
+:::
+
+:::cp me
+Uma condenada de 45 anos, com doença grave que justifica a medida, recebeu pena de 3 anos e 6 meses, sem possibilidade de substituição. Ela pode receber o sursis
+a) simples, por 2 a 4 anos.
+b) especial, por 2 a 4 anos.
+c) humanitário, por 4 a 6 anos.
+d) etário, por 4 a 6 anos.
+e) processual, por 2 a 4 anos.
+= C | Razões de saúde autorizam a suspensão de pena de até quatro anos, por quatro a seis anos, conforme o art. 77, § 2º.
+:::
+
+:::cp ce
+Para verificar o limite do sursis, considera-se a pena aplicada na sentença.
+= C | Certo. O art. 77 trata da execução da pena privativa de liberdade, que é a concretamente aplicada, e não da pena máxima prevista na lei.
+:::
+
+:::cp me
+Impede, por si, a concessão do sursis
+a) a condenação anterior por crime culposo.
+b) a idade superior a 70 anos.
+c) a prática do crime com violência.
+d) a reincidência em crime doloso.
+e) a condenação anterior a pena de multa.
+= D | É o impedimento do art. 77, I. A violência afasta a restritiva de direitos, e não o sursis.
+:::

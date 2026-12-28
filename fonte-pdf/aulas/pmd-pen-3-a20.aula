@@ -1,0 +1,266 @@
+---
+id: pmd-pen-3-a20
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 20
+total: 44
+rotulo: Aula
+titulo: Suspensão condicional da pena II: condições, revogação e extinção
+tempo: 60
+objetivos: Identificar as condições legais e judiciais ; Distinguir revogação obrigatória e facultativa ; Entender a prorrogação do período de prova ; Reconhecer a extinção da pena
+cobre: 975-3:20
+---
+# Introdução
+
+Na aula anterior, o condenado ganhou a suspensão. Agora ele precisa **merecer** que ela continue. O período de prova funciona como aquela visita à casa de quem tem vaso caro na sala: dá tudo certo se você chegar na hora, respeitar as regras e não quebrar nada.
+
+Vamos às **condições**, ao que derruba o benefício e ao que acontece no fim do prazo. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **1º ano** do sursis simples: **serviços à comunidade** ou **limitação de fim de semana**.
+- Sursis **especial**: três condições **cumulativas**, mais leves.
+- Crime **doloso**: revogação **obrigatória**. Crime **culposo** ou **contravenção**: **facultativa**.
+- **Processo** em andamento **prorroga** o prazo.
+- Fim do prazo sem revogação: pena **extinta**.
+:::
+
+# As condições
+
+:::doc Código Penal, art. 78, caput e § 1º
+Art. 78 - Durante o prazo da suspensão, o condenado ficará sujeito à **observação** e ao cumprimento das **condições** estabelecidas pelo juiz.
+
+§ 1º - No **primeiro ano** do prazo, deverá o condenado **prestar serviços à comunidade** (art. 46) **ou** submeter-se à **limitação de fim de semana** (art. 48).
+:::
+
+As condições se dividem em dois grupos.
+
+| Grupo | Origem | Exemplos |
+|---|---|---|
+| **Legais** | impostas pela própria **lei** | serviços à comunidade, limitação de fim de semana, as três do sursis especial |
+| **Judiciais** | escolhidas pelo **juiz** (art. 79) | curso, tratamento, grupo reflexivo |
+
+## Sursis especial
+
+:::doc Código Penal, art. 78, § 2º
+§ 2º Se o condenado houver **reparado o dano**, salvo impossibilidade de fazê-lo, e se as circunstâncias do art. 59 deste Código lhe forem **inteiramente favoráveis**, o juiz poderá **substituir** a exigência do parágrafo anterior pelas seguintes condições, aplicadas **cumulativamente**: a) **proibição de frequentar** determinados lugares; b) **proibição de ausentar-se da comarca** onde reside, sem autorização do juiz; c) **comparecimento** pessoal e obrigatório a juízo, **mensalmente**, para informar e justificar suas atividades.
+:::
+
+| | **Simples** | **Especial** |
+|---|---|---|
+| Exigência extra | nenhuma | dano **reparado** e art. 59 **inteiramente** favorável |
+| Primeiro ano | **serviços** ou **fim de semana** | **três** condições mais leves |
+| Quantas? | **uma** das duas | as **três** juntas |
+
+:::macete LCC
+As condições do sursis especial: **L**ugares, **C**omarca e **C**omparecimento **mensal**. Um lugar proibido, uma cidade para ficar e um encontro por mês.
+:::
+
+:::exemplo Mesma pena, rotinas diferentes
+**Paulo** e **Renan** foram condenados a **1 ano e 6 meses**. **Paulo** pagou o prejuízo da vítima e tem todas as circunstâncias favoráveis: comparece ao fórum uma vez por mês. **Renan** podia reparar o dano e não reparou: passa o primeiro ano **prestando serviços à comunidade**.
+:::
+
+:::cp ce
+No sursis especial, o juiz escolhe apenas uma entre as três condições previstas em lei.
+= E | Errado. O art. 78, § 2º, manda aplicá-las cumulativamente. A escolha entre duas opções existe no sursis simples.
+:::
+
+## Condições judiciais
+
+:::doc Código Penal, art. 79
+Art. 79 - A sentença poderá especificar **outras condições** a que fica subordinada a suspensão, desde que **adequadas ao fato** e à **situação pessoal** do condenado.
+:::
+
+A condição precisa ter ligação com o caso e respeitar a dignidade do condenado. Exigir que alguém mude de religião ou use uma placa com a palavra "condenado" seria **inválido**.
+
+:::juris Grupo reflexivo na violência doméstica
+Em **maio de 2026** (Informativo **891**), a Quinta Turma do **STJ** decidiu que o juiz pode impor a participação em **grupo reflexivo** como condição do sursis. Nos casos de **violência doméstica**, o "poderá" dos arts. 79 do Código Penal e 152, parágrafo único, da Lei de Execução Penal deve ser lido como **poder-dever**.
+:::
+
+As condições podem ser **modificadas** durante o prazo, com o condenado **ouvido** antes (Lei de Execução Penal, art. 158, § 2º).
+
+:::cp me
+No primeiro ano do sursis simples, o condenado deve
+a) permanecer em regime semiaberto.
+b) pagar prestação pecuniária à vítima.
+c) comparecer ao juízo semanalmente.
+d) prestar serviços à comunidade ou cumprir limitação de fim de semana.
+e) usar tornozeleira eletrônica.
+= D | É a exigência do art. 78, § 1º. O comparecimento previsto em lei é mensal e pertence ao sursis especial.
+:::
+
+# Como o prazo começa
+
+O período de prova não corre da data da sentença. Ele começa na **audiência admonitória**, em que o juiz lê a decisão e adverte o condenado.
+
+| Passo | O que acontece |
+|---|---|
+| **1** | a condenação se torna **definitiva** |
+| **2** | o juiz marca a **audiência admonitória** e intima o condenado |
+| **3** | o juiz lê a sentença e **adverte** sobre as consequências (LEP, art. 160) |
+| **4** | começa o **período de prova** (LEP, art. 158) |
+
+:::atencao Faltou à audiência
+Se o condenado, intimado **pessoalmente** ou por **edital** de **20 dias**, não comparecer **sem justificativa**, a suspensão fica **sem efeito** e a pena é executada **imediatamente** (Lei de Execução Penal, art. 161).
+:::
+
+# O sursis não alcança tudo
+
+:::doc Código Penal, art. 80
+Art. 80 - A suspensão **não se estende** às penas **restritivas de direitos** nem à **multa**.
+:::
+
+:::exemplo Prisão suspensa, multa no boleto
+Um homem foi condenado a **1 ano e 4 meses** de reclusão **e** **15 dias-multa**. O juiz concedeu o sursis. A **reclusão** fica suspensa. A **multa** deve ser paga normalmente.
+:::
+
+:::cp ce
+Concedido o sursis, a multa aplicada na mesma sentença também fica suspensa.
+= E | Errado. O art. 80 afasta essa extensão. A multa continua exigível durante o período de prova.
+:::
+
+# Revogação obrigatória
+
+Nas hipóteses do art. 81, *caput*, o juiz **não tem escolha**.
+
+:::doc Código Penal, art. 81, caput
+Art. 81 - A suspensão **será** revogada se, no curso do prazo, o beneficiário: I - é **condenado**, em sentença irrecorrível, por crime **doloso**; II - **frustra**, embora solvente, a execução de pena de **multa** ou não efetua, sem motivo justificado, a **reparação do dano**; III - descumpre a condição do **§ 1º do art. 78** deste Código.
+:::
+
+# Revogação facultativa
+
+:::doc Código Penal, art. 81, § 1º
+§ 1º - A suspensão **poderá** ser revogada se o condenado descumpre **qualquer outra condição** imposta ou é irrecorrivelmente condenado, por crime **culposo** ou por **contravenção**, a pena privativa de liberdade ou restritiva de direitos.
+:::
+
+| Situação | Obrigatória | Facultativa |
+|---|---|---|
+| Nova condenação definitiva | crime **doloso** | crime **culposo** ou **contravenção** (prisão ou restritiva) |
+| Condição descumprida | a do **primeiro ano** (serviços ou fim de semana) | **qualquer outra** |
+| Dinheiro | podia pagar a **multa** e frustrou, ou não **reparou** o dano sem motivo | não há |
+
+:::macete Será ou poderá
+"**Será** revogada": **doloso**, **dinheiro** e **primeiro ano**. "**Poderá** ser revogada": o resto. Na facultativa, o juiz ainda tem a opção de **aumentar o prazo até o máximo** (art. 81, § 3º).
+:::
+
+:::pegadinha Condenação só a multa
+A nova condenação por crime **culposo** ou **contravenção**, punida apenas com **multa**, não aparece no art. 81, § 1º. O texto exige pena **privativa de liberdade** ou **restritiva de direitos**.
+:::
+
+:::exemplo Dois descumprimentos
+**Sérgio** abandonou os **serviços à comunidade** no primeiro ano, sem motivo: revogação **obrigatória**. **Tadeu**, no sursis especial, deixou de comparecer ao fórum em um mês: revogação **facultativa**. O juiz pode ouvir a explicação, advertir e **prorrogar** o prazo.
+:::
+
+Revogado o benefício, o condenado cumpre a pena **inteira**. O tempo em que ficou solto, no período de prova, **não é descontado**.
+
+:::cp me
+Durante o período de prova, um beneficiário do sursis é condenado em definitivo, por crime culposo, a pena restritiva de direitos. Nesse caso, o juiz
+a) deve revogar o benefício.
+b) deve extinguir a pena.
+c) não pode tomar nenhuma providência.
+d) deve substituir o sursis pelo livramento condicional.
+e) pode revogar o benefício ou prorrogar o período de prova até o máximo.
+= E | A condenação por crime culposo gera revogação facultativa. O art. 81, § 3º, permite prorrogar o prazo até o máximo, se este não foi o fixado.
+:::
+
+# Prorrogação do período de prova
+
+:::doc Código Penal, art. 81, § 2º
+§ 2º - Se o beneficiário está sendo **processado** por outro crime ou contravenção, **considera-se prorrogado** o prazo da suspensão até o **julgamento definitivo**.
+:::
+
+| | **Prorrogação por novo processo** (§ 2º) | **Prorrogação no lugar da revogação** (§ 3º) |
+|---|---|---|
+| Causa | estar sendo **processado** | hipótese de revogação **facultativa** |
+| Decisão do juiz | a lei **considera** prorrogado | o juiz **escolhe** prorrogar |
+| Até quando | **julgamento definitivo** | o **máximo** do período de prova |
+
+:::atencao Inquérito não prorroga
+A lei fala em estar sendo **processado**. O simples **inquérito policial** não aumenta o prazo. É preciso haver **ação penal**, com denúncia ou queixa recebida.
+:::
+
+:::exemplo Ocorrência no período de prova
+Uma guarnição prende em flagrante um homem por furto. Na consulta, aparece que ele cumpre **sursis**. A equipe registra a informação e apresenta o preso na delegacia. Quem decide sobre o benefício é o **juiz**: a revogação obrigatória depende de **condenação definitiva** por crime doloso, e o novo processo, enquanto durar, **prorroga** o prazo.
+:::
+
+# Fim do prazo
+
+:::doc Código Penal, art. 82
+Art. 82 - Expirado o prazo **sem que tenha havido revogação**, considera-se **extinta** a pena privativa de liberdade.
+:::
+
+O período de prova conta também para a **reincidência**: os **5 anos** do art. 64, I, incluem o tempo do sursis, se não houve revogação.
+
+:::exemplo Contando os cinco anos
+O período de prova de **Flávio** foi de **2 anos**, sem revogação. A pena foi extinta ao final. Faltam **3 anos** para completar o prazo do art. 64, I, porque os 2 anos de prova já contaram.
+:::
+
+
+:::cp ce
+O tempo do período de prova do sursis não revogado é computado no prazo de cinco anos que faz desaparecer a reincidência.
+= C | Certo. É o que prevê o art. 64, I, do Código Penal, que manda computar o período de prova da suspensão ou do livramento condicional.
+:::
+
+# Resumo em pontos-chave
+
+- Simples: no **1º ano**, serviços **ou** fim de semana. Especial: **LCC**, as três juntas.
+- O prazo começa na **audiência admonitória**. Falta injustificada deixa o sursis **sem efeito**.
+- Não alcança **multa** nem **restritiva de direitos**.
+- **Será** revogado: condenação por crime **doloso**, frustrar multa ou reparação, descumprir a condição do **1º ano**.
+- **Poderá** ser revogado: outra condição, crime **culposo** ou **contravenção**.
+- **Processo** novo prorroga o prazo até o julgamento definitivo.
+- Prazo cumprido: pena **extinta**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+É causa de revogação obrigatória do sursis
+a) a condenação definitiva por contravenção.
+b) a falta a um comparecimento mensal.
+c) a condenação definitiva por crime doloso.
+d) a instauração de inquérito policial.
+e) a mudança de emprego.
+= C | Está no art. 81, I. A contravenção e o descumprimento de outras condições levam à revogação facultativa.
+:::
+
+:::cp ce
+O descumprimento da prestação de serviços à comunidade, no primeiro ano, é causa de revogação obrigatória.
+= C | Certo. O art. 81, III, inclui entre as causas obrigatórias o descumprimento da condição do art. 78, § 1º.
+:::
+
+:::cp ce
+A instauração de inquérito policial contra o beneficiário prorroga automaticamente o período de prova.
+= E | Errado. O art. 81, § 2º, exige que ele esteja sendo processado por outro crime ou contravenção. O inquérito é fase anterior ao processo.
+:::
+
+:::cp me
+O condenado que, intimado pessoalmente, falta sem justificativa à audiência admonitória
+a) perde o benefício, com execução imediata da pena.
+b) tem o prazo prorrogado por um ano.
+c) recebe apenas advertência.
+d) passa ao sursis especial.
+e) tem a pena extinta.
+= A | É a consequência do art. 161 da Lei de Execução Penal: a suspensão fica sem efeito.
+:::
+
+:::cp ce
+Terminado o período de prova sem revogação, considera-se extinta a pena privativa de liberdade.
+= C | Certo. É o texto do art. 82 do Código Penal.
+:::
+
+:::cp me
+Assinale a alternativa que traz uma das condições do sursis especial.
+a) Limitação de fim de semana.
+b) Comparecimento mensal ao juízo.
+c) Recolhimento noturno em casa do albergado.
+d) Pagamento de cestas básicas.
+e) Prestação de serviços à comunidade.
+= B | O art. 78, § 2º, prevê a proibição de frequentar lugares, a proibição de sair da comarca sem autorização e o comparecimento mensal.
+:::

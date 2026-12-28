@@ -1,0 +1,243 @@
+---
+id: pmd-pen-3-a25
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 25
+total: 44
+rotulo: Aula
+titulo: Efeitos da condenação III: demais efeitos específicos, leis especiais e militares
+tempo: 60
+objetivos: Identificar os efeitos dos incisos II a IV do art. 92 ; Reconhecer os casos de efeito automático ; Comparar as regras de leis especiais ; Entender a perda da graduação da praça
+cobre: 975-3:25
+---
+# Introdução
+
+O art. 92 vai além do cargo. O juiz pode retirar do condenado o **poder familiar**, a **carteira de motorista** e, desde 2026, o **CNPJ** da loja que vendia celular "seminovo" sem nota e com a senha do antigo dono.
+
+Fechamos o tema com as **leis especiais**, que mudam a regra do "precisa declarar", e com a situação do **policial militar** condenado. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Poder familiar**: crime doloso com **reclusão** contra filho, outro titular do mesmo poder ou **mulher** por razões do sexo feminino.
+- **Dirigir**: veículo como **meio** de crime **doloso**.
+- Crime contra a **mulher** por razões do sexo feminino: perda do cargo e incapacidade para o poder familiar são **automáticas**.
+- **Tortura**: perda do cargo **automática**, com interdição pelo **dobro** da pena.
+- **Abuso de autoridade**: só com **reincidência** específica e declaração motivada.
+:::
+
+# Poder familiar, tutela e curatela
+
+:::doc Código Penal, art. 92, II
+II - a **incapacidade** para o exercício do **poder familiar**, da **tutela** ou da **curatela** nos crimes **dolosos** sujeitos à pena de **reclusão** cometidos contra **outrem igualmente titular** do mesmo poder familiar, contra **filho, filha** ou outro **descendente**, **tutelado** ou **curatelado**, bem como nos crimes cometidos contra a **mulher por razões da condição do sexo feminino**, nos termos do § 1º do art. 121-A deste Código;
+:::
+
+| Vítima | Exemplo |
+|---|---|
+| **filho**, neto ou outro descendente | pai que tortura o filho |
+| **outro titular** do mesmo poder familiar | pai que tenta matar a mãe do filho deles |
+| **tutelado** ou **curatelado** | tutor que abandona o tutelado em situação de perigo |
+| **mulher**, por razões do sexo feminino | homem que lesiona a companheira |
+
+Importa que a lei preveja **reclusão** para o crime. O tempo aplicado na sentença não aparece como requisito.
+
+:::cp ce
+O crime culposo cometido pelo pai contra o filho gera a incapacidade para o poder familiar prevista no art. 92, II.
+= E | Errado. O dispositivo exige crime doloso sujeito a reclusão. Crime culposo fica fora dessa hipótese.
+:::
+
+# Inabilitação para dirigir
+
+:::doc Código Penal, art. 92, III
+III - a **inabilitação para dirigir veículo**, quando utilizado como **meio** para a prática de crime **doloso**.
+:::
+
+:::exemplo Duas batidas diferentes
+**Gustavo** jogou o carro **de propósito** contra um desafeto: o veículo foi **meio** de crime **doloso**, e cabe a inabilitação do art. 92. **Marta** atropelou alguém por **imprudência**: o crime é **culposo**, e as consequências sobre a habilitação estão no **Código de Trânsito**.
+:::
+
+:::juris Transporte de drogas
+No **AgRg no REsp 2.220.076** (19/11/2025), a **Quinta Turma do STJ** admitiu a inabilitação de réus que usaram veículos para levar **116 kg de maconha**. Basta o uso efetivo do veículo no crime doloso, sem necessidade de **habitualidade**.
+:::
+
+| | **Art. 92, III, do Código Penal** | **Código de Trânsito** |
+|---|---|---|
+| Natureza | **efeito** da condenação | **pena** |
+| Crime | **doloso**, com o veículo como meio | crimes de **trânsito**, inclusive **culposos** |
+| Prazo na lei | não há prazo no texto; cabe **reabilitação** | **2 meses a 5 anos** (art. 293) |
+
+:::cp me
+O motorista que usa o próprio carro para transportar grande quantidade de droga pode sofrer, como efeito específico da condenação,
+a) a perda da nacionalidade.
+b) a suspensão do CNPJ por 180 dias.
+c) a inabilitação para dirigir veículo.
+d) a proibição de se casar.
+e) a expulsão do Distrito Federal.
+= C | O veículo foi meio para a prática de crime doloso, como exige o art. 92, III.
+:::
+
+# Suspensão do CNPJ
+
+A **Lei 15.358/2026** criou um efeito voltado à **receptação** praticada por meio de empresas.
+
+| Ponto | Regra |
+|---|---|
+| **Quem sofre** | estabelecimento comercial ou industrial **constituído ou usado** para permitir, facilitar ou ocultar a receptação do art. 180, *caput* e § 1º |
+| **Efeito** | suspensão da inscrição no **CNPJ** por **180 dias** (92, IV) |
+| **Reincidência** na conduta | empresa **inidônea**, com CNPJ **inapto** (§ 3º) |
+| **Administrador** responsável, na reincidência | interditado para o comércio por **5 anos** (§ 4º) |
+
+:::exemplo A loja de peças
+Uma oficina foi usada para esconder e vender peças de **carros roubados**. Condenado o dono por **receptação qualificada**, o juiz pode declarar, com motivação, a suspensão do CNPJ por **180 dias**. Se a conduta se repetir, a empresa passa a **inidônea**, e o administrador fica **5 anos** fora do comércio.
+:::
+
+:::cp ce
+A suspensão do CNPJ prevista no art. 92 do Código Penal foi criada para estabelecimentos usados na receptação.
+= C | Certo. É o inciso IV, incluído pela Lei 15.358/2026, que menciona os crimes do caput e do § 1º do art. 180.
+:::
+
+# Quando o efeito é automático
+
+A regra do art. 92 é a declaração **motivada**. A **Lei 14.994/2024** abriu a exceção, ampliada pela **Lei 15.487/2026**.
+
+| Quem | Consequência |
+|---|---|
+| Condenado por crime contra a **mulher por razões da condição do sexo feminino** | perda do **cargo** (I) e incapacidade para o **poder familiar** (II), de forma **automática** |
+| Condenado pelos crimes do **ECA** listados no § 2º, ligados a **abuso e exploração sexual** de criança e adolescente | os **mesmos** efeitos, também **automáticos** |
+| **Ambos** | não podem ser **nomeados, designados ou diplomados** para cargo, função ou mandato, do trânsito em julgado até o **cumprimento da pena** |
+
+:::pegadinha Nem tudo ficou automático
+A automaticidade do § 2º alcança os incisos **I** e **II** e a vedação de nomeação. A inabilitação para **dirigir** (III) e a suspensão do **CNPJ** (IV) continuam dependendo de declaração **motivada**.
+:::
+
+:::cp me
+A perda do cargo é automática, segundo o art. 92, § 2º, do Código Penal, na condenação por
+a) furto praticado por servidor.
+b) estelionato contra pessoa idosa.
+c) qualquer crime com pena superior a 4 anos.
+d) crime culposo de trânsito.
+e) crime contra a mulher por razões da condição do sexo feminino.
+= E | A Lei 14.994/2024 tornou automáticos, nesse caso, os efeitos dos incisos I e II. Nos demais crimes citados, a regra é a declaração motivada.
+:::
+
+# Leis especiais
+
+| Lei | Efeito sobre o cargo | Como opera |
+|---|---|---|
+| **Tortura** (Lei 9.455/1997, art. 1º, § 5º) | **perda** do cargo e **interdição** pelo **dobro** do prazo da pena | **automática** |
+| **Abuso de autoridade** (Lei 13.869/2019, art. 4º) | **perda** do cargo e **inabilitação** de **1 a 5 anos** | exige **reincidência** no abuso e declaração **motivada** |
+| **Racismo** (Lei 7.716/1989, arts. 16 e 18) | **perda** do cargo do servidor | declaração **motivada** |
+| **Organização criminosa** (Lei 12.850/2013, art. 2º, § 6º) | **perda** do cargo e **interdição** por **8 anos** depois da pena | decorre da condenação **definitiva** |
+
+:::macete Tortura dobra
+Pena de **3 anos** por **tortura**: o cargo se perde e a pessoa fica **6 anos** interditada para função pública. É o **dobro** da pena.
+:::
+
+
+:::atencao Abuso de autoridade é diferente
+Na primeira condenação por **abuso de autoridade**, a Lei 13.869/2019 **não** permite a perda do cargo. Ela exige **reincidência** em crime da mesma lei. Indenizar a vítima, por outro lado, é efeito desde a primeira condenação.
+:::
+
+:::cp ce
+A condenação por tortura exige declaração motivada para que o agente público perca o cargo.
+= E | Errado. O art. 1º, § 5º, da Lei 9.455/1997 prevê a perda como consequência da condenação, e a jurisprudência a considera automática.
+:::
+
+# O policial militar condenado
+
+:::doc Constituição Federal, art. 125, § 4º (trecho)
+[...] cabendo ao **tribunal competente** decidir sobre a **perda do posto e da patente** dos **oficiais** e da **graduação das praças**.
+:::
+
+:::juris STF, Tema 1.200
+Em **junho de 2023**, o STF fixou duas ideias:
+- a perda da **graduação da praça** pode ser declarada como **efeito secundário** da condenação por crime **militar** ou **comum** (Código Penal Militar, art. 102, e Código Penal, art. 92, I, "b");
+- o **tribunal** pode decidir, em processo autônomo, por representação do Ministério Público, sobre a perda do **posto e da patente** ou da **graduação**, seja qual for a natureza do crime.
+:::
+
+| | **Praça** | **Oficial** |
+|---|---|---|
+| O que pode perder | a **graduação** | o **posto** e a **patente** |
+| Na própria condenação? | **sim** (Tema 1.200) | **não**: depende do **tribunal** |
+| Por via administrativa? | **sim** (Súmula **673 do STF**) | depende de decisão do **tribunal** |
+
+No **Distrito Federal**, o tribunal competente é o **Tribunal de Justiça do Distrito Federal e dos Territórios**, porque não há Tribunal de Justiça Militar próprio.
+
+:::exemplo Soldado e capitão
+Um **soldado** e um **capitão** são condenados, em definitivo, a **6 anos** por crime comum. O juiz pode declarar, com motivação, a perda da graduação do **soldado**. O **capitão** só perde o posto e a patente por decisão do **tribunal**.
+:::
+
+# Direitos políticos
+
+A condenação definitiva **suspende os direitos políticos** enquanto durarem seus efeitos (Constituição, art. 15, III). A suspensão é **automática** e vale também para quem recebeu pena **restritiva de direitos** (STF, **Tema 370**).
+
+| Durante a suspensão | Pode? |
+|---|---|
+| votar e ser votado | **não** |
+| propor ação popular | **não** |
+| trabalhar em empresa privada | **sim** |
+
+Cumprida ou extinta a pena, os direitos políticos voltam, sem necessidade de reabilitação ou de reparar o dano. É o que diz a **Súmula 9 do TSE**.
+
+# Resumo em pontos-chave
+
+- **II**: poder familiar, em crime **doloso** com **reclusão** contra as pessoas da lista.
+- **III**: dirigir, se o veículo foi **meio** de crime **doloso**.
+- **IV**: **CNPJ** suspenso por **180 dias**, na receptação.
+- **Automáticos**: incisos I e II nos crimes contra a **mulher** por razões do sexo feminino e nos crimes do ECA do § 2º.
+- **Tortura**: automática e **dobro** da pena. **Abuso de autoridade**: só com **reincidência**.
+- **Praça**: graduação pode ser perdida na condenação. **Oficial**: decisão do **tribunal**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um agente público foi condenado a 4 anos por tortura. Ele perderá o cargo e ficará interditado para o exercício de função pública por
+a) 2 anos.
+b) 4 anos.
+c) 5 anos.
+d) 8 anos.
+e) 12 anos.
+= D | A Lei 9.455/1997 fixa a interdição no dobro da pena aplicada: duas vezes quatro anos.
+:::
+
+
+:::cp ce
+A primeira condenação por abuso de autoridade autoriza a perda do cargo com base na Lei 13.869/2019.
+= E | Errado. O art. 4º, parágrafo único, condiciona esse efeito à reincidência em crime de abuso de autoridade.
+:::
+
+:::cp ce
+Conforme o STF, a perda da graduação da praça pode ser declarada como efeito secundário de condenação por crime comum.
+= C | Certo. É o Tema 1.200, que admite o efeito tanto no crime militar quanto no comum.
+:::
+
+:::cp me
+O homem condenado por tentar matar a mãe de seu filho pode sofrer, além da pena,
+a) a perda da nacionalidade brasileira.
+b) a incapacidade para o exercício do poder familiar.
+c) a suspensão do CNPJ.
+d) a proibição perpétua de trabalhar.
+e) a inabilitação para dirigir, em qualquer caso.
+= B | A vítima é titular do mesmo poder familiar, e o crime é doloso e punido com reclusão, como exige o art. 92, II.
+:::
+
+:::cp ce
+A inabilitação para dirigir do art. 92, III, aplica-se quando o veículo é usado como meio para a prática de crime doloso.
+= C | Certo. É a hipótese legal. O crime culposo de trânsito segue as regras do Código de Trânsito Brasileiro.
+:::
+
+:::cp me
+Quanto ao oficial da Polícia Militar condenado por crime comum, a perda do posto e da patente depende de decisão
+a) do tribunal competente.
+b) do comandante da unidade.
+c) do delegado de polícia.
+d) do secretário de segurança.
+e) do júri, em qualquer crime.
+= A | O art. 125, § 4º, da Constituição atribui essa decisão ao tribunal competente.
+:::
