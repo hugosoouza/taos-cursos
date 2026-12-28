@@ -1,0 +1,233 @@
+---
+id: pmd-const-7-a08
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Legislativo
+etapa: 08
+total: 14
+rotulo: Aula
+titulo: Processo legislativo II: discussão, votação e revisão
+tempo: 60
+objetivos: Acompanhar o projeto da Casa iniciadora à revisora ; Saber o que acontece com emendas ; Aplicar o regime de urgência ; Conhecer a regra do projeto rejeitado
+cobre: 20838-7:8
+---
+# Introdução
+
+O projeto já tem autor. Agora começa a viagem entre as duas Casas, que lembra texto de trabalho em grupo: um escreve, o outro revisa e, se mexer, **devolve**. A diferença é que aqui a última palavra tem dono certo.
+
+A aula segue o projeto de lei nos arts. **63 a 67**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Casa iniciadora** aprova, **Casa revisora** revê, em **um só turno**.
+- Projeto **emendado** volta à **iniciadora**.
+- **Urgência** do Presidente: **45 dias** em cada Casa e **10** para as emendas.
+- **Rejeitado:** só volta no mesmo ano por **maioria absoluta** de uma das Casas.
+- Projeto de iniciativa exclusiva do Presidente: emenda **não** aumenta **despesa**.
+:::
+
+# O caminho entre as Casas
+
+:::doc Constituição, art. 65
+O projeto de lei aprovado por uma Casa será **revisto pela outra**, em **um só turno** de discussão e votação, e enviado à **sanção** ou promulgação, se a Casa revisora o **aprovar**, ou **arquivado**, se o **rejeitar**. Parágrafo único. Sendo o projeto **emendado**, voltará à **Casa iniciadora**.
+:::
+
+| A Casa revisora | O que acontece |
+|---|---|
+| **Aprova** sem mudar | vai à **sanção** |
+| **Rejeita** | é **arquivado** |
+| **Emenda** | volta à **iniciadora**, só para decidir sobre as **emendas** |
+
+:::macete Quem começou termina
+A **iniciadora** tem a palavra final sobre as **emendas**. Se as aceitar, elas entram. Se as recusar, vale o texto **original** dela. Nos dois casos, o projeto segue para a **sanção**.
+:::
+
+:::exemplo O projeto das câmeras
+Um projeto sobre câmeras em viaturas começa na **Câmara**. O **Senado** aprova e acrescenta um artigo. O texto volta à Câmara, que **recusa** o acréscimo. Vai à sanção a redação **da Câmara**, sem o artigo novo.
+:::
+
+:::pegadinha Mudança só de redação não volta
+Emenda que apenas corrige a **escrita**, sem mudar o **sentido**, não obriga o projeto a voltar. O retorno é exigido quando muda o **conteúdo** da norma.
+:::
+
+:::cp ce
+Projeto de lei rejeitado pela Casa revisora volta à Casa iniciadora para nova votação.
+= E | Errado. O projeto rejeitado é arquivado (art. 65). O retorno ocorre quando a Casa revisora o emenda.
+:::
+
+:::cp ce
+O projeto emendado pela Casa revisora volta à Casa iniciadora.
+= C | Certo. É o art. 65, parágrafo único. A iniciadora decide apenas sobre as emendas.
+:::
+
+# Quóruns: presença e aprovação
+
+| Espécie | Aprovação | Turnos |
+|---|---|---|
+| **Lei ordinária** | maioria **simples** | **1** em cada Casa |
+| **Lei complementar** | maioria **absoluta** | **1** em cada Casa, pela Constituição |
+| **Emenda à Constituição** | **3/5** dos membros | **2** em cada Casa |
+| **Derrubada de veto** | maioria **absoluta** de cada Casa | sessão **conjunta** |
+
+- Para **abrir** a votação, em regra, exige-se a presença da maioria **absoluta** (art. 47).
+
+:::pegadinha Quórum de presença e de aprovação
+O número que **abre** a votação é um. O que **aprova** é outro. Na lei ordinária: presença da maioria **absoluta** e aprovação por maioria **simples**.
+:::
+
+:::cp me
+Quanto à lei ordinária, a Constituição exige
+a) a presença da maioria absoluta dos membros e a aprovação pela maioria dos votos.
+b) a presença de dois terços dos membros e a aprovação por maioria absoluta.
+c) a aprovação por três quintos, em dois turnos.
+d) a aprovação por maioria absoluta, em um turno.
+e) a presença da maioria simples e a aprovação por unanimidade.
+= A | É a regra geral do art. 47. A maioria absoluta na aprovação é exigida da lei complementar (art. 69).
+:::
+
+# Emendas ao projeto
+
+Emendar é direito de Deputados e Senadores, com **dois** limites firmados pelo STF para os projetos de iniciativa **reservada**:
+
+| Limite | Significado |
+|---|---|
+| **Pertinência temática** | a emenda deve tratar do **mesmo assunto** |
+| **Sem aumento de despesa** | regra do art. **63** |
+
+:::doc Constituição, art. 63
+**Não será admitido aumento da despesa** prevista: I - nos projetos de iniciativa **exclusiva do Presidente** da República, ressalvado o disposto no **art. 166, § 3º e § 4º**; II - nos projetos sobre organização dos **serviços administrativos** da Câmara dos Deputados, do Senado Federal, dos Tribunais Federais e do Ministério Público.
+:::
+
+- A ressalva do art. **166** trata das leis **orçamentárias**, em que a emenda pode remanejar recursos dentro de regras próprias.
+
+:::exemplo Trinta cargos viram sessenta
+O Presidente envia projeto que cria **30** cargos. Um Deputado emenda para **60**. Há **aumento de despesa** em projeto de iniciativa exclusiva: a emenda é **inconstitucional**. Se ele emendasse para **20**, não haveria esse problema.
+:::
+
+:::cp ce
+Emenda parlamentar pode aumentar a despesa prevista em projeto de iniciativa exclusiva do Presidente sobre remuneração de servidores.
+= E | Errado. O art. 63, I, proíbe o aumento. A ressalva alcança apenas os projetos orçamentários, nos termos do art. 166.
+:::
+
+# Regime de urgência
+
+O **Presidente** pode pedir urgência para os projetos **de sua iniciativa** (art. 64, § 1º):
+
+| Etapa | Prazo |
+|---|---|
+| **Câmara** | **45** dias |
+| **Senado** | **45** dias |
+| **Emendas** do Senado, na Câmara | **10** dias |
+| **Total** possível | **100** dias |
+
+
+- Passado o prazo **sem votação**, ficam **sobrestadas** as demais deliberações **legislativas** da Casa, **menos** as que têm prazo constitucional **determinado**.
+- Os prazos **não** correm no **recesso** e **não** valem para projetos de **código** (§ 4º).
+
+:::macete Trancar a pauta
+**Sobrestar** é travar a fila: enquanto o projeto urgente não for votado, os outros **esperam**.
+:::
+
+:::pegadinha Urgência não aprova sozinha
+Vencer o prazo **não** aprova o projeto. No Brasil, a Constituição não prevê aprovação por **decurso de prazo**. A consequência é a pauta **trancada**.
+:::
+
+:::exemplo O novo Código de Trânsito
+O Presidente envia projeto de **código** e pede urgência. O pedido **não** produz os prazos de 45 dias: matéria extensa e complexa como um código exige debate, e a Constituição a excluiu.
+:::
+
+:::cp me
+Solicitada a urgência pelo Presidente da República, se a Câmara não votar o projeto em quarenta e cinco dias,
+a) o projeto será considerado aprovado.
+b) o projeto será considerado rejeitado.
+c) ficarão sobrestadas as demais deliberações legislativas da Casa, com exceção das que tenham prazo constitucional.
+d) o projeto seguirá diretamente para o Senado.
+e) o Presidente poderá promulgar o texto como lei.
+= C | É o art. 64, § 2º. A Constituição de 1988 não admite a aprovação automática pelo decurso do prazo.
+:::
+
+# Projeto rejeitado
+
+:::doc Constituição, art. 67
+A matéria constante de **projeto de lei rejeitado** somente poderá constituir objeto de **novo projeto**, na **mesma sessão legislativa**, mediante proposta da **maioria absoluta** dos membros de **qualquer das Casas** do Congresso Nacional.
+:::
+
+| Norma rejeitada | Volta na mesma sessão legislativa? |
+|---|---|
+| **Projeto de lei** | **sim**, com proposta da **maioria absoluta** de uma das Casas |
+| Proposta de **emenda à Constituição** | **não**, em nenhum caso |
+| **Medida provisória** | **não**, em nenhum caso |
+
+:::macete Lei tem segunda chance
+**Projeto de lei** rejeitado pode voltar no mesmo ano, com **assinaturas** de sobra. **PEC** e **MP** esperam o ano legislativo seguinte.
+:::
+
+:::cp ce
+A matéria de projeto de lei rejeitado nunca pode ser objeto de novo projeto na mesma sessão legislativa.
+= E | Errado. Pode, se houver proposta da maioria absoluta dos membros de qualquer das Casas (art. 67). A proibição total vale para emendas e medidas provisórias.
+:::
+
+# O Judiciário pode intervir?
+
+| Situação | Cabe controle? |
+|---|---|
+| Discussão sobre o **regimento interno** da Casa | **não**, em regra: assunto ***interna corporis*** (Tema **1.120**) |
+| Violação de regra da **Constituição** sobre o processo | **sim** |
+| Projeto de **emenda** que viola **cláusula pétrea** | **sim**, por mandado de segurança de **parlamentar** |
+
+:::pegadinha Só o parlamentar
+Durante a tramitação, o mandado de segurança é do **Deputado** ou do **Senador**, que tem direito ao processo legislativo **correto**. O **cidadão** e o **partido** não podem usá-lo para esse fim.
+:::
+
+:::cp ce
+Deputado Federal pode impetrar mandado de segurança para defender o devido processo legislativo previsto na Constituição.
+= C | Certo. O STF reconhece a legitimidade exclusiva do parlamentar para questionar, durante a tramitação, a violação às regras constitucionais.
+:::
+
+# Resumo em pontos-chave
+
+- **Iniciadora** aprova, **revisora** revê em um turno.
+- **Emendou:** volta. **Rejeitou:** arquiva.
+- **Lei ordinária:** maioria simples. **Complementar:** absoluta.
+- **Art. 63:** sem aumento de despesa em projeto exclusivo do Presidente.
+- **Urgência:** 45 + 45 + 10 dias, com pauta trancada.
+- **Rejeitado:** volta com maioria absoluta de uma Casa.
+- **Regimento interno:** fora do controle judicial, em regra.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Os prazos do regime de urgência correm normalmente durante o recesso do Congresso Nacional.
+= E | Errado. O art. 64, § 4º, afasta a contagem nos períodos de recesso e a aplicação dos prazos aos projetos de código.
+:::
+
+:::cp ce
+O Presidente da República pode solicitar urgência para projeto apresentado por Senador.
+= E | Errado. O art. 64, § 1º, limita o pedido aos projetos de iniciativa do próprio Presidente.
+:::
+
+:::cp me
+Projeto iniciado no Senado foi emendado pela Câmara, com mudança de conteúdo. O próximo passo é
+a) o envio ao Presidente, para sanção.
+b) o arquivamento.
+c) a votação em sessão conjunta.
+d) a promulgação pela Mesa da Câmara.
+e) o retorno ao Senado, para decidir sobre as emendas.
+= E | O Senado é a Casa iniciadora nesse caso, e o art. 65, parágrafo único, determina o retorno do projeto emendado.
+:::
+
+:::cp ce
+A revisão do projeto de lei pela segunda Casa ocorre em dois turnos.
+= E | Errado. O art. 65 prevê um só turno de discussão e votação. Os dois turnos são exigidos para a emenda à Constituição.
+:::
+
+:::cp ce
+As emendas do Senado a projeto em regime de urgência devem ser apreciadas pela Câmara em dez dias.
+= C | Certo. É o art. 64, § 3º, aplicável aos projetos do Presidente com pedido de urgência.
+:::

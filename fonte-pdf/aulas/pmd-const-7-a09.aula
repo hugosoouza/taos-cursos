@@ -1,0 +1,223 @@
+---
+id: pmd-const-7-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Legislativo
+etapa: 09
+total: 14
+rotulo: Aula
+titulo: Processo legislativo III: sanção, veto, promulgação e publicação
+tempo: 60
+objetivos: Diferenciar sanção expressa e tácita ; Dominar os tipos e os prazos do veto ; Explicar como o veto é derrubado ; Separar promulgação, publicação e vigência
+cobre: 20838-7:9
+---
+# Introdução
+
+O projeto passou pelas duas Casas e chegou à mesa do Presidente. São três saídas: **assinar**, **vetar** ou **ficar quieto**. A mais curiosa é a terceira, porque, na Constituição, quem **cala consente** de verdade.
+
+A aula fecha o processo legislativo com o art. **66**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Prazo para vetar: **15 dias úteis**. Silêncio: **sanção tácita**.
+- Motivos do veto: ao Presidente do **Senado**, em **48 horas**.
+- Veto **parcial:** texto **integral** de artigo, parágrafo, inciso ou alínea.
+- Derrubada: **maioria absoluta** de Deputados **e** de Senadores, em sessão **conjunta**.
+- **Emenda à Constituição** não vai à sanção.
+:::
+
+# Sanção
+
+| Tipo | Como ocorre |
+|---|---|
+| **Expressa** | o Presidente **assina** o projeto |
+| **Tácita** | passam **15 dias úteis**, e ele **nada faz** |
+| **Total** ou **parcial** | alcança todo o texto ou só a parte não vetada |
+
+:::macete Quem cala sanciona
+Não existe *veto de bolso* no Brasil. Engavetar o projeto por quinze dias úteis tem o efeito de **aprová-lo**.
+:::
+
+| Vai à sanção | Não vai à sanção |
+|---|---|
+| **Lei ordinária** e **complementar** | **Emenda** à Constituição |
+| **Lei de conversão** com mudança no texto da medida provisória | Medida provisória convertida **sem** alteração |
+| | **Decreto legislativo** e **resolução** |
+
+:::cp ce
+Decorridos quinze dias úteis sem manifestação do Presidente da República, o projeto de lei considera-se vetado.
+= E | Errado. O silêncio importa sanção (art. 66, § 3º). O veto precisa ser expresso e motivado.
+:::
+
+:::cp ce
+A proposta de emenda à Constituição aprovada pelo Congresso não é submetida à sanção presidencial.
+= C | Certo. Ela é promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal (art. 60, § 3º).
+:::
+
+# Veto
+
+:::doc Constituição, art. 66, §§ 1º e 2º
+§ 1º Se o Presidente da República considerar o projeto, **no todo ou em parte**, **inconstitucional** ou **contrário ao interesse público**, vetá-lo-á total ou parcialmente, no prazo de **quinze dias úteis**, contados da data do recebimento, e comunicará, dentro de **quarenta e oito horas**, ao **Presidente do Senado Federal** os motivos do veto. § 2º O veto parcial somente abrangerá **texto integral** de **artigo**, de **parágrafo**, de **inciso** ou de **alínea**.
+:::
+
+| Veto | Motivo |
+|---|---|
+| **Jurídico** | o projeto é **inconstitucional** |
+| **Político** | é **contrário ao interesse público** |
+
+| Característica | Significado |
+|---|---|
+| **Expresso** | não há veto por silêncio |
+| **Motivado** | sem motivo, equivale a **sanção** |
+| **Relativo** ou superável | o Congresso pode **derrubar** |
+| **Supressivo** | só **retira**; não acrescenta nem reescreve |
+| **Irretratável** | feito e comunicado, não há volta |
+
+:::pegadinha Veto de uma palavra
+O Presidente **não** pode riscar só a palavra *não* e inverter o sentido da lei. O veto parcial alcança o texto **inteiro** do artigo, do parágrafo, do inciso ou da alínea.
+:::
+
+:::exemplo O artigo com vírgula demais
+O art. 7º do projeto diz: *"É vedada a apreensão do veículo, salvo por falta de licenciamento"*. O Presidente quer vetar só a parte final. **Não pode:** ou veta o artigo **inteiro**, ou o sanciona como está.
+:::
+
+:::cp me
+O veto parcial do Presidente da República pode incidir sobre
+a) uma palavra isolada de um artigo.
+b) a parte final de um parágrafo.
+c) uma expressão que inverta o sentido da norma.
+d) o texto integral de um inciso.
+e) a numeração dos artigos.
+= D | É o art. 66, § 2º, que exige texto integral de artigo, de parágrafo, de inciso ou de alínea.
+:::
+
+# A apreciação do veto
+
+| Passo | Regra |
+|---|---|
+| Onde | **sessão conjunta** do Congresso |
+| Prazo | **30 dias** do recebimento |
+| Para derrubar | **maioria absoluta** dos **Deputados** e dos **Senadores**: **257** e **41** |
+| Votação | **aberta** |
+| Prazo vencido | o veto vai à ordem do dia da sessão **imediata** e **tranca** as demais proposições |
+| Derrubado | o projeto vai ao **Presidente** para **promulgação** |
+
+:::pegadinha Rejeitar o veto, e não o projeto
+**Rejeitar** o veto é **restaurar** o que tinha sido vetado. **Manter** o veto é deixar o trecho **fora** da lei. Leia com calma: a palavra *rejeitar* aqui ajuda o projeto.
+:::
+
+:::exemplo Placar do veto
+Pela rejeição, votam **270** Deputados e **40** Senadores. A Câmara atingiu os **257**. O Senado ficou **um** voto abaixo dos **41**. O veto está **mantido**.
+:::
+
+- No veto **parcial**, a parte **sancionada** já pode ser promulgada e valer. Só o trecho vetado espera pelo Congresso.
+
+:::cp ce
+O veto pode ser rejeitado pela maioria simples dos Deputados e Senadores.
+= E | Errado. O art. 66, § 4º, exige a maioria absoluta dos Deputados e dos Senadores, em sessão conjunta.
+:::
+
+:::cp ce
+Rejeitado o veto, o trecho antes vetado será promulgado e passará a integrar a lei.
+= C | Certo. É o efeito do art. 66, § 5º: se o veto não for mantido, o projeto é enviado para promulgação.
+:::
+
+# Promulgação e publicação
+
+| Ato | O que faz |
+|---|---|
+| **Promulgação** | **atesta** que a lei existe e é válida |
+| **Publicação** | dá **conhecimento** e permite exigir o cumprimento |
+
+Quando houve sanção **tácita** ou **derrubada** do veto, a promulgação segue esta fila (§ 7º):
+
+| Ordem | Quem | Prazo |
+|---|---|---|
+| 1º | **Presidente da República** | **48 horas** |
+| 2º | **Presidente do Senado** | **48 horas** |
+| 3º | **Vice-Presidente do Senado** | cabe a ele promulgar |
+
+:::macete Presidente, Senado, Vice
+Se o Presidente **não promulga**, o do **Senado** promulga. Se esse também **não**, o **Vice** do Senado **deve** fazê-lo. A Câmara **não** aparece na fila.
+:::
+
+:::exemplo Uma lei com duas datas
+O Congresso derruba o veto a um artigo **três meses** depois da publicação da lei. O artigo é promulgado e publicado **depois** do resto. Por isso, certas leis têm artigos com **data de publicação** diferente.
+:::
+
+:::cp me
+Derrubado o veto, se o Presidente da República não promulgar a lei em quarenta e oito horas, a promulgação caberá ao
+a) Presidente da Câmara dos Deputados.
+b) Presidente do Supremo Tribunal Federal.
+c) Presidente do Senado Federal.
+d) Ministro da Justiça.
+e) Vice-Presidente da República.
+= C | É o art. 66, § 7º. Se o Presidente do Senado não o fizer em igual prazo, a tarefa cabe ao Vice-Presidente do Senado.
+:::
+
+# Quando a lei começa a valer
+
+- **Vigência** é o momento em que a lei passa a **obrigar**. Costuma vir no último artigo: *"Esta Lei entra em vigor na data de sua publicação"*.
+- **Vacância** (*vacatio legis*) é o intervalo entre a **publicação** e a **vigência**, para que todos se preparem.
+- Se a lei **nada disser**, entra em vigor em **45 dias** depois de publicada, no território nacional (Lei de Introdução às Normas do Direito Brasileiro, art. 1º).
+
+:::macete Publicou não é valeu
+**Existe** com a sanção ou a promulgação. É **conhecida** com a publicação. **Obriga** com a vigência.
+:::
+
+:::atencao No Distrito Federal
+A Lei Orgânica repete o modelo, com o **Governador** no lugar do Presidente: **15 dias úteis** para o veto, **silêncio** como sanção e derrubada pela **maioria absoluta** dos Deputados Distritais (art. 74). A lei que ele não promulgar é promulgada pelo Presidente da **CLDF** e, depois, pelo **Vice** dela.
+:::
+
+:::cp ce
+Se a lei não indicar o início da vigência, ela entra em vigor, no Brasil, quarenta e cinco dias depois de publicada.
+= C | Certo. É a regra do art. 1º da Lei de Introdução às Normas do Direito Brasileiro, que admite disposição contrária na própria lei.
+:::
+
+# Resumo em pontos-chave
+
+- **Sanção:** expressa ou tácita, após 15 dias úteis.
+- **Veto:** expresso, motivado, jurídico ou político.
+- **Parcial:** texto integral de artigo, parágrafo, inciso ou alínea.
+- **Derrubada:** maioria absoluta de cada Casa, voto aberto.
+- **Promulgação:** Presidente, Presidente do Senado e Vice do Senado.
+- **Silêncio sobre vigência:** 45 dias.
+- **Emenda, decreto legislativo e resolução:** sem sanção.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O veto fundado na contrariedade ao interesse público é chamado de veto jurídico.
+= E | Errado. Ele é o veto político. O veto jurídico tem por fundamento a inconstitucionalidade do projeto.
+:::
+
+:::cp ce
+Os motivos do veto são comunicados ao Presidente do Senado Federal em quarenta e oito horas.
+= C | Certo. É o art. 66, § 1º. O Presidente do Senado é também o Presidente da Mesa do Congresso, que apreciará o veto.
+:::
+
+:::cp me
+O prazo para o Presidente da República vetar projeto de lei é de
+a) quinze dias corridos, contados da aprovação.
+b) trinta dias úteis, contados do recebimento.
+c) quarenta e oito horas, contadas do recebimento.
+d) quarenta e cinco dias, contados da aprovação.
+e) quinze dias úteis, contados do recebimento.
+= E | É o art. 66, § 1º. As quarenta e oito horas são o prazo para comunicar os motivos ao Presidente do Senado.
+:::
+
+:::cp ce
+O veto pode acrescentar palavras ao projeto, para corrigir a redação.
+= E | Errado. O veto é apenas supressivo: retira o dispositivo inteiro, sem acrescentar nem reescrever.
+:::
+
+:::cp ce
+O veto é apreciado em sessão conjunta do Congresso Nacional.
+= C | Certo. É o art. 66, § 4º, com prazo de trinta dias a contar do recebimento.
+:::

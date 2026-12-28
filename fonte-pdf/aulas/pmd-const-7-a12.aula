@@ -1,0 +1,224 @@
+---
+id: pmd-const-7-a12
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Legislativo
+etapa: 12
+total: 14
+rotulo: Aula
+titulo: Medidas provisórias
+tempo: 60
+objetivos: Conhecer os requisitos da medida provisória ; Contar os prazos corretamente ; Listar as matérias proibidas ; Saber o que ocorre na conversão, na rejeição e no silêncio
+cobre: 20838-7:12
+---
+# Introdução
+
+A medida provisória é a lei que **chega antes** do Congresso: vale assim que publicada e só depois pede licença. Por isso, a Constituição colocou nela um **despertador**. Se ninguém a confirmar a tempo, ela perde a validade, como iogurte esquecido na geladeira.
+
+A aula é toda sobre o art. **62**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Requisitos: **relevância e urgência**.
+- Prazo: **60 + 60** dias. **Tranca** a pauta no **45º**.
+- Votação começa na **Câmara**, depois da **comissão mista**.
+- **Não** pode tratar de direito **penal**, **processual**, **eleitoral** nem de lei **complementar**.
+- Rejeitada ou vencida: **não** volta na mesma sessão legislativa.
+:::
+
+# O que é
+
+:::doc Constituição, art. 62, caput
+Em caso de **relevância e urgência**, o **Presidente da República** poderá adotar medidas provisórias, com **força de lei**, devendo submetê-las de **imediato** ao **Congresso Nacional**.
+:::
+
+| Característica | Explicação |
+|---|---|
+| **Quem** edita | só o **Presidente** |
+| **Efeito** | imediato, desde a **publicação** |
+| **Força** | de **lei ordinária** |
+| **Natureza** | **provisória**: precisa ser **convertida** em lei |
+
+:::pegadinha Os dois juntos
+A Constituição pede relevância **e** urgência. Assunto importante que pode **esperar** o processo comum não autoriza medida provisória.
+:::
+
+- O **Judiciário** pode verificar relevância e urgência, mas só em casos **excepcionais**, quando a falta delas for **evidente**.
+- **Governador** pode editar medida provisória se a **Constituição do Estado** previr. A Lei Orgânica do **DF não** prevê.
+
+:::cp ce
+A medida provisória produz efeitos imediatos, antes da aprovação pelo Congresso Nacional.
+= C | Certo. Ela tem força de lei desde a edição, e a apreciação pelo Congresso é posterior.
+:::
+
+# Prazos
+
+| Marco | Efeito |
+|---|---|
+| **Publicação** | começa o prazo |
+| **45 dias** | entra em **urgência** e **tranca** a pauta da Casa em que estiver |
+| **60 dias** | sem votação encerrada, **prorroga-se** uma vez, por mais **60** |
+| **120 dias** | sem conversão, **perde a eficácia** desde a edição |
+| **Recesso** | o prazo fica **suspenso** |
+
+
+:::macete 45 tranca, 60 dobra, 120 acaba
+Três números, três efeitos.
+:::
+
+:::exemplo Mais de quatro meses
+Uma medida provisória é publicada em **1º de dezembro**. O recesso começa em **23 de dezembro** e vai até **1º de fevereiro**, com o prazo **parado**. A contagem volta em fevereiro. Por isso, ela pode durar mais de **120 dias corridos** no calendário.
+:::
+
+:::pegadinha O que fica trancado
+Pelo texto, ficam sobrestadas **todas** as demais deliberações legislativas da Casa. O STF entende que a trava só alcança os projetos de lei **ordinária** sobre matéria que **poderia** ser tratada por medida provisória. Emenda à Constituição e lei complementar, por exemplo, **podem** ser votadas.
+:::
+
+:::cp me
+Medida provisória não votada em quarenta e cinco dias, contados da publicação,
+a) perde a eficácia.
+b) é considerada aprovada.
+c) é prorrogada por mais noventa dias.
+d) volta ao Presidente, para nova edição.
+e) entra em regime de urgência e sobresta deliberações da Casa em que estiver tramitando.
+= E | É o art. 62, § 6º. A perda da eficácia só ocorre depois de sessenta dias, prorrogáveis uma vez por igual período.
+:::
+
+:::cp ce
+O prazo de vigência da medida provisória corre normalmente durante o recesso do Congresso Nacional.
+= E | Errado. O art. 62, § 4º, suspende a contagem nos períodos de recesso.
+:::
+
+# Matérias proibidas
+
+| Proibição | Inciso do § 1º |
+|---|---|
+| **Nacionalidade**, cidadania, direitos **políticos**, **partidos** e direito **eleitoral** | I, a |
+| Direito **penal**, **processual penal** e **processual civil** | I, b |
+| Organização do **Judiciário** e do **Ministério Público** | I, c |
+| **Orçamentos**, salvo crédito **extraordinário** | I, d |
+| **Detenção** ou **sequestro** de bens e de **poupança** | II |
+| Matéria de lei **complementar** | III |
+| Projeto **já aprovado** e à espera de sanção ou veto | IV |
+
+:::macete PEN PRO ELE COM
+**PEN**al, **PRO**cessual, **ELE**itoral e lei **COM**plementar. São as quatro proibições que mais ajudam a eliminar alternativas.
+:::
+
+:::pegadinha Processual não é tudo
+A proibição alcança o processo **penal** e o **civil**. Direito **civil**, **administrativo**, **tributário** e do **trabalho** podem ser tratados por medida provisória, respeitadas as outras vedações.
+:::
+
+:::exemplo Pena maior por medida provisória
+Depois de um crime que choca o país, o Presidente quer **aumentar a pena** por medida provisória. **Não pode:** direito penal está na lista. Ele deve enviar **projeto de lei** e pode pedir **urgência**.
+:::
+
+:::atencao Impostos
+Medida provisória **pode** criar ou aumentar imposto que não dependa de lei complementar. Em regra, só produz efeitos no **ano seguinte**, se for convertida em lei até o **último dia** do ano em que foi editada (§ 2º).
+:::
+
+:::cp me
+Pode ser objeto de medida provisória matéria relativa a
+a) direito processual penal.
+b) direito eleitoral.
+c) direito administrativo.
+d) partidos políticos.
+e) direito penal.
+= C | O direito administrativo não está nas vedações do art. 62, § 1º. As demais matérias estão nas alíneas a e b do inciso I.
+:::
+
+:::cp ce
+Medida provisória pode disciplinar matéria reservada a lei complementar, se for aprovada por maioria absoluta.
+= E | Errado. A vedação do art. 62, § 1º, III, não admite essa exceção.
+:::
+
+# O caminho no Congresso
+
+| Passo | Regra |
+|---|---|
+| 1 | **Comissão mista** examina e dá **parecer** (§ 9º) |
+| 2 | **Câmara** vota primeiro (§ 8º) |
+| 3 | **Senado** vota em seguida |
+| 4 | cada Casa verifica antes a **relevância** e a **urgência** (§ 5º) |
+
+| Resultado | Consequência |
+|---|---|
+| Aprovada **sem mudança** | vira lei, promulgada pelo Presidente do **Senado**, **sem** sanção |
+| Aprovada **com mudança** (projeto de lei de conversão) | vai à **sanção** ou ao **veto**; a medida continua em vigor até lá (§ 12) |
+| **Rejeitada** ou **vencida** | perde a eficácia **desde a edição** |
+
+:::pegadinha Jabuti não sobe em árvore
+Emenda **sem relação** com o tema da medida provisória ganhou o apelido de **jabuti**. O STF decidiu que ela é **inconstitucional**, por ofensa ao processo legislativo.
+:::
+
+:::exemplo Vigilância e turismo
+Uma medida provisória trata de **vigilância** em aeroportos. No Congresso, alguém acrescenta um artigo sobre **aposentadoria** de servidores. Falta **pertinência**: o acréscimo é inválido.
+:::
+
+:::cp ce
+As medidas provisórias têm a votação iniciada no Senado Federal.
+= E | Errado. O art. 62, § 8º, determina o início na Câmara dos Deputados.
+:::
+
+# E o que já aconteceu?
+
+Se a medida perde a eficácia, o que foi feito com base nela precisa de solução:
+
+| Situação | Regra |
+|---|---|
+| O Congresso edita **decreto legislativo** | ele **disciplina** as relações do período (§ 3º) |
+| Passam **60 dias** sem decreto legislativo | os atos praticados **continuam regidos** pela medida provisória (§ 11) |
+
+- **Reedição:** proibida, na mesma **sessão legislativa**, se foi **rejeitada** ou perdeu a eficácia por **prazo** (§ 10).
+
+:::macete Rejeitou, espere o ano novo
+**MP** e **PEC** têm o mesmo castigo: só na **próxima** sessão legislativa.
+:::
+
+:::cp ce
+Medida provisória rejeitada pode ser reeditada na mesma sessão legislativa, se houver urgência.
+= E | Errado. O art. 62, § 10, veda a reedição, na mesma sessão legislativa, da medida rejeitada ou que perdeu a eficácia por decurso de prazo.
+:::
+
+# Resumo em pontos-chave
+
+- **Requisitos:** relevância e urgência.
+- **Prazos:** 45 tranca, 60 prorroga, 120 encerra; suspenso no recesso.
+- **Vedada:** penal, processual, eleitoral, orçamento e lei complementar.
+- **Rito:** comissão mista, Câmara e Senado.
+- **Conversão com mudança:** sanção ou veto.
+- **Sem conversão:** decreto legislativo regula os efeitos.
+- **Reedição:** só na sessão legislativa seguinte.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Medida provisória pode criar crime, desde que haja relevância e urgência.
+= E | Errado. Direito penal é matéria vedada pelo art. 62, § 1º, I, b, ainda que os requisitos estejam presentes.
+:::
+
+:::cp ce
+Cabe à comissão mista de Deputados e Senadores emitir parecer sobre a medida provisória antes da votação nas Casas.
+= C | Certo. É o art. 62, § 9º. O STF considera esse parecer etapa obrigatória do processo.
+:::
+
+:::cp me
+A medida provisória não convertida em lei no prazo constitucional
+a) perde a eficácia desde a edição.
+b) perde a eficácia apenas para o futuro, sem outra consequência.
+c) converte-se automaticamente em lei.
+d) é prorrogada por prazo indeterminado.
+e) passa a valer como decreto regulamentar.
+= A | É o art. 62, § 3º. As relações jurídicas do período são disciplinadas por decreto legislativo.
+:::
+
+:::cp ce
+Aprovado projeto de lei de conversão que altere o texto original, a medida provisória se mantém em vigor até a sanção ou o veto.
+= C | Certo. É o art. 62, § 12, que evita um vazio normativo entre a aprovação e a decisão do Presidente.
+:::

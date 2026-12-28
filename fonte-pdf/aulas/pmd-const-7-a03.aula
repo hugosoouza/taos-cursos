@@ -1,0 +1,215 @@
+---
+id: pmd-const-7-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Legislativo
+etapa: 03
+total: 14
+rotulo: Aula
+titulo: Competências do Congresso, da Câmara e do Senado
+tempo: 60
+objetivos: Diferenciar os arts. 48, 49, 51 e 52 ; Reconhecer quando há sanção presidencial ; Separar o que é da Câmara e o que é do Senado ; Conhecer as competências novas da Emenda 142
+cobre: 20838-7:3
+---
+# Introdução
+
+Quatro artigos, dezenas de incisos e uma vontade enorme de pular a aula. Calma: a lista do Legislativo tem **lógica**. Quem entende *quem autoriza, quem julga e quem assina* resolve a maior parte das questões sem decorar tudo.
+
+O segredo está em três perguntas: precisa de **sanção**? É das duas Casas **juntas**? Ou de **uma** só? O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Art. **48:** lei, **com** sanção.
+- Art. **49:** Congresso, **sem** sanção (decreto legislativo).
+- Art. **51:** só a **Câmara**.
+- Art. **52:** só o **Senado**.
+- Câmara **autoriza** o processo contra o Presidente. Senado **julga**.
+:::
+
+# O mapa dos quatro artigos
+
+| Artigo | Quem | Sanção? | Forma |
+|---|---|---|---|
+| **48** | Congresso | **sim** | **lei** |
+| **49** | Congresso, com exclusividade | **não** | **decreto legislativo** |
+| **51** | **Câmara**, privativamente | **não** | **resolução**, em regra |
+| **52** | **Senado**, privativamente | **não** | **resolução**, em regra |
+
+:::macete Depois do 48, a caneta do Presidente some
+Do art. **49** em diante, o Legislativo decide **sozinho**. Não há sanção nem **veto**.
+:::
+
+| Verbo ou assunto | Procure em |
+|---|---|
+| Criar **tributo**, **cargo**, **ministério**, **anistia** | art. **48** |
+| **Sustar**, **resolver** tratado, **autorizar** o Presidente a sair do país | art. **49** |
+| **Autorizar** processo contra o Presidente | art. **51** |
+| **Julgar** autoridade, **aprovar** nomes, tratar de **dívida** | art. **52** |
+
+:::cp ce
+As matérias de competência exclusiva do Congresso Nacional, previstas no art. 49, dependem de sanção do Presidente da República.
+= E | Errado. O art. 48 dispensa a sanção para as matérias dos arts. 49, 51 e 52.
+:::
+
+# Art. 48: com sanção
+
+Aqui estão as matérias de competência da **União** tratadas por **lei**. Entre elas:
+
+- sistema **tributário** e **orçamento**;
+- efetivo das **Forças Armadas**;
+- concessão de **anistia**;
+- criação e extinção de **cargos** e de **ministérios**;
+- **telecomunicações** e radiodifusão;
+- fixação do **subsídio dos Ministros do STF**.
+
+:::pegadinha Subsídio de quem
+O dos **Ministros do STF** é fixado por **lei**, com sanção (art. 48, XV). O do **Presidente**, do **Vice**, dos **Ministros de Estado**, dos **Deputados Federais** e dos **Senadores** é fixado pelo **Congresso**, sem sanção (art. 49, VII e VIII).
+:::
+
+:::cp ce
+O subsídio dos Ministros do Supremo Tribunal Federal é fixado por lei, sujeita à sanção presidencial.
+= C | Certo. É o art. 48, XV. Já os subsídios do Presidente e dos parlamentares são fixados pelo Congresso, sem sanção.
+:::
+
+# Art. 49: o Congresso sozinho
+
+| Tema | O que o Congresso faz |
+|---|---|
+| **Tratados** | resolve **definitivamente** os que tragam encargos graves ao patrimônio nacional |
+| **Guerra e paz** | **autoriza** o Presidente |
+| **Viagem** | autoriza Presidente e Vice a se ausentarem por **mais de 15 dias** |
+| **Estado de defesa e intervenção** | **aprova** |
+| **Estado de sítio** | **autoriza** |
+| **Atos do Executivo** que exorbitem do poder regulamentar | **susta** |
+| **Contas do Presidente** | **julga** todo ano |
+| **Plebiscito e referendo** | **convoca** plebiscito e **autoriza** referendo |
+| **TCU** | escolhe **dois terços** dos membros |
+
+:::macete Defesa aprova, sítio autoriza
+O **estado de defesa** começa e **depois** o Congresso **aprova**. O **estado de sítio** é mais grave: o Congresso **autoriza antes**.
+:::
+
+:::macete Autoriza o que vem depois
+**Autoriza** o **referendo**, em que o povo confirma lei já feita, e **convoca** o **plebiscito**, em que o povo opina antes. **A**utoriza **R**eferendo, **C**onvoca **P**lebiscito: *AR com pressão*.
+:::
+
+:::atencao Novidades da Emenda nº 142/2026
+O art. 49 ganhou duas competências ligadas à segurança pública. O Congresso pode **sustar** atos do **CNJ** e do **CNMP** que exorbitem do poder regulamentar em segurança pública, direito penal, processual penal e penitenciário (**V-A**). E deve **fiscalizar** a atividade de **inteligência** (**X-A**).
+:::
+
+:::exemplo O decreto que foi longe demais
+A lei manda *cadastrar* certos estabelecimentos. O decreto do Presidente, além de cadastrar, cria **multa** que a lei não previu. O Congresso pode **sustar** a parte que exorbitou, por **decreto legislativo**, sem precisar de processo na Justiça.
+:::
+
+:::cp me
+Compete exclusivamente ao Congresso Nacional
+a) julgar os Ministros do Supremo Tribunal Federal por crime de responsabilidade.
+b) sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar.
+c) autorizar a instauração de processo contra o Presidente da República.
+d) aprovar a escolha do Procurador-Geral da República.
+e) suspender lei declarada inconstitucional pelo Supremo Tribunal Federal.
+= B | É o art. 49, V. A autorização para o processo é da Câmara, e as outras competências são do Senado.
+:::
+
+:::cp ce
+Cabe ao Congresso Nacional autorizar o estado de defesa antes da sua decretação.
+= E | Errado. O estado de defesa é decretado e depois submetido à aprovação do Congresso. A autorização prévia é exigida para o estado de sítio (art. 49, IV).
+:::
+
+# Art. 51: só a Câmara
+
+| Competência | Detalhe |
+|---|---|
+| **Autorizar** processo contra Presidente, Vice e Ministros de Estado | **dois terços** dos membros: **342** votos |
+| **Tomar as contas** do Presidente | se não apresentadas em **60 dias** da abertura da sessão legislativa |
+| Elaborar o **regimento interno** | sem sanção |
+| Cuidar de **organização** e **polícia** própria | a remuneração exige **lei** de sua iniciativa |
+| Eleger membros do **Conselho da República** | **dois** |
+
+:::pegadinha Tomar não é julgar
+As contas do Presidente têm **três** atores. O **TCU** dá **parecer prévio**. O **Congresso** **julga**. A **Câmara** só entra para **tomar** as contas, se o Presidente **não** as apresentar no prazo.
+:::
+
+# Art. 52: só o Senado
+
+| Grupo | O que o Senado faz |
+|---|---|
+| **Julgar** por crime de responsabilidade | **Presidente** e **Vice**; Ministros do **STF**; membros do **CNJ** e do **CNMP**; **PGR** e **AGU** |
+| **Julgar**, se o crime for **conexo** com o do Presidente | **Ministros de Estado** e **Comandantes** das Forças Armadas |
+| **Aprovar nomes**, por voto **secreto** | magistrados nos casos da Constituição, parte dos Ministros do **TCU**, **PGR**, diretores do **Banco Central**, **embaixadores** |
+| **Dívida e crédito** | limites da União, Estados, DF e Municípios |
+| **Suspender** lei | declarada **inconstitucional** em decisão definitiva do STF |
+
+- No julgamento por crime de responsabilidade, a sessão é presidida pelo Presidente do **STF**. A condenação exige **dois terços**, isto é, **54** Senadores.
+- As sanções são a **perda do cargo** e a **inabilitação**, por **oito** anos, para função pública.
+
+:::macete Câmara abre a porta, Senado dá a sentença
+**Câmara:** **autoriza** por dois terços. **Senado:** **processa e julga**, condenando por dois terços.
+:::
+
+:::pegadinha O Senado não aprova o AGU nem Ministro de Estado
+**Advogado-Geral da União** e **Ministros de Estado** são de **livre** nomeação do Presidente. O Senado aprova o **PGR**, os Ministros do **STF** e os diretores do **Banco Central**, entre outros.
+:::
+
+:::cp me
+Compete privativamente ao Senado Federal
+a) autorizar o Presidente da República a se ausentar do País por mais de quinze dias.
+b) julgar anualmente as contas do Presidente da República.
+c) proceder à tomada de contas do Presidente da República.
+d) processar e julgar os Ministros do Supremo Tribunal Federal nos crimes de responsabilidade.
+e) convocar plebiscito.
+= D | É o art. 52, II. A autorização para a viagem, o julgamento das contas e a convocação de plebiscito são do Congresso, e a tomada de contas é da Câmara.
+:::
+
+:::cp ce
+A condenação do Presidente da República por crime de responsabilidade exige dois terços dos votos do Senado Federal.
+= C | Certo. É o art. 52, parágrafo único. São 54 dos 81 Senadores.
+:::
+
+# Resumo em pontos-chave
+
+- **Art. 48:** lei, com sanção.
+- **Art. 49:** Congresso, sem sanção.
+- **Câmara:** autoriza processo e toma contas.
+- **Senado:** julga autoridades, aprova nomes, trata de dívida.
+- **Contas do Presidente:** TCU opina, Congresso julga.
+- **Sítio:** autorização prévia. **Defesa e intervenção:** aprovação.
+- **EC nº 142/2026:** sustar atos do CNJ e do CNMP; fiscalizar inteligência.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Compete ao Congresso Nacional autorizar referendo e convocar plebiscito.
+= C | Certo. É o art. 49, XV. As duas medidas são tomadas sem sanção presidencial.
+:::
+
+:::cp ce
+Compete ao Senado Federal autorizar, por dois terços de seus membros, a instauração de processo contra o Presidente da República.
+= E | Errado. Essa competência é da Câmara dos Deputados (art. 51, I). O Senado processa e julga os crimes de responsabilidade.
+:::
+
+:::cp me
+O julgamento anual das contas prestadas pelo Presidente da República cabe ao
+a) Tribunal de Contas da União.
+b) Senado Federal.
+c) Congresso Nacional.
+d) Supremo Tribunal Federal.
+e) Superior Tribunal de Justiça.
+= C | É o art. 49, IX. O Tribunal de Contas da União apenas aprecia as contas, mediante parecer prévio.
+:::
+
+:::cp ce
+A escolha do Procurador-Geral da República depende de aprovação prévia do Senado, por voto secreto.
+= C | Certo. É o art. 52, III, e. A exoneração de ofício, antes do fim do mandato, também depende do Senado, por maioria absoluta.
+:::
+
+:::cp ce
+O Congresso Nacional pode sustar resolução do Conselho Nacional de Justiça que exorbite do poder regulamentar em matéria penal.
+= C | Certo. É o art. 49, V-A, incluído pela Emenda Constitucional nº 142/2026.
+:::

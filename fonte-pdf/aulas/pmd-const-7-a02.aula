@@ -1,0 +1,225 @@
+---
+id: pmd-const-7-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Legislativo
+etapa: 02
+total: 14
+rotulo: Aula
+titulo: Mandatos, reuniões e composição das Mesas
+tempo: 60
+objetivos: Diferenciar legislatura, sessão legislativa e período legislativo ; Conhecer as regras de eleição das Mesas ; Saber quem preside o Congresso ; Aplicar as regras da convocação extraordinária
+cobre: 20838-7:2
+---
+# Introdução
+
+O Congresso tem calendário próprio, com férias no meio do ano e uma regra curiosa: **não** pode sair para o recesso de julho sem aprovar a **LDO**. É o equivalente constitucional de *"só vai brincar depois da lição"*.
+
+A aula organiza o **tempo** do Legislativo e a sua **direção**, no art. **57**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Legislatura:** 4 anos. **Sessão legislativa:** 1 ano.
+- Calendário: **2/2 a 17/7** e **1º/8 a 22/12**.
+- **LDO** não aprovada: sem recesso no meio do ano.
+- **Mesa da Casa:** mandato de **2** anos, sem recondução imediata para o **mesmo cargo**.
+- **Mesa do Congresso:** presidida pelo Presidente do **Senado**.
+:::
+
+# As unidades de tempo
+
+| Unidade | Duração |
+|---|---|
+| **Legislatura** | **4 anos** |
+| **Sessão legislativa ordinária** | **1 ano** de trabalho |
+| **Período legislativo** | cada **metade** do ano |
+| **Sessão ordinária** | a reunião do **dia** |
+| **Recesso** | intervalos entre os períodos |
+
+:::doc Constituição, art. 57, caput
+O Congresso Nacional reunir-se-á, **anualmente**, na **Capital Federal**, de **2 de fevereiro a 17 de julho** e de **1º de agosto a 22 de dezembro**.
+:::
+
+| Período | Situação |
+|---|---|
+| 2 de fevereiro a 17 de julho | **1º** período legislativo |
+| 18 a 31 de julho | **recesso** |
+| 1º de agosto a 22 de dezembro | **2º** período legislativo |
+| 23 de dezembro a 1º de fevereiro | **recesso** |
+
+- Se a data cair em **sábado, domingo ou feriado**, a reunião passa para o **primeiro dia útil** seguinte (§ 1º).
+
+:::macete Boneca russa
+Dentro da **legislatura**, cabem **quatro** sessões legislativas. Dentro de cada uma, **dois** períodos. Dentro de cada período, muitas sessões **ordinárias**.
+:::
+
+:::pegadinha LDO, e não LOA
+A sessão legislativa não é interrompida sem a aprovação do projeto de **lei de diretrizes orçamentárias** (§ 2º). A regra **não** cita a lei **orçamentária anual**.
+:::
+
+:::cp ce
+A sessão legislativa não será interrompida sem a aprovação do projeto de lei orçamentária anual.
+= E | Errado. O art. 57, § 2º, refere-se ao projeto de lei de diretrizes orçamentárias.
+:::
+
+:::cp ce
+Cada legislatura compreende quatro sessões legislativas ordinárias.
+= C | Certo. A legislatura dura quatro anos, e a sessão legislativa ordinária corresponde ao trabalho de um ano.
+:::
+
+# As Mesas
+
+A **Mesa** é a direção da Casa: Presidente, Vices e Secretários.
+
+:::doc Constituição, art. 57, § 4º
+Cada uma das Casas reunir-se-á em **sessões preparatórias**, a partir de **1º de fevereiro**, no **primeiro ano** da legislatura, para a **posse** de seus membros e **eleição** das respectivas **Mesas**, para mandato de **2 (dois) anos**, **vedada a recondução** para o **mesmo cargo** na eleição **imediatamente subsequente**.
+:::
+
+| Situação | Permitida? |
+|---|---|
+| Presidente reeleito Presidente na **mesma** legislatura | **não** |
+| Presidente que vira **Vice** na eleição seguinte | **sim**, é outro cargo |
+| Presidente reeleito na virada para **nova** legislatura | **sim**, segundo o STF |
+
+:::juris STF, ADI 6.524
+É **vedada** a recondução ao mesmo cargo da Mesa na eleição imediatamente seguinte, **dentro da mesma legislatura**. A proibição **não** alcança a eleição que ocorre no início de uma **nova** legislatura.
+:::
+
+:::exemplo Os quatro anos de Helena
+Helena preside a Câmara no **1º e no 2º** anos da legislatura. Para o **3º e o 4º**, não pode ser reeleita Presidente. Pode concorrer a **Vice**. Se for reeleita Deputada, pode disputar a Presidência outra vez na legislatura **seguinte**.
+:::
+
+:::atencao Mesa de Assembleia e da CLDF
+O STF **não** obriga Estados e DF a copiar a proibição do art. 57, § 4º, mas só admite **uma** reeleição consecutiva para o mesmo cargo. A **Lei Orgânica do DF**, no art. 66, **veda** a reeleição para o mesmo cargo na eleição imediatamente seguinte.
+:::
+
+:::cp me
+O mandato dos membros das Mesas da Câmara dos Deputados e do Senado Federal é de
+a) dois anos, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente.
+b) dois anos, permitida uma recondução na mesma legislatura.
+c) quatro anos, vedada a recondução.
+d) um ano, permitida a recondução.
+e) quatro anos, para Deputados, e oito anos, para Senadores.
+= A | É o art. 57, § 4º. O STF admite nova eleição para o mesmo cargo quando se inicia outra legislatura.
+:::
+
+# A Mesa do Congresso
+
+Quando as duas Casas trabalham juntas, quem dirige é a **Mesa do Congresso**:
+
+:::doc Constituição, art. 57, § 5º
+A Mesa do Congresso Nacional será **presidida pelo Presidente do Senado Federal**, e os demais cargos serão exercidos, **alternadamente**, pelos ocupantes de cargos equivalentes na **Câmara dos Deputados** e no **Senado Federal**.
+:::
+
+| Cargo na Mesa do Congresso | Quem ocupa |
+|---|---|
+| **Presidente** | Presidente do **Senado** |
+| **1º Vice-Presidente** | 1º Vice da **Câmara** |
+| **2º Vice-Presidente** | 2º Vice do **Senado** |
+| **1º Secretário** | 1º Secretário da **Câmara** |
+
+:::macete S - C - S - C
+Começa no **S**enado e alterna: **S**enado, **C**âmara, **S**enado, **C**âmara.
+:::
+
+:::pegadinha Congresso é do Senado, sucessão começa pela Câmara
+O Presidente do **Senado** preside o **Congresso**. Na linha de substituição da **Presidência da República**, porém, o Presidente da **Câmara** vem **antes** (art. 80).
+:::
+
+:::cp ce
+O Presidente da Câmara dos Deputados preside a Mesa do Congresso Nacional.
+= E | Errado. A presidência cabe ao Presidente do Senado Federal (art. 57, § 5º). Os demais cargos se alternam entre as duas Casas.
+:::
+
+# Quando as Casas se reúnem juntas
+
+A **sessão conjunta** serve, entre outros casos, para (§ 3º):
+
+- **inaugurar** a sessão legislativa;
+- elaborar o **regimento comum**;
+- receber o **compromisso** do Presidente e do Vice;
+- conhecer do **veto** e deliberar sobre ele.
+
+:::pegadinha Conjunta não é unicameral
+Na sessão **conjunta**, as Casas se reúnem no mesmo lugar e **contam os votos separadamente**. Na sessão **unicameral**, usada na revisão constitucional de 1993, os votos eram somados como se houvesse uma Casa só.
+:::
+
+:::exemplo Um veto em votação
+Em sessão conjunta, um veto recebe **300** votos de Deputados e **38** de Senadores pela rejeição. A Câmara passou de **257**. O Senado precisava de **41**. O veto foi **mantido**, porque a rejeição exige a maioria absoluta **de cada** Casa.
+:::
+
+:::cp ce
+Compete ao Congresso Nacional, em sessão conjunta, conhecer do veto e sobre ele deliberar.
+= C | Certo. É o art. 57, § 3º, IV. Os votos de Deputados e de Senadores são contados separadamente.
+:::
+
+# Convocação extraordinária
+
+| Quem convoca | Quando |
+|---|---|
+| Presidente do **Senado** | **estado de defesa**, **intervenção federal**, pedido de **estado de sítio** e **posse** do Presidente e do Vice |
+| Presidente da **República**, Presidentes da **Câmara** e do **Senado**, ou **maioria** dos membros de ambas as Casas | **urgência** ou **interesse público** relevante, com aprovação da **maioria absoluta** de cada Casa |
+
+- O Congresso só vota a matéria da **convocação** e as **medidas provisórias** em vigor (§§ 7º e 8º).
+- É **vedado** pagar parcela **indenizatória** pela convocação.
+
+:::macete Recesso sem hora extra
+Convocou, trabalhou. A Constituição proíbe a **indenização** pelo trabalho nas férias parlamentares.
+:::
+
+:::atencao O calendário da CLDF
+No DF, a Lei Orgânica marca as reuniões de **1º de fevereiro a 30 de junho** e de **1º de agosto a 15 de dezembro** (art. 65). A posse dos distritais ocorre em **6 de janeiro** do primeiro ano da legislatura (art. 66, com redação de 2026).
+:::
+
+:::cp ce
+É permitido o pagamento de parcela indenizatória aos parlamentares em razão de convocação extraordinária.
+= E | Errado. O art. 57, § 7º, veda esse pagamento de forma expressa.
+:::
+
+# Resumo em pontos-chave
+
+- **Legislatura:** 4 anos. **Sessão legislativa:** 1 ano, com 2 períodos.
+- **Calendário:** 2/2 a 17/7 e 1º/8 a 22/12.
+- **LDO:** sem ela, não há recesso de julho.
+- **Mesas:** 2 anos, sem recondução ao mesmo cargo na mesma legislatura.
+- **Congresso:** presidido pelo Presidente do Senado.
+- **Sessão conjunta:** votos separados.
+- **Extraordinária:** pauta limitada, sem indenização.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Congresso Nacional reúne-se, anualmente, de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de dezembro.
+= C | Certo. É o art. 57, caput. As datas que caem em sábado, domingo ou feriado passam para o primeiro dia útil seguinte.
+:::
+
+:::cp me
+Em caso de decretação de estado de defesa durante o recesso, a convocação extraordinária do Congresso Nacional cabe ao
+a) Presidente da Câmara dos Deputados.
+b) Presidente do Senado Federal.
+c) Presidente do Supremo Tribunal Federal.
+d) Ministro da Justiça.
+e) Procurador-Geral da República.
+= B | É o art. 57, § 6º, I, que inclui a intervenção federal, o pedido de estado de sítio e a posse presidencial.
+:::
+
+:::cp ce
+Medidas provisórias em vigor na data da convocação extraordinária são incluídas automaticamente na pauta.
+= C | Certo. É o art. 57, § 8º, exceção à regra de que o Congresso só delibera sobre a matéria da convocação.
+:::
+
+:::cp ce
+O período de trabalho legislativo de um ano recebe o nome de legislatura.
+= E | Errado. O nome é sessão legislativa. A legislatura dura quatro anos.
+:::
+
+:::cp ce
+Quem presidiu a Câmara no primeiro biênio da legislatura pode ser eleito Vice-Presidente da Mesa no segundo.
+= C | Certo. A Constituição proíbe a recondução para o mesmo cargo, e a Vice-Presidência é cargo diferente.
+:::
