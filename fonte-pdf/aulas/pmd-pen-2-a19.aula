@@ -1,0 +1,237 @@
+---
+id: pmd-pen-2-a19
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 19
+total: 53
+rotulo: Aula
+titulo: Tipicidade
+tempo: 60
+objetivos: Diferenciar tipo e tipicidade ; Separar tipicidade formal e material ; Classificar os elementos do tipo ; Reconhecer adequação típica direta e indireta
+cobre: 975-2:19
+---
+# Introdução
+
+O tipo penal é como fôrma de bolo. A tipicidade é o bolo sair do forno exatamente no formato. Se sobra massa, se falta um canto ou se alguém trouxe uma panqueca, não encaixa. E, no Direito Penal, "**quase** encaixou" quer dizer que **não** encaixou.
+
+Este é o último dos quatro elementos do fato típico. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Tipo**: a **descrição** na lei. **Tipicidade**: o **encaixe** do fato.
+- **Formal**: encaixe na letra. **Material**: lesão ou perigo **relevante** ao bem.
+- **Insignificância** exclui a tipicidade **material**.
+- **Adequação direta**: encaixa sozinho. **Indireta**: precisa de **norma de extensão** (tentativa, participação, omissão imprópria).
+- **Elementos**: objetivos, **normativos** e **subjetivos**.
+- Tipicidade é **indício** de ilicitude (*ratio cognoscendi*).
+:::
+
+# Tipo e tipicidade
+
+| Termo | O que é | Exemplo |
+|---|---|---|
+| **Tipo penal** | o modelo abstrato, na **lei** | "Matar alguém" |
+| **Fato** | o que aconteceu na rua | Caio atirou em Davi, que morreu |
+| **Tipicidade** | a **correspondência** entre os dois | o fato cabe no modelo |
+
+:::exemplo Faltou uma palavra
+O furto pede coisa **alheia**. Quem subtrai do cunhado a **própria** bicicleta, emprestada há meses, não pratica furto. Falta uma palavrinha do tipo, e sem ela não há **tipicidade**. Se usou violência ou agiu por conta própria para satisfazer a pretensão, pode haver **outro** crime, como o do art. 345.
+:::
+
+## Funções do tipo
+
+| Função | Ideia |
+|---|---|
+| **Garantia** | ninguém é punido por fato **fora** dos modelos legais |
+| **Fundamento** | define o que **é** crime |
+| **Indício** de ilicitude | fato típico é, em princípio, **ilícito** |
+| **Seleção** | separa, entre tantas condutas, as que interessam ao Penal |
+
+:::cp ce
+Tipo penal e tipicidade são expressões sinônimas.
+= E | Errado. O tipo é o modelo descrito na lei. A tipicidade é a correspondência entre o fato concreto e esse modelo.
+:::
+
+# Formal e material
+
+| | **Formal** | **Material** |
+|---|---|---|
+| Pergunta | o fato **cabe** na descrição? | houve lesão ou perigo **relevante**? |
+| Se faltar | fato **atípico** | fato **atípico** |
+| Exemplo de falta | dano por descuido, sem forma culposa | furto de um item de valor ínfimo |
+
+:::exemplo Um sachê de ketchup
+Um cliente sai da lanchonete com dois sachês a mais no bolso. A **letra** do art. 155 até comporta o caso. A lesão ao patrimônio é tão pequena que não há tipicidade **material**. O Direito Penal tem mais o que fazer.
+:::
+
+:::juris Os quatro vetores do STF
+Para reconhecer a **insignificância**, o STF usa quatro critérios, firmados no HC **84.412**: **mínima ofensividade** da conduta, **nenhuma periculosidade social** da ação, **reduzidíssimo grau de reprovabilidade** e **inexpressividade da lesão** jurídica.
+:::
+
+:::pegadinha Pouco valor não é insignificância
+O furto **privilegiado** (art. 155, § 2º) é crime, com pena menor, para réu primário e coisa de **pequeno** valor. A **insignificância** elimina o próprio crime, diante de lesão **ínfima**. Pequeno e ínfimo são coisas diferentes.
+:::
+
+:::cp me
+O reconhecimento do princípio da insignificância
+a) exclui a culpabilidade, com isenção de pena.
+b) exclui a tipicidade material, e o fato deixa de ser crime.
+c) exclui a ilicitude, como causa justificante.
+d) apenas reduz a pena.
+e) extingue a punibilidade por perdão judicial.
+= B | Há encaixe na letra da lei, sem lesão relevante ao bem jurídico. Sem tipicidade material, o fato é atípico.
+:::
+
+# Adequação direta e indireta
+
+Às vezes, o fato não cabe sozinho no tipo, e a lei fornece uma **ponte**.
+
+| Adequação | Como funciona | Exemplo |
+|---|---|---|
+| **Direta** (imediata) | o fato cabe **sozinho** no tipo | matar alguém |
+| **Indireta** (mediata) | precisa de uma **norma de extensão** | tentar matar |
+
+As três pontes do Código:
+
+| Norma de extensão | Amplia | Espécie |
+|---|---|---|
+| **Tentativa** (art. 14, II) | no **tempo**: alcança antes da consumação | temporal |
+| **Participação** (art. 29) | às **pessoas**: alcança quem ajudou | pessoal |
+| **Omissão imprópria** (art. 13, § 2º) | à **conduta**: alcança quem não agiu | causal |
+
+:::exemplo Quem emprestou a escada
+O art. 155 pune quem **subtrai**. Rui não subtraiu nada: só emprestou a escada, sabendo do plano. Sem o art. **29**, sua conduta seria **atípica**. Com ele, Rui responde pelo furto como **partícipe**.
+:::
+
+:::macete TPO
+As pontes são **T**entativa, **P**articipação e **O**missão imprópria. Sem ponte, não atravessa.
+:::
+
+:::cp me
+A tentativa de homicídio é punida por meio da combinação do art. 121 com o art. 14, II, do Código Penal. Há, nesse caso,
+a) adequação típica indireta, por norma de extensão.
+b) adequação típica direta.
+c) atipicidade formal.
+d) interpretação analógica.
+e) analogia em prejuízo do réu.
+= A | O art. 121 fala em matar, e a vítima sobreviveu. A norma da tentativa estende o alcance do tipo. Não é analogia, porque a própria lei prevê.
+:::
+
+:::cp ce
+A participação e a omissão imprópria também dependem de norma de extensão.
+= C | Certo. São os arts. 29 e 13, § 2º, do CP. Junto com a tentativa, formam os casos de adequação típica indireta.
+:::
+
+# Do que o tipo é feito
+
+| Elemento | O que é | Exemplos |
+|---|---|---|
+| **Objetivo** (descritivo) | percebido **pelos sentidos** | matar, coisa, pessoa, noite |
+| **Normativo** | exige um **juízo de valor** | alheia, documento, "sem justa causa", funcionário público |
+| **Subjetivo** | está na **intenção** | "para si ou para outrem", "com o fim de" |
+
+:::exemplo Furto em pedaços
+"**Subtrair**, para si ou para outrem, coisa alheia **móvel**." **Subtrair**: objetivo. **Coisa móvel**: objetivo, para a visão mais comum. **Alheia**: normativo, porque depende de saber quem é o dono. **Para si ou para outrem**: subjetivo especial.
+:::
+
+| Tipo | Formado por |
+|---|---|
+| **Normal** | só elementos **objetivos** (art. 121, caput: "matar alguém") |
+| **Anormal** | objetivos mais **normativos** ou **subjetivos** (art. 155) |
+
+## Outras classificações
+
+| Classificação | Diferença |
+|---|---|
+| **Fundamental** x **derivado** | forma básica x qualificadora ou privilégio |
+| **Fechado** x **aberto** | descrição completa x depende de complemento do juiz, como nos crimes **culposos** |
+| **Simples** x **misto** | um só verbo x **vários** verbos, como no tráfico |
+| **Congruente** x **incongruente** | intenção e fato têm o mesmo tamanho x um vai além do outro |
+
+:::pegadinha Tipo aberto não é lei em branco
+No tipo **aberto**, é o **juiz** que completa, examinando o caso: houve imprudência? Na norma penal **em branco**, o complemento vem de **outra norma**, como a lista de drogas da Anvisa.
+:::
+
+:::cp ce
+A palavra "alheia", no crime de furto, é elemento normativo do tipo.
+= C | Certo. Ela não se percebe apenas pelos sentidos. Exige um juízo sobre a propriedade da coisa.
+:::
+
+# Tipicidade e ilicitude
+
+| Teoria | Relação entre as duas |
+|---|---|
+| **Independência** (*tipo avalorado*) | uma **nada diz** sobre a outra |
+| **Indiciária** (*ratio cognoscendi*) | o fato típico **indica** ilicitude, até prova em contrário |
+| **Identidade** (*ratio essendi*) | uma **contém** a outra |
+| **Elementos negativos do tipo** | a justificante **exclui o próprio tipo** |
+
+A doutrina majoritária adota a **indiciária**, na linha de Mayer.
+
+:::exemplo Fumaça e fogo
+Provado que alguém **matou**, presume-se, em princípio, um ato ilícito. Quem alega **legítima defesa** traz elementos para afastar essa presunção. Se ficar **dúvida razoável** sobre ela, o CPP manda **absolver** (art. 386, VI).
+:::
+
+# Resumo em pontos-chave
+
+- **Tipo**: modelo. **Tipicidade**: encaixe.
+- **Formal** (letra) mais **material** (lesão relevante).
+- **Insignificância**: exclui a tipicidade **material**. Quatro vetores (STF, HC 84.412).
+- **Direta** e **indireta**. Extensão: **tentativa**, **participação**, **omissão imprópria**.
+- Elementos **objetivos**, **normativos** e **subjetivos**.
+- Tipo **aberto**: juiz completa. Lei **em branco**: outra norma completa.
+- Tipicidade é **indício** de ilicitude (*ratio cognoscendi*).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Na teoria indiciária, o fato típico gera um indício de que é também ilícito.
+= C | Certo. É a *ratio cognoscendi*. O indício cede quando se prova, ou se torna razoável, a existência de causa de justificação.
+:::
+
+:::cp me
+É norma de extensão da adequação típica
+a) o art. 1º, sobre a legalidade.
+b) o art. 26, sobre a inimputabilidade.
+c) o art. 107, sobre a extinção da punibilidade.
+d) o art. 59, sobre a fixação da pena.
+e) o art. 14, II, do Código Penal, sobre a tentativa.
+= E | Sem ela, atos que não chegam à consumação ficariam sem tipo. As outras são o art. 29 e o art. 13, § 2º.
+:::
+
+:::cp ce
+A tipicidade formal é suficiente para que o fato seja considerado típico, mesmo sem lesão relevante ao bem jurídico.
+= E | Errado. Exige-se também a tipicidade material. Por isso a insignificância torna o fato atípico.
+:::
+
+:::cp me
+No art. 155 do CP, a expressão "para si ou para outrem" é
+a) elemento normativo.
+b) elemento descritivo.
+c) causa de aumento de pena.
+d) elemento subjetivo do tipo.
+e) norma de extensão.
+= D | Ela revela a finalidade da subtração, que está na intenção do agente. É o chamado especial fim de agir.
+:::
+
+:::cp ce
+Os crimes culposos são exemplos de tipos abertos.
+= C | Certo. O juiz precisa verificar, no caso, se houve violação do dever de cuidado, porque a lei não descreve todas as formas de descuido.
+:::
+
+:::cp me
+Quem subtrai a própria coisa, que estava em poder de terceiro por simples empréstimo, não comete furto porque
+a) falta conduta voluntária.
+b) existe legítima defesa do patrimônio.
+c) falta a elementar "alheia".
+d) a coisa não é móvel.
+e) a pena é extinta pelo perdão.
+= C | Sem um dos elementos do tipo, não há tipicidade formal. Conforme o modo de agir, pode haver outro crime.
+:::

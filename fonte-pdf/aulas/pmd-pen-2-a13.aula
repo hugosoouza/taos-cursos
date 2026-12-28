@@ -1,0 +1,227 @@
+---
+id: pmd-pen-2-a13
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 13
+total: 53
+rotulo: Aula
+titulo: Nexo causal: equivalência dos antecedentes
+tempo: 60
+objetivos: Conceituar nexo causal e saber quando ele é exigido ; Aplicar o processo de eliminação hipotética ; Explicar o que impede o regresso ao infinito ; Comparar as teorias da causalidade
+cobre: 975-2:13
+---
+# Introdução
+
+Se o avô não tivesse levado a avó ao baile de 1958, o assaltante não teria nascido, e o banco não teria sido roubado. A lógica é perfeita. Mesmo assim, nenhum delegado indicia o avô. Entre "ajudou a acontecer" e "responde pelo que aconteceu" existe uma porção de filtros, e o primeiro deles é o **nexo causal**.
+
+Esta aula mostra como o Código define **causa** e como a conta para antes de chegar ao baile. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Nexo causal**: ligação entre **conduta** e **resultado naturalístico**.
+- **Causa**: ação ou omissão **sem a qual** o resultado não teria ocorrido (CP, art. 13).
+- Teoria adotada como **regra**: **equivalência dos antecedentes** (*conditio sine qua non*).
+- Teste: **eliminação hipotética**. Tirou, e o resultado sumiu? É causa.
+- Freio: sem **dolo ou culpa**, não há crime.
+- Só importa nos crimes com **resultado naturalístico**.
+:::
+
+# O que é nexo causal
+
+:::doc Código Penal, art. 13, caput
+Art. 13 - O **resultado**, de que depende a existência do crime, somente é imputável a quem lhe **deu causa**. Considera-se **causa** a ação ou omissão **sem a qual o resultado não teria ocorrido**.
+:::
+
+**Nexo causal**, ou relação de causalidade, é o elo entre o que a pessoa fez e o que mudou no mundo.
+
+| Crime | Precisa provar nexo causal? |
+|---|---|
+| **Material** consumado (homicídio, furto) | **sim** |
+| **Formal** (extorsão) | **não**, para consumar |
+| **Mera conduta** (violação de domicílio) | **não**, porque não há resultado naturalístico |
+| **Omissivo próprio** (omissão de socorro) | **não**, na forma simples |
+
+:::exemplo Primeira pergunta do inquérito
+Um homem leva um soco de manhã e aparece morto à noite. O **laudo** diz o que o matou. Se foi o traumatismo do soco, há nexo. Se foi um infarto sem qualquer relação com a briga, o autor do soco responde só pela **lesão**. Por isso o local preservado e o exame pericial importam tanto.
+:::
+
+:::cp ce
+A demonstração do nexo causal entre conduta e resultado naturalístico é indispensável à consumação de qualquer crime.
+= E | Errado. Só nos crimes materiais. Os formais e os de mera conduta se consumam sem resultado naturalístico, de modo que não há elo a provar.
+:::
+
+# Equivalência dos antecedentes
+
+Pela teoria da ***conditio sine qua non***, tudo o que contribuiu para o resultado é **causa**. Não há diferença entre causa **principal** e **secundária**, nem entre **causa** e **condição**.
+
+## O teste da eliminação hipotética
+
+:::macete Apague e veja
+1. **Apague** mentalmente a conduta.
+2. Pergunte se o resultado aconteceria **como** aconteceu.
+3. **Desapareceu**? A conduta é **causa**. **Continuou igual**? **Não** é causa.
+:::
+
+Aplicado a um homicídio por envenenamento:
+
+| Fato | Apagando | É causa? |
+|---|---|---|
+| comprar o veneno | sem veneno, não há morte por ele | **sim** |
+| preparar o bolo com veneno | sem o bolo, não há morte | **sim** |
+| comprar o **refrigerante** da festa | a morte ocorreria do mesmo jeito | **não** |
+| servir a fatia envenenada | sem ela, não há morte | **sim** |
+
+:::exemplo Quem emprestou o carro
+Paulo empresta o carro a Rui, sem saber que ele o usará num roubo. Sem o carro, aquele roubo **não** ocorreria daquela forma. O empréstimo é **causa** no sentido físico. Paulo **não** responde, porque agiu sem dolo e sem culpa.
+:::
+
+:::cp me
+O processo hipotético de eliminação serve para verificar
+a) se o agente agiu com dolo ou culpa.
+b) se o fato é ilícito.
+c) se o agente é imputável.
+d) se a pena deve ser reduzida.
+e) se a conduta foi causa do resultado.
+= E | Suprime-se mentalmente a conduta. Se o resultado desaparece, ela é causa, conforme o conceito do art. 13 do CP. Dolo e culpa são examinados depois.
+:::
+
+# O regresso ao infinito
+
+A crítica clássica à teoria é que ela não para: o fabricante da arma, os pais do assassino, o avô do baile. Todos seriam "causa".
+
+| Freio | Como atua |
+|---|---|
+| **Dolo ou culpa** | o antecessor que agiu **sem** eles não pratica fato típico |
+| **Causa superveniente** que, por si só, produz o resultado | art. 13, § 1º, visto nas próximas aulas |
+| **Imputação objetiva** | exige risco **proibido** criado pela conduta |
+
+:::pegadinha Causa não é sinônimo de culpa
+O fabricante da faca **causou**, em sentido físico, a morte por facada. Não **responde** por ela. A questão que troca "é causa" por "é responsável" está misturando a **física** com o **Direito**.
+:::
+
+:::cp ce
+Pela teoria da equivalência, o fabricante regular da arma responde pelo homicídio cometido com ela.
+= E | Errado. O fato de fabricar é antecedente causal, e a responsabilidade exige dolo ou culpa. Sem um deles, a cadeia é interrompida no plano jurídico.
+:::
+
+# As outras teorias
+
+| Teoria | Causa é | No Código |
+|---|---|---|
+| **Equivalência** dos antecedentes | **tudo** sem o que o resultado não ocorreria | **regra** (art. 13, caput) |
+| **Causalidade adequada** | a conduta **idônea**, que normalmente produz aquele resultado | **exceção** (art. 13, § 1º), para a doutrina majoritária |
+| **Imputação objetiva** | o risco **proibido** realizado no resultado | sem previsão expressa; usada pela doutrina e em julgados |
+
+:::macete A regra e a exceção
+**Caput**: equivalência, conta larga. **Parágrafo 1º**: causalidade adequada, conta estreita. Uma pergunta "contribuiu?". A outra pergunta "isso costuma dar nisso?".
+:::
+
+:::exemplo Raspão e raio
+Uma pessoa recebe um raspão de faca e vai a pé à farmácia. No caminho, um **raio** a mata. Pela equivalência, sem o raspão ela não estaria ali. Pela causalidade **adequada**, um raspão de faca **não** leva normalmente alguém a morrer de raio. O Código, no § 1º, livra o agressor da **morte**.
+:::
+
+:::cp me
+Em relação à causalidade, o Código Penal adota, como regra, a teoria
+a) da causalidade adequada, para qualquer caso.
+b) da imputação objetiva, prevista expressamente no art. 13.
+c) da equivalência dos antecedentes causais.
+d) da atividade.
+e) da ubiquidade.
+= C | O caput do art. 13 considera causa tudo aquilo sem o que o resultado não ocorreria. Atividade e ubiquidade tratam do tempo e do lugar do crime (arts. 4º e 6º).
+:::
+
+# Quando duas pessoas causam
+
+## Causas que só bastam somadas
+
+Às vezes, nenhuma conduta basta sozinha, e as **duas somadas** produzem o resultado. Cada uma é **causa**: apagada qualquer delas, a morte desaparece.
+
+## Causas que bastariam sozinhas
+
+Dois inimigos, **sem combinar**, dão à mesma vítima doses mortais de veneno, ao mesmo tempo. Apagando uma dose, a outra ainda mataria. O teste, aplicado ao pé da letra, livraria os **dois**.
+
+:::atencao Correção do teste
+Para esse caso raro, chamado de **dupla causalidade**, a doutrina apaga as **duas** condutas de uma vez. Se o resultado desaparece, **ambas** são causa, e os dois respondem pelo homicídio consumado.
+:::
+
+:::exemplo Quando não se sabe quem matou
+Dois atiradores, **sem combinar**, disparam contra a mesma pessoa. Só **um** tiro mata, e a perícia não descobre de quem foi. É a **autoria incerta**. Como não se prova o nexo de nenhum deles com a morte, ambos respondem por **tentativa**. Se tivessem **combinado**, os dois responderiam pelo homicídio consumado, pelo concurso de pessoas.
+:::
+
+:::cp ce
+Se dois agentes, sem ajuste entre si, atiram na mesma vítima e não se descobre qual disparo a matou, ambos respondem por homicídio consumado.
+= E | Errado. Sem ajuste e sem prova de quem causou a morte, cada um responde por tentativa. É a autoria incerta. O homicídio consumado para os dois exigiria concurso de pessoas.
+:::
+
+# Omissão também é causa
+
+O art. 13 fala em ação **ou omissão**. Fisicamente, o "nada" não produz coisa alguma. A lei, porém, equipara o não agir de quem **devia e podia** evitar o resultado (art. 13, § 2º). O elo, nesse caso, é **normativo**, criado pela norma.
+
+:::exemplo Quem estava de plantão
+Uma criança se afoga na piscina do clube. Banhistas olham, e o **salva-vidas** de serviço, também. Só ele tinha dever específico de **impedir** a morte, e pode responder por ela. Os demais, no máximo, por **omissão de socorro**.
+:::
+
+# Resumo em pontos-chave
+
+- CP, art. **13**: causa é a ação ou omissão **sem a qual** o resultado não teria ocorrido.
+- **Regra**: equivalência dos antecedentes. **Exceção**: causalidade adequada (§ 1º).
+- **Eliminação hipotética**: apagou e sumiu, é causa.
+- Freios: **dolo e culpa**, art. 13, § 1º, imputação objetiva.
+- Nexo só nos crimes com **resultado naturalístico**.
+- **Dupla causalidade**: apagam-se as duas condutas juntas.
+- **Autoria incerta** sem ajuste: tentativa para ambos.
+- Omissão: nexo **normativo**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Considera-se causa a ação ou omissão sem a qual o resultado não teria ocorrido.
+= C | Certo. É o texto da segunda parte do art. 13, caput, do CP, que consagra a equivalência dos antecedentes.
+:::
+
+:::cp me
+O que evita, no plano da responsabilidade, o regresso ao infinito criticado na teoria da equivalência é, segundo a doutrina tradicional,
+a) a exigência de dolo ou culpa em cada conduta.
+b) a prescrição do crime.
+c) o perdão do ofendido.
+d) a reparação do dano.
+e) a menoridade do agente.
+= A | Quem participa da cadeia causal sem dolo e sem culpa não pratica fato típico. A imputação objetiva propõe um freio anterior, no próprio risco criado.
+:::
+
+:::cp ce
+O Código Penal distingue, no caput do art. 13, a causa principal da mera condição.
+= E | Errado. Pela equivalência, todos os antecedentes necessários têm o mesmo valor causal. Não há hierarquia entre causa e condição.
+:::
+
+:::cp me
+Em qual crime a consumação exige prova do nexo entre a conduta e um resultado naturalístico?
+a) Violação de domicílio.
+b) Extorsão.
+c) Omissão de socorro, na forma simples.
+d) Homicídio.
+e) Ameaça.
+= D | O homicídio é material, e se consuma com a morte causada pela conduta. Os demais se consumam sem depender de um resultado naturalístico.
+:::
+
+:::cp ce
+Quem vende, de boa-fé, uma corda usada depois em um homicídio não responde pelo crime, embora a venda integre a cadeia causal.
+= C | Certo. Falta dolo ou culpa. O antecedente físico não basta para a responsabilidade penal.
+:::
+
+:::cp me
+Lúcia serve bolo envenenado ao marido, que morre. A irmã de Lúcia havia comprado as velas da festa, sem nada saber. Pela eliminação hipotética, a compra das velas
+a) é causa, por ter ocorrido antes da morte.
+b) não é causa, pois a morte ocorreria do mesmo modo.
+c) é causa, e a irmã responde como partícipe.
+d) é concausa superveniente.
+e) é causa que rompe o nexo da conduta de Lúcia.
+= B | Suprimida a compra das velas, o marido comeria o bolo e morreria igualmente. Anterioridade no tempo não significa causalidade.
+:::
