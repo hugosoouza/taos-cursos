@@ -1,0 +1,223 @@
+---
+id: pmd-const-6-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Administração Pública
+etapa: 06
+total: 11
+rotulo: Aula
+titulo: Responsabilidade civil do Estado
+tempo: 60
+objetivos: Explicar a responsabilidade objetiva do art. 37, § 6º ; Identificar quem responde de forma objetiva ; Aplicar as excludentes e a omissão ; Conhecer os precedentes ligados à atividade policial
+cobre: 20838-6:6
+---
+# Introdução
+
+A viatura avança o cruzamento, bate no carro de seu Gilberto e segue para a ocorrência. Seu Gilberto fica com o para-choque na mão e uma dúvida: vai cobrar de **quem** e provar **o quê**. O art. 37, § **6º**, responde às duas perguntas.
+
+O tema interessa em dobro a quem vai trabalhar na rua. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Estado: responsabilidade **objetiva**. Agente: **subjetiva**.
+- A vítima processa o **Estado**, e **não** o agente (Tema **940**).
+- **Regresso:** exige **dolo ou culpa** do agente.
+- **Concessionária** de serviço público também responde de forma objetiva.
+- **Operação policial:** Estado responde (Tema **1.237**).
+:::
+
+# A regra da Constituição
+
+:::doc Constituição, art. 37, § 6º
+As pessoas jurídicas de **direito público** e as de **direito privado prestadoras de serviços públicos** responderão pelos danos que seus **agentes**, **nessa qualidade**, causarem a **terceiros**, assegurado o direito de **regresso** contra o responsável nos casos de **dolo ou culpa**.
+:::
+
+| | **Estado** perante a vítima | **Agente** perante o Estado |
+|---|---|---|
+| Tipo | **objetiva** | **subjetiva** |
+| O que se prova | **conduta, dano e nexo** causal | tudo isso **mais dolo ou culpa** |
+| Teoria | **risco administrativo** | culpa |
+
+:::macete CDN
+**C**onduta, **D**ano e **N**exo. A vítima **não** precisa provar **culpa**. Provou o CDN, o Estado indeniza.
+:::
+
+:::exemplo Seu Gilberto e a viatura
+Seu Gilberto prova que **houve** a batida, que o carro **estragou** e que uma coisa **causou** a outra. Não precisa mostrar que o motorista dirigia mal. Depois de pagar, o DF verifica se houve **dolo ou culpa** do policial, para decidir sobre o **regresso**.
+:::
+
+:::cp ce
+Para ser indenizada pelo Estado, a vítima deve provar a culpa do agente público.
+= E | Errado. A responsabilidade do Estado é objetiva. Basta provar a conduta, o dano e o nexo causal (art. 37, § 6º).
+:::
+
+# Quem responde
+
+| Pessoa | Responsabilidade |
+|---|---|
+| União, Estados, **DF**, Municípios, autarquias | **objetiva** |
+| Empresa **privada** que presta **serviço público** (concessionária de ônibus, de energia) | **objetiva** |
+| Estatal que explora **atividade econômica** (banco público) | regra do **direito privado** |
+| O **agente público** | **subjetiva**, em **regresso** |
+
+- A concessionária responde de forma objetiva também perante quem **não é usuário** do serviço (**Tema 130**). O ciclista atropelado pelo ônibus está protegido como o passageiro.
+- **Nessa qualidade:** o agente precisa atuar **como agente**. Briga de vizinhos, sem ligação com a função, fica na esfera particular.
+
+:::juris Tema 940 do STF
+A ação por danos causados por agente público deve ser ajuizada contra o **Estado** ou a pessoa jurídica de direito privado prestadora de serviço público, sendo **parte ilegítima** para a ação o **autor do ato**, assegurado o direito de **regresso** contra o responsável nos casos de **dolo ou culpa**.
+:::
+
+:::pegadinha A dupla garantia
+A regra protege **os dois lados**. A **vítima** cobra de quem tem como pagar. O **agente** só responde ao próprio Estado, e se houver dolo ou culpa. Por isso, a ação **direta** contra o policial é extinta por ilegitimidade.
+:::
+
+:::cp me
+Um cidadão sofre dano causado por policial militar em serviço. Segundo o STF, a ação de indenização deve ser proposta contra
+a) o policial, e não contra o Distrito Federal.
+b) o policial e o comandante da unidade.
+c) a associação dos policiais militares.
+d) o Ministério da Justiça.
+e) o Distrito Federal, e não contra o policial.
+= E | É o Tema 940. O Distrito Federal poderá cobrar do policial em ação de regresso, se provar dolo ou culpa.
+:::
+
+:::cp ce
+Empresa privada concessionária de transporte coletivo responde de forma objetiva pelos danos causados a terceiro que não era passageiro.
+= C | Certo. O STF, no Tema 130, estendeu a responsabilidade objetiva das prestadoras de serviço público aos não usuários.
+:::
+
+# Quando o Estado não paga, ou paga menos
+
+O Brasil adota o **risco administrativo**, que admite defesa. Não é o **risco integral**, em que o Estado pagaria sempre.
+
+| Situação | Efeito |
+|---|---|
+| **Culpa exclusiva** da vítima | **exclui** a responsabilidade |
+| **Caso fortuito** ou **força maior** | **exclui** |
+| Fato exclusivo de **terceiro** | **exclui** |
+| **Culpa concorrente** da vítima | **reduz** a indenização |
+
+:::macete Exclusiva exclui, concorrente corta
+Culpa **EXCLU**siva **EXCLU**i. Culpa **CO**ncorrente **CO**rta a conta em partes.
+:::
+
+:::pegadinha Quem prova a excludente
+O **ônus** de provar a excludente é do **Estado**. A vítima não precisa demonstrar que *não* teve culpa.
+:::
+
+- **Dano nuclear** segue regra própria: a responsabilidade **independe de culpa** (art. 21, XXIII, d).
+
+:::cp ce
+A culpa concorrente da vítima exclui a responsabilidade civil do Estado.
+= E | Errado. A culpa concorrente reduz a indenização. O que exclui a responsabilidade é a culpa exclusiva da vítima.
+:::
+
+# Omissão e pessoas sob custódia
+
+Quando o Estado **deixa de agir**, é preciso saber se tinha um **dever específico** de impedir o dano:
+
+| Caso | Resultado | Fonte |
+|---|---|---|
+| **Morte de detento** por descumprimento do dever de proteção | Estado **responde** | **Tema 592** |
+| Preso em condições **degradantes** | **indeniza**, inclusive dano moral | **Tema 365** |
+| Crime praticado por **foragido**, sem ligação **direta** com a fuga | **não** responde | **Tema 362** |
+
+:::exemplo A fuga e o assalto
+Na **mesma noite** da fuga, para conseguir escapar, o preso rouba um carro em frente ao presídio: há ligação **direta**. **Meses** depois, em outra cidade, o foragido comete um assalto: falta o nexo **direto**, e o Estado não responde.
+:::
+
+# A atividade policial
+
+:::juris Tema 1.237 do STF
+O Estado responde, na esfera cível, por **morte ou ferimento** decorrente de **operações de segurança pública**. Cabe ao ente **provar** as excludentes. A **perícia inconclusiva** sobre a origem do disparo **não** basta, sozinha, para afastar a responsabilidade.
+:::
+
+| Situação | Posição do STF |
+|---|---|
+| **Bala perdida** em operação, com perícia inconclusiva | o Estado **responde**, se não provar excludente |
+| **Jornalista** ferido por policiais em manifestação com tumulto | responsabilidade **objetiva** (**Tema 1.055**) |
+| Jornalista que **descumpre** advertência clara sobre área de grave risco | cabe a **excludente** da culpa exclusiva da vítima |
+
+:::exemplo O registro que protege
+Depois de uma troca de tiros, a guarnição **preserva o local**, identifica testemunhas e registra as armas usadas. Além de cumprir a lei, reúne a **prova** de que o Estado vai precisar. Se a origem do disparo ficar no escuro, a dúvida **não** favorece a Administração.
+:::
+
+:::pegadinha Absolvição criminal nem sempre apaga a conta
+A esfera **civil** é independente da penal. Só não se discute mais o que o juízo criminal decidiu sobre a **existência do fato** e a **autoria** (Código Civil, art. 935). Absolvição por **falta de provas** não impede a indenização.
+:::
+
+:::cp ce
+Em operação policial com vítima de disparo, a perícia inconclusiva sobre a origem do tiro afasta, por si só, a responsabilidade do Estado.
+= E | Errado. Segundo o Tema 1.237 do STF, a perícia inconclusiva não é suficiente para afastar a responsabilidade. A prova da excludente cabe ao ente público.
+:::
+
+# Leis, decisões judiciais e prazo
+
+O art. 37, § 6º, alcança sobretudo os atos **administrativos**. Para os outros Poderes, no exercício da função **típica**, a regra muda:
+
+| Origem do dano | Regra |
+|---|---|
+| **Lei** | em regra, **não** gera indenização; exceção conhecida é a lei declarada **inconstitucional** que causou dano |
+| **Decisão judicial** | em regra, **não** gera indenização |
+| **Erro judiciário** | o Estado **indeniza** (art. 5º, LXXV) |
+| **Prisão além do tempo** da sentença | o Estado **indeniza** (art. 5º, LXXV) |
+
+:::exemplo Vinte dias a mais
+A pena de Osvaldo terminou no dia **1º**, e o alvará só foi cumprido no dia **21**, por falha da Administração. Os **vinte dias** a mais geram indenização, por previsão **expressa** da Constituição.
+:::
+
+- **Prazo:** a ação contra a Fazenda Pública prescreve, em regra, em **cinco anos** (Decreto nº 20.910/1932).
+
+:::cp ce
+O Estado indenizará o condenado por erro judiciário e o que ficar preso além do tempo fixado na sentença.
+= C | Certo. É o texto do art. 5º, LXXV, da Constituição, que traz as duas hipóteses.
+:::
+
+# Resumo em pontos-chave
+
+- **Estado:** objetiva, pelo risco administrativo.
+- **Agente:** subjetiva, em regresso.
+- **Prova da vítima:** conduta, dano e nexo.
+- **Ação:** contra o Estado; agente é parte ilegítima.
+- **Exclui:** culpa exclusiva da vítima, força maior e fato de terceiro.
+- **Reduz:** culpa concorrente.
+- **Detento:** Estado responde pela morte e por condições degradantes.
+- **Operação policial:** Estado responde e prova a excludente.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O direito de regresso do Estado contra o agente depende da prova de dolo ou culpa.
+= C | Certo. É a parte final do art. 37, § 6º. Perante o Estado, o agente responde de forma subjetiva.
+:::
+
+:::cp ce
+O Brasil adota, como regra, a teoria do risco integral.
+= E | Errado. A regra é o risco administrativo, que admite excludentes, como a culpa exclusiva da vítima.
+:::
+
+:::cp me
+Durante perseguição, uma viatura atinge um carro estacionado de forma regular. O dono do carro
+a) só será indenizado se provar imprudência do motorista.
+b) será indenizado sem precisar provar culpa do motorista da viatura.
+c) não será indenizado, porque a perseguição era legítima.
+d) deverá processar o motorista da viatura.
+e) só será indenizado se houver condenação criminal.
+= B | A responsabilidade é objetiva, e a legitimidade da perseguição não elimina o dever de reparar o dano de quem nada fez para causá-lo.
+:::
+
+:::cp ce
+O Estado pode ser condenado a indenizar presos mantidos em condições degradantes.
+= C | Certo. É o Tema 365 do STF, que inclui a reparação por danos morais.
+:::
+
+:::cp ce
+Sociedade de economia mista que atua como banco comercial responde pela regra do art. 37, § 6º.
+= E | Errado. O dispositivo alcança as pessoas de direito privado que prestam serviço público. A que explora atividade econômica segue o direito privado.
+:::

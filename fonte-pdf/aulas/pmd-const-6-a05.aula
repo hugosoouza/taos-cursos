@@ -1,0 +1,215 @@
+---
+id: pmd-const-6-a05
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Administração Pública
+etapa: 05
+total: 11
+rotulo: Aula
+titulo: Acumulação de cargos, improbidade administrativa e licitação
+tempo: 60
+objetivos: Resolver casos de acumulação de cargos ; Conhecer as consequências da improbidade ; Diferenciar prescrição da sanção e do ressarcimento ; Entender a exigência de licitação
+cobre: 20838-6:5
+---
+# Introdução
+
+Acumular cargos é como acumular boletos: a Constituição só deixa em **três** casos, e mesmo assim com hora marcada. A aula mostra quais são e aproveita para apresentar mais dois assuntos do art. 37: a **improbidade** e a **licitação**.
+
+A leitura completa das leis de improbidade e de licitação fica para o Direito Administrativo. Aqui interessa a **Constituição**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Acumulação: **2 de professor**, **1 de professor + outro de qualquer natureza**, **2 da saúde**.
+- Sempre com **compatibilidade de horários**.
+- Improbidade: **suspende** direitos políticos, **não cassa**.
+- Só há improbidade com **dolo**.
+- Ressarcimento por improbidade **dolosa:** **imprescritível**.
+:::
+
+# Acumulação de cargos
+
+:::doc Constituição, art. 37, XVI
+XVI - é **vedada** a acumulação **remunerada** de cargos públicos, **exceto**, quando houver **compatibilidade de horários**, observado em qualquer caso o disposto no inciso XI: a) a de **dois** cargos de **professor**; b) a de um cargo de **professor** com outro de **qualquer natureza**; c) a de **dois** cargos ou empregos privativos de profissionais de **saúde**, com profissões regulamentadas [...]
+:::
+
+:::atencao A alínea b mudou
+Até 2025, o professor só podia acumular com cargo **técnico ou científico**. A **Emenda Constitucional nº 138/2025** trocou a expressão por **outro de qualquer natureza**. Questão antiga sobre o tema pode ter gabarito **vencido**.
+:::
+
+| Combinação | Pode? |
+|---|---|
+| Professora do DF + professora de Goiás | **sim** |
+| Professor + **agente administrativo** | **sim**, desde a EC nº 138/2025 |
+| Enfermeira + fisioterapeuta, em dois órgãos | **sim** |
+| Agente administrativo + técnico judiciário | **não** |
+| **Três** cargos, ainda que dois de professor | **não** |
+
+- A proibição alcança **empregos e funções** e toda a administração **indireta**, inclusive subsidiárias (XVII).
+- **Compatibilidade de horários** se verifica no **caso concreto**. Lei que fixe um teto de horas semanais **não** impede, sozinha, a acumulação permitida (Tema **1.081**).
+
+:::macete PP - PQ - SS
+**P**rofessor + **P**rofessor. **P**rofessor + **Q**ualquer um. **S**aúde + **S**aúde.
+:::
+
+:::pegadinha O militar tem regra própria
+O art. **42, § 3º** aplica aos militares dos Estados e do **DF** o inciso XVI, com **prevalência da atividade militar** (EC nº 101/2019). A policial militar pode, por exemplo, ser também **professora** da rede pública, se os horários permitirem e a **escala** vier primeiro.
+:::
+
+:::pegadinha Aposentado também acumula
+Quem recebe **proventos** de aposentadoria pública ou de reserva só pode somar com cargo se os dois forem **acumuláveis** na ativa, se o novo for **eletivo** ou se for em **comissão** (§ 10).
+:::
+
+:::cp ce
+É permitida a acumulação de um cargo de professor com outro de qualquer natureza, havendo compatibilidade de horários.
+= C | Certo. É a redação do art. 37, XVI, b, dada pela Emenda Constitucional nº 138/2025.
+:::
+
+:::cp me
+Assinale a alternativa que apresenta acumulação permitida, havendo compatibilidade de horários.
+a) Dois cargos de agente administrativo.
+b) Um cargo de auditor e um emprego em sociedade de economia mista.
+c) Três cargos de professor.
+d) Dois cargos de enfermeira em hospitais públicos.
+e) Um cargo de técnico judiciário e um de agente de trânsito.
+= D | É o art. 37, XVI, c: dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.
+:::
+
+# Improbidade administrativa
+
+:::doc Constituição, art. 37, § 4º
+Os atos de improbidade administrativa importarão a **suspensão dos direitos políticos**, a **perda da função pública**, a **indisponibilidade dos bens** e o **ressarcimento ao erário**, na forma e gradação previstas em lei, **sem prejuízo da ação penal** cabível.
+:::
+
+:::macete SUPERI
+**SU**spensão dos direitos políticos, **PE**rda da função, **R**essarcimento e **I**ndisponibilidade dos bens.
+:::
+
+| Consequência | Cuidado |
+|---|---|
+| **Suspensão** dos direitos políticos | **não** é perda nem cassação |
+| **Perda** da função pública | **não** é suspensão da função |
+| **Indisponibilidade** dos bens | medida para **garantir** o ressarcimento, e não uma pena |
+| **Ressarcimento** | devolve o prejuízo causado |
+
+| Espécie (Lei nº 8.429/1992) | Exemplo |
+|---|---|
+| **Enriquecimento ilícito** (art. 9º) | receber propina para não autuar |
+| **Prejuízo ao erário** (art. 10) | vender bem público por preço muito baixo, de propósito |
+| Violação de **princípios** (art. 11) | fraudar concurso para favorecer alguém |
+
+:::pegadinha Sem dolo, sem improbidade
+Desde a **Lei nº 14.230/2021**, as três espécies exigem **dolo**. O erro por **descuido** pode gerar outras responsabilidades, e **não** é improbidade. O STF confirmou a exigência no **Tema 1.199**.
+:::
+
+:::pegadinha Trocar suspensão por perda
+Duas palavras decidem a questão: direitos políticos se **suspendem**, e função pública se **perde**. O item que inverte está errado.
+:::
+
+- A sentença de improbidade é **civil**. O mesmo fato pode gerar **ação penal**, processo **disciplinar** e ação de **improbidade**.
+
+:::cp ce
+Os atos de improbidade administrativa importam a cassação dos direitos políticos.
+= E | Errado. O art. 37, § 4º, prevê suspensão. A cassação de direitos políticos é vedada pelo art. 15 da Constituição.
+:::
+
+:::cp ce
+A conduta apenas culposa do agente público, sem dolo, configura ato de improbidade que causa prejuízo ao erário.
+= E | Errado. Depois da Lei nº 14.230/2021, todas as espécies exigem dolo, o que o STF reafirmou no Tema 1.199.
+:::
+
+# Prescrição e ressarcimento
+
+:::doc Constituição, art. 37, § 5º
+A lei estabelecerá os prazos de prescrição para ilícitos praticados por qualquer agente, servidor ou não, que causem prejuízos ao erário, **ressalvadas** as respectivas ações de **ressarcimento**.
+:::
+
+| Pretensão | Prescreve? | Fonte |
+|---|---|---|
+| Aplicar as **sanções** da improbidade | **sim**, em **8 anos** | Lei nº 8.429/1992, art. 23 |
+| Ressarcimento por improbidade **dolosa** | **não** | **Tema 897** |
+| Reparação por ilícito **civil** comum | **sim** | **Tema 666** |
+
+:::exemplo O acidente com a viatura
+Um **particular** bate na viatura por distração. É ilícito **civil** comum: a ação para cobrar o conserto **prescreve**. Já o servidor que **desviou** dinheiro da compra de viaturas, de propósito, pode ser cobrado pelo prejuízo **a qualquer tempo**.
+:::
+
+:::cp me
+Segundo o STF, é imprescritível a ação de ressarcimento ao erário fundada
+a) em qualquer ilícito civil.
+b) em acidente de trânsito sem dolo.
+c) na prática de ato doloso de improbidade administrativa.
+d) em descumprimento culposo de contrato.
+e) em erro de cálculo da folha de pagamento.
+= C | É o Tema 897. Para o ilícito civil comum, vale o Tema 666, que reconhece a prescrição.
+:::
+
+# Licitação na Constituição
+
+:::doc Constituição, art. 37, XXI
+XXI - **ressalvados** os casos especificados na legislação, as **obras, serviços, compras e alienações** serão contratados mediante processo de **licitação pública** que assegure **igualdade de condições** a todos os concorrentes [...], o qual somente permitirá as exigências de **qualificação técnica e econômica indispensáveis** à garantia do cumprimento das obrigações.
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Regra** | licitar |
+| **Exceção** | contratação **direta**, só nos casos da **lei** |
+| **Normas gerais** | **União** (art. 22, XXVII): hoje, a **Lei nº 14.133/2021** |
+| **Exigências** ao concorrente | só as **indispensáveis** |
+| **Estatais** | estatuto próprio, a **Lei nº 13.303/2016** (art. 173, § 1º, III) |
+
+:::exemplo Exigência que afasta
+O edital para fornecer **cadernos** exige que a empresa tenha **sede em Brasília** e **vinte anos** de mercado. As duas condições não são indispensáveis para entregar cadernos e quebram a **igualdade** entre os concorrentes.
+:::
+
+:::cp ce
+A Constituição obriga a Administração a licitar em todos os casos, sem exceção.
+= E | Errado. O art. 37, XXI, ressalva os casos especificados na legislação, em que a contratação direta é admitida.
+:::
+
+# Resumo em pontos-chave
+
+- **Acumulação:** professor + professor; professor + qualquer; saúde + saúde.
+- **Condição:** compatibilidade de horários.
+- **Militar do DF:** mesma regra, com prevalência da atividade militar.
+- **Improbidade:** suspensão, perda, indisponibilidade e ressarcimento.
+- **Dolo:** sempre exigido.
+- **Sanção:** prescreve em 8 anos. **Ressarcimento doloso:** imprescritível.
+- **Licitação:** regra, com exceções em lei.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A proibição de acumular alcança empregos e funções em sociedades de economia mista.
+= C | Certo. É o art. 37, XVII, que inclui autarquias, fundações, empresas públicas, subsidiárias e sociedades controladas pelo poder público.
+:::
+
+:::cp ce
+A condenação por improbidade impede a ação penal pelo mesmo fato.
+= E | Errado. O art. 37, § 4º, ressalva a ação penal cabível. As esferas são independentes.
+:::
+
+:::cp me
+Entre as consequências da improbidade previstas na Constituição está
+a) a prisão administrativa.
+b) a perda da nacionalidade.
+c) a cassação da aposentadoria do cônjuge.
+d) a proibição de votar por toda a vida.
+e) a perda da função pública.
+= E | Ela está no art. 37, § 4º, com a suspensão dos direitos políticos, a indisponibilidade dos bens e o ressarcimento.
+:::
+
+:::cp ce
+Aplicam-se aos militares do Distrito Federal as hipóteses constitucionais de acumulação de cargos, com prevalência da atividade militar.
+= C | Certo. É o art. 42, § 3º, incluído pela Emenda Constitucional nº 101/2019.
+:::
+
+:::cp ce
+Na licitação, a Administração pode fazer exigências de qualificação que considere convenientes, ainda que dispensáveis.
+= E | Errado. O art. 37, XXI, só permite exigências indispensáveis à garantia do cumprimento das obrigações.
+:::

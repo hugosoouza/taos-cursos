@@ -1,0 +1,223 @@
+---
+id: pmd-const-6-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Administração Pública
+etapa: 09
+total: 11
+rotulo: Aula
+titulo: Servidores públicos I: a previdência do art. 40
+tempo: 60
+objetivos: Identificar quem pertence ao regime próprio ; Diferenciar as modalidades de aposentadoria ; Reconhecer as regras diferenciadas ; Separar a aposentadoria do civil da inatividade do militar
+cobre: 20838-6:9
+---
+# Introdução
+
+Falar de aposentadoria com quem ainda nem tomou posse parece adiantado. A Constituição discorda: dedica ao assunto um dos seus artigos mais compridos, o **40**, reescrito tantas vezes que já merecia, ele mesmo, uma aposentadoria.
+
+A boa notícia é que dá para dominar o essencial com algumas idades e três modalidades. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Regime próprio:** só para **cargo efetivo**.
+- **Comissionado puro**, **temporário** e **empregado:** Regime **Geral**.
+- **União:** **62** anos, mulher; **65** anos, homem.
+- **Compulsória:** **75** anos (LC nº 152/2015).
+- **Militar** não entra no art. 40: tem sistema próprio.
+:::
+
+# Regime próprio e Regime Geral
+
+:::doc Constituição, art. 40, caput
+O **regime próprio** de previdência social dos servidores titulares de **cargos efetivos** terá caráter **contributivo e solidário**, mediante contribuição do respectivo **ente federativo**, de servidores **ativos**, de **aposentados** e de **pensionistas**, observados critérios que preservem o **equilíbrio financeiro e atuarial**.
+:::
+
+| Quem | Regime |
+|---|---|
+| Servidor de cargo **efetivo** | **próprio** (RPPS), onde houver |
+| **Exclusivamente** em cargo em **comissão** | **Geral** (RGPS) |
+| **Temporário** e detentor de **mandato** sem cargo efetivo | **Geral** |
+| **Empregado** público | **Geral** |
+| **Militar** | sistema de **proteção social** próprio |
+
+- **Contributivo:** todos pagam. **Solidário:** quem já se aposentou também contribui, sobre a parte que supera o limite do Regime Geral (§ 18).
+- Cada ente só pode ter **um** regime próprio. É **proibido** criar **novos** (§§ 20 e 22).
+
+:::pegadinha Efetivo em comissão continua no regime próprio
+A regra do Regime Geral alcança quem ocupa **exclusivamente** cargo em comissão. O servidor **efetivo** nomeado para chefiar um setor **permanece** no regime próprio.
+:::
+
+:::cp ce
+O ocupante exclusivamente de cargo em comissão é vinculado ao regime próprio de previdência.
+= E | Errado. O art. 40, § 13, manda aplicar a ele o Regime Geral de Previdência Social.
+:::
+
+:::cp ce
+O regime próprio de previdência tem caráter contributivo e solidário.
+= C | Certo. É o art. 40, caput, que prevê a contribuição do ente, dos servidores ativos, dos aposentados e dos pensionistas.
+:::
+
+# As três modalidades
+
+| Modalidade | Requisito | Proventos |
+|---|---|---|
+| **Incapacidade permanente** | sem possibilidade de **readaptação**; reavaliação **periódica** | na forma da lei do ente |
+| **Compulsória** | **75** anos, na forma da LC nº 152/2015 | **proporcionais** ao tempo de contribuição |
+| **Voluntária** | idade mínima, tempo de contribuição e demais requisitos em lei | na forma da lei do ente |
+
+| Voluntária | Mulher | Homem |
+|---|---|---|
+| **União** | **62** anos | **65** anos |
+| **Estados, DF e Municípios** | idade fixada por **emenda** à Constituição estadual ou à **Lei Orgânica** | idem |
+
+:::macete Sessenta e dois, sessenta e cinco, setenta e cinco
+**62** ela, **65** ele, **75** todo mundo. Na última, ninguém pergunta se a pessoa quer.
+:::
+
+:::exemplo Primeiro, a readaptação
+Um motorista efetivo perde parte da visão e não pode mais dirigir. Antes de aposentar, a Administração verifica se ele pode ser **readaptado** em cargo compatível, com a **mesma remuneração** (art. 37, § 13). Só se isso for impossível vem a aposentadoria por **incapacidade permanente**.
+:::
+
+:::pegadinha A idade do DF não está na Constituição Federal
+Os números **62** e **65** valem para a **União**. No DF, quem fixa a idade é a **Lei Orgânica**, por **emenda**. O item que diz que as idades são *iguais para todos os entes, por força do art. 40*, está errado.
+:::
+
+:::cp me
+No âmbito da União, a aposentadoria voluntária do servidor exige idade mínima de
+a) 62 anos, se mulher, e 65 anos, se homem.
+b) 55 anos, se mulher, e 60 anos, se homem.
+c) 60 anos, se mulher, e 65 anos, se homem.
+d) 65 anos, para ambos.
+e) 62 anos, para ambos.
+= A | É o art. 40, § 1º, III, com a redação da EC nº 103/2019. Também são exigidos o tempo de contribuição e os demais requisitos legais.
+:::
+
+:::cp ce
+A aposentadoria compulsória é concedida com proventos proporcionais ao tempo de contribuição.
+= C | Certo. É o art. 40, § 1º, II. A Lei Complementar nº 152/2015 fixou a idade em setenta e cinco anos.
+:::
+
+# Quem tem regra diferente
+
+É **proibido** adotar critérios diferenciados, **salvo** nos casos que a própria Constituição lista:
+
+| Grupo | Regra | Base |
+|---|---|---|
+| Servidor com **deficiência** | idade e tempo em **lei complementar** do ente | § 4º-A |
+| **Policial**, agente **penitenciário** e **socioeducativo** | idade e tempo em **lei complementar** do ente | § 4º-B |
+| Exposto a **agentes nocivos** à saúde | idade e tempo em **lei complementar** do ente | § 4º-C |
+| **Professor** da educação **infantil, fundamental e média** | **menos 5 anos** na idade | § 5º |
+| **Agente comunitário de saúde** e de **combate às endemias** | **57** (mulher) e **60** (homem), com **25** anos de contribuição e atividade | § 5º-A, EC nº 140/2026 |
+
+:::pegadinha Professor universitário não entra
+A redução de **cinco** anos vale para a educação **básica**: infantil, fundamental e médio. Quem dá aula na **universidade** segue a regra geral.
+:::
+
+:::pegadinha Policial do § 4º-B é o civil
+O § 4º-B alcança as polícias dos incisos **I a IV** do art. 144: federal, rodoviária federal, ferroviária federal e **civis**, além das polícias **legislativas**. A **Polícia Militar** está no inciso **V** e fica fora.
+:::
+
+:::cp ce
+O professor de universidade pública tem a idade para aposentadoria reduzida em cinco anos.
+= E | Errado. O art. 40, § 5º, limita a redução ao magistério na educação infantil e nos ensinos fundamental e médio.
+:::
+
+# Outras regras do art. 40
+
+| Assunto | Regra |
+|---|---|
+| **Limite** do benefício | teto do **Regime Geral**, com **previdência complementar** (§§ 2º e 14) |
+| **Mais de uma** aposentadoria no regime próprio | **vedada**, salvo cargos **acumuláveis** (§ 6º) |
+| **Tempo fictício** | **proibido** (§ 10) |
+| **Teto** do art. 37, XI | também limita os **proventos** (§ 11) |
+| **Abono de permanência** | para quem **já pode** se aposentar e **continua** trabalhando (§ 19) |
+| **Pensão por morte** | lei do ente; pode ser **mais favorável** se o policial morrer **em razão da função** (§ 7º, EC nº 142/2026) |
+
+:::exemplo Quem fica ganha
+Dona Nair já preencheu os requisitos da aposentadoria **voluntária** e quer continuar. A lei do ente pode dar a ela um **abono** de até o valor da **contribuição** previdenciária que paga. O benefício termina quando ela chega à idade da **compulsória**.
+:::
+
+:::macete Aposentou, saiu
+A aposentadoria com tempo de contribuição de cargo, emprego ou função pública **rompe o vínculo** que gerou esse tempo (art. 37, § 14). Ninguém se aposenta e continua no mesmo cargo.
+:::
+
+:::cp me
+O servidor que completou os requisitos da aposentadoria voluntária e decide continuar em atividade poderá receber
+a) seguro-desemprego.
+b) pensão por morte.
+c) disponibilidade remunerada.
+d) tempo de contribuição fictício.
+e) abono de permanência.
+= E | É o art. 40, § 19. O abono corresponde, no máximo, ao valor da contribuição previdenciária do servidor.
+:::
+
+# E o policial militar?
+
+- A PM **não** se *aposenta* pelo art. 40. O militar passa para a **reserva remunerada** ou é **reformado**.
+- As normas **gerais** sobre inatividade e pensão das polícias militares são da **União** (art. 22, XXI).
+- Aos **pensionistas** dos militares aplica-se a **lei específica** do ente (art. 42, § 2º).
+- O tempo de contribuição em um regime vale no outro, com **contagem recíproca**. Quem foi do INSS e entrou na PMDF **não** perde o que contribuiu.
+
+:::cp ce
+Os policiais militares do Distrito Federal aposentam-se pelas idades previstas no art. 40, § 1º, da Constituição.
+= E | Errado. Eles são militares, e não servidores civis de cargo efetivo. Seguem regras próprias de reserva e reforma.
+:::
+
+# Resumo em pontos-chave
+
+- **RPPS:** cargo efetivo; contributivo e solidário.
+- **Comissão pura, temporário e emprego:** Regime Geral.
+- **Incapacidade:** só se não couber readaptação.
+- **Compulsória:** 75 anos, proventos proporcionais.
+- **Voluntária na União:** 62 e 65 anos.
+- **Professor da educação básica:** menos 5 anos.
+- **Abono de permanência:** até o valor da contribuição.
+- **Militar:** reserva e reforma, fora do art. 40.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A Constituição veda a contagem de tempo de contribuição fictício.
+= C | Certo. É o art. 40, § 10, que proíbe a lei de estabelecer qualquer forma de contagem desse tipo.
+:::
+
+:::cp ce
+Um Município que não possui regime próprio de previdência pode criá-lo a qualquer momento.
+= E | Errado. O art. 40, § 22, com a redação da EC nº 103/2019, veda a instituição de novos regimes próprios.
+:::
+
+:::cp ce
+Os aposentados do regime próprio não contribuem para o custeio da previdência.
+= E | Errado. O caput do art. 40 inclui os aposentados e pensionistas entre os contribuintes. A contribuição incide sobre o que excede o limite do Regime Geral.
+:::
+
+:::cp me
+A aposentadoria por incapacidade permanente depende de o servidor
+a) ter mais de sessenta anos.
+b) ter dez anos de efetivo exercício.
+c) não poder ser readaptado.
+d) ter sofrido acidente em serviço.
+e) ocupar cargo de chefia.
+= C | O art. 40, § 1º, I, exige que ele seja insuscetível de readaptação e prevê avaliações periódicas das condições que motivaram o benefício.
+:::
+
+:::cp ce
+É possível receber duas aposentadorias de regime próprio, quando decorrentes de cargos acumuláveis na forma da Constituição.
+= C | Certo. É a ressalva do art. 40, § 6º. Fora desses casos, a percepção de mais de uma aposentadoria do regime próprio é vedada.
+:::
+
+:::cp me
+Vincula-se ao Regime Geral de Previdência Social o
+a) servidor efetivo da União nomeado para função de confiança.
+b) policial militar da ativa.
+c) servidor efetivo do Distrito Federal em estágio probatório.
+d) ocupante exclusivamente de cargo em comissão.
+e) servidor efetivo afastado para mandato de Prefeito.
+= D | É o art. 40, § 13. O servidor efetivo continua no regime próprio mesmo em função de confiança, em estágio probatório ou em mandato eletivo.
+:::
