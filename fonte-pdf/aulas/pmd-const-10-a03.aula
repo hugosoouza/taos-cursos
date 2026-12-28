@@ -1,0 +1,205 @@
+---
+id: pmd-const-10-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Funções Essenciais à Justiça
+etapa: 03
+total: 5
+rotulo: Aula
+titulo: Ministério Público III: funções, investigação e controle da polícia
+tempo: 60
+objetivos: Conhecer as funções do art. 129 ; Entender a investigação criminal pelo MP ; Aplicar o controle externo da atividade policial ; Diferenciar inquérito civil e inquérito policial
+cobre: 20838-10:3
+---
+# Introdução
+
+O policial prende, o delegado investiga, o Promotor **acusa**. Só que o Promotor também pode bater à porta do batalhão, pedir documentos e perguntar como aquela arma foi usada. É o **controle externo** da atividade policial, previsto na própria Constituição.
+
+Esta aula fecha o Ministério Público com o art. **129**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Ação penal pública:** **privativa** do MP.
+- **Ação civil pública:** **não** é exclusiva.
+- **Controle externo** da atividade policial: MP, na forma da **lei complementar**.
+- MP pode **investigar** crimes, com **limites** fixados pelo STF.
+- **Vedado:** representar judicialmente **entidade pública**.
+:::
+
+# As funções do art. 129
+
+| Inciso | Função |
+|---|---|
+| **I** | promover, **privativamente**, a **ação penal pública** |
+| **II** | zelar pelo respeito dos Poderes Públicos aos **direitos** da Constituição |
+| **III** | promover o **inquérito civil** e a **ação civil pública** |
+| **IV** | promover ação de **inconstitucionalidade** e representação para **intervenção** |
+| **V** | defender em juízo as populações **indígenas** |
+| **VI** | expedir **notificações** e requisitar informações e documentos |
+| **VII** | exercer o **controle externo** da atividade **policial** |
+| **VIII** | requisitar **diligências** e a **instauração de inquérito** policial |
+| **IX** | outras funções **compatíveis** |
+
+- O rol é **exemplificativo**: o inciso IX admite outras funções.
+
+:::pegadinha O que o MP não pode fazer
+O inciso IX **veda** a **representação judicial** e a **consultoria jurídica** de entidades públicas. Defender o Estado em juízo é tarefa da **Advocacia Pública**.
+:::
+
+:::cp ce
+Compete ao Ministério Público a representação judicial e a consultoria jurídica das entidades públicas.
+= E | Errado. O art. 129, IX, veda expressamente essas atividades, que cabem à Advocacia Pública (arts. 131 e 132).
+:::
+
+# Ação penal e ação civil
+
+| | **Ação penal pública** | **Ação civil pública** |
+|---|---|---|
+| Base | art. 129, **I** | art. 129, **III** |
+| Exclusiva do MP? | **sim**, privativa | **não** (§ 1º) |
+| Quem mais pode | a vítima, se o MP perder o **prazo** (art. 5º, LIX) | **Defensoria**, entes públicos e associações, entre outros |
+| Protege | a sociedade, contra o **crime** | patrimônio público, meio ambiente, interesses **difusos** e **coletivos** |
+
+| | **Inquérito policial** | **Inquérito civil** |
+|---|---|---|
+| Quem conduz | **delegado** de polícia | **só** o **Ministério Público** |
+| Apura | **infração penal** | lesão a interesse **difuso** ou **coletivo** |
+| Pode resultar em | **ação penal** | **ação civil pública** |
+| É obrigatório? | não | não |
+
+:::macete Ação penal, um dono; ação civil, vários
+A **penal pública** é **privativa** do MP. A **civil pública** tem **vários** legitimados. O **inquérito civil**, porém, é **só** do MP.
+:::
+
+:::exemplo Vazamento no córrego
+Uma empresa despeja produto químico em um córrego do DF. A Polícia Civil apura o **crime** em inquérito **policial**. O MP abre inquérito **civil** para a **reparação** do dano ambiental. Os dois podem correr ao **mesmo tempo**.
+:::
+
+:::cp ce
+A legitimidade do Ministério Público para a ação civil pública impede a de terceiros.
+= E | Errado. O art. 129, § 1º, afirma o contrário: a legitimação do Ministério Público não impede a de terceiros nas mesmas hipóteses.
+:::
+
+:::cp me
+É função privativa do Ministério Público, conforme o art. 129 da Constituição, promover a ação
+a) civil pública.
+b) popular.
+c) penal privada.
+d) de mandado de segurança coletivo.
+e) penal pública.
+= E | É o art. 129, I. A ação popular cabe ao cidadão, e a ação civil pública tem outros legitimados.
+:::
+
+# O MP pode investigar crime?
+
+Pode. O STF reconheceu esse poder no **Tema 184** e, em **2024**, detalhou as condições na **ADI 2.943**.
+
+:::juris STF, ADI 2.943 (maio de 2024): condições da investigação pelo MP
+A atribuição é **concorrente** com a da polícia. O MP deve **comunicar** imediatamente ao **juiz** a instauração e o encerramento, observar os mesmos **prazos** do inquérito policial e pedir **autorização judicial** para prorrogar. Devem ser respeitados os direitos do investigado e as prerrogativas dos **advogados**.
+:::
+
+| Situação | O que o STF exige |
+|---|---|
+| Suspeita de crime por **agente de segurança pública** | decisão **motivada** sobre instaurar a investigação |
+| **Morte** ou **ferimento grave** por arma de fogo usada por esses agentes | decisão **motivada** sobre instaurar a investigação |
+| MP **deixa** de investigar, apesar de representação | também precisa **motivar** |
+
+:::exemplo Confronto com morte
+Em uma ocorrência, um suspeito morre por disparo de policial militar. O caso será apurado, e o **Ministério Público** precisa decidir, com **fundamentação**, se instaura investigação própria. O policial tem direito a advogado e ao acesso às provas já documentadas.
+:::
+
+:::pegadinha O MP não preside inquérito policial
+O MP **requisita** a instauração e as diligências. Quem **preside** o inquérito policial é o **delegado**. Quando investiga diretamente, o MP usa **procedimento próprio**, e não o inquérito policial.
+:::
+
+:::cp ce
+O Ministério Público pode conduzir investigação criminal própria sem comunicar o fato ao Poder Judiciário.
+= E | Errado. Na ADI 2.943, o STF exigiu a comunicação imediata ao juiz competente, na instauração e no encerramento.
+:::
+
+# Controle externo da atividade policial
+
+:::doc Lei Complementar nº 75/1993, art. 9º
+O Ministério Público da União exercerá o **controle externo** da atividade policial por meio de medidas **judiciais e extrajudiciais**, podendo: I - ter **livre ingresso** em estabelecimentos policiais ou prisionais; II - ter acesso a quaisquer documentos relativos à **atividade-fim** policial; III - **representar** à autoridade competente [...] para prevenir ou corrigir ilegalidade ou abuso de poder; IV - **requisitar** [...] instauração de inquérito policial [...]; V - promover a ação penal por **abuso de poder**.
+:::
+
+| O controle externo **é** | O controle externo **não é** |
+|---|---|
+| fiscalização da **legalidade** | chefia da polícia |
+| acesso a documentos da **atividade-fim** | gestão de férias, escala e compras |
+| medida contra **abuso** e **omissão** | punição **disciplinar** aplicada pelo MP |
+
+- No DF, quem o exerce sobre a polícia local é o **MPDFT** (art. 150, IV).
+- A prisão de qualquer pessoa por autoridade **federal** ou do **DF** deve ser **comunicada imediatamente** ao MP (art. 10).
+- Desde a **EC nº 142/2026**, as guardas e **polícias municipais** também se sujeitam ao controle externo do MP (art. 144, § 8º-B).
+
+:::macete Atividade-fim, sim; atividade-meio, não
+**Fim:** abordagem, prisão, uso de arma. **Meio:** férias, compras, escala. O controle externo mira o **fim**.
+:::
+
+:::exemplo Visita sem aviso
+Um Promotor do **MPDFT** chega à unidade policial sem avisar e pede para ver as celas e os registros das prisões do dia. O ingresso é **livre**, e os documentos são da **atividade-fim**. O policial de serviço deve permitir o acesso.
+:::
+
+:::cp ce
+O controle externo da atividade policial torna o Ministério Público superior hierárquico das polícias.
+= E | Errado. O controle é de legalidade. As polícias militares, civis e penais subordinam-se ao Governador (art. 144, § 6º).
+:::
+
+:::cp me
+No exercício do controle externo da atividade policial, o membro do Ministério Público da União pode
+a) aplicar punição disciplinar ao policial.
+b) definir a escala de serviço da unidade.
+c) presidir o inquérito policial em andamento.
+d) ter livre ingresso em estabelecimentos policiais ou prisionais.
+e) nomear o Comandante-Geral da Polícia Militar.
+= D | É o art. 9º, I, da Lei Complementar nº 75/1993. A punição disciplinar cabe à própria corporação.
+:::
+
+# Resumo em pontos-chave
+
+- **Privativa:** ação penal pública.
+- **Não exclusiva:** ação civil pública. **Exclusivo:** inquérito civil.
+- **Vedado:** representar entidade pública.
+- **Investigação:** possível, com comunicação ao juiz e prazos.
+- **Mortes por agentes de segurança:** decisão motivada do MP.
+- **Controle externo:** legalidade da atividade-fim, sem hierarquia.
+- **No DF:** exercido pelo MPDFT.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Ministério Público pode requisitar diligências investigatórias e a instauração de inquérito policial.
+= C | Certo. É o art. 129, VIII, que exige a indicação dos fundamentos jurídicos da manifestação.
+:::
+
+:::cp ce
+O inquérito civil pode ser instaurado por delegado de polícia.
+= E | Errado. O inquérito civil é instrumento do Ministério Público (art. 129, III). O delegado conduz o inquérito policial.
+:::
+
+:::cp me
+As funções institucionais previstas no art. 129 da Constituição formam rol
+a) taxativo, sem possibilidade de ampliação por lei.
+b) exemplificativo, incluída a consultoria jurídica de entes públicos.
+c) exemplificativo, admitidas outras funções compatíveis com a finalidade da instituição.
+d) taxativo, restrito à matéria criminal.
+e) dependente de regulamentação do Presidente da República.
+= C | É o inciso IX, que veda apenas a representação judicial e a consultoria jurídica de entidades públicas.
+:::
+
+:::cp ce
+Cabe ao Ministério Público defender judicialmente os direitos e interesses das populações indígenas.
+= C | Certo. É o art. 129, V. As próprias comunidades também podem ingressar em juízo (art. 232).
+:::
+
+:::cp ce
+As polícias municipais, criadas na forma da Constituição, estão livres do controle externo do Ministério Público.
+= E | Errado. O art. 144, § 8º-B, incluído pela Emenda Constitucional nº 142/2026, sujeita guardas e polícias municipais a esse controle.
+:::

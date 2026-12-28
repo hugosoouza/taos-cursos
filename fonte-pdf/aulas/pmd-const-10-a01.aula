@@ -1,0 +1,216 @@
+---
+id: pmd-const-10-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Funções Essenciais à Justiça
+etapa: 01
+total: 5
+rotulo: Aula
+titulo: Ministério Público I: princípios, estrutura e autonomia
+tempo: 60
+objetivos: Definir o Ministério Público ; Aplicar os princípios institucionais ; Conhecer os ramos do MP ; Entender a posição do MPDFT
+cobre: 20838-10:1
+---
+# Introdução
+
+A Justiça não anda sozinha: alguém precisa **acusar**, alguém precisa **defender**, alguém precisa falar pelo **Estado** e alguém precisa atender quem **não pode pagar**. São as **funções essenciais à Justiça**, e a mais presente na rotina policial é o **Ministério Público**.
+
+São três aulas. Nesta, os arts. **127 e 128**: o que ele é e como se organiza. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Defende a **ordem jurídica**, o **regime democrático** e os interesses **sociais** e **individuais indisponíveis**.
+- Princípios: **unidade**, **indivisibilidade** e **independência funcional**.
+- **MPU:** quatro ramos. O **MPDFT** é um deles.
+- Autonomia **funcional**, **administrativa** e **financeira**.
+- **Não** pertence a nenhum dos três Poderes.
+:::
+
+# As quatro funções essenciais
+
+| Função | Fala em nome de | Arts. |
+|---|---|---|
+| **Ministério Público** | **sociedade** | 127 a 130-A |
+| **Advocacia Pública** | **Estado** (União, Estados, DF) | 131 e 132 |
+| **Advocacia** privada | **cliente** | 133 |
+| **Defensoria Pública** | **necessitados** | 134 |
+
+:::doc Constituição, art. 127, caput
+O Ministério Público é instituição **permanente**, **essencial à função jurisdicional do Estado**, incumbindo-lhe a defesa da **ordem jurídica**, do **regime democrático** e dos interesses **sociais** e **individuais indisponíveis**.
+:::
+
+- **Permanente:** não pode ser extinto nem esvaziado.
+- **Individual indisponível:** direito de que a pessoa **não** pode abrir mão, como a **vida** e a **saúde**.
+
+:::pegadinha Interesse individual, só o indisponível
+O MP defende direito **individual** quando ele é **indisponível** ou tem relevância **social**. Cobrança de aluguel entre dois vizinhos é assunto de **advogado**, e não de Promotor.
+:::
+
+:::exemplo O remédio e o vizinho
+O MP pode pedir que o Estado forneça **tratamento** a uma criança: saúde é direito **indisponível**. Não pode propor ação para que o vizinho pague o conserto do **portão** de alguém.
+:::
+
+:::cp ce
+Incumbe ao Ministério Público a defesa dos interesses individuais disponíveis de qualquer cidadão.
+= E | Errado. O art. 127 menciona os interesses sociais e os individuais indisponíveis. O interesse disponível cabe ao próprio titular, por meio de advogado.
+:::
+
+:::cp ce
+O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado.
+= C | Certo. É o art. 127, caput. Ele não integra o Poder Judiciário, embora atue perante os seus órgãos.
+:::
+
+# Os princípios institucionais
+
+| Princípio | Significado | Na prática |
+|---|---|---|
+| **Unidade** | os membros de cada MP formam **um só** órgão, sob uma só chefia | quem atua é a **instituição** |
+| **Indivisibilidade** | um membro pode **substituir** o outro, conforme a lei | o Promotor de férias é substituído no mesmo processo |
+| **Independência funcional** | cada membro atua conforme a **lei** e a sua **consciência** | o chefe não dita o parecer |
+
+:::macete UII
+**U**nidade, **I**ndivisibilidade, **I**ndependência funcional: **UII**, como o som da sirene. São os mesmos três da **Defensoria Pública**.
+:::
+
+:::pegadinha Hierarquia só administrativa
+O Procurador-Geral chefia a **administração**: férias, lotação, orçamento. **Não** manda no **conteúdo** da manifestação do Promotor.
+:::
+
+:::exemplo Dois Promotores, duas opiniões
+Um Promotor denuncia o réu. Outro, que assume o caso, convence-se da inocência e pede a **absolvição**. As duas posições são válidas: a **indivisibilidade** permite a troca, e a **independência** permite a opinião diferente.
+:::
+
+- A doutrina e o STF reconhecem ainda o princípio do **promotor natural**: ninguém escolhe um Promotor sob medida para determinado caso. A atribuição vem de regras **prévias**.
+
+:::cp me
+O princípio que permite a substituição de um membro do Ministério Público por outro no mesmo processo, na forma da lei, é o da
+a) independência funcional.
+b) indivisibilidade.
+c) vitaliciedade.
+d) inamovibilidade.
+e) inafastabilidade.
+= B | O art. 127, § 1º, traz três princípios: unidade, indivisibilidade e independência funcional. A inamovibilidade e a vitaliciedade são garantias dos membros.
+:::
+
+:::cp ce
+O Procurador-Geral pode determinar o conteúdo da manifestação do Promotor em um processo.
+= E | Errado. A independência funcional (art. 127, § 1º) impede a interferência. A chefia tem natureza administrativa.
+:::
+
+# Os ramos
+
+| Ministério Público da **União** | Atua perante |
+|---|---|
+| **MPF** (Federal) | Justiça Federal, STJ e STF |
+| **MPT** (Trabalho) | Justiça do Trabalho |
+| **MPM** (Militar) | Justiça Militar da **União** |
+| **MPDFT** (DF e Territórios) | Justiça do **DF** |
+
+| Ministério Público dos **Estados** | Atua perante |
+|---|---|
+| Um em **cada** Estado | Justiça **Estadual** |
+
+:::macete FTMD
+**F**ederal, **T**rabalho, **M**ilitar e **D**istrito Federal: *Fiz Tudo no Mesmo Dia*. Quatro ramos, um só **MPU**.
+:::
+
+:::pegadinha Não existe Ministério Público Eleitoral próprio
+A função **eleitoral** é exercida por membros de **outros** ramos, sobretudo do **MPF** e dos MPs **estaduais**. Não há ramo nem concurso próprio, e o art. **128** não o menciona.
+:::
+
+:::pegadinha O MPDFT não é do DF
+Apesar do nome, o **MPDFT** pertence ao Ministério Público da **União**. A União o **organiza e mantém** (art. 21, XIII). O Governador do DF não o chefia nem paga a sua folha.
+:::
+
+:::exemplo Quem recebe o seu flagrante
+Prisão em flagrante por **roubo** em Samambaia: **MPDFT**. **Moeda falsa** no Plano Piloto: **MPF**. Crime **militar** de soldado do **Exército**: **MPM**. Crime **militar** de soldado da **PMDF**: **MPDFT**, que atua na Auditoria Militar do DF.
+:::
+
+:::cp ce
+O Ministério Público do Distrito Federal e Territórios integra o Ministério Público da União.
+= C | Certo. É o art. 128, I, d. A União o organiza e o mantém, conforme o art. 21, XIII.
+:::
+
+:::cp me
+Compõe o Ministério Público da União, de acordo com o art. 128 da Constituição, o Ministério Público
+a) Militar.
+b) Eleitoral.
+c) junto ao Tribunal de Contas da União.
+d) dos Estados.
+e) da Fazenda Nacional.
+= A | O Ministério Público da União compreende o Federal, o do Trabalho, o Militar e o do Distrito Federal e Territórios.
+:::
+
+# A autonomia
+
+| Autonomia | O que permite |
+|---|---|
+| **Funcional** | atuar **sem ordem** de outro Poder |
+| **Administrativa** | gerir o seu pessoal e **propor** ao Legislativo a criação de cargos |
+| **Financeira** | elaborar a **proposta orçamentária**, nos limites da **LDO** |
+
+- Se **não** enviar a proposta no prazo, o Executivo usa os valores da lei orçamentária **vigente**, ajustados (§ 4º).
+- Se enviar **fora** dos limites, o Executivo faz os **ajustes** (§ 5º).
+
+:::macete Igual ao Judiciário
+As regras de orçamento do MP são **iguais** às do art. **99**. Estudou uma, sabe a outra.
+:::
+
+:::exemplo Um quarto Poder?
+O MP **não** é um quarto Poder: a Constituição só reconhece **três** (art. 2º). Também não é órgão do Executivo. É uma instituição **autônoma**, com estrutura própria.
+:::
+
+- **MP junto aos Tribunais de Contas** (art. 130): tem as garantias e vedações dos membros do MP, mas é um órgão **à parte**, ligado à estrutura do próprio Tribunal de Contas. **Não** integra o MPU nem os MPs dos Estados.
+
+:::cp ce
+O Ministério Público pode propor ao Poder Legislativo a criação de seus cargos e serviços auxiliares.
+= C | Certo. É o art. 127, § 2º, que lhe assegura autonomia funcional e administrativa.
+:::
+
+# Resumo em pontos-chave
+
+- **Defende:** ordem jurídica, democracia, interesses sociais e individuais indisponíveis.
+- **Princípios:** unidade, indivisibilidade e independência funcional.
+- **MPU:** MPF, MPT, MPM e MPDFT.
+- **MPDFT:** da União, e não do DF.
+- **Autonomia:** funcional, administrativa e financeira.
+- **Orçamento:** proposta própria, dentro da LDO.
+- **MP de Contas:** órgão à parte.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional.
+= C | Certo. É o art. 127, § 1º. A Constituição atribui os mesmos princípios à Defensoria Pública (art. 134, § 4º).
+:::
+
+:::cp ce
+O Ministério Público junto ao Tribunal de Contas da União é um dos ramos do Ministério Público da União.
+= E | Errado. O art. 128, I, não o inclui. O art. 130 apenas estende aos seus membros direitos, vedações e forma de investidura.
+:::
+
+:::cp me
+Cabe à instituição de que trata o art. 127 da Constituição a defesa
+a) dos interesses patrimoniais disponíveis dos particulares.
+b) judicial da União nas execuções fiscais.
+c) dos servidores públicos em causas salariais individuais.
+d) do regime democrático.
+e) dos necessitados em ações de despejo.
+= D | O Ministério Público defende a ordem jurídica, o regime democrático e os interesses sociais e individuais indisponíveis.
+:::
+
+:::cp ce
+O Ministério Público é órgão auxiliar do Poder Executivo.
+= E | Errado. Trata-se de instituição permanente e autônoma, que não se subordina a nenhum dos Poderes.
+:::
+
+:::cp ce
+O Ministério Público elabora a sua proposta orçamentária dentro dos limites da lei de diretrizes orçamentárias.
+= C | Certo. É o art. 127, § 3º, regra semelhante à que vale para os tribunais (art. 99, § 1º).
+:::
