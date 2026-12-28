@@ -1,0 +1,206 @@
+---
+id: pmd-pen-12-a10
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Lei de Abuso de Autoridade (Lei nº 13.869/2019)
+etapa: 10
+total: 11
+rotulo: Aula
+titulo: Fraude na diligência, prova ilícita e investigação sem indício (arts. 23 a 29)
+tempo: 60
+objetivos: Diferenciar a fraude do art. 23 da fraude processual comum ; Reconhecer o crime do art. 24 ; Aplicar as regras da prova ilícita ; Identificar a investigação sem indício e a divulgação abusiva
+cobre: 975-12:10
+---
+# Introdução
+
+Mudar a posição de um cone na rua é arrumar o trânsito. Mudar a posição de uma arma no local do crime é outra história, e a perícia costuma gostar de histórias com **começo, meio e fim** que combinem com a cena.
+
+Esta aula trata dos artigos que protegem a **verdade da apuração**: não alterar a cena, não usar prova ilegal, não abrir investigação do nada e não expor a intimidade de quem é investigado. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Art. 23**: inovar **artificiosamente** o estado de lugar, coisa ou pessoa. **1 a 4 anos**.
+- **Art. 24**: forçar hospital a **admitir** pessoa **já morta** para alterar local ou momento do crime. **1 a 4 anos**.
+- **Art. 25**: obter prova por meio **manifestamente ilícito**, ou **usá-la** sabendo da ilicitude. **1 a 4 anos**.
+- **Art. 27**: instaurar investigação **sem qualquer indício**. **6 meses a 2 anos**.
+- **Art. 28**: divulgar gravação **sem relação** com a prova. **1 a 4 anos**.
+- **Art. 29**: informação **falsa** sobre procedimento. **6 meses a 2 anos**.
+:::
+
+# Mexer na cena
+
+:::doc Lei nº 13.869/2019, art. 23
+Art. 23. **Inovar artificiosamente**, no curso de **diligência, de investigação ou de processo**, o estado de **lugar, de coisa ou de pessoa**, com o fim de **eximir-se de responsabilidade** ou de **responsabilizar criminalmente alguém** ou **agravar-lhe a responsabilidade**:
+Pena - detenção, de **1 (um) a 4 (quatro) anos**, e multa.
+Parágrafo único. Incorre na mesma pena quem pratica a conduta com o intuito de:
+I - eximir-se de responsabilidade **civil ou administrativa** por excesso praticado no curso de diligência;
+II - **omitir** dados ou informações ou divulgar dados ou informações **incompletos** para **desviar o curso** da investigação, da diligência ou do processo.
+:::
+
+**Inovar artificiosamente** é modificar com **artifício**, para enganar. Recolher uma arma para evitar que alguém a pegue, registrando o fato, não é artifício. **Plantar** uma arma na mão do suspeito é.
+
+| Ponto | Fraude processual (CP, art. 347) | Art. 23 da Lei nº 13.869/2019 |
+|---|---|---|
+| Autor | **qualquer pessoa** | **agente público**, com abuso do poder |
+| Momento | pendência de processo civil ou administrativo, ou para efeito em processo **penal**, ainda que não iniciado | curso de **diligência, investigação ou processo** |
+| Finalidade | induzir a erro **juiz ou perito** | livrar-se de responsabilidade, incriminar ou agravar |
+| Pena | detenção, 3 meses a 2 anos, e multa, em **dobro** se o efeito for no processo penal | detenção, **1 a 4 anos**, e multa |
+
+:::exemplo A arma que apareceu depois
+Depois de um disparo desnecessário, Márcio, policial, coloca uma faca ao lado da pessoa ferida para simular uma ameaça. Altera o **estado do lugar**, no curso da diligência, para **eximir-se de responsabilidade**. É o art. 23, sem prejuízo do crime cometido com o disparo.
+:::
+
+:::cp me
+Um policial danifica a própria viatura após uma abordagem para simular resistência e, assim, escapar de punição administrativa por excesso. A conduta
+a) é atípica, pois o objetivo era evitar somente punição administrativa.
+b) ajusta-se ao art. 23, parágrafo único, I, da Lei nº 13.869/2019.
+c) ajusta-se ao art. 24, por envolver a cena do fato.
+d) ajusta-se ao art. 27, por falta de indício.
+e) só seria crime se houvesse processo judicial em curso.
+= B | O parágrafo único, I, inclui o intuito de eximir-se de responsabilidade civil ou administrativa por excesso em diligência. O artigo não exige processo judicial.
+:::
+
+# A internação de quem já morreu
+
+:::doc Lei nº 13.869/2019, art. 24
+Art. 24. Constranger, sob **violência ou grave ameaça**, funcionário ou empregado de **instituição hospitalar** pública ou privada a **admitir para tratamento** pessoa cujo **óbito já tenha ocorrido**, com o fim de **alterar local ou momento** de crime, prejudicando sua apuração:
+Pena - detenção, de **1 (um) a 4 (quatro) anos**, e multa, **além da pena correspondente à violência**.
+:::
+
+O artigo é específico. O agente leva ao hospital uma pessoa **já morta** e força a entrada como paciente, para que a morte pareça ter ocorrido ali ou mais tarde. A pena da violência **soma**.
+
+Levar ao hospital alguém **gravemente ferido**, com chance de vida, é **socorro**, e é dever. Falta o constrangimento e falta a intenção de alterar a cena.
+
+:::cp ce
+Levar ao hospital pessoa ferida, ainda com sinais vitais, para que receba atendimento configura o crime do art. 24 se ela morrer no caminho.
+= E | Errado. O tipo exige óbito já ocorrido, constrangimento com violência ou grave ameaça e o fim de alterar local ou momento do crime. O socorro de boa-fé é dever do policial.
+:::
+
+# Prova por caminho proibido
+
+:::doc Lei nº 13.869/2019, art. 25
+Art. 25. Proceder à **obtenção de prova**, em procedimento de **investigação ou fiscalização**, por meio **manifestamente ilícito**:
+Pena - detenção, de **1 (um) a 4 (quatro) anos**, e multa.
+Parágrafo único. Incorre na mesma pena quem **faz uso** de prova, em desfavor do investigado ou fiscalizado, com **prévio conhecimento** de sua ilicitude.
+:::
+
+São duas condutas independentes: **obter** e **usar**. Quem usa precisa **saber antes** que a prova é ilícita.
+
+O adjetivo **manifestamente** protege a zona de dúvida. Uma busca que divide opiniões nos tribunais não é manifestamente ilícita. Grampear um telefone **sem ordem judicial** é.
+
+:::atencao Interceptação tem crime próprio
+Interceptar comunicação telefônica, de informática ou telemática, ou promover **escuta ambiental**, sem autorização judicial ou com objetivo não autorizado em lei, é crime do art. **10** da Lei nº **9.296/1996**, com **reclusão de 2 a 4 anos** e multa. A redação atual desse artigo veio da própria Lei nº 13.869/2019. Pela especialidade, ele prevalece quando a prova ilícita é a **interceptação**.
+:::
+
+:::cp me
+Um agente recebe de um colega uma prova que sabe ter sido obtida mediante invasão ilegal de domicílio e a utiliza contra o investigado, para prejudicá-lo. Segundo a Lei nº 13.869/2019, ele
+a) responde pelo uso da prova com prévio conhecimento da ilicitude.
+b) não responde, porque não participou da obtenção.
+c) responde apenas se a prova for determinante para a condenação.
+d) responde somente na esfera disciplinar.
+e) não responde, se comunicar a origem depois da sentença.
+= A | O art. 25, parágrafo único, pune o uso, contra o investigado ou fiscalizado, de prova cuja ilicitude o agente já conhecia. Obter e usar são condutas separadas.
+:::
+
+# Investigar por investigar
+
+:::doc Lei nº 13.869/2019, art. 27
+Art. 27. **Requisitar instauração** ou **instaurar** procedimento investigatório de infração penal ou administrativa, em desfavor de alguém, **à falta de qualquer indício** da prática de crime, de ilícito funcional ou de infração administrativa:
+Pena - detenção, de **6 (seis) meses a 2 (dois) anos**, e multa.
+Parágrafo único. **Não há crime** quando se tratar de **sindicância** ou **investigação preliminar sumária**, **devidamente justificada**.
+:::
+
+Abrir investigação exige um **ponto de partida**. Não é preciso certeza, que só vem depois, mas é preciso **algum indício**.
+
+E a **denúncia anônima**? Ela pode dar início a uma **verificação preliminar**, exatamente a hipótese que o parágrafo único protege. Encontrado algo concreto, instaura-se o procedimento.
+
+| Situação | Há crime do art. 27? |
+|---|---|
+| Inquérito aberto para perseguir desafeto, **sem indício algum** | **sim** |
+| **Sindicância** justificada para verificar denúncia | **não** |
+| Investigação com indícios que depois se mostram **insuficientes** | **não** |
+
+:::cp ce
+A instauração de sindicância devidamente justificada, para verificar notícia ainda incerta de irregularidade, não configura o crime do art. 27 da Lei nº 13.869/2019.
+= C | Certo. O parágrafo único exclui expressamente a sindicância e a investigação preliminar sumária, desde que justificadas.
+:::
+
+# Expor e mentir
+
+:::doc Lei nº 13.869/2019, arts. 28 e 29
+Art. 28. **Divulgar gravação** ou trecho de gravação **sem relação com a prova** que se pretenda produzir, expondo a **intimidade** ou a **vida privada** ou ferindo a **honra** ou a **imagem** do investigado ou acusado:
+Pena - detenção, de **1 (um) a 4 (quatro) anos**, e multa.
+Art. 29. Prestar **informação falsa** sobre procedimento judicial, policial, fiscal ou administrativo com o fim de **prejudicar interesse de investigado**:
+Pena - detenção, de **6 (seis) meses a 2 (dois) anos**, e multa.
+:::
+
+No art. 28, a gravação pode ter sido **legal**. O crime está em divulgar a parte que **nada tem a ver** com a prova. Uma interceptação autorizada sobre tráfico captou a conversa em que o investigado fala de seu tratamento médico. Vazar esse trecho expõe a vida privada sem servir à apuração.
+
+No art. 29, o agente **mente** sobre o procedimento. Exemplo: informar ao empregador que o investigado **já foi denunciado**, sabendo que não foi, para que perca o emprego.
+
+:::pegadinha Omissão de dados não está no art. 29
+O parágrafo único do art. 29, que tratava de **omissão** de dado, foi **vetado**. O artigo pune a informação **falsa**. A omissão de dados para desviar a investigação, ligada à inovação artificiosa, aparece no art. **23, parágrafo único, II**.
+:::
+
+:::cp me
+Divulgar trecho de gravação legalmente obtida, sem relação com a prova pretendida, expondo a vida privada do investigado para humilhá-lo, corresponde
+a) a fato atípico, pois a gravação foi autorizada pelo juiz.
+b) ao art. 10 da Lei nº 9.296/1996, por interceptação sem ordem.
+c) ao art. 27 da Lei nº 13.869/2019.
+d) ao art. 24 da Lei nº 13.869/2019.
+e) ao art. 28 da Lei nº 13.869/2019.
+= E | A legalidade da gravação não autoriza divulgar trecho alheio à prova. O art. 28 protege intimidade, vida privada, honra e imagem do investigado ou acusado.
+:::
+
+# Resumo em pontos-chave
+
+| Artigo | Ideia central | Pena |
+|---|---|---|
+| **23** | adulterar cena, coisa ou pessoa | **1 a 4 anos** |
+| **24** | forçar internação de pessoa morta | **1 a 4 anos**, mais a da violência |
+| **25** | obter ou usar prova ilícita | **1 a 4 anos** |
+| **27** | investigar sem indício algum | 6 meses a 2 anos |
+| **28** | divulgar gravação alheia à prova | **1 a 4 anos** |
+| **29** | informação falsa sobre procedimento | 6 meses a 2 anos |
+
+- O art. **26** foi vetado.
+- Sindicância justificada **não** é crime.
+- Interceptação ilegal: art. 10 da Lei nº 9.296/1996.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Policial coloca droga na mochila de um rapaz, durante a abordagem, para que ele seja preso. À luz da Lei nº 13.869/2019, a conduta
+a) é apenas falta de identificação ao preso.
+b) é instauração de investigação sem indício.
+c) é inovação artificiosa com o fim de responsabilizar criminalmente alguém.
+d) é informação falsa sobre procedimento.
+e) não é crime, se o rapaz for solto na audiência de custódia.
+= C | O art. 23 pune inovar o estado de coisa ou pessoa para incriminar alguém. A soltura posterior não apaga o crime, e outros delitos podem concorrer.
+:::
+
+:::cp ce
+Os arts. 27 e 29 da Lei nº 13.869/2019 têm pena de detenção de 6 meses a 2 anos e multa.
+= C | Certo. As duas penas coincidem. Os arts. 23, 24, 25 e 28 têm pena de 1 a 4 anos.
+:::
+
+:::cp ce
+Para o crime do art. 25, parágrafo único, basta que a ilicitude da prova seja descoberta pelo agente depois de utilizá-la.
+= E | Errado. A lei exige prévio conhecimento da ilicitude por quem faz uso da prova.
+:::
+
+:::cp me
+Não configura crime do art. 27 da Lei nº 13.869/2019
+a) o inquérito instaurado, por vingança, sem qualquer indício.
+b) a requisição de inquérito, sem qualquer indício, para prejudicar rival.
+c) o processo disciplinar aberto, por capricho, sem indício de ilícito funcional.
+d) a investigação preliminar sumária devidamente justificada.
+e) a instauração de procedimento contra desafeto que o agente sabe estar fora de suspeita.
+= D | O parágrafo único afasta o crime na sindicância e na investigação preliminar sumária justificadas. As outras situações reúnem falta de indício e finalidade específica.
+:::

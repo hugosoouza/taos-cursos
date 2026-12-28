@@ -1,0 +1,218 @@
+---
+id: pmd-pen-12-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Lei de Abuso de Autoridade (Lei nº 13.869/2019)
+etapa: 06
+total: 11
+rotulo: Aula
+titulo: Prisão ilegal, condução coercitiva e comunicações (arts. 9º, 10 e 12)
+tempo: 60
+objetivos: Aplicar o art. 9º às privações de liberdade fora da lei ; Identificar a condução coercitiva criminosa ; Memorizar as comunicações do art. 12 e seus prazos ; Reconhecer o atraso ilegal na soltura
+cobre: 975-12:6
+---
+# Introdução
+
+Prender é um dos atos mais fortes que o Estado pratica, e a lei cuida de cada etapa: **por que** a pessoa foi presa, **quem** foi avisado, **que papel** ela recebeu e **quando** a porta deve abrir de novo. Os arts. **9º, 10 e 12** acompanham esse percurso, do começo ao alvará de soltura.
+
+Para o policial, são artigos de rotina. Um aviso esquecido por preguiça parece detalhe. Um aviso escondido por maldade é crime. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Art. 9º**: decretar privação de liberdade em **manifesta desconformidade** com a lei. **1 a 4 anos**.
+- **Art. 10**: condução coercitiva **manifestamente descabida** ou **sem prévia intimação** ao juízo. **1 a 4 anos**.
+- **Art. 12**: falhas de **comunicação**, **nota de culpa** e **soltura**. **6 meses a 2 anos**.
+- Nota de culpa: **24 horas**. Família: **imediatamente**.
+:::
+
+# Privação de liberdade fora da lei
+
+:::doc Lei nº 13.869/2019, art. 9º
+Art. 9º **Decretar** medida de privação da liberdade em **manifesta desconformidade** com as hipóteses legais:
+Pena - detenção, de **1 (um) a 4 (quatro) anos**, e multa.
+Parágrafo único. Incorre na mesma pena a **autoridade judiciária** que, dentro de prazo razoável, deixar de:
+I - **relaxar** a prisão manifestamente ilegal;
+II - **substituir** a prisão preventiva por medida cautelar diversa ou de conceder **liberdade provisória**, quando manifestamente cabível;
+III - deferir liminar ou ordem de **habeas corpus**, quando manifestamente cabível.
+:::
+
+A Constituição (art. **5º, LXI**) só admite prisão em **flagrante delito** ou por **ordem escrita e fundamentada** da autoridade judiciária competente, salvo **transgressão militar** ou **crime propriamente militar**. Fora dessas portas, a privação de liberdade é ilegal.
+
+A palavra **manifesta** funciona como filtro. Não basta a prisão ser discutível: a ilegalidade precisa ser **evidente**. E, como em todo crime da lei, soma-se a finalidade específica do art. 1º.
+
+| Parte do artigo | Quem pratica |
+|---|---|
+| **Caput** (decretar) | quem determina a privação de liberdade. Parte da doutrina reserva o verbo à autoridade com poder de **decretar** prisão |
+| **Parágrafo único** | somente a **autoridade judiciária** |
+
+:::juris O caput aplicado a quem prendeu na rua
+A 1ª Turma Criminal do TJDFT manteve, em 2025, a condenação de um **policial penal** pelo art. **9º, caput**, e pelo art. **13, II**, por prender e constranger uma moradora, sem justificativa idônea, em discussão de condomínio (processo nº 0701020-74.2023.8.07.0012). O caso mostra que a discussão doutrinária sobre o verbo não livrou o agente que determinou, por conta própria, a prisão ilegal.
+:::
+
+A antiga **prisão para averiguação**, em que alguém é levado para ver se tem alguma pendência, não tem base legal. Conduzir a pessoa à força, sem flagrante e sem ordem, é privação de liberdade ilegal.
+
+:::cp ce
+Levar alguém preso apenas para averiguar se há algo contra ele é medida admitida quando a pessoa está sem documentos.
+= E | Errado. A Constituição restringe a prisão ao flagrante, à ordem judicial e às hipóteses militares. A falta de documentos, por si só, não cria hipótese de prisão.
+:::
+
+:::cp me
+Um juiz, informado de que uma prisão é manifestamente ilegal, deixa de relaxá-la por prazo irrazoável, com a finalidade de prejudicar o preso, seu desafeto. Essa conduta
+a) não configura crime, porque a lei não alcança magistrados.
+b) configura apenas crime de desobediência.
+c) configura crime do art. 9º, parágrafo único, da Lei nº 13.869/2019.
+d) configura crime do art. 12, por falta de comunicação.
+e) só seria crime se o juiz tivesse decretado a prisão.
+= C | O parágrafo único dirige-se à autoridade judiciária que, em prazo razoável, deixa de relaxar a prisão manifestamente ilegal. A finalidade de prejudicar completa o tipo.
+:::
+
+# Condução coercitiva
+
+:::doc Lei nº 13.869/2019, art. 10
+Art. 10. **Decretar** a condução coercitiva de **testemunha ou investigado** manifestamente **descabida** ou **sem prévia intimação** de comparecimento ao juízo:
+Pena - detenção, de **1 (um) a 4 (quatro) anos**, e multa.
+:::
+
+São **duas** formas: a condução que não cabia e a que foi ordenada sem a intimação que deveria vir antes.
+
+| Pessoa | Situação da condução coercitiva |
+|---|---|
+| **Testemunha** | possível se, **intimada**, não comparecer **sem motivo justificado** (CPP, art. 218) |
+| **Investigado ou réu**, para **interrogatório** | **incompatível** com a Constituição, segundo o STF |
+
+Nas **ADPFs 395 e 444**, julgadas em **14 de junho de 2018**, o STF declarou, por 6 votos a 5, que a expressão **para o interrogatório**, do art. 260 do CPP, não foi recepcionada. O investigado tem direito ao **silêncio** e não pode ser arrastado para um ato do qual pode escolher não participar.
+
+:::pegadinha A testemunha ainda pode ser conduzida
+A decisão do STF tratou do **interrogatório** de investigados e réus. A **testemunha** continua obrigada a comparecer e pode ser conduzida se faltar sem justificativa, **depois de intimada**.
+:::
+
+:::cp me
+Sobre a condução coercitiva, assinale a alternativa correta.
+a) O investigado pode ser conduzido à força para ser interrogado, se faltar.
+b) A testemunha regularmente intimada que falta sem justificativa pode ser conduzida.
+c) A condução de testemunha dispensa intimação prévia.
+d) O STF proibiu toda condução coercitiva, inclusive de testemunhas.
+e) O art. 10 da Lei nº 13.869/2019 protege apenas as testemunhas.
+= B | O art. 218 do CPP permite a condução da testemunha intimada e faltosa. O STF afastou a condução do investigado e do réu para interrogatório, e o art. 10 protege testemunha e investigado.
+:::
+
+# As comunicações da prisão
+
+:::doc Lei nº 13.869/2019, art. 12, caput e incisos I a III
+Art. 12. Deixar **injustificadamente** de comunicar **prisão em flagrante** à autoridade judiciária **no prazo legal**:
+Pena - detenção, de **6 (seis) meses a 2 (dois) anos**, e multa.
+Parágrafo único. Incorre na mesma pena quem:
+I - deixa de comunicar, **imediatamente**, a execução de prisão **temporária ou preventiva** à autoridade judiciária que a decretou;
+II - deixa de comunicar, **imediatamente**, a prisão de qualquer pessoa e o **local** onde se encontra à sua **família** ou à **pessoa por ela indicada**;
+III - deixa de entregar ao preso, no prazo de **24 (vinte e quatro) horas**, a **nota de culpa**, assinada pela autoridade, com o motivo da prisão e os nomes do condutor e das testemunhas;
+:::
+
+Os deveres já existiam no Código de Processo Penal. O art. **306** manda comunicar a prisão **imediatamente** ao juiz, ao Ministério Público e à família ou pessoa indicada. Em até **24 horas**, o auto de prisão vai ao juiz e a **nota de culpa** é entregue ao preso, mediante **recibo**.
+
+| Dever | Prazo | Destinatário |
+|---|---|---|
+| Comunicar o **flagrante** | **prazo legal** (imediata, com o auto em até 24 horas) | juiz |
+| Comunicar a execução de **temporária** ou **preventiva** | **imediatamente** | juiz **que a decretou** |
+| Comunicar a prisão e o **local** | **imediatamente** | família ou **pessoa indicada** |
+| Entregar a **nota de culpa** | **24 horas** | o próprio **preso** |
+
+A nota de culpa traz três informações: **motivo** da prisão, nome do **condutor** e nomes das **testemunhas**. O condutor costuma ser o policial que apresentou o preso, o que torna o documento bem próximo da sua rotina.
+
+:::atencao A palavra injustificadamente
+O caput exige falta de justificativa. Pane comprovada no sistema, registrada e resolvida em seguida, é diferente de **esconder** a prisão. Sem finalidade específica, a demora pode ser falta funcional, mas não este crime.
+:::
+
+:::cp ce
+A nota de culpa deve ser entregue ao preso em até 24 horas e conter o motivo da prisão e os nomes do condutor e das testemunhas.
+= C | Certo. É o que preveem o art. 12, parágrafo único, III, da Lei nº 13.869/2019 e o art. 306, § 2º, do CPP.
+:::
+
+:::cp me
+Um agente, por vingança, deixa de informar à família do preso que ele foi detido e onde se encontra. A conduta
+a) é crime do art. 12, pois a comunicação à família deve ser imediata.
+b) é lícita, pois a comunicação é devida apenas ao juiz.
+c) é lícita durante as primeiras 24 horas.
+d) é crime do art. 9º, por se tratar de prisão ilegal.
+e) só seria crime se o preso fosse menor de idade.
+= A | O parágrafo único, II, exige comunicação imediata da prisão e do local à família ou à pessoa indicada. O prazo de 24 horas é o da nota de culpa.
+:::
+
+# O atraso na soltura
+
+:::doc Lei nº 13.869/2019, art. 12, parágrafo único, IV
+IV - **prolonga** a execução de pena privativa de liberdade, de prisão temporária, de prisão preventiva, de medida de segurança ou de internação, deixando, **sem motivo justo e excepcionalíssimo**, de executar o **alvará de soltura** imediatamente após recebido ou de promover a soltura do preso quando **esgotado o prazo** judicial ou legal.
+:::
+
+São duas portas de saída: chegou o **alvará** ou **acabou o prazo**. Nas duas, a soltura é **imediata**. O motivo que justifica atraso precisa ser **justo e excepcionalíssimo**, superlativo que a própria lei escolheu.
+
+O segundo caso aparece na **prisão temporária**. A Lei nº 13.869/2019 mudou a Lei nº **7.960/1989**:
+
+- o **mandado** passa a trazer a duração da prisão e o **dia** em que o preso deve ser libertado;
+- terminado o prazo, o responsável pela custódia **solta sem esperar nova ordem** do juiz, salvo se já comunicado da prorrogação ou da preventiva;
+- o **dia do cumprimento** do mandado **entra** na contagem.
+
+:::exemplo Contando a temporária
+Mandado de prisão temporária de **5 dias**, cumprido em **10 de junho**. O dia 10 já conta. A contagem é 10, 11, 12, 13 e **14 de junho**. Sem prorrogação nem preventiva comunicada, o preso deve ser posto em liberdade ao fim desse prazo, **sem alvará**.
+:::
+
+
+:::cp ce
+Vencido o prazo da prisão temporária, o preso só pode ser solto depois que o juiz expedir alvará de soltura.
+= E | Errado. O art. 2º, § 7º, da Lei nº 7.960/1989 manda soltar imediatamente, independentemente de nova ordem, salvo comunicação de prorrogação ou de prisão preventiva.
+:::
+
+# Resumo em pontos-chave
+
+- Art. **9º**: ilegalidade **manifesta** na privação de liberdade. O parágrafo único é só para a **autoridade judiciária**.
+- Art. **10**: condução descabida ou **sem intimação**. Investigado não é conduzido para interrogatório (ADPFs 395 e 444).
+- Art. **12**: juiz, família e nota de culpa em **24 horas**.
+- Soltura: **imediata** com o alvará ou com o fim do prazo.
+- Temporária: conta o dia do cumprimento e termina **sem** nova ordem.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Constitui crime punido com detenção de 1 a 4 anos e multa
+a) deixar de entregar a nota de culpa em 24 horas.
+b) deixar de comunicar a prisão à família do preso.
+c) deixar de comunicar o flagrante ao juiz no prazo legal.
+d) decretar a condução coercitiva de investigado manifestamente descabida.
+e) deixar de cumprir imediatamente o alvará de soltura.
+= D | O art. 10 tem pena de 1 a 4 anos. As outras condutas estão no art. 12, cuja pena é de 6 meses a 2 anos.
+:::
+
+:::cp me
+Uma prisão temporária de cinco dias foi cumprida em 3 de março. Incluído o dia do cumprimento, o último dia do prazo é
+a) 5 de março.
+b) 6 de março.
+c) 7 de março.
+d) 8 de março.
+e) 9 de março.
+= C | A Lei nº 7.960/1989, art. 2º, § 8º, manda incluir o dia do cumprimento. Os cinco dias são 3, 4, 5, 6 e 7 de março.
+:::
+
+:::cp ce
+Os crimes do parágrafo único do art. 9º da Lei nº 13.869/2019 podem ser praticados por qualquer policial.
+= E | Errado. O dispositivo se dirige à autoridade judiciária que deixa de relaxar prisão, conceder liberdade ou deferir habeas corpus em prazo razoável.
+:::
+
+:::cp ce
+A execução de prisão preventiva deve ser comunicada imediatamente à autoridade judiciária que a decretou.
+= C | Certo. É o dever previsto no art. 12, parágrafo único, I, cuja omissão, com finalidade específica, configura crime.
+:::
+
+:::cp me
+Recebido o alvará de soltura, um agente de custódia, por não gostar do preso, só o liberta três dias depois, sem qualquer motivo que justifique o atraso. A conduta corresponde ao crime de
+a) decretar condução coercitiva descabida, previsto no art. 10.
+b) impedir o envio de pedido do preso ao juiz, previsto no art. 19.
+c) deixar de identificar-se ao preso, previsto no art. 16.
+d) divulgar gravação sem relação com a prova, previsto no art. 28.
+e) prolongar a execução da prisão, previsto no art. 12, parágrafo único, IV.
+= E | O inciso IV pune quem deixa de executar imediatamente o alvará de soltura, sem motivo justo e excepcionalíssimo. O capricho do agente completa a finalidade específica.
+:::

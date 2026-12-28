@@ -1,0 +1,212 @@
+---
+id: pmd-pen-12-a08
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Lei de Abuso de Autoridade (Lei nº 13.869/2019)
+etapa: 08
+total: 11
+rotulo: Aula
+titulo: Direitos do preso: identificação, interrogatório, advogado e cela (arts. 16 a 21)
+tempo: 60
+objetivos: Aplicar o dever de identificação do art. 16 ; Resolver casos de interrogatório noturno ; Proteger os pedidos do preso e a entrevista com o advogado ; Reconhecer a custódia irregular do art. 21
+cobre: 975-12:8
+---
+# Introdução
+
+O preso pergunta: com quem estou falando? A resposta correta é o **nome** do policial. A resposta criminosa é inventar um, ainda que o nome falso renda gargalhada no plantão.
+
+Esta aula reúne os artigos que cuidam do preso **depois** da captura: quem o prendeu, a que horas pode ser interrogado, se consegue falar com o juiz e com o advogado e em que cela fica. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Art. 16**: não se identificar, ou identificar-se **falsamente**, ao preso. **6 meses a 2 anos**.
+- **Art. 18**: interrogatório no **repouso noturno**, salvo **flagrante** ou consentimento com **assistência**. **6 meses a 2 anos**.
+- **Art. 19**: segurar o pedido do preso ao **juiz**. **1 a 4 anos**.
+- **Art. 20**: impedir a entrevista **pessoal e reservada** com o advogado. **6 meses a 2 anos**.
+- **Art. 21**: presos de **ambos os sexos** na mesma cela. **1 a 4 anos**.
+:::
+
+# Quem me prendeu?
+
+:::doc Lei nº 13.869/2019, art. 16
+Art. 16. Deixar de **identificar-se** ou identificar-se **falsamente** ao preso por ocasião de sua **captura** ou quando deva fazê-lo durante sua **detenção ou prisão**:
+Pena - detenção, de **6 (seis) meses a 2 (dois) anos**, e multa.
+Parágrafo único. Incorre na mesma pena quem, como responsável por **interrogatório** em sede de procedimento investigatório de infração penal, deixa de identificar-se ao preso ou atribui a si mesmo falsa **identidade, cargo ou função**.
+:::
+
+O artigo dá força penal a uma garantia da Constituição, art. **5º, LXIV**: o preso tem direito à identificação dos **responsáveis por sua prisão** ou por seu **interrogatório policial**.
+
+| Momento | Quem deve se identificar | Condutas puníveis |
+|---|---|---|
+| **Captura** | quem prende | calar ou mentir sobre a identidade |
+| **Detenção ou prisão** | quem tiver o dever de fazê-lo | calar ou mentir sobre a identidade |
+| **Interrogatório** | o responsável pelo ato | calar ou mentir sobre **identidade, cargo ou função** |
+
+O texto fala em **preso**. Quem apenas pede informação na rua não é o destinatário do art. 16. Recusar-se a dizer o nome a um cidadão comum pode ser falta disciplinar, conforme as normas da corporação.
+
+:::exemplo O delegado que não era delegado
+Durante o interrogatório, um investigador se apresenta como **delegado** para impressionar o preso e obter vantagem na apuração. Deu o próprio nome, mas atribuiu a si **cargo falso**. O parágrafo único cobre essa mentira.
+:::
+
+:::cp ce
+O agente que, para prejudicar o preso, informa nome falso no momento da captura pode cometer crime de abuso de autoridade.
+= C | Certo. A identificação falsa na captura é uma das condutas do art. 16. A intenção de prejudicar preenche a finalidade específica do art. 1º.
+:::
+
+# Interrogatório no repouso noturno
+
+:::doc Lei nº 13.869/2019, art. 18
+Art. 18. Submeter o preso a **interrogatório policial** durante o período de **repouso noturno**, **salvo** se capturado em **flagrante delito** ou se ele, **devidamente assistido**, **consentir** em prestar declarações:
+Pena - detenção, de **6 (seis) meses a 2 (dois) anos**, e multa.
+:::
+
+A regra impede vencer o preso pelo **cansaço**. Existem **duas** exceções, e basta uma delas:
+
+| Exceção | Exige consentimento? | Exige assistência? |
+|---|---|---|
+| **Flagrante delito** | **não** | a lei não condiciona esta hipótese ao consentimento |
+| **Consentimento** do preso | **sim** | **sim**, ele deve estar **devidamente assistido** |
+
+A lei **não definiu** a que horas começa e termina o repouso noturno. O art. 22 traz horários, **21h e 5h**, mas para outro assunto: o cumprimento de **mandado de busca e apreensão domiciliar**. Parte da doutrina usa esses horários como referência também aqui. Se o enunciado disser que o art. 18 **fixa** horário, está errado.
+
+:::pegadinha Consentir sozinho não basta
+O preso por **mandado**, às 2h da manhã, diz que aceita falar, sem advogado nem defensor. A exceção exige que ele esteja **devidamente assistido**. O consentimento isolado não satisfaz a lei.
+:::
+
+:::cp me
+Um homem foi preso em flagrante às 23h30 e interrogado na delegacia à 1h, com ciência de seus direitos. Quanto ao art. 18 da Lei nº 13.869/2019, o interrogatório
+a) é permitido, porque a captura ocorreu em flagrante delito.
+b) é criminoso, porque a lei proíbe qualquer interrogatório à noite.
+c) só seria permitido com autorização judicial.
+d) só seria permitido se o preso pagasse fiança.
+e) é criminoso, porque a lei fixa o horário das 6h às 18h.
+= A | O flagrante é uma das exceções do art. 18. O artigo não fixa horário nem exige autorização do juiz.
+:::
+
+:::cp ce
+O preso por força de mandado pode ser interrogado durante o repouso noturno se consentir e estiver devidamente assistido.
+= C | Certo. É a segunda exceção do art. 18, que reúne consentimento e assistência.
+:::
+
+# O pedido que não chega ao juiz
+
+:::doc Lei nº 13.869/2019, art. 19
+Art. 19. **Impedir ou retardar, injustificadamente**, o envio de **pleito de preso** à autoridade judiciária competente para a apreciação da **legalidade de sua prisão** ou das **circunstâncias de sua custódia**:
+Pena - detenção, de **1 (um) a 4 (quatro) anos**, e multa.
+Parágrafo único. Incorre na mesma pena o **magistrado** que, ciente do impedimento ou da demora, deixa de tomar as providências tendentes a saná-lo ou, não sendo competente para decidir sobre a prisão, deixa de enviar o pedido à autoridade judiciária que o seja.
+:::
+
+O preso escreve ao juiz para dizer que a prisão é ilegal ou que está sem remédio na cela. O bilhete **precisa chegar**. Quem o guarda na gaveta, por capricho, comete o crime.
+
+O conteúdo do pedido importa: **legalidade da prisão** ou **circunstâncias da custódia**. A pena, de 1 a 4 anos, está entre as mais altas da lei, porque o ato corta a comunicação entre o preso e quem pode **soltá-lo ou protegê-lo**.
+
+O parágrafo único alcança o **magistrado** em duas situações: sabe do bloqueio e **nada faz**, ou recebe o pedido sem ser competente e **não o encaminha**.
+
+:::cp me
+Um agente de custódia, para se vingar de um preso, guarda por semanas a petição em que ele questiona, perante o juiz, a legalidade da prisão. A pena prevista para essa conduta é de
+a) detenção de 6 meses a 2 anos e multa.
+b) detenção de 3 meses a 1 ano e multa.
+c) reclusão de 2 a 8 anos.
+d) apenas multa.
+e) detenção de 1 a 4 anos e multa.
+= E | O art. 19 pune com detenção de 1 a 4 anos quem impede ou retarda injustificadamente o envio do pleito do preso à autoridade judiciária.
+:::
+
+# A conversa com o advogado
+
+:::doc Lei nº 13.869/2019, art. 20
+Art. 20. **Impedir, sem justa causa**, a entrevista **pessoal e reservada** do preso com seu advogado:
+Pena - detenção, de **6 (seis) meses a 2 (dois) anos**, e multa.
+Parágrafo único. Incorre na mesma pena quem impede o preso, o réu solto ou o investigado de entrevistar-se pessoal e reservadamente com seu advogado ou defensor, por **prazo razoável**, **antes de audiência judicial**, e de **sentar-se ao seu lado** e com ele comunicar-se **durante a audiência**, **salvo** no curso de **interrogatório** ou no caso de audiência realizada por **videoconferência**.
+:::
+
+| Situação | Quem é protegido |
+|---|---|
+| Entrevista em geral (**caput**) | o **preso** |
+| Entrevista **antes** da audiência e contato **durante** | **preso, réu solto e investigado** |
+
+**Pessoal** é estar com o defensor. **Reservada** é sem ouvintes. O policial pode manter a vigilância **visual**, por segurança, sem escutar a conversa.
+
+O Estatuto da Advocacia (Lei nº 8.906/1994, art. **7º, III**) garante ao advogado comunicar-se com o cliente preso, pessoal e reservadamente, **mesmo sem procuração** e ainda que o preso seja considerado incomunicável.
+
+:::atencao Justa causa existe
+Rebelião em andamento ou atendimento médico de urgência podem impedir a entrevista **naquele momento**. O que a lei pune é o impedimento **sem justa causa**, com finalidade específica.
+:::
+
+:::cp ce
+A entrevista do preso com o advogado pode ser condicionada à apresentação de procuração escrita.
+= E | Errado. O art. 7º, III, da Lei nº 8.906/1994 assegura a comunicação mesmo sem procuração. Impedir a entrevista sem justa causa é conduta do art. 20 da Lei nº 13.869/2019.
+:::
+
+# A cela errada
+
+:::doc Lei nº 13.869/2019, art. 21
+Art. 21. Manter presos de **ambos os sexos** na **mesma cela** ou **espaço de confinamento**:
+Pena - detenção, de **1 (um) a 4 (quatro) anos**, e multa.
+Parágrafo único. Incorre na mesma pena quem mantém, na mesma cela, **criança ou adolescente** na companhia de **maior de idade** ou em **ambiente inadequado**, observado o disposto no Estatuto da Criança e do Adolescente.
+:::
+
+A expressão **espaço de confinamento** amplia o artigo. Não é só a cela da penitenciária: a sala de espera trancada da delegacia também pode servir de confinamento.
+
+O ECA (art. **178**) proíbe conduzir ou transportar adolescente em **compartimento fechado de veículo policial**, em condições atentatórias à dignidade ou com risco à integridade física ou mental. Adolescente não é preso: é **apreendido**, e fica separado de adultos.
+
+:::cp me
+Um agente, por mero capricho, mantém um adolescente apreendido na mesma cela que adultos presos. Quanto à Lei nº 13.869/2019, a conduta
+a) é atípica, pois a lei só menciona homens e mulheres adultos.
+b) é crime apenas se o adolescente sofrer lesão.
+c) é crime punido com a mesma pena de manter juntos presos de ambos os sexos.
+d) é crime punido somente com multa.
+e) é atípica, se os adultos forem parentes entre si.
+= C | O parágrafo único do art. 21 pune manter criança ou adolescente com maior de idade na mesma cela, ou em ambiente inadequado, com detenção de 1 a 4 anos e multa.
+:::
+
+# Resumo em pontos-chave
+
+| Artigo | Conduta | Pena |
+|---|---|---|
+| **16** | não se identificar ou mentir ao preso | 6 meses a 2 anos |
+| **18** | interrogar no repouso noturno, fora das exceções | 6 meses a 2 anos |
+| **19** | bloquear pedido do preso ao juiz | **1 a 4 anos** |
+| **20** | impedir entrevista com o advogado | 6 meses a 2 anos |
+| **21** | custódia conjunta proibida | **1 a 4 anos** |
+
+- Todas as penas são de **detenção**, com **multa**.
+- Todos os crimes exigem a finalidade do art. 1º.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Entre as condutas abaixo, praticadas com finalidade específica, tem pena de 1 a 4 anos de detenção
+a) identificar-se falsamente ao preso na captura.
+b) manter presos de ambos os sexos no mesmo espaço de confinamento.
+c) interrogar o preso no repouso noturno, fora das exceções.
+d) impedir a entrevista reservada do preso com o advogado.
+e) deixar de identificar-se ao preso durante o interrogatório.
+= B | O art. 21 tem pena de 1 a 4 anos. Os arts. 16, 18 e 20 têm pena de 6 meses a 2 anos.
+:::
+
+:::cp ce
+O responsável pelo interrogatório que atribui a si mesmo cargo falso perante o preso pode responder pelo art. 16 da Lei nº 13.869/2019.
+= C | Certo. O parágrafo único menciona falsa identidade, cargo ou função.
+:::
+
+:::cp ce
+A Lei nº 13.869/2019 define, no art. 18, que o repouso noturno vai das 21h às 5h.
+= E | Errado. O art. 18 não fixa horário. Os marcos de 21h e 5h estão no art. 22 e tratam de mandado de busca e apreensão domiciliar.
+:::
+
+:::cp me
+Durante audiência judicial presencial, o réu solto tem o direito de sentar-se ao lado do defensor e comunicar-se com ele. O art. 20, parágrafo único, ressalva
+a) os crimes com pena superior a quatro anos.
+b) os réus reincidentes.
+c) as audiências com mais de um réu.
+d) o curso do interrogatório e a audiência por videoconferência.
+e) os processos em segredo de justiça.
+= D | São as duas ressalvas expressas do parágrafo único. As demais situações não aparecem na lei.
+:::

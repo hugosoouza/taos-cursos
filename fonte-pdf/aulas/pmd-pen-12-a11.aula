@@ -1,0 +1,236 @@
+---
+id: pmd-pen-12-a11
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Lei de Abuso de Autoridade (Lei nº 13.869/2019)
+etapa: 11
+total: 11
+rotulo: Aula
+titulo: Persecução, demora, acesso aos autos, carteirada e revisão (arts. 30 a 38)
+tempo: 60
+objetivos: Aplicar os arts. 30 a 33 e 36 a 38 ; Resolver casos de acesso do advogado aos autos ; Reconhecer a carteirada e a exigência sem amparo legal ; Revisar todos os crimes e penas da lei
+cobre: 975-12:11
+---
+# Introdução
+
+A frase **sabe com quem está falando?** já constrangeu garçom, guarda de trânsito e porteiro. Dita por agente público para escapar de obrigação ou conseguir vantagem, ela ganhou endereço no art. **33** da Lei nº 13.869/2019.
+
+Esta última aula fecha os crimes da lei e oferece um **quadro completo** de penas para a revisão. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Art. 30**: persecução **sem justa causa** ou contra quem se **sabe inocente**. **1 a 4 anos**.
+- **Art. 31**: **esticar** a investigação sem motivo. **6 meses a 2 anos**.
+- **Art. 32**: **negar acesso** aos autos ou cópias. Ressalva: diligências **em curso** ou **futuras** sigilosas.
+- **Art. 33**: exigir **sem amparo legal** e dar **carteirada**.
+- **Art. 38**: **antecipar culpa** antes de concluída a apuração e formalizada a acusação.
+:::
+
+# Acusar sem causa
+
+:::doc Lei nº 13.869/2019, art. 30
+Art. 30. **Dar início** ou **proceder** à persecução **penal, civil ou administrativa** **sem justa causa fundamentada** ou contra quem **sabe inocente**:
+Pena - detenção, de **1 (um) a 4 (quatro) anos**, e multa.
+:::
+
+Compare com o art. 27, visto na aula anterior:
+
+| Ponto | Art. 27 | Art. 30 |
+|---|---|---|
+| Ato | requisitar ou **instaurar procedimento investigatório** | dar início ou proceder à **persecução** |
+| Alcance | infração penal ou administrativa | **penal, civil ou administrativa** |
+| Falta | **qualquer indício** | **justa causa fundamentada**, ou certeza da inocência |
+| Pena | 6 meses a 2 anos | **1 a 4 anos** |
+
+**Justa causa** é o mínimo de prova que torna séria uma acusação. A **denunciação caluniosa** (CP, art. 339) também envolve imputar algo a quem se sabe inocente, mas pode ser praticada por **qualquer pessoa** que dá causa ao procedimento e tem pena maior.
+
+:::cp ce
+Proceder à persecução administrativa contra pessoa que o agente sabe inocente, para prejudicá-la, é conduta abrangida pelo art. 30 da Lei nº 13.869/2019.
+= C | Certo. O artigo menciona a persecução penal, civil ou administrativa, sem justa causa fundamentada ou contra quem o agente sabe inocente.
+:::
+
+# A investigação que não termina
+
+:::doc Lei nº 13.869/2019, art. 31
+Art. 31. **Estender injustificadamente** a investigação, **procrastinando-a** em prejuízo do investigado ou fiscalizado:
+Pena - detenção, de **6 (seis) meses a 2 (dois) anos**, e multa.
+Parágrafo único. Incorre na mesma pena quem, **inexistindo prazo** para execução ou conclusão de procedimento, o estende de forma **imotivada**, procrastinando-o em prejuízo do investigado ou do fiscalizado.
+:::
+
+O atraso por falta de perito, com pedido de prazo **fundamentado**, não é crime. O que se pune é **empurrar** a apuração para manter alguém sob suspeita. A ausência de prazo legal não vira autorização para demora sem fim: o parágrafo único cobre esse caso.
+
+# O advogado e os autos
+
+:::doc Lei nº 13.869/2019, art. 32
+Art. 32. **Negar** ao interessado, seu defensor ou advogado **acesso aos autos** de investigação preliminar, ao termo circunstanciado, ao inquérito ou a qualquer outro procedimento investigatório de infração penal, civil ou administrativa, assim como **impedir a obtenção de cópias**, **ressalvado** o acesso a peças relativas a **diligências em curso**, ou que indiquem a realização de **diligências futuras**, cujo **sigilo seja imprescindível**:
+Pena - detenção, de **6 (seis) meses a 2 (dois) anos**, e multa.
+:::
+
+O artigo acompanha a **Súmula Vinculante 14**: o defensor, no interesse do representado, tem acesso amplo aos elementos de prova **já documentados** em procedimento investigatório e que digam respeito ao **direito de defesa**.
+
+| Peça | O advogado pode ver? |
+|---|---|
+| Depoimento **já juntado** | **sim** |
+| Laudo **concluído** e juntado | **sim** |
+| Interceptação **em andamento** | **não** |
+| Pedido de busca **ainda não cumprido** | **não** |
+
+O sigilo protege a **diligência**, não o que já está pronto nos autos. Na Reclamação **91.315**, decisão de abril de 2026, o ministro Cristiano Zanin, do STF, mandou uma vara federal dar à defesa acesso ao que **já estava documentado**. O juízo havia adiado o acesso para uma fase posterior do processo.
+
+:::cp me
+Um advogado pede vista de inquérito e o responsável, para prejudicar o investigado, nega acesso a depoimentos já juntados, alegando que o inquérito é sigiloso. A negativa
+a) contraria a Súmula Vinculante 14 e pode configurar o crime do art. 32.
+b) é correta, pois o inquérito é sempre sigiloso para o advogado.
+c) é correta, se não houver procuração com firma reconhecida.
+d) só seria irregular depois do oferecimento da denúncia.
+e) configura o crime do art. 31, por demora.
+= A | O defensor tem acesso ao que já está documentado e interessa à defesa. A ressalva alcança diligências em curso ou futuras cujo sigilo seja imprescindível.
+:::
+
+:::cp ce
+O art. 32 da Lei nº 13.869/2019 permite restringir o acesso do advogado a peças sobre diligência ainda em andamento, quando o sigilo for imprescindível.
+= C | Certo. É a ressalva expressa do artigo, em harmonia com a Súmula Vinculante 14.
+:::
+
+# Exigir sem lei e dar carteirada
+
+:::doc Lei nº 13.869/2019, art. 33
+Art. 33. **Exigir informação** ou **cumprimento de obrigação**, inclusive o dever de fazer ou de não fazer, **sem expresso amparo legal**:
+Pena - detenção, de **6 (seis) meses a 2 (dois) anos**, e multa.
+Parágrafo único. Incorre na mesma pena quem **se utiliza de cargo ou função pública** ou **invoca a condição de agente público** para se **eximir de obrigação legal** ou para obter **vantagem ou privilégio indevido**.
+:::
+
+O **caput** aplica o princípio da **legalidade**: ninguém é obrigado a fazer ou deixar de fazer algo senão em virtude de lei (CF, art. 5º, II). O **parágrafo único** descreve a **carteirada**.
+
+| Situação | Enquadramento provável |
+|---|---|
+| Ordenar que o morador **pinte o muro**, sem base legal | art. 33, **caput** |
+| Mostrar a funcional para **não pagar** entrada em show | art. 33, **parágrafo único** |
+| Mostrar a funcional para **não ser autuado** no trânsito | art. 33, **parágrafo único** |
+| **Exigir** dinheiro em razão da função | **concussão** (CP, art. 316), mais grave |
+| **Pedir** dinheiro em razão da função | **corrupção passiva** (CP, art. 317) |
+
+:::atencao Entrada gratuita prevista em lei
+Se uma norma garante ao policial **em serviço** o acesso ao local, não há privilégio **indevido**. O crime está em usar o cargo para obter o que a lei não dá.
+:::
+
+:::cp me
+Fora de serviço, um agente público apresenta a carteira funcional na portaria de uma festa particular e exige entrar sem pagar, embora nenhuma norma lhe dê esse direito. À luz da Lei nº 13.869/2019, a conduta
+a) é lícita, por se tratar de prerrogativa de todo agente público.
+b) ajusta-se ao art. 38.
+c) ajusta-se ao parágrafo único do art. 33.
+d) só seria crime se o agente estivesse em serviço.
+e) ajusta-se ao art. 36.
+= C | Invocar a condição de agente público para obter vantagem ou privilégio indevido é a segunda parte do parágrafo único. O art. 1º também alcança quem atua a pretexto da função.
+:::
+
+# Três crimes de gabinete
+
+:::doc Lei nº 13.869/2019, arts. 36, 37 e 38
+Art. 36. Decretar, em processo judicial, a **indisponibilidade de ativos financeiros** em quantia que extrapole **exacerbadamente** o valor estimado para a satisfação da dívida da parte e, ante a demonstração, pela parte, da excessividade da medida, **deixar de corrigi-la**:
+Pena - detenção, de **1 (um) a 4 (quatro) anos**, e multa.
+Art. 37. **Demorar** demasiada e injustificadamente no exame de processo de que tenha requerido **vista em órgão colegiado**, com o intuito de **procrastinar** seu andamento ou retardar o julgamento:
+Pena - detenção, de **6 (seis) meses a 2 (dois) anos**, e multa.
+Art. 38. **Antecipar** o responsável pelas investigações, por meio de comunicação, inclusive **rede social**, **atribuição de culpa**, **antes** de concluídas as apurações **e** formalizada a acusação:
+Pena - detenção, de **6 (seis) meses a 2 (dois) anos**, e multa.
+:::
+
+- **Art. 36**: dois passos. O juiz bloqueia muito além da dívida **e**, avisado do excesso, **não corrige**. Só o bloqueio alto ainda não completa o crime.
+- **Art. 37**: o membro de tribunal ou conselho que pede vista e **segura** o processo.
+- **Art. 38**: o responsável pela investigação que anuncia o **culpado** antes da hora.
+
+O art. 38 interessa às entrevistas e às postagens. Informar que alguém foi **preso como suspeito** é notícia do fato. Dizer que **ele é o assassino**, antes de concluída a apuração e formalizada a acusação, é **atribuir culpa**.
+
+:::exemplo Duas postagens
+**Correta**: um homem foi preso em flagrante, suspeito de furto. O caso foi apresentado à delegacia.
+
+**Problemática**, se feita pelo responsável pela investigação com finalidade específica: pegamos o ladrão que aterroriza o bairro, acompanhada de nome e foto.
+:::
+
+:::cp ce
+O crime do art. 38 só se configura se a atribuição antecipada de culpa for feita em emissora de rádio ou televisão.
+= E | Errado. O artigo menciona comunicação por qualquer meio, inclusive rede social.
+:::
+
+# Fora da lei, mas ligados a ela
+
+A Lei nº 13.869/2019 também criou o art. **7º-B** do **Estatuto da Advocacia**: é crime violar os direitos do advogado previstos nos incisos **II a V** do art. 7º daquela lei. Entre eles estão a inviolabilidade do escritório, a comunicação reservada com o cliente e a presença de representante da OAB no flagrante ligado ao exercício da profissão. A pena **original**, dada pela Lei nº 13.869/2019, era de detenção de 3 meses a 1 ano, e multa. A Lei nº **14.365/2022** a elevou para **2 a 4 anos**, e multa.
+
+:::juris As ações no STF
+Entidades de magistrados, membros do Ministério Público e outros agentes questionam artigos da lei no STF, em ações como as ADIs **6.236, 6.238 e 6.239**. O julgamento começou em **27 de fevereiro de 2025**, com as sustentações orais. No fechamento desta aula, não havia notícia localizada de decisão final. A lei segue sendo aplicada. Confira o andamento perto da prova.
+:::
+
+# Quadro geral das penas
+
+| Detenção de 1 a 4 anos e multa | Detenção de 6 meses a 2 anos e multa |
+|---|---|
+| **9º** prisão manifestamente ilegal | **12** falta de comunicação e atraso na soltura |
+| **10** condução coercitiva descabida | **16** não se identificar ao preso |
+| **13** constranger preso | **18** interrogatório no repouso noturno |
+| **15** constranger a depor | **20** impedir entrevista com advogado |
+| **19** bloquear pedido do preso ao juiz | **27** investigar sem indício |
+| **21** cela com ambos os sexos | **29** informação falsa sobre procedimento |
+| **22** violar domicílio | **31** estender a investigação |
+| **23** adulterar a cena | **32** negar acesso aos autos |
+| **24** internação de pessoa morta e **25** prova ilícita | **33** exigir sem lei e carteirada |
+| **28** divulgar gravação alheia à prova | **37** segurar pedido de vista |
+| **30** persecução sem justa causa e **36** bloqueio excessivo não corrigido | **38** antecipar atribuição de culpa |
+
+Fora do quadro fica o art. **15-A**, violência institucional: **3 meses a 1 ano** e multa.
+
+# Resumo em pontos-chave
+
+- Art. **30** pune a persecução sem justa causa. Art. **27**, a investigação sem indício.
+- Autos: acesso ao que está **documentado**. Sigilo só para diligência em curso ou futura.
+- **Carteirada**: art. 33, parágrafo único. Exigir **dinheiro** é concussão.
+- Bloqueio excessivo só é crime se o juiz, avisado, **não corrige**.
+- Art. 38 vale para **rede social**.
+- Todos os crimes da lei: ação **incondicionada**, **detenção** e finalidade específica.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Para o crime do art. 36 da Lei nº 13.869/2019, além da indisponibilidade exacerbada de ativos, exige-se
+a) que o valor seja transferido para conta do agente.
+b) que a parte seja pessoa jurídica.
+c) que o processo seja criminal.
+d) que haja concordância do Ministério Público.
+e) que o agente deixe de corrigir a medida após demonstrado o excesso.
+= E | O tipo soma o bloqueio exacerbado à omissão em corrigi-lo depois que a parte demonstra a excessividade.
+:::
+
+:::cp ce
+O agente que usa a condição de policial para escapar de autuação de trânsito devida pode cometer crime de abuso de autoridade.
+= C | Certo. O art. 33, parágrafo único, pune quem invoca a condição de agente público para se eximir de obrigação legal.
+:::
+
+:::cp me
+Responsável por investigação publica em rede social que determinada pessoa é a culpada por um crime, antes de concluir a apuração e de haver acusação formal, para prejudicá-la. O fato corresponde ao crime de
+a) divulgar gravação sem relação com a prova.
+b) negar acesso aos autos.
+c) estender injustificadamente a investigação.
+d) antecipar atribuição de culpa.
+e) constranger preso a exibir-se.
+= D | É a descrição do art. 38, que menciona expressamente a rede social.
+:::
+
+:::cp ce
+Exigir dinheiro de particular, em razão da função, é conduta que se resolve no art. 33 da Lei nº 13.869/2019, por ser mais favorável ao agente.
+= E | Errado. A exigência de vantagem indevida em razão da função é concussão, art. 316 do CP, crime mais grave e específico para esse fato.
+:::
+
+:::cp me
+Assinale a alternativa em que as duas condutas têm a mesma faixa de pena na Lei nº 13.869/2019.
+a) Violar domicílio e negar acesso aos autos.
+b) Violar domicílio e adulterar a cena no curso de diligência.
+c) Constranger preso e violência institucional.
+d) Impedir entrevista com advogado e obter prova ilícita.
+e) Persecução sem justa causa e carteirada.
+= B | Os arts. 22 e 23 têm detenção de 1 a 4 anos e multa. Nas demais alternativas, as faixas são diferentes.
+:::
