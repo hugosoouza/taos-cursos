@@ -1,0 +1,239 @@
+---
+id: pmd-const-11-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Defesa do Estado
+etapa: 01
+total: 2
+rotulo: Aula
+titulo: Estado de defesa, estado de sítio e Forças Armadas
+tempo: 60
+objetivos: Diferenciar estado de defesa e estado de sítio ; Aplicar prazos e quóruns ; Conhecer as medidas permitidas ; Entender o papel das Forças Armadas
+cobre: 20838-11:1
+---
+# Introdução
+
+A Constituição foi escrita para os dias normais, mas guardou uma gaveta para os **anormais**. Nela estão o **estado de defesa** e o **estado de sítio**, com prazo, quórum e fiscalização. A gaveta só abre com regras, para que a emergência não vire costume.
+
+A aula cobre os arts. **136 a 143**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Defesa:** o Presidente **decreta** e **depois** submete ao Congresso.
+- **Sítio:** o Presidente **pede** autorização **antes**.
+- Os dois: **maioria absoluta** do Congresso.
+- **Defesa:** até **30 dias**, prorrogável **uma** vez.
+- Militar das Forças Armadas: **sem** greve, **sem** sindicato e **sem** partido, enquanto na ativa.
+:::
+
+# Estado de defesa
+
+:::doc Constituição, art. 136, caput
+O **Presidente da República** pode, ouvidos o **Conselho da República** e o **Conselho de Defesa Nacional**, decretar estado de defesa para **preservar** ou **prontamente restabelecer**, em locais **restritos e determinados**, a **ordem pública** ou a **paz social** ameaçadas por grave e iminente **instabilidade institucional** ou atingidas por **calamidades de grandes proporções** na natureza.
+:::
+
+| Item | Regra |
+|---|---|
+| Onde | locais **restritos** e **determinados** |
+| Duração | até **30 dias**, prorrogável **uma vez**, por igual período |
+| Congresso | recebe o ato em **24 horas**; decide em **10 dias**, por **maioria absoluta** |
+| Recesso | convocação extraordinária em **5 dias** |
+| Rejeição | **cessa** imediatamente |
+
+O que pode ser **restringido**:
+
+- direito de **reunião**, ainda que dentro de associações;
+- sigilo de **correspondência**;
+- sigilo das comunicações **telegráfica** e **telefônica**;
+- em **calamidade**, cabe ocupação e uso **temporário** de bens e serviços públicos, com indenização pela **União**.
+
+:::macete 24, 10, 30
+**24 horas** para enviar ao Congresso, **10 dias** para o Congresso decidir, **30 dias** de duração.
+:::
+
+:::exemplo Enchente e saques
+Uma enchente destrói parte de um Estado, com saques e estradas bloqueadas. O Presidente ouve os **dois Conselhos**, decreta o estado de defesa em **municípios determinados** e envia o ato ao Congresso em **24 horas**. Não poderia decretá-lo para o **País inteiro**.
+:::
+
+:::cp ce
+O Presidente da República precisa de autorização prévia do Congresso Nacional para decretar o estado de defesa.
+= E | Errado. No estado de defesa, o controle é posterior: o ato é enviado ao Congresso em vinte e quatro horas (art. 136, § 4º). A autorização prévia é exigida no estado de sítio.
+:::
+
+:::cp me
+O tempo de duração do estado de defesa não será superior a
+a) sessenta dias, sem prorrogação.
+b) trinta dias, prorrogável quantas vezes for necessário.
+c) dez dias, prorrogável uma vez, por igual período.
+d) trinta dias, prorrogável uma vez, por igual período.
+e) noventa dias, prorrogável por decisão do Presidente.
+= D | É o art. 136, § 2º, que condiciona a prorrogação à persistência das razões que justificaram o decreto.
+:::
+
+# A prisão no estado de defesa
+
+| Regra (art. 136, § 3º) | Detalhe |
+|---|---|
+| Quem determina | o **executor** da medida, por crime **contra o Estado** |
+| Comunicação | **imediata** ao juiz, que **relaxa** a prisão ilegal |
+| Exame de corpo de delito | o preso pode **pedir** |
+| Estado físico e mental | **declaração** da autoridade acompanha a comunicação |
+| Prazo máximo | **10 dias**, salvo autorização **judicial** |
+| **Incomunicabilidade** | **vedada** |
+
+:::pegadinha Nem na crise o preso fica incomunicável
+Se a Constituição proíbe a incomunicabilidade até no estado de **defesa**, com mais razão ela é proibida em tempos **normais**.
+:::
+
+:::exemplo Onze dias
+Durante o estado de defesa, o executor mantém um homem preso por **onze** dias, sem decisão do juiz. A prisão se tornou **ilegal** no décimo primeiro: o limite é **dez**, salvo autorização do **Judiciário**.
+:::
+
+:::cp ce
+É vedada a incomunicabilidade do preso na vigência do estado de defesa.
+= C | Certo. É o art. 136, § 3º, IV. O preso deve poder comunicar-se com a família e com o advogado.
+:::
+
+# Estado de sítio
+
+| Hipótese (art. 137) | Duração |
+|---|---|
+| **I** - comoção **grave** de repercussão **nacional** ou **ineficácia** do estado de defesa | até **30 dias**, com prorrogações de até 30 **cada** |
+| **II** - declaração de **guerra** ou resposta a agressão **armada estrangeira** | **todo** o tempo da guerra ou da agressão |
+
+O que pode ser feito contra as pessoas, no caso do inciso **I** (art. 139):
+
+- obrigação de **permanecer** em localidade determinada;
+- detenção em **edifício não destinado** a presos comuns;
+- restrições a **correspondência**, comunicações, **imprensa**, rádio e televisão;
+- suspensão da liberdade de **reunião**;
+- **busca e apreensão** em domicílio;
+- **intervenção** em empresas de serviços públicos;
+- **requisição** de bens.
+
+:::pegadinha Prorrogar uma vez ou várias
+**Defesa:** **uma** prorrogação. **Sítio** do inciso I: prorrogações **sucessivas**, cada uma de até trinta dias, sempre com autorização do Congresso.
+:::
+
+:::pegadinha Discurso no Plenário não se censura
+As restrições à imprensa **não** alcançam a difusão de **pronunciamentos de parlamentares** feitos nas Casas, desde que liberada pela **Mesa** (art. 139, parágrafo único).
+:::
+
+:::exemplo Do remédio fraco ao forte
+O estado de defesa foi decretado e **não** resolveu a crise. O Presidente pode pedir ao Congresso autorização para o estado de **sítio**, com base na **ineficácia** da primeira medida. Só depois do **sim** é que decreta.
+:::
+
+:::cp me
+No estado de sítio decretado por comoção grave de repercussão nacional, pode ser adotada contra as pessoas a medida de
+a) pena de morte.
+b) detenção em presídio comum, com condenados.
+c) busca e apreensão em domicílio.
+d) censura a pronunciamento de parlamentar liberado pela Mesa.
+e) perda da nacionalidade.
+= C | É o art. 139, V. A detenção só pode ocorrer em edifício não destinado a acusados ou condenados por crimes comuns.
+:::
+
+# Lado a lado
+
+| | **Estado de defesa** | **Estado de sítio** |
+|---|---|---|
+| Conselhos | **ouvidos** | **ouvidos** |
+| Congresso | decide **depois** | autoriza **antes** |
+| Quórum | **maioria absoluta** | **maioria absoluta** |
+| Área | **restrita** | pode ser **nacional** |
+| Prazo | 30 + 30 | 30 + 30 + ..., ou o tempo da **guerra** |
+| Gravidade | menor | maior |
+
+Regras comuns:
+
+- Os Conselhos dão **parecer**: o Presidente **ouve**, mas não é obrigado a **seguir**.
+- O Congresso **continua funcionando** durante a medida.
+- A **Mesa** do Congresso designa comissão de **cinco** membros para fiscalizar (art. 140).
+- Cessada a medida, os agentes **respondem** pelos ilícitos cometidos (art. 141).
+- A **Constituição** não pode ser **emendada** durante intervenção federal, estado de defesa ou estado de sítio (art. 60, § 1º).
+
+:::macete Defesa decreta, sítio solicita
+**D**efesa: **d**ecreta e depois mostra. **S**ítio: **s**olicita e depois decreta.
+:::
+
+:::cp ce
+A Constituição pode ser emendada durante o estado de sítio, desde que por unanimidade.
+= E | Errado. O art. 60, § 1º, proíbe a emenda na vigência de intervenção federal, estado de defesa ou estado de sítio.
+:::
+
+# Forças Armadas
+
+:::doc Constituição, art. 142, caput
+As **Forças Armadas**, constituídas pela **Marinha**, pelo **Exército** e pela **Aeronáutica**, são instituições nacionais **permanentes e regulares**, organizadas com base na **hierarquia** e na **disciplina**, sob a autoridade suprema do **Presidente da República**, e destinam-se à **defesa da Pátria**, à garantia dos **poderes constitucionais** e, por iniciativa de qualquer destes, da **lei e da ordem**.
+:::
+
+| Regra | Vale para PM e bombeiro militar? |
+|---|---|
+| **Greve** e **sindicalização** proibidas (IV) | **sim** |
+| Sem **filiação partidária** na ativa (V) | **sim** |
+| **Não** cabe *habeas corpus* contra punição disciplinar (§ 2º) | **sim**, salvo para discutir a **legalidade** |
+| Oficial só perde o posto por decisão de **tribunal** (VI) | **sim** |
+
+:::juris STF, ADI 6.457 (2024)
+O art. 142 **não** dá às Forças Armadas o papel de **poder moderador**. Elas não podem ser usadas para resolver conflitos **entre os Poderes** nem contra algum deles.
+:::
+
+- **Garantia da lei e da ordem:** a decisão é do **Presidente**, depois de esgotados os órgãos do art. **144**, em área e tempo **limitados** (Lei Complementar nº **97/1999**, art. 15).
+- **Serviço militar** obrigatório: **mulheres** e **eclesiásticos** ficam isentos em tempo de **paz** (art. 143, § 2º). Quem alega imperativo de **consciência** recebe serviço **alternativo**.
+
+:::exemplo Prisão disciplinar questionada
+Um militar é punido com sanção disciplinar aplicada por autoridade **sem competência**. Pode usar *habeas corpus* para discutir essa **ilegalidade**. O que o juiz **não** examina é se a punição foi justa ou severa demais, isto é, o **mérito**.
+:::
+
+:::cp ce
+As Forças Armadas exercem o papel de poder moderador nos conflitos entre os Poderes.
+= E | Errado. O STF rejeitou essa interpretação na ADI 6.457. As Forças Armadas submetem-se à Constituição e à autoridade do Presidente da República.
+:::
+
+# Resumo em pontos-chave
+
+- **Defesa:** decreta e submete em 24 horas; 30 dias, uma prorrogação.
+- **Sítio:** autorização prévia; 30 dias, com prorrogações, ou o tempo da guerra.
+- **Quórum:** maioria absoluta nos dois.
+- **Prisão na defesa:** até 10 dias, sem incomunicabilidade.
+- **Conselhos:** ouvidos, sem vincular.
+- **Emenda:** proibida nos dois casos.
+- **Forças Armadas:** hierarquia, disciplina, sem poder moderador.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O estado de defesa e o estado de sítio dependem da aprovação da maioria absoluta do Congresso Nacional, em momentos diferentes.
+= C | Certo. No estado de defesa, a aprovação é posterior ao decreto (art. 136, § 4º). No estado de sítio, a autorização é prévia (art. 137, parágrafo único).
+:::
+
+:::cp ce
+O Presidente da República fica vinculado ao parecer do Conselho de Defesa Nacional.
+= E | Errado. Os dois Conselhos são órgãos de consulta (arts. 89 e 91). O Presidente deve ouvi-los, mas a opinião não o obriga.
+:::
+
+:::cp me
+Em caso de declaração de guerra, o estado de sítio poderá durar
+a) no máximo trinta dias.
+b) no máximo sessenta dias.
+c) até o fim do mandato do Presidente.
+d) dez dias, salvo autorização judicial.
+e) todo o tempo da guerra.
+= E | É o art. 138, § 1º. O limite de trinta dias, com prorrogações, vale para a hipótese do art. 137, I.
+:::
+
+:::cp ce
+Ao militar são proibidas a sindicalização e a greve.
+= C | Certo. É o art. 142, § 3º, IV, aplicável também aos militares dos Estados e do Distrito Federal (art. 42, § 1º).
+:::
+
+:::cp ce
+O Congresso Nacional suspende as suas atividades durante o estado de defesa.
+= E | Errado. O art. 136, § 6º, determina que ele continue funcionando enquanto vigorar a medida.
+:::
