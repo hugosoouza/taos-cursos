@@ -1,0 +1,240 @@
+---
+id: pmd-pen-10-a21
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 21
+total: 28
+rotulo: Aula
+titulo: Arts. 340 e 341: comunicação falsa e autoacusação falsa
+tempo: 60
+objetivos: Aplicar os elementos da comunicação falsa de crime ou contravenção ; Reconhecer a autoacusação falsa e seus motivos ; Separar trote, seguro e proteção de familiar ; Definir o procedimento policial em cada caso
+cobre: 975-10:21
+---
+# Introdução
+
+"Roubaram meu celular, seu policial. Dois homens, numa moto, capacete preto." A descrição é perfeita, talvez porque sirva para metade da cidade. O celular, na verdade, foi perdido em um bar, e a ocorrência era só para acionar o seguro.
+
+Enquanto a viatura procura a moto que não existe, alguém que foi roubado de verdade espera. É isso que o art. **340** pune. Ao lado dele, o art. **341** cuida da mentira mais estranha do Código: a de quem **confessa** o que não fez. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **340**: comunicar **crime ou contravenção** que **sabe não ter ocorrido** e **provocar a ação** da autoridade.
+- Pena do 340: detenção de **1 a 6 meses**, **ou** multa.
+- **341**: **acusar-se** de **crime** inexistente **ou** praticado por **outrem**.
+- Pena do 341: detenção de **3 meses a 2 anos**, **ou** multa.
+- O 340 inclui **contravenção**. O 341, **não**.
+- O **parentesco** não isenta no 341.
+:::
+
+# Comunicação falsa
+
+:::doc Código Penal, art. 340
+Art. 340 - **Provocar a ação de autoridade**, comunicando-lhe a ocorrência de **crime ou de contravenção** que **sabe não se ter verificado**: Pena - detenção, de um a seis meses, ou multa.
+:::
+
+| Elemento | Explicação |
+|---|---|
+| **provocar a ação** | fazer a autoridade **agir**: diligência, registro, busca |
+| **autoridade** | a que tem dever de apurar ou de encaminhar o fato |
+| **comunicar** | por palavra, escrito, telefone ou aplicativo |
+| **crime ou contravenção** | os dois estão no texto |
+| **sabe não se ter verificado** | **dolo direto**: certeza de que o fato não ocorreu |
+| **sem pessoa determinada** | se apontar alguém certo, examina-se o **339** |
+
+A consumação ocorre quando a autoridade **age** em razão da mentira. Não se exige inquérito instaurado: uma diligência basta. Se a comunicação é recebida, mas nada chega a ser feito, discute-se a **tentativa**.
+
+:::exemplo Descrição genérica não aponta ninguém
+**Durval** inventa um roubo e diz que o autor era "um homem de boné". Milhões de brasileiros têm boné. Não há **pessoa determinada**, e o crime é o do art. **340**. Se ele dissesse "foi o Márcio, do 302", sabendo que é mentira, e o inquérito fosse aberto contra Márcio, o crime passaria a ser o do art. **339**.
+:::
+
+:::cp me
+Homem registra ocorrência de roubo que sabe não ter existido, sem indicar suspeito, e a polícia inicia diligências. O crime é de
+a) denunciação caluniosa.
+b) autoacusação falsa.
+c) falso testemunho.
+d) comunicação falsa de crime.
+e) falsidade ideológica, em qualquer caso.
+= D | Ele provocou a ação da autoridade com fato inexistente e sem apontar pessoa determinada, como descreve o art. 340.
+:::
+
+## Fato diferente do comunicado
+
+O fato narrado precisa **não ter ocorrido**. Se houve um crime e o comunicante errou o nome dele, não há art. 340.
+
+| O que aconteceu | O que foi comunicado | Art. 340 |
+|---|---|---|
+| nada | roubo | **sim** |
+| perda do objeto | furto | **sim** |
+| **furto** | "roubo", por engano sobre os nomes | não |
+| roubo de um celular | roubo de um celular **e de um relógio** inexistente | o crime ocorreu; o exagero leva a examinar outras figuras |
+
+A pessoa comum não é obrigada a conhecer a diferença entre furto e roubo. A mentira punida é sobre a **existência** do fato.
+
+# O seguro e o trote
+
+## A falsa ocorrência para receber seguro
+
+Quem inventa um roubo para receber o seguro engana dois destinatários: a **polícia** e a **seguradora**.
+
+| Conduta | Enquadramento possível |
+|---|---|
+| comunicar o crime falso à polícia | art. **340** |
+| **ocultar** a própria coisa para receber o seguro | art. **171, § 2º, V** |
+| as duas | há discussão entre **concurso** de crimes e **absorção** |
+
+:::exemplo O carro no sítio
+**Renata** esconde o carro no sítio da família, registra roubo e aciona a seguradora. A ocultação do bem com intuito de haver o seguro encaixa-se na **fraude para recebimento de indenização ou valor de seguro**. A falsa ocorrência provocou a ação policial. Se a ocorrência foi só o **meio** para a fraude, a defesa sustentará a absorção.
+:::
+
+## O trote
+
+O trote para o **190** mobiliza viatura, equipe e tempo. O enquadramento depende do que foi dito e do que provocou.
+
+| Conteúdo da ligação | Norma a examinar |
+|---|---|
+| comunica **crime** que sabe inexistente, e a polícia age | CP, art. **340** |
+| anuncia **desastre ou perigo inexistente**, capaz de produzir alarme | Lei das Contravenções Penais, art. **41** |
+| **perturba** ou interrompe serviço telefônico ou de utilidade pública | CP, art. **266**, conforme a gravidade |
+
+:::cp ce
+A ligação para o 190 que inventa um homicídio e mobiliza viaturas pode configurar comunicação falsa de crime, ainda que nenhum inquérito seja instaurado.
+= C | Certo. O art. 340 exige provocar a ação da autoridade. O deslocamento da equipe já demonstra essa ação, sem necessidade de inquérito.
+:::
+
+# Autoacusação falsa
+
+:::doc Código Penal, art. 341
+Art. 341 - **Acusar-se**, perante a **autoridade**, de crime **inexistente** ou **praticado por outrem**: Pena - detenção, de três meses a dois anos, ou multa.
+:::
+
+| Elemento | Explicação |
+|---|---|
+| **acusar-se** | atribuir a **si mesmo** a autoria |
+| **perante a autoridade** | policial, judicial ou outra com atribuição para agir |
+| **crime** | contravenção ficou **fora** |
+| **inexistente** ou **de outrem** | qualquer das duas hipóteses |
+| **dolo** | saber que a confissão é falsa |
+
+O crime é **formal** e se consuma quando a falsa acusação **chega** à autoridade. Não depende de ela acreditar nem de instaurar procedimento.
+
+O **motivo** não apaga o crime. Amor, dinheiro, medo e fama levam pessoas a confessar o que não fizeram.
+
+:::exemplo Quatro confissões, quatro motivos
+Um **pai** assume o atropelamento cometido pelo filho. Um **empregado** aceita dinheiro para confessar o crime do patrão. Um **preso** com pena alta assume o tráfico do colega de cela. Um **solitário** confessa um crime famoso para aparecer na televisão. Os quatro realizam o art. **341**, e o motivo influencia a **pena**. A **ameaça** grave, se provada, pode levar à **coação moral irresistível**, do art. 22 do Código.
+:::
+
+:::pegadinha O pai não é isento
+A isenção do art. **348, § 2º**, para ascendente, descendente, cônjuge ou irmão, pertence ao **favorecimento pessoal**. O art. **341** não tem regra igual. O pai que **esconde** o filho pode ser isento. O pai que **confessa** no lugar dele responde pela autoacusação falsa.
+:::
+
+:::cp me
+Mãe declara ao delegado que dirigia o veículo no atropelamento culposo cometido pelo filho, sabendo que era ele o motorista. Quanto a ela,
+a) há autoacusação falsa, sem isenção pelo parentesco.
+b) há autoacusação falsa, com isenção pelo parentesco.
+c) há denunciação caluniosa contra si mesma.
+d) há fato atípico, pelo direito de defesa do filho.
+e) há comunicação falsa de crime.
+= A | O art. 341 pune quem se acusa de crime praticado por outrem e não prevê isenção familiar. A isenção do art. 348, § 2º, não se transfere para ele.
+:::
+
+## Quando a confissão falsa aponta também outra pessoa
+
+Se o autor se acusa falsamente **e** inclui um inocente como comparsa, dando causa a inquérito contra ele, somam-se duas mentiras: a **autoacusação falsa** e a **denunciação caluniosa**.
+
+E se o crime confessado foi mesmo praticado por ele, em conjunto com outros que ele nega? Então a parte da confissão sobre si é **verdadeira**, e o art. 341 não se aplica. O acusado não tem o dever de **entregar** os demais.
+
+:::cp ce
+Quem confessa falsamente uma contravenção penal, perante a autoridade, pratica autoacusação falsa.
+= E | Errado. O art. 341 menciona apenas crime. A contravenção aparece no art. 340, e a lei penal não pode ser ampliada contra o acusado.
+:::
+
+# Os dois lado a lado
+
+| | Comunicação falsa (**340**) | Autoacusação falsa (**341**) |
+|---|---|---|
+| **objeto** | crime **ou contravenção** | somente **crime** |
+| **o fato** | não ocorreu | não ocorreu **ou** foi de outro |
+| **pessoa apontada** | ninguém determinado | o próprio agente |
+| **consumação** | ação da autoridade | acusação recebida pela autoridade |
+| **pena** | 1 a 6 meses, ou multa | 3 meses a 2 anos, ou multa |
+| **procedimento** | Juizado Especial Criminal | Juizado Especial Criminal |
+
+As duas penas máximas não passam de **dois anos**. São infrações de **menor potencial ofensivo**, com termo circunstanciado, como regra. A ação é pública **incondicionada**.
+
+## Voltar atrás resolve?
+
+No falso testemunho, a retratação antes da sentença **extingue** a punibilidade. Os arts. 340 e 341 **não** têm essa regra. Desmentir-se depois que a autoridade agiu pode influenciar a pena, como arrependimento e confissão, mas não apaga o crime consumado.
+
+:::atencao Quando a história não fecha
+Registre a primeira versão com as palavras da pessoa. Confira **local, horário, câmeras e testemunhas** antes de formar conclusão. Contradição pode ser efeito do **susto**, e não de mentira. Não anuncie prisão por comunicação falsa só porque a narrativa é confusa: a vítima verdadeira também se atrapalha. Se a falsidade ficar demonstrada, registre o **fato** e as **diligências** que ela provocou.
+:::
+
+:::cp me
+Quanto à retratação do agente depois da ação da autoridade, nos arts. 340 e 341 do Código Penal,
+a) a punibilidade é extinta até a sentença.
+b) a punibilidade é extinta até o recebimento da denúncia.
+c) não há previsão de extinção da punibilidade.
+d) a pena é reduzida obrigatoriamente de metade.
+e) o crime é desclassificado para contravenção.
+= C | A regra de extinção pela retratação está no art. 342, § 2º, e pertence ao falso testemunho e à falsa perícia.
+:::
+
+# Resumo em pontos-chave
+
+- **340**: fato **inexistente**, **sem** pessoa determinada, com **ação** da autoridade.
+- **340** aceita crime **e contravenção**.
+- **341**: acusar **a si mesmo** de **crime** inexistente ou alheio.
+- **341** não aceita contravenção.
+- **Parentesco** não isenta no 341.
+- **Retratação** não extingue a punibilidade.
+- Ocultar o bem para receber seguro: **171, § 2º, V**.
+- Os dois são de **menor potencial ofensivo**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O art. 340 do Código Penal alcança a falsa comunicação de contravenção penal.
+= C | Certo. O texto menciona a ocorrência de crime ou de contravenção que o agente sabe não se ter verificado.
+:::
+
+:::cp ce
+Quem chama de roubo, por desconhecimento, o furto que realmente sofreu pratica comunicação falsa de crime.
+= E | Errado. O fato criminoso ocorreu. O erro sobre o nome jurídico não significa comunicar crime que se sabe inexistente.
+:::
+
+:::cp me
+Para receber quantia em dinheiro, um homem se apresenta ao delegado e confessa homicídio que sabe ter sido cometido por outra pessoa. O crime dele é
+a) falso testemunho mediante suborno.
+b) denunciação caluniosa.
+c) corrupção passiva.
+d) favorecimento real.
+e) autoacusação falsa.
+= E | Ele se acusou, perante a autoridade, de crime praticado por outrem. O pagamento é motivo a ser considerado na pena.
+:::
+
+:::cp ce
+A autoacusação falsa só se consuma se a autoridade acreditar na confissão e instaurar inquérito.
+= E | Errado. O crime é formal. Basta que a falsa acusação contra si mesmo seja feita perante a autoridade.
+:::
+
+:::cp me
+Ao inventar um furto, uma pessoa aponta como autor um vizinho que sabe inocente, e a polícia instaura inquérito contra ele. A conduta deixa de ser comunicação falsa e passa a ser denunciação caluniosa porque
+a) o furto é crime patrimonial.
+b) houve imputação a pessoa determinada.
+c) o comunicante conhecia o vizinho havia anos.
+d) a polícia realizou diligências.
+e) o fato não ocorreu.
+= B | A indicação de pessoa certa, sabidamente inocente, com instauração do inquérito, realiza o art. 339. No art. 340, ninguém determinado é acusado.
+:::
+
+:::cp ce
+As penas máximas dos arts. 340 e 341 permitem o tratamento como infrações de menor potencial ofensivo.
+= C | Certo. As máximas são de seis meses e de dois anos, dentro do limite do art. 61 da Lei 9.099/1995.
+:::

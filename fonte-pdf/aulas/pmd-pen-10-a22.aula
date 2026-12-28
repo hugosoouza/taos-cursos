@@ -1,0 +1,253 @@
+---
+id: pmd-pen-10-a22
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 22
+total: 28
+rotulo: Aula
+titulo: Art. 342: falso testemunho e falsa perícia
+tempo: 60
+objetivos: Identificar quem pode cometer o falso testemunho ; Reconhecer as três formas de mentir ; Aplicar aumento, retratação e participação ; Usar o art. 343 contra quem compra o depoimento
+cobre: 975-10:22
+---
+# Introdução
+
+A testemunha jura que viu tudo. O advogado pergunta onde ela estava. "Em casa, dormindo." E de onde viu? "Da janela." Dormindo? "Tenho sono leve." Depoimentos assim costumam terminar em duas palavras do juiz: **falso testemunho**.
+
+O art. **342** protege a prova, matéria-prima de qualquer decisão. O art. **343** completa o tema e pune quem **paga** pela mentira. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Autores: **testemunha, perito, contador, tradutor, intérprete**.
+- Condutas: **afirmar** o falso, **negar** a verdade ou **calar** a verdade.
+- Pena: reclusão de **2 a 4 anos**, e multa. **+1/6 a 1/3** nos casos do § 1º.
+- **Retratação** antes da **sentença**, no processo em que ocorreu o falso: o fato deixa de ser punível.
+- Quem paga a testemunha: art. **343**, reclusão de **3 a 4 anos**, e multa.
+:::
+
+# O crime
+
+:::doc Código Penal, art. 342
+Art. 342. Fazer **afirmação falsa**, ou **negar** ou **calar a verdade** como testemunha, perito, contador, tradutor ou intérprete em **processo judicial**, ou **administrativo**, **inquérito policial**, ou em **juízo arbitral**: Pena - reclusão, de 2 (dois) a 4 (quatro) anos, e multa.
+:::
+
+| Forma | O que a testemunha faz | Exemplo |
+|---|---|---|
+| **afirmação falsa** | diz o que não aconteceu | "Ele estava comigo" |
+| **negar a verdade** | nega o que sabe | "Não vi arma nenhuma" |
+| **calar a verdade** | esconde o que sabe | "Prefiro não comentar o que vi" |
+
+Calar também é crime porque a testemunha tem o **dever** de contar o que sabe. É a diferença para o **acusado**, que tem o direito ao **silêncio**.
+
+A mentira precisa recair sobre fato **juridicamente relevante** para o caso. Errar a cor da camisa, sem efeito na apuração, não realiza o crime.
+
+:::pegadinha Engano não é falsidade
+Falso testemunho é **divergência entre o que a pessoa sabe e o que ela diz**. Quem relata com sinceridade uma lembrança errada não tem dolo. Já quem afirma ter visto um fato que não viu mente sobre o próprio conhecimento.
+:::
+
+:::cp me
+Testemunha que presenciou o crime comparece ao inquérito policial e, de propósito, omite que reconheceu o autor. A conduta
+a) pode configurar falso testemunho, na forma de calar a verdade.
+b) é atípica, pois inquérito não é processo judicial.
+c) é atípica, pois a omissão não está prevista.
+d) configura favorecimento real.
+e) configura autoacusação falsa.
+= A | O art. 342 inclui o inquérito policial e a conduta de calar a verdade. A testemunha não tem o direito geral ao silêncio.
+:::
+
+# Quem pode ser autor
+
+Trata-se de crime de **mão própria**: só a pessoa ouvida ou nomeada pode realizá-lo com a própria palavra.
+
+| Pessoa | Pode responder pelo art. 342 |
+|---|---|
+| **testemunha** compromissada | **sim** |
+| **perito, contador, tradutor, intérprete** | **sim** |
+| **acusado** | não: autodefesa |
+| **vítima** | não consta do rol; mentira que incrimina inocente leva ao art. **339** |
+| **informante**, sem compromisso | divergência |
+
+O **informante** é o ouvido sem compromisso de dizer a verdade, como o parente próximo do acusado (CPP, arts. 206 e 208). Uma corrente entende que o art. 342 não exige compromisso. Outra afirma que, sem compromisso, falta o **dever** de dizer a verdade. A questão bem formulada indica qual posição adota.
+
+:::exemplo Quem mente em cada cadeira
+No julgamento, o **réu** nega o que fez: exerce a defesa. A **vítima** inventa a participação de um inocente: examina-se o art. **339**. O **vizinho** compromissado diz que estava na festa, sem ter ido: **342**. O **perito** atesta exame que não realizou: **342**, na forma de falsa perícia.
+:::
+
+## Autoincriminação
+
+A testemunha pode deixar de responder à pergunta cuja resposta **a incrimine**. A proteção é da Constituição, no art. 5º, LXIII, e o STF a estende a quem é ouvido em qualquer posição. Ela cobre o fato que prejudica a própria pessoa, e não a mentira para ajudar um amigo.
+
+:::cp ce
+O acusado que mente no interrogatório sobre a própria conduta, negando o crime, responde por falso testemunho.
+= E | Errado. O acusado não consta do rol do art. 342 e exerce autodefesa. O crime é da testemunha, do perito, do contador, do tradutor ou do intérprete.
+:::
+
+# Consumação
+
+O crime é **formal**. Completa-se quando o depoimento falso **termina**, ou quando o laudo, o cálculo ou a tradução é entregue.
+
+:::juris Não importa se o juiz acreditou
+No **AgRg no REsp 1.905.924**, de São Paulo, julgado em 26/10/2021, a Sexta Turma do STJ afirmou que o falso testemunho é crime **formal**. Não é preciso demonstrar que o depoimento **influenciou** o resultado do processo ou convenceu o juiz.
+:::
+
+| Situação | Resultado |
+|---|---|
+| o juiz não acreditou na testemunha | crime **consumado** |
+| o réu foi condenado apesar da mentira | crime **consumado** |
+| a mesma pessoa repete a mentira, sobre o mesmo fato, em outra fase | em regra, **um** crime, pois se atinge o mesmo processo |
+
+O juiz que percebe a falsidade remete **cópia do depoimento** à autoridade policial para a instauração de inquérito (CPP, art. 211).
+
+# Aumento de pena
+
+:::doc Código Penal, art. 342, § 1º
+§ 1º As penas aumentam-se de **um sexto a um terço**, se o crime é praticado mediante **suborno** ou se cometido com o fim de obter prova destinada a produzir efeito em **processo penal**, ou em **processo civil** em que for parte **entidade da administração pública** direta ou indireta.
+:::
+
+| Hipótese | Exemplo |
+|---|---|
+| **suborno** | testemunha recebe dinheiro para mentir |
+| prova para **processo penal** | falso álibi em ação por homicídio |
+| processo **civil** com entidade **pública** | mentira em ação de indenização contra o DF |
+
+:::exemplo Ação de cobrança entre vizinhos
+**Conceição** mente em processo **civil** entre dois particulares, sem receber nada. Nenhuma das três hipóteses aparece: pena do **caput**. Se a ação fosse contra uma **autarquia**, haveria o aumento.
+:::
+
+:::cp ce
+O falso testemunho prestado em processo civil entre particulares, sem suborno, tem a pena aumentada de um sexto a um terço.
+= E | Errado. O aumento em processo civil depende de ser parte entidade da administração pública. Sem suborno nem finalidade ligada a processo penal, vale a pena do caput.
+:::
+
+# Retratação
+
+:::doc Código Penal, art. 342, § 2º
+§ 2º O fato **deixa de ser punível** se, **antes da sentença** no processo em que **ocorreu o ilícito**, o agente **se retrata** ou **declara a verdade**.
+:::
+
+| Pergunta | Resposta |
+|---|---|
+| **até quando?** | antes da **sentença** |
+| **em qual processo?** | naquele em que a mentira foi dita |
+| **efeito** | causa de **extinção da punibilidade** (CP, art. 107, VI) |
+| **precisa do aceite de alguém?** | não: é ato **unilateral** |
+
+:::juris Retratar-se no processo errado não resolve
+O STJ aplica a letra da lei. No **AgRg no REsp 1.803.460**, de Santa Catarina, publicado em 20/5/2019, a Quinta Turma considerou que a retratação só extingue a punibilidade se feita no **mesmo processo** em que ocorreu o falso, antes da sentença. O ministro Sebastião Reis Júnior seguiu a mesma linha no **REsp 1.838.766**, de São Paulo, em 2019. Desmentir-se na ação penal aberta **contra a própria testemunha** já não apaga o crime.
+:::
+
+:::exemplo Duas datas, dois finais
+**Márcio** mente em audiência no dia 5. No dia 20, antes da sentença daquele processo, procura o juízo e conta a verdade: **não é punido**. **Valdir** faz a mesma coisa, mas só volta depois da sentença, quando já responde por falso testemunho: a punibilidade **permanece**, e a confissão pode atenuar a pena.
+:::
+
+:::cp me
+A retratação da testemunha afasta a punição pelo falso testemunho quando feita
+a) antes do trânsito em julgado, em qualquer processo.
+b) antes da sentença, no processo em que a falsidade ocorreu.
+c) antes da denúncia pelo falso testemunho, perante a polícia.
+d) depois da sentença, se o réu foi absolvido.
+e) a qualquer tempo, com a concordância da parte prejudicada.
+= B | O § 2º do art. 342 fixa o momento e o processo. O STJ não aceita a retratação feita apenas na ação penal sobre o próprio falso.
+:::
+
+# Participação e suborno
+
+Como o crime é de mão própria, a discussão é se outra pessoa pode responder junto.
+
+| Pessoa | Enquadramento |
+|---|---|
+| quem **induz** ou **instiga** a testemunha, **sem** vantagem | **partícipe** do art. **342** |
+| **advogado** que orienta a testemunha a mentir | tribunais admitem o concurso; a Segunda Turma do STF o aceitou, em tese, no **HC 75.037**, de São Paulo, em 10/6/1997 |
+| quem **dá, oferece ou promete** vantagem | autor do art. **343** |
+| quem usa **violência ou grave ameaça** | coação no curso do processo, art. **344** |
+
+:::doc Código Penal, art. 343
+Art. 343. **Dar, oferecer ou prometer** dinheiro ou qualquer outra vantagem a testemunha, perito, contador, tradutor ou intérprete, para fazer afirmação falsa, negar ou calar a verdade em depoimento, perícia, cálculos, tradução ou interpretação: Pena - reclusão, de três a quatro anos, e multa.
+:::
+
+O art. 343 traz o verbo **dar**, que falta ao art. 333. O crime se consuma com a oferta, mesmo que a testemunha **recuse** e conte a verdade. O aumento, de **1/6 a 1/3**, vale para prova destinada a processo **penal** ou a processo civil com **entidade pública**.
+
+:::pegadinha Uma compra, dois crimes
+Se a testemunha **aceita** e mente, cada um responde por artigo próprio: quem pagou, pelo **343**; quem mentiu, pelo **342**, com o aumento do **suborno**. É mais uma exceção à teoria monista.
+:::
+
+# Competência
+
+| Onde ocorreu o falso | Justiça competente |
+|---|---|
+| processo **trabalhista** | **Federal** (Súmula **165** do STJ) |
+| processo do **TJDFT** | do **Distrito Federal** |
+| inquérito ou processo **militar** | crime do CPM, art. **346** |
+
+:::juris TJDFT não atrai a Justiça Federal
+No **CC 166.732**, do Distrito Federal, julgado em 14/10/2020, a Terceira Seção do STJ decidiu que cabe à **Justiça do DF** julgar o falso testemunho cometido em seus processos (Informativo 681). A organização do TJDFT pela União não gera, por si só, interesse federal no caso.
+:::
+
+:::atencao O policial como testemunha
+O policial depõe com frequência sobre as próprias ocorrências. Releia o registro antes da audiência. Se não lembra, diga "**não me recordo**": é resposta honesta. Completar a memória com o que "deve ter acontecido" cria risco pessoal e estraga a prova. Combinar versões com colegas pode levar ao art. **342**, ou ao art. **346 do CPM** no processo militar.
+:::
+
+# Resumo em pontos-chave
+
+- **342**: testemunha, perito, contador, tradutor ou intérprete.
+- **Afirmar** o falso, **negar** ou **calar** a verdade.
+- Inclui **inquérito**, processo administrativo e **juízo arbitral**.
+- Crime **formal**: não precisa influenciar a decisão.
+- **+1/6 a 1/3**: suborno, processo penal, civil com ente público.
+- **Retratação**: antes da sentença, no processo do falso.
+- **343**: quem dá, oferece ou promete vantagem.
+- Processo do **TJDFT**: Justiça do **DF**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O falso testemunho pode ocorrer em processo administrativo e em juízo arbitral.
+= C | Certo. Os dois ambientes estão no caput do art. 342, ao lado do processo judicial e do inquérito policial.
+:::
+
+:::cp ce
+Se o juiz não acreditar no depoimento mentiroso, o falso testemunho fica na forma tentada.
+= E | Errado. O crime é formal. Segundo o STJ, não importa se o depoimento influenciou o convencimento do juiz.
+:::
+
+:::cp me
+Irmão do réu oferece dinheiro à testemunha para que ela negue ter visto o crime. Ela recusa e conta tudo ao juiz. Quanto ao irmão,
+a) há tentativa de falso testemunho.
+b) há corrupção ativa do art. 333.
+c) não há crime, pela recusa da testemunha.
+d) há favorecimento pessoal, com isenção de pena.
+e) há o crime do art. 343, já consumado.
+= E | Oferecer vantagem à testemunha para que negue a verdade consuma o art. 343, ainda que a proposta seja recusada.
+:::
+
+:::cp ce
+Compete à Justiça Federal julgar o falso testemunho praticado em processo que tramita no TJDFT.
+= E | Errado. A Terceira Seção do STJ, no CC 166.732-DF, reconheceu a competência da Justiça do Distrito Federal.
+:::
+
+:::cp ce
+A testemunha pode deixar de responder a pergunta cuja resposta a incrimine.
+= C | Certo. A garantia contra a autoincriminação protege também quem é ouvido como testemunha, no limite do fato que a prejudique.
+:::
+
+:::cp me
+Testemunha recebe dinheiro do réu e, em razão disso, mente em processo penal. Quanto à responsabilidade dos dois,
+a) ambos respondem pelo art. 342, em coautoria.
+b) ambos respondem pelo art. 343, sem distinção.
+c) o réu não responde, pois exerce autodefesa.
+d) o réu responde pelo art. 343, e a testemunha, pelo art. 342, com aumento de pena.
+e) a testemunha responde por corrupção passiva.
+= D | A compra do depoimento e a mentira têm artigos próprios. O suborno e o processo penal são hipóteses de aumento do art. 342, § 1º.
+:::
+
+:::cp ce
+Perito que, de propósito, registra no laudo resultado diferente do que encontrou pode responder pelo art. 342 do Código Penal.
+= C | Certo. O perito consta expressamente do artigo. Fazer afirmação falsa no laudo é a chamada falsa perícia.
+:::

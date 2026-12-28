@@ -1,0 +1,227 @@
+---
+id: pmd-pen-10-a27
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 27
+total: 28
+rotulo: Aula
+titulo: Arts. 355 e 356: patrocínio infiel e sonegação de autos
+tempo: 60
+objetivos: Identificar os elementos do patrocínio infiel ; Diferenciar patrocínio simultâneo e tergiversação ; Aplicar o art. 356 ao advogado e ao procurador ; Separar crime, falta ética e erro profissional
+cobre: 975-10:27
+---
+# Introdução
+
+O cliente conta ao advogado o que não contou à família, entrega os documentos originais e assina uma procuração. É muita **confiança** para um escritório só. Quando o profissional usa essa posição **contra** quem o contratou, o problema deixa de ser apenas de má reputação.
+
+O art. **355** pune a **traição** no processo. O art. **356** pune quem inutiliza ou não devolve **autos, documentos e objetos de prova**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Autores: **advogado ou procurador**. São crimes **próprios**.
+- **355, caput**: trair o dever e **prejudicar** interesse patrocinado **em juízo**.
+- **355, parágrafo único**: defender, na **mesma causa**, **partes contrárias**, ao mesmo tempo ou em sequência.
+- **356**: **inutilizar** ou **deixar de restituir** autos, documento ou objeto de valor probatório.
+- As três condutas: detenção de **6 meses a 3 anos**, e multa.
+:::
+
+# Patrocínio infiel
+
+:::doc Código Penal, art. 355
+Art. 355 - **Trair**, na qualidade de **advogado ou procurador**, o dever profissional, **prejudicando interesse**, cujo patrocínio, **em juízo**, lhe é confiado: Pena - detenção, de seis meses a três anos, e multa.
+:::
+
+| Elemento | Conteúdo |
+|---|---|
+| autor | **advogado** ou **procurador** judicial |
+| conduta | **trair** o dever profissional, por ação ou omissão |
+| onde | patrocínio **em juízo**, qualquer que seja a área do processo |
+| resultado | **prejuízo** ao interesse confiado |
+| elemento subjetivo | **dolo**; não existe forma culposa |
+
+O prejuízo pode ser **moral ou material**, mas precisa ser demonstrado. A atuação somente **fora do processo**, como a redação de contrato, não realiza o art. 355, embora possa gerar responsabilidade civil, ética ou por outro crime.
+
+:::exemplo Prazo perdido e prazo vendido
+**Bianca**, advogada, anota a data errada e perde o prazo do recurso. Houve **culpa**: cabe discutir indenização e infração ética, sem o crime do art. 355. **Everton**, também advogado, recebe dinheiro da outra parte e **deixa passar** o prazo de propósito, causando a derrota do cliente. Houve **traição dolosa com prejuízo**: art. 355.
+:::
+
+## Quando a atuação não é própria do patrocínio
+
+:::juris Um caso do TRF da 3ª Região
+Em julgamento noticiado em março de 2019, a **Décima Primeira Turma** do TRF da 3ª Região trancou ação penal contra advogados (HC 5001769-69.2019.4.03.0000). A acusação dizia que eles deixaram de **registrar uma carta de arrematação**. Para a Turma, a providência **não é privativa** de advogado e não se ajusta ao art. 355. A denúncia também não explicava qual interesse havia sido **prejudicado**.
+:::
+
+O caso mostra dois pontos que o acusador precisa descrever: o **dever profissional** violado e o **prejuízo** causado.
+
+:::cp me
+Advogado perde prazo recursal por simples desorganização, sem intenção de prejudicar o cliente. Quanto ao art. 355 do Código Penal, a conduta é
+a) típica, porque todo prejuízo processual é crime.
+b) típica, com pena reduzida pela culpa.
+c) atípica, pois o crime não admite forma culposa.
+d) patrocínio simultâneo.
+e) sonegação de objeto de valor probatório.
+= C | O patrocínio infiel exige dolo. A falha culposa pode gerar consequências civis e disciplinares perante a OAB.
+:::
+
+:::cp ce
+O patrocínio infiel, na forma do caput, exige prejuízo ao interesse confiado ao profissional.
+= C | Certo. O art. 355 usa a expressão prejudicando interesse. Sem esse resultado, a forma do caput não se completa.
+:::
+
+# Dois clientes, lados opostos
+
+:::doc Código Penal, art. 355, parágrafo único
+Parágrafo único - Incorre na pena deste artigo o advogado ou procurador judicial que defende na **mesma causa**, **simultânea ou sucessivamente**, **partes contrárias**.
+:::
+
+| Nome | Como acontece |
+|---|---|
+| **patrocínio simultâneo** | defende as duas partes contrárias **ao mesmo tempo** |
+| **tergiversação** | defende uma parte e, **depois**, passa para a contrária |
+
+A sucessão não precisa ser no mesmo dia. O advogado que sai da defesa do autor e, meses depois, assume a do réu **na mesma causa** realiza a tergiversação. A renúncia ao primeiro mandato não elimina o conflito.
+
+No parágrafo único, a lei **não repete** a exigência de prejuízo. Por isso, a doutrina majoritária trata a figura como crime **formal**. É essencial que existam **partes contrárias** de verdade, com interesses opostos.
+
+:::juris Sem partes contrárias, sem crime
+No **REsp 1.722.255**, de São Paulo, julgado em 4/9/2018, a **Sexta Turma** do STJ restabeleceu a **absolvição sumária** de um advogado acusado de patrocínio simultâneo. O tribunal concluiu que não havia **partes contrárias** defendidas na mesma causa, elemento indispensável do parágrafo único.
+:::
+
+:::pegadinha Consenso não é conflito
+No divórcio **consensual**, um só advogado pode representar o casal, pois a lei processual permite o pedido conjunto (CPC, art. 731). Os dois querem a **mesma** solução. Se o acordo se rompe e o profissional passa a defender um contra o outro na causa, o quadro muda.
+:::
+
+:::cp me
+Advogada representa o autor de uma ação de cobrança, renuncia ao mandato e, meses depois, assume a defesa do réu no mesmo processo. A conduta é chamada de
+a) patrocínio simultâneo.
+b) tergiversação, ou patrocínio sucessivo de partes contrárias.
+c) advocacia administrativa.
+d) exploração de prestígio.
+e) fraude processual.
+= B | O parágrafo único pune a defesa simultânea ou sucessiva de partes contrárias na mesma causa. O intervalo e a renúncia não afastam a regra.
+:::
+
+# Sonegação de papel ou objeto de prova
+
+:::doc Código Penal, art. 356
+Art. 356 - **Inutilizar**, total ou parcialmente, ou **deixar de restituir** autos, documento ou objeto de **valor probatório**, que recebeu na qualidade de **advogado ou procurador**: Pena - detenção, de seis meses a três anos, e multa.
+:::
+
+São duas condutas. **Inutilizar** é tirar a serventia, no todo ou em parte: rasgar, queimar, apagar. **Deixar de restituir** é omitir a devolução devida. O bem precisa ter sido recebido **por causa** da condição de advogado ou procurador.
+
+| Conduta | Natureza | Consumação |
+|---|---|---|
+| **inutilizar** | material | com a perda da utilidade, ainda que **parcial** |
+| **deixar de restituir** | omissiva | quando a devolução é devida e o profissional, de propósito, **não devolve** |
+
+Simples **atraso** por esquecimento não basta, já que o crime é **doloso**. Se o prazo terminou, a cobrança formal ajuda a provar a vontade de reter.
+
+:::juris Retenção por quase um ano
+Em decisão publicada em 15/12/2021, a **Terceira Turma** do TRF da 1ª Região (processo 0005145-46.2017.4.01.3308, da Bahia) examinou caso de advogado **intimado cinco vezes** a devolver autos retidos por quase um ano. A Turma afirmou que a intimação **pessoal** não é indispensável para configurar o crime.
+:::
+
+## O processo é eletrônico, e o artigo continua útil
+
+Com autos digitais, a retenção de volumes de papel ficou mais rara. O texto, porém, abrange **documento** e **objeto** de valor probatório. Pense no contrato original, no celular entregue para perícia particular ou no caderno de contabilidade confiado ao procurador.
+
+## Artigos vizinhos
+
+| Quem | O que faz | Norma |
+|---|---|---|
+| **advogado ou procurador** | inutiliza ou não devolve o que recebeu nessa qualidade | CP, **356** |
+| **funcionário** que guarda em razão do cargo | extravia, sonega ou inutiliza livro ou documento | CP, **314** |
+| **qualquer pessoa** | subtrai ou inutiliza livro, processo ou documento confiado à custódia oficial | CP, **337** |
+| quem suprime documento de que não podia dispor, em benefício próprio ou alheio | destrói, suprime ou oculta | CP, **305** |
+
+:::juris Advogado que retira peças dos autos
+No **HC 75.201**, do Rio Grande do Sul, julgado em 3/2/1998, a **Segunda Turma** do STF tratou de advogado que retirou peças de processo em que atuava **em causa própria**. Prevaleceu o art. **356**, por ser **especial** em relação ao art. 337.
+:::
+
+:::cp me
+Advogado recebe do cliente um contrato original, de valor probatório, e o destrói de propósito para impedir seu uso no processo. A conduta se ajusta
+a) ao art. 314 do Código Penal.
+b) ao art. 339 do Código Penal.
+c) ao art. 349 do Código Penal.
+d) ao art. 354 do Código Penal.
+e) ao art. 356 do Código Penal.
+= E | O documento foi recebido na qualidade de advogado e perdeu a utilidade por ato doloso. O art. 314 tem como autor o funcionário público.
+:::
+
+# Crime, falta ética e prerrogativa
+
+O Estatuto da Advocacia (Lei nº 8.906/1994) tem punições próprias, que não dependem do crime.
+
+| Fato | Estatuto, art. 34 |
+|---|---|
+| prejudicar, por **culpa grave**, interesse do cliente | inciso **IX** |
+| **abandonar** a causa sem justo motivo | inciso **XI** |
+| **reter** abusivamente ou extraviar autos | inciso **XXII** |
+
+As esferas são distintas. O advogado pode sofrer punição disciplinar sem cometer crime, e a mesma conduta dolosa pode ter resposta nas duas.
+
+:::atencao Na abordagem
+Desentendimento entre cliente e advogado sobre honorários, estratégia ou demora **não** autoriza presumir crime. Registre os fatos, os documentos apresentados e a data do pedido de devolução. A prisão em flagrante de advogado **por motivo ligado à profissão** só é possível em crime **inafiançável**, com presença de representante da OAB para a lavratura do auto (Lei nº 8.906, art. 7º, IV e § 3º).
+:::
+
+:::cp ce
+O funcionário público que, sem ser advogado, extravia documento guardado em razão do cargo responde pelo art. 356.
+= E | Errado. O art. 356 exige qualidade de advogado ou procurador. O extravio de documento pelo funcionário que o guarda está no art. 314.
+:::
+
+# Resumo em pontos-chave
+
+- **355, caput**: traição **dolosa**, em **juízo**, com **prejuízo**.
+- Parágrafo único: **mesma causa** e **partes contrárias**.
+- **Simultâneo**: ao mesmo tempo. **Tergiversação**: em sequência.
+- **356**: inutilizar ou não restituir o que recebeu **como** advogado ou procurador.
+- Culpa: sem crime nos dois artigos, com possível efeito **civil e disciplinar**.
+- Funcionário que extravia documento do cargo: **314**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O patrocínio de partes contrárias só é punido quando ocorre simultaneamente.
+= E | Errado. O parágrafo único do art. 355 também pune a defesa sucessiva, conhecida como tergiversação.
+:::
+
+:::cp ce
+A inutilização apenas parcial de documento de valor probatório pode configurar o art. 356.
+= C | Certo. O texto legal diz inutilizar, total ou parcialmente.
+:::
+
+:::cp me
+Constitui elemento do patrocínio infiel previsto no caput do art. 355
+a) a existência de patrocínio em juízo.
+b) o emprego de violência contra a parte.
+c) o recebimento obrigatório de dinheiro da parte contrária.
+d) a condição de servidor público do agente.
+e) a condenação do cliente por crime.
+= A | A lei fala em interesse cujo patrocínio, em juízo, é confiado ao profissional. O recebimento de dinheiro pode ocorrer, mas não é exigido.
+:::
+
+:::cp ce
+O advogado que representa os dois cônjuges em divórcio consensual pratica, só por isso, patrocínio simultâneo.
+= E | Errado. No pedido conjunto, os interesses convergem. O crime pressupõe partes contrárias na mesma causa.
+:::
+
+:::cp ce
+O art. 356 alcança o objeto de valor probatório recebido por procurador nessa qualidade.
+= C | Certo. O artigo menciona advogado ou procurador e inclui autos, documento ou objeto de valor probatório.
+:::
+
+:::cp me
+Quanto à pena, os crimes dos arts. 355 e 356 do Código Penal
+a) são punidos com reclusão, de um a cinco anos, e multa.
+b) são punidos somente com multa.
+c) têm pena de prisão simples.
+d) são punidos com detenção, de seis meses a três anos, e multa.
+e) têm penas diferentes entre si, uma de reclusão e outra de detenção.
+= D | A pena é a mesma para o patrocínio infiel, o patrocínio de partes contrárias e a sonegação de papel ou objeto de prova.
+:::

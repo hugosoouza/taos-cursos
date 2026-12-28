@@ -1,0 +1,219 @@
+---
+id: pmd-pen-10-a26
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 26
+total: 28
+rotulo: Aula
+titulo: Arts. 352 a 354: evasão, arrebatamento e motim de presos
+tempo: 60
+objetivos: Explicar por que a fuga sem violência não é crime ; Aplicar a equiparação entre tentativa e consumação ; Reconhecer o arrebatamento pela finalidade ; Diferenciar motim, falta grave e dano
+cobre: 975-10:26
+---
+# Introdução
+
+O preso que cava um túnel com uma colher demonstra paciência e talento para a engenharia. Pelo túnel, sofrerá punição **disciplinar**. Pelo crime do art. 352, não, porque a colher não feriu ninguém.
+
+A diferença entre **fugir** e **fugir com violência contra a pessoa** abre a aula. Depois vêm o **arrebatamento** (353), de quem quer o preso para maltratá-lo, e o **motim** (354). O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **352**: evadir-se **ou tentar** evadir-se com violência contra a **pessoa**. Tentativa e consumação têm a **mesma** pena.
+- Fuga **sem** violência: **falta grave** (LEP, art. 50, II), sem o crime do 352.
+- **353**: tirar o preso da custódia **para maltratá-lo**. Não é libertação.
+- **354**: **presos** amotinados, com perturbação da ordem ou disciplina.
+- Nos três, soma-se a pena da **violência**.
+:::
+
+# Evasão mediante violência
+
+:::doc Código Penal, art. 352
+Art. 352 - Evadir-se **ou tentar evadir-se** o preso ou o indivíduo submetido a medida de segurança detentiva, usando de **violência contra a pessoa**: Pena - detenção, de três meses a um ano, **além da pena correspondente à violência**.
+:::
+
+É crime **próprio**: o autor é o **preso** ou o submetido a medida de segurança **detentiva**. A violência recai sobre **pessoa**, que pode ser o policial, outro preso, um enfermeiro ou visitante.
+
+| O que o preso faz | Há crime do art. 352? |
+|---|---|
+| empurra e derruba o guarda para correr | **sim** |
+| tenta fugir com socos, mas é contido | **sim**, com a mesma pena |
+| aproveita o portão aberto e sai | não: não houve violência |
+| serra a grade durante a noite | não: violência contra **coisa** |
+| apenas **ameaça** o guarda, sem contato físico | não pelo 352: a lei exige **violência**; a ameaça é avaliada à parte |
+
+:::pegadinha Tentar já é consumar
+O verbo inclui "**tentar evadir-se**". A pena é a mesma para quem foge e para quem é contido no corredor, sem a redução do art. **14, parágrafo único**. A doutrina chama a hipótese de crime de **atentado** ou de **empreendimento**. O enunciado que reduz a pena de um a dois terços, por tentativa, erra.
+:::
+
+:::cp me
+Preso agride um policial penal com o objetivo de fugir, mas é dominado antes de sair do pavilhão. Pelo art. 352, ele
+a) responde com a mesma pena prevista para a fuga concretizada.
+b) responde com a pena reduzida de um a dois terços.
+c) pratica apenas falta grave, por não ter saído.
+d) responde por facilitação de fuga em favor próprio.
+e) responde por amotinamento de presos.
+= A | O artigo equipara evadir-se e tentar evadir-se. A pena da violência contra o policial é somada.
+:::
+
+# A fuga sem violência
+
+O Código não pune criminalmente quem foge **sem violência contra a pessoa**. Isso não significa que nada aconteça.
+
+| Consequência | Fundamento |
+|---|---|
+| **falta grave** | LEP, art. **50, II** |
+| aplicação ao preso **provisório**, no que couber | LEP, art. 50, **parágrafo único** |
+| possível **regressão** de regime | LEP, art. **118, I** |
+| perda de até **1/3** dos dias remidos | LEP, art. **127** |
+
+A **recaptura** também tem regra. O art. **284** do CPP admite a força **indispensável** no caso de tentativa de fuga do preso. Indispensável é a que resolve a situação, com proporcionalidade, e não licença para punir o fugitivo.
+
+## O buraco na parede é crime de dano?
+
+:::juris O STJ e a cela danificada
+No **HC 260.350**, de 2014, a **Sexta Turma** do STJ entendeu que o preso que estraga a cela **apenas para fugir** não comete **dano qualificado** ao patrimônio público. Faltaria o propósito específico de causar prejuízo: a destruição foi o meio para alcançar a liberdade.
+:::
+
+O raciocínio depende da **finalidade**. Quem quebra instalações por raiva, sem buscar a fuga, não se encaixa no precedente e pode responder pelo art. **163, parágrafo único, III**.
+
+:::exemplo Três fugas, três respostas
+**Durval** sai pela porta que ficou aberta: falta grave. **Everton** serra a grade e escapa: falta grave, e o STJ, na linha do HC 260.350, afasta o dano quando o objetivo é só fugir. **Valdir** quebra o braço do guarda e corre: falta grave, art. **352** e a pena da **lesão corporal**.
+:::
+
+:::cp ce
+O preso que foge por túnel, sem violência contra pessoa, comete o crime do art. 352 do Código Penal.
+= E | Errado. A violência contra a pessoa é elemento do crime. A fuga sem ela é falta grave, prevista no art. 50, II, da Lei de Execução Penal.
+:::
+
+:::cp ce
+A violência praticada pelo preso para fugir gera pena própria, somada à do art. 352.
+= C | Certo. O texto manda aplicar a detenção de três meses a um ano além da pena correspondente à violência.
+:::
+
+# Arrebatamento de preso
+
+:::doc Código Penal, art. 353
+Art. 353 - **Arrebatar** preso, **a fim de maltratá-lo**, do poder de quem o tenha sob custódia ou guarda: Pena - reclusão, de um a quatro anos, além da pena correspondente à violência.
+:::
+
+**Arrebatar** é tomar à força. O exemplo clássico é o da multidão que invade a delegacia para linchar o suspeito. O crime exige uma finalidade **especial**: **maltratar** o preso. Consuma-se com a retirada da custódia, ainda que os maus-tratos não cheguem a ocorrer.
+
+| Pergunta | Art. 351 | Art. 353 |
+|---|---|---|
+| O que o agente quer? | que o preso **fuja** | **maltratar** o preso |
+| O preso é beneficiado? | sim | não: ele é **vítima** da ação |
+| Texto exige prisão **legal**? | **sim** | não menciona a legalidade |
+| Pena básica | detenção de **6 meses a 2 anos** | reclusão de **1 a 4 anos** |
+
+Se as agressões acontecem, a pena correspondente é **somada**: lesão corporal, homicídio ou outro crime.
+
+:::atencao A custódia é proteção
+A pessoa presa está sob responsabilidade do Estado, e a Constituição assegura a ela **integridade física e moral** (art. 5º, XLIX). Se o clima na ocorrência esquentar, retire o conduzido do local, peça apoio e registre as tentativas de agressão. O suspeito mais odiado do bairro tem o mesmo direito.
+:::
+
+:::cp me
+Moradores retiram à força, da guarda policial, um homem detido por suspeita de crime sexual, com a intenção de espancá-lo. A polícia o recupera antes das agressões. O crime é de
+a) facilitação de fuga tentada.
+b) favorecimento pessoal consumado.
+c) amotinamento de presos.
+d) exercício arbitrário das próprias razões, somente.
+e) arrebatamento de preso consumado.
+= E | A retirada da custódia com o fim de maltratar basta à consumação. Se houvesse agressões, a pena correspondente seria somada.
+:::
+
+# Motim de presos
+
+:::doc Código Penal, art. 354
+Art. 354 - **Amotinarem-se presos**, perturbando a **ordem ou disciplina** da prisão: Pena - detenção, de seis meses a dois anos, além da pena correspondente à violência.
+:::
+
+É crime **coletivo**: o texto usa o plural "presos". A lei **não fixa** número mínimo, e a doutrina diverge sobre a quantidade. Um só detento em greve de silêncio não faz motim.
+
+- Os autores são **presos**. Quem cumpre medida de segurança não é mencionado no artigo.
+- É preciso **perturbação efetiva** da ordem ou da disciplina.
+- Reclamação coletiva e **pacífica**, sem quebra da ordem, não realiza o crime.
+- A violência **não** é obrigatória. Se ocorrer, a pena é somada.
+- Na esfera disciplinar, incitar ou participar de movimento para subverter a ordem é **falta grave** (LEP, art. **50, I**).
+
+:::exemplo Do pedido ao motim
+Vinte detentos entregam uma carta reclamando da água, em ordem: há **reclamação**. No dia seguinte, o grupo queima colchões, bloqueia a galeria e impede a contagem: há **motim**. Dois deles agridem um servidor: respondem também pela **violência**.
+:::
+
+## Comparação com o CPM
+
+| Fato | CP | CPM |
+|---|---|---|
+| evasão com violência | **352**: 3 meses a 1 ano | **180**: detenção de **1 a 2 anos** |
+| evasão por **arrombamento** | sem crime específico | 180, **§ 1º**: 6 meses a 1 ano, se a prisão é **militar** |
+| arrebatamento para maltratar | **353**: 1 a 4 anos | **181**: reclusão até 4 anos |
+| amotinamento | **354**: 6 meses a 2 anos | **182**: até 3 anos para os **cabeças**; 1 a 2 anos para os demais |
+
+O CPM pune o arrombamento da **prisão militar** mesmo sem violência contra pessoa. Também distingue os **cabeças** dos outros participantes, o que o Código Penal não faz.
+
+:::cp me
+Quanto ao amotinamento de presos do art. 354 do Código Penal, é correto afirmar que
+a) a lei exige o mínimo expresso de dez presos.
+b) a violência não é indispensável, mas gera pena somada quando ocorre.
+c) os cabeças recebem pena específica de reclusão.
+d) o crime ocorre com qualquer reclamação coletiva pacífica.
+e) o autor pode ser um único detento.
+= B | O texto exige presos amotinados e perturbação da ordem ou disciplina. A distinção entre cabeças e demais participantes está no CPM.
+:::
+
+# Resumo em pontos-chave
+
+- **352**: preso + fuga ou **tentativa** + violência contra **pessoa**.
+- Tentar tem a **mesma pena** de conseguir.
+- Fuga sem violência: **falta grave**.
+- Danificar a cela só para fugir: a Sexta Turma afastou o **dano**.
+- **353**: retirar da custódia **para maltratar**; reclusão de 1 a 4 anos.
+- **354**: **presos**, no plural, e perturbação; violência não é requisito.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O arrebatamento de preso só se consuma quando a vítima sofre efetivos maus-tratos.
+= E | Errado. Maltratar é a finalidade do agente. A consumação ocorre com a tomada do preso do poder de quem o custodia.
+:::
+
+:::cp ce
+A fuga do estabelecimento é prevista como falta grave na Lei de Execução Penal.
+= C | Certo. É a hipótese do art. 50, II. O parágrafo único estende o artigo, no que couber, ao preso provisório.
+:::
+
+:::cp me
+A diferença entre a facilitação de fuga e o arrebatamento de preso está, principalmente,
+a) no local: presídio ou via pública.
+b) no autor: servidor ou particular.
+c) no meio: arma de fogo ou arma branca.
+d) na finalidade: libertar o preso ou maltratá-lo.
+e) na idade da pessoa custodiada.
+= D | No art. 351, a ação ajuda o preso a fugir. No art. 353, o agente o toma da custódia a fim de maltratá-lo.
+:::
+
+:::cp ce
+Pessoa submetida a medida de segurança detentiva pode ser autora do crime do art. 352.
+= C | Certo. O artigo menciona o preso e o indivíduo submetido a medida de segurança detentiva.
+:::
+
+:::cp ce
+No crime de evasão mediante violência, a tentativa de fuga tem a pena obrigatoriamente reduzida de um a dois terços.
+= E | Errado. A própria descrição legal inclui tentar evadir-se, com a mesma pena da evasão completa.
+:::
+
+:::cp me
+Preso danifica a grade da cela com o único propósito de fugir, sem atingir pessoa. Conforme o HC 260.350, da Sexta Turma do STJ,
+a) há dano qualificado, por ser patrimônio público.
+b) há evasão mediante violência, por ter atingido a coisa.
+c) não há dano qualificado, por falta do propósito específico de causar prejuízo.
+d) há amotinamento, ainda que o preso esteja só.
+e) não há consequência alguma, nem disciplinar.
+= C | A destruição foi meio para a fuga. A conduta permanece sujeita à punição disciplinar por falta grave.
+:::
