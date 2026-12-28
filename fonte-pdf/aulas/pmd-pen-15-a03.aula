@@ -1,0 +1,219 @@
+---
+id: pmd-pen-15-a03
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes hediondos (Lei nº 8.072/1990)
+etapa: 03
+total: 5
+rotulo: Aula
+titulo: Crimes hediondos III: patrimônio, saúde pública e leis especiais
+tempo: 60
+objetivos: Identificar roubo, extorsão e furto hediondos ; Conferir os crimes contra a saúde pública ; Separar armas de uso proibido e restrito ; Reconhecer os crimes das leis especiais
+cobre: 975-15:3
+---
+# Introdução
+
+Dois roubos na mesma noite. No primeiro, o assaltante usa uma **faca**. No segundo, um **revólver**. A vítima treme igual nos dois, mas só o segundo entra na lista dos hediondos por causa da arma.
+
+O **patrimônio** é a família em que os detalhes mais importam. Depois dele, a aula percorre a **saúde pública** e os crimes de **leis especiais**, até a novidade de 2026: o **domínio social estruturado**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Roubo hediondo: **arma de fogo**, **restrição da liberdade**, **lesão grave** ou **morte**.
+- **Arma branca** e **concurso de pessoas**, sozinhos: **não**.
+- Furto hediondo: só o do **explosivo** que causa perigo comum (art. 155, § 4º-A).
+- Extorsão mediante sequestro: **sempre**.
+- Posse ou porte de arma: só de uso **proibido**.
+- **Comércio ilegal** e **tráfico internacional** de arma: hediondos.
+:::
+
+# Roubo
+
+:::doc Lei nº 8.072/1990, art. 1º, II
+II - roubo:
+a) circunstanciado pela **restrição de liberdade da vítima** (art. 157, § 2º, inciso V);
+b) circunstanciado pelo emprego de **arma de fogo** (art. 157, § 2º-A, inciso I) ou pelo emprego de **arma de fogo de uso proibido ou restrito** (art. 157, § 2º-B);
+c) qualificado pelo resultado **lesão corporal grave ou morte** (art. 157, § 3º);
+:::
+
+| Roubo | Hediondo? |
+|---|---|
+| Simples, com ameaça verbal | não |
+| Com **faca** | não |
+| Em **concurso** de três pessoas, sem arma | não |
+| De **celular** ou de veículo levado para outro Estado, sem arma de fogo | não |
+| Com **arma de fogo** de uso permitido, restrito ou proibido | **sim** |
+| Com a vítima **mantida em poder** do agente | **sim** |
+| Com **lesão grave** ou **morte** (latrocínio) | **sim** |
+
+:::exemplo Casa invadida no DF
+Em **abril de 2026**, a 1ª Turma Criminal do **TJDFT** manteve condenações por roubos em residência, com **arma de fogo**, concurso de pessoas e vítima presa no banheiro (acórdão 2119546). Havia **duas** razões para a hediondez: a arma e a **restrição da liberdade**. O acórdão lembrou que a arma **não precisa** ser apreendida para o aumento.
+:::
+
+:::cp ce
+O roubo praticado por duas pessoas com emprego de faca, sem outra circunstância, é crime hediondo.
+= E | Errado. O concurso de pessoas e a arma branca aumentam a pena, mas não estão no rol. A lista menciona a arma de fogo, a restrição da liberdade e o resultado lesão grave ou morte.
+:::
+
+# Extorsão e furto
+
+| Crime | Quando é hediondo |
+|---|---|
+| **Extorsão** (art. 158) | na forma qualificada do **§ 3º**: restrição da liberdade da vítima, com ou sem lesão grave ou morte |
+| **Extorsão mediante sequestro** (art. 159) | **caput** e §§ 1º, 2º e 3º: **sempre** |
+| **Furto** (art. 155) | só o do **§ 4º-A**: emprego de **explosivo** ou artefato análogo que cause **perigo comum** |
+
+O **§ 3º** do art. 158 descreve o chamado **sequestro-relâmpago**: a vítima é retida e a **colaboração** dela, como fornecer a senha, é necessária para a vantagem.
+
+:::pegadinha Furtar explosivo não é o mesmo que usar explosivo
+O **§ 4º-A** pune o furto feito **com** explosivo, como a explosão do caixa eletrônico: **hediondo**. O **§ 7º** pune o furto **de** substância explosiva ou de arma de fogo: pena alta, mas **fora** do rol.
+:::
+
+:::cp me
+É crime hediondo contra o patrimônio
+a) o furto de arma de fogo, sem uso de explosivo.
+b) o furto com emprego de explosivo que cause perigo comum.
+c) o furto praticado em concurso de pessoas.
+d) o roubo com emprego de arma branca.
+e) a receptação qualificada.
+= B | O art. 1º, IX, inclui o art. 155, § 4º-A, do Código Penal. O furto de arma de fogo, do § 7º, tem pena de reclusão de quatro a dez anos, mas não consta da lista.
+:::
+
+:::cp ce
+A extorsão mediante sequestro é hedionda mesmo que a vítima seja libertada sem lesões.
+= C | Certo. O art. 1º, IV, inclui o art. 159, caput. O resultado lesão grave ou morte só altera a pena.
+:::
+
+# Saúde pública
+
+- **Epidemia com resultado morte** (CP, art. 267, § 1º). Sem morte, não é hedionda.
+- **Falsificação, corrupção, adulteração ou alteração de produto terapêutico ou medicinal** (CP, art. 273, caput e §§ 1º, 1º-A e 1º-B).
+
+A forma **culposa** do art. 273 (§ 2º) não está no rol. Sobre o § 1º-B, I, que trata de produto **sem registro** no órgão de vigilância, o STF decidiu, no **Tema 1.003**, que a pena de **10 a 15 anos** é **inconstitucional**, por desproporção.
+
+:::cp ce
+A epidemia dolosa que não causa morte é crime hediondo.
+= E | Errado. O rol inclui apenas a epidemia com resultado morte, do art. 267, § 1º, do Código Penal.
+:::
+
+# Armas de fogo
+
+A Lei nº **13.964/2019** alterou este ponto, e materiais antigos ainda trazem a regra anterior.
+
+| Crime do Estatuto do Desarmamento | Hediondo hoje? |
+|---|---|
+| Posse ou porte de arma de uso **permitido** (arts. 12 e 14) | não |
+| Posse ou porte de arma de uso **restrito** (art. 16, caput) | **não** |
+| Posse ou porte de arma de uso **proibido** (art. 16, § 2º) | **sim** |
+| **Comércio ilegal** de arma de fogo (art. 17) | **sim** |
+| **Tráfico internacional** de arma, acessório ou munição (art. 18) | **sim** |
+
+:::exemplo Uma pistola .45 em casa
+A **3ª Turma Criminal do TJDFT** julgou, em **4 de março de 2026**, o caso de uma mulher que guardava em casa arma de calibre **.45**, de uso **restrito**, e outra de uso permitido (acórdão 2098043). O tribunal **afastou** a hediondez e, sendo a ré primária, com pena de 3 anos, fixou o regime **aberto** e substituiu a prisão por penas restritivas de direitos.
+:::
+
+:::cp me
+Após a Lei nº 13.964/2019, é hediondo o crime de
+a) posse ilegal de arma de fogo de uso permitido.
+b) porte ilegal de arma de fogo de uso restrito.
+c) posse ou porte ilegal de arma de fogo de uso proibido.
+d) omissão de cautela com arma de fogo.
+e) disparo de arma de fogo em via pública.
+= C | O art. 1º, parágrafo único, II, menciona a arma de uso proibido. A redação de 2017, que falava em uso restrito, foi substituída.
+:::
+
+# Os demais crimes do parágrafo único
+
+| Inciso | Crime |
+|---|---|
+| **I** | **Genocídio** (Lei nº 2.889/1956) |
+| **V** | **Organização criminosa**, quando direcionada à prática de crime **hediondo ou equiparado** |
+| **VI** | Crimes do **Código Penal Militar** que tenham **identidade** com os do art. 1º |
+| **VII** | Crimes do **ECA**: arts. 240, 241, 241-A, 241-B, 241-D e 244-A, nas partes indicadas |
+| **VIII** | **Domínio social estruturado** e seu **favorecimento** (Lei nº 15.358/2026) |
+
+## Código Penal Militar
+
+O inciso **VI** interessa a quem vai vestir farda. O homicídio **qualificado** do Código Penal Militar tem correspondência com o do Código Penal e recebe o **mesmo** tratamento. Crimes tipicamente militares sem par na lista, como a **deserção**, ficam fora.
+
+## Estatuto da Criança e do Adolescente
+
+A lista do ECA cresceu com a Lei nº **15.487/2026**. Estão nela, nas partes que a lei indica:
+
+| Artigo do ECA | Conduta |
+|---|---|
+| **240** | **produzir ou registrar** conteúdo de violência sexual contra criança ou adolescente |
+| **241** e **241-A** | **vender** e **divulgar** esse material |
+| **241-B** | **adquirir, possuir, armazenar ou solicitar** o material |
+| **241-D** | **aliciar** menor de **14 anos** para ato libidinoso |
+| **244-A** | submeter criança ou adolescente à **exploração sexual** |
+
+A **corrupção de menores** do art. **244-B**, que consiste em praticar infração com menor de 18 anos ou induzi-lo a praticá-la, **não** aparece na lista.
+
+:::cp ce
+Armazenar no celular material de abuso sexual infantil é crime hediondo.
+= C | Certo. O art. 1º, parágrafo único, VII, inclui o art. 241-B, caput, do ECA, que pune quem adquire, possui, armazena ou solicita esse material.
+:::
+
+## Domínio social estruturado
+
+A Lei nº **15.358**, de março de 2026, conhecida como Lei Antifacção, pune o integrante de **organização criminosa ultraviolenta**, **grupo paramilitar** ou **milícia privada** que pratica as condutas do art. 2º, como impor **controle territorial** por violência ou levantar **barricadas** contra a ação policial.
+
+| Crime | Pena | No rol |
+|---|---|---|
+| **Domínio social estruturado** (art. 2º) | reclusão, **20 a 40 anos** | **caput** e §§ 1º e 3º, na referência da lei |
+| **Favorecimento** (art. 3º) | reclusão, **12 a 20 anos**, e multa | **sim** |
+
+A organização ultraviolenta é o agrupamento de **3 ou mais** pessoas que emprega violência, grave ameaça ou coação para impor controle **territorial ou social**, entre outras condutas do § 2º. Compare com a organização criminosa comum, da Lei nº 12.850/2013, que exige **4 ou mais**.
+
+:::cp me
+A organização criminosa prevista na Lei nº 12.850/2013 é hedionda quando
+a) formada por mais de dez pessoas.
+b) composta por funcionário público.
+c) voltada a crimes contra a honra.
+d) direcionada à prática de crime hediondo ou equiparado.
+e) não houver divisão de tarefas.
+= D | É a condição do art. 1º, parágrafo único, V. A organização voltada apenas a outros crimes não integra o rol.
+:::
+
+:::cp ce
+O crime de deserção, previsto no Código Penal Militar, é hediondo por força da Lei nº 14.688/2023.
+= E | Errado. O inciso VI alcança os crimes militares que tenham identidade com os do art. 1º da Lei nº 8.072/1990. A deserção não tem correspondência na lista.
+:::
+
+# Resumo em pontos-chave
+
+- Roubo: **arma de fogo**, **liberdade restringida**, **lesão grave** ou **morte**.
+- Extorsão do **158, § 3º**, e **mediante sequestro**, em todas as formas.
+- Furto: só **com explosivo** e perigo comum.
+- Epidemia **com morte** e remédio **falsificado**.
+- Armas: uso **proibido**, **comércio** e **tráfico internacional**.
+- **Orcrim** voltada a hediondos, **CPM** com identidade, **ECA** e **domínio social estruturado**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O roubo com emprego de arma de fogo de uso permitido integra o rol dos crimes hediondos.
+= C | Certo. O art. 1º, II, b, inclui o art. 157, § 2º-A, I, que se refere à arma de fogo sem exigir que seja de uso restrito ou proibido.
+:::
+
+:::cp me
+Criminosos retêm a vítima no carro por uma hora e a obrigam a fornecer a senha do banco para fazer transferências. O fato corresponde, em regra, à
+a) apropriação indébita, crime comum.
+b) extorsão simples, fora do rol dos hediondos.
+c) receptação, crime equiparado a hediondo.
+d) usurpação, crime de menor potencial ofensivo.
+e) extorsão com restrição da liberdade da vítima, crime hediondo.
+= E | A colaboração da vítima é necessária para a vantagem, e a liberdade foi restringida. É a forma do art. 158, § 3º, do Código Penal, incluída no art. 1º, III, da Lei nº 8.072/1990.
+:::
+
+:::cp ce
+O tráfico internacional de arma de fogo é crime hediondo.
+= C | Certo. Consta do art. 1º, parágrafo único, IV, com referência ao art. 18 da Lei nº 10.826/2003.
+:::
