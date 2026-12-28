@@ -1,0 +1,217 @@
+---
+id: pmd-const-9-a14
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 14
+total: 17
+rotulo: Aula
+titulo: Justiça Militar
+tempo: 60
+objetivos: Separar a Justiça Militar da União e a estadual ; Conhecer a composição do STM ; Aplicar a competência do art. 125 ; Entender como funciona no Distrito Federal
+cobre: 20838-9:14
+---
+# Introdução
+
+Esta é a aula em que você aparece no processo, de preferência só como leitor. A Justiça **Militar** existe para julgar **crimes militares**, e o soldado da PMDF passa a ser alcançado por ela no dia da incorporação.
+
+São os arts. **122 a 124** e **125, §§ 3º a 5º**, mais a lei que organiza a Justiça do DF. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **STM:** **15** Ministros **vitalícios**: 10 militares e 5 civis.
+- Justiça Militar da **União** pode julgar **civil**. A dos **Estados** e do **DF**, **não**.
+- Crime **doloso contra a vida** de **civil**, por **policial militar:** **júri**.
+- **TJM:** só em Estado com efetivo **superior a 20 mil**.
+- No **DF**, segundo grau é o **TJDFT**.
+:::
+
+# Duas Justiças Militares
+
+| | **União** | **Estados** e **DF** |
+|---|---|---|
+| Quem julga | militares das **Forças Armadas** e, em certos casos, **civis** | **policiais** e **bombeiros** militares |
+| 1º grau | **Auditorias** e Conselhos | **juiz de direito** do juízo militar e **Conselhos de Justiça** |
+| 2º grau | **STM** | **TJ**, ou **TJM** onde houver |
+| O que julga | **crimes** militares | **crimes** militares e **ações contra atos disciplinares** |
+| Base | arts. 122 a 124 | art. 125, §§ 3º a 5º |
+
+:::pegadinha O STM não é a instância da PM
+Processo de policial militar **não** chega ao **STM**. Do TJ ou do TJM, os recursos seguem ao **STJ** e ao **STF**, nas hipóteses da Constituição.
+:::
+
+:::juris Súmula 53 do STJ
+Compete à Justiça **comum estadual** julgar **civil** acusado de crime contra **instituições militares estaduais**.
+:::
+
+:::exemplo O tijolo na janela do batalhão
+Um **civil** quebra a janela de um batalhão da **PMDF**. Responde na Justiça **comum**. Se o alvo fosse um quartel do **Exército**, a competência poderia ser da Justiça Militar da **União**, conforme o Código Penal Militar.
+:::
+
+:::cp ce
+A Justiça Militar estadual pode julgar civil que pratique crime contra instituição militar estadual.
+= E | Errado. O art. 125, § 4º, limita a sua competência aos militares dos Estados. A Súmula 53 do STJ afirma a competência da Justiça comum.
+:::
+
+# O STM
+
+:::doc Constituição, art. 123
+O Superior Tribunal Militar compor-se-á de **quinze Ministros vitalícios**, nomeados pelo **Presidente da República**, depois de aprovada a indicação pelo **Senado Federal**, sendo **três** dentre oficiais-generais da **Marinha**, **quatro** dentre oficiais-generais do **Exército**, **três** dentre oficiais-generais da **Aeronáutica**, todos da **ativa** e do **posto mais elevado** da carreira, e **cinco** dentre **civis**.
+:::
+
+| Vagas | Origem |
+|---|---|
+| **3** | oficiais-generais da **Marinha** |
+| **4** | oficiais-generais do **Exército** |
+| **3** | oficiais-generais da **Aeronáutica** |
+| **3** | civis: **advogados** com mais de **dez anos** de atividade |
+| **2** | civis: **juiz auditor** e membro do **Ministério Público da Justiça Militar**, em escolha paritária |
+
+
+:::macete 3 - 4 - 3, a escalação
+**Três** da Marinha, **quatro** do Exército, **três** da Aeronáutica: esquema tático de dez jogadores de linha. No banco, **cinco** civis.
+:::
+
+- Os Ministros **civis** devem ter mais de **35** e menos de **70** anos.
+- A competência é só para **crimes militares definidos em lei** (art. 124). Punição disciplinar das Forças Armadas é discutida na Justiça **Federal**.
+
+:::pegadinha Só crime
+A Justiça Militar da **União** não julga ação contra ato **disciplinar**. A **estadual** julga, por previsão do art. 125, § 4º.
+:::
+
+:::cp me
+O Superior Tribunal Militar é composto de
+a) onze Ministros, todos militares.
+b) quinze Ministros, sendo dez militares e cinco civis.
+c) quinze Ministros, sendo cinco militares e dez civis.
+d) vinte e sete Ministros, sendo um quinto de advogados.
+e) trinta e três Ministros, sendo um terço de civis.
+= B | É o art. 123. Entre os militares, três são da Marinha, quatro, do Exército e três, da Aeronáutica.
+:::
+
+# A Justiça Militar estadual
+
+| Quem julga | O quê (art. 125, § 5º) |
+|---|---|
+| **Juiz de direito**, **sozinho** | crimes militares contra **civis** e ações contra **atos disciplinares** |
+| **Conselho de Justiça**, presidido por **juiz de direito** | os **demais** crimes militares |
+| **Júri** | crime **doloso contra a vida** de **civil** |
+
+:::macete Vítima civil, juiz sozinho
+**Vítima civil:** juiz **singular**. **Vítima militar** ou a instituição: **Conselho**. **Morte dolosa de civil:** **júri**.
+:::
+
+- **TJM:** só pode ser criado, por **lei** estadual proposta pelo **TJ**, onde o efetivo militar passe de **vinte mil** integrantes. Existe em **São Paulo**, **Minas Gerais** e **Rio Grande do Sul**.
+- O **tribunal** decide sobre a perda do **posto e da patente** dos oficiais e da **graduação** das praças.
+
+:::exemplo Três crimes, três mãos
+Um policial militar, em serviço, **agride** um civil: **juiz de direito**, sozinho. Outro **desrespeita** o superior na frente da tropa: **Conselho de Justiça**. Um terceiro **mata** um civil, com dolo: **Tribunal do Júri**.
+:::
+
+:::pegadinha Militar que mata militar
+O júri entra quando a vítima é **civil**. Se a vítima também for militar e o crime for **militar**, a regra constitucional não retira o caso da Justiça **Militar**. Em **2026**, porém, o STF manteve no **júri** o caso de um feminicídio ocorrido em quartel do **Exército** em Brasília, por entender que a morte não tinha relação com a **função militar**.
+:::
+
+:::cp ce
+Compete ao juiz de direito do juízo militar julgar, singularmente, os crimes militares cometidos contra civis.
+= C | Certo. É o art. 125, § 5º, com ressalva da competência do júri para os crimes dolosos contra a vida de civil.
+:::
+
+:::cp me
+Policial militar que, em serviço, comete homicídio doloso contra civil é julgado pelo
+a) Conselho Permanente de Justiça.
+b) Superior Tribunal Militar.
+c) Tribunal do Júri.
+d) juiz de direito do juízo militar, singularmente.
+e) Tribunal Regional Federal.
+= C | É a ressalva do art. 125, § 4º, repetida no Código Penal Militar (art. 9º, § 1º).
+:::
+
+# Lei nº 13.491 e o que é crime militar
+
+Desde **2017**, o Código Penal Militar (art. 9º, II) considera crime militar também o previsto na legislação **penal comum**, quando praticado nas condições da lei:
+
+| Praticado por militar em atividade | Exemplo |
+|---|---|
+| contra militar na **mesma situação** | lesão entre soldados da ativa |
+| em lugar sob **administração militar** | furto dentro do quartel |
+| **em serviço** ou em razão da função | tortura durante abordagem |
+
+- Crime doloso contra a vida de civil praticado por militar das **Forças Armadas** fica na Justiça Militar da **União** em contextos listados, como a **garantia da lei e da ordem** (art. 9º, § 2º). A exceção **não** se aplica ao **policial militar**.
+
+:::exemplo Abuso de autoridade em serviço
+Antes de **2017**, o **abuso de autoridade** do PM em serviço ia para a Justiça **comum**, porque não estava no Código Penal Militar. Hoje, preenchidas as condições do art. **9º**, é crime **militar**.
+:::
+
+:::cp ce
+Após a Lei nº 13.491/2017, crimes previstos apenas na legislação penal comum podem ser considerados militares.
+= C | Certo. É o art. 9º, II, do Código Penal Militar, desde que presentes as condições das suas alíneas.
+:::
+
+# No Distrito Federal
+
+| Grau | Órgão (Lei nº 11.697/2008) |
+|---|---|
+| **1º** | **Auditoria** Militar, com **juiz de direito** e **Conselhos de Justiça** (arts. 36 e 37) |
+| **2º** | **TJDFT** (art. 36, I) |
+
+- Julga os crimes militares praticados por oficiais e praças da **PMDF** e do **CBMDF**.
+- O **TJDFT** decide sobre a perda do posto, da patente e da graduação e julga a **representação por indignidade** para o oficialato (art. 8º).
+- Há **uma** Auditoria, com jurisdição em **todo** o DF.
+
+:::pegadinha Não existe TJM no DF
+O DF **não** tem Tribunal de Justiça Militar. O segundo grau é o **TJDFT**. A Auditoria é organizada por lei **federal**, porque a Justiça do DF é mantida pela **União**.
+:::
+
+:::cp ce
+No Distrito Federal, a Justiça Militar é exercida, em segundo grau, pelo Superior Tribunal Militar.
+= E | Errado. O art. 36, I, da Lei nº 11.697/2008 atribui o segundo grau ao Tribunal de Justiça do Distrito Federal e dos Territórios.
+:::
+
+# Resumo em pontos-chave
+
+- **União:** Auditorias e STM; pode julgar civil; só crime.
+- **Estados e DF:** só militares; crimes e atos disciplinares.
+- **STM:** 15 vitalícios, 10 militares e 5 civis.
+- **Vítima civil:** juiz singular; morte dolosa, júri.
+- **TJM:** efetivo superior a 20 mil.
+- **DF:** Auditoria Militar e TJDFT.
+- **Lei nº 13.491/2017:** crime comum pode ser militar por extensão.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Os Ministros do Superior Tribunal Militar são vitalícios.
+= C | Certo. É o art. 123, caput. A nomeação cabe ao Presidente da República, após aprovação do Senado Federal.
+:::
+
+:::cp ce
+Pode ser criado Tribunal de Justiça Militar em Estado cujo efetivo militar seja de dez mil integrantes.
+= E | Errado. O art. 125, § 3º, exige efetivo superior a vinte mil integrantes.
+:::
+
+:::cp me
+Compete à Justiça Militar estadual julgar
+a) as ações judiciais contra atos disciplinares militares.
+b) os civis que furtam bens de batalhão da polícia militar.
+c) os crimes eleitorais praticados por militares.
+d) os crimes militares praticados por integrantes do Exército.
+e) as ações de improbidade contra oficiais.
+= A | É o art. 125, § 4º, que a distingue da Justiça Militar da União, competente apenas para crimes.
+:::
+
+:::cp ce
+A perda da graduação da praça é decidida pelo tribunal competente.
+= C | Certo. É o art. 125, § 4º, parte final. No Distrito Federal, a competência é do TJDFT (Lei nº 11.697/2008, art. 8º, IX).
+:::
+
+:::cp ce
+Os Conselhos de Justiça estaduais são presididos por oficial do posto mais elevado.
+= E | Errado. O art. 125, § 5º, estabelece que a presidência cabe ao juiz de direito.
+:::

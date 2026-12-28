@@ -1,0 +1,212 @@
+---
+id: pmd-const-9-a11
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 11
+total: 17
+rotulo: Aula
+titulo: Justiça Federal
+tempo: 60
+objetivos: Conhecer os órgãos da Justiça Federal ; Aplicar a competência do art. 109 ; Resolver casos de crime federal e estadual ; Entender o deslocamento de competência
+cobre: 20838-9:11
+---
+# Introdução
+
+Na delegacia, no quartel ou no fórum, uma pergunta decide o destino do caso: **de quem é o interesse atingido?** Se for da **União**, de autarquia ou de empresa pública federal, a porta é a da **Justiça Federal**.
+
+A aula cobre os arts. **106 a 110**, com atenção aos crimes, porque é ali que o trabalho policial cruza com a competência. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **União, autarquia e empresa pública federal:** Justiça **Federal**.
+- **Sociedade de economia mista** (Banco do Brasil, Petrobras): Justiça **Estadual**.
+- **Contravenção** nunca é da Justiça Federal de primeiro grau.
+- **Tráfico internacional:** federal. **Tráfico interno:** estadual.
+- Grave violação de **direitos humanos:** o **PGR** pede ao **STJ** o deslocamento.
+:::
+
+# Os órgãos
+
+| Órgão | Composição e acesso |
+|---|---|
+| **TRFs** | **no mínimo 7** juízes, de mais de **30** e menos de **70** anos, nomeados pelo **Presidente**; **1/5** de advogados e do MPF |
+| **Juízes Federais** | concurso público |
+
+- Cada Estado e o **DF** formam uma **seção judiciária**, com sede na capital (art. 110).
+- Os TRFs fazem **justiça itinerante** e podem criar **Câmaras regionais**.
+- Hoje, há **seis** TRFs. O DF integra a **1ª Região**, com sede em **Brasília**.
+
+O **TRF** julga, **originariamente** (art. 108, I):
+
+- **juízes federais**, da Justiça **Militar da União** e do **Trabalho**, nos crimes comuns e de responsabilidade;
+- membros do **MPU** que atuam no primeiro grau;
+- mandado de segurança contra ato de **juiz federal**;
+- *habeas corpus*, quando a autoridade coatora for **juiz federal**.
+
+:::cp ce
+Os Tribunais Regionais Federais compõem-se de, no mínimo, sete juízes, nomeados pelo Presidente da República.
+= C | Certo. É o art. 107. A nomeação não depende de aprovação do Senado Federal.
+:::
+
+# Causas cíveis
+
+:::doc Constituição, art. 109, I
+Aos **juízes federais** compete processar e julgar: I - as causas em que a **União**, entidade **autárquica** ou **empresa pública federal** forem interessadas na condição de autoras, rés, assistentes ou oponentes, **exceto** as de **falência**, as de **acidentes de trabalho** e as sujeitas à Justiça **Eleitoral** e à Justiça do **Trabalho**.
+:::
+
+| Entidade | Exemplo | Justiça |
+|---|---|---|
+| **União** | ministério | **Federal** |
+| **Autarquia** federal | INSS, Banco Central | **Federal** |
+| **Empresa pública** federal | Caixa, Correios | **Federal** |
+| **Sociedade de economia mista** | Banco do Brasil, Petrobras | **Estadual** |
+
+:::macete Caixa é federal, Banco do Brasil é estadual
+A **Caixa** é **empresa pública**. O **Banco do Brasil** é **sociedade de economia mista**, que não aparece no art. 109, I.
+:::
+
+:::pegadinha Acidente de trabalho contra o INSS
+O INSS é autarquia federal, mas a ação de **benefício por acidente de trabalho** corre na Justiça **Estadual**: a Constituição a excluiu.
+:::
+
+- **Previdência:** a lei pode permitir que a causa contra o INSS corra na Justiça **Estadual** quando a cidade do segurado **não** tiver vara federal. O recurso vai ao **TRF** (§§ 3º e 4º).
+
+:::atencao Onde processar a União
+A **EC nº 143/2026** mudou o § 2º: as causas contra a **União** podem ser propostas no **domicílio do autor**, no lugar do **ato ou fato** ou no lugar da **coisa**. A redação anterior incluía também o **Distrito Federal** como opção geral.
+:::
+
+:::cp me
+Ação de cobrança proposta contra o Banco do Brasil, sociedade de economia mista federal, em regra, é da competência da
+a) Justiça Federal.
+b) Justiça Estadual ou do Distrito Federal.
+c) Justiça do Trabalho.
+d) Justiça Eleitoral.
+e) Justiça Militar da União.
+= B | O art. 109, I, menciona a União, as autarquias e as empresas públicas federais. A sociedade de economia mista ficou de fora.
+:::
+
+# Crimes federais
+
+| Competência criminal (art. 109) | Inciso |
+|---|---|
+| Crime **político** | IV |
+| Infração contra **bens, serviços ou interesse** da União, de autarquia ou de empresa pública federal | IV |
+| Crime previsto em **tratado**, com início ou resultado no **exterior** | V |
+| Grave violação de **direitos humanos**, após deslocamento | V-A |
+| Contra a **organização do trabalho** e, nos casos da lei, o **sistema financeiro** e a ordem econômica | VI |
+| A bordo de **navio** ou **aeronave**, salvo os da Justiça Militar | IX |
+| **Ingresso** ou permanência irregular de **estrangeiro** | X |
+
+- **Exceções** do inciso IV: as **contravenções** e os casos da Justiça **Militar** e da **Eleitoral**.
+
+:::pegadinha Contravenção contra a União
+Ainda que atinja a União, a **contravenção** é julgada pela Justiça **Estadual** ou do **DF** (Súmula **38** do STJ).
+:::
+
+| Situação | Justiça |
+|---|---|
+| Roubo em agência da **Caixa** | **Federal** |
+| Roubo em agência do **Banco do Brasil** | **Estadual** ou do DF |
+| Tráfico de drogas do **Paraguai** para Brasília | **Federal** |
+| Tráfico dentro do **DF** | do **DF** |
+| Crime contra servidor **federal** em razão da função | **Federal** (Súmula **147** do STJ) |
+| Moeda falsa **bem feita** | **Federal** |
+| Papel **grosseiramente** falsificado, usado para enganar | **Estadual** ou do DF (Súmula **73** do STJ) |
+
+:::exemplo Duas agências na mesma quadra
+Na mesma noite, um grupo arromba o cofre da **Caixa** e, ao lado, o do **Banco do Brasil**. O primeiro crime atinge **empresa pública federal**. Por causa da **conexão**, a Justiça **Federal** julga **os dois** (Súmula **122** do STJ).
+:::
+
+:::pegadinha Avião no hangar conta
+Crime cometido a bordo de **aeronave** é federal, ainda que ela esteja **em solo**. No caso dos barcos, a palavra **navio** indica embarcação de **grande porte**. Uma canoa não entra.
+:::
+
+:::cp ce
+A contravenção penal praticada contra bem da União é julgada pela Justiça Federal.
+= E | Errado. O art. 109, IV, exclui as contravenções. A Súmula 38 do STJ confirma a competência da Justiça Estadual.
+:::
+
+:::cp ce
+Compete à Justiça Federal julgar o roubo praticado contra agência da Caixa Econômica Federal.
+= C | Certo. A Caixa é empresa pública federal, e o crime atinge o seu patrimônio (art. 109, IV).
+:::
+
+# Deslocamento de competência
+
+:::doc Constituição, art. 109, § 5º
+Nas hipóteses de **grave violação de direitos humanos**, o **Procurador-Geral da República**, com a finalidade de assegurar o cumprimento de obrigações decorrentes de **tratados internacionais** de direitos humanos dos quais o Brasil seja parte, poderá suscitar, perante o **Superior Tribunal de Justiça**, em **qualquer fase** do inquérito ou processo, **incidente de deslocamento de competência** para a **Justiça Federal**.
+:::
+
+| Pergunta | Resposta |
+|---|---|
+| Quem pede? | **só** o **PGR** |
+| A quem? | ao **STJ** |
+| Quando? | em **qualquer fase** do inquérito ou processo |
+| Requisitos | **grave** violação e risco de descumprir **tratado** |
+
+:::exemplo Investigação parada
+Uma chacina fica anos sem solução na Justiça de um Estado, com sinais de que as autoridades locais **não agem**. O **PGR** pede o deslocamento ao **STJ**. Aceito o pedido, a apuração passa à esfera **federal**.
+:::
+
+:::macete IDC: P pede, S decide
+**P**GR **p**ede. **S**TJ decide. **F**ederal recebe.
+:::
+
+:::cp me
+O incidente de deslocamento de competência para a Justiça Federal é suscitado
+a) pelo Advogado-Geral da União, perante o Supremo Tribunal Federal.
+b) pelo Ministro da Justiça, perante o Tribunal Regional Federal.
+c) por qualquer cidadão, perante o juiz federal.
+d) pelo Defensor Público-Geral, perante o Conselho Nacional de Justiça.
+e) pelo Procurador-Geral da República, perante o Superior Tribunal de Justiça.
+= E | É o art. 109, § 5º, restrito às hipóteses de grave violação de direitos humanos.
+:::
+
+# Resumo em pontos-chave
+
+- **Órgãos:** TRFs e Juízes Federais.
+- **Cível:** União, autarquia e empresa pública federal; não vale para sociedade de economia mista.
+- **Exceções:** falência, acidente de trabalho, eleitoral e trabalhista.
+- **Criminal:** bens, serviços ou interesse da União; fora as contravenções.
+- **Tráfico:** internacional é federal.
+- **Direitos humanos:** PGR pede, STJ decide.
+- **EC nº 143/2026:** novas regras de lugar para processar a União.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Os crimes políticos são julgados, em primeiro grau, pelos juízes federais.
+= C | Certo. É o art. 109, IV. O recurso ordinário é julgado pelo STF (art. 102, II, b).
+:::
+
+:::cp ce
+A ação de acidente de trabalho proposta contra o INSS é da competência da Justiça Federal.
+= E | Errado. O art. 109, I, exclui as causas de acidentes de trabalho. Elas correm na Justiça Estadual ou do Distrito Federal.
+:::
+
+:::cp me
+Compete à Justiça Federal processar e julgar
+a) o furto de bicicleta em via pública.
+b) a contravenção praticada em repartição federal.
+c) o roubo a agência do Banco do Brasil.
+d) o tráfico internacional de drogas.
+e) o divórcio de servidor público federal.
+= D | É o art. 109, V, aplicável ao crime previsto em tratado, com execução iniciada no País e resultado no exterior, ou o contrário.
+:::
+
+:::cp ce
+Compete aos juízes federais julgar os crimes cometidos a bordo de aeronaves, ressalvada a competência da Justiça Militar.
+= C | Certo. É o art. 109, IX, que também menciona os crimes cometidos a bordo de navios.
+:::
+
+:::cp ce
+O deslocamento de competência só pode ser pedido depois da sentença de primeiro grau.
+= E | Errado. O art. 109, § 5º, admite o pedido em qualquer fase do inquérito ou do processo.
+:::

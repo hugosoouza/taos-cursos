@@ -1,0 +1,225 @@
+---
+id: pmd-const-9-a07
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 07
+total: 17
+rotulo: Aula
+titulo: Foro para julgamento de autoridades
+tempo: 60
+objetivos: Saber qual tribunal julga cada autoridade ; Aplicar a restrição do STF ao foro ; Distinguir crime comum e de responsabilidade ; Resolver casos do Distrito Federal
+cobre: 20838-9:7
+---
+# Introdução
+
+A pergunta parece simples: *quem julga essa pessoa?* A resposta depende do **cargo**, do **tipo de crime** e do **momento** em que ele ocorreu. É uma aula de tabelas, daquelas que rendem ponto a quem as estuda com calma e dor de cabeça a quem tenta adivinhar.
+
+O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Presidente, Congresso, Ministros e PGR:** crime comum no **STF**.
+- **Governador** e **Desembargador:** **STJ**.
+- **Prefeito**, **juiz estadual** e **promotor:** **TJ**.
+- Foro só para crime **no cargo** e **em razão** dele.
+- **Improbidade** **não** tem foro especial.
+:::
+
+# O que é o foro especial
+
+**Foro por prerrogativa de função** é a competência de um **tribunal** para julgar certas autoridades por crime. Pertence ao **cargo**, e não à pessoa.
+
+:::juris STF, quando o foro se aplica
+Desde **2018**, o STF limita o foro aos crimes praticados **durante** o cargo e **relacionados** às funções. Em **2025**, completou a regra: a competência **permanece** mesmo **depois** que a pessoa deixa o cargo.
+:::
+
+| Situação do crime | Quem julga |
+|---|---|
+| Durante o cargo e **ligado** à função | o **tribunal** do foro, ainda que a pessoa já tenha saído |
+| Durante o cargo, **sem** ligação com a função | juízo **comum** |
+| **Antes** do cargo | juízo **comum** |
+
+:::exemplo O Senador e os três crimes
+**Antes** da posse, um Senador dirigiu embriagado: juízo **comum**. No mandato, brigou com um vizinho: juízo **comum**. No mandato, recebeu propina por uma emenda: **STF**, e continua no STF mesmo depois que ele **sair** do Senado.
+:::
+
+:::pegadinha O cúmplice não ganha foro
+O **particular** que participa do crime não tem foro. Pode ser julgado junto com a autoridade se a **conexão** recomendar, mas a regra é **separar** os processos.
+:::
+
+:::cp ce
+O foro especial abrange todos os crimes cometidos por Deputado Federal, inclusive os anteriores à diplomação.
+= E | Errado. O STF restringe o foro aos crimes praticados durante o cargo e relacionados às funções.
+:::
+
+:::cp ce
+A saída do cargo não retira do STF o julgamento do crime praticado durante o mandato e em razão dele.
+= C | Certo. É a orientação firmada em 2025, que evita a mudança de tribunal conforme a pessoa assume ou deixa o cargo.
+:::
+
+# Quem vai ao STF
+
+| Autoridade | Crime **comum** | Crime de **responsabilidade** |
+|---|---|---|
+| **Presidente** e **Vice** | **STF** | **Senado** |
+| **Deputado Federal** e **Senador** | **STF** | perda de mandato na própria **Casa** |
+| **Ministros do STF** | **STF** | **Senado** |
+| **PGR** | **STF** | **Senado** |
+| **AGU** | **STF** | **Senado** |
+| **Ministro de Estado** e **Comandantes** das Forças | **STF** | **STF**, ou **Senado** se conexo com o do Presidente |
+| Membros de **Tribunais Superiores** e do **TCU** | **STF** | **STF** |
+| **Chefe de missão diplomática** permanente | **STF** | **STF** |
+
+:::macete Quem o Senado julga
+**Presidente, Vice, STF, PGR, AGU**, membros do **CNJ** e do **CNMP**: crime de responsabilidade no **Senado**.
+:::
+
+:::cp me
+Os membros dos Tribunais Superiores são julgados, nos crimes comuns e de responsabilidade, pelo
+a) Senado Federal.
+b) Conselho Nacional de Justiça.
+c) Superior Tribunal de Justiça.
+d) Tribunal Regional Federal.
+e) Supremo Tribunal Federal.
+= E | É o art. 102, I, c, que abrange também os membros do Tribunal de Contas da União e os chefes de missão diplomática permanente.
+:::
+
+# Quem vai ao STJ
+
+| Autoridade | Crime **comum** | Crime de **responsabilidade** |
+|---|---|---|
+| **Governador** de Estado e do **DF** | **STJ** | tribunal especial previsto em **lei federal** |
+| **Desembargador** (TJ e TJDFT) | **STJ** | **STJ** |
+| Membros de **TCE** e do **TCDF** | **STJ** | **STJ** |
+| Membros de **TRF**, **TRE** e **TRT** | **STJ** | **STJ** |
+| Membros do **MPU** que atuam perante **tribunais** | **STJ** | **STJ** |
+
+:::macete Segundo degrau vai ao STJ
+**Governador**, **desembargador**, **conselheiro** de Tribunal de Contas local e juiz de **TRF, TRE e TRT**: **STJ**.
+:::
+
+:::pegadinha Vice-Governador não está no art. 105
+O art. **105** cita o **Governador**, mas **não** o **Vice**. No DF, a lei de organização judiciária atribui ao **TJDFT** o julgamento do Vice-Governador por crime comum.
+:::
+
+:::pegadinha TCU e TCDF em endereços diferentes
+Ministro do **TCU:** **STF**. Conselheiro do **TCDF** e de TCE: **STJ**.
+:::
+
+:::cp ce
+O Conselheiro do Tribunal de Contas do Distrito Federal é julgado, nos crimes comuns, pelo Supremo Tribunal Federal.
+= E | Errado. A competência é do STJ (art. 105, I, a). O STF julga os membros do Tribunal de Contas da União.
+:::
+
+# Quem vai aos TRFs e aos TJs
+
+| Autoridade | Tribunal | Base |
+|---|---|---|
+| **Juiz federal**, do Trabalho e da Justiça Militar da União | **TRF** | art. 108, I, a |
+| Membro do **MPU** em primeiro grau | **TRF** | art. 108, I, a |
+| **Juiz estadual** e juiz do **DF** | **TJ** ou **TJDFT** | art. 96, III |
+| **Promotor** de Justiça estadual | **TJ** | art. 96, III |
+| **Prefeito** | **TJ** | art. 29, X |
+| **Deputado Distrital** | **TJDFT** | Lei Orgânica, art. 61, § 1º |
+| **Secretário** de Estado do DF | **TJDFT** | Lei Orgânica, art. 107 |
+
+- Para juízes e membros do MP, os arts. 96 e 108 **ressalvam** a Justiça **Eleitoral**.
+
+:::pegadinha Promotor do DF
+O **MPDFT** faz parte do Ministério Público da **União**. Por isso, o Promotor de Justiça do **DF** é julgado pelo **TRF**, e não pelo TJDFT.
+:::
+
+:::juris Súmula 702 do STF
+O TJ só julga **Prefeito** nos crimes de competência da Justiça **comum estadual**. Nos demais, a competência é do tribunal de **segundo grau** correspondente: **TRF**, em crime federal, e **TRE**, em crime eleitoral.
+:::
+
+:::exemplo Verba federal desviada
+O Prefeito desvia dinheiro de convênio **federal**, sujeito à prestação de contas à União. O crime é da competência **federal**. Quem o julga é o **TRF**, e não o TJ.
+:::
+
+:::cp me
+Prefeito que comete crime de competência da Justiça Federal, no exercício do cargo e em razão dele, é julgado pelo
+a) Tribunal Regional Federal.
+b) Superior Tribunal de Justiça.
+c) Tribunal de Justiça do Estado.
+d) juiz federal de primeiro grau.
+e) Supremo Tribunal Federal.
+= A | É a Súmula 702 do STF, que leva o caso ao tribunal de segundo grau do ramo competente.
+:::
+
+# E no crime contra a vida?
+
+O **júri** julga os crimes **dolosos contra a vida** (art. 5º, XXXVIII). E se a autoridade tiver foro?
+
+| Foro previsto em | Prevalece |
+|---|---|
+| **Constituição Federal** | o **tribunal** do foro |
+| **Só** na Constituição **estadual** | o **júri** |
+
+:::juris Súmula Vinculante 45
+A competência constitucional do **Tribunal do Júri** prevalece sobre o foro por prerrogativa de função estabelecido **exclusivamente** pela **Constituição estadual**.
+:::
+
+:::pegadinha Improbidade não é crime
+A ação de **improbidade** é **civil**. Para o STF, corre no **primeiro grau**, mesmo contra autoridade com foro criminal. A exceção é o **Presidente da República**.
+:::
+
+| Quem | Tem foro especial por crime? |
+|---|---|
+| **Vereador** | a Constituição Federal **não** prevê |
+| **Policial militar** | **não**; crime militar vai à Justiça **Militar** |
+| **Delegado** de polícia | **não**; o STF derruba normas estaduais que o criam |
+
+:::cp ce
+A ação de improbidade administrativa contra Ministro de Estado é julgada originariamente pelo Supremo Tribunal Federal.
+= E | Errado. O STF afasta o foro especial nas ações de improbidade, que têm natureza civil. A ressalva é feita ao Presidente da República.
+:::
+
+# Resumo em pontos-chave
+
+- **Regra do STF:** crime no cargo e em razão dele; a competência permanece após a saída.
+- **STF:** Presidente, Vice, Congresso, Ministros, PGR, Tribunais Superiores e TCU.
+- **STJ:** Governador, desembargador, TCE, TCDF, TRF, TRE e TRT.
+- **TRF:** juiz federal e membro do MPU em primeiro grau, inclusive do MPDFT.
+- **TJ:** Prefeito, juiz e promotor estaduais. **TJDFT:** Deputado Distrital e Secretário do DF.
+- **Júri:** prevalece sobre foro só estadual.
+- **Improbidade:** primeiro grau.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Governador do Distrito Federal é julgado, nos crimes comuns, pelo Superior Tribunal de Justiça.
+= C | Certo. É o art. 105, I, a. Não se exige autorização prévia da Câmara Legislativa.
+:::
+
+:::cp ce
+O Procurador-Geral da República é julgado, nos crimes de responsabilidade, pelo Supremo Tribunal Federal.
+= E | Errado. Nos crimes de responsabilidade, o julgamento é do Senado Federal (art. 52, II). O STF o julga nos crimes comuns.
+:::
+
+:::cp me
+O Deputado Distrital que comete crime comum, no mandato e em razão dele, é julgado pelo
+a) Supremo Tribunal Federal.
+b) Superior Tribunal de Justiça.
+c) Senado Federal.
+d) Tribunal de Justiça do Distrito Federal e dos Territórios.
+e) Tribunal Regional Federal da 1ª Região.
+= D | É o art. 61, § 1º, da Lei Orgânica do Distrito Federal. O STF julga os membros do Congresso Nacional.
+:::
+
+:::cp ce
+O foro previsto apenas em Constituição estadual prevalece sobre a competência do Tribunal do Júri.
+= E | Errado. A Súmula Vinculante 45 afirma o contrário: prevalece a competência do Júri, que tem base na Constituição Federal.
+:::
+
+:::cp ce
+Os juízes federais são julgados, nos crimes comuns, pelo Tribunal Regional Federal da área de sua jurisdição.
+= C | Certo. É o art. 108, I, a, com ressalva da competência da Justiça Eleitoral.
+:::

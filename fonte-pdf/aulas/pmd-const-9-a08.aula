@@ -1,0 +1,216 @@
+---
+id: pmd-const-9-a08
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 08
+total: 17
+rotulo: Aula
+titulo: STF: composição e competências originárias
+tempo: 60
+objetivos: Conhecer a composição do STF ; Identificar as competências originárias ; Distinguir as ações de controle ; Saber quem pode propor a ADI
+cobre: 20838-9:8
+---
+# Introdução
+
+O STF já foi chamado de *guardião*, *Corte* e, em dia de jogo importante adiado, de coisas que não cabem aqui. A Constituição prefere uma definição curta: cabe a ele, **precipuamente**, a **guarda da Constituição**.
+
+Esta aula trata do que **começa** no STF, sem passar por outro tribunal: a competência **originária**. Os recursos ficam para a aula 10. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **11** Ministros, **natos**, mais de **35** e menos de **70** anos.
+- **ADI:** lei **federal ou estadual**. **ADC:** só lei **federal**.
+- **Extradição:** STF. **Sentença estrangeira:** **STJ**.
+- Conflito entre **União e Estado:** STF.
+- Ação contra **CNJ** e **CNMP:** STF.
+:::
+
+# Quem compõe o tribunal
+
+:::doc Constituição, art. 101
+O Supremo Tribunal Federal compõe-se de **onze Ministros**, escolhidos dentre cidadãos com mais de **trinta e cinco** e menos de **setenta** anos de idade, de **notável saber jurídico** e **reputação ilibada**. Parágrafo único. Os Ministros [...] serão **nomeados** pelo **Presidente da República**, depois de aprovada a escolha pela **maioria absoluta** do **Senado Federal**.
+:::
+
+| Requisito | Detalhe |
+|---|---|
+| Nacionalidade | brasileiro **nato** (art. 12, § 3º, IV) |
+| Idade | mais de **35** e menos de **70** |
+| Saber jurídico | **notável** |
+| Reputação | **ilibada** |
+
+:::pegadinha Não precisa ser juiz
+A Constituição **não** exige que o Ministro venha da magistratura. Também **não** há **quinto** nem lista: a escolha é do Presidente, com a aprovação do Senado.
+:::
+
+:::cp ce
+Os Ministros do Supremo Tribunal Federal são nomeados depois de aprovação por dois terços do Senado Federal.
+= E | Errado. A aprovação exige a maioria absoluta do Senado (art. 101, parágrafo único).
+:::
+
+# O que começa no STF
+
+| Assunto | Competência originária (art. 102, I) |
+|---|---|
+| **Controle** de constitucionalidade | **ADI**, **ADC**, **ADO** e **ADPF** |
+| **Autoridades** | crimes comuns do Presidente, do Congresso, dos Ministros e do PGR |
+| **Federação** | conflitos entre **União e Estados**, União e **DF**, ou **entre eles** |
+| **Mundo** | **extradição**; litígio entre Estado **estrangeiro** e a **União**, o **Estado**, o **DF** ou Território |
+| **Remédios** | mandado de segurança e *habeas data* contra **Presidente**, **Mesas** da Câmara e do Senado, **TCU**, **PGR** e o próprio **STF** |
+| **Conselhos** | ações contra o **CNJ** e o **CNMP** |
+| **Tribunais** | conflito de competência que envolva **Tribunal Superior** |
+| **Defesa das decisões** | **reclamação** |
+| **Magistratura** | causa em que **todos** os juízes tenham interesse |
+
+:::macete Federação e mundo
+Briga entre **pedaços** da Federação: **STF**. Pedido de **país estrangeiro** para levar alguém: **extradição**, no **STF**.
+:::
+
+:::pegadinha O Município ficou de fora
+Conflito entre **União** e **Município** **não** está na lista da alínea *f*. E litígio entre Estado **estrangeiro** e **Município** é de **juiz federal** (art. 109, II), com recurso ordinário ao **STJ**.
+:::
+
+:::pegadinha Extradição e sentença estrangeira
+Até **2004**, as duas eram do STF. A Emenda nº **45** passou a homologação de **sentença estrangeira** e o ***exequatur*** ao **STJ**. A **extradição** ficou no **STF**.
+:::
+
+:::exemplo Quatro pedidos na mesma semana
+A Itália pede a **extradição** de um foragido: **STF**. Uma família quer validar aqui o **divórcio** decretado em Portugal com partilha de bens: **STJ**. **Goiás** e o **DF** disputam uma área: **STF**. Um candidato ataca ato do **CNJ**: **STF**.
+:::
+
+:::cp me
+Compete ao Supremo Tribunal Federal processar e julgar, originariamente,
+a) a homologação de sentença estrangeira.
+b) a extradição solicitada por Estado estrangeiro.
+c) os crimes comuns dos Governadores.
+d) as causas entre Estado estrangeiro e Município.
+e) o mandado de segurança contra ato de Ministro de Estado.
+= B | É o art. 102, I, g. Governadores, sentença estrangeira e ato de Ministro de Estado são do STJ. A causa entre Estado estrangeiro e Município é do juiz federal.
+:::
+
+:::cp ce
+Compete ao STF julgar as ações contra o Conselho Nacional de Justiça.
+= C | Certo. É o art. 102, I, r, que inclui as ações contra o Conselho Nacional do Ministério Público.
+:::
+
+# Ações de controle
+
+| Ação | Objetivo | Norma |
+|---|---|---|
+| **ADI** | declarar a norma **inconstitucional** | **federal** ou **estadual** |
+| **ADC** | confirmar que a norma é **constitucional** | **só federal** |
+| **ADO** | reconhecer a **omissão** | falta de norma que a Constituição exige |
+| **ADPF** | proteger **preceito fundamental** | inclusive **municipal** e **anterior** a 1988 |
+
+:::macete ADC só federal
+**C**onstitucionalidade é **C**entral: só lei **federal**. A **ADI** aceita **federal** e **estadual**.
+:::
+
+:::pegadinha Lei do Distrito Federal
+O DF faz leis de assunto **estadual** e de assunto **municipal**. Contra a de conteúdo **estadual**, cabe **ADI** no STF. Contra a de conteúdo **municipal**, **não** cabe (Súmula **642** do STF). Nesse caso, pode caber **ADPF**.
+:::
+
+:::doc Constituição, art. 102, § 2º
+As decisões **definitivas de mérito**, proferidas pelo STF, nas **ADIs** e nas **ADCs**, produzirão eficácia **contra todos** e efeito **vinculante**, relativamente aos demais órgãos do **Poder Judiciário** e à **administração pública** direta e indireta, nas esferas federal, estadual e municipal.
+:::
+
+:::pegadinha O legislador não fica amarrado
+O efeito vinculante alcança o **Judiciário** e a **Administração**. **Não** impede o **Legislativo** de aprovar **nova lei** sobre o tema.
+:::
+
+:::cp ce
+Cabe ação declaratória de constitucionalidade de lei estadual perante o Supremo Tribunal Federal.
+= E | Errado. O art. 102, I, a, prevê a ação declaratória apenas para lei ou ato normativo federal.
+:::
+
+:::cp ce
+As decisões definitivas de mérito em ação direta de inconstitucionalidade vinculam a administração pública municipal.
+= C | Certo. É o art. 102, § 2º, que menciona as esferas federal, estadual e municipal.
+:::
+
+# Quem pode propor
+
+O art. **103** traz **nove** legitimados:
+
+| Três autoridades | Três Mesas | Três entidades |
+|---|---|---|
+| **Presidente** da República | Mesa do **Senado** | **Conselho Federal da OAB** |
+| **Governador** de Estado ou do DF | Mesa da **Câmara** | **Partido** com representação no **Congresso** |
+| **Procurador-Geral da República** | Mesa de **Assembleia** ou da **CLDF** | **Confederação sindical** ou entidade de classe **nacional** |
+
+:::macete Três, três e três
+**Três** autoridades, **três** Mesas, **três** entidades.
+:::
+
+:::pegadinha Quem costuma ser incluído por engano
+**Não** podem propor: **Prefeito**, **Vice**, **Mesa do Congresso**, **AGU**, **sindicato** estadual, seção **estadual** da OAB e **cidadão**.
+:::
+
+| Precisa provar **pertinência temática** | **Não** precisa |
+|---|---|
+| **Governador**, Mesa de **Assembleia** ou da **CLDF**, **confederação** ou entidade de classe | os outros **seis** |
+
+- **PGR:** é ouvido em **todas** as ações de inconstitucionalidade (§ 1º).
+- **AGU:** é citado para **defender** a norma (§ 3º).
+
+:::exemplo A entidade e o assunto
+Uma entidade **nacional** de policiais militares pode questionar lei sobre a **carreira** militar: há relação com os seus fins. Não pode questionar lei sobre **pesca**: falta **pertinência**.
+:::
+
+:::cp me
+Pode propor ação direta de inconstitucionalidade perante o STF
+a) a Mesa do Congresso Nacional.
+b) o Prefeito de capital.
+c) o Advogado-Geral da União.
+d) a Mesa da Câmara Legislativa do Distrito Federal.
+e) a seção estadual da Ordem dos Advogados do Brasil.
+= D | É o art. 103, IV. O AGU defende a norma atacada, e a legitimidade da OAB é do seu Conselho Federal.
+:::
+
+# Resumo em pontos-chave
+
+- **Composição:** 11 Ministros natos, aprovados pela maioria absoluta do Senado.
+- **Originária:** controle, autoridades, Federação, extradição, CNJ e CNMP.
+- **ADI:** federal ou estadual. **ADC:** só federal.
+- **Lei do DF:** ADI só se o conteúdo for estadual.
+- **Efeito vinculante:** Judiciário e Administração, não o Legislativo.
+- **Art. 103:** três autoridades, três Mesas e três entidades.
+- **PGR** opina, **AGU** defende a norma.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Supremo Tribunal Federal julga originariamente as causas e os conflitos entre a União e o Distrito Federal.
+= C | Certo. É o art. 102, I, f, que abrange as entidades da administração indireta e os conflitos entre os Estados.
+:::
+
+:::cp ce
+Partido político sem representação no Congresso Nacional pode propor ação direta de inconstitucionalidade.
+= E | Errado. O art. 103, VIII, exige representação no Congresso Nacional. Basta um Deputado ou um Senador.
+:::
+
+:::cp me
+Compete ao STF julgar originariamente o mandado de segurança contra ato
+a) de Governador de Estado.
+b) de Ministro de Estado.
+c) do Tribunal de Contas da União.
+d) de juiz federal.
+e) do Superior Tribunal de Justiça.
+= C | É o art. 102, I, d. O ato de Ministro de Estado e o do próprio STJ são julgados no STJ, e o de juiz federal, no Tribunal Regional Federal.
+:::
+
+:::cp ce
+O Advogado-Geral da União será citado para defender o ato ou texto impugnado na ação de inconstitucionalidade.
+= C | Certo. É o art. 103, § 3º. O Procurador-Geral da República, por sua vez, deve ser previamente ouvido (§ 1º).
+:::
+
+:::cp ce
+Cabe ação direta de inconstitucionalidade, no STF, contra lei municipal em face da Constituição Federal.
+= E | Errado. O art. 102, I, a, restringe a ação a lei ou ato normativo federal ou estadual. Contra a lei municipal, pode caber a ADPF.
+:::

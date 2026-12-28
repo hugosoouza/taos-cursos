@@ -1,0 +1,223 @@
+---
+id: pmd-const-9-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 09
+total: 17
+rotulo: Aula
+titulo: STJ: composição e competências originárias
+tempo: 60
+objetivos: Conhecer a composição do STJ ; Aplicar a divisão por terços ; Identificar as competências originárias ; Separar o que é do STF e o que é do STJ
+cobre: 20838-9:9
+---
+# Introdução
+
+O **STJ** nasceu em **1988** para tirar do STF um trabalho que o sufocava: dizer como se interpreta a **lei federal**. Ganhou o apelido de *Tribunal da Cidadania* e uma lista de competências que mora ao lado da lista do STF, com muros baixos entre as duas.
+
+É nesses muros que a aula se concentra, nos arts. **104 e 105**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **No mínimo 33** Ministros, em **três terços**.
+- **Governador** e **desembargador:** crime comum no STJ.
+- **Sentença estrangeira** e ***exequatur*:** STJ.
+- Mandado de segurança contra **Ministro de Estado** e **Comandante** das Forças: STJ.
+- Conflito entre juiz **federal** e juiz **estadual:** STJ.
+:::
+
+# Os três terços
+
+:::doc Constituição, art. 104
+O Superior Tribunal de Justiça compõe-se de, **no mínimo, trinta e três Ministros**. Parágrafo único. Os Ministros [...] serão nomeados pelo **Presidente da República**, dentre **brasileiros** com mais de **trinta e cinco** e menos de **setenta** anos de idade, de notável saber jurídico e reputação ilibada, depois de aprovada a escolha pela **maioria absoluta** do **Senado Federal** [...]
+:::
+
+| Fatia | De onde vêm | Vagas, em 33 |
+|---|---|---|
+| **1/3** | **juízes** dos **TRFs** | **11** |
+| **1/3** | **desembargadores** dos **TJs** | **11** |
+| **1/3** | metade **advogados**, metade **Ministério Público**, alternadamente | **11** |
+
+
+- Para juízes e desembargadores, a lista **tríplice** é feita pelo **próprio STJ**.
+- Para advogados e membros do MP, as classes indicam **seis** nomes, na forma do art. **94**.
+
+:::macete Trinta e três em três
+**33** dividido por **três**: **11** da Justiça Federal, **11** da Justiça Estadual, **11** de fora da magistratura.
+:::
+
+:::pegadinha Terço não é quinto
+O **quinto** é dos TRFs, dos TJs, do TST e dos TRTs. No **STJ**, a parte de advogados e do MP é de **um terço**.
+:::
+
+:::pegadinha Nato, só no STF
+A Constituição pede brasileiro **nato** para o **STF**. Para o **STJ**, basta ser **brasileiro**. O **naturalizado** pode ser Ministro do STJ.
+:::
+
+:::cp ce
+Um quinto das vagas do Superior Tribunal de Justiça é reservado a advogados e membros do Ministério Público.
+= E | Errado. A reserva é de um terço, dividido em partes iguais, alternadamente (art. 104, parágrafo único, II).
+:::
+
+:::cp ce
+O brasileiro naturalizado pode ser Ministro do Superior Tribunal de Justiça.
+= C | Certo. O art. 104 exige apenas que seja brasileiro. O cargo não está entre os privativos de brasileiro nato (art. 12, § 3º).
+:::
+
+# O que começa no STJ
+
+| Assunto | Competência originária (art. 105, I) |
+|---|---|
+| **Autoridades** | **Governadores**, desembargadores, membros de TCE, TCDF, TRF, TRE e TRT |
+| **Mandado de segurança** e ***habeas data*** | contra ato de **Ministro de Estado**, **Comandantes** das Forças e do próprio **STJ** |
+| ***Habeas corpus*** | quando a autoridade coatora ou o paciente estiver na lista das autoridades do STJ |
+| **Conflitos de competência** | entre tribunais e entre juízes de tribunais **diferentes** |
+| **Conflitos de atribuições** | entre autoridades **administrativas** e **judiciárias** da União, entre outros |
+| **Mundo** | homologação de **sentença estrangeira** e ***exequatur*** a carta rogatória |
+| **Defesa das decisões** | **reclamação** |
+| **Reforma tributária** | conflitos entre entes federativos sobre o **IBS** e a **CBS** |
+
+:::atencao Uma competência recente
+A alínea *j*, incluída pela **EC nº 132/2023**, entrega ao STJ os conflitos entre **entes federativos**, ou entre eles e o **Comitê Gestor do IBS**, sobre os novos tributos da reforma.
+:::
+
+:::exemplo Uma sentença de Lisboa
+Um casal se divorcia em **Portugal**, com partilha de um apartamento em Brasília e guarda dos filhos. Para produzir efeitos aqui, a decisão passa pela **homologação** no **STJ**. Depois disso, quem **executa** é o **juiz federal** (art. 109, X).
+:::
+
+:::macete Exequatur é o carimbo
+***Exequatur*** é a autorização para cumprir no Brasil uma **carta rogatória**, isto é, um pedido da Justiça de **outro país**. Quem dá o carimbo é o **STJ**.
+:::
+
+:::cp me
+Compete ao Superior Tribunal de Justiça processar e julgar, originariamente,
+a) a homologação de sentenças estrangeiras.
+b) a extradição solicitada por Estado estrangeiro.
+c) a ação direta de inconstitucionalidade.
+d) os crimes comuns do Procurador-Geral da República.
+e) as ações contra o Conselho Nacional do Ministério Público.
+= A | É o art. 105, I, i. As demais competências citadas são do STF (art. 102, I).
+:::
+
+# Conflito de competência
+
+Dois juízes dizem que o caso é **seu**, ou que é **do outro**. Quem decide?
+
+| Conflito entre | Quem resolve |
+|---|---|
+| **Tribunal Superior** e qualquer outro tribunal ou juiz | **STF** |
+| Juízes de **tribunais diferentes** (federal e estadual, por exemplo) | **STJ** |
+| Dois tribunais que **não** são superiores | **STJ** |
+| Juízes do **mesmo tribunal** | o **próprio tribunal** |
+
+:::macete Suba até achar o chefe comum
+Procure o primeiro tribunal que esteja **acima dos dois**. Juízes do mesmo TRF: o **TRF**. Juiz federal e juiz do DF: o **STJ**. Se um dos lados for **Tribunal Superior**: o **STF**.
+:::
+
+:::exemplo Contrabando ou receptação
+Um juiz **federal** entende que o caso é da Justiça do **DF**. O juiz do **DF** entende que é **federal**. O processo fica no meio do caminho. O **STJ** decide o conflito, porque os dois são vinculados a tribunais **diferentes**.
+:::
+
+:::cp ce
+O conflito de competência entre juiz federal e juiz de direito do Distrito Federal é julgado pelo Superior Tribunal de Justiça.
+= C | Certo. É o art. 105, I, d, que trata dos conflitos entre juízes vinculados a tribunais diversos.
+:::
+
+:::cp me
+Compete ao STF, e não ao STJ, julgar o conflito de competência entre
+a) um juiz federal e um juiz estadual.
+b) dois Tribunais de Justiça.
+c) um Tribunal Regional Federal e um Tribunal de Justiça.
+d) dois juízes federais da mesma região.
+e) o Superior Tribunal de Justiça e o Tribunal Superior do Trabalho.
+= E | É o art. 102, I, o, aplicável aos conflitos que envolvem Tribunal Superior.
+:::
+
+# STF e STJ lado a lado
+
+| Assunto | **STF** | **STJ** |
+|---|---|---|
+| Estrangeiro | **extradição** | **sentença estrangeira** e ***exequatur*** |
+| Chefe do Executivo, crime comum | **Presidente** | **Governador** |
+| Ministro de Estado, **crime** | **STF** | |
+| Ministro de Estado, **mandado de segurança** | | **STJ** |
+| Comandantes das Forças, **crime** | **STF** | |
+| Comandantes das Forças, **mandado de segurança** | | **STJ** |
+| Tribunal de Contas | **TCU** | **TCE** e **TCDF** |
+| Guarda da | **Constituição** | **lei federal** |
+
+:::pegadinha O Ministro tem dois endereços
+Ministro de Estado **acusado de crime:** **STF**. **Ato** de Ministro de Estado atacado por **mandado de segurança:** **STJ**. A mesma pessoa, dois tribunais.
+:::
+
+:::exemplo Barrado pela portaria
+O Ministro da Justiça assina portaria que exclui uma candidata de um curso federal. Ela impetra **mandado de segurança** no **STJ**. Se o mesmo Ministro fosse acusado de **corrupção** no cargo, o processo seria no **STF**.
+:::
+
+:::cp ce
+O mandado de segurança contra ato de Ministro de Estado é julgado originariamente pelo Superior Tribunal de Justiça.
+= C | Certo. É o art. 105, I, b, que inclui os atos dos Comandantes da Marinha, do Exército e da Aeronáutica.
+:::
+
+# Os órgãos ligados ao STJ
+
+| Órgão | Função |
+|---|---|
+| **Escola Nacional de Formação e Aperfeiçoamento de Magistrados** | regulamenta os **cursos oficiais** da carreira |
+| **Conselho da Justiça Federal** | supervisão **administrativa** e **orçamentária** da Justiça Federal; decisões com caráter **vinculante** |
+
+:::pegadinha CJF não é CNJ
+O **Conselho da Justiça Federal** cuida só da Justiça **Federal** de primeiro e segundo graus e funciona junto ao **STJ**. O **CNJ** alcança o Judiciário inteiro, com exceção do **STF**.
+:::
+
+:::cp ce
+O Conselho da Justiça Federal funciona junto ao Superior Tribunal de Justiça.
+= C | Certo. É o art. 105, § 1º, II. O Conselho exerce a supervisão administrativa e orçamentária da Justiça Federal.
+:::
+
+# Resumo em pontos-chave
+
+- **STJ:** mínimo de 33 Ministros, em três terços.
+- **Nacionalidade:** brasileiro, nato ou naturalizado.
+- **Autoridades:** Governador, desembargador, TCE, TCDF, TRF, TRE e TRT.
+- **Mundo:** sentença estrangeira e *exequatur*.
+- **Conflitos:** juízes de tribunais diferentes; se houver Tribunal Superior, STF.
+- **Ministro de Estado:** crime no STF; mandado de segurança no STJ.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Superior Tribunal de Justiça compõe-se de exatamente trinta e três Ministros, número que a lei não pode aumentar.
+= E | Errado. O art. 104 fixa esse número como mínimo. A lei pode prever composição maior.
+:::
+
+:::cp ce
+Compete ao STJ conceder exequatur às cartas rogatórias.
+= C | Certo. É o art. 105, I, i. Antes da Emenda Constitucional nº 45/2004, a tarefa era do STF.
+:::
+
+:::cp me
+Governador acusado de crime comum, praticado no cargo e em razão dele, será julgado pelo
+a) Tribunal de Justiça do Estado.
+b) Supremo Tribunal Federal.
+c) Senado Federal.
+d) Superior Tribunal de Justiça.
+e) Tribunal Regional Federal.
+= D | É o art. 105, I, a. O STF julga o Presidente da República nos crimes comuns.
+:::
+
+:::cp ce
+Conflito entre dois juízes de direito do mesmo Tribunal de Justiça é julgado pelo Superior Tribunal de Justiça.
+= E | Errado. O próprio Tribunal de Justiça resolve o conflito, porque os dois juízes são vinculados a ele.
+:::
+
+:::cp ce
+A nomeação dos Ministros do STJ depende da aprovação do Senado Federal, por maioria absoluta.
+= C | Certo. É o art. 104, parágrafo único. A nomeação cabe ao Presidente da República.
+:::

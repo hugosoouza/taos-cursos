@@ -1,0 +1,228 @@
+---
+id: pmd-const-9-a12
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 12
+total: 17
+rotulo: Aula
+titulo: Justiça do Trabalho
+tempo: 60
+objetivos: Conhecer os órgãos da Justiça do Trabalho ; Aplicar o art. 114 ; Separar servidor estatutário e empregado ; Entender dissídio coletivo e greve
+cobre: 20838-9:12
+---
+# Introdução
+
+Quem trabalha com carteira assinada e não recebe o combinado sabe o endereço de cor. A dúvida aparece nos casos do meio: servidor, empregado público, acidente, greve, autônomo. É ali que a competência da **Justiça do Trabalho** ganha contorno.
+
+A aula cobre os arts. **111 a 116**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **TST:** **27** Ministros. **TRT:** mínimo de **7** juízes.
+- **Empregado** (CLT): Justiça do **Trabalho**. **Estatutário:** Justiça **comum**.
+- **Dano moral** e **acidente** contra o **empregador:** Trabalho.
+- Benefício do **INSS** por acidente: Justiça **Estadual**.
+- A Justiça do Trabalho **não** julga **crime**.
+:::
+
+# Os órgãos
+
+| Órgão | Composição | Nomeação |
+|---|---|---|
+| **TST** | **27** Ministros, de mais de **35** e menos de **70** anos | **Presidente**, após **maioria absoluta** do **Senado** |
+| **TRT** | **mínimo de 7** juízes, de mais de **30** e menos de **70** anos | **Presidente** |
+| **Vara do Trabalho** | **um** juiz | concurso |
+
+- **Um quinto** do TST e dos TRTs vem de **advogados** e do **Ministério Público do Trabalho**, com mais de **dez anos** de atividade.
+- Onde **não** houver vara do Trabalho, a **lei** pode atribuir a competência ao **juiz de direito**. O recurso vai para o **TRT** (art. 112).
+
+:::pegadinha Não existe mais juiz classista
+Até **1999**, representantes de empregados e empregadores participavam dos julgamentos. A **EC nº 24/1999** acabou com eles. A jurisdição nas varas é exercida por juiz **singular** (art. 116).
+:::
+
+:::exemplo O recurso do juiz de direito
+Em uma comarca distante, sem vara do Trabalho e com competência atribuída por lei, o **juiz de direito** julga a causa trabalhista. Quem recorre **não** vai ao TJ: vai ao **TRT**, porque a matéria é do Trabalho.
+:::
+
+:::cp ce
+Nas varas do Trabalho, a jurisdição é exercida por um juiz e dois representantes classistas.
+= E | Errado. O art. 116 prevê juiz singular. Os classistas foram extintos pela Emenda Constitucional nº 24/1999.
+:::
+
+:::cp me
+Da sentença trabalhista proferida por juiz de direito, em comarca não abrangida por vara do Trabalho, cabe recurso para o
+a) Tribunal de Justiça.
+b) Tribunal Regional Federal.
+c) Superior Tribunal de Justiça.
+d) Tribunal Regional do Trabalho.
+e) Tribunal Superior do Trabalho.
+= D | É o art. 112. A matéria é trabalhista, e o juiz de direito atua por atribuição da lei.
+:::
+
+# O que ela julga
+
+| Matéria (art. 114) | Observação |
+|---|---|
+| **Relação de trabalho** | inclui entes públicos, quando o vínculo é da **CLT** |
+| Direito de **greve** | dos trabalhadores da iniciativa privada e celetistas |
+| **Representação sindical** | entre sindicatos, e entre eles, trabalhadores e empregadores |
+| **Mandado de segurança**, *habeas corpus* e *habeas data* | se a matéria for trabalhista |
+| **Dano moral ou patrimonial** | decorrente da relação de trabalho |
+| **Penalidades** da fiscalização do trabalho | aplicadas aos **empregadores** |
+| **Contribuições sociais** | das sentenças que proferir |
+
+:::juris Súmula Vinculante 22
+A Justiça do Trabalho é competente para julgar as ações de **indenização** por danos morais e patrimoniais decorrentes de **acidente de trabalho** propostas por **empregado** contra **empregador**.
+:::
+
+:::macete Acidente: pergunte contra quem
+Contra o **empregador**: **Trabalho**. Contra o **INSS**, pelo benefício: **Estadual** ou do **DF**. O mesmo tombo pode gerar **dois** processos.
+:::
+
+:::pegadinha Não julga crime
+Para o STF, a Justiça do Trabalho **não** tem competência **criminal**. A falsidade ou a retenção dolosa de salário, como **crime**, vai para a Justiça **comum**.
+:::
+
+:::exemplo A queda na obra
+Otávio cai do andaime por falta de equipamento. Pede **indenização** à construtora na Justiça do **Trabalho**. Pede **auxílio por acidente** ao INSS na Justiça do **DF**. Se houver **lesão corporal culposa**, o crime também fica na Justiça **comum**.
+:::
+
+:::cp ce
+Compete à Justiça do Trabalho julgar a ação de indenização por acidente de trabalho proposta por empregado contra o empregador.
+= C | Certo. É a Súmula Vinculante 22, com base no art. 114, VI, da Constituição.
+:::
+
+:::cp ce
+Compete à Justiça do Trabalho julgar os crimes contra a organização do trabalho.
+= E | Errado. Ela não tem competência criminal. O art. 109, VI, atribui esses crimes à Justiça Federal.
+:::
+
+# E o servidor público?
+
+| Vínculo | Exemplo | Justiça |
+|---|---|---|
+| **Celetista** (emprego público) | empregado da Caixa | **Trabalho** |
+| **Estatutário** federal | servidor de ministério | **Federal** |
+| **Estatutário** do DF ou de Estado | professor da rede pública do DF | do **DF** ou **Estadual** |
+| **Militar** do DF | soldado da PMDF | do **DF** |
+| **Temporário** (art. 37, IX) | professor temporário | **comum** |
+
+:::juris STF, vínculo estatutário
+Na **ADI 3.395**, o STF decidiu que a Justiça do Trabalho **não** julga causas entre o Poder Público e servidores ligados por vínculo **estatutário** ou **jurídico-administrativo**.
+:::
+
+:::juris STF, Tema 1.143
+Mesmo no caso do **celetista** do Poder Público, a causa vai para a Justiça **comum** se o pedido for sobre parcela de natureza **administrativa**, e não trabalhista.
+:::
+
+:::exemplo A gratificação do soldado
+Um soldado da PMDF quer discutir na Justiça uma **gratificação** que não lhe foi paga. O vínculo é **estatutário** militar. O processo **não** vai para a Justiça do Trabalho: corre na Justiça do **Distrito Federal**.
+:::
+
+:::cp me
+Ação de servidor estatutário do Distrito Federal para cobrar diferenças de vencimentos é da competência da
+a) Justiça do Trabalho.
+b) Justiça Federal.
+c) Justiça do Distrito Federal.
+d) Justiça Militar.
+e) Justiça Eleitoral.
+= C | O STF, na ADI 3.395, excluiu da Justiça do Trabalho as causas de servidores com vínculo estatutário. O interesse é do DF, e não da União.
+:::
+
+# Dissídio coletivo e greve
+
+- **Negociação** fracassou: as partes podem escolher **árbitros** (art. 114, § 1º).
+- Se uma delas recusar a negociação ou a arbitragem, podem propor, **de comum acordo**, **dissídio coletivo** de natureza econômica (§ 2º).
+- **Greve** em atividade **essencial**, com risco ao interesse público: o **Ministério Público do Trabalho** pode propor o dissídio (§ 3º).
+
+:::pegadinha De comum acordo
+Uma parte sozinha, em regra, **não** pode levar o dissídio econômico à Justiça: a EC nº **45/2004** passou a exigir o **comum acordo**.
+:::
+
+| Greve de | Situação |
+|---|---|
+| Empregado privado | permitida (art. 9º) |
+| Servidor civil | permitida, nos limites da lei (art. 37, VII) |
+| **Policiais** e demais servidores que atuam diretamente na **segurança pública** | **vedada**, segundo o STF (Tema **541**) |
+| **Militar** | **vedada** (art. 142, § 3º, IV) |
+
+:::exemplo Ônibus parados
+Motoristas de ônibus entram em greve, e a cidade para. O serviço é **essencial**. O **MPT** pode propor o dissídio coletivo, e a Justiça do **Trabalho** decide o conflito, com respeito às garantias mínimas da lei.
+:::
+
+:::cp ce
+O dissídio coletivo de natureza econômica pode ser proposto por qualquer das partes, sem a concordância da outra.
+= E | Errado. O art. 114, § 2º, exige o comum acordo para o ajuizamento.
+:::
+
+:::cp ce
+Em greve de atividade essencial, com possibilidade de lesão ao interesse público, o Ministério Público do Trabalho pode ajuizar dissídio coletivo.
+= C | Certo. É o art. 114, § 3º. A decisão do conflito cabe à Justiça do Trabalho.
+:::
+
+# Dentro do TST
+
+| Órgão ou medida | Para que serve |
+|---|---|
+| **Escola Nacional de Magistrados do Trabalho** | regulamenta os **cursos oficiais** da carreira |
+| **Conselho Superior da Justiça do Trabalho** | supervisão **administrativa**, orçamentária, financeira e patrimonial, com decisões **vinculantes** |
+| **Reclamação** ao TST | preserva a competência e a **autoridade** das suas decisões (art. 111-A, § 3º, incluído em **2016**) |
+
+- Os TRTs também devem instalar **justiça itinerante** e podem funcionar em **Câmaras regionais** (art. 115, §§ 1º e 2º).
+
+:::macete Um conselho para cada casa
+**Justiça Federal:** Conselho da Justiça Federal, junto ao **STJ**. **Justiça do Trabalho:** Conselho Superior, junto ao **TST**. **Judiciário inteiro**, menos o STF: **CNJ**.
+:::
+
+:::exemplo A decisão ignorada
+Um TRT descumpre decisão do TST no mesmo processo. A parte pode apresentar **reclamação** diretamente ao **TST**, para fazer valer a autoridade do que já foi decidido.
+:::
+
+:::cp ce
+O Conselho Superior da Justiça do Trabalho funciona junto ao Tribunal Superior do Trabalho.
+= C | Certo. É o art. 111-A, § 2º, II. Ele supervisiona a Justiça do Trabalho de primeiro e segundo graus, com decisões de efeito vinculante.
+:::
+
+# Resumo em pontos-chave
+
+- **Órgãos:** TST (27), TRTs (mínimo de 7) e juízes do Trabalho.
+- **Classistas:** extintos em 1999.
+- **Competência:** relação de trabalho, sindicatos, greve, danos e penalidades da fiscalização.
+- **Acidente:** contra o empregador, Trabalho; contra o INSS, Estadual.
+- **Estatutário e militar:** Justiça comum.
+- **Crime:** fora da competência.
+- **Dissídio econômico:** comum acordo.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+São órgãos da Justiça do Trabalho o Tribunal Superior do Trabalho, os Tribunais Regionais do Trabalho e os Juízes do Trabalho.
+= C | Certo. É o art. 111. Os TRTs também podem criar Câmaras regionais e devem instalar a justiça itinerante.
+:::
+
+:::cp ce
+As causas dos militares do Distrito Federal sobre remuneração são julgadas pela Justiça do Trabalho.
+= E | Errado. O vínculo é estatutário, e a competência é da Justiça comum, conforme a orientação do STF na ADI 3.395.
+:::
+
+:::cp me
+É da competência da Justiça do Trabalho a ação
+a) de servidor estatutário federal contra a União.
+b) sobre penalidade administrativa imposta a empregador pela fiscalização do trabalho.
+c) criminal por redução a condição análoga à de escravo.
+d) de benefício por acidente de trabalho contra o INSS.
+e) de divórcio entre empregados da mesma empresa.
+= B | É o art. 114, VII. As demais causas pertencem à Justiça Federal ou à Justiça Estadual e do Distrito Federal.
+:::
+
+:::cp ce
+Um quinto das vagas do Tribunal Superior do Trabalho é destinado a advogados e membros do Ministério Público do Trabalho.
+= C | Certo. É o art. 111-A, I, que exige de uns e de outros mais de dez anos de atividade.
+:::

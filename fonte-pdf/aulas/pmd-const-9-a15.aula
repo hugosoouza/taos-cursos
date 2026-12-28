@@ -1,0 +1,230 @@
+---
+id: pmd-const-9-a15
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 15
+total: 17
+rotulo: Aula
+titulo: Justiça Estadual e do Distrito Federal
+tempo: 60
+objetivos: Entender a organização da Justiça Estadual ; Aplicar a competência residual ; Conhecer o controle de constitucionalidade local ; Saber como funciona o TJDFT
+cobre: 20838-9:15
+---
+# Introdução
+
+Se o caso não é do Trabalho, não é Eleitoral, não é Militar e não é Federal, sobra para a Justiça **Estadual**. E sobra muita coisa: divórcio, roubo, briga de vizinho, cobrança, homicídio. No DF, quem recebe esse volume é o **TJDFT**.
+
+São os arts. **125 e 126**, mais a lei federal que organiza a Justiça do DF. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Competência **residual:** o que não é das outras.
+- Competência do TJ: **Constituição do Estado**. Organização judiciária: **lei** de iniciativa do **TJ**.
+- Controle local: lei **estadual** ou **municipal** em face da Constituição **Estadual**.
+- Legitimação **não** pode ser de **um único** órgão.
+- **TJDFT:** **48** desembargadores e **lei federal**.
+:::
+
+# Como se organiza
+
+:::doc Constituição, art. 125, caput e § 1º
+Os Estados organizarão sua Justiça, observados os princípios estabelecidos nesta Constituição. § 1º A **competência** dos tribunais será definida na **Constituição do Estado**, sendo a **lei de organização judiciária** de iniciativa do **Tribunal de Justiça**.
+:::
+
+| Assunto | Onde está |
+|---|---|
+| **Competência** do Tribunal | **Constituição** do Estado |
+| **Organização** judiciária (comarcas, varas, entrâncias) | **lei**, proposta pelo **TJ** |
+
+| Grau | Órgãos |
+|---|---|
+| **2º** | **Tribunal de Justiça** |
+| **1º** | **juízes de direito**, **Tribunal do Júri**, **juizados especiais** |
+
+Outros comandos do art. **125**:
+
+- **Câmaras regionais** (§ 6º): o TJ **pode** funcionar de forma descentralizada.
+- **Justiça itinerante** (§ 7º): o TJ **instalará**.
+
+:::pegadinha Pode e deve
+As **Câmaras regionais** são **facultativas**: *poderá funcionar*. A **justiça itinerante** é **obrigatória**: *instalará*.
+:::
+
+:::exemplo O ônibus da Justiça
+Em uma cidade distante do fórum, o Tribunal envia um ônibus com juiz, promotor e defensor. Em um sábado, resolve pensões, registros e pequenas causas. É a justiça **itinerante** do art. **125, § 7º**.
+:::
+
+:::cp ce
+A competência dos tribunais estaduais é definida na Constituição do Estado.
+= C | Certo. É o art. 125, § 1º. A lei de organização judiciária, por sua vez, é de iniciativa do Tribunal de Justiça.
+:::
+
+:::cp me
+A lei de organização judiciária do Estado é de iniciativa do
+a) Governador do Estado.
+b) Tribunal de Justiça.
+c) Procurador-Geral de Justiça.
+d) Conselho Nacional de Justiça.
+e) Superior Tribunal de Justiça.
+= B | É o art. 125, § 1º, que preserva a autonomia do Judiciário estadual.
+:::
+
+# O que sobra é dela
+
+A Constituição lista as competências das outras Justiças. A **Estadual** fica com o **resto**, por isso chamada de **residual** ou **remanescente**.
+
+| Situação | Justiça |
+|---|---|
+| Roubo em farmácia | **Estadual** ou do DF |
+| Violência doméstica | **Estadual** ou do DF |
+| Tráfico **interno** de drogas | **Estadual** ou do DF |
+| Ação contra **sociedade de economia mista** federal | **Estadual** ou do DF |
+| Benefício por **acidente de trabalho** contra o INSS | **Estadual** ou do DF |
+| **Falência**, ainda que a União seja credora | **Estadual** ou do DF |
+
+:::macete Quatro perguntas em ordem
+É do **Trabalho**? É **Eleitoral**? É **Militar**? É **Federal**? Quatro respostas negativas levam à Justiça **Estadual** ou do **DF**.
+:::
+
+:::exemplo A ocorrência típica
+Em Ceilândia, uma guarnição prende um homem por **roubo** a pedestre. Não há interesse da União, crime militar nem eleitoral. O flagrante vai para a audiência de custódia no **TJDFT**.
+:::
+
+:::cp ce
+A competência da Justiça Estadual é residual em relação às demais.
+= C | Certo. Ela julga o que não foi atribuído às Justiças do Trabalho, Eleitoral, Militar e Federal.
+:::
+
+# Controle de constitucionalidade local
+
+:::doc Constituição, art. 125, § 2º
+Cabe aos Estados a instituição de **representação de inconstitucionalidade** de leis ou atos normativos **estaduais ou municipais** em face da **Constituição Estadual**, **vedada** a atribuição da legitimação para agir a um **único órgão**.
+:::
+
+| | **STF** | **TJ** |
+|---|---|---|
+| Parâmetro | Constituição **Federal** | Constituição **Estadual** |
+| Norma atacada em ADI | **federal** ou **estadual** | **estadual** ou **municipal** |
+| Quem propõe | art. **103** | a Constituição **Estadual** define, com **mais de um** legitimado |
+
+:::pegadinha Lei federal nunca no TJ
+O TJ **não** julga, em ação direta, a inconstitucionalidade de lei **federal**. Um juiz pode deixar de aplicá-la no caso concreto, em controle **difuso**.
+:::
+
+:::exemplo A mesma lei em dois lugares
+Uma lei **estadual** pode ferir a Constituição **Federal** e a **Estadual** ao mesmo tempo. Se as duas ações correrem juntas, uma no **TJ** e outra no **STF**, com normas que se **repetem** nas duas Constituições, a do TJ fica **suspensa** até a decisão do STF.
+:::
+
+:::cp ce
+A Constituição do Estado pode atribuir apenas ao Procurador-Geral de Justiça a legitimidade para a representação de inconstitucionalidade.
+= E | Errado. O art. 125, § 2º, veda a atribuição da legitimação a um único órgão.
+:::
+
+# Conflitos agrários
+
+:::doc Constituição, art. 126
+Para dirimir **conflitos fundiários**, o Tribunal de Justiça proporá a criação de **varas especializadas**, com competência **exclusiva** para questões **agrárias**. Parágrafo único. Sempre que necessário à eficiente prestação jurisdicional, o **juiz** far-se-á **presente** no local do litígio.
+:::
+
+- Quem **propõe** as varas é o **TJ**. Quem as cria é a **lei**.
+
+:::exemplo Juiz de bota
+Em uma disputa por terra com dezenas de famílias, o juiz da vara agrária vai ao **local** para conhecer a situação antes de decidir. A ida é prevista no parágrafo único do art. **126**.
+:::
+
+:::cp ce
+Nos conflitos fundiários, o juiz se fará presente no local do litígio sempre que necessário à eficiente prestação jurisdicional.
+= C | Certo. É o art. 126, parágrafo único. O caput prevê varas especializadas para questões agrárias.
+:::
+
+# O TJDFT
+
+| Item | Regra |
+|---|---|
+| Organização e manutenção | **União** (art. 21, XIII) |
+| Lei de organização | **federal**: nº **11.697/2008** |
+| Composição | **48** desembargadores |
+| Jurisdição | **DF** e **Territórios** |
+| Quem nomeia pelo **quinto** | **Presidente** da República |
+
+Compete ao **TJDFT**, entre outras matérias (Lei nº 11.697/2008, art. 8º):
+
+- julgar **Deputado Distrital**, nos crimes comuns, **Vice-Governador** e **Secretários** do DF, com ressalva da Justiça Eleitoral;
+- mandado de segurança contra ato do **Governador** do DF;
+- **ADI** e **ADC** de lei do DF em face da **Lei Orgânica**.
+
+| Podem propor a **ADI** no TJDFT | Podem propor a **ADC** no TJDFT |
+|---|---|
+| **Governador** | **Governador** |
+| **Mesa** da **CLDF** | **Mesa** da **CLDF** |
+| **Procurador-Geral de Justiça** | **Procurador-Geral de Justiça** |
+| **OAB**, seção do DF | **não** |
+| **Entidade sindical** ou de classe do DF, com pertinência | **não** |
+| **Partido** com representação na **CLDF** | **não** |
+
+:::macete A Lei Orgânica faz as vezes de Constituição
+Nos Estados, o parâmetro é a **Constituição Estadual**. No DF, é a **Lei Orgânica**. Por isso, a mesma lei distrital pode ser atacada no **TJDFT**, em face da LODF, ou no **STF**, em face da Constituição Federal, se o conteúdo for de competência **estadual**.
+:::
+
+:::pegadinha Quem julga o Governador do DF
+**Crime comum** do Governador: **STJ**. **Mandado de segurança** contra ato dele: **TJDFT**. Mudou o tipo de ação, mudou o tribunal.
+:::
+
+:::cp me
+Mandado de segurança contra ato do Governador do Distrito Federal é julgado originariamente pelo
+a) Superior Tribunal de Justiça.
+b) Supremo Tribunal Federal.
+c) Tribunal de Justiça do Distrito Federal e dos Territórios.
+d) Tribunal Regional Federal da 1ª Região.
+e) Juiz da Vara da Fazenda Pública.
+= C | É o art. 8º, I, c, da Lei nº 11.697/2008. O STJ julga o Governador nos crimes comuns.
+:::
+
+# Resumo em pontos-chave
+
+- **Competência do TJ:** Constituição do Estado.
+- **Organização judiciária:** lei de iniciativa do TJ.
+- **Residual:** o que não é das outras Justiças.
+- **Controle local:** lei estadual ou municipal em face da Constituição Estadual.
+- **Agrárias:** varas propostas pelo TJ, com o juiz no local.
+- **TJDFT:** União, lei federal, 48 desembargadores.
+- **LODF:** parâmetro da ADI no TJDFT.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Tribunal de Justiça pode julgar ação direta de inconstitucionalidade de lei federal em face da Constituição Estadual.
+= E | Errado. O art. 125, § 2º, alcança apenas leis ou atos normativos estaduais ou municipais.
+:::
+
+:::cp ce
+O TJDFT julga ação direta de inconstitucionalidade de lei distrital em face da Lei Orgânica do Distrito Federal.
+= C | Certo. É o art. 8º, I, n, da Lei nº 11.697/2008.
+:::
+
+:::cp me
+Tráfico interno de drogas praticado em Brasília, sem ligação com o exterior, é da competência da
+a) Justiça Federal.
+b) Justiça Militar.
+c) Justiça Eleitoral.
+d) Justiça Militar da União.
+e) Justiça do Distrito Federal.
+= E | A competência federal exige o caráter internacional do delito (art. 109, V). No tráfico interno, aplica-se a regra residual.
+:::
+
+:::cp ce
+O Tribunal de Justiça poderá funcionar descentralizadamente, com a constituição de Câmaras regionais.
+= C | Certo. É o art. 125, § 6º, que busca facilitar o acesso à Justiça em todas as fases do processo.
+:::
+
+:::cp ce
+A organização judiciária do Distrito Federal é definida em lei distrital, de iniciativa do Governador.
+= E | Errado. A competência é privativa da União (art. 22, XVII), exercida na Lei nº 11.697/2008.
+:::

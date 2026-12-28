@@ -1,0 +1,231 @@
+---
+id: pmd-const-9-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 01
+total: 17
+rotulo: Aula
+titulo: Introdução: funções, órgãos e composição
+tempo: 60
+objetivos: Reconhecer as funções do Judiciário ; Listar os órgãos do art. 92 ; Separar Justiça comum e especializada ; Memorizar a composição dos tribunais
+cobre: 20838-9:1
+---
+# Introdução
+
+São dezessete aulas sobre o Poder Judiciário, e a primeira é o **mapa do prédio**. Sem ele, a pessoa entra no STJ procurando a Justiça do Trabalho e sai no Tribunal Eleitoral com uma senha na mão.
+
+Aqui ficam as funções, os órgãos do art. **92** e os **números** de cada tribunal. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **CNJ** é órgão do Judiciário, mas **não** julga processos judiciais.
+- **STF, CNJ e Tribunais Superiores:** sede em **Brasília**.
+- **Justiça especializada:** Trabalho, Eleitoral e Militar.
+- **STF** tem **11** Ministros. **STJ**, no **mínimo 33**.
+- **Tribunal de Contas**, **Ministério Público** e **Defensoria** **não** são do Judiciário.
+:::
+
+# O que o Judiciário faz
+
+| Função | Exemplo |
+|---|---|
+| **Típica: julgar** | decidir um conflito aplicando o Direito |
+| **Atípica: administrar** | fazer concurso, conceder férias a servidor |
+| **Atípica: legislar** | elaborar o próprio **regimento interno** |
+
+A **jurisdição**, que é o poder de dizer o Direito no caso concreto, tem marcas próprias:
+
+| Marca | Significado |
+|---|---|
+| **Inércia** | o juiz age quando alguém **pede** |
+| **Definitividade** | a decisão final faz **coisa julgada** |
+| **Imparcialidade** | o juiz fica **acima** do interesse das partes |
+| **Inafastabilidade** | nenhuma lesão ou ameaça a direito fica fora da apreciação (art. 5º, XXXV) |
+
+:::exemplo O juiz que viu o acidente
+Uma juíza presencia uma batida de trânsito. Não pode abrir, por conta própria, um processo de **indenização** entre os motoristas. Se um deles propuser a ação, algum juiz decidirá. É a **inércia**: a Justiça espera ser chamada.
+:::
+
+:::cp ce
+O Poder Judiciário exerce função administrativa quando organiza concurso para os seus servidores.
+= C | Certo. É função atípica. A típica é julgar, isto é, aplicar o Direito ao caso concreto com caráter definitivo.
+:::
+
+# Os órgãos do art. 92
+
+| Órgão | Observação |
+|---|---|
+| **Supremo Tribunal Federal** | guarda da Constituição |
+| **Conselho Nacional de Justiça** | controle administrativo, financeiro e disciplinar |
+| **Superior Tribunal de Justiça** | uniformiza a lei federal |
+| **Tribunal Superior do Trabalho** | incluído na lista pela EC nº **92/2016** |
+| **TRFs** e **Juízes Federais** | Justiça Federal |
+| Tribunais e Juízes do **Trabalho** | Justiça especializada |
+| Tribunais e Juízes **Eleitorais** | Justiça especializada |
+| Tribunais e Juízes **Militares** | Justiça especializada |
+| Tribunais e Juízes dos **Estados** e do **DF e Territórios** | Justiça estadual e do DF |
+
+:::doc Constituição, art. 92, §§ 1º e 2º
+§ 1º O **Supremo Tribunal Federal**, o **Conselho Nacional de Justiça** e os **Tribunais Superiores** têm **sede** na Capital Federal. § 2º O **Supremo Tribunal Federal** e os **Tribunais Superiores** têm **jurisdição** em todo o território nacional.
+:::
+
+:::pegadinha CNJ tem sede, mas não tem jurisdição
+O § 1º cita o **CNJ**. O § 2º **não**. Ele integra o Judiciário e fica em Brasília, mas não julga causas: seu controle é **administrativo**.
+:::
+
+:::pegadinha Quem parece, mas não é
+**Tribunal de Contas**, **Ministério Público**, **Defensoria**, **OAB** e **Justiça Desportiva** estão **fora** do art. 92. O nome *tribunal* ou *justiça* não basta.
+:::
+
+:::cp me
+Integra o Poder Judiciário, conforme o art. 92 da Constituição, o
+a) Tribunal de Contas da União.
+b) Ministério Público da União.
+c) Tribunal de Justiça Desportiva.
+d) Conselho Nacional do Ministério Público.
+e) Conselho Nacional de Justiça.
+= E | É o art. 92, I-A, incluído pela Emenda Constitucional nº 45/2004. O Conselho exerce controle administrativo, sem função jurisdicional.
+:::
+
+:::cp ce
+O Conselho Nacional de Justiça tem jurisdição em todo o território nacional.
+= E | Errado. O art. 92, § 2º, atribui jurisdição nacional ao STF e aos Tribunais Superiores. O CNJ não exerce função jurisdicional.
+:::
+
+# Os andares do prédio
+
+| Ramo | 1º grau | 2º grau | Tribunal Superior |
+|---|---|---|---|
+| **Comum estadual** e do **DF** | Juízes de Direito | **TJ** | **STJ** |
+| **Comum federal** | Juízes Federais | **TRF** | **STJ** |
+| **Trabalho** | Juízes do Trabalho | **TRT** | **TST** |
+| **Eleitoral** | Juízes e Juntas Eleitorais | **TRE** | **TSE** |
+| **Militar da União** | Auditorias | | **STM** |
+
+- Acima de todos, em matéria **constitucional**, está o **STF**.
+- **Tribunais Superiores:** STJ, TST, TSE e STM.
+
+:::macete O que não é especial é comum
+Três especiais: **T**rabalho, **E**leitoral e **M**ilitar (**TEM**). O resto é Justiça **comum**: **Federal**, se houver interesse da União, ou **Estadual** e do **DF**, nos demais casos.
+:::
+
+:::pegadinha A Justiça Federal é comum
+O nome confunde. A Justiça **Federal** não é especializada: integra a Justiça **comum**, ao lado da estadual.
+:::
+
+:::exemplo Quatro problemas, quatro portas
+**Demissão** sem pagamento em uma loja: Justiça do **Trabalho**. **Compra de votos:** Justiça **Eleitoral**. **Divórcio:** Justiça do **DF**. Benefício negado pelo **INSS**, autarquia federal: Justiça **Federal**.
+:::
+
+:::cp ce
+A Justiça Federal integra a Justiça especializada.
+= E | Errado. Ela faz parte da Justiça comum. São especializadas a Justiça do Trabalho, a Eleitoral e a Militar.
+:::
+
+# Quantos são
+
+| Tribunal | Número | Idade para nomeação |
+|---|---|---|
+| **STF** | **11** Ministros | mais de **35** e menos de **70** |
+| **STJ** | **no mínimo 33** Ministros | mais de **35** e menos de **70** |
+| **TST** | **27** Ministros | mais de **35** e menos de **70** |
+| **TSE** | **no mínimo 7** membros | |
+| **STM** | **15** Ministros: 10 militares e 5 civis | civis: mais de **35** e menos de **70** |
+| **TRF** | **no mínimo 7** juízes | mais de **30** e menos de **70** |
+| **TRT** | **no mínimo 7** juízes | mais de **30** e menos de **70** |
+| **TRE** | **7** juízes | |
+
+:::macete Números que viram frase
+**STF:** *Somos Time de Futebol*, **11**. **STJ:** a idade de Cristo, **33**. **TST:** *Trinta Sem Três*, **27**. **TSE:** as letras embaralhadas formam *SETe*, **7**. **STM:** *Somos Todas Moças*, **15** anos.
+:::
+
+:::atencao De 65 para 70
+A **Emenda Constitucional nº 122/2022** elevou de **65** para **70** anos o limite de idade para a nomeação nesses tribunais.
+:::
+
+:::pegadinha Mínimo não é número fixo
+O **STJ** tem **no mínimo** 33 Ministros, e a lei pode aumentar. O **STF** tem **onze**, número fechado na Constituição.
+:::
+
+| Tribunal | Quem nomeia | Aprovação do Senado |
+|---|---|---|
+| **STF**, **STJ**, **TST** e **STM** | **Presidente** da República | **sim** |
+| **TRF** e **TRT** | **Presidente** da República | **não** |
+
+:::cp me
+Quanto à composição dos tribunais, a Constituição prevê para o Superior Tribunal de Justiça
+a) no mínimo, trinta e três Ministros.
+b) onze Ministros.
+c) vinte e sete Ministros.
+d) quinze Ministros.
+e) no máximo, trinta e três Ministros.
+= A | É o art. 104. Onze é o número do STF, vinte e sete, o do TST, e quinze, o do STM.
+:::
+
+:::cp ce
+O Supremo Tribunal Federal compõe-se de onze Ministros, nomeados depois de aprovada a escolha pela maioria absoluta do Senado Federal.
+= C | Certo. É o art. 101. O cargo é privativo de brasileiro nato (art. 12, § 3º, IV).
+:::
+
+# O caso do Distrito Federal
+
+- A Justiça do DF é organizada e mantida pela **União** (art. 21, XIII).
+- O **TJDFT** julga as causas que, nos Estados, seriam da Justiça **estadual**.
+- Seus magistrados são **juízes do DF e Territórios**, e o seu orçamento é **federal**.
+
+:::pegadinha O DF não tem Judiciário próprio
+A Lei Orgânica do DF trata do Executivo e do Legislativo. O Judiciário que atua no DF é mantido pela **União**, assim como o **Ministério Público do DF e Territórios**.
+:::
+
+:::cp ce
+O Poder Judiciário do Distrito Federal é organizado e mantido pela União.
+= C | Certo. É o art. 21, XIII, da Constituição, que também inclui o Ministério Público do Distrito Federal e dos Territórios.
+:::
+
+# Resumo em pontos-chave
+
+- **Função típica:** julgar, com inércia, imparcialidade e definitividade.
+- **Art. 92:** inclui o CNJ, que não tem jurisdição.
+- **Especializadas:** Trabalho, Eleitoral e Militar.
+- **Números:** STF 11, STJ mínimo de 33, TST 27, TSE mínimo de 7, STM 15.
+- **Idade:** de mais de 35 a menos de 70 nos Superiores; mais de 30 nos TRFs e TRTs.
+- **TJDFT:** mantido pela União.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Tribunal de Contas da União é órgão do Poder Judiciário.
+= E | Errado. Ele não aparece no art. 92. Auxilia o Congresso Nacional no controle externo e profere decisões administrativas.
+:::
+
+:::cp ce
+O Supremo Tribunal Federal e os Tribunais Superiores têm jurisdição em todo o território nacional.
+= C | Certo. É o art. 92, § 2º. A sede, por sua vez, é a Capital Federal (§ 1º).
+:::
+
+:::cp me
+É Tribunal Superior
+a) o Tribunal Regional Federal.
+b) o Superior Tribunal Militar.
+c) o Tribunal de Justiça do Distrito Federal e dos Territórios.
+d) o Conselho Nacional de Justiça.
+e) o Tribunal Regional Eleitoral.
+= B | São Tribunais Superiores o STJ, o TST, o TSE e o STM. Os demais tribunais citados são de segundo grau, e o CNJ não julga causas.
+:::
+
+:::cp ce
+Os juízes dos Tribunais Regionais Federais são nomeados pelo Presidente da República, após aprovação do Senado Federal.
+= E | Errado. O art. 107 prevê a nomeação pelo Presidente, sem exigir a aprovação do Senado.
+:::
+
+:::cp ce
+O Tribunal Superior do Trabalho compõe-se de vinte e sete Ministros.
+= C | Certo. É o art. 111-A, que exige aprovação pela maioria absoluta do Senado Federal.
+:::

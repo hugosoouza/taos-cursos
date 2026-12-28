@@ -1,0 +1,217 @@
+---
+id: pmd-const-9-a16
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 16
+total: 17
+rotulo: Aula
+titulo: CNJ e CNMP I: natureza e composição
+tempo: 60
+objetivos: Entender a natureza dos dois Conselhos ; Decorar a composição do CNJ ; Decorar a composição do CNMP ; Comparar indicação, nomeação e mandato
+cobre: 20838-9:16
+---
+# Introdução
+
+Durante muito tempo, juiz só era fiscalizado por outro juiz do mesmo tribunal, com quem dividia o café. Em **2004**, a Emenda nº **45** criou dois órgãos nacionais de controle: o **CNJ**, para o Judiciário, e o **CNMP**, para o Ministério Público.
+
+Esta aula cobre a **natureza** e a **composição**. A próxima traz as **atribuições**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **CNJ:** **15** membros. **CNMP:** **14** membros.
+- Mandato de **2 anos**, com **1** recondução.
+- **CNJ:** presidido pelo **Presidente do STF**. **CNMP:** pelo **PGR**.
+- **CNJ** é órgão do **Judiciário**. **CNMP** **não** é.
+- Escolha aprovada pela **maioria absoluta** do **Senado**.
+:::
+
+# O que eles são
+
+| | **CNJ** | **CNMP** |
+|---|---|---|
+| Artigo | **103-B** | **130-A** |
+| Integra o Judiciário? | **sim** (art. 92, I-A) | **não** |
+| Controla | atuação administrativa e financeira do **Judiciário** e deveres dos **juízes** | atuação administrativa e financeira do **Ministério Público** e deveres de seus **membros** |
+| Função jurisdicional? | **não** | **não** |
+| Ações contra ele | **STF** (art. 102, I, r) | **STF** (art. 102, I, r) |
+
+:::pegadinha Controle interno com gente de fora
+Os Conselhos têm **advogados** e **cidadãos** entre os membros. Mesmo assim, o STF considera o **CNJ** um órgão de controle **interno** do Judiciário, porque faz parte dele e tem maioria de magistrados.
+:::
+
+:::juris STF, ADI 3.367
+O STF considerou **constitucional** a criação do **CNJ**. O Conselho não fere a separação dos Poderes nem a autonomia dos Estados e **não** tem competência sobre o **STF** e seus Ministros.
+:::
+
+:::exemplo Um Estado quer o seu próprio conselho
+Uma Assembleia aprova emenda que cria conselho **estadual** para fiscalizar o Tribunal de Justiça, com Deputados e advogados. É **inconstitucional**: a Súmula **649** do STF já vedava esse controle por órgão com membros de **outros Poderes** ou entidades.
+:::
+
+:::cp ce
+O Conselho Nacional do Ministério Público é órgão do Poder Judiciário.
+= E | Errado. Ele não aparece no art. 92. Está previsto no art. 130-A, na seção dedicada ao Ministério Público.
+:::
+
+:::cp ce
+O Conselho Nacional de Justiça exerce controle disciplinar sobre os Ministros do Supremo Tribunal Federal.
+= E | Errado. Na ADI 3.367, o STF decidiu que o Conselho não tem competência sobre o próprio Supremo e seus Ministros.
+:::
+
+# Quem compõe o CNJ
+
+| Quem | Quantos | Quem indica |
+|---|---|---|
+| **Presidente do STF** | **1** | membro **nato** |
+| Ministro do **STJ** | **1** | **STJ** |
+| Ministro do **TST** | **1** | **TST** |
+| **Desembargador** de TJ e **juiz estadual** | **2** | **STF** |
+| Juiz de **TRF** e **juiz federal** | **2** | **STJ** |
+| Juiz de **TRT** e **juiz do trabalho** | **2** | **TST** |
+| Membro do **MPU** e membro de **MP estadual** | **2** | **PGR** |
+| **Advogados** | **2** | **Conselho Federal da OAB** |
+| **Cidadãos** | **2** | **um** pela **Câmara**, **um** pelo **Senado** |
+
+
+:::macete Nove, dois, dois e dois
+**Nove** magistrados, **dois** do Ministério Público, **dois** advogados, **dois** cidadãos. Total: **quinze**.
+:::
+
+:::macete Cada tribunal cuida da sua turma
+O **STF** indica os **estaduais**. O **STJ**, os **federais**. O **TST**, os **trabalhistas**.
+:::
+
+:::pegadinha Quem ficou sem cadeira
+**Não** há vaga para a Justiça **Eleitoral** nem para a **Militar**. Também não há vaga para **Defensor Público**.
+:::
+
+:::exemplo Quem indica a juíza de Brasília
+Uma **juíza de direito** do TJDFT quer integrar o CNJ na vaga de **juiz estadual**. A indicação é do **STF**. Se fosse **juíza federal**, seria do **STJ**.
+:::
+
+:::cp me
+No Conselho Nacional de Justiça, o desembargador de Tribunal de Justiça é indicado pelo
+a) Supremo Tribunal Federal.
+b) Superior Tribunal de Justiça.
+c) Conselho Federal da OAB.
+d) Senado Federal.
+e) Procurador-Geral da República.
+= A | É o art. 103-B, IV. O STF indica também o juiz estadual (inciso V).
+:::
+
+# Regras de funcionamento do CNJ
+
+| Item | Regra |
+|---|---|
+| Presidência | **Presidente do STF**; na ausência, o **Vice** do STF |
+| Nomeação dos demais | **Presidente da República**, após **maioria absoluta** do **Senado** |
+| Mandato | **2** anos, **uma** recondução |
+| **Corregedor** | o Ministro do **STJ** |
+| Indicação fora do prazo | a escolha passa ao **STF** (§ 3º) |
+| Atuam junto ao CNJ | **PGR** e **Presidente do Conselho Federal da OAB** |
+
+:::pegadinha O Presidente do STF não passa pela sabatina
+Ele já é membro por causa do cargo. A nomeação com aprovação do Senado vale para os **demais** membros. A **EC nº 61/2009** deixou isso claro e retirou o antigo limite de idade dos conselheiros.
+:::
+
+:::pegadinha Oficiar não é integrar
+O **PGR** e o **Presidente da OAB** atuam **junto** ao CNJ, com direito a se manifestar. **Não** são conselheiros e **não** votam.
+:::
+
+:::cp ce
+A função de Ministro-Corregedor do CNJ é exercida pelo Ministro do Superior Tribunal de Justiça.
+= C | Certo. É o art. 103-B, § 5º. Ele fica excluído da distribuição de processos no STJ.
+:::
+
+:::cp ce
+O Presidente do Conselho Federal da OAB é membro do CNJ, com direito a voto.
+= E | Errado. Ele oficia junto ao Conselho (art. 103-B, § 6º), mas não o integra. Os dois advogados membros são indicados pelo Conselho Federal.
+:::
+
+# Quem compõe o CNMP
+
+| Quem | Quantos | Observação |
+|---|---|---|
+| **Procurador-Geral da República** | **1** | **preside** |
+| Membros do **MPU** | **4** | **um** de cada carreira |
+| Membros dos **MPs estaduais** | **3** | |
+| **Juízes** | **2** | um indicado pelo **STF**, outro pelo **STJ** |
+| **Advogados** | **2** | **Conselho Federal da OAB** |
+| **Cidadãos** | **2** | um pela **Câmara**, outro pelo **Senado** |
+
+
+- As **quatro** carreiras do **MPU** são **MPF**, **MPT**, **MPM** e **MPDFT**. O MP do **DF** tem, portanto, vaga assegurada.
+
+:::macete Oito mais seis
+**Oito** do Ministério Público (1 + 4 + 3) e **seis** de fora (2 + 2 + 2). Total: **quatorze**.
+:::
+
+| | **CNJ** | **CNMP** |
+|---|---|---|
+| Membros | **15** | **14** |
+| Preside | Presidente do **STF** | **PGR** |
+| Corregedor | Ministro do **STJ**, pela **função** | **eleito**, em votação **secreta**, entre os membros do MP |
+| Recondução do corregedor | | **vedada** |
+| Advogados e cidadãos | **2** e **2** | **2** e **2** |
+
+:::exemplo A vaga do MPDFT
+O MPU tem quatro vagas, e a Constituição exige representação de **cada uma** de suas carreiras. Se o Conselho ficasse com dois membros do MPF e **nenhum** do **MPDFT**, a composição seria irregular.
+:::
+
+:::cp me
+O Conselho Nacional do Ministério Público é presidido pelo
+a) Presidente do Supremo Tribunal Federal.
+b) Advogado-Geral da União.
+c) Procurador-Geral da República.
+d) Ministro da Justiça.
+e) Presidente do Superior Tribunal de Justiça.
+= C | É o art. 130-A, I. O Presidente do STF preside o CNJ.
+:::
+
+# Resumo em pontos-chave
+
+- **Criação:** Emenda nº 45/2004.
+- **CNJ:** órgão do Judiciário, 15 membros, Presidente do STF.
+- **CNMP:** fora do Judiciário, 14 membros, PGR.
+- **Mandato:** 2 anos, 1 recondução.
+- **Corregedor:** Ministro do STJ no CNJ; eleito, sem recondução, no CNMP.
+- **Limite:** o CNJ não controla o STF.
+- **Ações contra os dois:** STF.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Conselho Nacional de Justiça compõe-se de quinze membros, com mandato de dois anos, admitida uma recondução.
+= C | Certo. É o art. 103-B, caput. O CNMP tem quatorze membros, com mandato e recondução iguais.
+:::
+
+:::cp ce
+O Corregedor Nacional do Ministério Público pode ser reconduzido uma vez.
+= E | Errado. O art. 130-A, § 3º, veda a recondução. A escolha ocorre em votação secreta, entre os membros do Ministério Público que integram o Conselho.
+:::
+
+:::cp me
+Integram o Conselho Nacional de Justiça
+a) dois Defensores Públicos, indicados pelo Presidente da República.
+b) três advogados, indicados pelo Presidente do STF.
+c) um juiz eleitoral, indicado pelo TSE.
+d) um Ministro do STM, indicado pelo próprio tribunal.
+e) dois cidadãos, indicados um pela Câmara dos Deputados e outro pelo Senado Federal.
+= E | É o art. 103-B, XIII. São exigidos notável saber jurídico e reputação ilibada.
+:::
+
+:::cp ce
+As ações contra o CNJ e o CNMP são julgadas originariamente pelo Supremo Tribunal Federal.
+= C | Certo. É o art. 102, I, r, incluído pela Emenda Constitucional nº 45/2004.
+:::
+
+:::cp ce
+Os membros do CNMP são nomeados pelo Procurador-Geral da República, sem participação do Senado.
+= E | Errado. A nomeação é do Presidente da República, depois de aprovada a escolha pela maioria absoluta do Senado Federal (art. 130-A).
+:::

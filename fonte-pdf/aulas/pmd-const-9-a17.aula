@@ -1,0 +1,233 @@
+---
+id: pmd-const-9-a17
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 17
+total: 17
+rotulo: Aula
+titulo: CNJ e CNMP II: atribuições e limites
+tempo: 60
+objetivos: Conhecer as atribuições dos Conselhos ; Separar controle administrativo e jurisdição ; Aplicar prazos e sanções ; Entender as mudanças de 2026
+cobre: 20838-9:17
+---
+# Introdução
+
+O CNJ pode anular regra de concurso, remover juiz e puxar processo disciplinar para Brasília. Só não pode fazer aquilo que muita gente pede a ele por carta: **mudar a sentença**. Essa fronteira resolve boa parte das questões.
+
+A aula cobre os arts. **103-B, § 4º**, e **130-A, § 2º**, com as mudanças de **2026**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Controle **administrativo**, **financeiro** e **disciplinar**. **Nunca** jurisdicional.
+- **Rever** processo disciplinar: julgado há **menos de um ano**.
+- Pode **avocar** processo disciplinar em curso.
+- Sanções: **remoção**, **disponibilidade** e outras administrativas.
+- **EC nº 142/2026:** vedadas medidas que atentem contra o **Congresso**.
+:::
+
+# O que o CNJ faz
+
+| Atribuição (art. 103-B, § 4º) | Detalhe |
+|---|---|
+| **Zelar** pela autonomia do Judiciário | pode expedir **atos regulamentares** e **recomendar** providências |
+| **Controlar** a legalidade | **desconstituir**, **rever** ou fixar prazo para corrigir atos **administrativos** |
+| **Receber reclamações** | contra membros, órgãos, serviços auxiliares, **cartórios** |
+| **Avocar** | processos disciplinares **em curso** |
+| **Punir** | remoção, disponibilidade e outras sanções **administrativas**, com ampla defesa |
+| **Representar** ao **MP** | em crime contra a administração pública ou **abuso de autoridade** |
+| **Rever** | processos disciplinares julgados há **menos de um ano** |
+| **Relatórios** | estatístico, **semestral**; de situação do Judiciário, **anual** |
+
+:::macete Semestre e ano
+**Semestral:** números de processos e sentenças. **Anual:** situação do Judiciário, enviado ao Congresso com a mensagem do Presidente do **STF**.
+:::
+
+:::exemplo O concurso com vaga para o sobrinho
+Um tribunal publica edital de concurso com regra que favorece parentes de magistrados. O ato é **administrativo**. O CNJ pode **desconstituí-lo**, de **ofício** ou por provocação, com base no art. **37** da Constituição.
+:::
+
+:::cp ce
+O Conselho Nacional de Justiça pode, de ofício, desconstituir ato administrativo ilegal praticado por tribunal.
+= C | Certo. É o art. 103-B, § 4º, II, que não afasta a competência do Tribunal de Contas da União.
+:::
+
+:::cp me
+Os processos disciplinares de juízes podem ser revistos pelo CNJ quando julgados há
+a) menos de cinco anos.
+b) menos de um ano.
+c) mais de dois anos.
+d) menos de dez anos.
+e) mais de três anos.
+= B | É o art. 103-B, § 4º, V, que admite a revisão de ofício ou mediante provocação.
+:::
+
+# O que o CNJ não faz
+
+| O CNJ **não** pode | Caminho certo |
+|---|---|
+| **Mudar** sentença ou acórdão | **recurso** |
+| **Suspender** decisão judicial | recurso ou outra medida **judicial** |
+| **Fiscalizar** o **STF** | fora da sua competência (ADI 3.367) |
+| Declarar lei **inconstitucional**, com efeito geral | **STF** e tribunais |
+| **Condenar** por crime | Judiciário, após ação do **MP** |
+
+:::pegadinha Carta para o CNJ não é recurso
+Quem perde a causa e reclama ao CNJ **do conteúdo** da decisão não será atendido. O Conselho apura a **conduta** do juiz, como demora injustificada ou venda de decisão, e não o **acerto** do julgamento.
+:::
+
+:::exemplo Duas reclamações
+**Lívia** reclama que o juiz negou o seu pedido. O caso é de **recurso**. **Pedro** reclama que o juiz **parou** o processo por anos, sem motivo. O caso pode ser apurado pela **Corregedoria** do CNJ.
+:::
+
+:::juris STF, competência concorrente
+Na **ADI 4.638**, o STF decidiu que o CNJ pode investigar magistrados **diretamente**, sem esperar a corregedoria do tribunal local.
+:::
+
+:::cp ce
+O CNJ pode reformar sentença judicial que considere injusta.
+= E | Errado. O Conselho não exerce jurisdição. O controle previsto no art. 103-B, § 4º, alcança a atuação administrativa, financeira e disciplinar.
+:::
+
+:::cp ce
+O CNJ depende da conclusão da corregedoria local para investigar magistrado.
+= E | Errado. O STF reconhece a competência concorrente: o Conselho pode agir diretamente.
+:::
+
+# O poder de editar resoluções
+
+O CNJ e o CNMP expedem **resoluções** que valem para todo o Judiciário e para todo o Ministério Público.
+
+| Resolução do CNJ | Assunto |
+|---|---|
+| nº **7/2005** | proíbe o **nepotismo** no Judiciário |
+| nº **135/2011** | uniformiza o processo **disciplinar** de magistrados |
+| nº **213/2015** | regula a **audiência de custódia** |
+
+:::juris STF, ADC 12
+O STF considerou **constitucional** a resolução contra o **nepotismo**. O CNJ pode editar norma que retire a sua força **diretamente da Constituição**, como a que protege a moralidade e a impessoalidade.
+:::
+
+:::exemplo A resolução no plantão
+A guarnição da PMDF prende em flagrante. A apresentação ao juiz na **audiência de custódia** é prevista em lei, no Código de Processo Penal, e detalhada em **resolução do CNJ**. O policial que conduz o preso participa, na prática, do cumprimento dessa regra.
+:::
+
+:::pegadinha Resolução não cria crime
+O Conselho **organiza** e **detalha**. Não pode criar **crime**, **pena** nem regra de **processo penal**, matérias reservadas à **lei** federal.
+:::
+
+:::cp ce
+O STF considerou constitucional a resolução do CNJ que proíbe o nepotismo no Poder Judiciário.
+= C | Certo. A decisão foi tomada na ADC 12. A vedação decorre dos princípios do art. 37 da Constituição.
+:::
+
+# As mudanças recentes
+
+| Norma | O que mudou |
+|---|---|
+| **EC nº 103/2019** | retirou a **aposentadoria** da lista de sanções dos dois Conselhos |
+| **EC nº 142/2026** | os atos regulamentares **não** podem atentar contra as competências do **Congresso Nacional** |
+| **EC nº 142/2026** | o **Congresso** pode **sustar** atos do CNJ e do CNMP que invadam a sua competência (art. 49, V-A) |
+
+:::doc Constituição, art. 103-B, § 4º, I, com a redação da EC nº 142/2026
+Zelar pela autonomia do Poder Judiciário e pelo cumprimento do Estatuto da Magistratura, podendo expedir **atos regulamentares**, no âmbito de sua competência, ou recomendar providências, **vedada** a adoção de quaisquer medidas que **atentem contra as competências do Congresso Nacional**.
+:::
+
+:::juris STF, AO 2.870 (maio de 2026)
+A **Primeira Turma** decidiu que a **aposentadoria compulsória** não pode mais ser aplicada como punição disciplinar a magistrado. Se a falta justificar a **perda do cargo**, o caminho é a ação **judicial**.
+:::
+
+:::exemplo Resolução que vira lei
+O CNJ edita resolução que cria, sozinha, uma obrigação que só a **lei** poderia criar. Desde a EC nº **142/2026**, o **Congresso** pode **sustar** esse ato, como já fazia com os regulamentos do Executivo.
+:::
+
+:::pegadinha Sustar não é anular por ilegalidade
+Quem **susta** é o **Congresso**, por invasão de competência. Quem **anula** ato ilegal do CNJ, em ação judicial, é o **STF**.
+:::
+
+:::cp ce
+O Congresso Nacional pode sustar atos do CNJ que atentem contra a sua competência legislativa.
+= C | Certo. É o art. 49, V-A, incluído pela Emenda Constitucional nº 142/2026, que alcança também o CNMP.
+:::
+
+# O CNMP
+
+As atribuições são **paralelas**, com o Ministério Público no lugar do Judiciário:
+
+| Atribuição (art. 130-A, § 2º) | Detalhe |
+|---|---|
+| **Zelar** pela autonomia **funcional e administrativa** do MP | atos regulamentares e recomendações |
+| **Controlar** a legalidade | atos administrativos do **MPU** e dos MPs **estaduais** |
+| **Reclamações** e sanções | avocar, remover, pôr em disponibilidade |
+| **Rever** | processos disciplinares julgados há **menos de um ano** |
+| **Relatório** | **anual** |
+
+:::pegadinha Não interfere na independência funcional
+O CNMP **não** pode obrigar o Promotor a **denunciar** ou a **arquivar** um caso concreto. O membro do MP tem **independência funcional** (art. 127, § 1º).
+:::
+
+:::exemplo O promotor que não pediu a condenação
+A vítima reclama ao CNMP porque o Promotor pediu a **absolvição** do réu. O Conselho **não** muda a posição jurídica dele. Se a denúncia fosse de que o Promotor **recebeu dinheiro** para isso, haveria apuração **disciplinar** e criminal.
+:::
+
+:::macete Ouvidoria para os dois
+A Constituição prevê **ouvidorias** de **justiça** (art. 103-B, § 7º) e do **Ministério Público** (art. 130-A, § 5º). Qualquer interessado pode reclamar, e elas levam o caso **diretamente** ao respectivo Conselho.
+:::
+
+:::cp me
+Compete ao Conselho Nacional do Ministério Público
+a) determinar ao Promotor que ofereça denúncia em caso concreto.
+b) julgar os crimes comuns do Procurador-Geral da República.
+c) nomear os Procuradores-Gerais de Justiça dos Estados.
+d) o controle da atuação administrativa e financeira do Ministério Público.
+e) propor ação direta de inconstitucionalidade.
+= D | É o art. 130-A, § 2º, que inclui o controle dos deveres funcionais dos membros da instituição.
+:::
+
+# Resumo em pontos-chave
+
+- **CNJ:** controle administrativo, financeiro e disciplinar.
+- **Não** muda sentença nem fiscaliza o STF.
+- **Avocar:** processo em curso. **Rever:** julgado há menos de um ano.
+- **Sanções:** remoção, disponibilidade e outras; sem aposentadoria punitiva.
+- **EC nº 142/2026:** respeito às competências do Congresso, que pode sustar atos.
+- **CNMP:** atribuições paralelas, sem atingir a independência funcional.
+- **Ouvidorias:** representam diretamente aos Conselhos.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O CNJ pode avocar processos disciplinares em curso nos tribunais.
+= C | Certo. É o art. 103-B, § 4º, III, que assegura a ampla defesa ao magistrado.
+:::
+
+:::cp ce
+A aposentadoria compulsória com proventos proporcionais está entre as sanções disciplinares previstas no texto atual do art. 103-B.
+= E | Errado. A Emenda Constitucional nº 103/2019 a retirou do inciso III do § 4º, que hoje menciona a remoção, a disponibilidade e outras sanções administrativas.
+:::
+
+:::cp me
+Está fora das atribuições do Conselho Nacional de Justiça
+a) modificar o conteúdo de decisão judicial.
+b) receber reclamações contra serviços auxiliares do Judiciário.
+c) elaborar relatório estatístico semestral.
+d) expedir atos regulamentares, no âmbito de sua competência.
+e) representar ao Ministério Público em caso de abuso de autoridade.
+= A | O Conselho não exerce função jurisdicional. As demais tarefas estão no art. 103-B, § 4º.
+:::
+
+:::cp ce
+O CNJ pode receber reclamações contra os serviços notariais e de registro.
+= C | Certo. É o art. 103-B, § 4º, III, que cita os órgãos que atuam por delegação do poder público.
+:::
+
+:::cp ce
+O CNMP pode obrigar membro do Ministério Público a oferecer denúncia em determinado processo.
+= E | Errado. A independência funcional (art. 127, § 1º) impede essa interferência no caso concreto.
+:::

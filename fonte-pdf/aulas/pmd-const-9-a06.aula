@@ -1,0 +1,231 @@
+---
+id: pmd-const-9-a06
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 06
+total: 17
+rotulo: Aula
+titulo: Precatórios
+tempo: 60
+objetivos: Entender por que existe o precatório ; Montar a ordem de pagamento ; Distinguir precatório e pequeno valor ; Conhecer as mudanças de 2025 e 2026
+cobre: 20838-9:6
+---
+# Introdução
+
+Ganhar do governo na Justiça é só metade da história. A outra metade é **receber**. Não dá para o oficial de justiça voltar com a viatura penhorada: bem público **não** pode ser penhorado. A solução da Constituição foi uma **fila**, com nome de remédio: **precatório**.
+
+O art. **100** ficou enorme e mudou em **2025** e **2026**. Esta aula separa o que é base do que é detalhe. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Regra: ordem **cronológica** de apresentação.
+- Preferência: primeiro, **alimentar** de **idoso**, **doente grave** e **pessoa com deficiência**, até o **triplo** do pequeno valor.
+- Apresentado até **1º de fevereiro**, pago até o **fim do ano seguinte**.
+- **Pequeno valor (RPV)** não entra na fila.
+- **Sequestro:** por **quebra da ordem** ou **falta de previsão** no orçamento.
+:::
+
+# O que é
+
+:::doc Constituição, art. 100, caput
+Os pagamentos devidos pelas **Fazendas Públicas** Federal, Estaduais, Distrital e Municipais, em virtude de **sentença judiciária**, far-se-ão exclusivamente na **ordem cronológica de apresentação** dos precatórios e à conta dos créditos respectivos, **proibida a designação de casos ou de pessoas** nas dotações orçamentárias e nos créditos adicionais abertos para este fim.
+:::
+
+- **Precatório** é a **requisição** de pagamento que o **tribunal** envia ao ente público condenado, depois do **trânsito em julgado**.
+
+| Quem paga por precatório | Quem **não** paga |
+|---|---|
+| **União**, **Estados**, **DF** e **Municípios** | empresa estatal que **explora atividade econômica** e concorre no mercado |
+| **Autarquias** e **fundações** públicas | **particulares** |
+
+:::pegadinha Estatal também pode entrar na fila
+Para o STF, a estatal que presta serviço público **essencial**, **sem concorrência** e **sem distribuir lucro**, também paga por precatório. O caso conhecido é o dos **Correios**.
+:::
+
+:::macete Fila sem furo
+A palavra **exclusivamente** e a proibição de citar **pessoas** têm o mesmo motivo: impedir que o governo escolha **quem** recebe primeiro.
+:::
+
+:::exemplo O acidente com a viatura
+Uma viatura do DF atinge o carro de Sônia. A Justiça condena o **DF** a pagar **R$ 300 mil**, em decisão definitiva. Sônia não pode penhorar a viatura nem o prédio da secretaria. O Tribunal expede o **precatório**, e ela entra na **ordem cronológica**.
+:::
+
+:::cp ce
+Os pagamentos devidos pela Fazenda Pública em virtude de sentença são feitos na ordem cronológica de apresentação dos precatórios.
+= C | Certo. É o art. 100, caput, que proíbe também a designação de casos ou de pessoas no orçamento.
+:::
+
+# A fila tem preferências
+
+| Ordem | Quem recebe | Limite |
+|---|---|---|
+| **1º** | crédito **alimentar** de titular com **60 anos** ou mais, **doença grave** ou **deficiência** | até o **triplo** do valor de pequeno valor |
+| **2º** | os demais créditos **alimentares** | |
+| **3º** | créditos **comuns** | |
+
+São **alimentares** os créditos de (§ 1º):
+
+- **salários**, vencimentos, proventos e pensões;
+- benefícios **previdenciários**;
+- **indenização** por **morte** ou **invalidez**, fundada em responsabilidade civil.
+
+:::macete Idade sozinha não fura fila
+Para a primeira posição, são precisos **dois** requisitos: o crédito é **alimentar** **e** o titular é **idoso**, **doente grave** ou **pessoa com deficiência**.
+:::
+
+:::pegadinha O que passa do triplo volta para a fila
+O crédito preferencial é **fracionado**. A parte até o **triplo** do pequeno valor é paga na frente. O **restante** espera na ordem **cronológica**.
+:::
+
+:::juris Súmula Vinculante 47
+Os **honorários advocatícios** incluídos na condenação ou destacados do montante principal têm natureza **alimentar** e podem ser pagos por precatório ou requisição de pequeno valor, conforme a ordem especial desses créditos.
+:::
+
+:::exemplo Três credores do DF
+**Rui**, 70 anos, cobra proventos atrasados. **Bia**, 40 anos, cobra vencimentos. **Caio**, 65 anos, cobra o valor de um **terreno** desapropriado. Rui vem primeiro (alimentar e idoso). Bia, em segundo (alimentar). Caio, em terceiro: tem mais de 60 anos, mas o crédito é **comum**.
+:::
+
+:::cp me
+Tem preferência sobre todos os demais, até o limite constitucional, o precatório
+a) de natureza comum cujo titular tenha sessenta anos de idade.
+b) de maior valor, qualquer que seja a natureza.
+c) de natureza alimentícia cujo titular tenha sessenta anos de idade.
+d) expedido em favor de pessoa jurídica.
+e) de natureza tributária, apresentado por último.
+= C | É o art. 100, § 2º, que inclui também os titulares com doença grave e as pessoas com deficiência.
+:::
+
+:::cp ce
+O titular de precatório comum passa à frente dos créditos alimentares quando completa sessenta anos.
+= E | Errado. A preferência por idade só se aplica aos créditos de natureza alimentícia (art. 100, § 2º).
+:::
+
+# Prazos e pequeno valor
+
+:::doc Constituição, art. 100, § 5º, com a redação da EC nº 136/2025
+É **obrigatória** a inclusão no orçamento [...] de verba necessária ao pagamento de seus débitos oriundos de sentenças **transitadas em julgado** constantes de precatórios judiciários apresentados até **1º de fevereiro**, fazendo-se o pagamento até o **final do exercício seguinte**, quando terão seus valores **atualizados** monetariamente.
+:::
+
+| Precatório apresentado em | Pagamento até o fim de |
+|---|---|
+| **20 de janeiro de 2027** | **2028** |
+| **15 de março de 2027** | **2029** |
+
+:::atencao Data que mudou
+Antes, a data limite era **2 de abril**. A Emenda nº **136/2025** a trouxe para **1º de fevereiro**. Material antigo pode trazer também **1º de julho**, que valeu por muitos anos.
+:::
+
+A obrigação de **pequeno valor**, conhecida por **RPV**, **não** entra na fila.
+
+| | **Precatório** | **RPV** |
+|---|---|---|
+| Valor | acima do limite do ente | até o limite do ente |
+| Fila | **ordem cronológica** | **não** entra |
+| Quem fixa o limite | | cada ente, por **lei própria** |
+| Piso do limite | | valor do **maior benefício** do **RGPS** (§ 4º) |
+
+:::pegadinha Não vale fatiar para receber antes
+É **vedado** o fracionamento do valor para enquadrar parte dele como pequeno valor (§ 8º). O credor pode, porém, **renunciar** ao que passa do limite para receber por RPV.
+:::
+
+:::cp ce
+O credor pode dividir o precatório em várias requisições de pequeno valor, para receber mais rápido.
+= E | Errado. O art. 100, § 8º, veda o fracionamento, a repartição e a quebra do valor da execução com esse objetivo.
+:::
+
+# E se o governo não pagar?
+
+| Situação | Consequência |
+|---|---|
+| **Quebra** da ordem de preferência | **sequestro** da quantia, a pedido do **credor** (§ 6º) |
+| **Falta** de alocação do valor no orçamento | **sequestro** da quantia, a pedido do **credor** (§ 6º) |
+| Presidente do Tribunal **retarda** o pagamento | **crime de responsabilidade** e resposta perante o **CNJ** (§ 7º) |
+
+- O **Presidente do Tribunal** determina o pagamento e autoriza o sequestro.
+- Estado, DF ou Município que **não liberar** no prazo os recursos do limite anual também sofre **sequestro** (§ 27).
+- O credor pode **ceder** o crédito a terceiros, **sem** a concordância do devedor. O comprador **não** leva a preferência por idade ou doença (§ 13).
+- O credor pode **oferecer** o crédito para **quitar débitos** com o ente devedor, nos termos da lei (§ 11).
+
+:::juris Súmula Vinculante 17
+Durante o período previsto na Constituição para o pagamento, **não** incidem **juros de mora** sobre os precatórios que nele sejam **pagos**. Pago no prazo, não há **atraso**.
+:::
+
+:::exemplo Vendeu o crédito
+Com pressa, Rui, de 70 anos, vende o precatório a uma empresa, com desconto. O negócio **não** precisa da concordância do DF, mas deve ser **comunicado** ao Tribunal e ao devedor. A empresa **não** herda a preferência de Rui.
+:::
+
+:::cp me
+O sequestro da quantia necessária ao pagamento do precatório cabe em caso de
+a) simples atraso de trinta dias, em qualquer situação.
+b) preterição do direito de precedência ou falta de alocação do valor no orçamento.
+c) venda do crédito a terceiro.
+d) pedido do Ministério Público, sem requerimento do credor.
+e) valor superior a mil salários mínimos.
+= B | É o art. 100, § 6º. A medida é autorizada pelo Presidente do Tribunal, a requerimento do credor.
+:::
+
+# O que mudou em 2025 e 2026
+
+| Emenda | Mudança principal |
+|---|---|
+| **EC nº 136/2025** | data de **1º de fevereiro**; **Estados, DF e Municípios** passam a ter **limite anual** de pagamento, de **1% a 5%** da receita corrente líquida, conforme o tamanho do estoque em atraso (§ 23) |
+| **EC nº 136/2025** | atualização pelo **IPCA** mais juros simples de **2%** ao ano, com a **Selic** como limite |
+| **EC nº 143/2026** | incidente de **conformidade** no âmbito do **CNJ** e **câmara de conciliação** para precatórios da União de **elevado valor** (§§ 5º-A a 5º-E) |
+
+:::pegadinha O limite anual não é da União
+Os percentuais do § 23 valem para **Estados, DF e Municípios**. Quanto **maior** a dívida em atraso, **maior** a fatia da receita que precisa ser usada.
+:::
+
+:::cp ce
+O limite anual de pagamento de precatórios previsto no § 23 do art. 100 aplica-se aos Estados, ao Distrito Federal e aos Municípios.
+= C | Certo. Ele foi incluído pela EC nº 136/2025 e varia de um a cinco por cento da receita corrente líquida, conforme o estoque em atraso.
+:::
+
+# Resumo em pontos-chave
+
+- **Precatório:** requisição de pagamento após o trânsito em julgado.
+- **Fila:** alimentar com idoso, doente grave ou pessoa com deficiência; alimentar; comum.
+- **Prazo:** apresentado até 1º de fevereiro, pago até o fim do ano seguinte.
+- **RPV:** fora da fila; limite fixado por cada ente.
+- **Sequestro:** quebra da ordem ou falta de verba no orçamento.
+- **Cessão:** livre, com comunicação, sem levar a preferência.
+- **EC nº 136/2025:** limites anuais para Estados, DF e Municípios.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A lei orçamentária pode indicar o nome da pessoa que receberá o precatório.
+= E | Errado. O art. 100 proíbe a designação de casos ou de pessoas nas dotações orçamentárias e nos créditos abertos para esse fim.
+:::
+
+:::cp ce
+Os créditos de indenização por morte, fundada em responsabilidade civil, têm natureza alimentícia.
+= C | Certo. É o art. 100, § 1º, que inclui também salários, proventos, pensões e benefícios previdenciários.
+:::
+
+:::cp me
+Precatório apresentado em 10 de janeiro deve ser pago até
+a) o final do mesmo mês.
+b) o final do mesmo exercício.
+c) 2 de abril do mesmo ano.
+d) o final do exercício seguinte.
+e) dez anos depois da apresentação.
+= D | É o art. 100, § 5º, aplicável aos precatórios apresentados até 1º de fevereiro.
+:::
+
+:::cp ce
+A cessão do precatório a terceiro depende da concordância do ente devedor.
+= E | Errado. O art. 100, § 13, dispensa essa concordância. Exige-se apenas a comunicação ao Tribunal de origem e ao devedor (§ 14).
+:::
+
+:::cp ce
+O Presidente do Tribunal que tentar frustrar a liquidação regular de precatório comete crime de responsabilidade.
+= C | Certo. É o art. 100, § 7º, que prevê ainda a sua responsabilização perante o Conselho Nacional de Justiça.
+:::

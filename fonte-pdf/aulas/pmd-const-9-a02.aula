@@ -1,0 +1,225 @@
+---
+id: pmd-const-9-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Judiciário
+etapa: 02
+total: 17
+rotulo: Aula
+titulo: Artigo 93: princípios do Estatuto da Magistratura
+tempo: 60
+objetivos: Conhecer a lei que trata da magistratura ; Aplicar as regras de publicidade e fundamentação ; Entender o órgão especial ; Reconhecer as regras de funcionamento da Justiça
+cobre: 20838-9:2
+---
+# Introdução
+
+O art. **93** é o manual de instruções da magistratura. Diz como o juiz entra, sobe, mora, julga e até quando pode levar processo para casa. É um artigo comprido, com cara de regulamento de condomínio, mas de alcance bem maior.
+
+O ingresso e a promoção ficam para a próxima aula. Aqui estão os princípios de **funcionamento**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Estatuto da Magistratura: **lei complementar** de iniciativa do **STF**.
+- Julgamentos **públicos** e decisões **fundamentadas**, sob pena de **nulidade**.
+- **Órgão especial:** tribunais com **mais de 25** julgadores; de **11 a 25** membros.
+- Atividade **ininterrupta:** sem férias coletivas nos juízos e nos tribunais de **segundo grau**.
+- Decisão **disciplinar:** **maioria absoluta**.
+:::
+
+# Que lei é essa
+
+:::doc Constituição, art. 93, caput
+**Lei complementar**, de iniciativa do **Supremo Tribunal Federal**, disporá sobre o **Estatuto da Magistratura**, observados os seguintes princípios [...]
+:::
+
+| Pergunta | Resposta |
+|---|---|
+| Que tipo de lei? | **complementar** |
+| Quem propõe? | o **STF** |
+| Qual está em vigor? | a **LOMAN**, Lei Complementar nº **35/1979** |
+| Para quem vale? | para a magistratura **nacional**, inclusive a dos Estados |
+
+:::pegadinha A LOMAN é anterior a 1988
+A lei nova nunca foi aprovada. Enquanto isso, vale a **LOMAN**, de **1979**, no que é **compatível** com a Constituição. Por isso, os Estados não podem criar regras próprias que a contrariem.
+:::
+
+:::cp ce
+O Estatuto da Magistratura será disposto em lei ordinária, de iniciativa do Presidente da República.
+= E | Errado. O art. 93 exige lei complementar, de iniciativa do Supremo Tribunal Federal.
+:::
+
+# Publicidade e fundamentação
+
+:::doc Constituição, art. 93, IX
+Todos os julgamentos dos órgãos do Poder Judiciário serão **públicos**, e **fundamentadas** todas as decisões, sob pena de **nulidade**, podendo a lei **limitar a presença**, em determinados atos, às próprias **partes** e a seus **advogados**, ou somente a **estes**, em casos nos quais a preservação do direito à **intimidade** do interessado no sigilo **não prejudique** o **interesse público à informação**.
+:::
+
+| Regra | Exceção |
+|---|---|
+| Julgamento **público** | a lei pode **limitar** a presença, para proteger a intimidade |
+| Decisão **fundamentada** | **não** há exceção: sem fundamento, é **nula** |
+
+:::macete Porta aberta e motivo escrito
+**Publicidade:** quem quiser pode assistir. **Fundamentação:** quem perdeu precisa saber **por quê**.
+:::
+
+:::juris STF, Tema 339
+A decisão precisa ser fundamentada, ainda que de forma **sucinta**. O juiz **não** é obrigado a examinar, um por um, **todos** os argumentos das partes.
+:::
+
+:::exemplo Audiência a portas fechadas
+Em um processo de **violência sexual**, o juiz limita a sala às partes e aos advogados. A restrição é válida: protege a **intimidade** da vítima. A sentença, porém, continua precisando de **fundamentação**.
+:::
+
+As decisões **administrativas** dos tribunais também têm regra (inciso **X**):
+
+| Decisão administrativa | Exigência |
+|---|---|
+| **Todas** | **motivadas** e em sessão **pública** |
+| **Disciplinares** | voto da **maioria absoluta** dos membros |
+
+:::cp me
+A ausência de fundamentação em decisão judicial acarreta a sua
+a) nulidade.
+b) validade, se confirmada em recurso.
+c) conversão em decisão administrativa.
+d) suspensão, até manifestação do CNJ.
+e) validade, se a parte não reclamar.
+= A | É o art. 93, IX. A fundamentação permite que a parte conheça os motivos e que os outros órgãos controlem a decisão.
+:::
+
+:::cp ce
+As decisões disciplinares dos tribunais são tomadas pelo voto da maioria simples dos membros presentes.
+= E | Errado. O art. 93, X, exige o voto da maioria absoluta dos membros do tribunal, com motivação e em sessão pública.
+:::
+
+# Órgão especial
+
+Um tribunal com centenas de julgadores não consegue reunir todos para cada assunto. A Constituição permite criar uma versão **menor** do Plenário:
+
+| Item | Regra (inciso XI) |
+|---|---|
+| Quando | tribunal com **mais de 25** julgadores |
+| Tamanho | **mínimo de 11** e **máximo de 25** |
+| O que faz | atribuições **administrativas e jurisdicionais delegadas** do **Pleno** |
+| Metade das vagas | por **antiguidade** |
+| Outra metade | por **eleição** do Tribunal Pleno |
+
+:::macete Onze é o time, vinte e cinco é o teto
+**Onze** é o mínimo, como um time de futebol. **Vinte e cinco** é o máximo e também o número que o tribunal precisa **ultrapassar** para poder criar o órgão.
+:::
+
+:::pegadinha Pode, não deve
+A criação é **facultativa**: *poderá ser constituído*. E o tribunal precisa ter número **superior** a 25. Com exatamente vinte e cinco, não pode.
+:::
+
+:::exemplo Trinta desembargadores
+Um tribunal com **30** desembargadores cria órgão especial de **15**. Está dentro do limite de **11 a 25**. As vagas são divididas entre os **mais antigos** e os **eleitos** pelo Pleno.
+:::
+
+:::cp ce
+Tribunal com vinte e cinco julgadores pode constituir órgão especial.
+= E | Errado. O art. 93, XI, exige número superior a vinte e cinco. O órgão terá de onze a vinte e cinco membros.
+:::
+
+# A Justiça que não fecha
+
+| Inciso | Regra |
+|---|---|
+| **XII** | atividade **ininterrupta**, **vedadas** férias **coletivas** nos juízos e tribunais de **segundo grau**; juízes em **plantão** permanente |
+| **XIII** | número de juízes proporcional à **demanda** e à **população** |
+| **XIV** | **servidores** recebem delegação para atos de administração e de **mero expediente**, **sem** caráter decisório |
+| **XV** | **distribuição imediata** dos processos, em **todos** os graus |
+
+:::pegadinha Férias coletivas e Tribunais Superiores
+A proibição do inciso XII fala em **juízos** e tribunais de **segundo grau**. **Não** cita o STF nem os Tribunais Superiores.
+:::
+
+:::exemplo Sábado, onze da noite
+A PMDF apresenta um preso em flagrante no fim de semana. Existe juiz de **plantão**, porque a atividade jurisdicional é **ininterrupta**. O pedido de **medida protetiva** de uma vítima também não espera a segunda-feira.
+:::
+
+:::exemplo O que o servidor pode assinar
+O servidor pode, por delegação, juntar documentos e intimar a parte para se manifestar: são atos de **mero expediente**. **Não** pode decretar prisão nem conceder liminar, que são **decisões**.
+:::
+
+:::cp me
+Os servidores do Judiciário podem receber delegação para a prática de
+a) sentenças em causas de pequeno valor.
+b) decisões liminares urgentes.
+c) decretos de prisão temporária.
+d) julgamento de recursos administrativos e judiciais.
+e) atos de administração e de mero expediente, sem caráter decisório.
+= E | É o art. 93, XIV, que busca dar rapidez ao processo sem transferir a função de julgar.
+:::
+
+:::cp ce
+A distribuição dos processos será imediata em todos os graus de jurisdição.
+= C | Certo. É o art. 93, XV. O processo deve chegar logo ao juiz, sem ficar represado na secretaria.
+:::
+
+# Subsídio, residência e remoção
+
+| Inciso | Regra |
+|---|---|
+| **V** | subsídio dos Ministros dos **Tribunais Superiores:** **95%** do subsídio dos Ministros do **STF** |
+| **V** | demais magistrados: escalonamento com diferença de **5% a 10%** entre as categorias |
+| **VII** | o titular **reside** na comarca, **salvo autorização** do tribunal |
+| **VIII** | **remoção** ou **disponibilidade** por **interesse público:** **maioria absoluta** do tribunal **ou do CNJ**, com ampla defesa |
+
+:::pegadinha Remoção a pedido é outra coisa
+Na remoção **a pedido**, o juiz **quer** mudar. Na remoção por **interesse público**, ele é movido **contra** a vontade, com quórum e defesa. Só a segunda limita a **inamovibilidade**.
+:::
+
+:::cp ce
+O juiz titular deve residir na comarca, salvo autorização do tribunal.
+= C | Certo. É o art. 93, VII. A exigência aproxima o magistrado da comunidade em que atua.
+:::
+
+# Resumo em pontos-chave
+
+- **Estatuto:** lei complementar, iniciativa do STF; hoje, a LOMAN.
+- **Julgamentos:** públicos, com limite por lei para proteger a intimidade.
+- **Decisões:** fundamentadas, sob pena de nulidade.
+- **Disciplinares:** maioria absoluta, em sessão pública.
+- **Órgão especial:** mais de 25 julgadores; de 11 a 25 membros.
+- **Funcionamento:** ininterrupto, com plantão e distribuição imediata.
+- **Remoção por interesse público:** maioria absoluta do tribunal ou do CNJ.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A lei pode limitar a presença, em determinados atos, às próprias partes e a seus advogados.
+= C | Certo. É o art. 93, IX. A limitação protege a intimidade, desde que não prejudique o interesse público à informação.
+:::
+
+:::cp ce
+O órgão especial dos tribunais terá, no mínimo, onze e, no máximo, vinte e cinco membros.
+= C | Certo. É o art. 93, XI. Metade das vagas é provida por antiguidade, e a outra, por eleição do Tribunal Pleno.
+:::
+
+:::cp me
+A remoção de magistrado por interesse público depende de decisão
+a) do Presidente do tribunal, sem necessidade de defesa.
+b) da maioria absoluta do respectivo tribunal ou do Conselho Nacional de Justiça, assegurada ampla defesa.
+c) de dois terços do Senado Federal.
+d) do Governador do Estado, com aprovação do tribunal.
+e) da maioria simples do Conselho Nacional do Ministério Público.
+= B | É o art. 93, VIII, que serve de exceção à garantia da inamovibilidade.
+:::
+
+:::cp ce
+É permitida a concessão de férias coletivas nos tribunais de segundo grau.
+= E | Errado. O art. 93, XII, veda as férias coletivas nos juízos e nos tribunais de segundo grau, porque a atividade jurisdicional é ininterrupta.
+:::
+
+:::cp ce
+As decisões administrativas dos tribunais dispensam motivação.
+= E | Errado. O art. 93, X, exige que sejam motivadas e tomadas em sessão pública.
+:::
