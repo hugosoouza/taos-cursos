@@ -1,0 +1,237 @@
+---
+id: pmd-pen-5-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 02
+total: 30
+rotulo: Aula
+titulo: Furto II: consumação, tentativa e insignificância
+tempo: 60
+objetivos: Definir o momento da consumação ; Diferenciar tentativa, preparação e crime impossível ; Aplicar o princípio da insignificância ; Conhecer os efeitos da devolução da coisa
+cobre: 975-5:2
+---
+# Introdução
+
+O autor corre com o celular por duzentos metros e é alcançado. Furto **tentado** ou **consumado**? A resposta muda a pena em até **dois terços** e já ocupou muitas páginas dos tribunais.
+
+Esta aula cuida do **tempo** do furto: quando começa, quando se completa e o que acontece se a coisa volta. Também trata do valor **tão baixo** que o crime deixa de existir. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Consumação**: posse de fato da coisa, **ainda que por breve tempo** (STJ, Tema **934**).
+- Posse **mansa e pacífica**: **dispensável**.
+- Câmera e segurança **não** tornam o furto impossível (Súmula **567** do STJ).
+- **Insignificância**: referência de **10%** do salário mínimo, com análise do caso.
+- **Devolver** a coisa, por si só, não gera insignificância (Tema **1.205**).
+:::
+
+# Quando o furto se consuma
+
+:::juris STJ, Tema 934
+Consuma-se o furto com a **posse de fato** da coisa furtada, **ainda que por breve espaço de tempo** e seguida de perseguição ao agente, sendo **prescindível** a posse mansa e pacífica ou desvigiada.
+:::
+
+É a teoria da **inversão da posse**, também chamada de *amotio* ou *apprehensio*. O tribunal afastou exigências maiores.
+
+| Teoria | Exigiria | Adotada? |
+|---|---|---|
+| **contrectatio** | apenas **tocar** a coisa | não |
+| **amotio** ou apprehensio | **inversão** da posse, mesmo breve | **sim** |
+| **ablatio** | **levar** a coisa ao lugar desejado | não |
+| **ilatio** | colocar a coisa em local **seguro** | não |
+
+:::exemplo Duzentos metros
+**Nando** tira o celular da mesa de um restaurante e corre. O dono grita, e uma equipe o alcança a **duzentos metros**, com o aparelho. Ele teve a posse de fato, ainda que por **segundos**. O furto está **consumado**. A recuperação imediata não o transforma em tentativa.
+:::
+
+:::cp ce
+Para a consumação do furto, é necessário que o agente tenha a posse mansa e pacífica da coisa.
+= E | Errado. O STJ, no Tema 934, dispensa essa condição. Basta a inversão da posse, ainda que por breve tempo e seguida de perseguição.
+:::
+
+# Tentativa
+
+Há tentativa quando o agente **começa** a execução e não alcança a posse por circunstâncias **alheias** à sua vontade. A pena é a do crime consumado, reduzida de **1/3 a 2/3** (art. 14, parágrafo único).
+
+| Situação | Enquadramento em regra |
+|---|---|
+| surpreendido com a mão **dentro** da bolsa | **tentativa** |
+| surpreendido quando já **corria** com a carteira | **consumado** |
+| comprou ferramentas, sem mais | **preparação**, em regra impunível |
+| quebrou o cadeado e foi preso ao **forçar** a porta | **tentativa** |
+
+:::juris Cadeado quebrado
+No AgRg no REsp 2.255.737, a Quinta Turma do **STJ** (7/4/2026) viu **tentativa** de furto qualificado na conduta de quem destruiu o cadeado e danificou a porta da loja, mas foi flagrado antes de entrar. Romper o obstáculo para furtar já é **execução**.
+:::
+
+:::cp me
+Dois homens quebram o cadeado de uma loja, com o fim de furtar mercadorias, e são presos quando forçavam a porta. Segundo o STJ, há
+a) tentativa de furto qualificado.
+b) atos preparatórios impuníveis.
+c) furto qualificado consumado.
+d) apenas dano.
+e) crime impossível.
+= A | Começar o rompimento do obstáculo para subtrair já é iniciar a execução. A consumação faltou por circunstância alheia à vontade deles, a chegada da polícia.
+:::
+
+## Crime impossível
+
+Só há crime impossível quando o meio é **absolutamente** ineficaz ou o objeto é **absolutamente** impróprio (art. 17).
+
+:::juris STJ, Súmula 567
+Sistema de **vigilância** realizado por monitoramento eletrônico ou por existência de **segurança** no interior de estabelecimento comercial, por si só, **não torna impossível** a configuração do crime de furto.
+:::
+
+:::exemplo Bolso vazio
+**Primeiro caso**: o agente enfia a mão em **um** bolso vazio, e a carteira estava no outro. O objeto existia, e o acaso atrapalhou: **tentativa**, segundo a posição mais aceita. **Segundo caso**: a vítima **não levava nada**. Não havia objeto a furtar: em tese, **crime impossível**.
+:::
+
+:::cp ce
+A presença de câmeras e de seguranças em um supermercado impede que se configure o crime de furto.
+= E | Errado. A Súmula 567 do STJ afasta essa ideia. A vigilância dificulta o furto, sem torná-lo absolutamente impossível.
+:::
+
+# Insignificância
+
+O princípio da **insignificância**, ou bagatela, exclui a **tipicidade material**: o fato cabe na letra da lei, sem lesão relevante ao bem protegido. O STF exige **quatro** condições:
+
+- **mínima** ofensividade da conduta;
+- **nenhuma** periculosidade social da ação;
+- **reduzidíssimo** grau de reprovabilidade;
+- **inexpressividade** da lesão jurídica.
+
+| Critério | Orientação do STJ |
+|---|---|
+| **Valor** | em regra, até **10%** do salário mínimo da época do fato |
+| **Reincidência** e habitualidade | em regra **pesam contra**, com exceções analisadas caso a caso |
+| Furto **qualificado** | em regra afasta, com exceções |
+| **Devolução** imediata | por si só, **não** basta (Tema 1.205) |
+| **Vários furtos** em continuidade | **somam-se** os valores |
+
+Com o salário mínimo de **R$ 1.621** em 2026, a referência de 10% fica em **R$ 162,10**.
+
+
+:::pegadinha Regra e exceção
+Questões costumam trazer a **regra**. Desconfie de "sempre" e "em nenhuma hipótese". Em **2025**, a Sexta Turma aplicou a insignificância em furto com **abuso de confiança** de fraldas, leite e iogurte (REsp 2.204.501). Em **2026**, a Quinta Turma, por maioria, aplicou-a a réu **reincidente** que furtou peças de queijo de R$ 66 (AREsp 3.043.521).
+:::
+
+:::atencao O policial não arquiva
+Quem decide se o fato é insignificante são as **autoridades** da investigação, do Ministério Público e, ao final, o **juiz**. Na rua, diante do furto de um chocolate, a equipe **registra** e **apresenta** a ocorrência, descrevendo valor, devolução e circunstâncias.
+:::
+
+:::cp me
+Segundo o STJ, a restituição imediata e integral do bem furtado
+a) exclui sempre a tipicidade material.
+b) transforma o furto consumado em tentado.
+c) extingue a punibilidade em qualquer fase.
+d) não basta, por si só, para o reconhecimento da insignificância.
+e) impede a prisão em flagrante.
+= D | É o Tema 1.205. O valor da coisa, a forma do furto e o histórico do agente também são examinados.
+:::
+
+## Insignificante não é o mesmo que pequeno valor
+
+| | **Insignificante** | **Pequeno valor** |
+|---|---|---|
+| **Referência** | até **10%** do salário mínimo | até **1** salário mínimo |
+| **Efeito** | **não há crime** | há crime, com pena **mais branda** (§ 2º) |
+| **Requisito pessoal** | histórico analisado no caso | agente **primário** |
+
+# Flagrante esperado e flagrante preparado
+
+| Situação | Há crime? |
+|---|---|
+| a polícia recebe a informação, **espera** e prende durante a execução | **sim**: flagrante **esperado** |
+| a polícia **provoca** o furto e toma providências que impedem a consumação | **não**: crime impossível (Súmula **145** do STF) |
+
+:::exemplo Campana no estacionamento
+Depois de vários furtos em carros, uma equipe observa o estacionamento, **sem** interferir. Um homem quebra um vidro e pega uma mochila. A prisão é **lícita**. Ninguém o induziu a furtar.
+:::
+
+# Vários furtos
+
+Quem pratica **dois ou mais** furtos em condições semelhantes de tempo, lugar e modo pode ter reconhecido o **crime continuado** (art. 71): uma só pena, a mais grave, aumentada de **1/6 a 2/3**.
+
+- Entre **furto** e **roubo**, o STJ **não** admite continuidade: os crimes são de **espécies** diferentes.
+- Para o pequeno valor e a insignificância, os bens da continuidade são **somados**.
+
+:::cp ce
+O agente que pratica um furto e, dias depois, um roubo pode ser beneficiado pela continuidade delitiva entre os dois crimes, segundo o STJ.
+= E | Errado. Os crimes atingem o patrimônio, mas são de espécies diferentes, porque o roubo inclui violência ou grave ameaça à pessoa. O art. 71 exige crimes da mesma espécie.
+:::
+
+# Quando a coisa volta
+
+| Momento e motivo da volta | Efeito |
+|---|---|
+| a polícia **recupera** | crime **consumado**, sem redução |
+| o agente **devolve voluntariamente** até o recebimento da denúncia | **arrependimento posterior**: reduz de **1/3 a 2/3** (art. 16) |
+| o agente devolve **depois** da denúncia e antes do julgamento | **atenuante** (art. 65, III, "b") |
+| o agente **desiste** antes de se apossar | **desistência voluntária** (art. 15): responde só pelos atos praticados |
+
+:::exemplo Remorso às nove da noite
+**Ingrid** furta um relógio à tarde. À noite, arrependida, volta e entrega o objeto ao dono, sem que ninguém a tivesse descoberto. O furto já estava **consumado**. A devolução foi **voluntária** e anterior à denúncia: a pena é reduzida de **um a dois terços**.
+:::
+
+# Resumo em pontos-chave
+
+- Consumação: **inversão da posse**, mesmo breve.
+- Romper obstáculo para furtar: já é **execução**.
+- Vigilância **não** torna o furto impossível.
+- Insignificância: exclui a **tipicidade material**.
+- Referências: **10%** do mínimo, insignificante; até **um** mínimo, pequeno valor.
+- Devolver até a denúncia: reduz a pena.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Se o agente é perseguido logo após pegar a coisa e preso com ela minutos depois, o furto é apenas tentado.
+= E | Errado. Houve inversão da posse, ainda que breve. Pelo Tema 934 do STJ, a perseguição imediata e a recuperação da coisa não afastam a consumação.
+:::
+
+:::cp me
+A teoria adotada pelo STJ para a consumação do furto é a da
+a) contrectatio, que exige apenas o toque.
+b) ilatio, que exige guardar a coisa em local seguro.
+c) inversão da posse, ou amotio.
+d) ablatio, que exige o transporte ao destino.
+e) posse mansa e pacífica por 24 horas.
+= C | Basta que a coisa passe ao poder do agente, mesmo por instantes. As demais teorias exigem menos ou mais do que o tribunal considera necessário.
+:::
+
+:::cp ce
+O princípio da insignificância exclui a tipicidade material da conduta.
+= C | Certo. A conduta corresponde formalmente ao tipo, mas não causa lesão relevante ao bem jurídico. Por isso, o fato é considerado atípico.
+:::
+
+:::cp me
+O agente, primário, devolve voluntariamente a coisa furtada ao dono antes do recebimento da denúncia. Aplica-se
+a) extinção da punibilidade.
+b) redução de pena de um a dois terços.
+c) perdão judicial obrigatório.
+d) exclusão da ilicitude.
+e) redução fixa de metade.
+= B | É o arrependimento posterior do art. 16 do Código Penal, possível nos crimes sem violência ou grave ameaça à pessoa.
+:::
+
+:::cp ce
+A coisa que vale mais de 10% e menos de 100% do salário mínimo pode ser considerada de pequeno valor para o furto privilegiado.
+= C | Certo. A jurisprudência usa o salário mínimo da época do fato como limite do pequeno valor. O agente também precisa ser primário.
+:::
+
+:::cp me
+Em uma loja com câmeras, a pessoa esconde um perfume na bolsa e é detida ao passar pelo caixa sem pagar. A existência das câmeras
+a) transforma a conduta em estelionato.
+b) exclui o dolo.
+c) exige que a pena seja dobrada.
+d) torna atípica a conduta.
+e) não torna impossível o crime de furto.
+= E | É o conteúdo da Súmula 567 do STJ. A discussão, conforme o caso, será apenas entre tentativa e consumação.
+:::

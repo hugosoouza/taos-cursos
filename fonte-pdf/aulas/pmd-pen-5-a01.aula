@@ -1,0 +1,217 @@
+---
+id: pmd-pen-5-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 01
+total: 30
+rotulo: Aula
+titulo: Furto I: conceito e elementos do art. 155
+tempo: 60
+objetivos: Identificar os elementos do furto ; Reconhecer o que pode e o que não pode ser furtado ; Separar o furto de crimes vizinhos ; Conhecer a pena atual e seus efeitos práticos
+cobre: 975-5:1
+---
+# Introdução
+
+O furto é o crime do descuido alheio. A bolsa some da cadeira, a bicicleta some do poste, o botijão some do quintal. Ninguém apanhou, ninguém foi ameaçado. Só o dono, que ficou olhando para o lugar vazio.
+
+Serão **seis** aulas sobre o art. 155. Esta apresenta a **forma básica**, seus elementos e as fronteiras com outros crimes. Atenção às penas: a Lei **15.397/2026** mudou quase todas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Furto**: subtrair coisa **alheia móvel**, **sem** violência ou grave ameaça.
+- Pena da forma simples: reclusão de **1 a 6 anos** e multa, desde maio de **2026**.
+- **Energia elétrica** com valor econômico: equiparada a coisa móvel.
+- Coisa **abandonada** ou **sem dono**: não há furto. Coisa **perdida**: art. **169**.
+- **Gato** de energia: furto. Medidor **adulterado**: estelionato.
+:::
+
+# O tipo básico
+
+:::doc Código Penal, art. 155, caput (redação da pena dada pela Lei 15.397/2026)
+Art. 155 - **Subtrair**, para si ou para outrem, coisa **alheia móvel**: Pena – reclusão, de **1 (um) a 6 (seis) anos**, e multa.
+:::
+
+| Elemento | Significado |
+|---|---|
+| **subtrair** | tirar do poder de alguém, **sem** consentimento |
+| **para si ou para outrem** | vontade de ficar com a coisa ou de dá-la a alguém, em definitivo |
+| **coisa** | bem com valor econômico ou, para muitos autores, também afetivo |
+| **alheia** | que pertence a **outra** pessoa |
+| **móvel** | que pode ser **levada** de um lugar a outro |
+
+| Ponto | Regra |
+|---|---|
+| **Sujeito ativo** | qualquer pessoa, menos o próprio dono |
+| **Sujeito passivo** | proprietário, possuidor ou detentor, pessoa física ou jurídica |
+| **Elemento subjetivo** | só **dolo**. Não há furto **culposo** |
+| **Ação penal** | pública **incondicionada** |
+
+:::exemplo A mala trocada
+No aeroporto, **Cláudio** pega a mala preta de outra pessoa, igual à dele, e vai embora. Ele acredita que a mala é **sua**. Faltou saber que a coisa era **alheia**. É erro sobre elemento do tipo, que exclui o dolo. Como **não** há furto culposo, não há furto. Se descobrir o engano e decidir ficar com a mala, a conversa muda para o art. **169**.
+:::
+
+:::cp ce
+Quem leva, por engano, objeto alheio idêntico ao seu responde por furto culposo.
+= E | Errado. O Código Penal não prevê furto na forma culposa. O erro sobre ser alheia a coisa exclui o dolo, conforme o art. 20 do Código.
+:::
+
+# O que pode ser furtado
+
+O conceito **penal** de coisa móvel é diferente do civil. Importa se a coisa pode ser **deslocada**. Por isso, navios, aviões, árvores cortadas, portas e telhas retiradas de uma casa podem ser furtados. O **terreno**, não.
+
+:::doc Código Penal, art. 155, § 3º
+§ 3º - Equipara-se à coisa móvel a **energia elétrica** ou qualquer outra que tenha **valor econômico**.
+:::
+
+| Situação | Há furto? |
+|---|---|
+| **res nullius**, a coisa que nunca teve dono | **não**: falta o "alheia" |
+| **res derelicta**, a coisa abandonada pelo dono | **não**: falta o "alheia" |
+| **res desperdita**, a coisa perdida | não é furto; pode ser **apropriação de coisa achada** (169, II) |
+| **pessoa** humana viva | **não**: pessoa não é coisa |
+| **cadáver** | em regra, crime do art. **211** |
+| **animal** com dono | **sim**, com pena própria (§ 6º, I) |
+| a **própria** coisa em poder de terceiro | não é furto; pode ser o art. **346** |
+
+:::pegadinha Perdida, abandonada ou esquecida
+A coisa **esquecida** em lugar que o dono conhece, como o guarda-chuva na cadeira do restaurante enquanto ele paga a conta, continua na esfera de vigilância dele. Quem a leva pratica **furto**. **Perdida** é a coisa cujo paradeiro o dono ignora. **Abandonada** é a que ele não quer mais.
+:::
+
+:::cp me
+Uma pessoa encontra na rua uma carteira perdida, com documentos e dinheiro, e decide ficar com tudo. Passados mais de quinze dias sem entregá-la ao dono ou à autoridade, responde por
+a) furto simples.
+b) furto qualificado.
+c) estelionato.
+d) receptação.
+e) apropriação de coisa achada.
+= E | A carteira estava perdida, fora do poder de vigilância do dono. O Código Penal, art. 169, parágrafo único, II, dá quinze dias para a devolução ou a entrega à autoridade competente.
+:::
+
+## Energia elétrica: gato ou medidor?
+
+| Conduta | Crime | Motivo |
+|---|---|---|
+| ligação clandestina antes do medidor, o **gato** | **furto** | a energia é **subtraída** |
+| **adulterar o medidor** para registrar menos | **estelionato** | a empresa **entrega** a energia, enganada sobre o consumo |
+
+:::juris Medidor adulterado
+No AREsp 3.204.574, a Quinta Turma do **STJ** (19/8/2026) reafirmou a distinção: quem mexe no **medidor** para pagar menos pratica **estelionato**, porque induz a concessionária em **erro**. No gato, há subtração.
+:::
+
+:::juris Pagar a conta depois não apaga o crime
+A Terceira Seção do **STJ** (RHC 101.299, 13/3/2019) decidiu que o pagamento da energia furtada, antes da denúncia, **não** extingue a punibilidade. Ele pode reduzir a pena como **arrependimento posterior** (art. 16).
+:::
+
+:::cp ce
+A ligação clandestina que desvia energia da rede, sem passar pelo medidor, é furto.
+= C | Certo. A energia elétrica é equiparada a coisa móvel pelo art. 155, § 3º. No gato há subtração, diferentemente da adulteração do medidor, tratada como estelionato pelo STJ.
+:::
+
+# Para si ou para outrem
+
+O furto exige a vontade de **assenhorear-se**: agir como **dono**, para si ou para outra pessoa.
+
+- Pegar para **usar e devolver** logo, intacta, é **furto de uso**, conduta **atípica** no Código Penal comum.
+- No **Código Penal Militar**, o furto de uso é crime (art. **241**), com detenção de até seis meses.
+- Pegar para **cobrar uma dívida** pode ser **exercício arbitrário das próprias razões** (art. 345).
+- Pegar para **quebrar**, na frente do dono, é **dano** (art. 163).
+
+:::exemplo Mesma televisão, três crimes
+Um homem entra na sala do vizinho e pega a televisão. **Primeiro caso**: leva para casa, para assistir ao campeonato e ficar com ela. **Furto**. **Segundo caso**: leva porque o vizinho lhe deve dinheiro e quer se pagar. Em tese, **exercício arbitrário das próprias razões**. **Terceiro caso**: joga pela janela, por raiva. **Dano**.
+:::
+
+# Furto e crimes vizinhos
+
+| Pergunta | Crime |
+|---|---|
+| Houve **violência ou grave ameaça** à pessoa? | **roubo** (157) |
+| O agente **já tinha** a posse e decidiu ficar? | **apropriação indébita** (168) |
+| A vítima **entregou** a coisa, enganada? | **estelionato** (171) |
+| O autor é **funcionário público** e usou a facilidade do cargo para subtrair? | **peculato** (312, § 1º) |
+| O autor é **sócio** ou **coerdeiro** da coisa? | **furto de coisa comum** (156) |
+
+:::exemplo O arranhão no braço
+**Beto** puxa a bolsa que estava **sobre** a mesa e corre: **furto**. Em outro dia, puxa a bolsa **presa ao corpo** da vítima, com força que a derruba e machuca. A violência atingiu a **pessoa**: **roubo**. A diferença entre os dois casos está no corpo da vítima, e não na bolsa.
+:::
+
+:::cp me
+O empregado de uma loja, que recebe do patrão o encargo de levar dinheiro ao banco e tem a posse dele no trajeto, decide ficar com a quantia. Em princípio, trata-se de
+a) furto.
+b) apropriação indébita.
+c) roubo.
+d) furto de coisa comum.
+e) peculato.
+= B | A posse era lícita e anterior à decisão de ficar com o dinheiro, situação do art. 168. No furto, o agente retira a coisa do poder da vítima.
+:::
+
+# Efeitos práticos da nova pena
+
+A pena máxima do furto simples passou de **4** para **6** anos em maio de 2026.
+
+| Tema | Efeito |
+|---|---|
+| **Fiança na delegacia** | o delegado só arbitra em crime com pena máxima de até **4 anos** (CPP, art. 322); no furto simples **consumado**, a fiança passou ao **juiz** |
+| **Suspensão condicional do processo** | continua possível: a pena mínima é de **1 ano** (Lei 9.099/1995, art. 89) |
+| **Fato anterior** à lei | aplica-se a pena **antiga**, de 1 a 4 anos, mais favorável |
+
+:::atencao Informações que ajudam a equipe
+Onde estava a coisa, **quem** a vigiava, como foi retirada, se houve contato com o **corpo** da vítima e por onde o autor saiu. Com esses dados, o delegado separa furto de roubo e identifica as qualificadoras.
+:::
+
+# Resumo em pontos-chave
+
+- **Subtrair** coisa alheia móvel, com intenção definitiva.
+- **1 a 6 anos** e multa. Só doloso.
+- **Sem dono** ou abandonada: não há furto. **Perdida**: art. 169.
+- Gato: **furto**. Medidor: **estelionato**.
+- Furto de **uso**: atípico no Código comum, crime no **militar**.
+- Violência contra a **pessoa**: roubo.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A pena do furto simples, para fatos praticados depois da Lei 15.397/2026, é de
+a) reclusão de 1 a 4 anos e multa.
+b) reclusão de 2 a 8 anos e multa.
+c) reclusão de 1 a 6 anos e multa.
+d) reclusão de 4 a 10 anos e multa.
+e) detenção de 6 meses a 2 anos, ou multa.
+= C | A lei manteve o mínimo e elevou o máximo de quatro para seis anos. A faixa de dois a oito anos é do furto qualificado do § 4º.
+:::
+
+:::cp ce
+Quem recolhe, para si, um sofá deixado pelo dono na calçada para descarte comete furto.
+= E | Errado. O sofá foi abandonado e já não é coisa alheia. Falta um elemento do tipo do art. 155.
+:::
+
+:::cp ce
+Para o furto, a porta retirada de uma casa pode ser considerada coisa móvel.
+= C | Certo. No Direito Penal, importa a possibilidade de deslocamento. O que se separa do imóvel e pode ser levado é passível de furto.
+:::
+
+:::cp me
+Uma pessoa pega, sem autorização, a bicicleta do vizinho, dá uma volta e a devolve logo depois, no mesmo lugar e sem danos, como pretendia desde o início. No Código Penal comum, a conduta é
+a) furto simples consumado.
+b) furto simples tentado.
+c) apropriação indébita.
+d) atípica, por ser furto de uso.
+e) estelionato.
+= D | Falta a vontade de ficar com a coisa em definitivo. No Código Penal Militar, há crime próprio de furto de uso, no art. 241.
+:::
+
+:::cp ce
+Segundo decisão do STJ de 2026, adulterar o medidor para reduzir o registro do consumo de energia é furto mediante fraude.
+= E | Errado. A Quinta Turma, no AREsp 3.204.574, reafirmou que se trata de estelionato. A concessionária fornece a energia, induzida em erro quanto ao consumo.
+:::
+
+:::cp ce
+O pagamento integral da energia furtada, antes do recebimento da denúncia, pode levar à redução da pena.
+= C | Certo. É o arrependimento posterior do art. 16 do Código Penal, com redução de um a dois terços. O STJ não aceita a extinção da punibilidade nesse caso.
+:::
