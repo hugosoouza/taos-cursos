@@ -1,0 +1,240 @@
+---
+id: pmd-const-7-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Legislativo
+etapa: 01
+total: 14
+rotulo: Aula
+titulo: Introdução: funções, Câmara, Senado e Congresso
+tempo: 60
+objetivos: Identificar as funções típicas e atípicas do Legislativo ; Diferenciar Câmara, Senado e Congresso ; Calcular a composição de cada Casa ; Relacionar o modelo federal com a Câmara Legislativa do DF
+cobre: 20838-7:1
+---
+# Introdução
+
+O Congresso Nacional tem **dois** prédios em forma de prato: um virado para **cima** e outro virado para **baixo**. Quem passa em Brasília tira foto. Quem estuda para concurso precisa saber quem trabalha em cada um, por quanto tempo e quem votou neles.
+
+Esta aula monta a planta do Poder Legislativo, dos arts. **44 a 47**. As próximas entram em cada sala. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Congresso Nacional** = **Câmara** + **Senado** (bicameral).
+- **Câmara:** representa o **povo**, sistema **proporcional**, mandato de **4** anos.
+- **Senado:** representa **Estados e DF**, sistema **majoritário**, mandato de **8** anos.
+- **DF:** **8** Deputados Federais, **3** Senadores e **24** Deputados Distritais.
+- Regra de votação: **maioria** dos votos, presente a **maioria absoluta**.
+:::
+
+# O que o Legislativo faz
+
+| Função | Exemplos |
+|---|---|
+| **Típica: legislar** | aprovar leis e emendas à Constituição |
+| **Típica: fiscalizar** | controlar contas, criar **CPI**, convocar Ministros |
+| **Atípica: administrar** | fazer concurso e contratar para a própria Casa |
+| **Atípica: julgar** | o Senado julga o Presidente por crime de **responsabilidade** |
+
+:::pegadinha São duas típicas
+Fiscalizar **não** é função atípica do Legislativo. Tem o mesmo peso de **legislar**: a Constituição dedica a ela uma seção inteira, a partir do art. **70**.
+:::
+
+:::exemplo Um dia no Congresso
+Pela manhã, o Senado **vota** um projeto (legisla). À tarde, uma comissão **ouve** um Ministro (fiscaliza). No fim do dia, a direção da Casa **nomeia** aprovados em concurso (administra). Três funções, um Poder só.
+:::
+
+:::cp ce
+A fiscalização contábil, financeira e orçamentária é função típica do Poder Legislativo.
+= C | Certo. O Legislativo tem duas funções típicas: legislar e fiscalizar. Administrar e julgar são funções atípicas.
+:::
+
+# Duas Casas e um Congresso
+
+:::doc Constituição, art. 44
+O Poder Legislativo é exercido pelo **Congresso Nacional**, que se compõe da **Câmara dos Deputados** e do **Senado Federal**. Parágrafo único. Cada **legislatura** terá a duração de **quatro anos**.
+:::
+
+| | **Câmara dos Deputados** | **Senado Federal** |
+|---|---|---|
+| Representa | o **povo** | os **Estados** e o **DF** |
+| Sistema eleitoral | **proporcional** | **majoritário** |
+| Mandato | **4** anos (1 legislatura) | **8** anos (2 legislaturas) |
+| Número | de **8 a 70** por Estado e DF | **3** por Estado e DF |
+| Total atual | **513** | **81** |
+| Renovação | **total**, a cada 4 anos | **1/3 e 2/3**, alternadamente |
+| Suplentes | os mais votados seguintes do partido ou federação | **2**, eleitos na **mesma chapa** |
+| Idade mínima | **21** anos | **35** anos |
+
+:::macete Prato aberto, prato fechado
+Na **Câmara**, o prato virado para **cima** recebe o **povo**. No **Senado**, o prato virado para **baixo** cobre os **Estados** por igual, com **três** para cada um.
+:::
+
+:::pegadinha Bicameral só na União
+O Legislativo **federal** tem **duas** Casas. Nos **Estados**, no **DF** e nos **Municípios**, é **unicameral**: uma Casa só.
+:::
+
+:::exemplo Roraima e São Paulo
+**São Paulo** tem **70** Deputados Federais, e **Roraima** tem **8**. No Senado, cada um tem **3**. A população pesa em uma Casa. Na outra, a **federação** põe todos na mesma altura.
+:::
+
+
+:::cp ce
+O Senado Federal compõe-se de representantes do povo, eleitos pelo sistema proporcional.
+= E | Errado. Essa é a Câmara. O Senado representa os Estados e o Distrito Federal, com eleição majoritária (art. 46).
+:::
+
+:::cp me
+O número de Senadores eleitos por Estado e pelo Distrito Federal é de
+a) dois, com mandato de oito anos.
+b) três, com mandato de quatro anos.
+c) três, com mandato de oito anos.
+d) oito, com mandato de quatro anos.
+e) um, com mandato de oito anos.
+= C | É o art. 46, § 1º. A representação é renovada de quatro em quatro anos, por um e dois terços, de forma alternada.
+:::
+
+# Quantos Deputados cada Estado elege
+
+O número de Deputados sai de **lei complementar**, em proporção à **população**, com ajuste no **ano anterior** às eleições:
+
+| Regra | Número |
+|---|---|
+| **Mínimo** por Estado e DF | **8** |
+| **Máximo** por Estado e DF | **70** |
+| **Território**, se houver | **4** Deputados e **nenhum** Senador |
+
+:::atencao Por que continuam 513
+Em 2023, o STF mandou o Congresso atualizar a distribuição das cadeiras conforme o **Censo**. Como a mudança não foi concluída a tempo, o próprio STF decidiu que as eleições de **2026** seguiriam com os **513** Deputados e a divisão antiga.
+:::
+
+:::exemplo A renovação do Senado
+Em **2022**, cada Estado escolheu **um** Senador: renovou-se **1/3**, isto é, **27** cadeiras. Em **2026**, cada Estado escolheu **dois**: **2/3**, isto é, **54** cadeiras. Por isso, o eleitor votou duas vezes para o Senado.
+:::
+
+
+:::pegadinha Território elege Deputado, mas não Senador
+O Senado representa **entes federativos**. O Território **não** é ente federativo: integra a **União**. Por isso, teria **quatro** Deputados e **nenhum** Senador. Hoje, não existe Território no Brasil.
+:::
+
+:::cp ce
+Cada Território Federal, se criado, elegerá quatro Deputados e três Senadores.
+= E | Errado. O art. 45, § 2º, prevê quatro Deputados. Os Territórios não elegem Senadores, porque não são entes federativos.
+:::
+
+# Como se conta a votação
+
+:::doc Constituição, art. 47
+**Salvo disposição constitucional em contrário**, as deliberações de cada Casa e de suas Comissões serão tomadas por **maioria dos votos**, presente a **maioria absoluta** de seus membros.
+:::
+
+| Maioria | O que é | Na Câmara | No Senado |
+|---|---|---|---|
+| **Simples** ou relativa | mais da metade dos **presentes** que votam | varia | varia |
+| **Absoluta** | mais da metade dos **membros** | **257** | **41** |
+| **Dois terços** | dois terços dos **membros** | **342** | **54** |
+| **Três quintos** | três quintos dos **membros** | **308** | **49** |
+
+:::macete Simples olha a sala, absoluta olha a lista
+Na maioria **simples**, conta-se quem **está** ali. Na **absoluta**, conta-se a **lista** inteira de membros, inclusive quem ficou em casa.
+:::
+
+:::exemplo Uma lei ordinária na Câmara
+Estão presentes **300** Deputados. Como 300 é mais do que **257**, a sessão pode votar. Se **160** votarem *sim* e **140** votarem *não*, o projeto de lei **ordinária** está aprovado. Se fosse lei **complementar**, os 160 não bastariam.
+:::
+
+
+:::cp me
+Um projeto de lei ordinária está em votação no Senado, com quarenta e cinco Senadores presentes. O projeto será aprovado se obtiver
+a) quarenta e um votos, no mínimo.
+b) quarenta e nove votos, no mínimo.
+c) cinquenta e quatro votos, no mínimo.
+d) a unanimidade dos presentes.
+e) a maioria dos votos dos presentes.
+= E | O art. 47 exige a presença da maioria absoluta, que é de 41 Senadores, e a aprovação por maioria dos votos.
+:::
+
+# E no Distrito Federal?
+
+| Órgão | Composição | Representa |
+|---|---|---|
+| **Câmara Legislativa** | **24** Deputados Distritais | o povo do DF, no Legislativo **local** |
+| Bancada do DF na **Câmara** | **8** Deputados Federais | o povo do DF, no Legislativo **federal** |
+| Bancada do DF no **Senado** | **3** Senadores | o **ente** DF |
+
+- A CLDF reúne o papel de **Assembleia** e o de **Câmara Municipal**, porque o DF tem as competências legislativas dos **Estados e dos Municípios** (art. 32, § 1º).
+- O número de distritais é o **triplo** da bancada federal (art. 27, aplicado pelo art. 32, § 3º).
+
+
+:::cp ce
+A Câmara Legislativa do Distrito Federal é composta de vinte e quatro Deputados Distritais.
+= C | Certo. Pelo art. 27, o número corresponde ao triplo da representação na Câmara dos Deputados, que é de oito no Distrito Federal.
+:::
+
+# Quem pode ocupar essas cadeiras
+
+| Cargo | Idade mínima | Nacionalidade |
+|---|---|---|
+| **Deputado** Federal, Estadual ou Distrital | **21** anos | brasileiro, nato ou naturalizado |
+| **Senador** | **35** anos | brasileiro, nato ou naturalizado |
+| **Presidente da Câmara** e **Presidente do Senado** | a do mandato | só brasileiro **nato** |
+| **Vereador** | **18** anos | brasileiro, nato ou naturalizado |
+
+:::pegadinha Naturalizado pode ser Deputado
+O brasileiro **naturalizado** pode ser Deputado ou Senador. O que ele não pode é **presidir** a Câmara ou o Senado, porque os dois cargos estão na linha de substituição do **Presidente da República** (art. 12, § 3º).
+:::
+
+:::exemplo Aos vinte e dois anos
+Iara tem **22** anos. Pode disputar a cadeira de **Deputada Distrital** ou **Federal**. Para o **Senado**, faltam **treze** anos: a idade mínima é **35**, conferida na data da **posse**.
+:::
+
+:::cp ce
+O brasileiro naturalizado não pode ser eleito Senador.
+= E | Errado. Ele pode ser eleito. A Constituição reserva ao brasileiro nato a presidência da Câmara e a do Senado (art. 12, § 3º).
+:::
+
+# Resumo em pontos-chave
+
+- **Funções típicas:** legislar e fiscalizar.
+- **Câmara:** povo, proporcional, 4 anos, 8 a 70 por Estado.
+- **Senado:** Estados e DF, majoritário, 8 anos, 3 por ente, 2 suplentes.
+- **Território:** 4 Deputados, nenhum Senador.
+- **Maioria absoluta:** 257 e 41.
+- **DF:** 8 federais, 3 Senadores e 24 distritais.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Cada legislatura tem a duração de quatro anos.
+= C | Certo. É o art. 44, parágrafo único. O mandato de Senador abrange duas legislaturas.
+:::
+
+:::cp ce
+Nenhum Estado pode ter mais de setenta Deputados Federais.
+= C | Certo. O art. 45, § 1º, fixa o mínimo de oito e o máximo de setenta por unidade da Federação.
+:::
+
+:::cp ce
+Cada Senador é eleito com um suplente.
+= E | Errado. São dois suplentes, eleitos na mesma chapa (art. 46, § 3º).
+:::
+
+:::cp me
+O Poder Legislativo dos Estados e do Distrito Federal é
+a) bicameral, como o da União.
+b) bicameral apenas nos Estados mais populosos.
+c) exercido por conselhos indicados pelo Governador.
+d) unicameral.
+e) exercido em conjunto com o Tribunal de Justiça.
+= D | Só a União tem duas Casas legislativas. Nos Estados, há a Assembleia Legislativa e, no Distrito Federal, a Câmara Legislativa.
+:::
+
+:::cp ce
+O número total de Deputados Federais é estabelecido por lei complementar.
+= C | Certo. É o art. 45, § 1º, que exige proporcionalidade à população e ajustes no ano anterior às eleições.
+:::

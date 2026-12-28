@@ -1,0 +1,214 @@
+---
+id: pmd-const-7-a13
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Legislativo
+etapa: 13
+total: 14
+rotulo: Aula
+titulo: Função fiscalizatória I: controle externo e Tribunal de Contas da União
+tempo: 60
+objetivos: Diferenciar controle externo e interno ; Conhecer as competências do TCU ; Separar apreciar e julgar contas ; Aplicar as regras de registro e de sustação
+cobre: 20838-7:13
+---
+# Introdução
+
+Quem mexe com dinheiro público presta contas. A regra vale para o Ministro, para o diretor da associação que recebeu verba e para o servidor que comprou o cafezinho. A Constituição chama isso de **fiscalização contábil, financeira e orçamentária**, e dá ao Congresso um ajudante de peso: o **TCU**.
+
+São **duas** aulas. Esta trata das **competências**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Controle externo:** titular é o **Congresso**. O TCU **auxilia**.
+- Contas do **Presidente:** TCU **aprecia**, Congresso **julga**.
+- Contas dos **demais administradores:** TCU **julga**.
+- **Ato** ilegal: TCU **susta**. **Contrato:** Congresso susta.
+- Decisão com débito ou multa: **título executivo**.
+:::
+
+# Quem fiscaliza e o quê
+
+:::doc Constituição, art. 70, caput
+A fiscalização **contábil, financeira, orçamentária, operacional e patrimonial** da União e das entidades da administração direta e indireta, quanto à **legalidade, legitimidade, economicidade**, aplicação das **subvenções** e renúncia de **receitas**, será exercida pelo **Congresso Nacional**, mediante **controle externo**, e pelo sistema de **controle interno** de cada Poder.
+:::
+
+| Aspecto | Pergunta que faz |
+|---|---|
+| **Legalidade** | seguiu a **lei**? |
+| **Legitimidade** | atendeu ao **interesse público**? |
+| **Economicidade** | o **custo** compensou o benefício? |
+
+:::doc Constituição, art. 70, parágrafo único
+Prestará contas **qualquer pessoa física ou jurídica, pública ou privada**, que utilize, arrecade, guarde, gerencie ou administre **dinheiros, bens e valores públicos** [...]
+:::
+
+:::exemplo A associação do bairro
+Uma associação **privada** recebe dinheiro federal para um projeto de esporte com jovens. Não é órgão público, mas usa **recurso público**: precisa **prestar contas**, e o TCU pode julgá-las.
+:::
+
+:::pegadinha Particular também presta contas
+O critério não é **quem** a pessoa é, e sim **o que** ela administra. Item que limita o dever aos **servidores** está errado.
+:::
+
+:::cp ce
+Pessoa jurídica privada que administre recursos públicos federais está dispensada de prestar contas.
+= E | Errado. O art. 70, parágrafo único, inclui qualquer pessoa física ou jurídica, pública ou privada, que administre dinheiro público.
+:::
+
+# O papel do TCU
+
+O TCU **auxilia** o Congresso, mas **não** é subordinado a ele. Tem competências **próprias**, que saem direto da Constituição.
+
+| Afirmação | Situação |
+|---|---|
+| O TCU integra o Poder **Judiciário** | **errada** |
+| O TCU é órgão **auxiliar** do Congresso no controle externo | **certa** |
+| As decisões do TCU têm natureza **administrativa** | **certa** |
+| O TCU é **subordinado** ao Congresso | **errada** |
+
+:::pegadinha Tribunal só no nome
+O TCU *julga* contas, tem *Ministros* e *jurisdição* nacional. Mesmo assim, **não** faz parte do Judiciário. Suas decisões são **administrativas** e podem ser levadas à **Justiça**.
+:::
+
+:::cp ce
+O Tribunal de Contas da União é órgão do Poder Judiciário, com sede no Distrito Federal.
+= E | Errado. Ele tem sede no Distrito Federal, mas não integra o Judiciário. Auxilia o Congresso Nacional no controle externo.
+:::
+
+# Apreciar e julgar
+
+| Contas de quem | O TCU | Quem julga |
+|---|---|---|
+| **Presidente da República** | **aprecia**, com **parecer prévio**, em **60 dias** | **Congresso** |
+| **Demais** administradores e responsáveis | **julga** | o próprio **TCU** |
+
+:::macete Presidente é do Congresso
+Para o **Presidente**, o TCU **opina**. Para o **resto**, o TCU **decide**.
+:::
+
+:::exemplo Duas contas no mesmo dia
+O TCU analisa as contas do **Presidente** e aprova um **parecer**. Em seguida, analisa as contas do **diretor** de uma autarquia e as **julga irregulares**, com multa. No primeiro caso, falta a palavra do Congresso. No segundo, a decisão já é do Tribunal.
+:::
+
+:::cp me
+Compete ao Tribunal de Contas da União, quanto às contas do Presidente da República,
+a) julgá-las em caráter definitivo.
+b) aprová-las por decreto legislativo.
+c) apreciá-las, mediante parecer prévio.
+d) tomá-las, se não apresentadas no prazo.
+e) arquivá-las, a pedido da Câmara.
+= C | É o art. 71, I. O julgamento cabe ao Congresso Nacional, e a tomada de contas, à Câmara dos Deputados.
+:::
+
+# Outras competências
+
+| Competência (art. 71) | Observação |
+|---|---|
+| **Registrar** admissões e **aposentadorias**, reformas e pensões | **não** aprecia nomeação para cargo em **comissão** |
+| Fazer **inspeções** e **auditorias** | por iniciativa **própria** ou a pedido do Congresso |
+| Fiscalizar repasses da União por **convênio** | a Estados, **DF** e Municípios |
+| Aplicar **sanções** previstas em lei | inclusive **multa** proporcional ao dano |
+| **Assinar prazo** para corrigir a ilegalidade | antes de sustar |
+| **Sustar** a execução do **ato** | se o prazo não for atendido |
+| **Representar** ao Poder competente | sobre irregularidades e abusos |
+
+:::juris Súmula Vinculante 3
+Nos processos perante o TCU, asseguram-se o **contraditório** e a **ampla defesa** quando da decisão puder resultar **anulação ou revogação** de ato que **beneficie** o interessado, **excetuada** a apreciação da legalidade do ato de **concessão inicial** de aposentadoria, reforma e pensão.
+:::
+
+:::juris Tema 445 do STF
+Os Tribunais de Contas têm **cinco anos** para julgar a legalidade da concessão **inicial** de aposentadoria, reforma ou pensão, contados da **chegada** do processo à Corte de Contas.
+:::
+
+:::exemplo O registro da reforma
+Um servidor é aposentado, e o processo chega ao Tribunal. Passam **seis** anos sem decisão. O prazo do Tema **445** já terminou, em respeito à **segurança jurídica** e à confiança de quem se aposentou.
+:::
+
+:::cp ce
+O Tribunal de Contas da União aprecia, para fins de registro, as nomeações para cargo em comissão.
+= E | Errado. O art. 71, III, exclui essas nomeações da apreciação para registro.
+:::
+
+# Ato e contrato
+
+| | **Ato** administrativo | **Contrato** |
+|---|---|---|
+| Quem susta | o **TCU**, se o órgão não corrigir | o **Congresso**, diretamente |
+| Depois | comunica à **Câmara** e ao **Senado** | pede medidas ao **Executivo** |
+| Se ninguém agir | | em **90 dias**, o **TCU** decide |
+
+:::macete Contrato pede Congresso
+**Con**trato, **Con**gresso. **A**to, **a**uxiliar (o TCU).
+:::
+
+:::exemplo Obra superfaturada
+O TCU encontra indício de superfaturamento em um **contrato**. Comunica ao **Congresso**, a quem cabe sustá-lo. Se o Congresso e o Executivo ficarem **noventa dias** sem agir, a decisão passa ao próprio **TCU**.
+:::
+
+:::cp ce
+A sustação de contrato irregular é adotada diretamente pelo Congresso Nacional.
+= C | Certo. É o art. 71, § 1º. Se o Congresso ou o Executivo não agir em noventa dias, o Tribunal decidirá a respeito.
+:::
+
+# O valor da decisão
+
+:::doc Constituição, art. 71, § 3º
+As decisões do Tribunal de que resulte imputação de **débito** ou **multa** terão eficácia de **título executivo**.
+:::
+
+- **Título executivo** permite cobrar **direto** na Justiça, sem novo processo para provar a dívida.
+- Quem **cobra** é o **ente** beneficiado, por sua advocacia pública, e não o TCU.
+- A cobrança do ressarcimento fundada em decisão de Tribunal de Contas **prescreve** (Tema **899** do STF).
+
+:::cp me
+A decisão do Tribunal de Contas da União que aplica multa tem eficácia de
+a) sentença penal condenatória.
+b) parecer sem força obrigatória.
+c) decreto legislativo.
+d) título executivo.
+e) medida cautelar judicial.
+= D | É o art. 71, § 3º, que também se aplica à decisão que imputa débito ao responsável.
+:::
+
+# Resumo em pontos-chave
+
+- **Controle externo:** Congresso, com auxílio do TCU.
+- **Dever de prestar contas:** quem administra dinheiro público.
+- **Presidente:** TCU dá parecer, Congresso julga.
+- **Demais:** TCU julga.
+- **Registro:** admissões e aposentadorias, menos comissão; 5 anos.
+- **Ato:** TCU susta. **Contrato:** Congresso, e TCU após 90 dias.
+- **Débito e multa:** título executivo.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O controle externo da administração federal é exercido pelo Congresso Nacional, com o auxílio do Tribunal de Contas da União.
+= C | Certo. É o que dizem os arts. 70 e 71. O Tribunal tem competências próprias e não é subordinado ao Congresso.
+:::
+
+:::cp ce
+A fiscalização do art. 70 limita-se ao exame da legalidade das despesas.
+= E | Errado. Ela abrange também a legitimidade, a economicidade, a aplicação das subvenções e a renúncia de receitas.
+:::
+
+:::cp me
+As contas do diretor de uma autarquia federal são julgadas
+a) pelo Tribunal de Contas da União.
+b) pelo Congresso Nacional.
+c) pela Câmara dos Deputados.
+d) pelo Presidente da República.
+e) pelo Superior Tribunal de Justiça.
+= A | É o art. 71, II. Só as contas do Presidente da República são julgadas pelo Congresso Nacional.
+:::
+
+:::cp ce
+O Tribunal de Contas da União pode realizar auditoria por iniciativa própria.
+= C | Certo. É o art. 71, IV, que permite inspeções e auditorias nas unidades de todos os Poderes.
+:::

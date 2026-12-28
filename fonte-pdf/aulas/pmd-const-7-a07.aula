@@ -1,0 +1,224 @@
+---
+id: pmd-const-7-a07
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Legislativo
+etapa: 07
+total: 14
+rotulo: Aula
+titulo: Processo legislativo I: espécies normativas e iniciativa
+tempo: 60
+objetivos: Listar as espécies normativas do art. 59 ; Visualizar as fases do processo legislativo ; Distinguir os tipos de iniciativa ; Aplicar os números da iniciativa popular
+cobre: 20838-7:7
+---
+# Introdução
+
+Lei e salsicha, dizem, é melhor não ver como são feitas. O candidato não tem essa opção: a Constituição descreve a receita, e a prova pergunta a **ordem dos ingredientes**.
+
+São **três** aulas. Nesta, ficam a lista de normas e o **começo** do caminho: quem pode apresentar o projeto. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Sete** espécies no art. **59**. **Decreto do Executivo** não está entre elas.
+- **Iniciativa privativa** do Presidente: art. **61, § 1º**.
+- **Vício de iniciativa:** a sanção **não** corrige.
+- **Iniciativa popular:** **1%** do eleitorado, **5** Estados, **0,3%** em cada um.
+- Projetos do **Presidente**, do **STF** e dos **Tribunais Superiores** começam na **Câmara**.
+:::
+
+# As sete espécies
+
+:::doc Constituição, art. 59
+O processo legislativo compreende a elaboração de: I - **emendas à Constituição**; II - **leis complementares**; III - **leis ordinárias**; IV - **leis delegadas**; V - **medidas provisórias**; VI - **decretos legislativos**; VII - **resoluções**.
+:::
+
+| Espécie | Para que serve |
+|---|---|
+| **Emenda** | mudar a Constituição |
+| **Lei complementar** | assuntos que a Constituição **manda** tratar por ela |
+| **Lei ordinária** | a regra para os demais assuntos |
+| **Lei delegada** | feita pelo **Presidente**, com autorização do Congresso |
+| **Medida provisória** | relevância e urgência, com força de lei |
+| **Decreto legislativo** | competências do **Congresso**, sem sanção |
+| **Resolução** | assuntos da **Câmara**, do **Senado** ou do Congresso |
+
+:::pegadinha Decreto e decreto legislativo
+O **decreto** do Presidente **não** está no art. 59: é ato do **Executivo**. O **decreto legislativo** está, e é ato do **Congresso**. O sobrenome faz toda a diferença.
+:::
+
+:::macete Todas abaixo da Constituição
+Entre lei **complementar** e lei **ordinária** não há hierarquia, segundo o STF. O que muda é a **matéria** e o **quórum**.
+:::
+
+:::cp ce
+O decreto regulamentar do Presidente da República é espécie normativa prevista no art. 59 da Constituição.
+= E | Errado. O art. 59 traz o decreto legislativo, do Congresso Nacional. O decreto regulamentar está no art. 84, IV.
+:::
+
+:::cp me
+Assinale a alternativa em que todas as espécies integram o processo legislativo do art. 59.
+a) Lei ordinária, portaria e resolução.
+b) Lei delegada, decreto legislativo e resolução.
+c) Medida provisória, decreto regulamentar e emenda.
+d) Lei complementar, súmula vinculante e resolução.
+e) Emenda, tratado e instrução normativa.
+= B | São os incisos IV, VI e VII. Portaria, súmula vinculante e instrução normativa não são elaboradas por processo legislativo.
+:::
+
+# As fases
+
+| Fase | O que acontece |
+|---|---|
+| **1. Introdutória** | alguém com poder para isso apresenta o **projeto** |
+| **2. Constitutiva** | **discussão** e **votação** nas Casas; depois, **sanção** ou **veto** |
+| **3. Complementar** | **promulgação** e **publicação** |
+
+:::macete ICC
+**I**ntrodutória, **C**onstitutiva e **C**omplementar. Nasce, cresce e aparece.
+:::
+
+:::exemplo Uma ideia vira lei
+Uma Deputada **apresenta** o projeto. A Câmara e o Senado o **discutem e aprovam**. O Presidente o **sanciona**. A lei é **promulgada** e **publicada** no Diário Oficial. Só depois da **publicação** ela pode ser exigida.
+:::
+
+:::cp ce
+A promulgação e a publicação integram a fase complementar do processo legislativo.
+= C | Certo. A sanção encerra a fase constitutiva. A promulgação atesta que a lei existe, e a publicação a torna conhecida.
+:::
+
+# Quem pode apresentar projeto
+
+:::doc Constituição, art. 61, caput
+A iniciativa das leis **complementares e ordinárias** cabe a qualquer **membro ou Comissão** da Câmara dos Deputados, do Senado Federal ou do Congresso Nacional, ao **Presidente da República**, ao **Supremo Tribunal Federal**, aos **Tribunais Superiores**, ao **Procurador-Geral da República** e aos **cidadãos**, na forma e nos casos previstos nesta Constituição.
+:::
+
+| Tipo de iniciativa | Significado |
+|---|---|
+| **Geral** ou concorrente | vários podem propor |
+| **Privativa** ou reservada | **só um** pode propor |
+| **Popular** | os **cidadãos** propõem |
+
+São de iniciativa **privativa** do Presidente as leis sobre:
+
+- **efetivo** das Forças Armadas;
+- **cargos** e **remuneração** na administração direta e autárquica;
+- **servidores públicos** da União, regime jurídico, estabilidade e aposentadoria;
+- criação e extinção de **Ministérios**;
+- **militares** das Forças Armadas: cargos, promoções, remuneração e reserva;
+- organização do **Ministério Público** e da **Defensoria** da União.
+
+:::macete Mexeu no quintal do Executivo
+**Gente** (cargo, servidor, militar), **dinheiro** dessa gente (remuneração) e **estrutura** (ministérios). É assunto da casa do Presidente, e só ele abre a conversa.
+:::
+
+:::juris STF, vício de iniciativa
+A **sanção** do Presidente **não** corrige o vício de iniciativa. A lei que nasceu nas mãos erradas continua **inconstitucional**, ainda que ele tenha concordado com ela.
+:::
+
+:::exemplo O aumento proposto por Deputado
+Um **Deputado** apresenta projeto que aumenta o salário de servidores do Executivo federal. O Congresso aprova, e o Presidente **sanciona**. A lei é **inconstitucional**: o tema é de iniciativa **privativa**, e a sanção não salva o defeito de origem.
+:::
+
+:::pegadinha Criar despesa nem sempre é invadir
+Pelo **Tema 917** do STF, lei de origem parlamentar **pode** criar **despesa** para a Administração, desde que **não** trate da **estrutura**, das **atribuições** dos órgãos nem do **regime** dos servidores.
+:::
+
+:::cp ce
+A sanção do Presidente da República convalida o vício de iniciativa do projeto de lei.
+= E | Errado. Para o STF, a concordância posterior do titular da iniciativa não elimina a inconstitucionalidade.
+:::
+
+:::cp ce
+É de iniciativa privativa do Presidente da República a lei que disponha sobre promoções dos militares das Forças Armadas.
+= C | Certo. É o art. 61, § 1º, II, f, que abrange também cargos, estabilidade, remuneração, reforma e reserva.
+:::
+
+# Iniciativa popular
+
+:::doc Constituição, art. 61, § 2º
+A iniciativa popular pode ser exercida pela apresentação à **Câmara dos Deputados** de **projeto de lei** subscrito por, no mínimo, **um por cento do eleitorado nacional**, distribuído pelo menos por **cinco Estados**, com não menos de **três décimos por cento** dos eleitores de **cada um deles**.
+:::
+
+| Âmbito | Exigência | Base |
+|---|---|---|
+| **União** | **1%** do eleitorado, **5** Estados, **0,3%** em cada um | art. 61, § 2º |
+| **Município** | **5%** do eleitorado | art. 29, XIII |
+| **Estado** | a **lei** dispõe | art. 27, § 4º |
+
+:::macete Um, cinco, três
+**1%** do país, **5** Estados, **0,3%** em cada um: **1 - 5 - 0,3**.
+:::
+
+:::pegadinha Começa na Câmara e não vale para emenda
+O projeto popular é apresentado à **Câmara**, e não ao Senado. A Constituição **Federal** não prevê iniciativa popular para **emenda**. Já a **Lei Orgânica do DF** aceita proposta de emenda assinada por **1%** dos eleitores do DF, em pelo menos **três** zonas eleitorais, com **0,3%** em cada uma (art. 70).
+:::
+
+:::cp me
+A iniciativa popular de projeto de lei federal exige assinatura de, no mínimo,
+a) cinco por cento do eleitorado nacional, distribuído por três Estados.
+b) um por cento do eleitorado de cada Estado da Federação.
+c) um por cento do eleitorado nacional, distribuído por pelo menos cinco Estados.
+d) três por cento do eleitorado nacional, sem distribuição.
+e) um milhão de eleitores, de qualquer Estado.
+= C | É o art. 61, § 2º, que exige ainda três décimos por cento dos eleitores de cada um dos Estados.
+:::
+
+# Onde o projeto começa
+
+| Autor | Casa iniciadora |
+|---|---|
+| **Presidente**, **STF** e **Tribunais Superiores** | **Câmara** (art. 64) |
+| **Cidadãos** | **Câmara** |
+| **Deputado** ou comissão da Câmara | **Câmara** |
+| **Senador** ou comissão do Senado | **Senado** |
+
+:::macete Veio de fora, entra pela Câmara
+Só começa no **Senado** o que nasce **dentro** do Senado.
+:::
+
+:::cp ce
+O projeto de lei de iniciativa do Presidente da República tem a discussão iniciada no Senado Federal.
+= E | Errado. O art. 64 manda iniciar na Câmara dos Deputados os projetos do Presidente, do STF e dos Tribunais Superiores.
+:::
+
+# Resumo em pontos-chave
+
+- **Art. 59:** sete espécies; decreto do Executivo fica fora.
+- **Fases:** introdutória, constitutiva e complementar.
+- **Iniciativa privativa:** cargos, servidores, militares e ministérios.
+- **Vício de iniciativa:** a sanção não corrige.
+- **Popular:** 1%, 5 Estados, 0,3% em cada um; Câmara.
+- **Senado:** só é iniciadora de projeto dos próprios Senadores ou das suas comissões.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Qualquer comissão da Câmara dos Deputados pode apresentar projeto de lei ordinária.
+= C | Certo. O art. 61 inclui os membros e as comissões das Casas entre os titulares da iniciativa, ressalvadas as matérias reservadas.
+:::
+
+:::cp ce
+A medida provisória está entre as espécies do processo legislativo previstas na Constituição.
+= C | Certo. É o art. 59, V, embora a sua edição caiba ao Presidente da República.
+:::
+
+:::cp me
+Projeto de lei sobre a criação de cargos na administração direta federal é de iniciativa
+a) de qualquer parlamentar.
+b) popular, com assinatura de um por cento do eleitorado.
+c) privativa do Senado Federal.
+d) do Tribunal de Contas da União.
+e) privativa do Presidente da República.
+= E | É o art. 61, § 1º, II, a, que inclui funções e empregos públicos na administração direta e autárquica e o aumento da remuneração.
+:::
+
+:::cp ce
+O projeto de iniciativa popular é apresentado ao Senado Federal.
+= E | Errado. O art. 61, § 2º, determina a apresentação à Câmara dos Deputados.
+:::

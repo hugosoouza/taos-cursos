@@ -1,0 +1,225 @@
+---
+id: pmd-const-7-a14
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Legislativo
+etapa: 14
+total: 14
+rotulo: Aula
+titulo: Função fiscalizatória II: composição do TCU, controle interno e Tribunais de Contas locais
+tempo: 60
+objetivos: Conhecer a composição e a escolha dos Ministros do TCU ; Listar as finalidades do controle interno ; Aplicar o modelo aos Estados e ao DF ; Reconhecer as novidades da Emenda 139
+cobre: 20838-7:14
+---
+# Introdução
+
+Na aula passada, vimos o que o Tribunal de Contas **faz**. Agora, a pergunta é quem **senta** nas cadeiras, quem as escolhe e como o modelo se repete no **Distrito Federal**, onde existe um Tribunal de Contas que analisa, entre outras coisas, os gastos do GDF.
+
+São os arts. **72 a 75**, com uma mudança de **2026**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **TCU:** **nove** Ministros. **1/3** pelo Presidente, **2/3** pelo Congresso.
+- Requisitos: mais de **35** e menos de **70** anos.
+- Garantias dos Ministros do **STJ**.
+- **Tribunais de Contas estaduais** e do **DF:** **sete** Conselheiros.
+- **Cidadão** pode denunciar irregularidade ao TCU.
+:::
+
+# A composição do TCU
+
+| Item | Regra |
+|---|---|
+| Número | **9** Ministros |
+| Sede | **Distrito Federal** |
+| Jurisdição | todo o território **nacional** |
+| Garantias | as dos Ministros do **STJ** |
+
+:::doc Constituição, art. 73, § 1º
+Os Ministros [...] serão nomeados dentre **brasileiros** que satisfaçam os seguintes requisitos: I - mais de **trinta e cinco** e menos de **setenta** anos de idade; II - **idoneidade moral** e reputação ilibada; III - **notórios conhecimentos** jurídicos, contábeis, econômicos e financeiros ou de administração pública; IV - mais de **dez anos** de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados no inciso anterior.
+:::
+
+:::atencao Setenta, e não sessenta e cinco
+A **Emenda Constitucional nº 122/2022** subiu o limite de **65** para **70** anos. Material antigo ainda traz o número anterior.
+:::
+
+:::pegadinha Não precisa ser advogado
+Os conhecimentos podem ser jurídicos, **contábeis**, **econômicos**, financeiros **ou** de **administração pública**. Um contador ou um economista pode ser Ministro do TCU.
+:::
+
+:::cp ce
+Para ser Ministro do Tribunal de Contas da União, exige-se formação em Direito.
+= E | Errado. O art. 73, § 1º, III, aceita também notórios conhecimentos contábeis, econômicos e financeiros ou de administração pública.
+:::
+
+:::cp ce
+Os Ministros do Tribunal de Contas da União têm as garantias dos Ministros do Supremo Tribunal Federal.
+= E | Errado. A equiparação do art. 73, § 3º, é com os Ministros do Superior Tribunal de Justiça.
+:::
+
+# Quem escolhe
+
+| Fatia | Cadeiras | Como |
+|---|---|---|
+| **Presidente da República** | **3** (1/3) | com aprovação do **Senado**: **1** livre e **2** alternados entre **auditores** e membros do **Ministério Público** junto ao Tribunal, em lista **tríplice** |
+| **Congresso Nacional** | **6** (2/3) | escolha própria |
+
+
+:::macete Três e seis
+**Um terço** do Presidente: **3**. **Dois terços** do Congresso: **6**. O ajudante do Congresso tem maioria escolhida pelo **Congresso**.
+:::
+
+:::pegadinha Senado aprova só um terço
+A aprovação pelo **Senado** é exigida para os nomes indicados pelo **Presidente** (art. 52, III, b). Os escolhidos pelo **Congresso** já nasceram dentro do Legislativo.
+:::
+
+:::cp me
+Quanto à escolha dos Ministros do Tribunal de Contas da União, a Constituição prevê
+a) dois terços pelo Presidente da República e um terço pelo Congresso Nacional.
+b) a totalidade pelo Presidente da República, com aprovação do Senado.
+c) dois terços pelo Congresso Nacional e um terço pelo Presidente da República, com aprovação do Senado.
+d) a totalidade por concurso público.
+e) metade pelo Senado Federal e metade pela Câmara dos Deputados.
+= C | É o art. 73, § 2º. Das três vagas do Presidente, duas vêm de auditores e de membros do Ministério Público junto ao Tribunal.
+:::
+
+# O auditor e o Ministério Público de Contas
+
+- O **auditor**, quando **substitui** Ministro, tem as mesmas garantias e impedimentos do **titular**. Nas demais atribuições, tem as de juiz de **Tribunal Regional Federal** (§ 4º).
+- O **Ministério Público junto ao Tribunal de Contas** é uma carreira **própria**, distinta do Ministério Público **comum**.
+
+:::pegadinha Promotor não vira procurador de contas
+Para o STF, o Ministério Público **de Contas** não integra o Ministério Público da **União** nem o dos **Estados**. Um Promotor de Justiça não pode simplesmente ser **designado** para atuar no Tribunal de Contas.
+:::
+
+:::cp ce
+O Ministério Público que atua junto ao Tribunal de Contas da União integra o Ministério Público da União.
+= E | Errado. Trata-se de carreira própria, prevista no art. 130 da Constituição e distinta dos ramos do Ministério Público da União.
+:::
+
+# Controle interno
+
+Cada Poder tem o seu, e os três devem funcionar de forma **integrada** (art. 74):
+
+| Finalidade | Em outras palavras |
+|---|---|
+| Avaliar as **metas** do plano plurianual e os programas de governo | cumpriu o que prometeu? |
+| Comprovar a **legalidade** e avaliar os **resultados** | gastou certo e bem? |
+| Controlar **operações de crédito**, avais e garantias | a dívida está sob controle? |
+| **Apoiar** o controle externo | passa informações ao TCU |
+
+:::doc Constituição, art. 74, §§ 1º e 2º
+§ 1º Os responsáveis pelo **controle interno**, ao tomarem conhecimento de qualquer **irregularidade ou ilegalidade**, dela darão ciência ao **Tribunal de Contas da União**, sob pena de **responsabilidade solidária**. § 2º Qualquer **cidadão, partido político, associação ou sindicato** é parte legítima para, na forma da lei, **denunciar** irregularidades ou ilegalidades perante o Tribunal de Contas da União.
+:::
+
+:::exemplo O auditor que preferiu o silêncio
+Um servidor do controle interno descobre pagamento em **duplicidade** e guarda a informação para *não criar problema*. Criou: se não avisar o Tribunal, responde **solidariamente**, junto com quem causou o prejuízo.
+:::
+
+:::macete CIPAS
+Podem denunciar: **CI**dadão, **P**artido, **A**ssociação e **S**indicato.
+:::
+
+:::cp ce
+O responsável pelo controle interno que não comunicar ao Tribunal de Contas a irregularidade de que teve conhecimento responde solidariamente.
+= C | Certo. É o art. 74, § 1º, que obriga a dar ciência de qualquer irregularidade ou ilegalidade.
+:::
+
+:::cp me
+É parte legítima para denunciar irregularidades perante o Tribunal de Contas da União
+a) apenas o Ministério Público.
+b) qualquer cidadão.
+c) apenas parlamentar no exercício do mandato.
+d) apenas servidor efetivo.
+e) somente quem teve prejuízo pessoal.
+= B | É o art. 74, § 2º, que inclui também partido político, associação ou sindicato, na forma da lei.
+:::
+
+# Estados, Distrito Federal e Municípios
+
+:::doc Constituição, art. 75, caput, com a redação da Emenda nº 139/2026
+Os Tribunais de Contas são **instituições permanentes**, **essenciais** ao exercício do controle externo, e as normas estabelecidas nesta Seção aplicam-se, no que couber, à organização, composição e fiscalização dos Tribunais de Contas dos **Estados** e do **Distrito Federal**, bem como dos Tribunais e Conselhos de Contas dos **Municípios**, **vedada sua extinção, criação ou instalação**.
+:::
+
+:::atencao O que mudou em 2026
+A **EC nº 139/2026** reconheceu os Tribunais de Contas como **permanentes** e **essenciais** e **proibiu** a sua **extinção**. Um Estado não pode mais eliminar o Tribunal de Contas dos Municípios que já existe, nem criar um novo.
+:::
+
+| Tribunal | Membros | Fiscaliza |
+|---|---|---|
+| **TCU** | **9** Ministros | a **União** |
+| **TCE** | **7** Conselheiros | o **Estado** e, em regra, os **Municípios** |
+| **TCDF** | **7** Conselheiros | o **Distrito Federal** |
+
+- Nos **Municípios**, o parecer do Tribunal sobre as contas do **Prefeito** só deixa de prevalecer por **dois terços** da Câmara Municipal (art. 31, § 2º).
+
+# O Tribunal de Contas do DF
+
+| Regra | Lei Orgânica do DF, art. 82 |
+|---|---|
+| Composição | **7** Conselheiros |
+| Escolha | **4** pela **Câmara Legislativa** e **3** pelo **Governador**, com aprovação da CLDF |
+| Contas do **Governador** | o TCDF dá **parecer prévio**; a **CLDF** julga |
+| Garantias | as dos **Desembargadores** do TJDFT |
+
+
+:::exemplo Quem fiscaliza a PMDF?
+A PMDF é mantida com recursos do **Fundo Constitucional do DF**, que são **federais**. Por isso, o STF reconheceu que cabe ao **TCU** fiscalizar esse fundo. O **TCDF** fiscaliza a administração e os recursos do próprio **DF**. A origem do **dinheiro** define o tribunal.
+:::
+
+:::macete Quatro e três
+No DF, a **Câmara Legislativa** fica com **quatro** e o **Governador** com **três**, como manda a Súmula **653** do STF para os Estados.
+:::
+
+:::cp ce
+O Tribunal de Contas do Distrito Federal é composto de nove Conselheiros.
+= E | Errado. São sete, conforme o art. 82 da Lei Orgânica e o art. 75, parágrafo único, da Constituição. Nove é o número de Ministros do TCU.
+:::
+
+# Resumo em pontos-chave
+
+- **TCU:** 9 Ministros, 3 do Presidente e 6 do Congresso.
+- **Idade:** mais de 35 e menos de 70 anos.
+- **Garantias:** as do STJ.
+- **Controle interno:** integrado, apoia o externo, responsabilidade solidária.
+- **Denúncia:** cidadão, partido, associação ou sindicato.
+- **EC nº 139/2026:** tribunais permanentes, sem extinção nem criação.
+- **TCDF:** 7 Conselheiros, 4 da CLDF e 3 do Governador.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Tribunal de Contas da União é integrado por nove Ministros e tem jurisdição em todo o território nacional.
+= C | Certo. É o art. 73, caput, que fixa a sede no Distrito Federal.
+:::
+
+:::cp ce
+A Constituição permite que Estado extinga, por emenda à sua Constituição, o Tribunal de Contas dos Municípios.
+= E | Errado. A redação do art. 75 dada pela EC nº 139/2026 veda a extinção dos Tribunais de Contas.
+:::
+
+:::cp me
+As contas do Governador do Distrito Federal são julgadas
+a) pela Câmara Legislativa, após parecer prévio do Tribunal de Contas do Distrito Federal.
+b) pelo Tribunal de Contas do Distrito Federal, em caráter definitivo.
+c) pelo Tribunal de Justiça do Distrito Federal e dos Territórios.
+d) pelo Senado Federal.
+e) pelo Tribunal de Contas da União.
+= A | O modelo repete o federal: o Tribunal de Contas opina, e o Poder Legislativo julga as contas do chefe do Executivo.
+:::
+
+:::cp ce
+Os sistemas de controle interno dos Poderes Legislativo, Executivo e Judiciário devem ser mantidos de forma integrada.
+= C | Certo. É o art. 74, caput, que lista entre as finalidades o apoio ao controle externo.
+:::
+
+:::cp ce
+O limite de idade para nomeação ao cargo de Ministro do Tribunal de Contas da União é de sessenta e cinco anos.
+= E | Errado. Desde a EC nº 122/2022, exige-se mais de trinta e cinco e menos de setenta anos.
+:::

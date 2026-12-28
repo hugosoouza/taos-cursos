@@ -1,0 +1,211 @@
+---
+id: pmd-const-7-a04
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Legislativo
+etapa: 04
+total: 14
+rotulo: Aula
+titulo: Estatuto dos congressistas I: imunidades e foro
+tempo: 60
+objetivos: Explicar a imunidade material e a formal ; Aplicar a regra da prisão do parlamentar ; Entender a sustação do processo ; Diferenciar as imunidades de cada nível da Federação
+cobre: 20838-7:4
+---
+# Introdução
+
+A imunidade parlamentar tem fama de **privilégio**. A ideia original é outra: proteger o **mandato**, para que ninguém prenda a oposição na véspera de uma votação importante. Por isso, ela pertence ao **cargo**, e o parlamentar **não pode** abrir mão dela.
+
+A aula percorre o art. **53**, com atenção ao que interessa a quem um dia pode receber a ordem de abordar um Deputado. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Material:** opiniões, palavras e votos.
+- **Formal:** **prisão** e **processo**.
+- Marco inicial: **diplomação**, e não a posse.
+- Prisão: só em **flagrante** de crime **inafiançável**.
+- Autos à Casa em **24 horas**. Decide a **maioria** dos membros.
+- **Vereador:** só a **material**, dentro do Município.
+:::
+
+# Imunidade material
+
+:::doc Constituição, art. 53, caput
+Os Deputados e Senadores são **invioláveis**, **civil e penalmente**, por quaisquer de suas **opiniões, palavras e votos**.
+:::
+
+| Onde a fala ocorreu | Regra |
+|---|---|
+| **Dentro** do Congresso | protegida, ligada ao exercício do mandato |
+| **Fora**, inclusive em redes sociais | protegida **se** tiver **relação** com o mandato |
+
+:::pegadinha Não é licença para ofender
+O STF **não** protege a fala sem ligação com a atividade parlamentar. Ofensa **pessoal**, em assunto **privado**, ou discurso de **ódio** e ataque às **instituições democráticas** podem gerar responsabilidade.
+:::
+
+:::exemplo Duas falas do Deputado Régis
+Em entrevista, Régis critica duramente a **política de segurança** do governo: há ligação com o mandato, e ele está **protegido**. Na reunião de **condomínio**, acusa o vizinho de furto sem prova: a briga é **privada**, e a imunidade **não** se aplica.
+:::
+
+- A proteção alcança a esfera **civil** e a **penal**. A Casa ainda pode punir pelo **decoro**.
+- **Acaba o mandato, fica a proteção:** a fala feita durante o mandato continua protegida depois dele.
+
+:::cp ce
+A imunidade material protege o parlamentar por qualquer declaração, mesmo sem relação com o exercício do mandato.
+= E | Errado. O STF exige vínculo entre a manifestação e o mandato, sobretudo quando feita fora do recinto do Congresso.
+:::
+
+# Imunidade formal: prisão
+
+:::doc Constituição, art. 53, § 2º
+Desde a **expedição do diploma**, os membros do Congresso Nacional **não poderão ser presos**, **salvo** em **flagrante de crime inafiançável**. Nesse caso, os autos serão remetidos dentro de **vinte e quatro horas** à **Casa respectiva**, para que, pelo voto da **maioria de seus membros**, resolva sobre a prisão.
+:::
+
+| Situação | O parlamentar pode ser preso? |
+|---|---|
+| Flagrante de crime **inafiançável** (racismo, tortura, tráfico, hediondo) | **sim** |
+| Flagrante de crime **afiançável** | **não** |
+| **Prisão preventiva** ou **temporária** | **não**, pela regra do § 2º |
+| **Condenação definitiva** | **sim**, para cumprir a pena |
+
+:::macete FIC
+**F**lagrante, **I**nafiançável, **C**asa em 24 horas. Faltou o primeiro ou o segundo, não há prisão.
+:::
+
+:::exemplo Uma blitz em Brasília
+Um Senador é parado ao volante depois de beber e responde a crime **afiançável**. A guarnição **não** pode mantê-lo preso em flagrante. Pode e deve **registrar** o fato, colher provas, aplicar as medidas de **trânsito** e impedir que ele continue dirigindo.
+:::
+
+:::pegadinha Diplomação, e não posse
+A **diplomação** é o ato da Justiça Eleitoral que atesta a eleição, em **dezembro**, antes da posse. A proteção contra a **prisão** começa **nela**.
+:::
+
+:::juris STF, ADI 5.526
+O STF pode aplicar ao parlamentar **medidas cautelares** diferentes da prisão. Se a medida **impedir**, direta ou indiretamente, o exercício do **mandato**, a decisão deve ser enviada em **24 horas** à Casa, que resolve se a mantém.
+:::
+
+:::cp me
+Um Deputado Federal pode ser preso, durante o mandato e antes de condenação definitiva, em caso de
+a) qualquer flagrante.
+b) flagrante de crime inafiançável.
+c) prisão temporária decretada por juiz de primeiro grau.
+d) investigação por crime contra a honra.
+e) recusa em prestar depoimento a comissão.
+= B | É o art. 53, § 2º. Os autos são remetidos em vinte e quatro horas à Câmara, que decide sobre a prisão pelo voto da maioria de seus membros.
+:::
+
+:::cp ce
+A proteção do parlamentar contra a prisão começa com a posse no mandato.
+= E | Errado. Ela começa com a expedição do diploma, que ocorre antes da posse (art. 53, § 2º).
+:::
+
+# Imunidade formal: processo
+
+O parlamentar **pode** ser processado **sem** autorização da Casa. O que a Casa pode fazer é **sustar** a ação:
+
+| Passo | Regra |
+|---|---|
+| 1 | o STF **recebe** a denúncia por crime ocorrido **após a diplomação** |
+| 2 | o STF dá **ciência** à Casa |
+| 3 | **partido** político com representação na Casa pede a sustação |
+| 4 | a Casa decide em até **45 dias**, improrrogáveis, pelo voto da **maioria** dos membros |
+| 5 | se sustada, a **prescrição** também fica **suspensa**, enquanto durar o mandato |
+
+:::pegadinha Antes da emenda de 2001 era diferente
+Até a **Emenda Constitucional nº 35/2001**, o STF precisava de **licença** da Casa para processar. Hoje, o processo **começa** sem licença, e a Casa pode **sustá-lo**.
+:::
+
+:::pegadinha Crime anterior ao diploma
+A sustação só vale para crime ocorrido **após a diplomação**. O processo por fato **anterior** segue sem essa possibilidade.
+:::
+
+:::cp ce
+O Supremo Tribunal Federal depende de licença prévia da Casa para processar Deputado Federal.
+= E | Errado. A licença deixou de existir com a EC nº 35/2001. A Casa pode, depois do recebimento da denúncia, sustar o andamento da ação.
+:::
+
+:::cp ce
+A sustação do processo suspende a prescrição enquanto durar o mandato.
+= C | Certo. É o art. 53, § 5º, que evita que o tempo do mandato leve à perda do direito de punir.
+:::
+
+# Foro e outras garantias
+
+| Garantia | Conteúdo |
+|---|---|
+| **Foro** | julgamento no **STF**, desde a **diplomação** |
+| **Testemunho** | não é obrigado a depor sobre informações recebidas em razão do mandato **nem** sobre as fontes |
+| **Forças Armadas** | incorporação depende de **licença** da Casa, mesmo que militar e em tempo de guerra |
+| **Estado de sítio** | as imunidades **continuam**, salvo voto de **dois terços** da Casa, por atos **fora** do recinto e incompatíveis com a medida |
+
+:::juris STF, alcance do foro
+O foro alcança os crimes praticados **no cargo** e **em razão** das funções. Em 2025, o STF decidiu que ele **permanece** mesmo **depois** que a pessoa deixa o cargo, ainda que o inquérito ou a ação comece mais tarde.
+:::
+
+:::exemplo Dois crimes, dois juízes
+Um Deputado é acusado de cobrar propina para apresentar **emenda** ao orçamento: crime ligado ao mandato, e a competência é do **STF**. Também responde por agressão em uma briga de **futebol**: sem ligação com a função, o caso vai para o juízo **comum**.
+:::
+
+:::cp ce
+O crime comum sem relação com o mandato, praticado por Deputado Federal, é julgado originariamente pelo Supremo Tribunal Federal.
+= E | Errado. O STF restringe o foro aos crimes praticados no cargo e em razão das funções. Os demais ficam com o juízo comum.
+:::
+
+# Quem tem o quê
+
+| Autoridade | Material | Formal | Base |
+|---|---|---|---|
+| **Deputado Federal e Senador** | sim | sim | art. 53 |
+| **Deputado Estadual e Distrital** | sim | sim | arts. 27, § 1º, e 32, § 3º |
+| **Vereador** | sim, na **circunscrição do Município** e ligada ao mandato | **não** | art. 29, VIII |
+| **Suplente** fora do exercício | **não** | **não** | a proteção é do mandato |
+
+:::exemplo O distrital na abordagem
+Um Deputado **Distrital** diplomado só pode ser preso em **flagrante de crime inafiançável**, como o Deputado Federal. Os autos vão, em **24 horas**, à **Câmara Legislativa**.
+:::
+
+:::cp me
+O Vereador goza de
+a) imunidade material em todo o território nacional.
+b) imunidade material e formal, como o Deputado Federal.
+c) imunidade material, por manifestações ligadas ao mandato e na circunscrição do Município.
+d) imunidade formal, sem a material.
+e) nenhuma imunidade.
+= C | É o art. 29, VIII. A Constituição não estendeu ao Vereador a proteção contra prisão nem a sustação do processo.
+:::
+
+# Resumo em pontos-chave
+
+- **Material:** opiniões, palavras e votos ligados ao mandato.
+- **Prisão:** flagrante de crime inafiançável, desde o diploma.
+- **Casa:** recebe os autos em 24 horas; maioria dos membros.
+- **Processo:** sem licença; sustação em até 45 dias.
+- **Foro:** STF, crimes no cargo e em razão dele.
+- **Distrital:** mesmas imunidades. **Vereador:** só a material.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O parlamentar pode renunciar à imunidade para responder a processo.
+= E | Errado. A imunidade protege o mandato, e não a pessoa. Por isso, é irrenunciável.
+:::
+
+:::cp ce
+Os Deputados Distritais têm as mesmas imunidades dos Deputados Federais.
+= C | Certo. É o que resulta do art. 32, § 3º, que manda aplicar aos distritais o art. 27, cujo § 1º estende as imunidades federais.
+:::
+
+:::cp ce
+As imunidades dos parlamentares ficam automaticamente suspensas durante o estado de sítio.
+= E | Errado. Elas subsistem. A suspensão depende do voto de dois terços dos membros da Casa, nos casos do art. 53, § 8º.
+:::
+
+:::cp ce
+O Senador não é obrigado a testemunhar sobre informações recebidas em razão do mandato.
+= C | Certo. É o art. 53, § 6º, que protege também as pessoas que lhe confiaram as informações.
+:::

@@ -1,0 +1,233 @@
+---
+id: pmd-const-7-a11
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Legislativo
+etapa: 11
+total: 14
+rotulo: Aula
+titulo: Leis ordinárias, complementares e demais espécies
+tempo: 60
+objetivos: Diferenciar lei ordinária e lei complementar ; Resolver conflitos entre as duas ; Conhecer a lei delegada ; Separar decreto legislativo e resolução
+cobre: 20838-7:11
+---
+# Introdução
+
+Lei ordinária não é lei mal-educada, e lei complementar não é lei de luxo. Os nomes enganam. As duas têm a mesma **força**: mudam a **matéria** reservada e o número de **votos**.
+
+A aula compara as duas e apresenta mais três normas do art. **59**: a lei **delegada**, o **decreto legislativo** e a **resolução**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Complementar:** maioria **absoluta** e matéria **reservada** pela Constituição.
+- **Ordinária:** maioria **simples** e todo o resto.
+- **Não** há hierarquia entre elas.
+- **Lei delegada:** o Presidente **pede**, o Congresso autoriza por **resolução**.
+- **Decreto legislativo:** competências do art. **49**. **Resolução:** arts. **51** e **52**, em regra.
+:::
+
+# Ordinária e complementar
+
+:::doc Constituição, art. 69
+As **leis complementares** serão aprovadas por **maioria absoluta**.
+:::
+
+| | **Lei ordinária** | **Lei complementar** |
+|---|---|---|
+| Matéria | **residual**: o que não foi reservado | só o que a Constituição **manda** |
+| Aprovação | maioria **simples** | maioria **absoluta** |
+| Votos na Câmara, com 300 presentes votando | a partir de **151** | **257** |
+| Sanção e veto | **sim** | **sim** |
+| Iniciativa | art. 61 | art. 61 |
+
+:::macete Quando a Constituição quer, ela avisa
+Se o texto diz *"lei complementar"*, é **complementar**. Se diz só *"lei"*, basta a **ordinária**.
+:::
+
+Alguns assuntos de lei **complementar**:
+
+| Assunto | Artigo |
+|---|---|
+| Casos de **inelegibilidade** | 14, § 9º |
+| **Normas gerais** de direito **tributário** | 146, III |
+| Organização das **Forças Armadas** | 142, § 1º |
+| Autorização aos **Estados** em matéria privativa da União | 22, parágrafo único |
+| **Estatuto da Magistratura** | 93 |
+
+
+:::cp ce
+Lei complementar exige aprovação por maioria absoluta dos membros de cada Casa.
+= C | Certo. É o art. 69. São 257 votos na Câmara dos Deputados e 41 no Senado Federal.
+:::
+
+:::cp ce
+Quando a Constituição usa apenas a palavra lei, exige-se lei complementar.
+= E | Errado. A palavra sozinha indica lei ordinária. A reserva de lei complementar precisa ser expressa.
+:::
+
+# Uma no lugar da outra
+
+| Situação | Resultado |
+|---|---|
+| Lei **ordinária** trata de matéria reservada à complementar | **inconstitucional** |
+| Lei **complementar** trata de matéria de lei ordinária | **válida**, com força de lei **ordinária** naquele ponto |
+| Lei **ordinária** posterior altera essa lei complementar | **pode**, porque a matéria era de lei ordinária |
+
+:::juris STF, sem hierarquia
+Não existe **hierarquia** entre lei complementar e lei ordinária. O conflito se resolve pela **matéria** que a Constituição reservou a cada uma.
+:::
+
+:::exemplo Votos demais
+O Congresso aprova por maioria **absoluta** uma lei **complementar** sobre horário de funcionamento de **bibliotecas** federais. O tema não era reservado. Anos depois, uma lei **ordinária** muda o horário. A mudança é **válida**: a norma tinha **nome** de complementar e **conteúdo** de ordinária.
+:::
+
+:::pegadinha Quem pode mais, pode menos, mas só de um lado
+A complementar pode entrar no assunto da ordinária, porque teve votos **de sobra**. A ordinária **não** pode entrar no da complementar, porque lhe faltam **votos**.
+:::
+
+:::cp me
+Lei complementar disciplinou matéria não reservada pela Constituição. Essa norma
+a) é inconstitucional por vício de forma.
+b) só pode ser alterada por outra lei complementar.
+c) pode ser alterada por lei ordinária posterior.
+d) só pode ser alterada por emenda à Constituição.
+e) tem hierarquia superior à das leis ordinárias.
+= C | Para o STF, a lei complementar que trata de matéria de lei ordinária vale, nesse ponto, como lei ordinária.
+:::
+
+# Lei delegada
+
+:::doc Constituição, art. 68, caput e § 2º
+As leis delegadas serão **elaboradas pelo Presidente da República**, que deverá **solicitar a delegação** ao **Congresso Nacional**. [...] § 2º A delegação ao Presidente da República terá a forma de **resolução do Congresso Nacional**, que especificará seu **conteúdo** e os **termos de seu exercício**.
+:::
+
+**Não** podem ser delegados:
+
+- atos de competência **exclusiva** do Congresso e **privativa** da Câmara ou do Senado;
+- matéria de lei **complementar**;
+- organização do **Judiciário** e do **Ministério Público**;
+- **nacionalidade**, **cidadania**, direitos **individuais**, políticos e **eleitorais**;
+- **orçamentos** e planos plurianuais.
+
+| Tipo | Como funciona |
+|---|---|
+| **Típica** | o Congresso autoriza, e o Presidente **edita** a lei |
+| **Atípica** | o Congresso **aprecia** o projeto, em votação **única**, **sem emendas** (§ 3º) |
+
+:::exemplo Cheque com valor preenchido
+A delegação é um **cheque preenchido**, e não em branco: a resolução diz **o que** e **até onde**. Se o Presidente passar do limite, o Congresso pode **sustar** o excesso (art. 49, V).
+:::
+
+:::pegadinha Quase ninguém usa
+A lei delegada caiu em **desuso**, porque a **medida provisória** é mais rápida e **não** precisa de autorização prévia. Continua no texto da Constituição e pode ser cobrada.
+:::
+
+:::cp ce
+A delegação ao Presidente da República para elaborar lei delegada tem a forma de decreto legislativo.
+= E | Errado. O art. 68, § 2º, prevê resolução do Congresso Nacional, que fixa o conteúdo e os termos da delegação.
+:::
+
+:::cp ce
+A matéria reservada a lei complementar pode ser objeto de lei delegada.
+= E | Errado. O art. 68, § 1º, exclui expressamente a matéria reservada a lei complementar.
+:::
+
+# Decreto legislativo e resolução
+
+| | **Decreto legislativo** | **Resolução** |
+|---|---|---|
+| Quem edita | **Congresso** | **Câmara**, **Senado** ou **Congresso** |
+| Uso | competências **exclusivas** do art. **49** | competências **privativas** dos arts. **51 e 52** e casos previstos |
+| Sanção | **não** | **não** |
+| Promulgação | Presidente do **Senado** | Presidente da **Casa** ou da Mesa do Congresso |
+
+| Exemplo | Norma |
+|---|---|
+| Aprovar **tratado** internacional | decreto legislativo |
+| **Sustar** decreto do Executivo | decreto legislativo |
+| Regular efeitos de **medida provisória** não convertida | decreto legislativo |
+| **Autorizar** lei delegada | resolução do **Congresso** |
+| **Suspender** lei declarada inconstitucional | resolução do **Senado** |
+| **Regimento interno** | resolução da **Casa** |
+
+:::macete Decreto sai, resolução fica
+**Decreto legislativo** costuma ter efeito para **fora** do Congresso. **Resolução** costuma cuidar da vida **interna** da Casa, com exceções como as que você viu na tabela.
+:::
+
+:::pegadinha Tratado também tem etapas
+O **Presidente** celebra. O **Congresso** aprova por **decreto legislativo**. O **Presidente** ratifica e promulga por **decreto**. São dois decretos diferentes, de **Poderes** diferentes.
+:::
+
+:::cp me
+O instrumento usado pelo Congresso Nacional para resolver definitivamente sobre tratado internacional é
+a) a lei delegada.
+b) a resolução do Senado Federal.
+c) a lei complementar.
+d) a medida provisória.
+e) o decreto legislativo.
+= E | A competência é exclusiva do Congresso (art. 49, I) e se exerce por decreto legislativo, sem sanção presidencial.
+:::
+
+# Quadro geral das espécies
+
+| Espécie | Quem faz | Quórum | Sanção |
+|---|---|---|---|
+| **Emenda** | Câmara e Senado | **3/5**, em 2 turnos | não |
+| **Lei complementar** | Câmara e Senado | maioria **absoluta** | **sim** |
+| **Lei ordinária** | Câmara e Senado | maioria **simples** | **sim** |
+| **Lei delegada** | **Presidente**, com autorização | | não |
+| **Medida provisória** | **Presidente**; Congresso converte | maioria **simples** | só se o texto **mudar** |
+| **Decreto legislativo** | Congresso | maioria **simples** | não |
+| **Resolução** | Câmara, Senado ou Congresso | maioria **simples** | não |
+
+:::atencao E no Distrito Federal?
+A Lei Orgânica prevê **emendas**, leis **complementares**, leis **ordinárias**, **decretos legislativos** e **resoluções** (art. 69). **Não** prevê medida provisória nem lei delegada.
+:::
+
+:::cp ce
+O Governador do Distrito Federal pode editar medida provisória, conforme previsto na Lei Orgânica.
+= E | Errado. O art. 69 da Lei Orgânica não inclui a medida provisória entre as espécies do processo legislativo distrital.
+:::
+
+# Resumo em pontos-chave
+
+- **Complementar:** matéria reservada e maioria absoluta.
+- **Ordinária:** residual e maioria simples.
+- **Sem hierarquia:** o que decide é a matéria.
+- **Lei delegada:** resolução do Congresso autoriza o Presidente.
+- **Decreto legislativo:** Congresso, para o art. 49.
+- **Resolução:** Câmara, Senado ou Congresso.
+- **DF:** sem medida provisória e sem lei delegada.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A lei complementar é hierarquicamente superior à lei ordinária.
+= E | Errado. O STF afasta a hierarquia. As duas se distinguem pela matéria e pelo quórum de aprovação.
+:::
+
+:::cp ce
+O decreto legislativo não está sujeito a sanção presidencial.
+= C | Certo. Ele trata das competências exclusivas do Congresso, para as quais o art. 48 dispensa a sanção.
+:::
+
+:::cp me
+Lei ordinária que trate de matéria reservada a lei complementar é
+a) válida, se aprovada com qualquer quórum.
+b) válida, até ser confirmada por lei complementar.
+c) ilegal, mas constitucional.
+d) inconstitucional.
+e) automaticamente convertida em lei complementar.
+= D | A Constituição reservou a matéria a uma espécie com quórum mais alto. O desrespeito à reserva gera inconstitucionalidade formal.
+:::
+
+:::cp ce
+O Presidente da República pode editar lei delegada sobre direito eleitoral, se houver autorização do Congresso.
+= E | Errado. O art. 68, § 1º, II, exclui da delegação a nacionalidade, a cidadania e os direitos individuais, políticos e eleitorais.
+:::

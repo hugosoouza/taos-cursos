@@ -1,0 +1,228 @@
+---
+id: pmd-const-7-a10
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Poder Legislativo
+etapa: 10
+total: 14
+rotulo: Aula
+titulo: Emendas à Constituição
+tempo: 60
+objetivos: Identificar quem pode propor emenda ; Aplicar o procedimento de votação ; Reconhecer os limites ao poder de emendar ; Explicar as cláusulas pétreas
+cobre: 20838-7:10
+---
+# Introdução
+
+Mudar a Constituição é permitido, e o Congresso usa bastante a permissão: já passou das **cento e quarenta** emendas. Mas o caminho é mais íngreme do que o da lei comum e tem alguns trechos em que é **proibido** passar.
+
+A aula é sobre um artigo só, o **60**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Propõem: **1/3** da Câmara **ou** do Senado, **Presidente** e **mais da metade** das Assembleias.
+- Votação: **2 turnos**, em **cada Casa**, **3/5** dos votos.
+- Promulgam: **Mesas** da Câmara e do Senado, **sem** sanção.
+- Proibida durante **intervenção federal**, **estado de defesa** e **sítio**.
+- Rejeitada: **não** volta na mesma sessão legislativa.
+:::
+
+# Quem propõe
+
+:::doc Constituição, art. 60, I a III
+A Constituição poderá ser emendada mediante proposta: I - de **um terço**, no mínimo, dos membros da **Câmara dos Deputados ou do Senado Federal**; II - do **Presidente da República**; III - de **mais da metade das Assembleias Legislativas** das unidades da Federação, manifestando-se, cada uma delas, pela **maioria relativa** de seus membros.
+:::
+
+| Autor | Conta |
+|---|---|
+| Deputados | **171** assinaturas |
+| Senadores | **27** assinaturas |
+| Assembleias | **14** das 27, incluída a **CLDF** |
+| Presidente | sozinho |
+
+
+:::pegadinha Quem fica de fora
+**Um** Deputado sozinho, o **PGR**, o **STF** e os **cidadãos** podem propor certas **leis**, mas **não** podem propor **emenda** à Constituição Federal.
+:::
+
+:::macete Um terço de uma Casa basta
+A Constituição diz Câmara **ou** Senado. Não é preciso somar assinaturas das **duas**.
+:::
+
+:::cp ce
+A Constituição Federal pode ser emendada mediante proposta de iniciativa popular.
+= E | Errado. O art. 60 não inclui os cidadãos entre os autores. A iniciativa popular do art. 61, § 2º, é para projeto de lei.
+:::
+
+:::cp me
+Pode propor emenda à Constituição
+a) qualquer Deputado Federal.
+b) um terço dos membros do Senado Federal.
+c) o Procurador-Geral da República.
+d) a maioria dos Governadores.
+e) o Supremo Tribunal Federal.
+= B | É o art. 60, I. Os outros autores são o Presidente da República e mais da metade das Assembleias Legislativas.
+:::
+
+# Como se vota
+
+| Etapa | Regra |
+|---|---|
+| Discussão e votação | em **cada Casa**, em **dois turnos** |
+| Aprovação | **3/5** dos votos dos **membros**, nos **dois** turnos |
+| Câmara | **308** Deputados |
+| Senado | **49** Senadores |
+| Promulgação | **Mesas** da **Câmara** e do **Senado**, com número de ordem |
+
+:::macete Dois, dois, três quintos
+**2** Casas, **2** turnos, **3/5**. São **quatro** votações, e todas precisam atingir o número.
+:::
+
+:::exemplo A emenda que perdeu por um
+Na Câmara, a proposta recebe **320** votos no primeiro turno e **307** no segundo. Eram necessários **308** em **ambos**. A proposta está **rejeitada**, mesmo com a folga da primeira votação.
+:::
+
+:::pegadinha Mesa do Congresso não promulga
+Quem promulga são as **Mesas da Câmara e do Senado**, e não a Mesa do **Congresso** nem o Presidente da República. A troca de uma palavra derruba o item.
+:::
+
+:::pegadinha Sem volta infinita
+Se a segunda Casa muda o **conteúdo** da proposta, o texto volta à primeira, que precisa votá-lo com o mesmo rigor. A parte **já aprovada** pelas duas pode ser promulgada separadamente, se tiver sentido **sozinha**.
+:::
+
+:::cp ce
+A proposta de emenda à Constituição será votada em sessão conjunta, em dois turnos.
+= E | Errado. A votação ocorre em cada Casa do Congresso, em dois turnos, com aprovação por três quintos dos membros (art. 60, § 2º).
+:::
+
+:::cp ce
+A emenda à Constituição é promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal.
+= C | Certo. É o art. 60, § 3º. Não há sanção nem veto do Presidente da República.
+:::
+
+# Os limites
+
+| Limite | Conteúdo | Base |
+|---|---|---|
+| **Formal** | iniciativa, turnos e quórum | art. 60, I a III, §§ 2º, 3º e 5º |
+| **Circunstancial** | sem emenda na **intervenção federal**, no **estado de defesa** e no **estado de sítio** | § 1º |
+| **Material** | **cláusulas pétreas** | § 4º |
+| **Temporal** | a Constituição de 1988 **não** fixou prazo para as emendas | |
+
+:::exemplo O Rio de Janeiro em 2018
+Em 2018, a União decretou **intervenção federal** na segurança pública do Rio de Janeiro, que durou até **31 de dezembro**. Nesse período, nenhuma emenda à Constituição pôde ser aprovada. A regra vale para **todo o país**, ainda que a intervenção seja em **um** Estado.
+:::
+
+:::pegadinha Limite temporal e rejeição
+O § 5º impede **nova proposta** com a matéria **rejeitada** ou prejudicada na mesma **sessão legislativa**. É uma regra de **procedimento**, e não um prazo em que a Constituição não pode ser emendada.
+:::
+
+:::cp ce
+A Constituição não pode ser emendada durante intervenção federal, ainda que ela atinja apenas um Estado.
+= C | Certo. O art. 60, § 1º, não distingue a extensão da medida. O mesmo limite existe no estado de defesa e no estado de sítio.
+:::
+
+# Cláusulas pétreas
+
+:::doc Constituição, art. 60, § 4º
+**Não será objeto de deliberação** a proposta de emenda **tendente a abolir**: I - a **forma federativa** de Estado; II - o **voto direto, secreto, universal e periódico**; III - a **separação dos Poderes**; IV - os **direitos e garantias individuais**.
+:::
+
+:::macete FOVOSEDI
+**FO**rma federativa, **VO**to, **SE**paração dos Poderes e **DI**reitos e garantias individuais.
+:::
+
+| Está protegido | **Não** está na lista |
+|---|---|
+| Voto **direto, secreto, universal e periódico** | Voto **obrigatório** |
+| **Forma** federativa | **Forma de governo** (república) e **sistema** (presidencialismo), no texto expresso |
+| Direitos e garantias **individuais** | os direitos sociais, no texto expresso |
+
+:::pegadinha Voto obrigatório pode mudar
+Uma emenda **pode** tornar o voto **facultativo** para todos. O que ela não pode é acabar com o voto **direto**, **secreto**, **universal** ou **periódico**.
+:::
+
+:::pegadinha Abolir não é tocar
+A Constituição veda a proposta **tendente a abolir**. Emenda que **regulamenta** ou **amplia** um direito individual é possível. O que não se admite é atingir o **núcleo** da proteção.
+:::
+
+:::juris STF, direitos individuais fora do art. 5º
+Há cláusulas pétreas **fora** do art. 5º. O STF já tratou como garantia individual a **anterioridade tributária**, prevista no art. **150, III, b**.
+:::
+
+:::exemplo Penas e idade penal
+Proposta para criar pena de **morte** em tempo de paz ou prisão **perpétua** atinge direito individual (art. 5º, XLVII) e **não** pode nem ser votada. Já a proposta de mudar o **número** de Ministros do STF, por si só, não está na lista.
+:::
+
+:::cp me
+Não pode ser objeto de deliberação a proposta de emenda tendente a abolir
+a) o voto secreto.
+b) o voto obrigatório.
+c) o sistema presidencialista.
+d) o número de Senadores por Estado.
+e) o recesso parlamentar.
+= A | É o art. 60, § 4º, II. A obrigatoriedade do voto não está entre as cláusulas pétreas.
+:::
+
+# O controle do STF
+
+- Emenda à Constituição **pode** ser declarada **inconstitucional** se violar os limites do art. 60.
+- Durante a **tramitação**, só o **parlamentar** pode ir ao STF, por mandado de segurança, contra proposta que ofenda **cláusula pétrea** ou regra do processo.
+- Norma **original** de 1988 **não** pode ser declarada inconstitucional: não há hierarquia entre as normas do texto original.
+
+| Texto | Pode ser inconstitucional? |
+|---|---|
+| Artigo **original** da Constituição | **não** |
+| Artigo incluído por **emenda** | **sim** |
+
+:::cp ce
+Norma incluída na Constituição por emenda pode ser declarada inconstitucional pelo Supremo Tribunal Federal.
+= C | Certo. O poder de emendar é limitado pelo art. 60. A norma original, fruto do poder constituinte originário, não se sujeita a esse controle.
+:::
+
+# Resumo em pontos-chave
+
+- **Autores:** 1/3 de uma das Casas, Presidente, mais da metade das Assembleias.
+- **Votação:** 2 turnos em cada Casa, 3/5 (308 e 49).
+- **Promulgação:** Mesas da Câmara e do Senado, sem sanção.
+- **Circunstanciais:** intervenção federal, defesa e sítio.
+- **Pétreas:** federação, voto, separação dos Poderes e direitos individuais.
+- **Voto obrigatório:** não é cláusula pétrea.
+- **Rejeitada:** só na sessão legislativa seguinte.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O voto obrigatório é cláusula pétrea da Constituição.
+= E | Errado. A proteção do art. 60, § 4º, II, alcança o voto direto, secreto, universal e periódico.
+:::
+
+:::cp ce
+A matéria de proposta de emenda rejeitada pode voltar na mesma sessão legislativa, por iniciativa da maioria absoluta dos Deputados.
+= E | Errado. Essa exceção é dos projetos de lei (art. 67). Para as emendas, a proibição do art. 60, § 5º, é total.
+:::
+
+:::cp me
+A aprovação de emenda à Constituição exige, em cada Casa,
+a) dois terços dos votos dos presentes, em dois turnos.
+b) maioria absoluta, em dois turnos.
+c) três quintos dos votos dos membros, em um turno.
+d) dois terços dos votos dos membros, em três turnos.
+e) três quintos dos votos dos membros, em dois turnos.
+= E | É o art. 60, § 2º. São 308 Deputados e 49 Senadores, em ambos os turnos.
+:::
+
+:::cp ce
+Em caso de proposta das Assembleias Legislativas, cada uma delas se manifesta pela maioria relativa de seus membros.
+= C | Certo. É o art. 60, III, que exige a participação de mais da metade das Assembleias das unidades da Federação.
+:::
+
+:::cp ce
+O Presidente da República pode vetar emenda à Constituição que considere contrária ao interesse público.
+= E | Errado. A emenda não é submetida a sanção nem a veto. O Presidente pode apenas propô-la.
+:::
