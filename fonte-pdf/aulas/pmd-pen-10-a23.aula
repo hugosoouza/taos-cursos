@@ -1,0 +1,248 @@
+---
+id: pmd-pen-10-a23
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 23
+total: 28
+rotulo: Aula
+titulo: Arts. 344 a 347: coação, justiça pelas próprias mãos e fraude processual
+tempo: 60
+objetivos: Aplicar a coação no curso do processo ; Diferenciar exercício arbitrário de furto, roubo e extorsão ; Reconhecer a subtração de coisa própria ; Aplicar a fraude processual e as normas especiais
+cobre: 975-10:23
+---
+# Introdução
+
+**Everton** emprestou R$ 2 mil ao cunhado, que sumiu com o dinheiro e continuou postando foto na praia. Everton tem razão, tem recibo e tem raiva. Quando resolve cobrar arrancando a bicicleta do cunhado, porém, ele troca o papel de credor pelo de réu.
+
+A aula reúne quatro crimes ligados ao processo e à tentação de resolver tudo **sem juiz**: arts. **344** a **347**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **344**: **violência ou grave ameaça** contra quem participa de processo. **1 a 4 anos**, multa **e** pena da violência.
+- **345**: fazer justiça pelas **próprias mãos**. Sem violência, **queixa**.
+- **346**: tirar ou danificar **coisa própria** em poder de terceiro.
+- **347**: **inovar artificiosamente** para enganar **juiz ou perito**. **Dobro** se o processo é **penal**.
+- Agente público que altera a cena para fugir da responsabilidade: **Lei 13.869/2019, art. 23**.
+:::
+
+# Coação no curso do processo
+
+:::doc Código Penal, art. 344
+Art. 344 - Usar de **violência ou grave ameaça**, com o fim de favorecer **interesse próprio ou alheio**, contra autoridade, parte, ou qualquer outra pessoa que funciona ou é chamada a intervir em processo **judicial, policial ou administrativo**, ou em juízo arbitral: Pena - reclusão, de um a quatro anos, e multa, além da pena correspondente à violência.
+:::
+
+| Elemento | Conteúdo |
+|---|---|
+| **meio** | violência ou **grave ameaça** |
+| **alvo** | juiz, promotor, delegado, parte, **testemunha**, perito, jurado |
+| **onde** | processo judicial, **policial**, administrativo ou arbitral |
+| **finalidade** | favorecer interesse **próprio ou alheio** no processo |
+| **aumento** | **1/3 até a metade**, se o processo envolver crime contra a **dignidade sexual** (Lei 14.245/2021) |
+
+O crime é **formal**. Não importa se a testemunha **cedeu** à ameaça ou contou tudo. Havendo violência, a pena dela é **somada**.
+
+:::juris Ameaça por meio de pressão externa
+Em **16/6/2026**, a Primeira Turma do STF condenou um ex-deputado federal pelo art. 344, em continuidade delitiva, na **Ação Penal 2.782**. O fato julgado foi pressionar ministros com ameaça de sanções estrangeiras para interferir em processo penal em curso. A pena foi de **4 anos e 2 meses** de reclusão. Parte da doutrina critica o alcance dado à expressão "grave ameaça".
+:::
+
+:::exemplo Recado na porta da escola
+**Durval** responde a inquérito por roubo. Espera a testemunha na saída da escola do filho dela e diz: "Bonita família. Pense bem no que vai falar". Não encostou em ninguém. A ameaça é **grave** pelo contexto e visa a favorecer o interesse dele no inquérito: art. **344**.
+:::
+
+| Conduta | Artigo |
+|---|---|
+| **ameaça** a testemunha para que minta | **344** |
+| **paga** a testemunha para que minta | **343** |
+| **pede** à testemunha que minta, sem ameaça nem vantagem | participação no **342** |
+| ameaça **sem ligação** com processo | **147** |
+| ordena violência contra testemunha para embaraçar processo sobre **organização criminosa** | Lei 12.850/2013, art. **21-A**: 4 a 12 anos, e multa |
+
+:::cp me
+Investigado ameaça de morte a testemunha para que não o reconheça no inquérito policial. Ela o reconhece mesmo assim. O crime do art. 344
+a) ficou na tentativa, pois o reconhecimento ocorreu.
+b) não existe, pois inquérito não é processo judicial.
+c) foi absorvido pelo crime de ameaça.
+d) está consumado, por ser formal.
+e) exige queixa da testemunha.
+= D | A lei menciona processo policial, e a finalidade não precisa ser alcançada. Basta usar a grave ameaça para favorecer interesse próprio ou alheio.
+:::
+
+# Justiça pelas próprias mãos
+
+:::doc Código Penal, art. 345
+Art. 345 - **Fazer justiça pelas próprias mãos**, para satisfazer pretensão, **embora legítima**, **salvo quando a lei o permite**: Pena - detenção, de quinze dias a um mês, ou multa, além da pena correspondente à violência. Parágrafo único - Se **não há emprego de violência**, somente se procede mediante **queixa**.
+:::
+
+O nome do crime é **exercício arbitrário das próprias razões**. O agente **acredita ter** um direito e o cobra sem o Judiciário. Se a pretensão é legítima, tanto melhor para ele em uma ação civil. No Penal, o problema é o **modo**.
+
+| Situação | Crime |
+|---|---|
+| pega o bem do devedor para **quitar dívida** que poderia cobrar em juízo | **345** |
+| pega o bem **sem** ter direito algum | **furto** ou **roubo** |
+| ameaça para receber vantagem **indevida** | **extorsão**, art. 158 |
+| retoma a posse **logo** após a invasão, com meios moderados | **permitido** pelo Código Civil, art. 1.210, § 1º |
+
+:::juris Consuma-se com o meio arbitrário
+No **REsp 1.860.791**, julgado em 9/2/2021, a Sexta Turma do STJ decidiu que o crime é **formal** (Informativo 685). No caso, o credor puxou a devedora pelo braço e pelo cabelo para tomar-lhe o celular, e ela fugiu com o aparelho. O crime estava **consumado**, mesmo sem a satisfação da dívida.
+:::
+
+| Houve violência? | Ação penal |
+|---|---|
+| **sim** | pública **incondicionada** |
+| **não** | **privada**, por queixa |
+
+:::pegadinha Dívida que a Justiça não cobra
+O art. 345 supõe uma pretensão que poderia ser levada ao Judiciário. Quem toma o celular à força para cobrar dívida de **droga** não tem ação possível para esse crédito. Nessa situação, a conduta se aproxima do **roubo** ou da **extorsão**.
+:::
+
+:::cp ce
+Se o credor não consegue tomar o bem do devedor, o exercício arbitrário das próprias razões fica na forma tentada, segundo a Sexta Turma do STJ.
+= E | Errado. No REsp 1.860.791, o STJ considerou o crime formal. Ele se consuma com o emprego do meio arbitrário, mesmo sem a satisfação da pretensão.
+:::
+
+# A coisa própria em poder de terceiro
+
+:::doc Código Penal, art. 346
+Art. 346 - **Tirar, suprimir, destruir ou danificar** coisa **própria**, que se acha em poder de **terceiro** por **determinação judicial** ou **convenção**: Pena - detenção, de seis meses a dois anos, e multa.
+:::
+
+O dono não pode furtar o que é seu, porque o furto exige coisa **alheia**. O art. 346 cobre essa lacuna.
+
+:::exemplo O relógio penhorado
+**Célia** entregou um relógio em garantia de empréstimo, por contrato de penhor. Sem pagar, vai à casa do credor e retira o relógio escondida. O bem é **dela** e estava com terceiro por **convenção**: art. **346**. Se o relógio fosse do credor, seria furto.
+:::
+
+Aqui não há exigência de cobrar dívida nem de fazer justiça. Basta violar a situação criada por **contrato** ou por **ordem do juiz**. A ação penal é **pública incondicionada**.
+
+:::cp ce
+O proprietário que retira, às escondidas, bem seu que estava em poder do credor por contrato de penhor pratica furto.
+= E | Errado. O furto exige coisa alheia. A retirada de coisa própria em poder de terceiro por convenção é o crime do art. 346.
+:::
+
+# Fraude processual
+
+:::doc Código Penal, art. 347
+Art. 347 - **Inovar artificiosamente**, na pendência de processo **civil ou administrativo**, o estado de **lugar, de coisa ou de pessoa**, com o fim de induzir a erro o **juiz ou o perito**: Pena - detenção, de três meses a dois anos, e multa. Parágrafo único - Se a inovação se destina a produzir efeito em processo **penal**, ainda que **não iniciado**, as penas aplicam-se em **dobro**.
+:::
+
+| Estado alterado | Exemplo |
+|---|---|
+| **lugar** | lavar o piso com sangue, mover móveis |
+| **coisa** | trocar a arma, apagar mensagens |
+| **pessoa** | alterar a aparência para enganar o perito |
+
+"**Artificiosamente**" quer dizer com ardil, para **enganar**. Quem limpa a casa sem saber que ali houve crime não frauda nada.
+
+| | Caput | Parágrafo único |
+|---|---|---|
+| **processo** | civil ou administrativo | **penal** |
+| **precisa já existir?** | **sim** | **não** |
+| **pena** | 3 meses a 2 anos, e multa | em **dobro** |
+
+O crime é **formal**: não importa se o juiz ou o perito foi enganado.
+
+## O autor do crime que esconde os vestígios
+
+A pessoa não é obrigada a produzir prova contra si. Discute-se até onde essa garantia cobre a **alteração** da cena.
+
+:::juris Limpar o local: caso empatado no STF
+No **HC 88.733**, de São Paulo, julgado em 17/10/2006, a Segunda Turma do STF retirou da pronúncia a **fraude processual** imputada a quem respondia também por **ocultação de cadáver**. Entendeu-se que a limpeza do local integrava o mesmo caminho do crime. O resultado saiu por **empate**, favorável ao réu (Informativo 445).
+:::
+
+O julgado não cria imunidade geral. **Calar** é um direito. **Montar** uma cena falsa, com arma plantada ou inocente incriminado, vai além do silêncio.
+
+## Normas especiais
+
+| Quem e onde | Norma | Pena |
+|---|---|---|
+| **agente público**, para fugir de responsabilidade, responsabilizar alguém criminalmente ou agravar-lhe a situação | Lei 13.869/2019, art. **23** | detenção de **1 a 4 anos**, e multa |
+| sinistro de trânsito **com vítima** | CTB, art. **312** | detenção de 6 meses a 1 ano, ou multa |
+| qualquer pessoa, nos demais casos | CP, art. **347** | 3 meses a 2 anos, e multa, ou o **dobro** |
+
+:::atencao Cena de ocorrência com resultado grave
+Isole, afaste curiosos e **não mexa**. Se foi preciso mover a vítima para socorro, registre **o que** foi movido, **por quem** e **por quê**: socorrer não é fraudar. Nunca recolha estojos, troque objetos de lugar ou "arrume" a posição da arma. A boa intenção de facilitar a perícia produz o efeito contrário, e a alteração dolosa pelo agente público cai na **Lei de Abuso de Autoridade**.
+:::
+
+:::cp me
+Policial, depois de disparo irregular, coloca uma arma ao lado da pessoa ferida para simular confronto e livrar-se de responsabilidade. Pela norma especial, aplica-se
+a) o art. 347, caput, do Código Penal.
+b) o art. 23 da Lei 13.869/2019.
+c) o art. 312 do Código de Trânsito Brasileiro.
+d) o art. 340 do Código Penal.
+e) o art. 345 do Código Penal.
+= B | O art. 23 pune o agente público que inova artificiosamente o estado de lugar, coisa ou pessoa para eximir-se de responsabilidade. Outros crimes podem ser somados, conforme o caso.
+:::
+
+# Resumo em pontos-chave
+
+- **344**: violência ou grave ameaça ligada a **processo**; crime **formal**.
+- **+1/3 até a metade**: processo sobre crime **sexual**.
+- **345**: pretensão **legítima**, meio **ilegítimo**; formal.
+- Sem violência no 345: **queixa**.
+- **346**: coisa **própria** em poder de **terceiro**.
+- **347**: inovar com ardil; **dobro** no processo **penal**, mesmo não iniciado.
+- Agente público: **Lei 13.869, art. 23**. Trânsito: **CTB, 312**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A fraude destinada a produzir efeito em processo penal só é punida se a ação penal já tiver sido iniciada.
+= E | Errado. O parágrafo único do art. 347 alcança o processo penal ainda que não iniciado e aplica as penas em dobro.
+:::
+
+:::cp me
+Credor entra na garagem do devedor, sem violência, e leva a bicicleta dele para compensar dívida vencida e documentada. Quanto ao art. 345 do Código Penal, a ação penal é
+a) privada, mediante queixa.
+b) pública incondicionada.
+c) pública condicionada a representação.
+d) pública condicionada a requisição do juiz.
+e) inexistente, pois a dívida era legítima.
+= A | A legitimidade da pretensão não autoriza a justiça pelas próprias mãos. Sem emprego de violência, o parágrafo único exige queixa.
+:::
+
+:::cp ce
+Na coação no curso do processo, a pena da violência é somada à do art. 344.
+= C | Certo. O preceito secundário prevê reclusão de um a quatro anos, e multa, além da pena correspondente à violência.
+:::
+
+:::cp ce
+A coação contra vítima em processo sobre crime contra a dignidade sexual tem a pena aumentada de um terço até a metade.
+= C | Certo. O aumento foi incluído no parágrafo único do art. 344 pela Lei 14.245/2021.
+:::
+
+:::cp me
+Motorista envolvido em sinistro com vítima troca de lugar com o passageiro e altera a posição do veículo para enganar o perito. A norma especial quanto à alteração da cena é
+a) o art. 347, parágrafo único, do Código Penal.
+b) o art. 23 da Lei 13.869/2019.
+c) o art. 344 do Código Penal.
+d) o art. 346 do Código Penal.
+e) o art. 312 do Código de Trânsito Brasileiro.
+= E | O art. 312 do CTB trata da inovação artificiosa em sinistro automobilístico com vítima, para enganar o agente policial, o perito ou o juiz.
+:::
+
+:::cp ce
+O possuidor que retoma imediatamente o bem esbulhado, com meios proporcionais, na forma do Código Civil, não comete exercício arbitrário das próprias razões.
+= C | Certo. O art. 345 ressalva os casos em que a lei permite. O art. 1.210, § 1º, do Código Civil autoriza a defesa imediata e moderada da posse.
+:::
+
+:::cp me
+Para que a testemunha mude o depoimento, o réu lhe envia mensagens com fotos da casa dela e a frase "sei onde você mora". A testemunha denuncia o fato e confirma o que viu. A conduta do réu corresponde
+a) à coação no curso do processo, tentada.
+b) à corrupção ativa de testemunha.
+c) à coação no curso do processo, consumada.
+d) ao exercício arbitrário das próprias razões.
+e) à fraude processual.
+= C | A mensagem traz grave ameaça dirigida a testemunha, com o fim de favorecer interesse do réu. O crime é formal e dispensa a mudança do depoimento (art. 344).
+:::
+
+:::cp ce
+Quem altera o estado de um lugar por simples limpeza, sem saber que ali houve crime nem pretender enganar juiz ou perito, não pratica fraude processual.
+= C | Certo. O art. 347 exige inovação artificiosa e a finalidade de induzir a erro o juiz ou o perito. Sem esse dolo, não há crime.
+:::

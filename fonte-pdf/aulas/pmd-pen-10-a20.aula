@@ -1,0 +1,221 @@
+---
+id: pmd-pen-10-a20
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 20
+total: 28
+rotulo: Aula
+titulo: Arts. 339 a 341: denunciação caluniosa e as falsas comunicações
+tempo: 60
+objetivos: Aplicar cada elemento da denunciação caluniosa ; Exigir a certeza da inocência ; Diferenciar os arts. 339, 340 e 341 e a calúnia ; Calcular aumento e diminuição de pena
+cobre: 975-10:20
+---
+# Introdução
+
+Uma mulher criou um perfil falso, mandou ofensas para **si mesma** e foi à polícia reclamar das ofensas que tinha escrito, apontando outra pessoa como autora. A investigação chegou à rede de internet do trabalho da própria reclamante. O caso é real, foi julgado no Distrito Federal em 2026 e tem nome no Código: **denunciação caluniosa**.
+
+A aula compara três formas de enganar a Justiça: arts. **339**, **340** e **341**. O foco está na primeira, a mais grave. As outras duas são aprofundadas na aula seguinte. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **339**: provoca **procedimento** contra **alguém** que **sabe inocente**. Reclusão de **2 a 8 anos**, e multa.
+- **340**: comunica fato que **não ocorreu**, **sem** apontar pessoa certa.
+- **341**: acusa **a si mesmo**.
+- **+1/6**: anonimato ou nome suposto. **Metade**: imputação de **contravenção**.
+- Exige **dolo direto**: a dúvida não basta.
+:::
+
+# A denunciação caluniosa
+
+:::doc Código Penal, art. 339 (redação da Lei 14.110/2020)
+Art. 339. **Dar causa** à instauração de **inquérito policial**, de **procedimento investigatório criminal**, de **processo judicial**, de **processo administrativo disciplinar**, de **inquérito civil** ou de **ação de improbidade administrativa** contra alguém, imputando-lhe **crime, infração ético-disciplinar ou ato ímprobo** de que o sabe **inocente**: Pena - reclusão, de dois a oito anos, e multa.
+:::
+
+| Elemento | Conteúdo |
+|---|---|
+| **dar causa** | provocar, direta ou indiretamente |
+| **procedimento** | um dos **seis** da lista |
+| **contra alguém** | pessoa **determinada** ou identificável |
+| **imputação** | crime, infração ético-disciplinar ou ato ímprobo |
+| **de que o sabe inocente** | **certeza** da falsidade |
+
+A lista tem limite. A redação anterior falava em "investigação administrativa", expressão larga. Desde **2020**, a lei exige **processo administrativo disciplinar**. Uma simples apuração preliminar, sem procedimento da lista, não completa o tipo.
+
+A inocência pode existir de **duas** formas: o fato **não aconteceu**, ou aconteceu, mas o autor foi **outro**.
+
+:::exemplo O furto existiu, o ladrão era outro
+O celular de **Bianca** foi furtado por um desconhecido. Ela viu o rosto dele. Mesmo assim, aponta **Valdir**, com quem brigou, e o inquérito é aberto contra ele. O furto é verdadeiro, e a acusação é falsa. Denunciação caluniosa, porque Valdir é **inocente**, e ela **sabe**.
+:::
+
+:::cp me
+Em relação à denunciação caluniosa, a imputação falsa pode recair sobre
+a) crime hediondo, apenas.
+b) qualquer fato ofensivo à reputação.
+c) infração de trânsito ou dívida civil.
+d) crime, infração ético-disciplinar ou ato ímprobo.
+e) crime, desde que punido com reclusão.
+= D | São os três objetos do art. 339, na redação da Lei 14.110/2020. A contravenção também é alcançada, com pena diminuída de metade pelo § 2º.
+:::
+
+# O dolo
+
+A expressão "de que o **sabe** inocente" pede **dolo direto**. Suspeitar, errar ou exagerar não realiza o tipo.
+
+:::juris Denúncia diferente da realidade não basta
+No **Inq 3.133**, do Acre, julgado em 5/8/2014, a Primeira Turma do STF afirmou que é preciso demonstrar o **dolo direto** de imputar crime a quem se sabe inocente (Informativo 753). O arquivamento da investigação, sozinho, não torna ilícita a comunicação feita à autoridade. A Segunda Turma já exigira dolo direto, e não eventual, no **HC 106.466**, de São Paulo, em 14/2/2012.
+:::
+
+| Estado de espírito de quem comunica | Art. 339 |
+|---|---|
+| tem **certeza** da inocência | **sim** |
+| **acredita** na culpa, por engano | não |
+| está em **dúvida** e resolve contar | não |
+| foi **descuidado** ao verificar | não |
+
+Essa exigência protege quem procura a polícia de **boa-fé**. Sem ela, toda vítima cuja denúncia não fosse provada passaria a ré.
+
+:::pegadinha Absolvição não cria crime da vítima
+Réu absolvido por falta de provas não significa vítima mentirosa. A absolvição por dúvida só informa que a prova não bastou. Para o art. 339, é preciso provar que a pessoa **sabia** da inocência.
+:::
+
+:::cp ce
+A vítima que reconhece por engano, de boa-fé, uma pessoa inocente e dá causa a inquérito contra ela pratica denunciação caluniosa.
+= E | Errado. Falta o conhecimento da inocência. O tipo exige dolo direto, e o erro sincero o afasta.
+:::
+
+# Consumação
+
+O crime se consuma com a **instauração** do procedimento. Antes dela, a comunicação falsa que não vingou pode ficar na **tentativa**.
+
+:::juris Representação arquivada: tentativa
+A 1ª Turma Criminal do TJDFT manteve a condenação de um **advogado** que acusou uma juíza de abuso de autoridade, por reclamação à Corregedoria, sabendo que a acusação era falsa. A Corregedoria não viu falta funcional. A condenação foi por denunciação caluniosa **tentada** (processo 0731793-38.2023.8.07.0001, noticiado em 11/9/2026).
+:::
+
+:::juris O perfil falso
+No caso da introdução, a ré registrou ocorrências e apresentou queixa-crime contra a vítima inocente. A 2ª Turma Criminal do TJDFT manteve a pena de **2 anos, 4 meses e 15 dias**, em regime aberto, substituída por restritivas de direitos. Os três crimes foram tratados como **continuados** (processo 0701451-55.2025.8.07.0007, noticiado em 2/10/2026).
+:::
+
+O processo por denunciação caluniosa costuma **aguardar** a definição sobre o fato imputado. A cautela é lógica: antes de punir quem acusou, convém saber se o acusado era mesmo inocente.
+
+# Aumento e diminuição
+
+| Situação | Efeito |
+|---|---|
+| **anonimato** ou **nome suposto** (§ 1º) | **+1/6** |
+| imputação de **contravenção** (§ 2º) | pena diminuída de **metade** |
+
+:::exemplo Ligação sem nome
+**Célia** liga para o canal de denúncias, não se identifica e atribui tráfico ao vizinho, sabendo que ele não vende nada. A polícia instaura inquérito contra ele. Denunciação caluniosa **com** o aumento do **anonimato**. Se a acusação falsa fosse de explorar **jogo do bicho**, contravenção, a pena seria também **diminuída** de metade.
+:::
+
+:::cp me
+Uma pessoa, usando nome falso, dá causa a inquérito contra o vizinho, que sabe ser inocente, por suposto estelionato. A pena da denunciação caluniosa será
+a) aumentada de um sexto.
+b) aumentada de um terço.
+c) diminuída de metade.
+d) aplicada em dobro.
+e) a do caput, sem alteração.
+= A | O § 1º do art. 339 aumenta a pena de sexta parte quando o agente usa anonimato ou nome suposto. A redução de metade só vale para imputação de contravenção.
+:::
+
+# As quatro mentiras
+
+| | Denunciação caluniosa | Comunicação falsa | Autoacusação falsa | Calúnia |
+|---|---|---|---|---|
+| **artigo** | **339** | **340** | **341** | **138** |
+| **pessoa apontada** | outra, **determinada** | **ninguém** determinado | **ele mesmo** | outra, determinada |
+| **fato** | crime, falta disciplinar, ato ímprobo | crime ou contravenção **inexistente** | crime inexistente ou **de outro** | **crime** |
+| **resultado** | **procedimento** instaurado | **ação** da autoridade | acusação feita à autoridade | ofensa à **honra** |
+| **pena** | 2 a 8 anos, e multa | 1 a 6 meses, ou multa | 3 meses a 2 anos, ou multa | 6 meses a 2 anos, e multa |
+
+Quem provoca o inquérito com uma acusação falsa também ofende a honra do acusado. Prevalece o entendimento de que a denunciação caluniosa **absorve** a calúnia contida na mesma acusação.
+
+:::exemplo Mesmo carro, quatro histórias
+**História 1**: "Roubaram meu carro", diz quem o vendeu em segredo: **340**. **História 2**: "Foi o Durval que roubou", sabendo que é mentira, e Durval passa a ser investigado: **339**. **História 3**: "Fui eu que atropelei", diz o pai para livrar o filho: **341**. **História 4**: "O Durval é ladrão, roubou um carro ontem", conta no grupo do condomínio, sabendo que é falso: **138**.
+:::
+
+## Normas especiais
+
+| Situação | Norma |
+|---|---|
+| **colaborador** que imputa crime falsamente, a pretexto de colaborar | Lei 12.850/2013, art. **19**: 1 a 4 anos, e multa |
+| falsa acusação com **finalidade eleitoral** | Código Eleitoral, art. **326-A** |
+| crime sujeito à **jurisdição militar** | CPM, art. **343**: reclusão de 2 a 8 anos |
+
+:::atencao Acusação contra o próprio policial
+O cidadão tem o direito de representar contra a abordagem que considera irregular. Representação **improcedente** não é, por si, denunciação caluniosa. O caminho correto é responder à apuração com **relatório, imagens e testemunhas**. Se ficar provado que a pessoa **sabia** da falsidade, a autoridade competente avalia o art. 339. Ameaçar o cidadão com processo para ele desistir da queixa é outro problema, e bem maior.
+:::
+
+# Resumo em pontos-chave
+
+- **339**: **dar causa** a procedimento contra quem **sabe inocente**.
+- Lista: inquérito policial, PIC, processo judicial, PAD, inquérito civil, ação de improbidade.
+- Imputação: **crime**, **infração ético-disciplinar** ou **ato ímprobo**.
+- **Dolo direto**. Dúvida e erro afastam o crime.
+- **+1/6**: anonimato ou nome suposto. **Metade**: contravenção.
+- Consuma com a **instauração**; cabe **tentativa**.
+- **340**: sem apontar pessoa. **341**: contra si mesmo.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A instauração de processo administrativo disciplinar contra servidor, por falsa imputação de infração ético-disciplinar feita por quem o sabe inocente, pode configurar denunciação caluniosa.
+= C | Certo. O processo administrativo disciplinar e a infração ético-disciplinar constam do art. 339, na redação da Lei 14.110/2020.
+:::
+
+:::cp ce
+O dolo eventual, caracterizado pela dúvida sobre a culpa do acusado, é suficiente para a denunciação caluniosa.
+= E | Errado. O STF exige dolo direto. O tipo fala em imputar fato de que o agente sabe a pessoa inocente.
+:::
+
+:::cp me
+Mulher espalha entre colegas, sem procurar qualquer autoridade, que o chefe furtou dinheiro da empresa, sabendo que é mentira. Nenhum procedimento foi aberto. A conduta corresponde a
+a) denunciação caluniosa.
+b) calúnia.
+c) comunicação falsa de crime.
+d) autoacusação falsa.
+e) difamação.
+= B | Houve imputação falsa de crime a pessoa determinada, com ofensa à honra (art. 138). Sem provocar procedimento, não se completa o art. 339.
+:::
+
+:::cp ce
+A denunciação caluniosa exige que o fato imputado nunca tenha ocorrido.
+= E | Errado. O fato pode ter ocorrido, com outro autor. O essencial é que a pessoa acusada seja inocente e que o agente saiba disso.
+:::
+
+:::cp me
+Quanto à falsa imputação de contravenção penal que dá causa a investigação contra pessoa sabidamente inocente, a pena da denunciação caluniosa é
+a) diminuída de um terço.
+b) aumentada de um sexto.
+c) diminuída de metade.
+d) substituída por prisão simples.
+e) afastada, por atipicidade.
+= C | A regra está no § 2º do art. 339. A menor gravidade da imputação reduz a pena, sem afastar o crime.
+:::
+
+:::cp ce
+A autoacusação falsa difere da denunciação caluniosa porque, nela, o agente atribui o crime a si mesmo.
+= C | Certo. No art. 341, a pessoa se acusa de crime inexistente ou praticado por outrem. No art. 339, acusa terceiro que sabe inocente.
+:::
+
+:::cp me
+Entre os procedimentos abaixo, NÃO consta da lista do art. 339 do Código Penal, na redação da Lei 14.110/2020,
+a) o inquérito civil.
+b) o procedimento investigatório criminal.
+c) a ação de improbidade administrativa.
+d) o processo judicial.
+e) a sindicância preliminar sem caráter de processo administrativo disciplinar.
+= E | A lei trocou a expressão ampla investigação administrativa por processo administrativo disciplinar. Os demais procedimentos aparecem no texto do artigo.
+:::
+
+:::cp ce
+O arquivamento do inquérito, por si só, comprova que o comunicante praticou denunciação caluniosa.
+= E | Errado. O arquivamento pode resultar de falta de provas. É necessário demonstrar que a pessoa sabia da inocência de quem acusou, conforme o STF no Inq 3.133.
+:::

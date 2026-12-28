@@ -1,0 +1,224 @@
+---
+id: pmd-pen-10-a24
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 24
+total: 28
+rotulo: Aula
+titulo: Arts. 348 e 349: favorecimento pessoal e real
+tempo: 60
+objetivos: Diferenciar o auxílio à pessoa do auxílio ao proveito do crime ; Aplicar a isenção de pena dos parentes ; Separar favorecimento, participação e receptação ; Reconhecer o que fica fora do art. 348
+cobre: 975-10:24
+---
+# Introdução
+
+O primo liga às duas da manhã: "Fiz uma besteira, a polícia está atrás de mim, posso dormir aí?". Minutos depois, outra mensagem: "E guarda esta mochila também". Quem diz sim ao primeiro pedido e quem diz sim ao segundo ajudam a **mesma pessoa**, mas cometem crimes **diferentes**.
+
+O art. **348** pune quem ajuda o **autor** a escapar. O art. **349** pune quem ajuda a manter seguro o **proveito**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Pessoal** (348): auxilia a **pessoa** a fugir da autoridade. **Real** (349): protege a **coisa**, o proveito.
+- 348: detenção de **1 a 6 meses**, e multa. Sem reclusão no crime anterior: **15 dias a 3 meses**, e multa.
+- **Isenção** no 348: ascendente, descendente, cônjuge ou irmão. No **349, não há** isenção.
+- Ajuda prometida **antes** do crime: **participação**, não favorecimento.
+- Guardar a coisa para **lucrar** com ela: examine a **receptação**.
+:::
+
+# Favorecimento pessoal
+
+:::doc Código Penal, art. 348
+Art. 348 - **Auxiliar** a subtrair-se à **ação de autoridade pública** autor de crime a que é cominada pena de **reclusão**: Pena - detenção, de um a seis meses, e multa.[[br]]§ 1º - Se ao crime **não** é cominada pena de reclusão: Pena - detenção, de quinze dias a três meses, e multa.[[br]]§ 2º - Se quem presta o auxílio é **ascendente, descendente, cônjuge ou irmão** do criminoso, fica **isento de pena**.
+:::
+
+O núcleo é **auxiliar**, ou seja, prestar ajuda concreta. São exemplos: esconder a pessoa em casa, dar carona para fora da cidade, emprestar documento ou avisar que a viatura está chegando. A autoridade pública de que se foge pode ser **policial, judicial ou administrativa**.
+
+| Elemento | O que conferir |
+|---|---|
+| quem recebe a ajuda | **autor de crime**; quem só praticou **contravenção** fica fora |
+| momento da ajuda | **depois** do crime anterior e sem combinação prévia |
+| finalidade | subtrair-se à **ação da autoridade** |
+| conhecimento | o agente **sabe** que ajuda alguém procurado por crime |
+| consumação | quando a pessoa **consegue** escapar, ainda que por pouco tempo; se o auxílio falha, há tentativa |
+
+Não é preciso condenação anterior nem mandado expedido. É possível favorecer quem acabou de praticar o fato e foge do flagrante.
+
+:::exemplo Carona com destino certo
+Durval assalta um mercado sozinho e corre até a casa de Everton, que nada sabia. Conta o que fez e pede carona. Everton o esconde no porta-malas e passa pela barreira policial. O roubo tem pena de **reclusão**: Everton responde pelo art. **348, caput**. Não responde pelo roubo, que já estava **consumado** quando ele entrou na história.
+:::
+
+:::cp me
+Sem ajuste anterior, amigo esconde em casa o autor de um roubo recém-praticado, para que a polícia não o encontre. O amigo responde por
+a) favorecimento pessoal.
+b) favorecimento real.
+c) roubo, como partícipe.
+d) receptação.
+e) facilitação de fuga de preso.
+= A | A ajuda foi dada à pessoa, depois do crime e sem combinação prévia: art. 348. B protege o proveito, e E exige pessoa legalmente presa.
+:::
+
+# A pena depende do crime anterior
+
+O art. 348 olha para a **espécie** da pena prevista em lei para o crime do favorecido, e não para a pena que ele recebeu ou receberá.
+
+| Crime de quem foge | Pena prevista | Quem ajuda responde por |
+|---|---|---|
+| **roubo**, **furto**, **estelionato** | reclusão | 348, **caput**: 1 a 6 meses, e multa |
+| **ameaça**, **resistência** simples | detenção | 348, **§ 1º**: 15 dias a 3 meses, e multa |
+| **vias de fato** (contravenção) | prisão simples | não há favorecimento pessoal |
+
+As duas formas têm pena máxima inferior a dois anos. São infrações de **menor potencial ofensivo**, com termo circunstanciado e competência do Juizado Especial Criminal (Lei nº 9.099/1995, arts. 61 e 69).
+
+# A isenção dos parentes
+
+A lei não exige que a mãe escolha entre o filho e a polícia. Se o auxílio vem de **ascendente, descendente, cônjuge ou irmão**, o agente fica **isento de pena**.
+
+- A relação familiar é com o **criminoso**, não com a vítima.
+- O texto não inclui **primo, tio, sobrinho, cunhado, sogro** nem **amigo**.
+- O texto fala em **cônjuge**. A doutrina majoritária estende a isenção ao **companheiro** em união estável, por analogia favorável ao réu.
+- A isenção é **pessoal**: o vizinho que ajuda junto com a mãe responde normalmente.
+
+:::pegadinha A isenção não acompanha a mochila
+O § 2º está no art. **348**. O art. **349** não tem regra parecida. A mãe que **esconde o filho** fica isenta. A mãe que **esconde o dinheiro roubado** pelo filho, para garantir que ele fique com o valor, pode responder por favorecimento **real**.
+:::
+
+:::cp ce
+O irmão que esconde o autor de um roubo para evitar a prisão fica isento de pena quanto ao favorecimento pessoal.
+= C | Certo. O irmão consta do § 2º do art. 348, ao lado de ascendente, descendente e cônjuge.
+:::
+
+:::cp ce
+A isenção de pena do art. 348 beneficia expressamente o primo do criminoso.
+= E | Errado. A lista legal traz ascendente, descendente, cônjuge ou irmão. O primo não aparece nela.
+:::
+
+# O que não é favorecimento pessoal
+
+| Situação | Enquadramento |
+|---|---|
+| prometer esconderijo **antes** do roubo | **participação** no roubo: a promessa encoraja o autor |
+| ajudar **preso** a fugir da custódia | art. **351** |
+| advogado que **orienta** o cliente dentro da lei e mantém o sigilo | exercício profissional, sem crime |
+| advogado que **esconde** o cliente no sítio | sai da defesa técnica: pode haver art. **348** |
+| policial que, por dinheiro, deixa o procurado passar | **corrupção passiva**, conforme os fatos |
+
+Sobre o **morador** que apenas se recusa a abrir a porta, separe as normas. O art. **293** do CPP manda **intimá-lo** a entregar a pessoa procurada. Se ele se negar e o réu estiver oculto ali, será levado à presença da autoridade, "para que se proceda contra ele como for de direito". A lei não afirma que toda recusa é favorecimento: é preciso verificar se houve **auxílio** consciente. A entrada forçada também segue regras próprias, com mandado e durante o dia, salvo as exceções constitucionais.
+
+:::atencao Na ocorrência
+Registre **o que** a pessoa fez para ajudar, **quando** soube do crime e **qual** é o parentesco com o procurado. "Conivente" é adjetivo, não descrição. "Informou à guarnição que o autor havia saído, embora o tivesse trancado no quarto dos fundos" permite o enquadramento.
+:::
+
+:::cp me
+Antes do furto, Valdir promete ao autor que o esconderá em sua chácara depois da ação, e a promessa o encoraja a agir. Executado o furto, Valdir cumpre o combinado. Ele deve responder, em princípio, por
+a) favorecimento pessoal, com pena integral.
+b) favorecimento pessoal, com isenção de pena.
+c) furto, como partícipe.
+d) favorecimento real.
+e) evasão mediante violência.
+= C | A promessa anterior contribuiu para o próprio furto. O favorecimento pressupõe ajuda surgida depois, por quem não participou do crime.
+:::
+
+# Favorecimento real
+
+:::doc Código Penal, art. 349
+Art. 349 - Prestar a criminoso, **fora dos casos de coautoria ou de receptação**, auxílio destinado a tornar seguro o **proveito do crime**: Pena - detenção, de um a seis meses, e multa.
+:::
+
+"Real" vem do latim "res", coisa. O auxílio serve para que o criminoso **não perca** o que ganhou: esconder dinheiro, guardar joias ou transportar o bem para lugar seguro, no interesse **dele**.
+
+O crime é **formal**: basta prestar o auxílio com a finalidade de tornar seguro o proveito. Se a polícia encontra a mochila no dia seguinte, o favorecimento já está consumado. A infração anterior precisa ser **crime**; a lei não menciona contravenção.
+
+## Favorecimento real ou receptação
+
+| Ponto | Favorecimento real (349) | Receptação (180) |
+|---|---|---|
+| interesse | do **próprio criminoso** | **próprio** ou de **terceiro**, que não o autor do crime |
+| objetivo | tornar **seguro** o proveito | obter **vantagem** com a coisa |
+| pena | detenção de **1 a 6 meses**, e multa | reclusão de **2 a 6 anos**, e multa |
+| natureza | contra a administração da **Justiça** | contra o **patrimônio** |
+
+A pena da receptação simples vem da Lei nº **15.397/2026**. A distância entre as duas mostra por que a **finalidade** precisa estar clara na narrativa.
+
+:::exemplo O mesmo notebook, dois crimes
+Márcio furta um notebook. **Primeira história**: pede a Célia que o guarde até a poeira baixar, e ela aceita só para ajudar o amigo. Temos favorecimento **real**. **Segunda história**: Célia compra o notebook por um valor irrisório, sabendo do furto, para usar no trabalho. Temos **receptação**. O objeto é o mesmo; o interesse mudou.
+:::
+
+:::cp me
+Sabendo da origem criminosa, uma mulher guarda em seu armário o dinheiro roubado por um amigo, só para que ele não o perca e sem ganhar nada. O crime é
+a) receptação, em proveito próprio.
+b) favorecimento pessoal.
+c) roubo, em coautoria.
+d) peculato-apropriação.
+e) favorecimento real.
+= E | O auxílio, posterior ao roubo, destina-se a tornar seguro o proveito em favor do criminoso: art. 349. A exige interesse próprio ou de terceiro.
+:::
+
+# Quadro final de comparação
+
+| Pergunta | 348, pessoal | 349, real |
+|---|---|---|
+| O que se protege da autoridade? | a **pessoa** do autor | o **proveito** do crime |
+| Crime anterior sem reclusão muda a pena? | **sim** (§ 1º) | **não** |
+| Parente próximo é isento? | **sim** (§ 2º) | **não** |
+| Consumação | com o **êxito**, mesmo breve | com a **prestação** do auxílio |
+| Coautor do crime anterior responde? | não | não |
+
+Se a ajuda envolve facção, milícia ou grupo do gênero, confira as leis especiais. A Lei nº **15.358/2026** pune, no art. 3º, quem apoia organização criminosa ultraviolenta, com pena de reclusão de **12 a 20 anos**, e multa.
+
+# Resumo em pontos-chave
+
+- **348**: ajudar o **autor de crime** a escapar da autoridade.
+- Crime anterior com **reclusão**: 1 a 6 meses. **Sem** reclusão: 15 dias a 3 meses. Sempre com multa.
+- Isentos no 348: **ascendente, descendente, cônjuge e irmão**.
+- **349**: tornar seguro o **proveito**; não há isenção familiar.
+- Promessa **anterior** que estimula o crime: **participação**.
+- Interesse próprio ou de terceiro na coisa: **receptação**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O favorecimento pessoal exige condenação definitiva da pessoa auxiliada.
+= E | Errado. A lei fala em autor de crime e em subtração à ação da autoridade. A ajuda pode ocorrer logo após o fato, antes de qualquer processo.
+:::
+
+:::cp ce
+No favorecimento real, o auxílio tem por finalidade tornar seguro o proveito do crime.
+= C | Certo. É o texto do art. 349, que ressalva os casos de coautoria e de receptação.
+:::
+
+:::cp me
+Uma pessoa auxilia o autor de crime punido somente com detenção a escapar da polícia. A consequência é
+a) atipicidade, pois só há crime se a pena anterior for de reclusão.
+b) favorecimento real, com a mesma pena.
+c) isenção de pena, por qualquer que seja o auxiliador.
+d) favorecimento pessoal, com pena menor que a do caput.
+e) receptação culposa.
+= D | O § 1º do art. 348 cuida do crime sem pena de reclusão: detenção de 15 dias a 3 meses, e multa.
+:::
+
+:::cp ce
+A mãe que oculta o produto do roubo para garantir ao filho a posse do dinheiro está isenta de pena pela regra do art. 349.
+= E | Errado. O art. 349 não prevê isenção para familiares. A regra existe apenas no favorecimento pessoal.
+:::
+
+:::cp ce
+Auxiliar quem praticou somente contravenção penal a fugir da polícia não configura favorecimento pessoal.
+= C | Certo. O art. 348 exige autor de crime. A contravenção não foi incluída, e a lei penal não pode ser ampliada contra o réu.
+:::
+
+:::cp me
+Assinale a alternativa que apresenta diferença correta entre os dois favorecimentos.
+a) O pessoal só pode ser praticado por parente; o real, só por estranho.
+b) O pessoal ajuda o autor a escapar; o real protege o proveito do crime.
+c) O pessoal ocorre antes do crime; o real, durante a execução.
+d) O pessoal é punido com reclusão; o real, com prisão simples.
+e) O pessoal exige violência; o real exige fraude.
+= B | A distinção está no objeto da ajuda: a pessoa, no art. 348, ou a coisa, no art. 349. Ambos são punidos com detenção e multa.
+:::
