@@ -1,0 +1,236 @@
+---
+id: pmd-pen-3-a23
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 23
+total: 44
+rotulo: Aula
+titulo: Efeitos da condenação I: indenização e perda de bens
+tempo: 60
+objetivos: Classificar os efeitos da condenação ; Explicar a obrigação de indenizar o dano ; Distinguir instrumento, produto e proveito do crime ; Identificar a perda de bens equivalentes
+cobre: 975-3:23
+---
+# Introdução
+
+A pena é a parte mais visível da condenação. Junto dela vem uma bagagem que o condenado não pediu: dever de **indenizar**, perda de **bens**, perda do **cargo** e até proibição de **dirigir**. São os **efeitos da condenação**, as taxas extras que não apareciam no anúncio.
+
+Esta é a primeira de três aulas. Aqui ficam a classificação geral e o **art. 91**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Principal**: a pena. **Secundários**: o que vem com ela.
+- **Art. 91**: efeitos **genéricos** e **automáticos**.
+- **Art. 92**: efeitos **específicos**, que em regra o juiz precisa **declarar**.
+- **Instrumento** só se perde se for coisa **ilícita** por si.
+- **Produto** e **proveito** se perdem sempre, com respeito à vítima e ao terceiro de **boa-fé**.
+:::
+
+# Mapa dos efeitos
+
+| Efeito | Tipo | Exemplos |
+|---|---|---|
+| **Principal** | penal | a **pena** ou a medida de segurança do semi-imputável |
+| **Secundário penal** | dentro do direito penal | **reincidência**, revogação do sursis e do livramento |
+| **Secundário extrapenal genérico** | fora dele, em **qualquer** crime | **indenizar**, perda de **bens** (art. 91) |
+| **Secundário extrapenal específico** | fora dele, em **certos** crimes | perda do **cargo**, inabilitação para **dirigir** (art. 92) |
+
+Todos dependem de condenação **definitiva**. Enquanto couber recurso, o acusado pode ter bens **apreendidos** ou bloqueados por medida cautelar, e a **perda** só vem com o trânsito em julgado.
+
+:::exemplo Uma sentença, várias consequências
+**Cláudio** é servidor e foi condenado a **3 anos** por peculato. A **pena** é o efeito principal. Ele ainda poderá ser **reincidente** se cometer novo crime, terá de **devolver** o valor e poderá perder o **cargo**, se o juiz o declarar.
+:::
+
+:::cp ce
+A reincidência é um efeito penal secundário da condenação definitiva.
+= C | Certo. Ela surge dentro do próprio direito penal, quando a pessoa pratica novo crime depois da condenação definitiva, e agrava a segunda pena.
+:::
+
+# O art. 91
+
+:::doc Código Penal, art. 91, caput
+Art. 91 - São efeitos da condenação: I - tornar **certa** a obrigação de **indenizar** o dano causado pelo crime; II - a **perda em favor da União**, ressalvado o direito do **lesado** ou de **terceiro de boa-fé**: a) dos **instrumentos** do crime, desde que consistam em coisas cujo fabrico, alienação, uso, porte ou detenção constitua **fato ilícito**; b) do **produto** do crime ou de qualquer bem ou valor que constitua **proveito** auferido pelo agente com a prática do fato criminoso.
+:::
+
+Os efeitos do art. 91 são **automáticos**: decorrem da própria condenação, mesmo que a sentença não os mencione.
+
+# Obrigação de indenizar
+
+A vítima não precisa provar de novo, na vara cível, que o crime existiu. A condenação definitiva é **título executivo judicial**. Falta apenas discutir o **valor**.
+
+| Etapa | O que acontece |
+|---|---|
+| **Sentença penal** | fixa um **valor mínimo** de reparação (Código de Processo Penal, art. 387, IV) |
+| **Trânsito em julgado** | a vítima já pode **cobrar** esse mínimo no juízo cível (art. 63) |
+| **Liquidação** | apura o **restante** do prejuízo, se for maior |
+
+:::juris STJ, Tema 983
+Na violência contra a mulher, no âmbito **doméstico e familiar**, o juiz criminal pode fixar valor mínimo por **dano moral**, se houver **pedido expresso** da acusação ou da vítima. Não é preciso indicar a quantia nem produzir prova específica do sofrimento.
+:::
+
+:::exemplo O conserto da moto
+Um homem foi condenado por danificar a moto da vizinha. O juiz fixou o mínimo de **R$ 1.500**. O conserto total ficou em **R$ 2.300**. A vizinha executa os R$ 1.500 e pode liquidar os **R$ 800** que faltam.
+:::
+
+
+:::atencao Quem paga e até quanto
+A obrigação de indenizar pode passar aos **herdeiros** do condenado, até o limite da **herança** (Constituição, art. 5º, XLV). A pena não passa.
+:::
+
+:::cp me
+Depois do trânsito em julgado da condenação penal, a vítima que deseja receber a indenização
+a) precisa provar outra vez que o crime ocorreu.
+b) deve esperar o cumprimento integral da pena.
+c) só pode cobrar se o réu for reincidente.
+d) pode executar no juízo cível o valor mínimo fixado na sentença.
+e) perde o direito, se já recebeu proteção policial.
+= D | A condenação torna certa a obrigação de indenizar. O art. 63 do Código de Processo Penal permite a execução do valor mínimo e a apuração do restante.
+:::
+
+# Instrumento, produto e proveito
+
+| Palavra | O que é | Exemplo |
+|---|---|---|
+| **Instrumento** | coisa **usada para praticar** o crime | arma sem registro, chave falsa |
+| **Produto** | o que se obteve **diretamente** com o crime | o celular furtado, o dinheiro do roubo |
+| **Proveito** | o que veio **por meio** do produto | a moto comprada com o dinheiro do roubo |
+
+## O instrumento lícito
+
+Só se perde, pelo art. 91, o instrumento cujo fabrico, venda, uso, porte ou detenção já é **ilícito**.
+
+:::exemplo Carro e arma
+Dois homens praticaram um roubo com uma **pistola sem registro** e fugiram no **carro** regular de um deles. A **pistola** pode ser perdida como instrumento, porque possuí-la já é ilícito. O **carro**, pelo art. 91, não: ter carro não é crime.
+:::
+
+:::pegadinha Drogas têm regra mais dura
+No **tráfico**, a Constituição manda confiscar **todo bem de valor econômico** apreendido em decorrência do crime (art. 243, parágrafo único). O **STF**, no **Tema 647**, dispensou a prova de uso habitual ou de adaptação do bem. O carro lícito usado para transportar a droga **pode ser perdido**.
+:::
+
+## A arma apreendida
+
+Pelo Estatuto do Desarmamento, a arma que não interessa mais ao processo vai para o **Comando do Exército**, para **destruição** ou **doação** aos órgãos de segurança pública ou às Forças Armadas (Lei 10.826/2003, art. 25).
+
+:::cp ce
+Pela regra geral do art. 91, o automóvel regular usado na fuga de um roubo é perdido como instrumento do crime.
+= E | Errado. O dispositivo limita a perda aos instrumentos cujo fabrico, alienação, uso, porte ou detenção constitua fato ilícito. Ter um automóvel regular é lícito.
+:::
+
+# A vítima vem primeiro
+
+A perda em favor da **União** respeita o **lesado** e o **terceiro de boa-fé**.
+
+| Bem encontrado | Destino |
+|---|---|
+| celular **furtado** | volta para a **vítima** |
+| dinheiro do tráfico | **União**, por meio do Fundo Nacional Antidrogas |
+| moto comprada com dinheiro de roubo, vítimas identificadas | serve para **ressarcir** as vítimas; o que sobrar fica com a União |
+| carro **emprestado** por dono que nada sabia | volta para o **dono**, terceiro de boa-fé |
+
+:::exemplo Recuperação no turno
+Uma guarnição recupera três celulares roubados e **R$ 900** em notas. Ela não devolve os aparelhos na calçada. Apresenta tudo na delegacia, com a descrição de cada item, porque é o registro que permite **restituir** à vítima e **decretar** a perda do restante.
+:::
+
+:::cp ce
+O produto do crime pertencente à vítima deve ser perdido em favor da União.
+= E | Errado. O art. 91, II, ressalva o direito do lesado. O bem da vítima volta para ela.
+:::
+
+# Perda de bens equivalentes
+
+O condenado pode ter gastado, escondido ou enviado os valores para fora do País. A lei tem resposta.
+
+:::doc Código Penal, art. 91, §§ 1º e 2º
+§ 1º Poderá ser decretada a perda de bens ou valores **equivalentes** ao produto ou proveito do crime quando estes **não forem encontrados** ou quando se localizarem no **exterior**.
+
+§ 2º Na hipótese do § 1º, as **medidas assecuratórias** previstas na legislação processual poderão abranger bens ou valores **equivalentes** do investigado ou acusado para posterior decretação de perda.
+:::
+
+:::exemplo O dinheiro sumiu
+**Ícaro** obteve **R$ 80 mil** com fraudes e gastou tudo em viagens. Na conta dele existem **R$ 100 mil** de origem **lícita**. O juiz pode decretar a perda de **R$ 80 mil** desse saldo, porque o valor original não foi encontrado.
+:::
+
+:::macete Sumiu ou viajou
+A perda por equivalência serve para dois casos: o bem **sumiu** ou **viajou** para o exterior.
+:::
+
+:::cp me
+O produto de um crime foi enviado para o exterior e não pode ser recuperado. Nesse caso, o juiz pode
+a) aumentar a pena até compensar o prejuízo.
+b) decretar a perda de bens de valor equivalente do condenado.
+c) extinguir a obrigação de indenizar.
+d) decretar a perda de bens dos vizinhos do condenado.
+e) apenas advertir o condenado.
+= B | O art. 91, § 1º, autoriza a perda de bens ou valores equivalentes quando o produto não é encontrado ou está no exterior.
+:::
+
+# Efeito da condenação e pena não se confundem
+
+| | **Perda de bens como pena** (art. 43, II) | **Perda como efeito** (art. 91, II) |
+|---|---|---|
+| Natureza | **pena** restritiva de direitos | **consequência** da condenação |
+| Atinge | bens **lícitos** do condenado | instrumentos **ilícitos**, produto e proveito |
+| Destino | **Fundo Penitenciário Nacional** | **União** |
+| Depende de substituição? | **sim** (art. 44) | **não** |
+
+# Resumo em pontos-chave
+
+- Efeito **principal**: a pena. **Secundários**: penais e extrapenais.
+- **Art. 91**: genéricos e **automáticos**.
+- A condenação é **título** para cobrar no cível. O juiz penal fixa um **mínimo**.
+- **Instrumento** só se perde se for coisa **ilícita**. No **tráfico**, a regra é mais ampla.
+- **Produto** e **proveito**: perda, depois de respeitados **vítima** e terceiro de **boa-fé**.
+- Bem sumido ou no exterior: perda por **equivalência**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um homem comprou uma moto com o dinheiro obtido na venda de objetos furtados. Para o art. 91, a moto é
+a) instrumento do crime.
+b) produto direto do furto.
+c) bem impenhorável.
+d) pena restritiva de direitos.
+e) proveito do crime.
+= E | O proveito é o bem obtido por meio do produto do crime. O instrumento é a coisa usada para praticá-lo.
+:::
+
+:::cp ce
+Os efeitos do art. 91 dependem de declaração expressa e motivada na sentença.
+= E | Errado. São automáticos. A exigência de declaração motivada é a regra dos efeitos do art. 92.
+:::
+
+:::cp ce
+A perda de bens em favor da União deve respeitar o direito do terceiro de boa-fé.
+= C | Certo. A ressalva está no próprio art. 91, II, ao lado do direito do lesado.
+:::
+
+:::cp me
+Quanto à indenização da vítima, a condenação penal definitiva
+a) torna certa a obrigação de reparar o dano.
+b) substitui qualquer discussão sobre valores.
+c) só vale se a vítima tiver advogado no processo penal.
+d) extingue a responsabilidade civil.
+e) depende de reincidência do condenado.
+= A | É o efeito do art. 91, I. O valor pode ser apurado no juízo cível, além do mínimo fixado na sentença.
+:::
+
+:::cp ce
+Segundo o STF, no tráfico de drogas, o confisco do veículo exige prova de que ele era usado habitualmente no crime.
+= E | Errado. O Tema 647 dispensou a habitualidade e a adaptação do bem. A base é o art. 243, parágrafo único, da Constituição.
+:::
+
+:::cp me
+Assinale a alternativa que traz um instrumento cuja perda decorre do art. 91, II, "a".
+a) Um caminhão regular usado para transportar carga furtada.
+b) Um celular comprado em loja, usado para combinar o furto.
+c) Uma pistola sem registro usada em um roubo.
+d) Uma escada doméstica usada para pular o muro.
+e) Um relógio pertencente à vítima.
+= C | A posse de arma sem registro já é ilícita, como exige o dispositivo. Os demais instrumentos citados são coisas lícitas, e o relógio volta para a vítima.
+:::

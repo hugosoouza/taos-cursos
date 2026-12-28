@@ -1,0 +1,253 @@
+---
+id: pmd-pen-3-a22
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 22
+total: 44
+rotulo: Aula
+titulo: Livramento condicional II: condições, revogação e extinção
+tempo: 60
+objetivos: Listar as condições obrigatórias e facultativas ; Distinguir revogação obrigatória e facultativa ; Comparar os efeitos da revogação por crime anterior e por crime durante o benefício ; Entender quando a pena se extingue
+cobre: 975-3:22
+---
+# Introdução
+
+A saída do presídio tem até **cerimônia** prevista em lei, com leitura da decisão diante dos outros presos e entrega de uma **caderneta**. Falta só a banda. A partir dali, o liberado leva no bolso a lista do que pode e do que não pode fazer.
+
+O ponto mais delicado desta aula é o que acontece com o **tempo de liberdade** quando o benefício é revogado. A resposta depende da **data** do novo crime. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Nova condenação à **prisão**: revogação **obrigatória**.
+- Condenação a **outra pena** ou obrigação descumprida: **facultativa**.
+- Crime **anterior** ao livramento: o tempo solto **conta**, e cabe novo livramento.
+- Crime **durante** o livramento: o tempo solto se **perde**, sem novo livramento.
+- Prazo encerrado **sem** suspensão ou revogação: pena **extinta** (Súmula **617 do STJ**).
+:::
+
+# As condições
+
+A sentença **especifica** as condições (Código Penal, art. 85). A Lei de Execução Penal, no art. 132, separa as que **sempre** existem das que o juiz **pode** acrescentar.
+
+| **Sempre** impostas (§ 1º) | **Podem** ser impostas (§ 2º) |
+|---|---|
+| obter **ocupação lícita**, em prazo razoável, se for apto para o trabalho | não mudar de **residência** sem comunicar ao juiz e à fiscalização |
+| **comunicar** periodicamente ao juiz a ocupação | **recolher-se** à habitação em hora fixada |
+| não mudar da **comarca** sem autorização prévia | não frequentar **determinados lugares**; usar **monitoração eletrônica** (Lei 14.843/2024) |
+
+:::macete Comarca ou casa
+Mudar de **comarca** exige **autorização**, e a condição é **obrigatória**. Mudar de **residência**, dentro da comarca, exige **comunicação**, se o juiz tiver imposto a condição.
+:::
+
+:::doc Lei de Execução Penal, art. 138
+Ao sair do estabelecimento, o liberado recebe o saldo de seu pecúlio e uma **caderneta**, com a identificação, o texto da lei e as **condições impostas**, que exibirá à autoridade **judiciária ou administrativa**, sempre que lhe for exigida. Na falta dela, recebe um **salvo-conduto**.
+:::
+
+:::exemplo Abordagem de madrugada
+Uma guarnição aborda, às **2h**, um homem que apresenta a **caderneta** do livramento. Entre as condições, consta recolher-se à habitação até as **22h**. A equipe **não** revoga nada e não prende só por isso. Ela registra o fato e o comunica pelos meios previstos, para que o **juiz da execução** decida.
+:::
+
+:::cp ce
+A monitoração eletrônica pode ser imposta pelo juiz como condição do livramento condicional.
+= C | Certo. É a previsão do art. 132, § 2º, "e", da Lei de Execução Penal, incluída pela Lei 14.843/2024.
+:::
+
+:::cp ce
+A proibição de mudar da comarca sem autorização prévia depende de escolha do juiz em cada caso.
+= E | Errado. O art. 132, § 1º, da Lei de Execução Penal inclui essa condição entre as que são sempre impostas ao liberado.
+:::
+
+# Revogação obrigatória
+
+:::doc Código Penal, art. 86
+Art. 86 - **Revoga-se** o livramento, se o liberado vem a ser condenado a pena **privativa de liberdade**, em sentença **irrecorrível**: I - por crime cometido **durante a vigência** do benefício; II - por crime **anterior**, observado o disposto no art. 84 deste Código.
+:::
+
+No crime **anterior**, a lei manda observar a **soma** das penas. Se, com o total, o tempo já cumprido **continuar** suficiente, o livramento pode ser **mantido**.
+
+:::exemplo A pena que chegou depois
+**Nélio** recebeu **6 anos**, cumpriu **3** e foi solto em livramento. Depois veio a condenação definitiva por crime **anterior**: mais **2 anos**. A soma dá **8 anos**, e um terço são **2 anos e 8 meses**. Como ele já cumpriu 3 anos, o tempo basta, e o benefício pode ser mantido.
+:::
+
+
+# Revogação facultativa
+
+:::doc Código Penal, art. 87
+Art. 87 - O juiz **poderá**, também, revogar o livramento, se o liberado **deixar de cumprir** qualquer das obrigações constantes da sentença, ou for irrecorrivelmente condenado, por crime ou contravenção, a pena que **não seja privativa de liberdade**.
+:::
+
+Se decidir manter o benefício, o juiz deve **advertir** o liberado ou **agravar** as condições (Lei de Execução Penal, art. 140, parágrafo único).
+
+| Fato | Revogação |
+|---|---|
+| condenação definitiva à **prisão**, por crime **durante** o livramento | **obrigatória** |
+| condenação definitiva à **prisão**, por crime **anterior**, com soma insuficiente | **obrigatória** |
+| condenação definitiva a **multa** ou **restritiva** | **facultativa** |
+| **descumprir** condição | **facultativa** |
+
+:::pegadinha O critério muda de um benefício para o outro
+No **sursis**, a revogação obrigatória por nova condenação olha para o **tipo de crime**: doloso. No **livramento**, olha para o **tipo de pena**: privativa de liberdade.
+:::
+
+:::cp me
+Durante o livramento condicional, o liberado é condenado em definitivo, por contravenção, apenas a pena de multa. A revogação do benefício, nesse caso, é
+a) obrigatória.
+b) proibida em qualquer hipótese.
+c) facultativa.
+d) automática, sem decisão judicial.
+e) decidida pelo diretor do presídio.
+= C | O art. 87 autoriza o juiz a revogar quando a condenação for a pena que não seja privativa de liberdade.
+:::
+
+# Para onde vai o tempo solto?
+
+:::doc Código Penal, art. 88
+Art. 88 - Revogado o livramento, **não poderá ser novamente concedido**, e, **salvo** quando a revogação resulta de condenação por outro crime **anterior** àquele benefício, **não se desconta na pena** o tempo em que esteve solto o condenado.
+:::
+
+| | Crime **anterior** ao livramento | Crime **durante** o livramento | Condição **descumprida** |
+|---|---|---|---|
+| Tempo solto **desconta** da pena? | **sim** | **não** | **não** |
+| Pode ter **novo** livramento quanto à mesma pena? | **sim**, somando as penas | **não** | **não** |
+
+A diferença tem lógica. Quem é condenado por fato **antigo** não traiu a confiança do juiz durante o benefício. Quem comete **novo** crime ou descumpre as regras traiu.
+
+:::exemplo Duas contas
+**Artur** e **Beto** tinham **3 anos** de pena a cumprir quando foram soltos. **1 ano** depois, o livramento dos dois foi revogado. **Artur**, por crime **anterior**: o ano solto conta, e restam **2 anos** daquela pena, somados à nova. **Beto**, por crime **durante** o benefício: o ano se perde, e restam os **3 anos**, mais a nova pena.
+:::
+
+
+:::macete Culpa velha, tempo salvo
+Crime **velho**: o tempo se **salva**. Crime **novo**: o tempo **voa**.
+:::
+
+:::cp ce
+Revogado o livramento por crime cometido durante o benefício, o tempo em liberdade é descontado da pena.
+= E | Errado. O art. 88 afasta o desconto. O tempo só é aproveitado quando a revogação decorre de crime anterior ao benefício.
+:::
+
+# Suspensão do livramento
+
+A revogação obrigatória depende de sentença **irrecorrível**, que pode demorar. Para não deixar o prazo acabar, a lei permite **suspender** o benefício.
+
+:::doc Lei de Execução Penal, art. 145
+Praticada pelo liberado outra infração penal, o Juiz **poderá ordenar a sua prisão**, ouvidos o Conselho Penitenciário e o Ministério Público, **suspendendo** o curso do livramento condicional, cuja revogação, entretanto, ficará dependendo da **decisão final**.
+:::
+
+| | **Suspensão** (LEP, art. 145) | **Revogação** (CP, arts. 86 e 87) |
+|---|---|---|
+| Causa | **prática** de outra infração | **condenação** definitiva ou descumprimento |
+| Duração | **provisória**, até a decisão final | **definitiva** |
+
+# Fim do período de prova
+
+:::doc Código Penal, arts. 89 e 90
+Art. 89 - O juiz **não poderá declarar extinta** a pena, enquanto não passar em julgado a sentença em processo a que responde o liberado, por crime cometido **na vigência** do livramento.
+
+Art. 90 - Se até o seu término o livramento **não é revogado**, considera-se **extinta** a pena privativa de liberdade.
+:::
+
+Os dois artigos parecem entrar em choque quando o prazo acaba e existe um processo em andamento. O STJ resolveu com uma súmula.
+
+:::juris STJ, Súmula 617
+A **ausência de suspensão ou revogação** do livramento condicional **antes do término** do período de prova enseja a **extinção da punibilidade** pelo integral cumprimento da pena.
+:::
+
+O recado é para o Estado: se houve novo crime, o juiz precisa **suspender** o benefício **antes** do fim do prazo. No livramento, a prorrogação **não é automática**.
+
+| | **Sursis** | **Livramento** |
+|---|---|---|
+| Novo processo no período de prova | prazo **prorrogado** por força da lei (81, § 2º) | é preciso **decisão** de suspensão ou revogação |
+| Prazo termina sem decisão | segue prorrogado até o **julgamento definitivo** | pena **extinta** (Súmula 617) |
+
+:::exemplo O prazo que venceu
+**Fábio** estava em livramento, com término em **30 de junho**. Em março, foi acusado de novo furto. O juiz não suspendeu nem revogou o benefício. Chegado **30 de junho**, a pena está **extinta**, ainda que a condenação pelo furto saia em outubro. Ele responderá normalmente pelo **novo** crime.
+:::
+
+:::cp me
+Segundo a Súmula 617 do STJ, se o período de prova do livramento termina sem suspensão nem revogação,
+a) o prazo se prorroga por dois anos.
+b) o liberado volta ao regime fechado.
+c) o juiz pode revogar o benefício a qualquer tempo.
+d) a pena se extingue pelo integral cumprimento.
+e) a pena é convertida em multa.
+= D | A súmula exige que a suspensão ou a revogação ocorra antes do término do período de prova.
+:::
+
+:::juris STJ, Tema 1.367
+Se o liberado é condenado por crime praticado **durante** o livramento e o benefício não foi suspenso nem revogado, a execução da **nova** pena começa **depois** do fim do período de prova.
+:::
+
+# Sursis e livramento lado a lado
+
+| | **Sursis** | **Livramento** |
+|---|---|---|
+| Pena | até **2** anos (4, no etário e no humanitário) | **2** anos ou mais |
+| Já cumpriu parte? | **não** | **sim** |
+| Condenação que **obriga** a revogar | por crime **doloso** | a pena **privativa de liberdade** |
+| Tempo solto, se revogado | **não** conta | só conta se o crime for **anterior** |
+| Começo | audiência **admonitória** | **cerimônia** no estabelecimento penal |
+
+# Resumo em pontos-chave
+
+- Sempre: **ocupação lícita**, **comunicar** a ocupação e **não mudar de comarca** sem autorização.
+- Podem ser acrescentados: horário, lugares, residência e **monitoração eletrônica**.
+- Condenação à **prisão**: revogação **obrigatória**. A **outra pena** ou descumprimento: **facultativa**.
+- Crime **anterior**: tempo **conta** e cabe novo livramento.
+- Crime **durante** ou condição descumprida: tempo **perdido** e sem novo livramento da mesma pena.
+- Nova infração: o juiz pode **suspender** o benefício (LEP, art. 145).
+- Prazo vencido sem decisão: pena **extinta** (Súmula **617**).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+É condição sempre imposta ao liberado condicional
+a) usar tornozeleira eletrônica.
+b) comunicar periodicamente ao juiz sua ocupação.
+c) recolher-se às 22 horas.
+d) prestar serviços à comunidade.
+e) não frequentar bares.
+= B | Está no art. 132, § 1º, da Lei de Execução Penal. Monitoração, horário e lugares dependem de decisão do juiz.
+:::
+
+:::cp ce
+Se a revogação do livramento decorre de crime anterior ao benefício, o tempo em que o condenado esteve solto é computado na pena.
+= C | Certo. É a ressalva do art. 88 do Código Penal, repetida no art. 141 da Lei de Execução Penal.
+:::
+
+:::cp ce
+O descumprimento de uma obrigação da sentença obriga o juiz a revogar o livramento condicional.
+= E | Errado. O art. 87 trata a hipótese como revogação facultativa. O juiz pode advertir o liberado ou agravar as condições.
+:::
+
+:::cp me
+Um liberado comete novo crime durante o livramento, e o processo ainda está em andamento. Para evitar que o prazo termine, o juiz pode
+a) aplicar o sursis.
+b) declarar a pena extinta.
+c) condenar o liberado sem processo.
+d) substituir a pena por multa.
+e) suspender o curso do livramento.
+= E | O art. 145 da Lei de Execução Penal permite ordenar a prisão e suspender o livramento até a decisão final.
+:::
+
+:::cp ce
+A condenação definitiva a pena privativa de liberdade, por crime cometido na vigência do livramento, é causa de revogação obrigatória.
+= C | Certo. É a hipótese do art. 86, I, do Código Penal.
+:::
+
+:::cp me
+Revogado o livramento por crime praticado durante o benefício, o condenado
+a) perde o tempo de liberdade e não terá novo livramento quanto à mesma pena.
+b) tem a pena anterior extinta.
+c) pode receber novo livramento quanto à mesma pena.
+d) desconta da pena o tempo em que ficou solto.
+e) passa a cumprir apenas a pena de multa.
+= A | Os arts. 88 do Código Penal e 142 da Lei de Execução Penal afastam o desconto e o novo livramento da mesma pena.
+:::

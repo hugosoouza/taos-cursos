@@ -1,0 +1,255 @@
+---
+id: pmd-pen-3-a21
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 21
+total: 44
+rotulo: Aula
+titulo: Livramento condicional I: conceito e requisitos
+tempo: 60
+objetivos: Definir o livramento condicional ; Calcular o tempo mínimo de pena exigido ; Verificar os requisitos de comportamento ; Identificar os casos em que a lei veda o benefício
+cobre: 975-3:21
+---
+# Introdução
+
+Se o sursis evita a entrada, o **livramento condicional** antecipa a saída. O condenado já cumpriu uma parte da pena, mostrou bom comportamento e passa a cumprir o **restante** na rua, com regras. A porta abre, e a corda continua amarrada na cintura.
+
+O tema se apoia em **três frações**, nos requisitos de comportamento e nas proibições recentes. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Pena de **2 anos ou mais** (no sursis, até 2 anos).
+- **Mais de 1/3**: sem reincidência dolosa e com bons antecedentes.
+- **Mais da metade**: reincidente em crime **doloso**.
+- **Mais de 2/3**: hediondos e equiparados, sem reincidência **específica**.
+- **Falta grave** nos últimos **12 meses** impede.
+- Hediondo com **morte** e **feminicídio**: livramento **vedado**.
+:::
+
+# O que é o livramento condicional
+
+É a **liberdade antecipada**, com condições, concedida pelo **juiz da execução** a quem já cumpriu parte da pena privativa de liberdade. O tempo que falta vira **período de prova**.
+
+| | **Sursis** | **Livramento condicional** |
+|---|---|---|
+| Momento | **antes** de cumprir a prisão | **depois** de cumprir parte dela |
+| Pena | até **2 anos** (ou 4) | **2 anos ou mais** |
+| Prazo de prova | **2 a 4** anos (ou 4 a 6) | o **restante** da pena |
+| Quem concede | juiz que **condena** | juiz da **execução** |
+
+:::exemplo O restante vira prova
+**Edson** foi condenado a **6 anos** e obteve o livramento depois de cumprir **2 anos e 3 meses**. O período de prova dele é de **3 anos e 9 meses**, que é o que faltava.
+:::
+
+
+:::atencao Livramento não é regime
+Ele não é uma quarta fase depois do aberto. O condenado pode sair direto do regime **fechado** para o livramento, sem passar pelo semiaberto, se tiver os requisitos.
+:::
+
+:::cp ce
+O livramento condicional só pode ser concedido a quem já está no regime aberto.
+= E | Errado. A lei não exige passagem pelos regimes. Quem está no fechado pode obter o benefício, se cumprir os requisitos do art. 83.
+:::
+
+# O tempo de pena
+
+:::doc Código Penal, art. 83, caput, I, II e V
+Art. 83 - O juiz poderá conceder livramento condicional ao condenado a pena privativa de liberdade **igual ou superior a 2 (dois) anos**, desde que: I - cumprida **mais de um terço** da pena se o condenado **não** for reincidente em crime doloso **e** tiver **bons antecedentes**; II - cumprida **mais da metade** se o condenado for **reincidente em crime doloso**; [...] V - cumpridos **mais de dois terços** da pena, nos casos de condenação por crime **hediondo**, prática de **tortura**, **tráfico** ilícito de entorpecentes e drogas afins, **tráfico de pessoas** e **terrorismo**, se o apenado **não for reincidente específico** em crimes dessa natureza.
+:::
+
+| Situação | Fração | Pena de **6 anos** (72 meses) |
+|---|---|---|
+| não reincidente em doloso, **bons** antecedentes | mais de **1/3** | mais de **24** meses |
+| **reincidente** em crime doloso | mais de **1/2** | mais de **36** meses |
+| hediondo ou equiparado | mais de **2/3** | mais de **48** meses |
+| hediondo e reincidente **específico** | **vedado** | não há |
+
+
+:::macete Um, dois, três
+**1**/3, **1/2** e **2/3**: quanto mais grave a situação, mais tempo. A palavra "**mais**" acompanha as três: cumprir exatamente um terço ainda não basta.
+:::
+
+:::atencao Maus antecedentes sem reincidência
+A lei esqueceu um caso: o condenado que **não** é reincidente em crime doloso, mas tem **maus** antecedentes. Ele não cabe no inciso I nem no II. A solução mais aceita usa a regra **mais favorável**, a de **1/3**, porque não se aumenta exigência contra o réu sem previsão legal.
+:::
+
+:::exemplo Conta de cabeça
+**Wagner**, sem condenações anteriores, recebeu **9 anos** por crime comum. Um terço são **3 anos**. Ele pode pedir o livramento depois de cumprir **mais de 3 anos**, se tiver os outros requisitos. Se fosse reincidente em crime doloso, precisaria de mais de **4 anos e 6 meses**.
+:::
+
+
+:::cp me
+Condenado a 12 anos por crime comum, um homem reincidente em crime doloso poderá obter o livramento condicional, quanto ao tempo, depois de cumprir mais de
+a) 2 anos.
+b) 4 anos.
+c) 6 anos.
+d) 8 anos.
+e) 9 anos.
+= C | Para o reincidente em crime doloso, o art. 83, II, exige mais da metade da pena. Metade de 12 anos são 6 anos.
+:::
+
+
+# Soma das penas
+
+:::doc Código Penal, art. 84
+Art. 84 - As penas que correspondem a infrações diversas devem **somar-se** para efeito do livramento.
+:::
+
+A soma pode ajudar: quem tem duas penas de **1 ano e 6 meses** não alcança os 2 anos em nenhuma delas, e alcança com o total de **3 anos**.
+
+
+:::juris STF, Súmula 715
+A pena **unificada** para respeitar o limite de **40 anos** do art. 75 **não** serve de base para o livramento condicional. A fração é calculada sobre o **total** das penas.
+:::
+
+:::exemplo Noventa anos no papel
+Um condenado soma **90 anos** de pena. O cumprimento é limitado a **40**. Para o livramento, a conta de 1/3 parte dos **90**: são mais de **30 anos**.
+:::
+
+
+# Comportamento durante a pena
+
+:::doc Código Penal, art. 83, III
+III - comprovado: a) **bom comportamento** durante a execução da pena; b) **não cometimento de falta grave** nos últimos **12 (doze) meses**; c) **bom desempenho no trabalho** que lhe foi atribuído; e d) **aptidão para prover a própria subsistência** mediante trabalho honesto;
+:::
+
+As letras "a" e "b" vêm da **Lei 13.964/2019**, o Pacote Anticrime, e cobram coisas diferentes.
+
+| | **Letra a** | **Letra b** |
+|---|---|---|
+| Exige | **bom comportamento** | ausência de **falta grave** |
+| Período analisado | **toda** a execução | **últimos 12 meses** |
+
+:::juris STJ, Tema 1.161
+Em **maio de 2023**, o STJ definiu que o **bom comportamento** deve ser avaliado por **todo o histórico prisional**, sem ficar limitado aos **12 meses** da letra "b".
+:::
+
+:::juris STJ, Súmula 441
+A falta grave **não interrompe** o prazo para obtenção de livramento condicional.
+:::
+
+A falta grave não faz a contagem da fração **recomeçar**. Ela pode barrar o pedido por outro caminho: o requisito dos **12 meses** e o do **bom comportamento**.
+
+:::exemplo Celular na cela
+**Dirceu** completou o tempo de **1/3** em março. Em **janeiro** do mesmo ano, foi punido por ter um celular na cela, o que é falta grave. O prazo de 1/3 **não** volta ao zero. Mesmo assim, o livramento é negado, porque a falta ocorreu **há menos de 12 meses**.
+:::
+
+:::cp ce
+O cometimento de falta grave faz recomeçar a contagem do prazo para o livramento condicional.
+= E | Errado. A Súmula 441 do STJ afasta a interrupção. A falta pode impedir o benefício por outro motivo, o requisito de não ter falta grave nos últimos doze meses.
+:::
+
+# Reparação do dano e crimes violentos
+
+| Requisito | Regra |
+|---|---|
+| **Reparar o dano** (83, IV) | exigido, **salvo** efetiva **impossibilidade** |
+| **Crime doloso com violência ou grave ameaça à pessoa** (83, parágrafo único) | condições pessoais que façam **presumir** que o liberado **não voltará a delinquir** |
+
+:::juris Exame criminológico e livramento
+A **Súmula 439 do STJ** admite o exame criminológico pelas peculiaridades do caso, em decisão **motivada**. Não basta apontar a **gravidade abstrata** do crime ou o tamanho da pena. Em 2021, a Sexta Turma aplicou essa ideia ao livramento (AgRg no HC 688.246).
+:::
+
+O pedido é analisado depois de ouvidos o **Ministério Público** e o **Conselho Penitenciário** (Lei de Execução Penal, art. 131).
+
+:::cp me
+Entre os requisitos do livramento condicional, está
+a) ter mais de 70 anos.
+b) ter cumprido um sexto da pena.
+c) estar no regime aberto.
+d) ter pena inferior a 2 anos.
+e) não ter cometido falta grave nos últimos 12 meses.
+= E | É o requisito do art. 83, III, "b", incluído pela Lei 13.964/2019. O benefício exige pena igual ou superior a dois anos.
+:::
+
+# Quando a lei fecha a porta
+
+| Condenação | Livramento |
+|---|---|
+| hediondo ou equiparado, com resultado **morte** | **vedado** (LEP, art. 112, VI, "a", e VIII) |
+| **feminicídio** | **vedado** (LEP, art. 112, VI, "d") |
+| **comando** de organização criminosa ultraviolenta voltada a hediondos | **vedado** (LEP, art. 112, VI, "b") |
+| **domínio social estruturado** (Lei Antifacção) | **vedado** (Lei 15.358/2026, art. 2º, § 4º, III) |
+| reincidente **específico** em hediondo ou equiparado | **vedado** (CP, art. 83, V) |
+| reincidente **específico** no **tráfico** | **vedado** (Lei 11.343/2006, art. 44, parágrafo único) |
+
+:::atencao Leis de 2019 e de 2026
+A vedação no hediondo com **morte** veio com a **Lei 13.964/2019**. A do **feminicídio** e a da organização **ultraviolenta** têm a redação atual dada pela **Lei 15.358/2026**. Regra mais severa vale só para fatos **posteriores**.
+:::
+
+:::exemplo Latrocínio e roubo
+**Caio** foi condenado por **latrocínio**, hediondo com morte, praticado em 2025: **não** terá livramento condicional. **Davi** foi condenado por **roubo** simples, sem reincidência dolosa: pode pedir o benefício com **mais de 1/3** da pena, porque o roubo simples não é hediondo.
+:::
+
+:::pegadinha Reincidente específico e reincidente comum
+No crime hediondo, **qualquer** reincidência não basta para vedar o livramento. O inciso V fala em reincidência **específica** em crimes dessa natureza. Quem tem condenação anterior por furto simples e agora responde por tráfico não é reincidente específico.
+:::
+
+:::cp ce
+O condenado por feminicídio, sendo primário, pode obter livramento condicional após cumprir dois terços da pena.
+= E | Errado. O art. 112, VI, "d", da Lei de Execução Penal, incluído pela Lei 15.358/2026, veda o livramento condicional nesse caso.
+:::
+
+# Resumo em pontos-chave
+
+- Pena de **2 anos ou mais**. O período de prova é o **restante** da pena.
+- Mais de **1/3**, mais de **1/2** (reincidente doloso), mais de **2/3** (hediondos e equiparados).
+- As penas se **somam**. O limite de 40 anos **não** entra na conta.
+- **Bom comportamento**: todo o histórico (Tema **1.161**). **Falta grave**: últimos **12 meses**.
+- Falta grave **não interrompe** o prazo (Súmula **441**).
+- Reparar o dano, salvo **impossibilidade**.
+- Vedado: hediondo com **morte**, **feminicídio**, **comando** ultraviolento e reincidente **específico**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O condenado por tráfico de drogas, sem reincidência específica, deve cumprir, para o livramento condicional,
+a) mais de um sexto da pena.
+b) mais de um terço da pena.
+c) mais de dois terços da pena.
+d) mais da metade da pena.
+e) a pena integral.
+= C | É a fração do art. 83, V, para hediondos e equiparados.
+:::
+
+:::cp ce
+O livramento condicional exige condenação a pena privativa de liberdade igual ou superior a dois anos.
+= C | Certo. É o texto do caput do art. 83 do Código Penal.
+:::
+
+:::cp ce
+As penas de crimes diferentes são analisadas separadamente para o livramento condicional.
+= E | Errado. O art. 84 determina a soma das penas correspondentes a infrações diversas.
+:::
+
+:::cp me
+O bom comportamento exigido para o livramento, conforme o Tema 1.161 do STJ, deve ser avaliado
+a) somente nos últimos 12 meses.
+b) somente nos últimos 6 meses.
+c) somente depois da progressão ao regime aberto.
+d) por todo o histórico prisional.
+e) apenas pela gravidade do crime.
+= D | Os doze meses se referem à ausência de falta grave, requisito separado do bom comportamento.
+:::
+
+:::cp ce
+O condenado sem condições financeiras de reparar o dano pode obter o livramento condicional.
+= C | Certo. O art. 83, IV, ressalva a efetiva impossibilidade de reparar.
+:::
+
+:::cp me
+Assinale a alternativa em que o livramento condicional é vedado.
+a) Condenado por latrocínio praticado em 2025.
+b) Condenado por furto, reincidente em crime doloso.
+c) Condenado por roubo simples, sem condenações anteriores.
+d) Condenado por estelionato, com maus antecedentes.
+e) Condenado por tráfico, com condenação anterior por furto simples.
+= A | O latrocínio é hediondo com resultado morte, e a Lei de Execução Penal veda o livramento nesse caso.
+:::
