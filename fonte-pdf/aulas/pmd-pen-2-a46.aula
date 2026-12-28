@@ -1,0 +1,219 @@
+---
+id: pmd-pen-2-a46
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 46
+total: 53
+rotulo: Aula
+titulo: Descriminantes putativas
+tempo: 60
+objetivos: Conceituar descriminante putativa ; Aplicar o art. 20, § 1º, do Código Penal ; Diferenciar erro sobre o fato e erro sobre a permissão ; Explicar a culpa imprópria
+cobre: 975-2:46
+---
+# Introdução
+
+Três da manhã, barulho na cozinha. O dono da casa desce com a arma na mão, vê um vulto e atira. Era o filho, que chegou antes da viagem e foi buscar água. É o tipo de caso que ninguém esquece, e que o Direito precisa julgar sem fingir que é simples.
+
+O pai achou que se defendia. A defesa era **imaginária**. O nome técnico é **descriminante putativa**: a excludente que só existiu na cabeça de quem agiu. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Putativo** = **imaginário**.
+- Erro sobre o **fato** (art. 20, § 1º): justificado, **isenta**; evitável, **culpa**.
+- Erro sobre **existência** ou **limites** da excludente: art. **21**.
+- **Culpa imprópria**: a que resulta do erro **evitável** sobre o fato.
+- Teoria adotada: **limitada** da culpabilidade.
+- Cabe **legítima defesa real** contra quem age em defesa putativa.
+:::
+
+# O texto
+
+:::doc Código Penal, art. 20, § 1º
+§ 1º - É **isento de pena** quem, por erro **plenamente justificado** pelas circunstâncias, **supõe situação de fato** que, **se existisse**, tornaria a ação **legítima**. **Não há isenção** de pena quando o erro deriva de **culpa** e o fato é punível como **crime culposo**.
+:::
+
+| O erro | Efeito |
+|---|---|
+| **plenamente justificado** (inevitável) | **isento** de pena |
+| deriva de **culpa** (evitável) | responde por crime **culposo**, **se previsto** |
+
+:::macete Se fosse verdade, podia?
+Pegue o que o agente **imaginou** e finja que era **real**. Nesse mundo, a reação dele estaria **autorizada**? Se sim, siga para o § 1º. Se nem assim estaria, o caminho é outro.
+:::
+
+# Todas podem ser putativas
+
+| Excludente imaginária | Exemplo |
+|---|---|
+| **Legítima defesa** | atirar em quem tirava o **celular** do bolso |
+| **Estado de necessidade** | atropelar a multidão para fugir de um incêndio que era **ensaio** |
+| **Dever legal** | prender o **sósia** do foragido, com foto igual no sistema |
+| **Exercício de direito** | cidadão que prende em "flagrante" o **dono** do carro que esqueceu a chave |
+
+:::exemplo O sósia
+A equipe recebe um mandado válido com foto. Aborda um homem **idêntico**, com o mesmo nome e sem documento. Conduz para identificação, e a digital mostra que é **outra** pessoa, que é liberada na hora. O erro, com aqueles dados, é **justificado**: cumprimento de dever legal **putativo**.
+:::
+
+:::cp ce
+Somente a legítima defesa pode ser putativa.
+= E | Errado. Qualquer excludente de ilicitude pode ser suposta por erro. O art. 20, § 1º, fala em situação de fato que tornaria a ação legítima, sem limitar.
+:::
+
+# Três erros possíveis
+
+| O agente erra sobre | Pensa | Solução |
+|---|---|---|
+| a **situação de fato** | "ele vai me matar" | art. **20**, § 1º: isenta ou **culpa** |
+| a **existência** da excludente | "a lei permite vingar a honra" | art. **21**: isenta ou **1/6 a 1/3** |
+| os **limites** da excludente | "posso continuar batendo" | art. **21**: isenta ou **1/6 a 1/3** |
+
+:::macete Fato no 20, regra no 21
+Errou sobre o que **estava acontecendo**: **20**. Errou sobre o que a **lei permite**: **21**.
+:::
+
+:::exemplo O mesmo pai, dois erros
+**Erro de fato**: pensou que o vulto era ladrão **armado**. Se fosse verdade, a reação seria lícita. **Art. 20, § 1º**.[[br]]**Erro de direito**: viu que era um ladrão **desarmado, dormindo no sofá**, e atirou, por achar que "dentro de casa pode". Os fatos estavam certos. A regra é que estava errada. **Art. 21**.
+:::
+
+:::cp me
+Supondo, por engano, estar sendo atacado, um homem reage e lesiona um inocente. O tratamento legal desse erro está no
+a) art. 20, § 1º, do Código Penal, por recair sobre a situação de fato.
+b) art. 21 do Código Penal, por recair sobre a existência da excludente.
+c) art. 73 do Código Penal, por ser erro na execução.
+d) art. 17 do Código Penal, por ser crime impossível.
+e) art. 22 do Código Penal, por ser coação.
+= A | Ele imaginou fatos que, se existissem, tornariam a reação legítima. O art. 21 seria aplicado se o engano fosse sobre o que a lei autoriza.
+:::
+
+:::cp ce
+O erro sobre os limites de uma causa de justificação é resolvido, segundo a teoria limitada, como erro de proibição.
+= C | Certo. O agente conhece os fatos e se engana quanto ao alcance da permissão legal. Aplica-se o art. 21.
+:::
+
+# Justificado ou não
+
+| Dados que **justificam** o erro | Dados que **condenam** o erro |
+|---|---|
+| ameaça **anterior** real | nenhuma informação de perigo |
+| gesto **brusco**, compatível com saque de arma | gesto comum |
+| **pouca** visibilidade, segundos para decidir | tempo e distância para **verificar** |
+| ordens dadas e **descumpridas** | nenhuma ordem ou aviso |
+
+:::exemplo O celular na abordagem
+**Primeira versão**: chamado de roubo com arma, homem com as mesmas roupas, ordem para mostrar as mãos, giro rápido com objeto escuro apontado. O policial atira. Era um **celular**. O erro pode ser **plenamente justificado**.[[br]]**Segunda versão**: tarde clara, sem ocorrência, um homem parado atende ao telefone. O policial atira **sem ordem** e sem buscar abrigo. O erro, se houve, era **evitável**: homicídio **culposo**, no mínimo.
+:::
+
+:::atencao Treinamento eleva a exigência
+Do policial se espera **mais** cautela do que de uma pessoa comum, porque ele foi preparado para distinguir ameaças. O emprego de arma de fogo é medida de **último recurso** (Decreto nº 12.341/2024, art. 3º, § 2º).
+:::
+
+# Culpa imprópria
+
+Quando o erro sobre o fato era **evitável**, o agente responde por crime **culposo**. É uma culpa **estranha**: ele **quis** ferir ou matar. Só o fez porque avaliou mal a situação.
+
+| | **Culpa comum** | **Culpa imprópria** |
+|---|---|---|
+| Quis o resultado? | **não** | **sim**, por engano sobre a situação |
+| Onde está a falha | na **conduta** descuidada | na **avaliação** descuidada |
+| Admite tentativa? | **não** | **sim**, para a doutrina majoritária |
+| Outros nomes | própria | por **extensão**, **assimilação** ou **equiparação** |
+
+:::exemplo Tentativa de crime culposo?
+Vendo um vulto no quintal, Edna atira sem verificar e fere de raspão o **leiturista** do medidor. Quis atingir o "ladrão", que não existia, e ele sobreviveu. Erro **evitável**. A doutrina admite, aqui, a figura rara da **tentativa** na culpa imprópria.
+:::
+
+:::pegadinha A exceção que virou questão
+"Crime culposo não admite tentativa." **Regra**. "Na culpa **imprópria**, a tentativa é possível." **Exceção** aceita pela maioria. Se o item disser "em nenhuma hipótese", desconfie.
+:::
+
+:::cp ce
+Na culpa imprópria, o agente não quer o resultado, que decorre de simples descuido na conduta.
+= E | Errado. Essa é a culpa própria. Na imprópria, ele quer o resultado, movido por erro evitável sobre a situação de fato.
+:::
+
+:::cp me
+Em relação à culpa imprópria, é correto afirmar que
+a) é sinônimo de culpa inconsciente.
+b) decorre de erro inevitável e isenta de pena.
+c) decorre de erro evitável sobre a situação de fato, em descriminante putativa.
+d) é a culpa presumida pela lei.
+e) só existe nos crimes de trânsito.
+= C | A lei pune a título de culpa, embora haja vontade dirigida ao resultado. A base é a parte final do art. 20, § 1º.
+:::
+
+# E quem estava do outro lado
+
+O leiturista, o filho, o sósia: todos sofreram um fato **injusto**.
+
+| Ponto | Resposta |
+|---|---|
+| Quem é atacado por engano pode se defender? | **sim**: legítima defesa **real** contra a **putativa** |
+| Há dever de **indenizar**? | em regra, **sim**: a excludente era só imaginária |
+| O Estado responde pelo erro do agente? | **sim**, objetivamente, com direito de regresso em caso de dolo ou culpa (CF, art. 37, § 6º) |
+
+:::exemplo Do outro lado da rua
+Um senhor vê três homens à paisana, sem identificação, puxarem um jovem para um carro. Pensa ser sequestro e agride um deles. Eram **policiais**. Legítima defesa de terceiro **putativa**, muito provavelmente justificada. A lição serve para os dois lados: **identificar-se** evita tragédias.
+:::
+
+# Resumo em pontos-chave
+
+- **Putativa**: excludente **imaginária**.
+- Erro sobre o **fato**: art. **20**, § 1º. Justificado: isento. Evitável: **culpa**.
+- Erro sobre a **regra**: art. **21**. Isento ou redução de 1/6 a 1/3.
+- **Culpa imprópria**: quis, por erro evitável. Admite **tentativa**, para a maioria.
+- **Qualquer** excludente pode ser putativa.
+- Contra a putativa, cabe defesa **real**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Na descriminante putativa por erro de fato plenamente justificado, o agente é isento de pena.
+= C | Certo. É a primeira parte do art. 20, § 1º. As circunstâncias levariam qualquer pessoa cuidadosa ao mesmo engano.
+:::
+
+:::cp me
+Morador atira, sem verificar, em vulto no quintal, supondo ser um assaltante, e mata o vizinho que buscava o gato. Se o erro era evitável, ele responde por
+a) homicídio doloso, com pena reduzida de um sexto a um terço.
+b) homicídio culposo.
+c) nenhum crime.
+d) homicídio doloso, sem redução.
+e) lesão corporal seguida de morte.
+= B | O erro recaiu sobre a situação de fato e derivou de culpa. O art. 20, § 1º, manda punir pelo crime culposo, quando previsto.
+:::
+
+:::cp ce
+O agente que conhece perfeitamente os fatos, mas supõe que a lei o autoriza a matar por vingança, incorre em erro sobre a situação de fato.
+= E | Errado. O erro é sobre a existência de uma permissão legal. O caso é de erro de proibição indireto, do art. 21.
+:::
+
+:::cp me
+A pessoa atacada por quem age em legítima defesa putativa
+a) deve suportar a agressão, por ser lícita.
+b) só pode reagir em estado de necessidade.
+c) responde por excesso, se reagir.
+d) pode reagir em legítima defesa real.
+e) não pode reagir, pois o agressor é isento de pena.
+= D | A agressão é injusta, ainda que o agressor esteja enganado. A isenção de pena dele não obriga o inocente a suportar o ataque.
+:::
+
+:::cp ce
+A culpa imprópria também é chamada de culpa por equiparação.
+= C | Certo. Usam-se ainda os nomes culpa por extensão e culpa por assimilação.
+:::
+
+:::cp me
+Policiais com mandado e foto cumprem prisão de pessoa idêntica ao procurado, que é liberada assim que a identificação revela o engano. Sendo o erro justificado, há
+a) legítima defesa real.
+b) crime de sequestro doloso.
+c) erro de proibição evitável.
+d) coação moral irresistível.
+e) estrito cumprimento de dever legal putativo, com isenção de pena.
+= E | Eles supuseram situação de fato que tornaria a prisão legítima. Aplica-se o art. 20, § 1º, do CP.
+:::

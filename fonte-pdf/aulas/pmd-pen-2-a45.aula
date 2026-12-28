@@ -1,0 +1,226 @@
+---
+id: pmd-pen-2-a45
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 45
+total: 53
+rotulo: Aula
+titulo: Erro de tipo acidental II: execução, resultado diverso e nexo causal
+tempo: 60
+objetivos: Aplicar o erro na execução do art. 73 ; Diferenciar unidade simples e complexa ; Aplicar o resultado diverso do art. 74 ; Resolver o erro sobre o nexo causal
+cobre: 975-2:45
+---
+# Introdução
+
+Na televisão, o vilão erra vinte tiros e o herói sai penteado. Na vida real, o tiro que erra o alvo segue viagem e encontra alguém: a criança na janela, o passageiro do ônibus, o cachorro do vizinho. O Direito precisa dizer **quem** paga por esse caminho extra, e **como**.
+
+A resposta depende do que foi atingido: **pessoa** no lugar de pessoa, ou **coisa** no lugar de pessoa. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Art. 73**, erro na execução: **pessoa** por **pessoa**.
+- Atingiu só a errada: responde como se fosse a **pretendida**.
+- Atingiu **as duas**: concurso **formal** (art. 70).
+- **Art. 74**, resultado diverso: **coisa** por **pessoa**, ou o contrário.
+- Responde por **culpa**, **se prevista**. Se ocorre também o pretendido, concurso **formal**.
+- **Nexo causal**: o resultado veio por outro caminho, e ele **responde** pelo crime consumado.
+:::
+
+# Erro na execução
+
+*Aberratio ictus*: o desvio do **golpe**.
+
+:::doc Código Penal, art. 73
+Art. 73 - Quando, por **acidente** ou **erro no uso dos meios de execução**, o agente, ao invés de atingir a pessoa que **pretendia** ofender, atinge pessoa **diversa**, responde **como se tivesse praticado o crime contra aquela**, atendendo-se ao disposto no § 3º do art. 20 deste Código. No caso de ser **também** atingida a pessoa que o agente pretendia ofender, aplica-se a regra do **art. 70** deste Código.
+:::
+
+| Resultado | Nome | Consequência |
+|---|---|---|
+| atinge **só** a pessoa errada | unidade **simples** | **um** crime, como se fosse a pretendida |
+| atinge **as duas** | unidade **complexa** | concurso **formal** (art. **70**) |
+
+:::exemplo Um disparo, uma vítima
+Reinaldo aponta para o **rival** no ponto de ônibus, erra e mata uma **estudante**. Responde por **um** homicídio doloso **consumado**, como se tivesse matado o rival. A idade e as condições da estudante **não** entram na pena.
+:::
+
+:::exemplo Um disparo, duas vítimas
+O projétil mata o rival, **atravessa** e fere a estudante. Reinaldo quis matar um só. Responde por homicídio **doloso** e lesão **culposa**, em concurso formal: a pena do crime **mais grave**, aumentada de **um sexto até metade**.
+:::
+
+:::atencao Se quis ou aceitou os dois
+Quem atira de fuzil para uma multidão, **aceitando** matar qualquer um, não errou. Há **dolo** em relação a todos. Quando os resultados vêm de **vontades autônomas**, as penas do concurso formal se **somam** (art. 70, parte final).
+:::
+
+:::cp me
+Com intenção de matar o desafeto, um homem dispara, erra o alvo e mata um pedestre. Ele responde por
+a) tentativa de homicídio e homicídio culposo, em concurso material.
+b) homicídio culposo.
+c) tentativa de homicídio, apenas.
+d) homicídio doloso consumado, como se tivesse atingido o desafeto.
+e) homicídio preterdoloso.
+= D | É o erro na execução com unidade simples. A lei unifica os fatos e trata o resultado como se fosse contra a vítima pretendida.
+:::
+
+:::cp ce
+No erro na execução, se também for atingida a pessoa pretendida, aplica-se a regra do concurso formal.
+= C | Certo. É a parte final do art. 73, que remete ao art. 70 do CP.
+:::
+
+# Acidente ou pontaria
+
+O art. 73 abrange duas falhas.
+
+| Falha | Exemplo |
+|---|---|
+| **erro no uso** dos meios | **pontaria** ruim, golpe mal dado |
+| **acidente** | alguém passa na frente; a vítima errada **bebe** o café envenenado |
+
+:::exemplo O café do chefe
+Uma funcionária põe veneno na xícara do **chefe** e sai. A **copeira**, com sono, toma o café e morre. A funcionária não confundiu ninguém nem errou tiro. Houve **acidente** na execução. Responde como se tivesse matado o **chefe**.
+:::
+
+:::pegadinha Presença da vítima não é obrigatória
+Costuma-se dizer que, no erro na execução, a vítima pretendida está **presente**. No caso do veneno, ela pode estar **longe**. O que define é a falha na **execução**, e não na identificação.
+:::
+
+# Resultado diverso do pretendido
+
+*Aberratio criminis*: o desvio do **crime**. O agente mira um **bem jurídico** e atinge **outro**, de espécie diferente.
+
+:::doc Código Penal, art. 74
+Art. 74 - **Fora dos casos do artigo anterior**, quando, por acidente ou erro na execução do crime, sobrevém **resultado diverso** do pretendido, o agente responde por **culpa**, se o fato é **previsto como crime culposo**; se ocorre **também** o resultado pretendido, aplica-se a regra do **art. 70** deste Código.
+:::
+
+| Queria | Atingiu | Responde por |
+|---|---|---|
+| **coisa** (vitrine) | **pessoa** | **lesão** ou **homicídio culposo** |
+| **coisa** | **coisa e pessoa** | **dano** e lesão **culposa**, em concurso **formal** |
+| **pessoa** | só a **coisa** | **tentativa** contra a pessoa. Não há dano culposo no CP |
+
+:::macete Mesma prateleira ou outra
+**Pessoa por pessoa**: mesma prateleira, art. **73**. **Coisa por pessoa**: prateleiras diferentes, art. **74**.
+:::
+
+:::exemplo Pedra na vitrine
+Um torcedor atira uma pedra para quebrar a vitrine da loja rival. Erra e acerta a cabeça da **vendedora**, na calçada. Responde por lesão corporal **culposa**. Se a pedra quebrar o vidro **e** ferir a vendedora: **dano** doloso e lesão **culposa**, em concurso formal.
+:::
+
+:::pegadinha Mirou na pessoa, acertou o carro
+Aplicar o art. 74 ao pé da letra daria um absurdo: quem tentou **matar** e só furou um **carro** responderia por dano culposo, que nem existe. A doutrina resolve: ele responde pela **tentativa** de homicídio.
+:::
+
+:::cp me
+Querendo quebrar o vidro de um carro vazio, um homem lança uma pedra, erra e fere um pedestre que não tinha visto. Pelo ferimento, ele responde por
+a) lesão corporal culposa.
+b) lesão corporal dolosa.
+c) tentativa de homicídio.
+d) dano consumado.
+e) nenhum crime, por erro essencial.
+= A | É o resultado diverso do pretendido, do art. 74. O alvo era uma coisa, e o resultado atingiu uma pessoa, com previsão de forma culposa.
+:::
+
+:::cp ce
+Quem atira para matar uma pessoa e atinge somente um veículo estacionado responde por dano culposo.
+= E | Errado. Não há dano culposo no Código Penal. Ele responde pela tentativa de homicídio, como entende a doutrina.
+:::
+
+# Erro sobre o nexo causal
+
+O resultado **desejado** acontece, por **caminho** diferente do imaginado. A lei não traz artigo próprio.
+
+| Espécie | Como é | Exemplo |
+|---|---|---|
+| em **um** ato | o meio age de outro modo | empurra da ponte para **afogar**, e a vítima morre ao bater na **pilastra** |
+| em **dois** atos (dolo **geral**) | acha que já matou e pratica **outro** ato, que mata | estrangula, pensa que morreu, **enterra**, e a vítima morre **sufocada** |
+
+Para a posição **majoritária**, ele responde pelo crime **doloso consumado**, porque queria o resultado e o causou.
+
+:::exemplo O rio
+Dois homens espancam um terceiro. Pensam que ele morreu e o jogam no rio para **esconder** o corpo. O laudo aponta **afogamento**. Respondem por **um** homicídio doloso **consumado**.
+:::
+
+:::atencao O meio que ele imaginou
+Se o caminho **real** traz uma qualificadora que ele **não quis**, como a asfixia, a doutrina discute se ela se aplica. Parte dos autores considera o meio que o agente **tinha em mente**, porque o dolo precisa alcançar a qualificadora.
+:::
+
+:::cp ce
+No erro sobre o nexo causal, o agente responde por tentativa, porque o resultado ocorreu por meio diferente do imaginado.
+= E | Errado. Para a posição majoritária, há crime doloso consumado. O desvio no caminho não altera a intenção nem o resultado.
+:::
+
+# Tabela para levar
+
+| Erro | O que falhou | Resposta |
+|---|---|---|
+| **Objeto** | escolha da **coisa** | crime sobre a coisa **levada** |
+| **Pessoa** (20, § 3º) | **identificação** | como se fosse a **pretendida** |
+| **Execução** (73) | **golpe**, pessoa por pessoa | como se fosse a **pretendida**. As duas: **formal** |
+| **Resultado diverso** (74) | **golpe**, bem diferente | **culpa**, se prevista. Os dois: **formal** |
+| **Nexo causal** | o **caminho** | crime **consumado** |
+
+:::exemplo No confronto
+Num confronto, o **assaltante** atira num policial, erra e mata uma passageira. Aplica-se o art. 73: ele responde como se tivesse atingido o **policial**, com a qualificadora do art. 121, § 2º, VII, se presentes os requisitos.
+:::
+
+# Resumo em pontos-chave
+
+- **Art. 73**: pessoa por pessoa. Simples: **um** crime. Complexa: concurso **formal**.
+- **Art. 74**: bem diferente. **Culpa**, se prevista.
+- Mirou na **pessoa** e atingiu a **coisa**: **tentativa**.
+- **Nexo causal**: crime doloso **consumado**.
+- **Concurso formal**: pena mais grave, mais **1/6 a 1/2**.
+- Vontades **autônomas**: penas **somadas**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O erro na execução pode decorrer de acidente, e não só de falha de pontaria.
+= C | Certo. O art. 73 menciona acidente ou erro no uso dos meios de execução. O exemplo clássico é o do veneno bebido por outra pessoa.
+:::
+
+:::cp me
+Um homem dispara contra a ex-sócia, que morre, e o mesmo projétil fere, sem que ele quisesse ou aceitasse, uma pessoa ao lado. Aplica-se
+a) a regra do crime continuado.
+b) a regra do concurso formal.
+c) a isenção de pena quanto à segunda vítima.
+d) apenas a pena da lesão.
+e) a regra do crime impossível.
+= B | É a unidade complexa do art. 73, parte final. Com uma só ação, foram atingidas a pessoa pretendida e outra.
+:::
+
+:::cp ce
+No resultado diverso do pretendido, o agente responde por culpa, mesmo que o fato não tenha previsão de forma culposa.
+= E | Errado. O art. 74 exige que o fato seja previsto como crime culposo.
+:::
+
+:::cp me
+Assinale a diferença entre os arts. 73 e 74 do Código Penal.
+a) O art. 73 trata de crime culposo, e o art. 74, de crime tentado.
+b) No art. 73, há isenção de pena. No art. 74, há redução.
+c) O art. 73 trata de confusão de identidade, e o art. 74, de falta de dolo.
+d) Não há diferença, pois os dois tratam de erro sobre a pessoa.
+e) No art. 73, atinge-se pessoa diversa. No art. 74, atinge-se bem jurídico de espécie diferente.
+= E | O próprio art. 74 começa com "fora dos casos do artigo anterior". A confusão de identidade é erro sobre a pessoa, do art. 20, § 3º.
+:::
+
+:::cp ce
+O agente que joga no rio a vítima que supunha morta, vindo ela a morrer afogada, responde, segundo a posição majoritária, por homicídio doloso consumado.
+= C | Certo. É o chamado dolo geral. A sucessão de atos integra o mesmo plano, e o resultado desejado ocorreu.
+:::
+
+:::cp me
+No erro na execução com atingimento apenas de terceiro, as condições pessoais que influem na pena são as
+a) do terceiro atingido.
+b) das duas pessoas, somadas.
+c) da pessoa que o agente pretendia ofender.
+d) do próprio agente, somente.
+e) da pessoa mais vulnerável.
+= C | O art. 73 remete ao art. 20, § 3º, que manda considerar a vítima pretendida.
+:::

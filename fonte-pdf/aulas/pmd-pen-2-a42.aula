@@ -1,0 +1,227 @@
+---
+id: pmd-pen-2-a42
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 42
+total: 53
+rotulo: Aula
+titulo: Erro de tipo essencial I
+tempo: 60
+objetivos: Conceituar o erro de tipo essencial ; Distinguir erro inevitável e evitável ; Aplicar o art. 20, caput, do Código Penal ; Reconhecer erro sobre circunstâncias
+cobre: 975-2:42
+---
+# Introdução
+
+Esteira do aeroporto, trinta malas pretas idênticas. Uma pessoa cansada pega a primeira que passa, vai para casa e descobre, ao abrir, que agora é dona de um terno tamanho 56 e de três vidros de compota. Ela levou coisa alheia. Furtou?
+
+**Não**. Ela não **sabia** que a coisa era alheia. Sem saber, não há **dolo**. Este é o erro de tipo, e a aula mostra quando ele absolve e quando deixa uma culpa para trás. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Erro de tipo**: falsa percepção da **realidade** sobre elemento do tipo.
+- **Sempre** exclui o **dolo**.
+- **Inevitável**: exclui dolo **e** culpa. Fato **atípico**.
+- **Evitável**: exclui o dolo e deixa a **culpa**, **se prevista** em lei.
+- Está no art. **20**, caput.
+- **Essencial**: afeta o dolo. **Acidental**: não afeta.
+:::
+
+# O texto
+
+:::doc Código Penal, art. 20, caput
+Art. 20 - O erro sobre **elemento constitutivo do tipo** legal de crime **exclui o dolo**, mas permite a punição por **crime culposo**, se **previsto em lei**.
+:::
+
+**Elemento constitutivo** é cada peça da descrição do crime. No furto: "subtrair", "coisa", "**alheia**", "móvel". Quem erra sobre **uma** delas não quis o crime.
+
+| Crime | Elemento | Erro |
+|---|---|---|
+| **furto** | coisa **alheia** | achar que é **sua** |
+| **homicídio** | **alguém** | achar que é um **animal** |
+| **estupro de vulnerável** | menor de **14** anos | acreditar, com base real, em idade **maior** |
+| **tráfico** | **droga** | transportar pacote **sem saber** o conteúdo |
+| **desacato** | **funcionário** público | não saber que a pessoa era agente público |
+
+:::exemplo A encomenda da prima
+Lídia viaja e aceita levar um "pacote de farinha" para a prima de uma amiga. É cocaína. Se ela **realmente** não sabia nem desconfiou, falta dolo. Como o tráfico **não** tem forma culposa, ela não responde por ele, ainda que tenha sido ingênua.
+:::
+
+:::pegadinha Não querer ver é outra coisa
+Quem **desconfia** do conteúdo, percebe os sinais e decide **não perguntar** assume o risco. Isso pode ser **dolo eventual**, e não erro. O erro supõe que a pessoa **acreditava** de verdade.
+:::
+
+:::cp ce
+O erro de tipo essencial sempre exclui o dolo.
+= C | Certo. O dolo exige conhecimento dos elementos do tipo. A diferença entre o erro inevitável e o evitável está na culpa, que no segundo caso pode ser punida.
+:::
+
+# Inevitável ou evitável
+
+| | **Inevitável** (escusável) | **Evitável** (inescusável) |
+|---|---|---|
+| Com **cuidado** normal | **erraria** do mesmo jeito | **não** erraria |
+| **Dolo** | excluído | excluído |
+| **Culpa** | excluída | **permanece** |
+| Resultado | fato **atípico** | crime **culposo**, **se previsto** |
+
+:::macete Dolo sempre vai embora
+No erro de tipo essencial, o **dolo** sai nos **dois** casos. A **culpa** só sai se o erro era **inevitável**.
+:::
+
+:::exemplo O caçador e o arbusto
+Numa área em que caçar é autorizado, longe de tudo, um homem vê um vulto e ouve um grunhido. Era **outra pessoa**, camuflada, imitando javali para atrair um animal. Com esses dados, o erro pode ser **inevitável**: fato atípico. Se ele atira num barulho qualquer, perto de uma **trilha** com turistas, o erro era **evitável**: homicídio **culposo**.
+:::
+
+## E se não houver forma culposa
+
+O erro **evitável** só deixa punição quando a lei **prevê** o crime culposo.
+
+| Crime | Tem forma culposa? | Erro evitável leva a |
+|---|---|---|
+| **homicídio** | **sim** | homicídio culposo |
+| **lesão corporal** | **sim** | lesão culposa |
+| **furto** | **não** | **nenhum** crime |
+| **dano**, no CP | **não** | **nenhum** crime |
+
+:::exemplo A mala, de novo
+A passageira levou a mala alheia **sem conferir** a etiqueta. Foi **descuidada**: erro **evitável**. Como não existe furto **culposo**, ela não responde por crime algum. Deve, claro, devolver a compota.
+:::
+
+:::cp me
+Uma pessoa, por descuido, leva para casa o celular de outra, idêntico ao seu, pensando ser o próprio. Penalmente,
+a) há furto culposo.
+b) há furto doloso, com pena reduzida.
+c) não há crime, pois o erro exclui o dolo e o furto não tem forma culposa.
+d) há apropriação indébita culposa.
+e) há isenção de pena, por erro de proibição.
+= C | Ela errou sobre a elementar "alheia". O descuido deixaria a culpa, mas a lei não prevê furto culposo.
+:::
+
+:::cp ce
+No erro de tipo evitável, o agente sempre responde por crime culposo.
+= E | Errado. Só responde se houver previsão legal da forma culposa. Sem ela, o fato não é punido.
+:::
+
+# Essencial ou acidental
+
+| | **Essencial** | **Acidental** |
+|---|---|---|
+| Recai sobre | dado **principal**: elementar ou circunstância | dado **secundário** |
+| Se tivesse percebido o erro | **pararia** | **continuaria**, corrigindo a rota |
+| Dolo | **excluído** | **mantido** |
+| Exemplo | leva a mala que pensa ser **sua** | quer furtar **ouro** e furta **bijuteria** |
+
+:::macete A pergunta do aviso
+Imagine alguém cochichando a verdade no ouvido do agente. Se ele diria "**nossa, então não faço!**", o erro é **essencial**. Se diria "**opa, então é o outro!**", é **acidental**.
+:::
+
+:::cp me
+Distingue-se o erro essencial do acidental porque, no essencial,
+a) o agente responde normalmente pelo crime.
+b) o agente não tem consciência de praticar o fato típico.
+c) o erro recai sobre dado sem importância para o tipo.
+d) o agente apenas confunde a vítima com outra.
+e) o dolo é mantido e a pena, reduzida.
+= B | O erro essencial atinge um dado principal da figura penal e exclui o dolo. O acidental não impede o agente de saber que comete um crime.
+:::
+
+# Erro sobre circunstâncias
+
+O erro pode recair não sobre a figura **básica**, mas sobre o que **aumenta** a pena, como uma qualificadora.
+
+| Situação | Responde por |
+|---|---|
+| ignora, sem dolo, a circunstância que **qualifica** | crime **sem** a qualificadora |
+
+:::exemplo Agrediu sem saber
+Um homem empurra uma mulher numa briga de trânsito, e ela cai e se fere. Ela estava no começo da gravidez, e ninguém perceberia. Ele responde pela lesão. A **agravante** de crime contra mulher **grávida** (art. 61, II, h) **não** se aplica: ele **não sabia** nem tinha como saber.
+:::
+
+:::atencao Idade da vítima
+Nos crimes sexuais contra vulnerável, alegar que "ela parecia mais velha" não basta. É preciso que o erro seja **real** e apoiado em **circunstâncias** concretas. Quem **sabia** da idade responde: consentimento, experiência anterior e relacionamento **não** afastam o crime (STJ, Súmula **593**).
+:::
+
+:::doc Código Penal, art. 217-A, § 4º-A
+§ 4º-A. É **absoluta** a presunção de vulnerabilidade da vítima e **inadmissível** sua relativização.
+:::
+
+A regra é nova, da Lei nº **15.353/2026**. Ela fecha a discussão sobre a **vulnerabilidade**. O erro de tipo é outra pergunta: o agente **sabia**, ou podia saber, que a vítima tinha menos de 14 anos? O art. 20 continua no Código, e a alegação precisa de prova séria.
+
+:::pegadinha Duas perguntas que não se misturam
+"Ela consentiu" discute a **vulnerabilidade**, e a lei responde que isso **não importa**. "Eu acreditava que ela tinha 18" discute o **conhecimento** da idade, e se resolve pelas provas do caso.
+:::
+
+:::cp ce
+A agravante da gravidez da vítima se aplica mesmo que o agente a desconhecesse e não tivesse como percebê-la.
+= E | Errado. Para que a circunstância pese contra o agente, ele precisa conhecê-la. O contrário seria responsabilidade objetiva.
+:::
+
+# Na rua
+
+:::exemplo Abordagem com surpresa
+Um policial encontra, numa mochila, trinta porções de droga. O dono diz: "é do meu amigo, eu só estava **segurando**, não sei o que tem". O policial não resolve se há erro de tipo. Registra os **dados**: o que ele disse primeiro, se estava nervoso, se a mochila estava aberta, mensagens, dinheiro. É com esses dados que o juiz decidirá se ele **sabia**.
+:::
+
+# Resumo em pontos-chave
+
+- **Erro de tipo** (art. 20): não sabe que realiza o tipo.
+- Exclui **sempre** o **dolo**.
+- **Inevitável**: atípico. **Evitável**: culpa, **se prevista**.
+- **Furto** não tem forma culposa. **Homicídio** e **lesão**, sim.
+- **Essencial**: pararia. **Acidental**: corrigiria a rota.
+- Qualificadora ou agravante **desconhecida** não se aplica.
+- **Desconfiou** e seguiu: possível dolo **eventual**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O erro de tipo essencial inevitável torna o fato atípico.
+= C | Certo. Ele afasta o dolo e a culpa. Sem nenhum dos dois, não há fato típico.
+:::
+
+:::cp me
+Caçador, por imprudência, atira em um vulto que supõe ser animal e mata uma pessoa. Ele
+a) responde por homicídio doloso.
+b) não responde por crime algum.
+c) responde por tentativa de homicídio.
+d) é isento de pena, por erro de proibição.
+e) responde por homicídio culposo.
+= E | O erro sobre a elementar "alguém" exclui o dolo. Como era evitável e há previsão de homicídio culposo, aplica-se a parte final do art. 20.
+:::
+
+:::cp ce
+No erro de tipo, o agente tem exata noção da realidade, mas supõe que sua conduta é permitida.
+= E | Errado. Essa é a descrição do erro de proibição. No erro de tipo, falha a percepção da própria realidade.
+:::
+
+:::cp me
+Um homem aceita transportar mala com fundo falso, percebe sinais evidentes de droga e prefere não perguntar. Sua situação indica
+a) possível dolo eventual.
+b) erro de tipo inevitável.
+c) erro de proibição direto.
+d) caso fortuito.
+e) crime impossível.
+= A | Quem desconfia e segue adiante aceita o risco. O erro de tipo exige que o agente ignore, de fato, o elemento do crime.
+:::
+
+:::cp ce
+Quem furta uma peça de vidro pensando ser diamante age em erro de tipo essencial.
+= E | Errado. O erro é acidental, sobre o objeto. Ele sabia que a coisa era alheia e quis subtraí-la, e responde pelo furto.
+:::
+
+:::cp me
+O erro de tipo evitável, quanto ao crime de dano do Código Penal,
+a) leva à punição por dano culposo.
+b) não exclui o dolo.
+c) reduz a pena de um sexto a um terço.
+d) leva à ausência de crime, pois não há dano culposo no Código.
+e) converte o fato em contravenção.
+= D | O erro exclui o dolo e deixaria a culpa. Sem previsão de forma culposa, não há punição penal, embora possa haver indenização.
+:::

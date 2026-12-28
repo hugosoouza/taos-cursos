@@ -1,0 +1,232 @@
+---
+id: pmd-pen-2-a44
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 44
+total: 53
+rotulo: Aula
+titulo: Erro de tipo acidental I: objeto e pessoa
+tempo: 60
+objetivos: Conceituar erro de tipo acidental ; Aplicar o erro sobre o objeto ; Aplicar o erro sobre a pessoa e a vítima virtual ; Resolver casos com qualidades da vítima
+cobre: 975-2:44
+---
+# Introdução
+
+O ladrão arromba o cofre, corre três quilômetros com o saco nas costas e descobre que levou o arquivo de recibos do contador. Frustração enorme. Alívio jurídico: nenhum. Ele queria furtar, furtou, e o Direito não devolve o dinheiro do golpe que deu errado.
+
+Este é o universo do erro **acidental**: o criminoso erra um **detalhe**, e o crime continua de pé. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Acidental**: recai sobre dado **secundário**. **Não** exclui o dolo.
+- Cinco espécies: **objeto**, **pessoa**, **execução**, **resultado diverso**, **nexo causal**.
+- **Objeto**: responde pelo que **de fato** atingiu.
+- **Pessoa** (art. 20, § 3º): valem as qualidades de quem ele **queria** atingir.
+- Vítima **virtual**: a pretendida. Vítima **real**: a atingida.
+- Esta aula: **objeto** e **pessoa**. A próxima: as outras três.
+:::
+
+# O mapa dos erros acidentais
+
+| Espécie | O engano | Onde está |
+|---|---|---|
+| sobre o **objeto** | pega a **coisa** errada | doutrina |
+| sobre a **pessoa** | **confunde** a vítima | art. **20**, § 3º |
+| na **execução** | erra a **mira** | art. **73** |
+| **resultado diverso** | atinge **outro bem** jurídico | art. **74** |
+| sobre o **nexo causal** | o resultado vem por **outro caminho** | doutrina |
+
+:::macete Sabia que era crime?
+Em todos os cinco, a resposta é **sim**. Por isso o dolo permanece e ninguém é absolvido pelo engano.
+:::
+
+:::cp ce
+O erro de tipo acidental exclui o dolo, mas permite a punição por culpa.
+= E | Errado. O erro acidental não exclui o dolo. A regra do enunciado é a do erro essencial evitável, do art. 20, caput.
+:::
+
+# Erro sobre o objeto
+
+*Error in objecto*: o agente quer uma **coisa** e leva **outra**.
+
+| Queria | Levou | Responde por |
+|---|---|---|
+| relógio de **ouro** | relógio **dourado** | **furto** do relógio que levou |
+| saco de **açúcar** | saco de **sal** | **furto** do sal |
+| **joias** | caixa com **bijuterias** | **furto** das bijuterias |
+
+:::exemplo Valor que muda tudo
+O ladrão queria uma peça cara e levou uma imitação de **dez reais**. O valor **real** é o que conta para examinar, por exemplo, o **pequeno valor** da coisa ou a insignificância, com os demais requisitos.
+:::
+
+:::pegadinha Objeto que muda a figura penal
+Se o engano recai sobre algo que a lei trata como **elemento** do tipo, o erro passa a ser **essencial**. Quem leva pó branco pensando ser **farinha**, e era **droga**, não errou um detalhe: errou sobre "droga".
+:::
+
+:::cp me
+Pretendendo furtar um colar de diamantes, o agente leva uma réplica sem valor expressivo. Quanto à tipicidade do furto, o erro
+a) é acidental e não afasta o dolo de furtar.
+b) é essencial e exclui o dolo.
+c) é de proibição e isenta de pena.
+d) torna o crime impossível, em qualquer caso.
+e) transforma o fato em estelionato.
+= A | Ele quis subtrair coisa alheia e subtraiu. O valor real da peça pode influir em benefícios, e a confusão sobre ela não desfaz a intenção.
+:::
+
+# Erro sobre a pessoa
+
+*Error in persona*: o agente **confunde** a vítima. A execução sai perfeita. O alvo é que era outro.
+
+:::doc Código Penal, art. 20, § 3º
+§ 3º - O erro quanto à **pessoa** contra a qual o crime é praticado **não isenta de pena**. **Não** se consideram, neste caso, as condições ou qualidades da **vítima**, senão as da **pessoa contra quem o agente queria** praticar o crime.
+:::
+
+| | Vítima **real** | Vítima **virtual** |
+|---|---|---|
+| Quem é | a que **foi** atingida | a que ele **queria** atingir |
+| Suas qualidades contam? | **não** | **sim** |
+
+:::macete Vale o alvo da cabeça
+Para a pena, apague a pessoa **atingida** e desenhe no lugar a pessoa que ele tinha **na cabeça**.
+:::
+
+:::exemplo Pai e desconhecido
+Ivo quer matar o próprio **pai**. No escuro, atira num **desconhecido** que usa casaco parecido. Responde como se tivesse matado o **pai**: homicídio **com** a agravante de crime contra **ascendente** (art. 61, II, e).[[br]]Na mão **inversa**: Ivo quer matar um **desconhecido** e, por confusão, mata o **pai**. A agravante **não** incide.
+:::
+
+:::cp ce
+No erro sobre a pessoa, consideram-se, para a pena, as qualidades da vítima efetivamente atingida.
+= E | Errado. O art. 20, § 3º, manda considerar as qualidades da pessoa contra quem o agente queria praticar o crime.
+:::
+
+# Casos com qualidades da vítima
+
+| Queria atingir | Atingiu | Tratamento |
+|---|---|---|
+| **mulher**, por razões do sexo feminino | **outra** pessoa, por confusão | como se atingisse a **pretendida**: **feminicídio** (art. 121-A) |
+| **policial**, em razão da função | **civil** parecido | **qualificadora** do art. 121, § 2º, VII |
+| **adulto** | **criança**, no escuro, por confusão | **sem** a agravante ou a qualificadora ligada à idade da criança |
+| **idoso** de 80 anos | homem de 50 | **com** a agravante de crime contra maior de 60 |
+
+:::exemplo A irmã na penumbra
+Um homem, inconformado com o fim do casamento, vai à casa da ex-esposa para matá-la. Ataca, na penumbra, a **irmã** dela, muito parecida. A morte é tratada como a da **ex-esposa**: **feminicídio**, no contexto de violência doméstica e familiar.
+:::
+
+:::atencao A competência olha para a realidade
+A regra do § 3º vale para a **pena** e para o **enquadramento** penal. Para saber **qual juiz** julga, a posição mais citada olha a vítima **real**. Assim, matar um **civil** pensando ser policial federal não leva o caso, só por isso, à Justiça **Federal**.
+:::
+
+:::cp me
+Um homem planeja matar um policial militar, em razão da função dele, e mata, por confundi-lo, um motorista de aplicativo que se parecia com o policial. No Direito Penal, responde por homicídio
+a) simples, pois a vítima era civil.
+b) culposo.
+c) tentado contra o policial e culposo contra o motorista.
+d) qualificado, como se tivesse atingido o policial.
+e) com isenção de pena, pelo erro.
+= D | Aplica-se o art. 20, § 3º, e a qualificadora do art. 121, § 2º, VII. Contam as qualidades da vítima pretendida.
+:::
+
+:::cp ce
+Quem quer matar um desconhecido e, por confundi-lo, mata o próprio irmão responde com a agravante de crime contra irmão.
+= E | Errado. Prevalecem as qualidades da vítima pretendida, que não era irmão do agente. A agravante do art. 61, II, e, não se aplica.
+:::
+
+# Pessoa ou execução
+
+As duas figuras produzem efeito quase igual, e a prova adora a troca de nomes.
+
+| | **Erro sobre a pessoa** | **Erro na execução** |
+|---|---|---|
+| A falha é | de **identificação** | de **pontaria** ou acidente |
+| O alvo escolhido foi atingido? | **sim**, e era a pessoa errada | **não**: atingiu quem estava ao lado |
+| A vítima pretendida corria perigo? | **não**, em geral estava longe | **sim**, em geral estava presente |
+| Artigo | **20**, § 3º | **73** |
+
+:::macete Olho ou mão
+**Pessoa**: errou o **olho**. **Execução**: errou a **mão**.
+:::
+
+:::exemplo Os gêmeos
+Jonas quer matar **Caim** e atira em **Abel**, gêmeo dele, certo de que é Caim: erro sobre a **pessoa**. Se Jonas aponta para o verdadeiro Caim, treme e acerta Abel, ao lado: erro na **execução**.
+:::
+
+:::cp me
+O agente mira corretamente em uma pessoa, acreditando ser seu inimigo, e a mata. Depois descobre que era outra pessoa. Houve
+a) erro na execução.
+b) resultado diverso do pretendido.
+c) erro sobre a pessoa.
+d) erro de proibição.
+e) erro sobre o nexo causal.
+= C | A execução foi perfeita, e a falha esteve na identificação da vítima. Se ele tivesse errado a pontaria, seria erro na execução.
+:::
+
+# E as excludentes
+
+A regra também funciona **a favor** do agente.
+
+:::exemplo Defesa no escuro
+Dois homens lutam com Bia num estacionamento. Ela reage contra o **agressor** e, na confusão, golpeia um vigilante que veio ajudá-la, pensando ser o **outro** agressor. Contam as qualidades de quem ela **pensava** atingir. A solução passa também pela legítima defesa **putativa** (art. 20, § 1º), se o erro era justificável.
+:::
+
+# Resumo em pontos-chave
+
+- **Acidental**: dolo **mantido**.
+- **Objeto**: responde pelo que **levou**.
+- **Pessoa** (art. 20, § 3º): qualidades da vítima **pretendida**.
+- Queria o **pai**, matou outro: agravante **sim**. Queria outro, matou o pai: agravante **não**.
+- **Pessoa**: olho. **Execução**: mão.
+- **Competência**: em regra, olha a vítima **real**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O erro sobre a pessoa não isenta de pena.
+= C | Certo. É o que diz o art. 20, § 3º. O agente quis praticar o crime e o praticou, com engano apenas sobre a identidade da vítima.
+:::
+
+:::cp me
+Filho que, querendo matar o pai, mata um vizinho por confundi-lo com ele responde por homicídio
+a) sem agravante, pois o vizinho não era ascendente.
+b) com a agravante de crime contra ascendente.
+c) culposo.
+d) tentado contra o pai.
+e) com pena reduzida, pelo erro.
+= B | Consideram-se as qualidades da vítima virtual, o pai. A agravante está no art. 61, II, e, do CP.
+:::
+
+:::cp ce
+Quem furta sal pensando ser açúcar não responde por furto, pois faltou dolo.
+= E | Errado. O erro sobre o objeto é acidental. Havia intenção de subtrair coisa alheia, e ele responde pelo que efetivamente levou.
+:::
+
+:::cp me
+Chama-se vítima virtual
+a) a pessoa efetivamente atingida.
+b) a vítima de crime praticado pela internet.
+c) a testemunha do crime.
+d) o familiar da vítima falecida.
+e) a pessoa que o agente pretendia atingir.
+= E | O nome serve para diferenciá-la da vítima real. São as qualidades da virtual que entram no enquadramento penal.
+:::
+
+:::cp ce
+No erro sobre a pessoa, a falha está na pontaria do agente.
+= E | Errado. A falha está na identificação. O erro de pontaria caracteriza o erro na execução, previsto no art. 73.
+:::
+
+:::cp me
+São espécies de erro de tipo acidental
+a) o erro de proibição direto e o indireto.
+b) o erro inevitável e o erro evitável do art. 20, caput.
+c) o erro sobre o objeto e o erro sobre a pessoa.
+d) o desconhecimento da lei e o erro mandamental.
+e) a coação e a obediência hierárquica.
+= C | Somam-se a eles o erro na execução, o resultado diverso do pretendido e o erro sobre o nexo causal.
+:::
