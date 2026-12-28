@@ -1,0 +1,234 @@
+---
+id: pmd-pen-10-a15
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 15
+total: 28
+rotulo: Aula
+titulo: Art. 333: corrupção ativa
+tempo: 60
+objetivos: Aplicar os verbos oferecer e prometer ; Identificar a consumação e a causa de aumento ; Separar quem oferece, quem é obrigado e quem atende a pedido ; Reconhecer as corrupções de leis especiais
+cobre: 975-10:15
+---
+# Introdução
+
+O motorista entrega a habilitação e, dobrada dentro dela, uma nota de cem. Não disse uma palavra. O policial olha a nota, olha o motorista, e os dois sabem que ninguém ali esqueceu o troco. A lei chama esse silêncio dobrado de **oferta**.
+
+A aula trata da **corrupção ativa**, do art. 333, que olha para o lado de fora do balcão. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Verbos: **oferecer** ou **prometer** vantagem indevida a funcionário público.
+- Finalidade: **determiná-lo** a praticar, omitir ou retardar **ato de ofício**.
+- Pena: **reclusão de 2 a 12 anos, e multa**.
+- **+1/3**: se, por causa da vantagem, ele **retarda**, **omite** ou pratica **infringindo dever**.
+- Crime **formal**: a recusa do funcionário **não** impede a consumação.
+:::
+
+# O crime
+
+:::doc Código Penal, art. 333
+Art. 333 - **Oferecer ou prometer** vantagem indevida a funcionário público, **para determiná-lo** a **praticar, omitir ou retardar ato de ofício**: Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa. Parágrafo único - A pena é aumentada de **um terço**, se, em razão da vantagem ou promessa, o funcionário **retarda ou omite** ato de ofício, ou o pratica **infringindo dever funcional**.
+:::
+
+| Elemento | Explicação |
+|---|---|
+| **oferecer** | colocar a vantagem à disposição, agora |
+| **prometer** | comprometer-se a entregar depois |
+| **vantagem indevida** | dinheiro, objeto, serviço, favor |
+| **funcionário público** | conceito do art. 327 |
+| **ato de ofício** | ato que o funcionário pode praticar em razão da função |
+| **finalidade** | comprar **ação**, **omissão** ou **atraso** |
+
+A oferta pode ser feita por palavra, gesto, bilhete ou intermediário. O que ela precisa ser é **séria** e **inequívoca**. Uma frase ambígua exige prova do contexto.
+
+:::exemplo Três frases de motorista
+"Quanto custa essa multa, seu guarda?" é pergunta sobre o **valor**, e pode ser só isso. "Não tem um jeito?" é súplica **ambígua**. "Fica com estes R$ 200 e rasga a multa" é **oferta** clara, com ato de ofício definido. Só a última fecha o tipo sem ajuda.
+:::
+
+:::cp me
+Motorista entrega dinheiro ao policial, dizendo que é para não ser autuado. O policial recusa e o prende. O crime de corrupção ativa
+a) ficou na forma tentada, em razão da recusa.
+b) não existe, pois a multa não foi evitada.
+c) depende da aceitação do policial.
+d) transforma-se em desacato.
+e) está consumado com o oferecimento.
+= E | Oferecer já realiza o art. 333. A recusa impede a corrupção passiva, e não o crime do particular.
+:::
+
+# Consumação e repetição
+
+A corrupção ativa é crime **formal**. Completa-se quando a oferta ou a promessa **chega** ao conhecimento do funcionário.
+
+| Depois da oferta | Efeito |
+|---|---|
+| o funcionário **recusa** | crime consumado |
+| o funcionário **aceita** | crime consumado, e ele responde pelo **317** |
+| o particular **se arrepende** e guarda o dinheiro | crime já consumado |
+| o particular **paga em parcelas** | **exaurimento** do mesmo crime |
+
+:::juris Pagamento parcelado é um só crime
+A Sexta Turma do STJ, em processo sob segredo de Justiça julgado em 17/12/2024, afirmou que a corrupção ativa é crime **formal e instantâneo**. A oferta ou promessa consuma o crime, e os **pagamentos posteriores**, em parcelas, são exaurimento: não criam vários crimes nem continuidade delitiva.
+:::
+
+A **tentativa** é discutida para a oferta por escrito que se perde no caminho. Na conversa direta, não há fração possível.
+
+:::exemplo Dez parcelas, uma promessa
+**Valdir** promete a um servidor R$ 50 mil para apressar uma licença e paga em dez vezes de R$ 5 mil. Houve **uma** promessa e **um** crime. O valor e o tempo podem pesar na **pena-base**. Se, meses depois, ele fizer **nova** promessa por **outro** ato, haverá novo crime.
+:::
+
+:::cp ce
+O pagamento da propina em parcelas, combinado em uma única promessa, gera um crime de corrupção ativa para cada parcela.
+= E | Errado. A Sexta Turma do STJ, em 17/12/2024, tratou os pagamentos posteriores como exaurimento. O crime se consumou com a promessa.
+:::
+
+# Três particulares diferentes
+
+Quem entrega dinheiro ao funcionário pode ser autor, vítima ou nem uma coisa nem outra.
+
+| Situação | Posição do particular |
+|---|---|
+| **toma a iniciativa** e oferece | **corrupção ativa** |
+| **paga por exigência**, com medo | **vítima** de concussão |
+| **atende a pedido** do funcionário | o verbo **dar** não está no art. 333 |
+
+A terceira linha surpreende. O art. 333 pune **oferecer** e **prometer**. O legislador incluiu o verbo **dar** em outros crimes, como a corrupção de **testemunha** (art. 343) e a de funcionário **estrangeiro** (art. 337-B). Em Direito Penal, a falta do verbo não pode ser completada por analogia **contra** o réu.
+
+:::pegadinha Contraproposta é oferta
+O funcionário pede R$ 1.000, e o motorista responde: "Dou R$ 300 agora". Ele não se limitou a atender ao pedido: fez **oferta própria**, com novo valor. A corrupção ativa volta a ser possível.
+:::
+
+:::exemplo Mesmo dinheiro, três finais
+Final 1: **Márcio** oferece R$ 500 para o fiscal ignorar o extintor vencido: **333**. Final 2: o fiscal exige R$ 500 ou fecha a loja, e Márcio paga: **vítima**. Final 3: o fiscal solicita R$ 500 "para o café", e Márcio entrega sem acrescentar nada: o fiscal responde pelo **317**, e a conduta de Márcio não tem verbo no art. 333.
+:::
+
+:::cp ce
+O particular que paga por exigência do funcionário, sob ameaça de interdição do estabelecimento, comete corrupção ativa.
+= E | Errado. Ele cedeu à concussão e é vítima. A corrupção ativa pressupõe oferecer ou prometer a vantagem.
+:::
+
+# O ato de ofício
+
+A oferta precisa mirar um ato **futuro** da função. O art. 333 diz "**para determiná-lo** a praticar".
+
+| Momento da vantagem | Exame |
+|---|---|
+| **antes** do ato, para obtê-lo | **333** |
+| **depois** do ato, sem promessa anterior | falta a finalidade de **determinar** o ato; o funcionário que recebe pode responder pelo **317** |
+
+O ato pretendido pode ser **regular**. Pagar para que o servidor faça logo o que já devia fazer também compra a função.
+
+:::juris Celular oferecido para evitar o registro da droga
+No **AREsp 2.007.599**, do Rio de Janeiro, julgado em 3/5/2022, a Quinta Turma do STJ reconheceu a corrupção ativa de quem ofereceu vantagem a policiais para que deixassem de agir diante da posse de droga para **uso próprio**. Mesmo sem prisão em flagrante por essa posse, os policiais tinham **ato de ofício** a cumprir.
+:::
+
+O julgado é anterior à decisão do STF no Tema **506**, de 2024, sobre a posse de **maconha** para uso pessoal. Mesmo depois dela, permanecem providências do policial, como apreender a substância e notificar a pessoa.
+
+## O aumento de um terço
+
+| O que fez o funcionário por causa da vantagem | Pena do particular |
+|---|---|
+| **recusou** | 2 a 12 anos, e multa |
+| praticou ato **regular** | 2 a 12 anos, e multa |
+| **retardou** ou **omitiu** ato | **+1/3** |
+| praticou o ato **infringindo dever** | **+1/3** |
+
+É o espelho do art. 317, § 1º. O mesmo resultado aumenta a pena dos **dois** lados.
+
+:::cp me
+Empresário promete dinheiro a servidor, que, por causa da promessa, deixa de aplicar multa obrigatória. A pena da corrupção ativa
+a) é aumentada da metade.
+b) é aumentada de um terço.
+c) é a mesma do caput, sem alteração.
+d) é reduzida, por ter havido colaboração do servidor.
+e) é substituída pela do art. 317, § 2º.
+= B | O parágrafo único do art. 333 prevê o aumento de um terço quando o funcionário, em razão da vantagem ou promessa, omite ato de ofício.
+:::
+
+# Outras corrupções
+
+| Alvo da vantagem | Norma | Pena |
+|---|---|---|
+| funcionário público, em geral | CP, **333** | 2 a 12 anos, e multa |
+| **testemunha, perito, contador, tradutor, intérprete** | CP, **343** | 3 a 4 anos, e multa |
+| funcionário público **estrangeiro**, em transação comercial internacional | CP, **337-B** | 1 a 8 anos, e multa |
+| **eleitor** | Código Eleitoral, **299** | até 4 anos, e multa |
+| ato funcional **militar** | CPM, **309** | reclusão até 8 anos |
+
+:::pegadinha Perito oficial
+O art. 343 trata do perito e da testemunha a quem se oferece vantagem para **mentir** no processo. Se a vantagem é oferecida ao **perito oficial**, servidor público, para outro ato da função, volta-se ao art. **333**.
+:::
+
+O civil que oferece dinheiro a **policial militar do DF** responde na **Justiça comum**, pelo art. 333. A Justiça Militar do Distrito Federal não julga civis.
+
+## Pagar o imposto não apaga a propina
+
+:::juris Tributo quitado, corrupção mantida
+No **RHC 95.557**, de Goiás, julgado em 21/6/2018, a Sexta Turma do STJ decidiu que o pagamento da **diferença do imposto**, antes da denúncia, **não extingue** a punibilidade da corrupção ativa. A regra de favor dos crimes tributários não se estende à corrupção (Informativo 631).
+:::
+
+No contrato de refeições dos hospitais públicos do DF, noticiado pelo TJDFT em 21/10/2026, o **empresário** foi condenado por corrupção **ativa** a **4 anos**, pena maior que a dos dois diretores condenados pela **passiva**. Cabia recurso na data da notícia.
+
+:::atencao Dinheiro dentro do documento
+Não toque na nota sem anunciar o que viu. Pergunte, diante de testemunha, **para que serve** o dinheiro: a resposta esclarece a finalidade. Dê voz de prisão se a oferta for clara. Apreenda o valor, com numeração anotada, e registre o **ato** que estava sendo praticado no momento. Grave quando houver equipamento disponível.
+:::
+
+# Resumo em pontos-chave
+
+- **333**: **oferecer** ou **prometer**, para obter ato, omissão ou atraso.
+- **2 a 12 anos, e multa**; **+1/3** se o dever é quebrado.
+- Recusa do funcionário: crime **consumado**.
+- Parcelas: **exaurimento**.
+- **Dar** a pedido: verbo ausente no art. 333.
+- Pagar por **exigência**: vítima.
+- Vantagem só **depois** do ato: falta a finalidade.
+- Testemunha: **343**. Eleitor: **299** do Código Eleitoral.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A corrupção ativa pode existir ainda que o funcionário não pratique corrupção passiva.
+= C | Certo. Os crimes são independentes, conforme a Jurisprudência em Teses do STJ, edição 57. A oferta recusada consuma apenas o crime do particular.
+:::
+
+:::cp ce
+A oferta de vantagem para que o servidor pratique ato regular, a que estava obrigado, não configura corrupção ativa.
+= E | Errado. O art. 333 menciona praticar, omitir ou retardar ato de ofício. A regularidade do ato afasta o aumento de pena, e não o crime.
+:::
+
+:::cp me
+Particular promete vantagem a testemunha para que ela minta em processo penal. A conduta corresponde
+a) ao art. 343 do Código Penal.
+b) ao art. 333 do Código Penal.
+c) ao art. 357 do Código Penal.
+d) ao art. 332 do Código Penal.
+e) a fato atípico, se a testemunha recusar.
+= A | O art. 343 é especial para testemunha, perito, contador, tradutor ou intérprete. A recusa não afasta o crime, pois basta oferecer ou prometer.
+:::
+
+:::cp ce
+O motorista que apenas entrega o valor solicitado pelo funcionário, sem oferecer nem prometer nada, não pratica conduta descrita no art. 333.
+= C | Certo. O tipo tem os verbos oferecer e prometer, e não o verbo dar. O funcionário que solicitou responde por corrupção passiva.
+:::
+
+:::cp ce
+Para o STJ, quitar a diferença do tributo antes da denúncia extingue a punibilidade da corrupção ativa ligada à sonegação.
+= E | Errado. A Sexta Turma afastou essa conclusão no RHC 95.557-GO, em 21/6/2018. O benefício dos crimes tributários não alcança a corrupção.
+:::
+
+:::cp me
+Sem qualquer combinação anterior, um cidadão entrega presente caro ao servidor que, na semana passada, já havia deferido seu pedido de forma regular. Quanto ao cidadão e ao art. 333,
+a) a corrupção ativa está consumada, com aumento de um terço.
+b) há corrupção ativa tentada.
+c) falta a finalidade de determinar a prática de ato de ofício.
+d) há tráfico de influência.
+e) há concussão.
+= C | O tipo exige oferecer ou prometer para determinar o ato, que é futuro. A conduta do servidor que recebe em razão da função é examinada pelo art. 317.
+:::

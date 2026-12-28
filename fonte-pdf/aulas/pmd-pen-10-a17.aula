@@ -1,0 +1,250 @@
+---
+id: pmd-pen-10-a17
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra a administração pública
+etapa: 17
+total: 28
+rotulo: Aula
+titulo: Art. 334-A: contrabando
+tempo: 60
+objetivos: Reconhecer a mercadoria proibida, inclusive a proibição relativa ; Aplicar as figuras equiparadas ; Usar o limite de 1.000 maços sem ampliá-lo ; Separar contrabando de arma, droga e medicamento
+cobre: 975-10:17
+---
+# Introdução
+
+No porta-malas de **Márcio** há trinta caixas de cigarro com marca que nenhuma tabacaria brasileira vende. Ele oferece pagar o imposto na hora, à vista, com desconto. O gesto é gentil e inútil: não existe guia de recolhimento para mercadoria que **não pode entrar**.
+
+Essa é a diferença entre a aula anterior e esta. No **contrabando**, do art. 334-A, o problema é a **proibição**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Verbos: **importar** ou **exportar** mercadoria **proibida**.
+- Pena: **reclusão de 2 a 5 anos**. **Dobro**: aéreo, marítimo ou fluvial.
+- Também é contrabando trazer às escondidas o que depende de **registro, análise ou autorização**.
+- **Reinserir** no país mercadoria brasileira destinada à exportação: contrabando.
+- Insignificância: em regra **não**; cigarro até **1.000 maços** é a ressalva (Tema 1.143).
+:::
+
+# O crime
+
+:::doc Código Penal, art. 334-A
+Art. 334-A. **Importar ou exportar** mercadoria **proibida**: Pena - reclusão, de 2 (dois) a 5 (cinco) anos.
+:::
+
+| Elemento | Explicação |
+|---|---|
+| **importar** | fazer entrar no território nacional |
+| **exportar** | fazer sair do território nacional |
+| **mercadoria proibida** | vedada por lei ou por norma do órgão competente |
+| **sujeito ativo** | qualquer pessoa |
+| **elemento subjetivo** | **dolo**, com conhecimento da proibição |
+
+O art. 334-A é uma **norma penal em branco**: outra norma diz o que é proibido. A lista muda com o tempo, e uma questão bem feita informa se o produto é vedado.
+
+| Tipo de proibição | Sentido | Exemplo |
+|---|---|---|
+| **absoluta** | não entra de jeito nenhum | cigarro eletrônico, vedado pela Anvisa |
+| **relativa** | só entra com registro, análise ou autorização | arma de pressão, sem a autorização exigida |
+
+:::exemplo Pagou imposto, mas é proibido
+**Célia** importa produto vedado e paga todos os tributos, descrevendo-o como outra coisa. O imposto quitado não torna lícita a entrada. A pergunta do contrabando é "**pode entrar?**", e só depois vem "**pagou?**". Aqui a primeira resposta já é negativa.
+:::
+
+:::cp me
+A diferença essencial entre contrabando e descaminho está
+a) no valor da mercadoria, maior no contrabando.
+b) no meio de transporte, sempre aéreo no contrabando.
+c) na condição de funcionário público do autor.
+d) na finalidade de lucro, exclusiva do descaminho.
+e) na proibição da mercadoria, presente no contrabando.
+= E | No contrabando, a mercadoria não pode entrar ou sair. No descaminho, ela é permitida, mas o agente ilude o pagamento do tributo.
+:::
+
+# As figuras equiparadas
+
+:::doc Código Penal, art. 334-A, § 1º (trecho)
+Incorre na mesma pena quem: I - pratica fato **assimilado**, em lei especial, a contrabando; II - importa ou exporta **clandestinamente** mercadoria que dependa de **registro, análise ou autorização** de órgão público competente; III - **reinsere** no território nacional mercadoria brasileira **destinada à exportação** [...]
+:::
+
+| Inciso | Conduta | Detalhe |
+|---|---|---|
+| **II** | entrada ou saída **clandestina** de produto controlado | pune a proibição **relativa** |
+| **III** | **reinserir** mercadoria brasileira destinada à **exportação** | o produto é nacional |
+| **IV** | **vender, expor, depositar** ou **utilizar** mercadoria proibida | atividade **comercial ou industrial** |
+| **V** | **adquirir, receber** ou **ocultar** mercadoria proibida | atividade **comercial ou industrial** |
+
+O inciso III surpreende, porque a mercadoria é **brasileira**. O produto fabricado para exportação sai com tratamento tributário próprio. Quando volta escondido, a lei o trata como contrabando.
+
+:::exemplo Cigarro que foi e voltou
+Fábrica nacional envia cigarros para o país vizinho. **Durval** os compra lá e os traz de volta sem declarar nada. A marca é brasileira, a caixa é brasileira e até o imposto de renda do dono da fábrica é brasileiro. Ainda assim, há **contrabando** do inciso III.
+:::
+
+Como no descaminho, o § 2º equipara à atividade comercial o comércio **irregular ou clandestino**, inclusive em **residências**.
+
+:::cp ce
+Reinserir no território nacional mercadoria brasileira destinada à exportação configura contrabando.
+= C | Certo. É a figura do art. 334-A, § 1º, III. A origem nacional do produto não afasta o crime.
+:::
+
+# O que já foi reconhecido como contrabando
+
+A Jurisprudência em Teses do STJ, edição **81**, reúne casos que servem de referência.
+
+| Mercadoria | Posição do STJ |
+|---|---|
+| **cigarros** e **gasolina** sem autorização | contrabando |
+| **arma de pressão**, por gás comprimido ou mola | contrabando, **qualquer que seja o calibre** |
+| **medicamentos** em importação clandestina | contrabando; insignificância **excepcional** para pequena quantidade de **uso próprio** |
+| **máquinas de jogos de azar** | exige prova ou **fortes indícios** da origem estrangeira e da entrada ilegal |
+
+:::pegadinha Arma de pressão não é arma de fogo
+A arma de pressão usa gás ou mola. Por isso, sua importação sem autorização é **contrabando**. A **arma de fogo** importada sem autorização tem crime próprio, o **tráfico internacional** do art. 18 do Estatuto do Desarmamento.
+:::
+
+A máquina de jogo precisa de cuidado. Encontrar um caça-níquel em um bar não prova, por si só, que ele ou seus componentes vieram do exterior de forma ilegal. Sem esse dado, resta examinar a **contravenção** do jogo de azar.
+
+:::cp me
+Conforme a jurisprudência em teses do STJ, a importação não autorizada de arma de pressão por ação de mola configura
+a) contrabando, independentemente do calibre.
+b) descaminho, por ser mercadoria permitida.
+c) tráfico internacional de arma de fogo.
+d) contravenção de porte de arma.
+e) fato atípico, por não ser arma de fogo.
+= A | A edição 81 enquadra a conduta no art. 334-A, qualquer que seja o calibre. O Estatuto do Desarmamento cuida da arma de fogo, acessório ou munição.
+:::
+
+# Crimes especiais
+
+Quando a mercadoria tem lei própria, a norma **especial** vence.
+
+| Mercadoria | Norma aplicável |
+|---|---|
+| **arma de fogo**, acessório ou munição | Lei 10.826/2003, art. **18** |
+| **drogas** | Lei 11.343/2006, art. **33**, com aumento do art. **40, I** |
+| **medicamento** falsificado, adulterado ou sem registro, para venda | CP, art. **273**, conforme o caso |
+| **pessoas**, com promoção de migração ilegal | CP, art. **232-A** |
+
+:::exemplo Uma mala, três artigos
+Na mesma mala há cigarros eletrônicos, dez tabletes de maconha e uma caixa de munição. Cigarro eletrônico: **334-A**. Droga: **tráfico** com a causa de aumento da transnacionalidade. Munição: **art. 18** do Estatuto. A mala é uma só, e os crimes são três.
+:::
+
+:::cp ce
+A importação clandestina de munição sem autorização da autoridade competente é punida pelo art. 334-A do Código Penal.
+= E | Errado. O art. 18 da Lei 10.826/2003 trata especificamente da importação de arma de fogo, acessório ou munição sem autorização. A lei especial prevalece.
+:::
+
+# Insignificância e cigarros
+
+A regra é a **recusa** do princípio. O contrabando não atinge apenas o cofre. Atinge a **saúde**, a **segurança** e o controle das fronteiras, bens que não se medem em reais.
+
+:::juris Tema 1.143: até 1.000 maços
+Em **13/9/2023**, a Terceira Seção do STJ (REsp 1.971.993-SP e REsp 1.977.652-SP) aceitou a insignificância no contrabando de **cigarros** quando a apreensão não ultrapassa **1.000 maços**. A ressalva é a **reiteração** da conduta, que mostra maior reprovabilidade e afasta o benefício.
+:::
+
+| Situação | Insignificância |
+|---|---|
+| 800 maços, primeira vez | **cabe** |
+| 1.000 maços, primeira vez | **cabe**: o limite é não ultrapassar |
+| 1.200 maços | **não cabe** pela regra do tema |
+| 400 maços, com reiteração | **não cabe**, em regra |
+| 100 **cigarros eletrônicos** | **não cabe** |
+
+:::juris Cigarro eletrônico fica fora
+No AgRg no REsp **2.184.785-PR**, julgado em 14/4/2025, a Quinta Turma do STJ **recusou** aplicar o limite de 1.000 maços aos **cigarros eletrônicos**. A importação deles é proibida pela Anvisa, por falta de comprovação de segurança e eficácia. O dano à saúde pública pesou mais que a quantidade.
+:::
+
+:::pegadinha R$ 20 mil é do vizinho
+O limite de **R$ 20 mil** pertence ao **descaminho**, porque mede tributo. No contrabando de cigarros, conta-se em **maços**. Trocar as medidas entre os dois crimes inverte a resposta.
+:::
+
+:::cp ce
+O limite de R$ 20 mil em tributos, aplicado ao descaminho, serve igualmente para reconhecer a insignificância no contrabando de cigarros.
+= E | Errado. O Tema 1.143 do STJ usa outra medida, a de 1.000 maços, salvo reiteração. O valor do tributo não resolve, pois a mercadoria é proibida.
+:::
+
+# Consumação, dobra e competência
+
+| Ponto | Regra |
+|---|---|
+| **consumação** | entrada ou saída da mercadoria proibida |
+| **tentativa** | possível, se interrompida antes disso |
+| **lançamento do tributo** | desnecessário (JT 81) |
+| **§ 3º** | pena em **dobro** no transporte aéreo, marítimo ou fluvial |
+| **foro** | **Justiça Federal**; Súmula **151** do STJ |
+| **facilitação** por funcionário com dever de reprimir | art. **318** |
+
+A divergência sobre **voo regular**, estudada no descaminho, nasce do mesmo texto do § 3º. Os argumentos podem ser usados aqui, pois a redação é igual.
+
+:::atencao Caixa de cigarro na abordagem
+Conte os **maços**, e não só as caixas: a quantidade decide a insignificância. Anote marca, país indicado e existência de selo. Registre ocorrências anteriores conhecidas, que podem indicar **reiteração**. Se o condutor oferecer vantagem para seguir viagem, há **corrupção ativa** em concurso. A ocorrência é encaminhada à **Polícia Federal**.
+:::
+
+# Resumo em pontos-chave
+
+- **334-A**: importar ou exportar mercadoria **proibida**; **2 a 5 anos**.
+- Proibição **relativa**: entrada clandestina sem registro, análise ou autorização.
+- **Reinserir** produto brasileiro de exportação: contrabando.
+- Arma de **pressão**: 334-A. Arma de **fogo**: Estatuto, art. 18.
+- **Dobro**: aéreo, marítimo, fluvial.
+- Cigarro: até **1.000 maços**, sem reiteração (Tema 1.143).
+- **Eletrônico**: sem esse limite.
+- **R$ 20 mil** é medida do **descaminho**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O pagamento de todos os tributos afasta o contrabando de mercadoria cuja importação é proibida.
+= E | Errado. O contrabando pune a entrada ou a saída de mercadoria proibida. O recolhimento de tributos não autoriza a importação.
+:::
+
+:::cp me
+Homem sem antecedentes é flagrado com 900 maços de cigarro contrabandeado, sem sinal de reiteração. Segundo o Tema 1.143 do STJ,
+a) a condenação é obrigatória, qualquer que seja a quantidade.
+b) a conduta passa a ser descaminho.
+c) é possível aplicar o princípio da insignificância.
+d) a insignificância depende do pagamento do imposto.
+e) a pena deve ser aplicada em dobro.
+= C | A apreensão não ultrapassou 1.000 maços e não há reiteração. São as condições da tese firmada em 13/9/2023.
+:::
+
+:::cp ce
+A Quinta Turma do STJ estendeu aos cigarros eletrônicos o limite de 1.000 unidades para fins de insignificância.
+= E | Errado. No AgRg no REsp 2.184.785-PR, de 14/4/2025, a Turma recusou essa extensão, em razão da proibição da Anvisa e do risco à saúde pública.
+:::
+
+:::cp ce
+A importação clandestina de mercadoria que depende de autorização de órgão público pode configurar contrabando, ainda que o produto não seja absolutamente proibido.
+= C | Certo. O art. 334-A, § 1º, II, pune a importação ou exportação clandestina de mercadoria sujeita a registro, análise ou autorização.
+:::
+
+:::cp me
+A pena do contrabando será aplicada em dobro quando o crime for praticado
+a) em caminhão de carga.
+b) com emprego de documento falso.
+c) por três ou mais pessoas.
+d) em transporte fluvial.
+e) em região de fronteira terrestre.
+= D | O art. 334-A, § 3º, prevê a dobra para o transporte aéreo, marítimo ou fluvial. As demais circunstâncias não estão nesse parágrafo.
+:::
+
+:::cp ce
+Comerciante que mantém em depósito, para venda, mercadoria proibida pela lei brasileira pode responder por contrabando, mesmo sem ter feito a importação.
+= C | Certo. O art. 334-A, § 1º, IV, alcança quem vende, expõe, mantém em depósito ou utiliza a mercadoria proibida em atividade comercial ou industrial.
+:::
+
+:::cp me
+Policial com dever de reprimir o contrabando combina com o motorista e libera a carga proibida. Quanto aos dois,
+a) ambos respondem apenas pelo art. 334-A.
+b) o policial responde pelo art. 318, e o motorista, pelo art. 334-A.
+c) ambos respondem apenas pelo art. 318.
+d) o policial responde por prevaricação, e o motorista não comete crime.
+e) o motorista responde por facilitação, e o policial, por contrabando.
+= B | É exceção à teoria monista: cada um tem crime próprio. O art. 318 pune a facilitação com infração de dever funcional.
+:::
