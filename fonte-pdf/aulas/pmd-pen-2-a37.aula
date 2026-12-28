@@ -1,0 +1,232 @@
+---
+id: pmd-pen-2-a37
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 37
+total: 53
+rotulo: Aula
+titulo: Imputabilidade II: menoridade, emoção e paixão
+tempo: 60
+objetivos: Aplicar a inimputabilidade do menor de 18 anos ; Determinar a idade na data do fato ; Diferenciar criança e adolescente no ECA ; Tratar corretamente emoção e paixão
+cobre: 975-2:37
+---
+# Introdução
+
+Duas frases famosas de delegacia. A primeira: "eu tenho dezessete". A segunda: "eu estava com muita raiva". Uma muda completamente o caminho do caso. A outra, por mais sincera que seja, muda quase nada.
+
+A lei escolheu tratar assim: **idade** é um corte seco, igual para todos. **Emoção** é humana, compreensível e não desliga a responsabilidade de ninguém. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Menor de **18**: inimputável. Está no CP (art. 27) e na **CF** (art. **228**).
+- Critério **biológico**: não importa se entendia.
+- Vale a idade na data da **ação ou omissão**.
+- Completa 18 no **primeiro instante** do aniversário.
+- **Emoção e paixão** não excluem a imputabilidade.
+- Podem, no máximo, **atenuar** ou **reduzir** a pena.
+:::
+
+# Menores de 18 anos
+
+:::doc CF, art. 228, e Código Penal, art. 27
+CF, art. 228. São **penalmente inimputáveis** os **menores de dezoito anos**, sujeitos às normas da legislação especial.[[br]]CP, art. 27 - Os menores de **18 (dezoito) anos** são penalmente inimputáveis, ficando sujeitos às normas estabelecidas na legislação especial.
+:::
+
+O critério é puramente **biológico**: a idade basta. A lei **presume**, sem admitir prova contrária, que o menor de 18 não tem desenvolvimento completo para responder penalmente.
+
+:::exemplo Aprovado na faculdade
+Um rapaz de 17 anos, aprovado em Medicina, **emancipado** e dono de empresa, pratica um roubo. Entendia tudo. É **inimputável**, do mesmo jeito. Emancipação é assunto do Direito **Civil**.
+:::
+
+:::atencao Proposta em discussão
+Em dezembro de 2026, uma proposta de emenda que reduz a maioridade penal para **16** anos avançou numa comissão da Câmara, e a votação ficou para 2027. **Proposta não é regra.** Até uma emenda ser promulgada, a resposta é **18** anos. Confira essa informação perto da prova.
+:::
+
+:::cp ce
+O menor de 18 anos emancipado responde penalmente como adulto.
+= E | Errado. A emancipação produz efeitos civis. A imputabilidade penal começa aos 18 anos, pelos arts. 27 do CP e 228 da CF.
+:::
+
+# Que dia conta
+
+| Regra | Conteúdo |
+|---|---|
+| Data de referência | **ação ou omissão** (CP, art. 4º), e não o resultado |
+| Quando se completa 18 | no **primeiro minuto** do dia do aniversário, sem olhar a hora do nascimento |
+| Prova da idade | **documento** hábil (STJ, Súmula **74**) |
+| Crime **permanente** | se fizer 18 **durante** a permanência, passa a responder como imputável |
+
+:::exemplo Véspera de aniversário
+Às 23h de quinta-feira, véspera dos 18 anos, Kauã atira num rival. A vítima morre no **sábado**. Na data da **ação**, ele era menor: ato **infracional**. Se o disparo fosse à 0h01 de sexta, seria **crime**.
+:::
+
+:::exemplo O sequestro que atravessou o aniversário
+Uma jovem de 17 anos participa de um sequestro que dura um mês. No meio, completa 18 e **continua** vigiando a vítima. O crime é **permanente**: ela responde como **adulta** pela parte praticada depois.
+:::
+
+:::cp me
+Adolescente, na véspera de completar 18 anos, fere gravemente uma pessoa, que morre dez dias depois. Ele
+a) é inimputável, pois conta a idade na data da ação.
+b) é imputável, pois o resultado ocorreu depois dos 18 anos.
+c) é semi-imputável, com pena reduzida.
+d) é imputável, se já era emancipado.
+e) responde pelas duas leis, com soma das medidas.
+= A | O CP adota a teoria da atividade para o tempo do crime (art. 4º). O ECA traz regra igual no art. 104, parágrafo único.
+:::
+
+# E o que acontece com o menor
+
+| | **Criança** | **Adolescente** |
+|---|---|---|
+| Idade | até **12** anos **incompletos** | de **12** a **18** incompletos |
+| Pratica | **ato infracional** | **ato infracional** |
+| Recebe | medidas de **proteção** (ECA, art. **101**) | medidas **socioeducativas** (ECA, art. **112**), e também de proteção |
+| Internação? | **não** | **sim**, nos casos do art. 122 |
+
+:::macete Vocabulário certo
+Adulto comete **crime**, é **preso** e recebe **pena**. Adolescente pratica **ato infracional**, é **apreendido** e recebe **medida socioeducativa**. No boletim e na prova, use as palavras certas.
+:::
+
+| Internação | Regra |
+|---|---|
+| Prazo **máximo** | **3 anos** (ECA, art. 121, § 3º) |
+| Reavaliação | no máximo a cada **6 meses** |
+| Liberação **compulsória** | aos **21 anos** (art. 121, § 5º) |
+
+:::atencao Fez 18, a medida acaba?
+**Não**. A maioridade **não** interfere na apuração do ato infracional nem na medida em curso, enquanto não chegar aos **21 anos** (STJ, Súmula **605**).
+:::
+
+:::cp ce
+Criança que pratica ato infracional pode receber medida de internação.
+= E | Errado. À criança aplicam-se medidas de proteção (ECA, arts. 101 e 105). A internação é medida socioeducativa, destinada ao adolescente.
+:::
+
+:::cp ce
+A chegada aos 18 anos encerra automaticamente a medida socioeducativa em curso.
+= E | Errado. Segundo a Súmula 605 do STJ, a maioridade não impede a continuidade da medida, enquanto não atingidos os 21 anos.
+:::
+
+# Entre 18 e 21, e depois dos 70
+
+São **imputáveis**. A idade tem outro efeito: a **atenuante** do art. 65, I.
+
+:::doc Código Penal, art. 65, I
+I - ser o agente **menor de 21** (vinte e um) anos, na data do **fato**, ou **maior de 70** (setenta) anos, na data da **sentença**, **salvo** se o crime envolver **violência sexual contra a mulher**;
+:::
+
+A ressalva final veio com a Lei nº **15.160/2025**. No mesmo caminho, nesses crimes, a idade também deixou de reduzir pela metade o prazo da prescrição (art. 115).
+
+:::pegadinha Dois marcos diferentes
+Menor de **21**: data do **fato**. Maior de **70**: data da **sentença**. A troca é o erro mais fácil de plantar num item.
+:::
+
+:::cp me
+Em um furto, réu com 19 anos na data do fato
+a) é inimputável.
+b) é semi-imputável, com redução de um a dois terços.
+c) é imputável, sem qualquer efeito da idade na pena.
+d) está sujeito às medidas socioeducativas pelo furto.
+e) é imputável e tem direito à atenuante da menoridade relativa.
+= E | O art. 65, I, do CP atenua a pena do menor de 21 anos na data do fato. A exceção criada em 2025 é para crimes com violência sexual contra a mulher.
+:::
+
+# Emoção e paixão
+
+:::doc Código Penal, art. 28, I
+Art. 28 - **Não excluem** a imputabilidade penal:[[br]]I - a **emoção** ou a **paixão**;
+:::
+
+| | **Emoção** | **Paixão** |
+|---|---|---|
+| Duração | **passageira**, intensa | **prolongada**, enraizada |
+| Exemplos | raiva súbita, susto | ciúme, ódio cultivado |
+| Exclui a imputabilidade? | **não** | **não** |
+
+:::macete Onda e maré
+A **emoção** é onda: sobe e quebra. A **paixão** é maré: fica. Nenhuma das duas leva embora a responsabilidade.
+:::
+
+## O que a emoção pode fazer
+
+| Situação | Efeito |
+|---|---|
+| **domínio** de **violenta** emoção, **logo em seguida** a **injusta provocação** da vítima | homicídio (art. 121, § 1º) e lesão (art. 129, § 4º) **privilegiados**: redução de 1/6 a 1/3 |
+| **influência** de violenta emoção, provocada por ato injusto da vítima | **atenuante** (art. 65, III, c) |
+| paixão ou emoção que é sintoma de **doença mental** | examina-se o art. **26** |
+
+:::pegadinha Domínio e influência
+**Domínio** e **logo em seguida**: causa de diminuição, no homicídio e na lesão. **Influência**, sem exigir reação imediata: simples atenuante. Uma palavra separa um terço de redução de quase nada.
+:::
+
+:::exemplo O ciúme no banco dos réus
+Um homem agride a ex-companheira ao vê-la com outra pessoa e diz que "ficou cego de ciúme". Paixão **não** exclui a imputabilidade. Seguir a vida com outra pessoa **não** é provocação injusta. Ele responde pela violência, sem abrigo no art. 28.
+:::
+
+:::cp ce
+A paixão intensa, comprovada nos autos, torna o agente inimputável.
+= E | Errado. O art. 28, I, do CP é expresso: emoção e paixão não excluem a imputabilidade. A exceção seria a existência de verdadeira doença mental.
+:::
+
+# Resumo em pontos-chave
+
+- **Menor de 18**: inimputável (CP, art. 27; CF, art. 228). Critério **biológico**.
+- Conta a idade na **ação**. **Permanência** que passa dos 18: responde.
+- **Criança**: proteção. **Adolescente**: socioeducativa. Internação de até **3** anos, saída aos **21**.
+- **Menor de 21** no fato, **maior de 70** na sentença: atenuante, com a ressalva da Lei 15.160/2025.
+- **Emoção** e **paixão**: não excluem.
+- **Domínio**: privilégio. **Influência**: atenuante.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O critério usado para a inimputabilidade por menoridade é o biológico.
+= C | Certo. Basta a idade inferior a 18 anos. Não se investiga se o agente entendia o caráter ilícito do fato.
+:::
+
+:::cp me
+Pessoa de 17 anos integra associação criminosa e nela permanece depois de completar 18. Quanto a esse crime, que é permanente, ela
+a) nunca poderá responder.
+b) responde como imputável pelo período posterior à maioridade.
+c) responde como imputável por todo o período, inclusive o anterior.
+d) fica isenta, por ter ingressado quando menor.
+e) responde apenas se for reincidente.
+= B | Nos crimes permanentes, a conduta se prolonga. A parte praticada depois dos 18 anos já é de pessoa imputável.
+:::
+
+:::cp ce
+A emoção pode influir na pena, sem excluir a imputabilidade.
+= C | Certo. Pode funcionar como causa de diminuição, no homicídio e na lesão privilegiados, ou como atenuante, conforme os requisitos de cada caso.
+:::
+
+:::cp me
+Segundo a Súmula 74 do STJ, o reconhecimento da menoridade do réu, para efeitos penais, exige
+a) declaração do próprio réu.
+b) depoimento de duas testemunhas.
+c) prova por documento hábil.
+d) autorização dos pais.
+e) exame psicológico.
+= C | A idade tem efeitos importantes e precisa de prova documental idônea, como a certidão de nascimento ou a carteira de identidade.
+:::
+
+:::cp ce
+Ao completar 18 anos, a pessoa só se torna imputável no horário exato em que nasceu.
+= E | Errado. Considera-se completa a idade no primeiro instante do dia do aniversário, sem importar a hora do nascimento.
+:::
+
+:::cp me
+A internação do adolescente, segundo o ECA, tem prazo máximo de
+a) seis meses.
+b) um ano.
+c) cinco anos.
+d) três anos.
+e) oito anos.
+= D | É o limite do art. 121, § 3º. A cada seis meses, no máximo, a manutenção deve ser reavaliada, e aos 21 anos a liberação é compulsória.
+:::
