@@ -1,0 +1,232 @@
+---
+id: pmd-pen-3-a42
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 42
+total: 44
+rotulo: Aula
+titulo: Prescrição V: a pretensão executória
+tempo: 60
+objetivos: Calcular a prescrição da pena já definitiva ; Aplicar o aumento da reincidência ; Definir o termo inicial conforme o STF ; Resolver casos de fuga e de revogação de benefício
+cobre: 975-3:42
+---
+# Introdução
+
+A condenação é definitiva. Parece fim de história, e o relógio **recomeça** a correr. Agora o Estado tem prazo para **executar** a pena: encontrar o condenado, expedir a guia, fazer cumprir. Mandado esquecido na gaveta também prescreve.
+
+Nesta aula entram o aumento da **reincidência**, a **fuga** e uma decisão do STF que mudou o ponto de partida da contagem. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Base: pena **aplicada**, na tabela do art. **109**.
+- **Reincidente**: prazo com mais **1/3**.
+- Início, segundo o **STF** (Tema **788**): trânsito em julgado para **ambas** as partes.
+- **Fuga**: conta-se pelo **resto** da pena (art. **113**).
+- Extingue a **pena**. Os efeitos **secundários** ficam.
+:::
+
+# A regra
+
+:::doc Código Penal, art. 110, caput
+Art. 110 - A prescrição **depois** de transitar em julgado a sentença condenatória regula-se pela **pena aplicada** e verifica-se nos prazos fixados no artigo anterior, os quais se **aumentam de um terço**, se o condenado é **reincidente**.
+:::
+
+| Pena aplicada | Não reincidente | **Reincidente** (+ 1/3) |
+|---|---|---|
+| menos de 1 ano | 3 anos | **4 anos** |
+| de 1 a 2 anos | 4 anos | **5 anos e 4 meses** |
+| mais de 2 até 4 | 8 anos | **10 anos e 8 meses** |
+| mais de 4 até 8 | 12 anos | **16 anos** |
+| mais de 8 até 12 | 16 anos | **21 anos e 4 meses** |
+| mais de 12 | 20 anos | **26 anos e 8 meses** |
+
+
+:::atencao O terço vai no prazo
+O aumento incide sobre o **prazo** da prescrição, e não sobre a **pena**. Ele só vale quando a **sentença** reconheceu a reincidência.
+:::
+
+:::exemplo Duas condenações iguais
+**Fausto** e **Gilda** receberam **3 anos** de reclusão, com condenação definitiva. **Fausto** não é reincidente: **8 anos**. **Gilda** é: 8 anos mais um terço, **10 anos e 8 meses**.
+:::
+
+:::cp ce
+O aumento de um terço pela reincidência aplica-se à prescrição da pretensão executória.
+= C | Certo. É a parte final do art. 110, caput. Na pretensão punitiva, a Súmula 220 do STJ afasta qualquer influência da reincidência.
+:::
+
+# Punitiva e executória
+
+| | **Punitiva** | **Executória** |
+|---|---|---|
+| Momento | antes do trânsito em julgado | depois |
+| Pena usada | máxima ou aplicada | **aplicada** |
+| Reincidência aumenta? | **não** | **sim**, 1/3 |
+| Pena | desaparece | desaparece |
+| Reincidência futura | **não** gera | **gera** |
+| Título para indenização | **não** há | **permanece** |
+
+:::exemplo Pena prescrita, condenação viva
+A pena de **Nádia** prescreveu porque o Estado demorou a executá-la. Dois anos depois, ela pratica outro crime. Será **reincidente**, se não tiverem passado os **5 anos** do art. 64, I. A vítima do primeiro crime ainda pode usar a sentença para cobrar a **indenização**.
+:::
+
+:::cp me
+Prescrita a pretensão executória, permanece
+a) a obrigação de cumprir a prisão.
+b) a pena de multa em dobro.
+c) a condenação como base para reincidência.
+d) o regime inicial fixado.
+e) nenhum efeito da sentença.
+= C | A prescrição executória elimina a pena, e os efeitos secundários da condenação continuam, como a reincidência e o dever de indenizar.
+:::
+
+# De quando se conta
+
+:::doc Código Penal, art. 112
+Art. 112 - No caso do art. 110 deste Código, a prescrição começa a correr: I - do dia em que transita em julgado a sentença condenatória, **para a acusação**, ou a que **revoga** a suspensão condicional da pena ou o livramento condicional; II - do dia em que se **interrompe a execução**, salvo quando o tempo da interrupção deva computar-se na pena.
+:::
+
+O texto fala em trânsito "**para a acusação**". O **STF** corrigiu a leitura, porque a pena só pode ser executada depois que a condenação é definitiva para **todos**.
+
+:::juris STF, Tema 788 (ARE 848.107, 4/7/2023)
+O prazo da prescrição da execução da pena só começa quando a condenação transita em julgado para **ambas as partes**. O Tribunal preservou os casos em que o trânsito para a acusação ocorreu **até 12/11/2020**: neles, continua valendo a contagem antiga.
+:::
+
+:::exemplo Duas datas, uma resposta
+**Raul** foi condenado a **2 anos**. A acusação não recorreu, e a decisão se tornou definitiva para ela em **10/2/2021**. A defesa recorreu até o fim, com trânsito em **15/3/2024**. A prescrição executória corre de **15/3/2024**. Prazo de **4 anos**: último dia em **14/3/2028**.
+:::
+
+:::pegadinha Letra da lei ou STF
+Se o item copiar o **art. 112, I**, está de acordo com o **texto** do Código. Se pedir o entendimento do **STF**, a resposta é o trânsito para **ambas** as partes.
+:::
+
+:::cp ce
+Segundo o STF, no Tema 788, a prescrição executória começa com o trânsito em julgado somente para a acusação.
+= E | Errado. A tese exige o trânsito em julgado para ambas as partes. Ficaram ressalvados os casos com trânsito para a acusação até 12/11/2020.
+:::
+
+# Fuga e revogação
+
+:::doc Código Penal, art. 113
+Art. 113 - No caso de **evadir-se** o condenado ou de **revogar-se o livramento condicional**, a prescrição é regulada pelo **tempo que resta da pena**.
+:::
+
+| Situação | Início | Base |
+|---|---|---|
+| **fuga** | dia da fuga | pena que **falta** |
+| **revogação do livramento** | trânsito em julgado da decisão que revoga | pena que **falta** |
+| **revogação do *sursis*** | trânsito em julgado da decisão que revoga | pena **inteira**, porque nada foi cumprido |
+
+:::exemplo Fugiu no fim
+**Clóvis**, não reincidente, cumpria **6 anos**. Fugiu depois de **4 anos e 6 meses**. Restam **1 ano e 6 meses**. Na tabela, a faixa de 1 a 2 anos dá **4 anos** de prazo, contados da **fuga**. Pela pena inteira, seriam **12**.
+:::
+
+:::atencao Prisão provisória não entra nessa conta
+O **art. 113** trata de quem **cumpria pena** e fugiu, ou teve o livramento revogado. Os tribunais superiores **não** o estendem ao tempo de prisão **provisória**: ele abate a pena pela **detração**, sem reduzir a base da prescrição.
+:::
+
+:::macete Fugiu? Use o troco
+Pena de 6, cumpriu 4 e meio, sobrou 1 e meio. É o **troco** que vai para a tabela.
+:::
+
+:::cp me
+Um condenado não reincidente a 9 anos foge depois de cumprir 6 anos e 6 meses. A prescrição da pretensão executória ocorre em
+a) 3 anos.
+b) 4 anos.
+c) 8 anos.
+d) 12 anos.
+e) 16 anos.
+= C | Conta-se pelo restante, de dois anos e seis meses, que está na faixa de mais de dois até quatro. O art. 109, IV, fixa oito anos.
+:::
+
+# O que para e o que zera
+
+| Fato | Efeito no prazo executório |
+|---|---|
+| **início** do cumprimento da pena | **interrompe** (art. 117, V) |
+| **recaptura**, com continuação do cumprimento | **interrompe** (art. 117, V) |
+| **reincidência** | **interrompe** (art. 117, VI) |
+| preso por **outro motivo** | **não corre** (art. 116, parágrafo único) |
+
+Enquanto o condenado **cumpre** a pena, não há inércia do Estado, e a prescrição não anda contra ele.
+
+:::exemplo Procurado em um lugar, preso em outro
+**Jair** tem mandado de prisão por uma condenação antiga. Enquanto isso, está **preso** em outro estado por crime diferente. O prazo da condenação antiga **não corre** nesse período.
+:::
+
+:::exemplo O mandado na abordagem
+A guarnição consulta o sistema e encontra mandado de prisão **em aberto**. Não cabe ao policial calcular a prescrição na rua. Ele cumpre a **ordem judicial** válida e apresenta o preso. A defesa pode levar a discussão ao juiz.
+:::
+
+## E a multa?
+
+:::juris STJ, Tema 1.405 (11/3/2026)
+A **multa** penal continua sendo **pena**. O prazo de prescrição é o do **art. 114** do Código Penal, e a execução segue as causas de **suspensão** da Lei 6.830/1980 e as de **interrupção** do Código Tributário Nacional.
+:::
+
+:::cp ce
+No caso de fuga, a prescrição executória é calculada pela pena total fixada na sentença.
+= E | Errado. O art. 113 manda considerar o tempo que resta da pena. O período já cumprido não entra na conta.
+:::
+
+# Resumo em pontos-chave
+
+- Pena **aplicada** + tabela. **Reincidente**: prazo com mais **1/3**.
+- Início: trânsito para **ambas** as partes (STF, Tema **788**).
+- **Fuga** e revogação do livramento: pena que **falta**.
+- Extingue a **pena**; reincidência e indenização **permanecem**.
+- Preso por outro motivo: prazo **parado**.
+- Início ou continuação da pena: prazo **zerado**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Condenado **reincidente** a 5 anos de reclusão, em decisão definitiva. A prescrição da pretensão executória ocorre em
+a) 8 anos.
+b) 12 anos.
+c) 20 anos.
+d) 26 anos e 8 meses.
+e) 16 anos.
+= E | A pena de cinco anos leva ao prazo de doze. Com o aumento de um terço da reincidência, chega-se a dezesseis.
+:::
+
+:::cp ce
+A prescrição da pretensão executória não corre enquanto o condenado está preso por outro motivo.
+= C | Certo. É a regra do art. 116, parágrafo único, do Código Penal.
+:::
+
+:::cp ce
+Reconhecida a prescrição executória, a vítima perde o direito de usar a sentença para pedir indenização.
+= E | Errado. A sentença condenatória continua existindo e vale como título para a reparação do dano. Só a pena deixa de ser cumprida.
+:::
+
+:::cp me
+Conforme o art. 113 do Código Penal, se o livramento condicional é revogado, a prescrição se regula
+a) pela pena máxima do crime.
+b) pela pena mínima do crime.
+c) pelo tempo já cumprido.
+d) pelo tempo que resta da pena.
+e) pelo prazo fixo de dois anos.
+= D | A mesma regra vale para a fuga do condenado.
+:::
+
+:::cp ce
+O início do cumprimento da pena interrompe a prescrição da pretensão executória.
+= C | Certo. O art. 117, V, prevê a interrupção pelo início ou pela continuação do cumprimento da pena.
+:::
+
+:::cp me
+Condenado não reincidente, com pena definitiva de 10 meses de detenção. O prazo da prescrição executória é de
+a) 2 anos.
+b) 3 anos.
+c) 4 anos.
+d) 8 anos.
+e) 10 meses.
+= B | A pena aplicada é inferior a um ano, e o art. 109, VI, fixa três anos.
+:::

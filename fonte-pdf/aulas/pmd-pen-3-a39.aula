@@ -1,0 +1,241 @@
+---
+id: pmd-pen-3-a39
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 39
+total: 44
+rotulo: Aula
+titulo: Prescrição II: cálculo, aumentos, concurso e redução pela idade
+tempo: 60
+objetivos: Descobrir a pena máxima que entra na conta ; Aplicar aumentos e diminuições de forma correta ; Calcular a prescrição no concurso de crimes ; Reduzir o prazo pela idade, com a exceção de 2025
+cobre: 975-3:39
+---
+# Introdução
+
+A tabela você já tem. O cuidado agora é descobrir **qual pena** entra nela. Tentativa muda? Arma de fogo muda? E se o réu tem 19 anos? Prescrição é a parte do Direito Penal em que a calculadora do celular fica com ciúmes.
+
+O caminho tem uma ordem fixa, e quem a segue erra pouco. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Qualificadora**: use a pena **nova**.
+- Causa de **aumento**: use a fração **maior**. De **diminuição**: use a **menor**.
+- **Agravantes** e **atenuantes** não mudam a pena máxima.
+- **Concurso de crimes**: cada crime prescreve **sozinho** (art. **119**).
+- Menor de **21** no fato ou maior de **70** na sentença: prazo pela **metade**, salvo **violência sexual contra a mulher**.
+:::
+
+# A ordem da conta
+
+| Passo | O que fazer |
+|---|---|
+| **1** | achar a pena **máxima** do crime, já com a **qualificadora** |
+| **2** | aplicar causas de **aumento** e de **diminuição** |
+| **3** | ir à **tabela** do art. 109 |
+| **4** | ver se a **idade** corta o prazo pela metade |
+
+:::atencao Primeiro a pena, depois a idade
+A redução da **idade** corta o **prazo**, e não a pena. Ela vem depois da tabela.
+:::
+
+# Aumento e diminuição
+
+A pergunta da prescrição é: qual a **maior** pena que este réu poderia receber? Por isso as frações são escolhidas para chegar ao **teto**.
+
+| Causa | Fração usada | Motivo |
+|---|---|---|
+| **Aumento** variável (1/3 à metade) | a **maior** (metade) | leva ao teto |
+| **Diminuição** variável (1/3 a 2/3) | a **menor** (1/3) | corta menos |
+
+
+
+:::exemplo Tentativa de roubo
+Roubo simples: pena máxima de **10 anos**. Na tentativa, a diminuição vai de 1/3 a 2/3, e usa-se **1/3**. Sobram **6 anos e 8 meses**. Faixa: mais de 4 até 8. Prazo: **12 anos**. O roubo **consumado** prescreveria em **16**.
+:::
+
+:::exemplo Furto noturno
+Furto simples: máximo de **6 anos**. O repouso noturno aumenta a pena em **metade**: **9 anos**. Faixa: mais de 8 até 12. Prazo: **16 anos**.
+:::
+
+:::exemplo Roubo com dois agentes
+Roubo com concurso de pessoas: aumento de **1/3 até a metade**. Usa-se a **metade** sobre 10 anos: **15 anos**. Faixa: mais de 12. Prazo: **20 anos**.
+:::
+
+## O que não entra
+
+| Circunstância | Muda a pena máxima? |
+|---|---|
+| **Agravantes** e **atenuantes** | **não** |
+| **Circunstâncias judiciais** do art. 59 | **não** |
+| **Reincidência** | **não**, na prescrição **punitiva** (STJ, Súmula **220**) |
+
+:::juris STJ, Súmula 220
+A reincidência **não influi** no prazo da prescrição da pretensão **punitiva**.
+:::
+
+:::cp me
+Um crime tem pena de 4 a 10 anos e foi apenas tentado. Para calcular a prescrição antes da sentença, a redução da tentativa entra com a fração de
+a) um terço.
+b) dois terços.
+c) metade.
+d) um sexto.
+e) nenhuma, porque a tentativa não interfere.
+= A | Usa-se a menor redução, que resulta na maior pena possível. Dez anos menos um terço são seis anos e oito meses.
+:::
+
+:::cp ce
+A reincidência aumenta em um terço o prazo da prescrição da pretensão punitiva.
+= E | Errado. A Súmula 220 do STJ afasta essa influência. O aumento de um terço vale para a pretensão executória, conforme o art. 110.
+:::
+
+# Vários crimes
+
+:::doc Código Penal, art. 119
+Art. 119 - No caso de **concurso de crimes**, a extinção da punibilidade incidirá sobre a pena de **cada um, isoladamente**.
+:::
+
+Não se somam as penas para achar o prazo. Vale para o concurso **material**, o **formal** e o crime **continuado**.
+
+:::juris STF, Súmula 497
+Quando se tratar de **crime continuado**, a prescrição regula-se pela pena imposta na sentença, **não se computando o acréscimo** decorrente da continuação.
+:::
+
+:::exemplo Cinco furtos em sequência
+**Ravi** foi condenado por furtos em **continuidade**: pena de **2 anos**, aumentada em um terço, total de **2 anos e 8 meses**. Para a prescrição, esquece-se o aumento: **2 anos**, prazo de **4 anos**. Com o total, o prazo seria de **8**, e a conta estaria errada.
+:::
+
+:::exemplo Dois crimes, dois relógios
+**Kátia** responde por **ameaça** (3 anos de prazo) e **furto simples** (12 anos). Passados **4 anos** sem nenhum marco, a ameaça **prescreveu**, e o furto **continua**.
+:::
+
+## Penas diferentes no mesmo crime
+
+:::doc Código Penal, art. 118
+Art. 118 - As penas **mais leves** prescrevem com as **mais graves**.
+:::
+
+Se o crime prevê **prisão e multa**, as duas prescrevem juntas, no prazo da prisão. Essa regra é para penas do **mesmo** crime.
+
+:::pegadinha Art. 118 contra art. 119
+**118**: penas do **mesmo** crime andam **juntas**. **119**: **crimes** diferentes andam **separados**.
+:::
+
+:::cp ce
+No concurso material, somam-se as penas máximas dos crimes para encontrar o prazo da prescrição.
+= E | Errado. O art. 119 manda considerar cada crime isoladamente, em qualquer espécie de concurso.
+:::
+
+# Idade do criminoso
+
+:::doc Código Penal, art. 115
+Art. 115. São **reduzidos de metade** os prazos de prescrição quando o criminoso era, ao **tempo do crime**, **menor de 21** (vinte e um) anos ou, na **data da sentença**, **maior de 70** (setenta) anos, **salvo** se o crime envolver **violência sexual contra a mulher**.
+:::
+
+| Idade | Data que importa |
+|---|---|
+| menor de **21** anos | a do **crime** |
+| maior de **70** anos | a da **sentença** |
+
+:::exemplo Dezenove anos
+**Téo**, de **19 anos**, praticou furto simples. Prazo comum: **12 anos**. Com a redução: **6 anos**. Não importa que ele tenha 24 quando for julgado: vale a idade no **dia do crime**.
+:::
+
+:::atencao A exceção de 2025
+A ressalva da **violência sexual contra a mulher** veio com a **Lei 15.160/2025**. Por ser mais severa, só alcança fatos **posteriores**. Um homem de 20 anos que pratica estupro contra mulher, hoje, tem o prazo **inteiro**: 16 anos.
+:::
+
+| Dúvida comum | Resposta |
+|---|---|
+| O Estatuto da Pessoa Idosa mudou 70 para 60? | **não**: o Código Penal continua com 70 |
+| O Código Civil fixou a maioridade em 18. Os 21 caíram? | **não**: a regra penal continua |
+| Como se prova a idade? | com **documento hábil** (STJ, Súmula **74**) |
+| Vale para a prescrição executória? | **sim**, o artigo fala em "prazos de prescrição" |
+
+:::juris Setenta anos depois da sentença
+Em regra, conta a **primeira** decisão condenatória. A **Sexta Turma do STJ** (16/12/2025, Informativo 875) aplicou a redução a réu que completou 70 anos **antes do acórdão**, porque esse julgamento mudou a condenação de forma **relevante**, com aumento da pena.
+:::
+
+:::cp me
+Um rapaz de 20 anos praticou roubo simples, cuja pena máxima é de 10 anos. Antes da sentença, a prescrição ocorre em
+a) 4 anos.
+b) 6 anos.
+c) 8 anos.
+d) 12 anos.
+e) 16 anos.
+= C | O prazo comum seria de dezesseis anos, pela faixa de mais de oito até doze. A idade inferior a vinte e um anos no fato reduz o prazo pela metade.
+:::
+
+:::cp ce
+O réu com 65 anos na data da sentença tem direito à redução do prazo de prescrição, por ser pessoa idosa.
+= E | Errado. O art. 115 exige mais de 70 anos na data da sentença. O conceito de pessoa idosa, de 60 anos, não alterou essa regra.
+:::
+
+# Conta completa
+
+:::exemplo Do começo ao fim
+**Alan**, de **18 anos**, tentou um **furto qualificado** pelo rompimento de obstáculo. **Passo 1**: pena máxima de **8 anos**. **Passo 2**: tentativa, menos **1/3**, restam **5 anos e 4 meses**. **Passo 3**: faixa de mais de 4 até 8, prazo de **12 anos**. **Passo 4**: menor de 21, metade, prazo de **6 anos**.
+:::
+
+
+# Resumo em pontos-chave
+
+- Ordem: **pena máxima**, aumentos e reduções, **tabela**, **idade**.
+- Aumento pela **maior** fração. Redução pela **menor**.
+- Agravante, atenuante e reincidência **não** mudam a conta da punitiva.
+- **Art. 119**: cada crime isolado. **Súmula 497**: sem o acréscimo da continuação.
+- Menor de **21** no **crime**, maior de **70** na **sentença**: **metade**.
+- Violência **sexual contra a mulher**: sem redução (Lei **15.160/2025**).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+No crime continuado, a prescrição calculada pela pena da sentença considera
+a) a pena total, com o acréscimo.
+b) a soma das penas de todos os crimes.
+c) apenas a pena mínima prevista.
+d) a pena sem o acréscimo da continuação.
+e) o dobro da pena aplicada.
+= D | É o enunciado da Súmula 497 do STF, em harmonia com o art. 119 do Código Penal.
+:::
+
+:::cp ce
+A redução do prazo prescricional pela idade inferior a 21 anos leva em conta a data do crime.
+= C | Certo. O art. 115 usa a expressão "ao tempo do crime". A data da sentença importa para o maior de 70 anos.
+:::
+
+:::cp ce
+Para fatos atuais, o autor de estupro contra mulher que tinha 19 anos na data do crime tem o prazo de prescrição reduzido pela metade.
+= E | Errado. A Lei 15.160/2025 excluiu dessa redução os crimes que envolvam violência sexual contra a mulher.
+:::
+
+:::cp me
+Um réu de 25 anos responde por dois crimes em concurso material: um com pena máxima de 6 meses e outro com pena máxima de 6 anos. Os prazos de prescrição, antes da sentença, são
+a) 12 anos para os dois, porque prevalece o mais grave.
+b) 3 anos para os dois, por ser mais favorável.
+c) 15 anos, pela soma dos prazos.
+d) 8 e 12 anos, contados separadamente.
+e) 3 e 12 anos, contados separadamente.
+= E | O art. 119 determina o exame isolado. A pena inferior a um ano prescreve em três, e a de seis anos, em doze.
+:::
+
+:::cp ce
+As agravantes elevam a pena máxima usada para calcular a prescrição em abstrato.
+= E | Errado. Agravantes e atenuantes não ultrapassam os limites da pena prevista. Entram na conta as qualificadoras e as causas de aumento e de diminuição.
+:::
+
+:::cp me
+O réu completou 72 anos um mês **antes** da sentença condenatória por estelionato. O prazo de prescrição
+a) não se altera, porque a idade deve ser a da data do crime.
+b) é reduzido pela metade.
+c) é reduzido em um terço.
+d) é aumentado em um terço.
+e) só se reduz se ele for primário.
+= B | O maior de setenta anos na data da sentença tem o prazo reduzido de metade, pelo art. 115.
+:::
