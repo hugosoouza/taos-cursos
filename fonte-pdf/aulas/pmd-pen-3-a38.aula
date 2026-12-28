@@ -1,0 +1,241 @@
+---
+id: pmd-pen-3-a38
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 38
+total: 44
+rotulo: Aula
+titulo: Prescrição I: conceito, espécies e a tabela do art. 109
+tempo: 60
+objetivos: Explicar o que é prescrição ; Separar pretensão punitiva e executória ; Usar a tabela do art. 109 ; Listar os crimes imprescritíveis
+cobre: 975-3:38
+---
+# Introdução
+
+O Estado também tem prazo. Se demora demais para julgar ou para executar a pena, perde o direito de punir. A regra parece generosa com o acusado, e a razão é outra: ninguém pode viver com um processo pendurado na parede para sempre, e prova velha costuma ser prova ruim.
+
+São **sete aulas** sobre **prescrição**, com bastante conta simples. Esta primeira traz o conceito e a **tabela** que sustenta todas as outras. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Prescrição**: perda do direito de punir pelo **tempo**.
+- **Punitiva**: antes da condenação definitiva. **Executória**: depois.
+- Tabela do art. 109: **3, 4, 8, 12, 16 e 20** anos.
+- Antes da pena fixada, usa-se a pena **máxima** do crime.
+- Imprescritíveis: **racismo** e ação de **grupos armados** contra o Estado Democrático.
+:::
+
+# O que é prescrição
+
+É a perda do **direito de punir**, porque o Estado não agiu dentro do **prazo** da lei. Extingue a punibilidade (Código Penal, art. 107, IV).
+
+| Característica | Consequência |
+|---|---|
+| É matéria de **Direito Penal** | conta-se o **primeiro dia** (art. 10), e a lei mais severa **não** retroage |
+| É de **ordem pública** | o juiz reconhece **de ofício**, em qualquer fase |
+| O réu pode abrir mão? | **não** depende da vontade dele |
+
+:::macete Prescrição e decadência
+**Decadência**: a **vítima** perde o prazo para agir. **Prescrição**: o **Estado** perde o prazo para punir.
+:::
+
+:::cp ce
+O juiz pode reconhecer a prescrição de ofício.
+= C | Certo. É matéria de ordem pública. O art. 61 do Código de Processo Penal manda declarar extinta a punibilidade em qualquer fase do processo.
+:::
+
+# As duas grandes espécies
+
+O **trânsito em julgado** da condenação é a linha que divide o tema.
+
+| | **Pretensão punitiva** | **Pretensão executória** |
+|---|---|---|
+| Quando ocorre | **antes** do trânsito em julgado | **depois** |
+| O que o Estado perde | o direito de **condenar** | o direito de **executar** a pena |
+| Efeitos da condenação | **todos** desaparecem | só a **pena** desaparece |
+| Reincidência | **não** gera | **pode** gerar |
+| Base da conta | pena **máxima** ou pena **aplicada** | pena **aplicada** |
+
+A prescrição **punitiva** ainda se divide em três.
+
+| Modalidade | Base | Aula |
+|---|---|---|
+| **Abstrata** (propriamente dita) | pena **máxima** prevista | 38 a 40 |
+| **Retroativa** | pena **aplicada**, olhando para **trás** | 41 |
+| **Superveniente** (intercorrente) | pena **aplicada**, olhando para a **frente** | 41 |
+
+:::exemplo Duas demoras diferentes
+O processo contra **Hélio** parou por tantos anos que ele nunca foi condenado: prescrição **punitiva**. **Wanda** foi condenada em definitivo, fugiu, e o Estado não a encontrou no prazo: prescrição **executória**. **Hélio** continua primário. A condenação de **Wanda** continua existindo.
+:::
+
+:::cp me
+A prescrição reconhecida **antes** do trânsito em julgado da condenação
+a) extingue só a multa.
+b) elimina todos os efeitos penais do fato para o acusado.
+c) mantém a reincidência.
+d) impede apenas a prisão, e a condenação permanece.
+e) depende da concordância do Ministério Público.
+= B | É a prescrição da pretensão punitiva. Sem condenação definitiva, não sobra reincidência nem outro efeito penal.
+:::
+
+# A tabela
+
+:::doc Código Penal, art. 109
+Art. 109. A prescrição, antes de transitar em julgado a sentença final, [...] regula-se pelo **máximo da pena privativa de liberdade** cominada ao crime, verificando-se: [...]
+:::
+
+| Pena máxima | Prescreve em |
+|---|---|
+| **menor** que 1 ano | **3 anos** |
+| de **1 a 2** anos | **4 anos** |
+| **mais de 2 até 4** anos | **8 anos** |
+| **mais de 4 até 8** anos | **12 anos** |
+| **mais de 8 até 12** anos | **16 anos** |
+| **mais de 12** anos | **20 anos** |
+
+:::macete Montando a tabela sem decorar
+Comece pelo **3**. Depois é só a tabuada do **4**, pulando um degrau: **4, 8, 12, 16, 20**. Na coluna da pena, os limites são **1, 2, 4, 8, 12**.
+:::
+
+:::pegadinha O número exato
+Pena máxima de **1 ano** exato: **4 anos** de prescrição, porque a lei diz "**igual** a um ano". Pena de **4 anos** exatos: **8 anos**, porque ainda não passou de quatro. Pena de **8 anos** exatos: **12 anos**.
+:::
+
+## Treze crimes para fixar
+
+| Crime | Pena máxima | Prescrição |
+|---|---|---|
+| **ameaça** (art. 147) | 6 meses | **3 anos** |
+| **dano simples** (art. 163) | 6 meses | **3 anos** |
+| **lesão corporal leve** (art. 129) | 1 ano | **4 anos** |
+| **desacato** (art. 331) | 2 anos | **4 anos** |
+| **embriaguez ao volante** (Código de Trânsito, art. 306) | 3 anos | **8 anos** |
+| **porte ilegal de arma** de uso permitido (Lei 10.826/2003, art. 14) | 4 anos | **8 anos** |
+| **furto simples** (art. 155) | 6 anos | **12 anos** |
+| **receptação** (art. 180) | 6 anos | **12 anos** |
+| **furto qualificado** (art. 155, § 4º) | 8 anos | **12 anos** |
+| **roubo simples** (art. 157) | 10 anos | **16 anos** |
+| **estupro** (art. 213) | 10 anos | **16 anos** |
+| **homicídio simples** (art. 121) | 20 anos | **20 anos** |
+| **latrocínio** (art. 157, § 3º, II) | 30 anos | **20 anos** |
+
+:::atencao Penas novas, prazos novos
+A **Lei 15.397/2026** elevou a pena do furto simples de **4** para **6** anos e, com isso, a prescrição passou de **8** para **12** anos. Quem furtou **antes** da lei continua com o prazo **antigo**, mais favorável.
+:::
+
+:::cp ce
+O crime com pena máxima de um ano prescreve em três anos.
+= E | Errado. O prazo de três anos vale para pena máxima inferior a um ano. Sendo igual a um ano, prescreve em quatro.
+:::
+
+# Regras que acompanham a tabela
+
+| Situação | Prazo |
+|---|---|
+| Pena **restritiva de direitos** | o **mesmo** da pena de prisão que ela substituiu (art. 109, parágrafo único) |
+| **Multa** como única pena | **2 anos** (art. 114, I) |
+| **Multa** junto com prisão, ou alternativa a ela | o prazo da **prisão** (art. 114, II) |
+| **Porte de droga para uso** (Lei 11.343/2006, art. 28) | **2 anos** (art. 30 da mesma lei) |
+| **Medida socioeducativa** do adolescente | **também** prescreve (STJ, Súmula **338**) |
+
+:::exemplo Do crime ao prazo
+**Iuri** responde por **porte ilegal de arma de uso permitido**. O juiz ainda não julgou. Pena máxima: **4 anos**. Na tabela: "mais de 2 até 4". Prazo: **8 anos**.
+:::
+
+:::cp me
+Um crime tem pena de reclusão de 2 a 5 anos. Antes da sentença, sua prescrição ocorre em
+a) 4 anos.
+b) 8 anos.
+c) 12 anos.
+d) 16 anos.
+e) 20 anos.
+= C | Vale a pena máxima, de cinco anos, que está na faixa de mais de quatro até oito. O art. 109, III, fixa doze anos.
+:::
+
+# Crimes que não prescrevem
+
+:::doc Constituição Federal, art. 5º, XLII e XLIV
+XLII - a prática do **racismo** constitui crime inafiançável e **imprescritível**, sujeito à pena de reclusão, nos termos da lei; [...]
+
+XLIV - constitui crime inafiançável e **imprescritível** a ação de **grupos armados**, civis ou militares, contra a **ordem constitucional** e o **Estado Democrático**;
+:::
+
+:::juris Injúria racial
+No HC 154.248 (2021), o **STF** decidiu que a injúria racial é espécie de **racismo** e, por isso, **imprescritível**. A **Lei 14.532/2023** levou a conduta para a Lei 7.716/1989.
+:::
+
+:::macete RAÇÃO
+**RA**cismo e a**ÇÃO** de grupos armados. Só esses dois **não** prescrevem.
+:::
+
+:::pegadinha Hediondo prescreve
+**Hediondos, tortura, tráfico e terrorismo** são inafiançáveis e não admitem graça ou anistia. A Constituição **não** os declarou imprescritíveis.
+:::
+
+:::cp ce
+A tortura é imprescritível, por determinação da Constituição.
+= E | Errado. Ela é inafiançável e insuscetível de graça ou anistia. Imprescritíveis são o racismo e a ação de grupos armados contra a ordem constitucional e o Estado Democrático.
+:::
+
+# Resumo em pontos-chave
+
+- **Prescrição**: o Estado perde o direito de punir pelo tempo.
+- **Punitiva**: apaga tudo. **Executória**: apaga só a pena.
+- Tabela: **3, 4, 8, 12, 16, 20**. Limites da pena: **1, 2, 4, 8, 12**.
+- Antes da sentença, usa-se a pena **máxima**.
+- **Multa** sozinha: **2 anos**.
+- **Imprescritíveis**: racismo e ação de grupos armados.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A prescrição de um crime com pena máxima de 20 anos ocorre, antes da sentença, em
+a) 12 anos.
+b) 16 anos.
+c) 20 anos.
+d) 30 anos.
+e) 40 anos.
+= C | Toda pena máxima superior a doze anos leva ao prazo de vinte, o maior da tabela.
+:::
+
+:::cp ce
+A injúria racial é imprescritível, segundo o STF.
+= C | Certo. O Tribunal a considerou espécie de racismo, no HC 154.248, e a Constituição declara imprescritível a prática do racismo.
+:::
+
+:::cp ce
+Se a multa for a única pena prevista, a prescrição ocorre em três anos.
+= E | Errado. O prazo é de dois anos, conforme o art. 114, I, do Código Penal.
+:::
+
+:::cp me
+O crime de lesão corporal leve, com pena máxima de um ano, prescreve, antes da sentença, em
+a) 2 anos.
+b) 3 anos.
+c) 8 anos.
+d) 12 anos.
+e) 4 anos.
+= E | O art. 109, V, abrange a pena máxima igual a um ano e a que, sendo superior, não passa de dois.
+:::
+
+:::cp ce
+Reconhecida a prescrição da pretensão executória, desaparece também a condenação.
+= E | Errado. Só a pena deixa de ser cumprida. A condenação permanece e pode, por exemplo, gerar reincidência.
+:::
+
+:::cp me
+É imprescritível, segundo a Constituição,
+a) o homicídio qualificado.
+b) o tráfico de drogas.
+c) o terrorismo.
+d) o racismo.
+e) a corrupção passiva.
+= D | A previsão está no art. 5º, XLII. A outra hipótese, do inciso XLIV, é a ação de grupos armados contra a ordem constitucional.
+:::

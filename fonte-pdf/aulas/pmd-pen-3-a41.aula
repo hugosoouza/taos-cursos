@@ -1,0 +1,229 @@
+---
+id: pmd-pen-3-a41
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 41
+total: 44
+rotulo: Aula
+titulo: Prescrição IV: retroativa, superveniente e a pena aplicada
+tempo: 60
+objetivos: Identificar quando a pena aplicada passa a valer na conta ; Calcular a prescrição retroativa ; Calcular a prescrição superveniente ; Explicar por que não se admite a prescrição virtual
+cobre: 975-3:41
+---
+# Introdução
+
+Até aqui a conta usava a pena **máxima**, por falta de coisa melhor: o juiz ainda não tinha fixado nenhuma. Veio a sentença, e agora existe um número **real**. Se a acusação não pode mais aumentá-lo, ele passa a mandar no prazo, inclusive para reexaminar o **passado**.
+
+É a prescrição com **pena concreta**, em duas versões. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Requisito: trânsito em julgado **para a acusação** ou recurso dela **improvido**.
+- **Retroativa**: olha para **trás**, da sentença até o **recebimento** da denúncia.
+- **Superveniente**: olha para a **frente**, da sentença até o trânsito em julgado.
+- Nunca antes da **denúncia ou queixa** (Lei **12.234/2010**).
+- Prescrição **virtual**: **proibida** (STJ, Súmula **438**).
+:::
+
+# Quando a pena aplicada entra em cena
+
+:::doc Código Penal, art. 110, § 1º
+§ 1º A prescrição, depois da sentença condenatória com **trânsito em julgado para a acusação** ou depois de **improvido seu recurso**, regula-se pela **pena aplicada**, **não podendo, em nenhuma hipótese, ter por termo inicial data anterior à da denúncia ou queixa**.
+:::
+
+Se só a **defesa** recorre, a pena não pode **aumentar** (Código de Processo Penal, art. 617). Então ela já é o **teto** real, e serve de base para a conta.
+
+| Situação da acusação | Base da prescrição |
+|---|---|
+| ainda pode **recorrer** para aumentar a pena | pena **máxima** do crime |
+| **não** recorreu no prazo | pena **aplicada** |
+| recorreu e **perdeu** | pena **aplicada** |
+
+:::juris STF, Súmula 146
+A prescrição da ação penal regula-se pela **pena concretizada na sentença**, quando **não há recurso da acusação**.
+:::
+
+:::cp ce
+Se o Ministério Público recorreu para aumentar a pena e o recurso ainda não foi julgado, a prescrição já se calcula pela pena aplicada.
+= E | Errado. Enquanto a pena puder aumentar, o cálculo usa o máximo previsto. A pena aplicada só serve de base depois do trânsito para a acusação ou do improvimento do recurso dela.
+:::
+
+# Prescrição retroativa
+
+Com a pena aplicada, volta-se ao **passado** para medir o intervalo entre o **recebimento da denúncia** e a **publicação da sentença**.
+
+| Passo | O que fazer |
+|---|---|
+| **1** | confirmar que a acusação **não** pode mais aumentar a pena |
+| **2** | levar a pena **aplicada** à tabela do art. 109 |
+| **3** | medir o tempo entre **recebimento** da denúncia e **publicação** da sentença |
+| **4** | comparar: passou do prazo, a punibilidade está **extinta** |
+
+:::exemplo O processo que dormiu
+**Selma** responde por **receptação**. A denúncia foi recebida em **10 de março de 2021**, e a sentença, publicada em **20 de abril de 2026**, com pena de **1 ano**. A acusação não recorreu. Pena de 1 ano: prazo de **4 anos**. O intervalo passou de **5 anos**. Houve prescrição **retroativa**, e a condenação perde todos os efeitos.
+:::
+
+:::exemplo Mesmo caso, pena maior
+Se a pena de **Selma** fosse de **2 anos e 6 meses**, o prazo seria de **8 anos**. O intervalo de 5 anos **não** alcançaria a prescrição.
+:::
+
+## O que mudou em 2010
+
+| Fato praticado | Pode olhar entre o **fato** e a **denúncia**? |
+|---|---|
+| **antes** da Lei 12.234/2010 (6/5/2010) | **sim** |
+| **depois** dela | **não** |
+
+:::juris STF, HC 122.694
+Em dezembro de 2014, o Plenário considerou **constitucional** a mudança feita pela Lei 12.234/2010, que proibiu a contagem retroativa antes da denúncia ou queixa.
+:::
+
+:::pegadinha Demora do inquérito
+Hoje, com a pena **aplicada**, a demora **antes** da denúncia não gera prescrição retroativa. Nesse período, continua valendo a prescrição pela pena **máxima**.
+:::
+
+:::exemplo Seis anos de investigação
+Um furto simples ocorreu em **junho de 2016**. A denúncia só foi recebida em **julho de 2022**. A sentença saiu em **2023**, com pena de **1 ano**. O intervalo de 6 anos ficou **antes** da denúncia e **não** conta para a retroativa. Pela pena máxima da época, de 4 anos, o prazo era de **8**. Não houve prescrição.
+:::
+
+:::cp me
+Na prescrição retroativa de um fato praticado em 2022, considera-se o intervalo entre
+a) a data do fato e o recebimento da denúncia.
+b) a data do fato e a instauração do inquérito.
+c) a prisão em flagrante e a denúncia.
+d) o trânsito em julgado e a prisão.
+e) o recebimento da denúncia e a publicação da sentença condenatória.
+= E | A Lei 12.234/2010 proibiu termo inicial anterior à denúncia ou queixa, na conta feita com a pena aplicada.
+:::
+
+# Prescrição superveniente
+
+Também chamada de **intercorrente**. Usa a pena aplicada e olha para a **frente**: da **publicação** da condenação até o próximo marco ou o **trânsito em julgado** definitivo.
+
+:::exemplo A apelação esquecida
+A sentença que condenou **Gustavo** a **8 meses** foi publicada em **5 de maio de 2022**. Só a defesa apelou. Pena menor que 1 ano: prazo de **3 anos**. O tribunal julgou em **10 de setembro de 2025**. Entre as duas datas passaram **mais de 3 anos**: prescrição **superveniente**.
+:::
+
+| | **Retroativa** | **Superveniente** |
+|---|---|---|
+| Direção | para **trás** | para a **frente** |
+| Base | pena **aplicada** | pena **aplicada** |
+| Intervalo | recebimento da denúncia e sentença | sentença e julgamento do recurso ou trânsito em julgado |
+| Espécie | pretensão **punitiva** | pretensão **punitiva** |
+| Efeito | apaga **tudo** | apaga **tudo** |
+
+:::macete Retrovisor e para-brisa
+**Retro**ativa: olhe pelo **retro**visor. **Super**veniente: o que **sobrevém**, olhe pelo para-brisa.
+:::
+
+:::atencao Confirmou, interrompeu
+Se o tribunal **mantém** a condenação, o acórdão também **zera** o prazo, conforme o **STF** (HC 176.473) e o **STJ** (Tema 1.100). Assim, mede-se da sentença até o **acórdão** e, depois, do acórdão em diante.
+:::
+
+:::cp ce
+A prescrição superveniente é espécie de prescrição da pretensão executória.
+= E | Errado. Ela ocorre antes do trânsito em julgado definitivo. Por isso pertence à pretensão punitiva e elimina todos os efeitos da condenação.
+:::
+
+# Prescrição virtual
+
+Também chamada de **em perspectiva** ou **antecipada**. O raciocínio é: "se for condenado, a pena será baixa e já estará prescrita, então vamos encerrar agora".
+
+:::juris STJ, Súmula 438
+É **inadmissível** a extinção da punibilidade pela prescrição da pretensão punitiva com fundamento em **pena hipotética**, independentemente da existência ou sorte do processo penal.
+:::
+
+:::exemplo Adivinhar a pena não vale
+O juiz percebe que **Olívia**, primária, provavelmente receberia **1 ano**, e que já se passaram **5 anos** desde o recebimento da denúncia. Ele **não** pode extinguir a punibilidade por antecipação. Precisa julgar. Só depois da pena **real** a conta é feita.
+:::
+
+:::cp me
+Sobre a prescrição em perspectiva, baseada na pena que provavelmente seria aplicada, o STJ entende que
+a) é obrigatória para réus primários.
+b) depende de acordo entre as partes.
+c) só vale para crimes de menor potencial ofensivo.
+d) é inadmissível.
+e) foi criada pela Lei 12.234/2010.
+= D | A Súmula 438 rejeita a extinção com base em pena hipotética. O cálculo pela pena concreta exige sentença.
+:::
+
+# Comparando as três
+
+| Pergunta | Abstrata | Retroativa | Superveniente |
+|---|---|---|---|
+| Já existe pena fixada? | **não** é preciso | **sim** | **sim** |
+| Qual pena vai à tabela? | a **máxima** | a **aplicada** | a **aplicada** |
+| O que se mede? | fato até a denúncia, denúncia até a sentença | denúncia até a sentença | sentença em diante |
+| A acusação precisa estar sem recurso útil? | **não** | **sim** | **sim** |
+
+:::exemplo Um caso, três contas
+**Receptação** praticada em 2019, quando a pena ia de 1 a 4 anos. Denúncia recebida em **fevereiro de 2020**. Sentença em **março de 2025**, com pena de **1 ano e 6 meses**, sem recurso da acusação. **Abstrata**: pena máxima de 4 anos, prazo de 8, **não** ocorreu. **Retroativa**: pena de 1 ano e 6 meses, prazo de **4**, intervalo de 5 anos, **ocorreu**. A **superveniente** nem precisa ser examinada.
+:::
+
+:::cp ce
+Reconhecida a prescrição retroativa, o condenado continua a ser considerado reincidente se praticar novo crime.
+= E | Errado. A retroativa atinge a pretensão punitiva. A condenação perde os efeitos e não serve para gerar reincidência.
+:::
+
+# Resumo em pontos-chave
+
+- Pena **aplicada** vale quando a acusação **não** pode mais aumentá-la.
+- **Retroativa**: recebimento da denúncia até a sentença.
+- **Superveniente**: da sentença em diante.
+- Depois da **Lei 12.234/2010**, nada anterior à denúncia ou queixa.
+- As duas são da pretensão **punitiva**: apagam **tudo**.
+- **Virtual**: inadmissível (Súmula **438**).
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A prescrição calculada pela pena aplicada exige que
+a) a sentença tenha transitado em julgado para a acusação ou o recurso dela tenha sido improvido.
+b) a sentença tenha transitado em julgado para a defesa.
+c) o réu esteja preso.
+d) o réu seja reincidente.
+e) a vítima concorde com a pena.
+= A | É o requisito do art. 110, § 1º. Sem recurso útil da acusação, a pena fixada passa a ser o teto.
+:::
+
+:::cp ce
+A prescrição retroativa elimina todos os efeitos da condenação.
+= C | Certo. Ela é modalidade da pretensão punitiva. Reconhecida, é como se não houvesse condenação.
+:::
+
+:::cp ce
+A Lei 12.234/2010 extinguiu a prescrição retroativa.
+= E | Errado. Ela continua existindo entre o recebimento da denúncia e a sentença. A lei proibiu o uso de período anterior à denúncia ou queixa.
+:::
+
+:::cp me
+Um réu foi condenado a 10 meses de detenção, por sentença publicada em 1º de junho de 2021. Só a defesa apelou, e o tribunal julgou o recurso em agosto de 2024. Ocorreu
+a) prescrição retroativa, em 4 anos.
+b) prescrição executória, em 3 anos.
+c) prescrição superveniente, em 3 anos.
+d) decadência.
+e) nenhuma prescrição, porque o prazo seria de 8 anos.
+= C | A pena inferior a um ano prescreve em três anos. Entre a publicação da sentença e o julgamento da apelação, passaram-se mais de três anos.
+:::
+
+:::cp ce
+O juiz pode extinguir a punibilidade antes da sentença, se prever que a pena será pequena e estará prescrita.
+= E | Errado. É a prescrição virtual, vedada pela Súmula 438 do STJ.
+:::
+
+:::cp me
+Pena aplicada de 3 anos, sem recurso da acusação. Para haver prescrição retroativa, entre o recebimento da denúncia e a publicação da sentença deve ter passado o prazo de
+a) 3 anos.
+b) 4 anos.
+c) 8 anos.
+d) 12 anos.
+e) 16 anos.
+= C | A pena de três anos está na faixa de mais de dois até quatro, e o art. 109, IV, fixa oito anos.
+:::

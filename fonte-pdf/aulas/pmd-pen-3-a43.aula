@@ -1,0 +1,221 @@
+---
+id: pmd-pen-3-a43
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 43
+total: 44
+rotulo: Aula
+titulo: Prescrição VI: causas que impedem ou suspendem o prazo
+tempo: 60
+objetivos: Diferenciar suspensão e interrupção ; Listar as causas do art. 116 ; Aplicar o art. 366 do Código de Processo Penal e seu limite ; Calcular o prazo que resta depois da suspensão
+cobre: 975-3:43
+---
+# Introdução
+
+O relógio da prescrição tem dois botões. O **pause**, que segura o ponteiro e depois deixa seguir de onde parou. E o **reset**, que manda tudo de volta para o zero. Confundir os dois na prova custa a questão.
+
+Esta aula cuida do **pause**: as causas que **impedem** ou **suspendem** o prazo. O **reset** fica para a última. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Suspensão**: o prazo **para** e **continua** depois. **Interrupção**: **zera**.
+- Art. **116**: questão em outro processo, pena no **exterior**, **recursos inadmissíveis**, **acordo de não persecução penal**.
+- **Citado por edital** que não aparece nem constitui advogado: processo **e** prescrição param (art. **366** do Código de Processo Penal).
+- Limite dessa parada: o prazo de prescrição da pena **máxima** (STJ, Súmula **415**; STF, Tema **438**).
+:::
+
+# Pause e reset
+
+| | **Suspensão** | **Interrupção** |
+|---|---|---|
+| O que acontece | o prazo **para** | o prazo **recomeça** |
+| Tempo que já passou | **aproveita** | **perde-se** |
+| Base principal | art. **116** | art. **117** |
+
+**Impedir** é não deixar o prazo **começar**. **Suspender** é parar o que **já** corria. O efeito é o mesmo: naquele período, a prescrição não anda.
+
+:::exemplo Três anos no relógio
+Prazo de **8 anos**, dos quais **3** já passaram. Se vier uma **suspensão** de 2 anos, depois dela restam **5**. Se vier uma **interrupção**, começam de novo os **8**.
+:::
+
+:::cp ce
+Terminada a causa de suspensão, o prazo da prescrição recomeça do zero.
+= E | Errado. Ele continua de onde parou, com aproveitamento do tempo anterior. Recomeçar do zero é efeito da interrupção.
+:::
+
+# O art. 116
+
+:::doc Código Penal, art. 116
+Art. 116 - Antes de passar em julgado a sentença final, a prescrição **não corre**: I - enquanto não resolvida, em **outro processo**, **questão** de que dependa o reconhecimento da existência do crime; II - enquanto o agente **cumpre pena no exterior**; III - na pendência de **embargos de declaração** ou de **recursos aos Tribunais Superiores**, quando **inadmissíveis**; e IV - enquanto não cumprido ou não rescindido o **acordo de não persecução penal**.
+
+Parágrafo único - Depois de passada em julgado a sentença condenatória, a prescrição não corre durante o tempo em que o condenado está **preso por outro motivo**.
+:::
+
+| Causa | Explicação |
+|---|---|
+| **Questão prejudicial** | o crime depende de resposta de outro juízo |
+| **Pena no exterior** | o texto atual fala em cumprir **pena**, e não em qualquer prisão |
+| **Embargos e recursos inadmissíveis** | evita recurso usado só para ganhar tempo; veio com a **Lei 13.964/2019** |
+| **Acordo de não persecução** | o investigado cumpre condições, e o Estado espera |
+| **Preso por outro motivo** | vale para a prescrição **executória** |
+
+:::exemplo Bigamia e casamento anulado
+**Renato** responde por **bigamia** e alega que o primeiro casamento era **nulo**. A validade dele é discutida na Vara de Família. Sem essa resposta, não se sabe se houve crime. O juiz criminal **suspende** o processo, e a prescrição **não corre**.
+:::
+
+:::pegadinha Recurso admitido não segura o relógio
+No inciso III, a prescrição só fica parada se os embargos ou o recurso aos tribunais superiores forem **inadmissíveis**. Se o recurso é admitido e julgado no mérito, o tempo **correu** normalmente.
+:::
+
+:::exemplo Acordo descumprido
+**Bento** fez **acordo de não persecução penal** em **1º/3/2024**. Em **1º/3/2025**, o juiz o rescindiu, por descumprimento. Durante esse ano, a prescrição ficou **parada**. A partir daí, volta a correr, e o Ministério Público pode oferecer a denúncia.
+:::
+
+:::cp me
+Segundo o art. 116 do Código Penal, a prescrição **não corre**
+a) durante o inquérito policial.
+b) enquanto não cumprido ou não rescindido o acordo de não persecução penal.
+c) enquanto a vítima não for ouvida.
+d) durante as férias forenses.
+e) enquanto o réu estiver em liberdade provisória.
+= B | A hipótese foi incluída pela Lei 13.964/2019. As demais situações não suspendem o prazo.
+:::
+
+# Réu citado por edital
+
+:::doc Código de Processo Penal, art. 366, caput
+Art. 366. Se o acusado, citado por **edital**, **não comparecer**, **nem constituir advogado**, ficarão **suspensos o processo e o curso do prazo prescricional**, podendo o juiz determinar a **produção antecipada** das provas consideradas urgentes e, se for o caso, decretar prisão preventiva [...]
+:::
+
+São **três** requisitos juntos: citação por **edital**, **ausência** e falta de **advogado constituído**.
+
+:::exemplo Quando não suspende
+**Marlene** foi citada por edital e não apareceu, mas **contratou** advogada, que apresentou defesa. O processo **segue**, e a prescrição **corre**.
+:::
+
+## Por quanto tempo
+
+Se a parada durasse para sempre, todo crime de réu sumido viraria imprescritível.
+
+:::juris STJ, Súmula 415
+O período de suspensão do prazo prescricional é regulado pelo **máximo da pena cominada**.
+:::
+
+:::juris STF, Tema 438 (RE 600.851, 7/12/2020)
+O Tribunal considerou constitucional **limitar** a suspensão ao tempo de prescrição da pena **máxima** do crime, mesmo que o processo continue parado, com ressalva dos crimes imprescritíveis.
+:::
+
+| Passo | Conta |
+|---|---|
+| **1** | ache o prazo de prescrição pela pena **máxima** |
+| **2** | esse é o tempo **máximo** de suspensão |
+| **3** | esgotado, a prescrição **volta a correr** pelo que **faltava** |
+| **4** | o **processo** continua parado até o réu aparecer |
+
+:::exemplo A conta do réu sumido
+**Porte ilegal de arma** de uso permitido: pena máxima de 4 anos, prazo de **8 anos**. Denúncia recebida em **1º/2/2018**. Suspensão em **1º/2/2020**, com **2 anos** já corridos. A prescrição fica parada por, no máximo, **8 anos**, até **31/1/2028**. Restavam **6 anos**: se nada mais acontecer, o crime prescreve em **31/1/2034**.
+:::
+
+
+:::cp ce
+A suspensão da prescrição pelo art. 366 do Código de Processo Penal dura enquanto o réu não for encontrado, sem limite.
+= E | Errado. O STJ, na Súmula 415, e o STF, no Tema 438, limitam a suspensão ao prazo de prescrição da pena máxima do crime.
+:::
+
+# Outras causas espalhadas
+
+| Causa | Base |
+|---|---|
+| **Suspensão condicional do processo** | Lei 9.099/1995, art. 89, § 6º |
+| Citação por **carta rogatória**, com o acusado no estrangeiro em lugar sabido, até o cumprimento | Código de Processo Penal, art. 368 |
+| **Sustação** do processo contra deputado ou senador, enquanto durar o mandato | Constituição, art. 53, § 5º |
+
+:::exemplo Dois anos de prova
+**Lívia** aceitou a **suspensão condicional do processo** por **2 anos**. Nesse período, a prescrição **não corre**. Se ela cumprir tudo, a punibilidade se **extingue** pelo cumprimento. Se descumprir, o processo volta e o prazo **continua** de onde estava.
+:::
+
+:::atencao O que não suspende
+O **incidente de insanidade mental** suspende o **processo** (Código de Processo Penal, art. 149, § 2º). A lei **não** mandou parar a prescrição, e o prazo **segue correndo**. O mesmo vale para a doença mental que surge depois do crime (art. 152).
+:::
+
+:::macete Só para se a lei mandar
+Processo parado **não** significa prescrição parada. Procure na lei a frase sobre o **prazo**.
+:::
+
+:::cp me
+Durante a suspensão condicional do processo da Lei 9.099/1995, a prescrição
+a) corre pela metade.
+b) corre normalmente.
+c) é interrompida e recomeça do zero a cada mês.
+d) se consuma ao fim de dois anos.
+e) não corre.
+= E | O art. 89, § 6º, determina que não corre a prescrição durante o prazo de suspensão do processo.
+:::
+
+:::cp ce
+O incidente de insanidade mental suspende o processo, mas não suspende a prescrição.
+= C | Certo. O art. 149, § 2º, do Código de Processo Penal prevê apenas a suspensão do processo. Sem previsão legal, a prescrição continua a correr.
+:::
+
+# Resumo em pontos-chave
+
+- **Suspender**: para e continua. **Interromper**: zera.
+- Art. **116**: questão em outro processo, pena no exterior, recursos **inadmissíveis**, acordo de não persecução.
+- Depois da condenação definitiva: preso por **outro motivo**.
+- Art. **366**: edital, ausência e falta de advogado. Limite na Súmula **415** e no Tema **438**.
+- **Suspensão condicional do processo**: prescrição parada.
+- **Insanidade mental**: processo para, prescrição **não**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Um prazo de 12 anos já correu por 5 anos, quando fica suspenso por 3 anos. Terminada a suspensão, faltam
+a) 15 anos.
+b) 12 anos.
+c) 9 anos.
+d) 7 anos.
+e) 4 anos.
+= D | O tempo anterior é aproveitado, e o período de suspensão não conta. Doze menos cinco são sete anos.
+:::
+
+:::cp ce
+A prescrição não corre enquanto o agente cumpre pena no exterior.
+= C | Certo. É o art. 116, II, do Código Penal, na redação da Lei 13.964/2019.
+:::
+
+:::cp ce
+Se o réu citado por edital constitui advogado, o processo e a prescrição ficam suspensos.
+= E | Errado. Com advogado constituído, falta um dos requisitos do art. 366. O processo prossegue, e o prazo corre.
+:::
+
+:::cp me
+Réu citado por edital, sem comparecer nem constituir advogado, responde por crime com pena máxima de 2 anos. O tempo máximo de suspensão da prescrição é de
+a) 2 anos.
+b) 3 anos.
+c) 4 anos.
+d) 8 anos.
+e) 20 anos.
+= C | Segue-se o prazo de prescrição da pena máxima. Para dois anos, o art. 109, V, fixa quatro.
+:::
+
+:::cp ce
+Os recursos admitidos e julgados no mérito pelos tribunais superiores mantêm a prescrição parada durante a tramitação.
+= E | Errado. O art. 116, III, alcança somente os embargos de declaração e os recursos inadmissíveis.
+:::
+
+:::cp me
+É causa que **suspende** a prescrição, e não a interrompe,
+a) a pendência de questão prejudicial em outro processo.
+b) o recebimento da denúncia.
+c) a pronúncia.
+d) a publicação da sentença condenatória.
+e) o início do cumprimento da pena.
+= A | Está no art. 116, I. Os outros eventos são marcos interruptivos do art. 117.
+:::

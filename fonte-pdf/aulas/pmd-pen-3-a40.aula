@@ -1,0 +1,224 @@
+---
+id: pmd-pen-3-a40
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 40
+total: 44
+rotulo: Aula
+titulo: Prescrição III: quando o prazo começa
+tempo: 60
+objetivos: Indicar o termo inicial em cada tipo de crime ; Aplicar a regra especial das vítimas crianças e adolescentes ; Contar o prazo no calendário ; Diferenciar crime instantâneo e permanente
+cobre: 975-3:40
+---
+# Introdução
+
+Todo prazo precisa de um tiro de largada. Na prescrição, a largada quase sempre é o dia em que o crime se **consumou**. Quase sempre, porque há crimes que duram meses, crimes que ninguém vê e vítimas pequenas demais para contar o que sofreram.
+
+O **art. 111** cuida de cada caso. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Regra**: dia da **consumação**.
+- **Tentativa**: dia em que cessou a **atividade** criminosa.
+- **Permanente**: dia em que cessou a **permanência**.
+- **Bigamia** e falsificação de **registro civil**: dia em que o fato ficou **conhecido**.
+- Crimes **sexuais** ou com **violência** contra **criança e adolescente**: quando a vítima faz **18 anos**.
+:::
+
+# O art. 111
+
+:::doc Código Penal, art. 111
+Art. 111 - A prescrição, antes de transitar em julgado a sentença final, começa a correr: I - do dia em que o crime se **consumou**; II - no caso de **tentativa**, do dia em que **cessou a atividade criminosa**; III - nos crimes **permanentes**, do dia em que **cessou a permanência**; IV - nos de **bigamia** e nos de falsificação ou alteração de **assentamento do registro civil**, da data em que o fato se tornou **conhecido**; V - nos crimes contra a **dignidade sexual** ou que envolvam **violência contra a criança e o adolescente**, previstos neste Código ou em legislação especial, da data em que a vítima completar **18 (dezoito) anos**, salvo se a esse tempo já houver sido proposta a ação penal.
+:::
+
+:::atencao Tempo do crime é outra coisa
+O **art. 4º** considera praticado o crime no momento da **ação ou omissão**. Isso serve para saber a **lei** aplicável e a **idade** do agente. Para a **prescrição**, a regra é a **consumação**.
+:::
+
+:::exemplo Tiro em maio, morte em julho
+Em **3 de maio**, **Ubirajara** atirou na vítima, que morreu no hospital em **20 de julho**. **Tempo do crime**: 3 de maio. **Prescrição** do homicídio: corre a partir de **20 de julho**, dia da morte.
+:::
+
+:::cp me
+No homicídio, a prescrição da pretensão punitiva começa a correr
+a) do dia da morte da vítima.
+b) do dia da ação do agente, em qualquer caso.
+c) do dia do registro da ocorrência.
+d) do dia em que o autor é descoberto.
+e) do dia do oferecimento da denúncia.
+= A | O homicídio se consuma com a morte, e o art. 111, I, manda contar da consumação.
+:::
+
+# Consumação em alguns crimes
+
+| Crime | Quando se consuma | Prescrição corre |
+|---|---|---|
+| **Furto** e **roubo** | com a **inversão da posse** | desse dia |
+| **Extorsão** | quando a vítima **faz, tolera ou deixa de fazer** o exigido, mesmo sem a vantagem | desse dia |
+| **Estelionato** | com a obtenção da **vantagem** e o **prejuízo** | desse dia |
+| **Falso testemunho** | com o encerramento do **depoimento** | desse dia |
+| **Crime material contra a ordem tributária** | com o **lançamento definitivo** do tributo (Súmula Vinculante **24**) | desse dia |
+
+:::cp ce
+A prescrição do furto começa a correr no dia em que a polícia identifica o autor.
+= E | Errado. Conta-se da consumação, que ocorre com a inversão da posse. O conhecimento da autoria importa para a decadência, e não para a prescrição.
+:::
+
+# Tentativa
+
+O relógio começa no **último ato** praticado pelo agente.
+
+:::exemplo Duas noites de trabalho
+Um grupo escavou um túnel até o cofre de um banco e começou a arrombá-lo na noite de **8 de junho**. Voltou no dia **9** e foi surpreendido pela polícia. A atividade criminosa cessou em **9 de junho**: a prescrição da tentativa corre dessa data.
+:::
+
+# Crimes permanentes
+
+No crime **permanente**, a consumação **continua** enquanto o agente quiser. Cada dia renova o crime.
+
+| **Permanentes** | **Instantâneos** |
+|---|---|
+| sequestro e cárcere privado | furto |
+| extorsão mediante **sequestro** | roubo |
+| **posse** ilegal de arma | disparo de arma |
+| **ter em depósito** ou guardar droga | **vender** droga |
+| associação **criminosa** | injúria |
+
+:::exemplo Um cativeiro de vinte dias
+A vítima foi levada em **1º de setembro** e libertada em **20 de setembro**. A prescrição só começa em **20 de setembro**. Durante todo o período, também cabia **prisão em flagrante** (Código de Processo Penal, art. 303).
+:::
+
+:::pegadinha Instantâneo de efeitos permanentes
+No homicídio, a morte dura para sempre, e o crime **não** é permanente. O que permanece é o **efeito**. O prazo corre do dia da **morte**.
+:::
+
+:::macete Quem manda no tempo?
+Se o **agente** pode parar o crime quando quiser, é **permanente**. Se já não depende dele, é **instantâneo**.
+:::
+
+:::cp ce
+No sequestro, a prescrição começa a correr no dia em que a vítima é capturada.
+= E | Errado. Trata-se de crime permanente. O prazo só começa quando cessa a permanência, isto é, com o fim da privação da liberdade.
+:::
+
+# Crimes que ficam escondidos
+
+Na **bigamia** (art. 235) e na **falsificação ou alteração de assentamento do registro civil**, o fato pode ficar oculto por décadas. O prazo só começa quando ele se torna **conhecido**.
+
+:::exemplo O segundo casamento
+**Amaro**, já casado, casou-se de novo em outra cidade em **2015**. A bigamia só apareceu em **2026**, em um processo de pensão. O prazo começa em **2026**. A pena máxima é de **6 anos**, e a prescrição ocorre em **12**.
+:::
+
+:::atencao Não estenda a regra
+Ela vale **só** para os crimes citados. Falsificar um **diploma** ou uma **carteira de habilitação** segue a regra geral, da **consumação**.
+:::
+
+:::cp me
+A prescrição começa na data em que o fato se torna conhecido no crime de
+a) estelionato.
+b) falsificação de carteira de habilitação.
+c) furto.
+d) sequestro.
+e) bigamia.
+= E | O art. 111, IV, reserva essa regra à bigamia e à falsificação ou alteração de assentamento do registro civil.
+:::
+
+# Vítima criança ou adolescente
+
+A criança muitas vezes só consegue contar o que sofreu depois de crescida. Por isso o prazo **espera** os **18 anos** da vítima.
+
+| Ponto | Regra |
+|---|---|
+| Crimes | contra a **dignidade sexual** ou que envolvam **violência** contra criança e adolescente |
+| Onde estão | no Código Penal **ou** em lei especial |
+| Início | dia em que a vítima completa **18 anos** |
+| Exceção | se a **ação penal** já tiver sido proposta antes |
+| Origem | **Lei 12.650/2012** (sexuais) e **Lei 14.344/2022**, Lei Henry Borel (violência) |
+
+:::exemplo Vinte anos a partir dos dezoito
+**Estela** sofreu **estupro de vulnerável** aos **9 anos**, em 2023. Completará **18** em **15 de agosto de 2032**. Se ninguém tiver proposto a ação até lá, o prazo de **20 anos** começa nesse dia e termina em **14 de agosto de 2052**.
+:::
+
+
+:::exemplo Lesão grave em criança
+**Davi**, de 6 anos, sofreu lesões graves causadas pelo padrasto. O crime envolve **violência** contra criança. O prazo também espera os 18 anos, se a ação não for proposta antes.
+:::
+
+:::atencao Denunciar logo continua importante
+O prazo maior protege a vítima que não falou. Quem atende a ocorrência não deve contar com ele: a apuração rápida preserva **vestígios**, imagens e testemunhas.
+:::
+
+:::cp ce
+Nos crimes sexuais contra criança, a prescrição começa, em regra, quando a vítima completa 18 anos.
+= C | Certo. É a previsão do art. 111, V, do Código Penal, salvo se a ação penal já tiver sido proposta antes dessa data.
+:::
+
+# No calendário
+
+Prazo de prescrição é **penal**: inclui o **primeiro dia**, usa o calendário comum e **não** se prorroga por cair em domingo ou feriado.
+
+:::exemplo Contando
+**Desacato** praticado em **10 de março de 2022**. Pena máxima de 2 anos, prazo de **4 anos**. O dia 10 de março já conta. Último dia: **9 de março de 2026**. Se até lá não houve nenhum marco que interrompesse o prazo, a punibilidade se extingue.
+:::
+
+# Resumo em pontos-chave
+
+- **Regra**: consumação. **Tempo do crime** (art. 4º) serve a outras perguntas.
+- **Tentativa**: último ato. **Permanente**: fim da permanência.
+- **Bigamia** e **registro civil**: quando o fato fica conhecido.
+- **Criança e adolescente**: 18 anos da vítima, em crimes sexuais ou com violência.
+- Conta-se o **primeiro dia**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Nos crimes permanentes, a prescrição começa a correr do dia em que
+a) a conduta começou.
+b) cessou a permanência.
+c) o fato se tornou conhecido.
+d) a vítima registrou a ocorrência.
+e) o inquérito foi instaurado.
+= B | É a regra do art. 111, III. Enquanto dura a permanência, o crime continua se consumando.
+:::
+
+:::cp ce
+Na tentativa, a prescrição corre do dia em que cessou a atividade criminosa.
+= C | Certo. Como não há consumação, o art. 111, II, toma por base o último ato do agente.
+:::
+
+:::cp ce
+A falsificação de diploma universitário só começa a prescrever quando descoberta.
+= E | Errado. A regra da descoberta vale para a bigamia e para o registro civil. Nas demais falsificações, conta-se da consumação.
+:::
+
+:::cp me
+Uma lesão corporal grave foi praticada contra uma criança de 8 anos, e nenhuma ação penal foi proposta. O prazo de prescrição começa
+a) na data da agressão.
+b) quando a vítima completar 14 anos.
+c) quando a vítima completar 18 anos.
+d) quando a vítima completar 21 anos.
+e) quando a autoridade tomar conhecimento.
+= C | O art. 111, V, inclui os crimes que envolvam violência contra a criança e o adolescente, e não só os crimes sexuais.
+:::
+
+:::cp ce
+Se o último dia do prazo de prescrição cair em um domingo, ele se prorroga para a segunda-feira.
+= E | Errado. O prazo é penal e não se prorroga. Conta-se pelo calendário comum, com inclusão do primeiro dia.
+:::
+
+:::cp me
+Uma ameaça foi praticada em 5 de abril de 2023. O prazo de prescrição é de 3 anos. O último dia é
+a) 5 de abril de 2026.
+b) 6 de abril de 2026.
+c) 4 de abril de 2025.
+d) 4 de abril de 2026.
+e) 5 de outubro de 2026.
+= D | O dia do começo entra na contagem, pelo art. 10 do Código Penal. O prazo de três anos termina na véspera da mesma data.
+:::
