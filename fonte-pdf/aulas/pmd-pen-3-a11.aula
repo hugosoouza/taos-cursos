@@ -1,0 +1,236 @@
+---
+id: pmd-pen-3-a11
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 11
+total: 44
+rotulo: Aula
+titulo: Pena de multa I: sistema dos dias-multa
+tempo: 60
+objetivos: Entender o sistema dos dias-multa ; Calcular o valor da multa ; Conhecer prazo, parcelas e desconto ; Diferenciar multa de prestação pecuniária
+cobre: 975-3:11
+---
+# Introdução
+
+Se a multa fosse um valor fixo, **R$ 5 mil** seriam a ruína de um ajudante de pedreiro e a gorjeta do almoço de um milionário. O Código Penal resolveu o problema com uma unidade curiosa, o **dia-multa**: quanto custa um dia, para **aquele** condenado?
+
+Nesta aula você vai aprender a montar a conta e a conhecer as regras de pagamento. Na próxima, a cobrança e as consequências do calote. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Quantidade**: de **10** a **360** dias-multa.
+- **Valor** do dia: de **1/30** do salário mínimo a **5 vezes** o salário mínimo.
+- O salário é o vigente ao tempo do **fato**.
+- Réu muito rico: aumento até o **triplo** (art. 60, § 1º).
+- Pagamento em **10 dias** depois do trânsito em julgado.
+:::
+
+# O que é a multa
+
+:::doc Código Penal, art. 49
+Art. 49 - A pena de multa consiste no pagamento ao **fundo penitenciário** da quantia fixada na sentença e calculada em **dias-multa**. Será, no mínimo, de **10** (dez) e, no máximo, de **360** (trezentos e sessenta) dias-multa.
+§ 1º - O valor do dia-multa será fixado pelo juiz não podendo ser inferior a **um trigésimo** do maior salário mínimo mensal vigente **ao tempo do fato**, nem superior a **5 (cinco) vezes** esse salário.
+§ 2º - O valor da multa será **atualizado**, quando da execução, pelos índices de correção monetária.
+:::
+
+A multa pode aparecer de três formas.
+
+| Forma | Exemplo |
+|---|---|
+| **Cumulada** com a prisão | furto: reclusão **e** multa |
+| **Alternativa** à prisão | desacato: detenção **ou** multa |
+| **Substitutiva** da prisão | condenação de até **1 ano** (art. 44, § 2º) |
+
+:::pegadinha Multa e prestação pecuniária
+São penas diferentes, e as duas envolvem dinheiro.
+:::
+
+| | **Multa** | **Prestação pecuniária** |
+|---|---|---|
+| Espécie | pena de **multa** (art. 32, III) | pena **restritiva de direitos** (art. 43, I) |
+| Unidade | **dias-multa** | **salários mínimos** |
+| Limites | 10 a 360 dias | 1 a 360 salários |
+| Destino | fundo **penitenciário** | **vítima**, dependentes ou entidade social |
+| Não pagou | **cobrança** do valor, sem prisão | **conversão** em prisão |
+
+:::cp ce
+A multa é destinada à vítima do crime.
+= E | Errado. O destino da multa é o fundo penitenciário. O pagamento à vítima ocorre na prestação pecuniária, que é pena restritiva de direitos.
+:::
+
+# As duas etapas da conta
+
+:::doc Código Penal, art. 60, caput e § 1º
+Art. 60 - Na fixação da pena de multa o juiz deve atender, **principalmente**, à **situação econômica** do réu.
+§ 1º - A multa pode ser aumentada até o **triplo**, se o juiz considerar que, em virtude da situação econômica do réu, é **ineficaz**, embora aplicada no máximo.
+:::
+
+| Etapa | O que se define | O que se observa |
+|---|---|---|
+| **1ª** | **quantos** dias-multa (10 a 360) | a **gravidade** do caso, em proporção à pena de prisão |
+| **2ª** | **quanto** vale cada dia | a **situação econômica** do réu |
+
+:::macete Quantos e quanto
+**Quantos** dias: olha para o **crime**. **Quanto** vale o dia: olha para o **bolso**. Multiplique os dois.
+:::
+
+:::exemplo A conta do mínimo
+Suponha um salário mínimo de **R$ 1.500** na data do crime. Um trigésimo é **R$ 50**. Com **10** dias-multa no valor mínimo, a multa é de **R$ 500**.
+:::
+
+:::exemplo A conta do máximo
+Com o mesmo salário, o dia-multa mais caro vale 5 vezes R$ 1.500, ou **R$ 7.500**. Multiplicado por **360**, chega a **R$ 2,7 milhões**. Se ainda for ineficaz para o réu, o juiz pode aumentar até o **triplo**: **R$ 8,1 milhões**.
+:::
+
+
+:::exemplo Dois condenados pelo mesmo furto
+**Edu**, servente de obras, e **Fábio**, empresário, furtaram juntos e receberam **20** dias-multa. Para Edu, o dia custa **R$ 50**: total de **R$ 1.000**. Para Fábio, **R$ 1.500**: total de **R$ 30.000**. O **número** de dias é igual, porque a gravidade foi a mesma. O **valor** muda com a renda.
+:::
+
+
+:::cp me
+Na fixação da multa, a situação econômica do réu influencia principalmente
+a) o valor de cada dia-multa.
+b) o regime inicial da prisão.
+c) a escolha entre reclusão e detenção.
+d) o prazo prescricional.
+e) a existência do crime.
+= A | A quantidade de dias acompanha a gravidade do caso. O valor de cada um é ajustado à condição econômica, conforme o art. 60 do Código Penal.
+:::
+
+:::atencao Salário mínimo de quando?
+O da data do **fato**, e não o da sentença ou do pagamento. A passagem do tempo é compensada pela **correção monetária** (§ 2º).
+:::
+
+:::cp ce
+O valor do dia-multa é calculado com base no salário mínimo vigente na data da sentença.
+= E | Errado. O art. 49, § 1º, usa o salário mínimo vigente ao tempo do fato, com atualização monetária na execução.
+:::
+
+# Multa nas leis especiais
+
+Algumas leis têm limites próprios, que prevalecem sobre os do Código.
+
+| Lei | Regra |
+|---|---|
+| **Drogas** (11.343, arts. 33 e 43) | tráfico: de **500** a **1.500** dias-multa. O valor segue de 1/30 a 5 salários, com aumento até o **décuplo** |
+| **Código Penal Militar** | **não** tem pena de multa no rol do art. **55** |
+
+:::exemplo Por que o décuplo
+O tráfico movimenta muito dinheiro. Se mesmo a multa máxima for pequena para o patrimônio do condenado, a Lei de Drogas permite multiplicá-la por até **dez**. No Código Penal, o teto é o **triplo**.
+:::
+
+No **concurso de crimes**, as multas são aplicadas **distinta e integralmente** (CP, art. 72). A Lei de Drogas diz o mesmo, com a palavra **cumulativamente**.
+
+# Pagamento
+
+:::doc Código Penal, art. 50, caput
+Art. 50 - A multa deve ser paga dentro de **10 (dez) dias** depois de **transitada em julgado** a sentença. A **requerimento** do condenado e conforme as circunstâncias, o juiz pode permitir que o pagamento se realize em **parcelas mensais**.
+:::
+
+| Ponto | Regra |
+|---|---|
+| Prazo | **10 dias** depois do trânsito em julgado |
+| Parcelas | **mensais**, **iguais** e sucessivas, a pedido do condenado (LEP, 169) |
+| Atraso ou melhora de renda | o juiz **revoga** o parcelamento e executa a multa |
+| Desconto em folha | de **1/10** a **1/4** da remuneração (LEP, 168) |
+| Limite do desconto | não pode atingir o **indispensável** ao sustento do condenado e da família |
+
+O desconto no salário é possível quando a multa foi aplicada **isoladamente**, junto com pena **restritiva de direitos** ou quando houve **suspensão condicional** da pena. Durante a prisão, a cobrança pode recair sobre a **remuneração** do preso (LEP, art. 170).
+
+:::exemplo Desconto em folha
+O condenado recebe **R$ 2.000** por mês. O desconto da multa fica entre **R$ 200** (1/10) e **R$ 500** (1/4). O juiz ainda verifica se o valor não compromete o sustento da família.
+:::
+
+
+:::pegadinha Pobreza não apaga a multa na sentença
+Se o crime prevê reclusão **e** multa, o juiz **aplica** as duas. A falta de recursos leva o dia-multa ao **mínimo** e permite o parcelamento. A discussão sobre quem **não consegue** pagar vem depois, na **execução**.
+:::
+
+:::cp me
+Sobre o pagamento da multa, é correto afirmar que
+a) deve ser feito no ato da leitura da sentença.
+b) o prazo é de trinta dias, contados do crime.
+c) o desconto em folha pode alcançar metade do salário.
+d) o condenado pode pedir o parcelamento, em prestações mensais.
+e) o parcelamento é direito que nunca pode ser revogado.
+= D | O art. 50 do Código Penal prevê as parcelas mensais. O prazo é de dez dias depois do trânsito em julgado, e o desconto máximo é de um quarto da remuneração.
+:::
+
+# Se o condenado adoecer ou morrer
+
+| Situação | Consequência |
+|---|---|
+| sobrevém **doença mental** | a execução da multa fica **suspensa** (art. **52**) |
+| o condenado **morre** | a multa se **extingue** e não passa aos herdeiros |
+
+A multa é **pena**. Por isso, vale para ela a regra da **intranscendência** (CF, art. 5º, XLV).
+
+:::cp ce
+A superveniência de doença mental ao condenado suspende a execução da pena de multa.
+= C | Certo. É a regra do art. 52 do Código Penal, repetida no art. 167 da LEP.
+:::
+
+# Resumo em pontos-chave
+
+- **10 a 360** dias-multa. Valor do dia: **1/30** a **5** salários mínimos do tempo do **fato**.
+- **Quantos**: gravidade. **Quanto**: situação econômica.
+- Aumento até o **triplo** no CP e até o **décuplo** na Lei de Drogas.
+- Destino: **fundo penitenciário**.
+- **10 dias** para pagar, com parcelas **mensais** a pedido.
+- Desconto em folha: **1/10** a **1/4**.
+- **Doença mental** suspende. **Morte** extingue.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Os limites da pena de multa no Código Penal são de
+a) 1 a 360 dias-multa.
+b) 10 a 100 dias-multa.
+c) 10 a 360 dias-multa.
+d) 30 a 360 dias-multa.
+e) 500 a 1.500 dias-multa.
+= C | É o art. 49, caput. A faixa de 500 a 1.500 é a do tráfico de drogas.
+:::
+
+:::cp ce
+O Código Penal permite aumentar a multa até o décuplo, se for ineficaz diante da riqueza do réu.
+= E | Errado. No Código Penal, o aumento vai até o triplo (art. 60, § 1º). O décuplo está na Lei de Drogas.
+:::
+
+:::cp me
+Considere um salário mínimo de R$ 1.500 na data do fato. A menor multa possível pelo Código Penal é de
+a) R$ 50.
+b) R$ 150.
+c) R$ 500.
+d) R$ 1.500.
+e) R$ 15.000.
+= C | São dez dias-multa de um trigésimo do salário, ou seja, dez vezes R$ 50.
+:::
+
+:::cp ce
+O desconto da multa na folha de pagamento respeita o necessário ao sustento do condenado e de sua família.
+= C | Certo. É o art. 50, § 2º, do Código Penal. A LEP limita o desconto entre um décimo e um quarto da remuneração.
+:::
+
+:::cp ce
+Morto o condenado, a multa pode ser cobrada dos filhos, até o valor da herança.
+= E | Errado. A multa é pena e não passa da pessoa do condenado. A reparação do dano à vítima é que alcança a herança.
+:::
+
+:::cp me
+Diferentemente da multa, a prestação pecuniária
+a) é calculada em dias-multa.
+b) pode ser destinada à vítima do crime.
+c) vai para o fundo penitenciário.
+d) é efeito da condenação.
+e) tem mínimo de dez dias.
+= B | A prestação pecuniária é paga à vítima, a seus dependentes ou a entidade com destinação social, entre 1 e 360 salários mínimos.
+:::

@@ -1,0 +1,232 @@
+---
+id: pmd-pen-3-a12
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Penas e extinção da punibilidade
+etapa: 12
+total: 44
+rotulo: Aula
+titulo: Pena de multa II: execução, inadimplemento e substituição
+tempo: 60
+objetivos: Saber quem cobra a multa e onde ; Reconhecer os efeitos do não pagamento ; Aplicar as regras da multa substitutiva ; Identificar o prazo de prescrição
+cobre: 975-3:12
+---
+# Introdução
+
+A sentença transitou em julgado, a multa foi calculada, o prazo de 10 dias passou e a conta segue em aberto. E agora, prende? Até **1996**, a resposta podia ser **sim**. Hoje é **não**, e a dívida ganhou um cobrador inesperado para quem achava que se livraria dela.
+
+Esta aula trata da **execução** da multa, do **inadimplemento** e da multa que **substitui** a prisão. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- A multa não paga **não** vira prisão.
+- É **dívida de valor**, executada perante o juiz da **execução penal** (art. 51).
+- Continua sendo **pena** (STF, ADI **3.150**).
+- Não pagar **impede** a extinção da punibilidade, salvo **impossibilidade** comprovada (STF, ADI **7.032**).
+- **Violência doméstica**: não cabe multa **isolada** no lugar da prisão.
+:::
+
+# O que mudou no art. 51
+
+:::doc Código Penal, art. 51
+Art. 51. Transitada em julgado a sentença condenatória, a multa será executada perante o **juiz da execução penal** e será considerada **dívida de valor**, aplicáveis as normas relativas à **dívida ativa da Fazenda Pública**, inclusive no que concerne às causas **interruptivas** e **suspensivas** da prescrição.
+:::
+
+| Período | Consequência do não pagamento |
+|---|---|
+| antes da **Lei 9.268/1996** | a multa podia ser **convertida** em detenção |
+| depois da Lei 9.268/1996 | dívida de **valor**, sem conversão |
+| depois da **Lei 13.964/2019** | o texto fixou a cobrança no juízo da **execução penal** |
+
+:::pegadinha Dívida de valor continua sendo pena
+"Dívida de valor" descreve **como** se cobra, e não **o que** é. A multa permanece **sanção penal**: não passa aos herdeiros e pode impedir a extinção da punibilidade.
+:::
+
+:::exemplo Abordagem de quem deve multa
+Em uma abordagem, um homem conta que "está devendo a multa do processo". A dívida, sozinha, **não** gera prisão. Se a pesquisa não apontar **mandado**, ele é liberado. Não existe prisão em flagrante por multa penal em atraso.
+:::
+
+:::cp ce
+O não pagamento da pena de multa autoriza sua conversão em detenção.
+= E | Errado. A conversão foi eliminada pela Lei 9.268/1996. A multa passou a ser cobrada como dívida de valor.
+:::
+
+# Quem cobra
+
+:::juris STF, ADI 3.150
+Em dezembro de **2018**, o STF decidiu que a multa, mesmo como dívida de valor, mantém o caráter de **sanção criminal**. Por isso, o **Ministério Público** é o legitimado **prioritário** para a execução, na vara de **execução penal**. Naquele julgamento, admitiu-se a atuação **subsidiária** da Fazenda Pública, se o MP ficasse inerte por **90 dias**.
+:::
+
+A decisão deixou para trás a **Súmula 521 do STJ**, que atribuía a cobrança **somente** à Procuradoria da Fazenda. Um ano depois, a Lei 13.964/2019 escreveu no art. 51 a competência do juiz da **execução penal**.
+
+| Etapa (LEP, arts. 164 a 166) | O que acontece |
+|---|---|
+| 1 | certidão da sentença: **título executivo** judicial |
+| 2 | o **MP** pede a **citação** do condenado |
+| 3 | **10 dias** para pagar ou **nomear bens** à penhora |
+| 4 | sem pagamento: **penhora** de bens |
+| 5 | bem **imóvel**: autos vão ao **juízo cível** para prosseguir |
+
+:::cp me
+Segundo o STF, na ADI 3.150, a legitimidade prioritária para executar a pena de multa é
+a) da Procuradoria da Fazenda Nacional, com exclusividade.
+b) da vítima, perante o juízo cível.
+c) do diretor do presídio, por desconto em folha.
+d) do Ministério Público, perante a vara de execução penal.
+e) da Defensoria Pública.
+= D | A Corte reconheceu que a multa conserva a natureza de sanção criminal, o que justifica a atuação do Ministério Público.
+:::
+
+# Quem não paga pode ter a pena extinta?
+
+O caso é comum: o condenado já cumpriu a **prisão**, falta só a **multa**. Enquanto a punibilidade não é declarada extinta, ele segue com pendências, como os direitos **políticos** suspensos.
+
+| Decisão | Conteúdo |
+|---|---|
+| **STF, ADI 7.032** (2024) | aplicada **com** a prisão, a multa não paga **impede** a extinção da punibilidade, salvo **comprovada impossibilidade** de pagar, ainda que parcelado |
+| **STJ, Tema 931** (2024) | o não pagamento **não** impede a extinção, diante da **alegada hipossuficiência**, salvo se o juiz, em decisão **motivada**, indicar **concretamente** que o condenado pode pagar |
+
+:::atencao As duas decisões lado a lado
+As duas concordam em que o **pobre** que não pode pagar não fica preso à pena para sempre. A diferença está na **prova**. O STF fala em impossibilidade **comprovada**. Julgados do STJ posteriores à ADI **7.032** têm exigido demonstração, mesmo de quem é assistido pela **Defensoria**. Leia com atenção **qual tribunal** a questão menciona.
+:::
+
+:::exemplo Dois ex-presos
+**Gil** cumpriu 3 anos por furto e trabalha como empresário, com renda alta. Deve a multa e não paga: a punibilidade **não** se extingue. **Hélio** cumpriu a mesma pena, vive na rua e não tem renda. Demonstrada a impossibilidade, o juiz da execução **pode** declarar extinta a punibilidade.
+:::
+
+:::cp ce
+Para o STF, a comprovada impossibilidade de pagar a multa permite a extinção da punibilidade.
+= C | Certo. É a ressalva da ADI 7.032. O juiz da execução avalia os elementos do processo, considerando também a possibilidade de parcelamento.
+:::
+
+# Prescrição da multa
+
+| Situação | Prazo (art. **114**) |
+|---|---|
+| multa é a **única** pena prevista ou aplicada | **2 anos** |
+| multa **junto** com a prisão, ou alternativa a ela | o **mesmo** prazo da prisão |
+
+:::juris STJ, Tema 1.405
+A multa mantém o caráter **penal**. O **prazo** de prescrição segue o **Código Penal** (art. 114), e não o prazo de cinco anos das dívidas tributárias. Da legislação da dívida ativa vêm as causas de **interrupção** e **suspensão**, como diz o art. 51.
+:::
+
+:::exemplo Dois prazos
+Condenado **apenas** à multa: prescreve em **2 anos**. Condenado a **1 ano e 6 meses** de reclusão **e** multa: a prisão prescreve em **4 anos** (art. 109, V), e a multa a **acompanha**.
+:::
+
+# Multa no lugar da prisão
+
+É a multa **substitutiva**, também chamada de **vicariante**. O Código tem duas regras.
+
+| Artigo | Limite da prisão substituída |
+|---|---|
+| **60, § 2º** (reforma de 1984) | até **6 meses** |
+| **44, § 2º** (Lei 9.714/1998) | até **1 ano** |
+
+Prevalece o entendimento de que a regra mais **recente**, de até **1 ano**, ampliou a anterior. Acima de 1 ano, a multa só entra **acompanhada** de restritiva de direitos.
+
+:::juris Súmula 171 do STJ
+Cominadas **cumulativamente**, em lei **especial**, penas privativa de liberdade **e** pecuniária, é **defeso** a substituição da prisão por multa.
+:::
+
+**Defeso** quer dizer **proibido**. A súmula vale quando a lei **especial** já prevê prisão **e** multa. Trocar a prisão por outra multa deixaria o condenado apenas com punição em dinheiro.
+
+:::pegadinha Quem não pode trocar prisão por multa
+- Violência doméstica contra a mulher: vedado o pagamento **isolado** de multa (Lei 11.340, art. 17).
+- Lei especial com prisão **e** multa: Súmula **171**.
+- Pena superior a **1 ano**: multa sozinha é insuficiente (art. 44, § 2º).
+:::
+
+:::cp me
+Um crime previsto em lei especial é punido com detenção e multa. O juiz fixa a detenção em seis meses e a substitui por outra multa. Segundo súmula do STJ, a substituição é
+a) proibida, pois a lei especial prevê cumulativamente as duas penas.
+b) permitida, porque a pena não passa de um ano.
+c) permitida, porque a pena não passa de seis meses.
+d) obrigatória para o réu primário.
+e) proibida, porque só a vítima pode autorizá-la.
+= A | É a hipótese da Súmula 171. A restrição não alcança a troca por restritiva de direitos, se cumpridos os requisitos.
+:::
+
+# Habeas corpus e multa
+
+:::juris Súmula 693 do STF
+**Não** cabe *habeas corpus* contra decisão condenatória a pena de **multa**, ou relativo a processo em curso por infração penal a que a pena pecuniária seja a **única** cominada.
+:::
+
+O raciocínio é simples: o *habeas corpus* protege a liberdade de **ir e vir**. Como a multa não vira prisão, essa liberdade não está em risco.
+
+:::cp ce
+O condenado somente à pena de multa pode impugnar a decisão por *habeas corpus*.
+= E | Errado. A Súmula 693 do STF afasta o remédio, porque não há ameaça à liberdade de locomoção.
+:::
+
+# Quadro final das três espécies de pena
+
+| Se o condenado não cumpre | Consequência |
+|---|---|
+| **privativa** de liberdade, com falta grave | **regressão** de regime |
+| **restritiva** de direitos, sem justificativa | **conversão** em prisão |
+| **multa** | **cobrança** judicial, sem prisão |
+
+# Resumo em pontos-chave
+
+- Multa não paga: **cobrança**, nunca prisão (desde a Lei **9.268/1996**).
+- **Dívida de valor**, com natureza de **pena**.
+- Cobra o **MP**, na vara de **execução penal** (ADI 3.150 e art. 51).
+- Não pagar **impede** a extinção da punibilidade, salvo impossibilidade **comprovada** (ADI 7.032).
+- Prescrição: **2 anos**, se for a única pena. Junto com a prisão, segue o prazo **dela**.
+- **Substitutiva**: até **1 ano**. Vedada na **Súmula 171** e na violência doméstica contra a mulher.
+- **Súmula 693**: não cabe *habeas corpus*.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Aplicada como única pena, a multa prescreve em
+a) um ano.
+b) três anos.
+c) quatro anos.
+d) cinco anos.
+e) dois anos.
+= E | É o art. 114, I, do Código Penal. Se vier junto com a prisão, a multa acompanha o prazo da pena privativa de liberdade.
+:::
+
+:::cp ce
+Por ser dívida de valor, a multa perdeu a natureza de sanção penal.
+= E | Errado. O STF decidiu o contrário na ADI 3.150. O art. 51 trata da forma de cobrança, e a multa continua sendo pena.
+:::
+
+:::cp ce
+A competência para a execução da multa é do juiz da execução penal.
+= C | Certo. É o texto do art. 51 do Código Penal, com a redação da Lei 13.964/2019.
+:::
+
+:::cp me
+Intimado a cumprir a pena, um condenado deixa de pagar a multa, embora tenha recursos. A consequência é
+a) a prisão por dez dias.
+b) a cobrança judicial, com possibilidade de penhora de bens.
+c) a regressão ao regime fechado.
+d) a conversão em serviços à comunidade.
+e) a extinção da punibilidade.
+= B | A multa é executada como dívida de valor. O STF entende que, sem prova da impossibilidade de pagar, a punibilidade não é extinta.
+:::
+
+:::cp ce
+Nos casos de violência doméstica e familiar contra a mulher, é vedada a substituição que implique o pagamento isolado de multa.
+= C | Certo. É o que dispõe o art. 17 da Lei Maria da Penha.
+:::
+
+:::cp me
+A substituição da prisão exclusivamente por multa, conforme o art. 44, § 2º, do Código Penal, é possível quando a condenação for
+a) superior a quatro anos.
+b) de até quatro anos.
+c) igual ou inferior a um ano.
+d) de até dois anos.
+e) superior a um ano.
+= C | Acima de um ano, a lei exige duas restritivas ou uma restritiva acompanhada de multa.
+:::
