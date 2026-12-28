@@ -1,0 +1,244 @@
+---
+id: pmd-pen-1-a12
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 12
+total: 21
+rotulo: Aula
+titulo: Conflito aparente de normas: consunção e alternatividade
+tempo: 60
+objetivos: Entender a absorção do crime-meio pelo crime-fim ; Separar crime progressivo de progressão criminosa ; Reconhecer fatos anteriores e posteriores impuníveis ; Aplicar a alternatividade aos tipos de vários verbos
+cobre: 975-1:12
+---
+# Introdução
+
+O peixe maior engole o menor. Quem mata a facadas também rasgou a camisa da vítima, cortou a pele e causou lesões corporais em série. Seria absurdo somar homicídio, lesão e dano à camisa. O homicídio **engole** o resto.
+
+Essa é a **consunção**, ou **absorção**. A segunda metade da aula cuida da **alternatividade**, dos crimes que têm vários verbos no mesmo artigo. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Consunção**: o crime-**fim** absorve o crime-**meio**.
+- **Crime progressivo**: **um** dolo só, desde o começo.
+- **Progressão criminosa**: o dolo **muda** no caminho.
+- **Súmula 17** do STJ: o falso que se esgota no estelionato é absorvido.
+- **Arma e homicídio**: absorção só se a arma serviu **apenas** àquele crime.
+- **Alternatividade**: vários verbos, mesmo contexto, **um** crime.
+:::
+
+# Consunção: do que se trata
+
+***Lex consumens derogat legi consumptae***. Um fato mais amplo e, em regra, mais grave **consome** outros que foram fase de preparação, meio de execução ou simples esgotamento.
+
+A comparação aqui é entre **fatos**, e não entre artigos. É a diferença para a especialidade.
+
+| Forma de consunção | Ideia |
+|---|---|
+| **Crime progressivo** | passagem **obrigatória** pelo crime menor |
+| **Progressão criminosa** | o agente **troca** de objetivo durante a ação |
+| **Fato anterior impunível** | crime-meio que se esgota no fim |
+| **Fato posterior impunível** | uso ou destruição do que já foi conquistado |
+
+:::cp ce
+Na consunção, comparam-se os fatos praticados, e não apenas os textos dos artigos.
+= C | Certo. A especialidade se resolve lendo as normas em abstrato. A consunção exige olhar a relação de meio e fim entre os fatos.
+:::
+
+# Crime progressivo e progressão criminosa
+
+| | Crime **progressivo** | Progressão criminosa |
+|---|---|---|
+| Dolo | **único**, desde o início | **muda** no meio |
+| O que quer no começo | o crime **maior** | o crime **menor** |
+| Crime menor | passagem **necessária** | já praticado ou em curso |
+| Exemplo | quer **matar** e, para isso, fere | quer só **ferir** e, no meio da briga, decide **matar** |
+| Responde por | **homicídio** | **homicídio** |
+
+:::macete Um plano ou dois
+**Progressivo**: um plano só, que passa pelo menor. **Progressão**: dois planos, porque o agente mudou de ideia. A resposta final é a mesma: só o crime **maior**.
+:::
+
+O crime menor absorvido no crime progressivo é chamado de **crime de passagem**.
+
+:::exemplo A briga que mudou de rumo
+Num bar, Nilo dá socos em Beto para machucá-lo. Beto o humilha diante de todos, e Nilo pega uma garrafa e o golpeia até a morte. Começou querendo **ferir** e terminou querendo **matar**, no mesmo contexto. É **progressão criminosa**, e Nilo responde só por **homicídio**.
+:::
+
+:::pegadinha Intervalo quebra a absorção
+Se Nilo tivesse ferido Beto no sábado e o matado na quarta seguinte, com nova decisão, seriam **dois** crimes, em **concurso material**. A absorção pede o **mesmo contexto**.
+:::
+
+:::cp me
+Decidido a matar o desafeto, um homem o golpeia várias vezes, causando lesões até a morte. As lesões são absorvidas pelo homicídio porque se trata de
+a) crime progressivo.
+b) progressão criminosa.
+c) concurso material.
+d) crime continuado.
+e) fato posterior impunível.
+= A | O dolo de matar existia desde o início, e ferir era passagem obrigatória. Na progressão criminosa, haveria mudança de intenção no caminho.
+:::
+
+:::cp ce
+Na progressão criminosa, o agente deseja o crime mais grave desde o primeiro ato.
+= E | Errado. Isso define o crime progressivo. Na progressão, ele começa querendo o crime menor e muda de objetivo durante a ação.
+:::
+
+# Fato anterior e fato posterior impuníveis
+
+**Fato anterior** (*ante factum*): o crime-meio que se esgota no crime-fim.
+
+- Entrar na casa **para furtar**: a **violação de domicílio** é absorvida pelo furto.
+- Falsificar um documento **só para** um golpe: a falsidade é absorvida pelo estelionato.
+
+**Fato posterior** (*post factum*): o que o agente faz depois com o proveito, sem atingir **novo** bem ou nova vítima.
+
+- Furtar uma bicicleta e depois **destruí-la**: o dano é absorvido.
+- Furtar um bolo e **comê-lo**: ninguém responde pela sobremesa em separado.
+
+:::pegadinha Nova vítima, novo crime
+Quem furta um celular e o **vende** a alguém como se fosse seu engana um comprador de boa-fé. Surge outra vítima. Parte da doutrina e decisões judiciais veem aí um **estelionato** autônomo. A chave é perguntar se houve **outro bem** atingido.
+:::
+
+:::doc STJ, Súmula 17
+Quando o **falso** se exaure no **estelionato**, sem mais potencialidade lesiva, é por este **absorvido**.
+:::
+
+:::atencao "Sem mais potencialidade lesiva"
+É a frase que decide. Um **cheque** falsificado e entregue à loja não serve para mais nada: absorvido. Uma **carteira de identidade** falsa, que continua no bolso e pode abrir outras dez contas, mantém o potencial. Nesse caso há **concurso** de crimes.
+:::
+
+Na Súmula 17, o crime absorvido pode ter pena **maior** que a do estelionato. A falsificação de documento público chega a **6 anos**, e o estelionato simples, a **5**. A consunção olha para a relação de **meio e fim**, e não só para o tamanho da pena.
+
+:::cp me
+Usando um documento falso que continua em seu poder e pode ser empregado em outros golpes, Ivo obteve mercadorias em uma loja. Segundo o entendimento sumulado do STJ, a absorção do falso
+a) ocorre sempre que houver estelionato.
+b) não ocorre, porque falso e estelionato nunca se relacionam.
+c) ocorre, se a loja for ressarcida.
+d) ocorre, porque o documento já foi usado uma vez.
+e) não ocorre, porque permanece a potencialidade lesiva.
+= E | A Súmula 17 exige que o falso se esgote no golpe. Se o documento segue apto a novos usos, há dois crimes.
+:::
+
+# Arma de fogo: absorve ou não?
+
+| Situação | Solução |
+|---|---|
+| Arma usada **só** para matar, no mesmo contexto | **homicídio** absorve o porte |
+| Agente **já portava** a arma antes, por outros motivos, ou seguiu com ela depois | **concurso**: homicídio e porte ilegal |
+| Arma usada para **garantir o tráfico** | o tráfico absorve, com a pena **aumentada** |
+| Arma **sem ligação** com o tráfico | **concurso material** |
+
+:::juris Tema 1.259 do STJ
+Se há **nexo** entre a arma e o tráfico, aplica-se a causa de aumento do art. 40, IV, da Lei de Drogas, e o crime do Estatuto do Desarmamento é **absorvido**. Sem esse nexo, os crimes são **autônomos**, em concurso material (julgado em novembro de 2024).
+:::
+
+:::exemplo A pistola na cintura do vendedor
+Uma guarnição prende um homem vendendo cocaína com uma pistola na cintura, usada para proteger o ponto. A arma serve ao **tráfico**: um crime, com pena **aumentada**. Se a pistola estivesse guardada na casa de praia dele, sem relação com a venda, seriam **dois** crimes.
+:::
+
+:::cp ce
+O porte ilegal de arma é sempre absorvido pelo homicídio cometido com ela.
+= E | Errado. Depende do contexto. Se o agente já andava armado antes, de forma autônoma, ou continuou armado depois, respondem-se os dois crimes.
+:::
+
+# Alternatividade: um artigo, muitos verbos
+
+Alguns tipos trazem vários **núcleos** (verbos). O art. 33 da Lei de Drogas tem **dezoito**: importar, vender, guardar, transportar, trazer consigo e outros.
+
+| Tipo | Praticar mais de um verbo, no mesmo contexto | Exemplo |
+|---|---|---|
+| **Misto alternativo** (de conteúdo variado) | **um** crime | tráfico (art. 33); receptação (art. 180) |
+| **Misto cumulativo** | **vários** crimes | art. 242 do CP: parto alheio como próprio, ocultar recém-nascido e outras condutas distintas |
+
+:::exemplo Guardou, transportou, vendeu
+Um homem **guarda** cocaína em casa, **transporta** uma parte e é preso ao **vendê-la**. Três verbos, a mesma droga, o mesmo contexto: **um** crime de tráfico. O número de condutas pode pesar na **pena**, e não na contagem de crimes.
+:::
+
+:::pegadinha Contextos diferentes, crimes diferentes
+Vender maconha em março e, meses depois, ser flagrado com outro carregamento, de outra origem, são **dois** fatos. A alternatividade pede o **mesmo contexto** e o mesmo objeto.
+:::
+
+Parte da doutrina afirma que a alternatividade não resolve conflito entre **normas**, porque há só **uma** norma com vários verbos. É crítica de classificação. O resultado prático, o crime único, é aceito.
+
+:::cp ce
+Quem guarda e transporta a mesma porção de droga, no mesmo contexto, comete dois crimes de tráfico.
+= E | Errado. O art. 33 é tipo misto alternativo. Os verbos são formas do mesmo crime, e o agente responde por um só.
+:::
+
+# Os quatro critérios em uma tabela
+
+| Critério | Pista | Resultado |
+|---|---|---|
+| **Especialidade** | um **detalhe** a mais | fica a especial |
+| **Subsidiariedade** | "se não for crime **mais grave**" | fica a primária |
+| **Consunção** | **meio** e **fim** | fica o crime-fim |
+| **Alternatividade** | **vários verbos** | crime único |
+
+:::macete SECA
+**S**ubsidiariedade, **E**specialidade, **C**onsunção e **A**lternatividade. A SECA põe fim à enxurrada de artigos sobre o mesmo fato.
+:::
+
+# Resumo em pontos-chave
+
+- **Consunção**: crime-fim absorve crime-meio, fase ou esgotamento.
+- **Progressivo**: dolo único. **Progressão**: dolo muda. Nos dois, só o crime maior.
+- **Fato anterior impunível**: violação de domicílio para furtar.
+- **Fato posterior impunível**: destruir a coisa furtada. Nova vítima pode gerar novo crime.
+- **Súmula 17**: falso absorvido quando se esgota no estelionato.
+- Arma: absorvida pelo homicídio só no mesmo contexto; pelo tráfico, se houver **nexo** (Tema 1.259).
+- **Alternatividade**: tipo misto alternativo, crime único. Tipo misto cumulativo, vários crimes.
+- Os quatro critérios: **SECA**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Quem invade uma casa com o único fim de furtar, e furta, responde pelo furto, ficando absorvida a violação de domicílio.
+= C | Certo. A entrada foi o meio para o furto, sem finalidade própria. É fato anterior impunível.
+:::
+
+:::cp me
+Depois de furtar um aparelho de som, o agente o destrói por raiva, sem prejudicar terceiros. O dano é
+a) crime autônomo, em concurso material.
+b) fato posterior impunível.
+c) crime autônomo, em concurso formal.
+d) circunstância que transforma o furto em roubo.
+e) causa de extinção da punibilidade do furto.
+= B | O patrimônio da vítima já havia sido atingido pelo furto. A destruição não alcança novo bem nem nova vítima.
+:::
+
+:::cp ce
+No tipo misto cumulativo, a prática de mais de uma das condutas previstas pode configurar mais de um crime.
+= C | Certo. É a diferença para o misto alternativo, em que os verbos são modos de cometer o mesmo crime.
+:::
+
+:::cp me
+Segundo o STJ, quando a arma de fogo é usada para garantir a venda de drogas, o agente responde por
+a) tráfico e porte ilegal de arma, sempre em concurso material.
+b) porte ilegal de arma, ficando absorvido o tráfico.
+c) tráfico com causa de aumento, ficando absorvido o crime do Estatuto do Desarmamento.
+d) tráfico simples, sem influência da arma.
+e) associação para o tráfico, em concurso formal.
+= C | É o Tema 1.259. O nexo entre a arma e o comércio leva à majorante do art. 40, IV. Somá-la ao crime autônomo seria punir duas vezes o mesmo dado.
+:::
+
+:::cp ce
+Pela Súmula 17 do STJ, o estelionato é absorvido pelo crime de falso.
+= E | Errado. É o contrário: o falso é absorvido pelo estelionato, quando nele se exaure, sem mais potencialidade lesiva.
+:::
+
+:::cp me
+Assinale a alternativa que relaciona corretamente critério e situação.
+a) Especialidade: ferir a vítima como passagem para matá-la.
+b) Consunção: aplicar o CTB ao homicídio culposo na direção de veículo.
+c) Subsidiariedade: destruir a coisa que acabou de furtar.
+d) Alternatividade: expor à venda e vender a mesma droga, no mesmo contexto.
+e) Alternatividade: matar o recém-nascido em estado puerperal.
+= D | São dois verbos do art. 33 para o mesmo fato. O A é consunção, o B é especialidade, o C é consunção (fato posterior) e o E é especialidade.
+:::

@@ -1,0 +1,255 @@
+---
+id: pmd-pen-1-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 09
+total: 21
+rotulo: Aula
+titulo: Lei penal, fontes e norma penal em branco
+tempo: 60
+objetivos: Conhecer as fontes do Direito Penal ; Separar preceito primário de preceito secundário ; Classificar as normas penais ; Dominar as espécies de norma penal em branco
+cobre: 975-1:9
+---
+# Introdução
+
+A Lei de Drogas pune o tráfico com até quinze anos de prisão e não diz, em artigo nenhum, quais substâncias são drogas. Parece esquecimento, mas é técnica. A lista está numa **portaria** do Ministério da Saúde, atualizada pela Anvisa sempre que aparece novidade. Se tudo dependesse de lei, o traficante lançaria produto novo toda semana e o Congresso correria atrás.
+
+Isso é uma **norma penal em branco**. Antes de chegar a ela, a aula mostra de onde vem o Direito Penal e como uma norma é montada por dentro. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Fonte material**: a **União**. **Fonte formal imediata**: a **lei**.
+- Norma incriminadora: preceito **primário** (conduta) e **secundário** (pena).
+- Em branco **homogênea**: complemento em **lei**. **Heterogênea**: complemento em **ato infralegal**.
+- **Drogas** + **Portaria nº 344/1998**: heterogênea.
+- Em branco **ao avesso**: falta a **pena**, e o complemento só pode ser **lei**.
+- Norma em branco **não viola** a legalidade.
+:::
+
+# Fontes do Direito Penal
+
+| Fonte | O que é | Quem ou o quê |
+|---|---|---|
+| **Material** (de produção) | quem **fabrica** a norma | a **União** (CF, art. 22, I) |
+| **Formal imediata** | como a norma **aparece** | a **lei** |
+| **Formal mediata** | o que **auxilia** | **costumes** e **princípios gerais do direito** |
+
+Autores mais recentes ampliam a lista das imediatas e incluem a **Constituição**, os **tratados de direitos humanos** e as **súmulas vinculantes**. Se o item seguir a divisão clássica, imediata é só a **lei**.
+
+:::pegadinha Os três limites do costume
+O costume **não cria** crime, **não agrava** pena e **não revoga** lei. Serve para **interpretar** palavras que mudam com o tempo, como "ato obsceno" (art. 233) ou "repouso noturno" (art. 155, § 1º).
+:::
+
+:::exemplo Noite na roça e na cidade
+O furto durante o **repouso noturno** tem pena maior. Numa vila de agricultores, a rua dorme às nove. No centro de uma capital, às nove o jantar ainda nem chegou. O costume local ajuda a preencher a expressão, sem criar crime novo.
+:::
+
+:::cp ce
+A União é a fonte material do Direito Penal, porque tem competência privativa para legislar sobre a matéria.
+= C | Certo. É o art. 22, I, da Constituição. Fonte material é o órgão que produz a norma. A lei, por sua vez, é a fonte formal imediata.
+:::
+
+# Como a norma é montada
+
+A norma penal incriminadora tem duas partes:
+
+| Parte | Conteúdo | No homicídio (art. 121) |
+|---|---|---|
+| **Preceito primário** | a **conduta** proibida | "Matar alguém" |
+| **Preceito secundário** | a **pena** | "reclusão, de seis a vinte anos" |
+
+O jeito de escrever chama atenção: o Código não diz "é proibido matar". Descreve a conduta e avisa o preço. Por isso se diz que o criminoso realiza **exatamente** o que está na **lei**. O que ele viola é a **norma** (não matarás), que vem antes dela. A distinção é atribuída a **Karl Binding**.
+
+## Espécies de norma penal
+
+| Espécie | Função | Exemplo no CP |
+|---|---|---|
+| **Incriminadora** | define crime e pena | arts. 121, 155, 157 |
+| **Permissiva justificante** | exclui a **ilicitude** | legítima defesa (art. 25) |
+| **Permissiva exculpante** | exclui a **culpabilidade** | embriaguez completa por caso fortuito (art. 28, § 1º) |
+| **Explicativa** (ou interpretativa) | esclarece conceitos | conceito de **casa** (art. 150, § 4º) |
+| **Complementar** (de aplicação) | delimita o uso da lei penal | territorialidade (art. 5º) |
+
+As quatro últimas são **não incriminadoras**. Não criam crime.
+
+:::macete Todo artigo do Código é crime?
+Longe disso. Os arts. **1º a 120** formam a **Parte Geral**, sem crimes. Os tipos começam no art. **121**, na **Parte Especial**, que também tem normas explicativas e permissivas pelo caminho.
+:::
+
+:::cp me
+O dispositivo que define o que se considera "casa" para o crime de violação de domicílio é norma penal
+a) explicativa.
+b) incriminadora.
+c) permissiva justificante.
+d) permissiva exculpante.
+e) em branco heterogênea.
+= A | O art. 150, § 4º, do CP esclarece o significado de um termo usado no crime. Não proíbe, não permite e não comina pena.
+:::
+
+:::cp ce
+O preceito secundário da norma incriminadora descreve a conduta proibida.
+= E | Errado. A conduta está no preceito primário. O secundário traz a pena.
+:::
+
+# Norma penal em branco
+
+É a norma cujo preceito precisa de **complemento** em outra norma. O nome vem da comparação com um **cheque em branco**: assinado, mas à espera do preenchimento.
+
+| Espécie | Outro nome | Onde está o complemento | Exemplo |
+|---|---|---|---|
+| **Heterogênea** | própria, em sentido **estrito** | ato **infralegal** (portaria, decreto, resolução) | **tráfico**: Lei nº 11.343/2006 + **Portaria SVS/MS nº 344/1998** |
+| **Homogênea** | imprópria, em sentido **amplo** | outra **lei** | casar conhecendo **impedimento** (art. 237) + **Código Civil** |
+
+A homogênea ainda se divide:
+
+- **Homovitelina**: o complemento está na **mesma** lei. O **peculato** (art. 312) usa o conceito de funcionário público, que está no art. **327** do próprio Código.
+- **Heterovitelina**: o complemento está em **outra** lei. É o caso do art. **237**, preenchido pelo Código Civil.
+
+:::macete Origem do complemento
+**Homo** é igual: lei completa lei. **Hetero** é diferente: portaria completa lei. *Vitelus* é gema de ovo: **homovitelina**, mesma gema, mesma lei.
+:::
+
+## Ao avesso
+
+Na norma penal em branco **ao avesso** (invertida), a conduta está completa e falta a **pena**. A **Lei do Genocídio** (Lei nº 2.889/1956) descreve os atos e manda usar as penas de crimes do Código Penal, como as do homicídio qualificado.
+
+Como pena só pode vir de **lei**, o complemento do preceito secundário tem de ser **lei**. Portaria não fixa pena.
+
+:::exemplo Pacotinho desconhecido
+Uma equipe apreende comprimidos coloridos de composição ignorada. Para haver crime da Lei de Drogas, a substância tem de constar das listas da **Portaria nº 344/1998**. Por isso o **laudo** é indispensável: ele diz o que há no comprimido e permite ligar a apreensão ao complemento da norma.
+:::
+
+:::cp me
+O crime de tráfico de drogas, completado pela Portaria SVS/MS nº 344/1998, é norma penal em branco
+a) homogênea homovitelina.
+b) heterogênea.
+c) homogênea heterovitelina.
+d) ao avesso.
+e) explicativa.
+= B | O complemento vem de ato do Poder Executivo, e não de lei. Se viesse de outra lei, seria homogênea heterovitelina.
+:::
+
+:::cp ce
+Na norma penal em branco ao avesso, a pena pode ser fixada por decreto do Poder Executivo.
+= E | Errado. A pena é matéria de reserva legal. O complemento do preceito secundário precisa estar em lei.
+:::
+
+# Viola a legalidade?
+
+A posição dominante diz que **não**, desde que a **lei** traga o **núcleo essencial** da conduta. O ato infralegal pode esclarecer um elemento. Criar o crime, não pode.
+
+:::juris Estados e Municípios podem completar
+O art. **268** do Código Penal pune quem infringe determinação do poder público destinada a impedir doença contagiosa. O STF decidiu, no **Tema 1.246**, que atos de **União, Estados, Distrito Federal e Municípios** podem complementar a norma, cada um na sua esfera. Não há invasão da competência da União para legislar sobre direito penal.
+:::
+
+:::exemplo O decreto da pandemia
+Um decreto distrital proíbe aglomeração por razões sanitárias, e alguém promove uma festa para trezentas pessoas. O **crime** está no art. 268, criado por lei federal. O **decreto** só informa qual era a determinação descumprida. É por isso que o DF não está "legislando sobre direito penal".
+:::
+
+:::cp ce
+Segundo o STF, decreto municipal não pode complementar o art. 268 do Código Penal, por invadir competência da União.
+= E | Errado. O Tema 1.246 admite a complementação por atos de todos os entes federados, respeitadas as competências de cada um.
+:::
+
+# E se o complemento mudar?
+
+A resposta depende do **motivo** da mudança:
+
+| Situação | Efeito |
+|---|---|
+| O complemento muda porque a conduta **deixou de ser considerada nociva** | há **abolitio criminis**: beneficia fatos anteriores |
+| O complemento era **temporário ou excepcional** | fatos do período **continuam** puníveis (CP, art. 3º) |
+
+:::juris O lança-perfume que saiu da lista
+Em dezembro de 2000, uma resolução da Anvisa retirou o **cloreto de etila** (lança-perfume) da lista de substâncias proibidas e, dias depois, outra o recolocou. O STF reconheceu ***abolitio criminis*** para fatos **anteriores** (HC **94.397**), porque, naquele intervalo, a conduta deixou de ser crime de drogas.
+:::
+
+:::exemplo Tabela de preços congelada
+Durante uma crise, a lei pune quem vende acima da tabela oficial. No mês seguinte, o governo **aumenta** os valores. Quem vendeu acima da tabela **antiga** continua punível. A tabela mudou por causa da economia, e não porque descumpri-la virou coisa boa.
+:::
+
+:::cp me
+Uma substância foi retirada, em caráter definitivo, da lista da Portaria nº 344/1998, por deixar de ser considerada nociva. Quem havia sido condenado por traficá-la antes da mudança
+a) continua cumprindo a pena, porque a lei de drogas não mudou.
+b) continua cumprindo a pena, porque portaria não produz efeito penal.
+c) é beneficiado pela *abolitio criminis*.
+d) tem a pena reduzida à metade.
+e) só é beneficiado se ainda não houver sentença.
+= C | A portaria integra a norma penal. Se o complemento deixa de incluir a substância, a conduta deixa de ser crime, e o efeito alcança até condenações definitivas (CP, art. 2º).
+:::
+
+# Características da lei penal
+
+| Característica | O que significa |
+|---|---|
+| **Exclusividade** | só ela define crimes e comina penas |
+| **Imperatividade** | impõe-se a todos, inclusive a quem discorda |
+| **Generalidade** | dirige-se a todos |
+| **Impessoalidade** | não aponta pessoa determinada |
+| **Anterioridade** | vale para fatos posteriores, salvo se beneficiar |
+
+# Resumo em pontos-chave
+
+- **Material**: União. **Formal imediata**: lei. **Formais mediatas**: costumes e princípios gerais.
+- Costume interpreta. Não cria, não agrava, não revoga.
+- Preceito **primário**: conduta. **Secundário**: pena.
+- Não incriminadoras: **permissivas**, **explicativas** e **complementares**.
+- **Heterogênea**: ato infralegal (Portaria nº 344/1998). **Homogênea**: lei.
+- **Homovitelina**: mesma lei (arts. 312 e 327). **Heterovitelina**: outra lei (art. 237 e Código Civil).
+- **Ao avesso**: falta a pena, completada só por **lei** (genocídio).
+- Compatível com a legalidade; decretos locais podem completar o art. 268 (Tema 1.246).
+- Mudança do complemento por fim da nocividade: *abolitio criminis*.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+No crime de peculato, o conceito de funcionário público está no próprio Código Penal, o que faz dele exemplo de norma em branco homovitelina.
+= C | Certo. O complemento do art. 312 está no art. 327 do mesmo Código. Mesma lei, mesma gema.
+:::
+
+:::cp me
+Na norma penal em branco ao avesso, o que precisa de complemento é
+a) o preceito primário.
+b) o bem jurídico.
+c) o sujeito ativo.
+d) o elemento subjetivo.
+e) o preceito secundário.
+= E | A conduta está toda descrita, e a pena é buscada em outra lei. Nas demais espécies, o que falta é parte da descrição da conduta.
+:::
+
+:::cp ce
+O art. 25 do Código Penal, que define a legítima defesa, é norma penal incriminadora.
+= E | Errado. É norma permissiva justificante, porque autoriza a conduta e exclui a ilicitude.
+:::
+
+:::cp me
+O art. 237 do Código Penal pune quem se casa conhecendo impedimento que cause a nulidade absoluta do casamento. Os impedimentos estão no Código Civil. A norma é
+a) em branco homogênea homovitelina.
+b) em branco heterogênea.
+c) em branco ao avesso.
+d) em branco homogênea heterovitelina.
+e) completa, sem necessidade de complemento.
+= D | O complemento é lei, o que afasta a heterogênea. E está em outra lei, o que afasta a homovitelina.
+:::
+
+:::cp ce
+O costume pode ser usado para interpretar expressões da lei penal.
+= C | Certo. Essa é a função dele, como em "repouso noturno". O que não pode é criar crime, agravar pena ou revogar lei.
+:::
+
+:::cp me
+Sobre a norma penal em branco heterogênea, assinale a alternativa correta.
+a) É inconstitucional, porque todo complemento deve ser lei.
+b) É compatível com a legalidade, desde que a lei contenha o núcleo da conduta.
+c) Permite que portaria crie crime sem base em lei.
+d) Só pode ser completada por ato federal, segundo o STF.
+e) Tem a pena fixada no ato infralegal.
+= B | A lei define o que é proibido, e o ato infralegal esclarece um elemento. O D contraria o Tema 1.246, e o E esquece que a pena só vem de lei.
+:::

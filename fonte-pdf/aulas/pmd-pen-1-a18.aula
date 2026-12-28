@@ -1,0 +1,234 @@
+---
+id: pmd-pen-1-a18
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 18
+total: 21
+rotulo: Aula
+titulo: Extraterritorialidade incondicionada e condicionada
+tempo: 60
+objetivos: Reconhecer os crimes do art. 7º, I e II ; Aplicar as cinco condições do § 2º ; Relacionar cada hipótese ao seu princípio ; Resolver casos de brasileiro que comete crime no exterior
+cobre: 975-1:18
+---
+# Introdução
+
+Um brasileiro comete um homicídio em Lisboa, compra passagem e desembarca em Brasília convencido de que deixou o problema do outro lado do Atlântico. A Constituição proíbe extraditar brasileiro nato, e ele conta com isso. Só esqueceu o art. 7º do Código Penal, que manda a lei brasileira buscá-lo aqui mesmo.
+
+**Extraterritorialidade** é a aplicação da lei brasileira a crime cometido **fora** do Brasil. Ela vem em três versões. Esta aula cuida das duas primeiras. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Incondicionada** (inciso I): **não** depende de nada, nem do que decidiu o outro país.
+- São **quatro** casos: **Presidente**, **patrimônio e fé pública**, **administração** e **genocídio**.
+- **Condicionada** (inciso II): **tratado**, **brasileiro** e **aeronave ou navio privado**.
+- Na condicionada, as **cinco** condições do § 2º são **cumulativas**.
+- Só vale para **crime**. **Contravenção** no exterior não interessa à lei brasileira.
+:::
+
+# As três versões
+
+| Espécie | Onde está | Precisa de condição? |
+|---|---|---|
+| **Incondicionada** | art. 7º, **I** e § 1º | **nenhuma** |
+| **Condicionada** | art. 7º, **II** e § 2º | **cinco**, ao mesmo tempo |
+| **Hipercondicionada** | art. 7º, **§ 3º** | as cinco **e mais duas** |
+
+A lógica é de proximidade. Quanto mais o crime fere o **próprio Estado brasileiro**, menos exigências a lei faz.
+
+# Incondicionada: os quatro casos
+
+:::doc Código Penal, art. 7º, I
+Art. 7º - Ficam sujeitos à lei brasileira, embora cometidos no estrangeiro: I - os crimes:[[br]]a) contra a **vida** ou a **liberdade** do **Presidente da República**;[[br]]b) contra o **patrimônio** ou a **fé pública** da União, do Distrito Federal, de Estado, de Território, de Município, de empresa pública, sociedade de economia mista, autarquia ou fundação instituída pelo Poder Público;[[br]]c) contra a **administração pública**, por **quem está a seu serviço**;[[br]]d) de **genocídio**, quando o agente for **brasileiro** ou **domiciliado no Brasil**;
+:::
+
+:::macete PAGA sem condição
+**P**residente (vida ou liberdade), **A**dministração (por quem está a seu serviço), **G**enocídio (brasileiro ou domiciliado), **A**tivos do Estado (patrimônio e fé pública). O agente **PAGA**, e ninguém pergunta se ele entrou no país.
+:::
+
+## Os detalhes que a prova troca
+
+| Alínea | Entra | Não entra |
+|---|---|---|
+| **a** | homicídio e sequestro do **Presidente** | **furto** contra ele, crime contra o **Vice** |
+| **b** | roubo a agência do **Banco do Brasil** em outro país | roubo a banco **privado** brasileiro |
+| **c** | peculato de servidor em consulado do Brasil | desvio de servidor de **outro país** contra o governo dele |
+| **d** | genocídio por estrangeiro **que mora** no Brasil | genocídio por estrangeiro sem vínculo com o Brasil |
+
+:::pegadinha Latrocínio contra o Presidente
+O latrocínio é crime contra o **patrimônio**, e a alínea **a** fala em crime contra a **vida** ou a **liberdade**. Pela letra do Código, matar para roubar o Presidente, no exterior, **não** se encaixa na alínea a.
+:::
+
+## Punido de qualquer jeito
+
+:::doc Código Penal, art. 7º, § 1º
+§ 1º - Nos casos do inciso I, o agente é punido segundo a lei brasileira, **ainda que absolvido ou condenado no estrangeiro**.
+:::
+
+:::exemplo Peculato no consulado
+Um servidor lotado no consulado brasileiro em Montreal desvia dinheiro da repartição. A Justiça canadense o absolve. O Brasil pode processá-lo **mesmo assim**, sem esperar que ele volte. É crime contra a **administração**, por quem está **a seu serviço**.
+:::
+
+:::cp me
+Sujeita-se à lei brasileira, sem depender de qualquer condição, o crime cometido no exterior
+a) por brasileiro contra a vida de turista.
+b) contra o patrimônio de empresa privada brasileira.
+c) que o Brasil se obrigou a reprimir por tratado.
+d) contra a fé pública de Estado da Federação.
+e) a bordo de navio mercante brasileiro em porto estrangeiro.
+= D | É o art. 7º, I, b, do CP. O tratado, o crime de brasileiro e o do navio mercante estão no inciso II, que exige condições.
+:::
+
+:::cp ce
+O genocídio cometido no exterior sujeita-se à lei brasileira incondicionalmente, qualquer que seja a nacionalidade ou o domicílio do agente.
+= E | Errado. A alínea d exige que o agente seja brasileiro ou domiciliado no Brasil. Preenchido esse vínculo, não há outra condição.
+:::
+
+# Condicionada: os três casos
+
+:::doc Código Penal, art. 7º, II
+II - os crimes:[[br]]a) que, por **tratado ou convenção**, o Brasil **se obrigou a reprimir**;[[br]]b) praticados por **brasileiro**;[[br]]c) praticados em **aeronaves ou embarcações brasileiras**, mercantes ou de propriedade **privada**, quando em território **estrangeiro** e aí **não sejam julgados**.
+:::
+
+| Alínea | Exemplo |
+|---|---|
+| **a** | tráfico internacional de pessoas, por força de convenção |
+| **b** | brasileiro que mata alguém em Lisboa |
+| **c** | lesão corporal em avião comercial **brasileiro** parado em Miami, sem julgamento lá |
+
+:::atencao Brasileiro no exterior: qual inciso?
+Depende do **crime**, e não só da pessoa. Brasileiro que comete **homicídio** comum em Portugal: inciso **II**, com condições. O mesmo brasileiro, se for servidor e desviar verba da **embaixada**: inciso **I**, sem condição.
+:::
+
+# As cinco condições
+
+:::doc Código Penal, art. 7º, § 2º
+§ 2º - Nos casos do inciso II, a aplicação da lei brasileira depende do **concurso** das seguintes condições:[[br]]a) **entrar** o agente no território nacional;[[br]]b) ser o fato **punível também** no país em que foi praticado;[[br]]c) estar o crime incluído entre aqueles pelos quais a lei brasileira autoriza a **extradição**;[[br]]d) **não** ter sido o agente **absolvido** no estrangeiro ou não ter aí **cumprido a pena**;[[br]]e) **não** ter sido o agente **perdoado** no estrangeiro ou, por outro motivo, não estar **extinta a punibilidade**, segundo a lei mais favorável.
+:::
+
+"Concurso" significa **todas juntas**. Faltou uma, a lei brasileira não se aplica.
+
+| Condição | O que observar |
+|---|---|
+| **Entrar** no território | basta **entrar**: não precisa morar nem permanecer |
+| **Dupla punibilidade** | o fato tem de ser punível **aqui e lá** |
+| **Extraditável** | a lei brasileira nega extradição se a pena prevista for **inferior a 2 anos** ou se o crime for **político** (Lei nº 13.445/2017, art. 82) |
+| **Não absolvido nem com pena cumprida** | se já acertou as contas lá, acabou |
+| **Não perdoado nem extinta a punibilidade** | vale a lei **mais favorável** das duas |
+
+:::exemplo De volta ao homem de Lisboa
+O brasileiro que matou em Portugal **entrou** no Brasil. Homicídio é crime **nos dois países** e admite **extradição**. Ele fugiu **sem** ser julgado, e nada extinguiu a punibilidade. As cinco condições estão presentes. Ele será processado no Brasil. Por ser brasileiro **nato**, não poderia ser extraditado, e a lei brasileira evita que a fuga vire impunidade.
+:::
+
+:::pegadinha Extraditável não quer dizer extraditado
+A alínea **c** olha para o **crime**, e não para a **pessoa**. O brasileiro nato não pode ser extraditado, mas o **homicídio** está entre os crimes que admitem extradição. A condição está cumprida.
+:::
+
+:::exemplo Conduta livre lá
+Um brasileiro pratica, em outro país, uma conduta que é crime aqui e **permitida** lá. Falta a **dupla punibilidade**. Ao voltar, ele não responde pela lei brasileira.
+:::
+
+:::cp ce
+Para aplicar a lei brasileira ao crime comum cometido por brasileiro no exterior, basta que ele retorne ao Brasil.
+= E | Errado. A entrada no território é só uma das cinco condições do § 2º, que são cumulativas. É preciso ainda que o fato seja punível nos dois países, entre outras exigências.
+:::
+
+:::cp me
+Um brasileiro cometeu roubo no Chile, foi condenado, cumpriu toda a pena e voltou ao Brasil. Em relação à lei brasileira, ele
+a) não poderá ser punido, porque cumpriu a pena no estrangeiro.
+b) será processado de novo, pois o caso é de extraterritorialidade incondicionada.
+c) será processado de novo, se a vítima pedir.
+d) cumprirá metade da pena brasileira.
+e) será extraditado para o Chile.
+= A | Crime comum de brasileiro está no inciso II. A alínea d do § 2º exige que o agente não tenha cumprido a pena lá fora.
+:::
+
+# O princípio por trás de cada caso
+
+| Princípio | Ideia | Onde aparece |
+|---|---|---|
+| **Defesa** (real ou da proteção) | o bem ferido é do Brasil | art. 7º, I, **a**, **b** e **c** |
+| **Justiça universal** (cosmopolita) | há crimes que todos os países querem punir | art. 7º, II, **a**; para muitos autores, também I, **d** |
+| **Nacionalidade ativa** | o **autor** é brasileiro | art. 7º, II, **b** |
+| **Representação** (pavilhão ou bandeira) | navio ou aeronave do Brasil, sem julgamento lá | art. 7º, II, **c** |
+| **Nacionalidade passiva** | a **vítima** é brasileira | art. 7º, **§ 3º** (próxima aula) |
+
+:::macete Ativa atua, passiva apanha
+Nacionalidade **ativa**: a de quem **age**. Nacionalidade **passiva**: a de quem **sofre** o crime.
+:::
+
+:::cp ce
+O princípio da nacionalidade ativa explica a aplicação da lei brasileira a crime cometido por brasileiro no exterior.
+= C | Certo. Ele olha para a nacionalidade do autor e corresponde ao art. 7º, II, b, do CP.
+:::
+
+# Fora do Código: a Lei de Tortura
+
+A Lei nº **9.455/1997** tem regra própria. Ela se aplica **ainda que** o crime não tenha sido cometido em território nacional, em dois casos: sendo a **vítima brasileira** ou estando o **agente em local sob jurisdição brasileira** (art. 2º). Os dois são **alternativos**, e a lei não repete as condições do art. 7º, § 2º, do Código.
+
+## Qual juiz julga
+
+Crime praticado fora do território: juízo da **capital do Estado** onde o acusado por último residiu. Se nunca morou no Brasil, juízo da **Capital da República**, que é Brasília (CPP, art. 88).
+
+# Resumo em pontos-chave
+
+- **Incondicionada**: Presidente (vida ou liberdade), patrimônio e fé pública, administração por quem está a seu serviço, genocídio.
+- Pune-se **mesmo** com absolvição ou condenação lá fora (§ 1º).
+- **Condicionada**: tratado, brasileiro, navio ou aeronave privados não julgados lá.
+- **Cinco** condições cumulativas: entrar, dupla punibilidade, extraditável, não absolvido nem pena cumprida, não perdoado nem extinta a punibilidade.
+- Princípios: defesa, justiça universal, nacionalidade ativa, representação.
+- **Tortura**: vítima brasileira **ou** agente em local sob jurisdição brasileira.
+- **Contravenção**: sem extraterritorialidade.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O sequestro do Presidente da República em viagem a outro país sujeita-se à lei brasileira ainda que o autor seja absolvido lá.
+= C | Certo. É crime contra a liberdade do Presidente (art. 7º, I, a). O § 1º afasta qualquer efeito da absolvição estrangeira.
+:::
+
+:::cp me
+Não é condição para aplicar a lei brasileira ao crime comum cometido por brasileiro no exterior
+a) que o agente entre no território nacional.
+b) que o fato seja punível também no país em que foi praticado.
+c) que o crime esteja entre os que autorizam extradição.
+d) que o agente não tenha sido absolvido no estrangeiro.
+e) que a vítima também seja brasileira.
+= E | A nacionalidade da vítima só importa no art. 7º, § 3º. As demais alternativas estão no § 2º.
+:::
+
+:::cp ce
+Contravenção penal cometida por brasileiro no exterior pode ser punida no Brasil, se presentes as condições do art. 7º, § 2º, do Código Penal.
+= E | Errado. O art. 2º da Lei das Contravenções Penais limita a lei brasileira à contravenção praticada no território nacional.
+:::
+
+:::cp me
+Um brasileiro assalta, no Paraguai, uma agência do Banco do Brasil, sociedade de economia mista. A lei brasileira
+a) não se aplica, porque o crime ocorreu no exterior.
+b) aplica-se incondicionalmente, por ser crime contra o patrimônio de sociedade de economia mista.
+c) só se aplica com requisição do Ministro da Justiça.
+d) só se aplica se ele não for julgado no Paraguai.
+e) só se aplica depois que ele entrar no Brasil.
+= B | O art. 7º, I, b, menciona expressamente a sociedade de economia mista. A nacionalidade do autor não faz diferença nesse caso.
+:::
+
+:::cp ce
+As condições do art. 7º, § 2º, do Código Penal são alternativas, bastando a presença de uma delas.
+= E | Errado. O parágrafo fala em "concurso das seguintes condições". São cumulativas, e a falta de uma impede a aplicação da lei brasileira.
+:::
+
+:::cp me
+Crime cometido em aeronave comercial brasileira pousada em outro país, e ali não julgado, sujeita-se à lei brasileira pelo princípio
+a) da territorialidade.
+b) da nacionalidade passiva.
+c) da representação, também chamado de pavilhão ou da bandeira.
+d) da defesa.
+e) da justiça universal.
+= C | É o art. 7º, II, c, do CP. Se a aeronave estivesse sobre o alto-mar, seria território por extensão, e a regra seria a territorialidade.
+:::

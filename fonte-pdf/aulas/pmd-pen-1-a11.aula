@@ -1,0 +1,233 @@
+---
+id: pmd-pen-1-a11
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 11
+total: 21
+rotulo: Aula
+titulo: Conflito aparente de normas: especialidade e subsidiariedade
+tempo: 60
+objetivos: Reconhecer o conflito aparente de normas e seus requisitos ; Aplicar o princípio da especialidade ; Identificar a subsidiariedade expressa e a tácita ; Resolver casos com crime comum e crime militar
+cobre: 975-1:11
+---
+# Introdução
+
+Na hora de registrar a ocorrência, o fato é um só e o Código oferece três artigos. A mãe que mata o recém-nascido matou **alguém**, e isso é homicídio. Também matou **o próprio filho**, logo após o parto, em estado puerperal, e isso é infanticídio. Ela não responde pelos dois.
+
+O **conflito aparente de normas** é a disputa entre artigos por um mesmo fato. Quatro critérios resolvem: **especialidade**, **subsidiariedade**, **consunção** e **alternatividade**. Esta aula cuida dos dois primeiros. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Requisitos: **um** fato, **várias** normas, todas **vigentes**.
+- **Especialidade**: a especial tem **tudo** o que a geral tem, **mais** algum detalhe.
+- A especial vence mesmo que a pena seja **menor**.
+- **Subsidiariedade expressa**: "se o fato não constitui crime **mais grave**".
+- Subsidiária é o **soldado de reserva**.
+- Serve para evitar o ***bis in idem***.
+:::
+
+# O conflito que só parece existir
+
+É **aparente** porque, no fim, só **uma** norma se aplica. O sistema é coerente, e a disputa se desfaz com o critério certo.
+
+| Requisito | O que significa | Se faltar |
+|---|---|---|
+| **Unidade de fato** | há um só fato | vários fatos levam a **concurso de crimes** |
+| **Pluralidade de normas** | duas ou mais parecem servir | com uma só, não há disputa |
+| **Vigência simultânea** | todas em vigor | se uma revogou a outra, é problema de **lei no tempo** |
+
+:::pegadinha Conflito não é concurso
+No **conflito aparente**, há **um** crime e uma pena. No **concurso de crimes** (CP, arts. 69 a 71), há **vários** crimes, e as penas se somam ou se aumentam.
+:::
+
+:::exemplo Duas cenas parecidas
+Um homem dá três socos na mesma pessoa, no mesmo minuto: **uma** lesão corporal. Outro agride a vizinha de manhã e o porteiro à noite: **duas** lesões, em concurso. No primeiro caso não há nem conflito nem concurso. No segundo há concurso.
+:::
+
+:::cp ce
+Se uma lei revogou a outra antes do fato, a escolha entre elas é caso de conflito aparente de normas.
+= E | Errado. Falta a vigência simultânea. A questão passa a ser de lei penal no tempo, regida pelos arts. 2º e 3º do Código Penal.
+:::
+
+# Especialidade: a norma feita sob medida
+
+***Lex specialis derogat legi generali***. A norma **especial** contém **todos** os elementos da **geral** e acrescenta um ou mais, chamados **especializantes**.
+
+| Norma **geral** | Norma **especial** | O que foi acrescentado |
+|---|---|---|
+| Homicídio (art. 121) | **Infanticídio** (art. 123) | mãe, estado puerperal, próprio filho, durante ou logo após o parto |
+| Homicídio (art. 121) | **Feminicídio** (art. 121-A) | mulher, por razões da condição do sexo feminino |
+| Homicídio culposo (art. 121, § 3º) | **Homicídio culposo no trânsito** (CTB, art. 302) | na direção de veículo automotor |
+| Contrabando (art. 334-A) | **Tráfico internacional** (Lei nº 11.343/2006, arts. 33 e 40, I) | a mercadoria é **droga** |
+| Lesão corporal do CP | **Lesão corporal do CPM** | circunstâncias de crime **militar** |
+
+## Duas regras que a especialidade não perdoa
+
+1. **Compara-se em abstrato.** Basta ler os dois artigos lado a lado. Não se olha o caso concreto nem a gravidade.
+2. **A pena não importa.** A especial pode ter pena **menor** (infanticídio) ou **maior** (feminicídio). Vence do mesmo jeito.
+
+:::doc Código Penal, art. 12
+Art. 12 - As regras gerais deste Código aplicam-se aos fatos incriminados por **lei especial**, se esta **não dispuser de modo diverso**.
+:::
+
+O art. 12 é a especialidade escrita em lei: a **Parte Geral** do Código vale para toda a legislação penal, até que a lei especial diga outra coisa. Exemplo: o Código pune a tentativa, e a Lei das Contravenções diz que nelas a tentativa não é punível. Vale a lei especial.
+
+:::macete Soma de elementos
+**Especial = geral + algo mais.** Se um artigo cabe **inteiro** dentro do outro, o maior é o especial.
+:::
+
+:::cp me
+Numa ultrapassagem imprudente, um motorista causa a morte de um ciclista, sem intenção. Ele responde pelo homicídio culposo do Código de Trânsito, e não pelo do Código Penal, em razão da
+a) subsidiariedade expressa.
+b) consunção.
+c) especialidade.
+d) alternatividade.
+e) retroatividade benéfica.
+= C | O art. 302 do CTB repete o homicídio culposo e acrescenta a direção de veículo automotor. A norma mais detalhada prevalece.
+:::
+
+:::cp ce
+A norma especial só prevalece sobre a geral quando prevê pena mais grave.
+= E | Errado. A pena não entra na comparação. O infanticídio tem pena bem menor que a do homicídio e, mesmo assim, prevalece.
+:::
+
+# O caso que interessa ao quartel
+
+O mesmo fato pode estar no Código Penal e no **Código Penal Militar**. Havendo as circunstâncias do art. **9º** do CPM, o crime é **militar**, e a lei especial prevalece.
+
+:::exemplo Mesma lesão, dois Códigos
+Dois soldados, ambos da ativa, trocam agressões no alojamento. A lesão corporal existe nos dois Códigos. Militar em atividade contra militar na mesma situação é hipótese do art. 9º, II, *a*, do CPM. Aplica-se o **Código Penal Militar**, e o caso vai à **Justiça Militar** do Distrito Federal.
+:::
+
+:::atencao Desde 2017, a lista cresceu
+A Lei nº **13.491/2017** passou a considerar militar também o crime previsto na **legislação penal comum**, quando praticado nas condições do art. 9º, II. Um policial em serviço que comete crime da Lei de Tortura, por exemplo, pode responder na Justiça Militar por fato que não está no CPM.
+:::
+
+:::cp ce
+Lesão corporal entre dois policiais militares da ativa, dentro do quartel, é regida pelo Código Penal Militar, por especialidade.
+= C | Certo. A situação está no art. 9º, II, a, do CPM. As circunstâncias militares funcionam como elementos especializantes.
+:::
+
+# Subsidiariedade: o soldado de reserva
+
+***Lex primaria derogat legi subsidiariae***. As duas normas protegem o **mesmo bem**, em **graus** diferentes. A **primária** pune a ofensa maior. A **subsidiária** pune a menor e só entra se a primária não puder ser aplicada. A imagem do **soldado de reserva** é de **Nélson Hungria**.
+
+| Espécie | Como se reconhece |
+|---|---|
+| **Expressa** (explícita) | a própria lei **avisa** que cede a outra |
+| **Tácita** (implícita) | a lei cala; o crime menor é **elemento** ou **aumento** do maior |
+
+## Exemplos de subsidiariedade expressa
+
+| Crime | O aviso da lei |
+|---|---|
+| **Perigo para a vida ou a saúde** (art. 132) | "se o fato não constitui crime **mais grave**" |
+| **Dano com inflamável ou explosivo** (art. 163, par. único, II) | "se o fato não constitui crime **mais grave**" |
+| **Importunação sexual** (art. 215-A) | "se o ato não constitui crime **mais grave**" |
+| **Falsa identidade** (art. 307) | "se o fato não constitui **elemento** de crime mais grave" |
+| **Vias de fato** (LCP, art. 21) | "se o fato não constitui **crime**" |
+
+:::exemplo Do ônibus ao estupro
+Num ônibus, um homem se esfrega em uma passageira, sem violência nem ameaça: **importunação sexual**. Em outro caso, ele a segura com força e pratica o ato: há **violência**, e o fato é **estupro** (art. 213). A importunação, soldado de reserva, volta para o banco.
+:::
+
+## Subsidiariedade tácita
+
+O **constrangimento ilegal** (art. 146) consiste em obrigar alguém, com violência ou ameaça, a fazer ou deixar de fazer algo. Ele está embutido no **roubo**, na **extorsão** e no **estupro**. Se o crime maior se configura, o constrangimento desaparece. Se falta algo ao maior, ele fica disponível.
+
+:::doc Lei das Contravenções Penais, art. 21
+Praticar vias de fato contra alguém: Pena – prisão simples, de quinze dias a três meses, ou multa (...), **se o fato não constitui crime**.
+:::
+
+:::cp me
+Um homem atira pedras de um viaduto na direção de carros, criando risco para os motoristas, sem intenção de matar e sem atingir ninguém. O crime de perigo para a vida de outrem (art. 132) só será aplicado se o fato não constituir crime mais grave. Essa ressalva é exemplo de
+a) subsidiariedade expressa.
+b) subsidiariedade tácita.
+c) especialidade.
+d) alternatividade.
+e) interpretação analógica.
+= A | O próprio artigo avisa que cede lugar. Se a apuração mostrar intenção de matar, a norma principal passa a ser a tentativa de homicídio.
+:::
+
+:::cp ce
+A norma subsidiária descreve ofensa mais grave que a da norma primária.
+= E | Errado. É o inverso. A subsidiária pune o grau menor de ofensa ao mesmo bem e só atua quando a primária não se aplica.
+:::
+
+# Especialidade ou subsidiariedade?
+
+| | Especialidade | Subsidiariedade |
+|---|---|---|
+| Relação | **gênero** e **espécie** | **maior** e **menor** grau de ofensa |
+| Comparação | em **abstrato**, artigo com artigo | no **caso concreto** |
+| Pena da vencedora | maior **ou** menor | sempre a da norma **mais grave** |
+| Se a vencedora falhar | volta a geral, se couber | entra a **reserva** |
+
+:::macete Duas frases-guia
+"**Este artigo é aquele com um detalhe a mais**": especialidade. "**Se não for coisa pior, é isto**": subsidiariedade.
+:::
+
+# Resumo em pontos-chave
+
+- Conflito aparente: **um fato**, **várias normas vigentes**, uma só aplicada. Evita *bis in idem*.
+- Não se confunde com **concurso de crimes** nem com **lei no tempo**.
+- **Especialidade**: especial = geral + especializante. Em abstrato. Pena não importa.
+- Pares: homicídio e infanticídio; homicídio e feminicídio; CP e CTB; contrabando e tráfico; CP e **CPM**.
+- **Art. 12** do CP: Parte Geral vale para leis especiais, salvo disposição diversa.
+- **Subsidiariedade**: norma primária (mais grave) e reserva.
+- **Expressa**: arts. 132, 163, par. único, II, 215-A e 307 do CP; art. 21 da LCP.
+- **Tácita**: constrangimento ilegal dentro do roubo ou do estupro.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Matar mulher por razões da condição do sexo feminino é crime autônomo, que prevalece sobre o homicídio por especialidade.
+= C | Certo. Desde a Lei nº 14.994/2024, o feminicídio está no art. 121-A. Ele contém o ato de matar e acrescenta elementos próprios.
+:::
+
+:::cp me
+Não é requisito do conflito aparente de normas
+a) a unidade de fato.
+b) a existência de vítimas diferentes.
+c) a pluralidade de normas.
+d) a vigência simultânea das normas.
+e) a aparência de incidência de mais de um tipo.
+= B | Os três requisitos são fato único, várias normas e todas em vigor. Vítimas diferentes costumam indicar mais de um crime, em concurso.
+:::
+
+:::cp ce
+As regras gerais do Código Penal não se aplicam aos crimes previstos em lei especial.
+= E | Errado. O art. 12 diz que se aplicam, se a lei especial não dispuser de modo diverso.
+:::
+
+:::cp me
+A expressão "soldado de reserva" é usada pela doutrina para explicar
+a) a especialidade.
+b) a alternatividade.
+c) a consunção.
+d) a subsidiariedade.
+e) a retroatividade.
+= D | A norma subsidiária espera no banco e só entra em campo se a principal não puder ser aplicada.
+:::
+
+:::cp ce
+Na especialidade, a escolha da norma depende de verificar, no caso concreto, qual conduta foi mais grave.
+= E | Errado. A comparação é feita em abstrato, entre os textos. A análise do caso concreto e da gravidade é própria da subsidiariedade.
+:::
+
+:::cp me
+Quem subtrai um celular com grave ameaça constrange a vítima a tolerar a subtração. O agente responde apenas por roubo porque o constrangimento ilegal é, em relação ao roubo,
+a) norma especial.
+b) norma penal em branco.
+c) crime autônomo em concurso material.
+d) contravenção penal.
+e) norma subsidiária tácita.
+= E | O constrangimento já faz parte do roubo, e a lei não precisa avisar. Se a subtração não se configurasse, o art. 146 poderia ser aplicado.
+:::

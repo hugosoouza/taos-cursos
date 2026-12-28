@@ -1,0 +1,235 @@
+---
+id: pmd-pen-1-a20
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 20
+total: 21
+rotulo: Aula
+titulo: Eficácia da sentença estrangeira
+tempo: 60
+objetivos: Saber para que serve a homologação do art. 9º ; Identificar quem pede e quem homologa ; Separar os efeitos que dispensam homologação ; Conhecer a transferência de execução da pena da Lei de Migração
+cobre: 975-1:20
+---
+# Introdução
+
+Uma sentença é um ato de soberania. Quando um juiz italiano condena alguém, quem fala é a **Itália**. No Brasil, esse papel tem o valor de uma carta muito séria em outro idioma: merece respeito, e não manda em ninguém sozinho. Para produzir efeitos aqui, em regra, ela precisa de um carimbo brasileiro, a **homologação**.
+
+O art. 9º do Código diz em que casos o carimbo é usado. São só **dois**, e a prova adora oferecer um terceiro. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Dois** fins (CP, art. 9º): **efeitos civis** e **medida de segurança**.
+- Efeitos civis: a **parte interessada** pede.
+- Medida de segurança: **tratado de extradição** ou, sem ele, **requisição do Ministro da Justiça**.
+- Quem homologa: **STJ**, e não o STF (CF, art. 105, I, i).
+- **Reincidência** **não** depende de homologação (CP, art. 63).
+- **Pena**: a execução pode ser **transferida** pela Lei de Migração, também com decisão do STJ.
+:::
+
+# O art. 9º por dentro
+
+:::doc Código Penal, art. 9º
+Art. 9º - A sentença estrangeira, quando a aplicação da lei brasileira produz na espécie as **mesmas consequências**, pode ser homologada no Brasil para:[[br]]I - obrigar o condenado à **reparação do dano**, a **restituições** e a outros **efeitos civis**;[[br]]II - sujeitá-lo a **medida de segurança**.
+:::
+
+:::doc Código Penal, art. 9º, parágrafo único
+Parágrafo único - A homologação depende:[[br]]a) para os efeitos previstos no inciso I, de **pedido da parte interessada**;[[br]]b) para os outros efeitos, da existência de **tratado de extradição** com o país de cuja autoridade judiciária emanou a sentença, ou, na falta de tratado, de **requisição do Ministro da Justiça**.
+:::
+
+| Finalidade | O que se exige |
+|---|---|
+| **Reparação do dano**, restituição, efeitos civis | **pedido** da parte interessada |
+| **Medida de segurança**, havendo tratado de extradição | o **tratado** |
+| **Medida de segurança**, sem tratado | **requisição** do Ministro da Justiça |
+
+:::macete Carteira e tratamento
+O art. 9º serve para mexer na **carteira** do condenado (efeitos civis) e para submetê-lo a **tratamento** (medida de segurança). **Cadeia** não está na lista.
+:::
+
+:::exemplo A conta que veio de longe
+Um brasileiro é condenado na Espanha por estelionato, e a sentença manda **indenizar** a vítima em 20 mil euros. Ele volta ao Brasil, onde tem um apartamento. A vítima **pede** a homologação e, com ela, cobra a dívida aqui. Ninguém precisa do Ministro da Justiça para isso.
+:::
+
+:::cp me
+Segundo o art. 9º do Código Penal, a sentença penal estrangeira pode ser homologada no Brasil para
+a) obrigar o condenado à reparação do dano.
+b) impor ao condenado o cumprimento de pena privativa de liberdade.
+c) cancelar condenação brasileira pelo mesmo fato.
+d) autorizar a extradição de brasileiro nato.
+e) gerar reincidência.
+= A | É o inciso I. A reincidência independe de homologação, e a pena de prisão não aparece no art. 9º. A execução dela segue a Lei de Migração.
+:::
+
+:::cp ce
+Para submeter o condenado a medida de segurança, a homologação da sentença estrangeira depende de pedido da vítima.
+= E | Errado. O pedido da parte interessada serve aos efeitos civis. Para a medida de segurança, exige-se tratado de extradição ou, na falta dele, requisição do Ministro da Justiça.
+:::
+
+# "As mesmas consequências"
+
+O caput traz um filtro: a lei brasileira tem de produzir, naquele caso, as **mesmas consequências**. Em linguagem simples, o Brasil só empresta força a uma sentença que ele próprio **poderia** ter dado.
+
+:::exemplo Sem equivalente aqui
+Um país condena alguém a indenizar por ter praticado conduta que, no Brasil, **não é crime** nem gera dever de reparar. A lei brasileira não produziria a mesma consequência. O pedido de homologação não passa.
+:::
+
+# Quem homologa e o que confere
+
+Até 2004, a tarefa era do **STF**. A Emenda Constitucional nº **45/2004** a passou ao **STJ**. O Código de Processo Penal ainda fala em Supremo no art. 787, porque o texto é antigo. Vale a Constituição.
+
+:::doc Constituição Federal, art. 105, I, i
+Compete ao **Superior Tribunal de Justiça**: I - processar e julgar, originariamente: [...] i) a **homologação de sentenças estrangeiras** e a concessão de *exequatur* às cartas rogatórias;
+:::
+
+O STJ **não rejulga** o caso. Ele confere requisitos (CPP, art. 788):
+
+| Requisito | Tradução |
+|---|---|
+| **Formalidades externas** | o documento é autêntico, segundo a lei de lá |
+| **Juiz competente** e **citação regular** | houve processo de verdade |
+| **Trânsito em julgado** | não cabe mais recurso |
+| **Autenticação** consular | reconhecimento por autoridade brasileira |
+| **Tradução** por tradutor público | o Tribunal precisa entender o que assina |
+
+:::juris Trânsito em julgado
+Diz a **Súmula 420 do STF** que não se homologa sentença proferida no estrangeiro **sem prova do trânsito em julgado**.
+:::
+
+:::pegadinha STF ou STJ
+Item que entrega a homologação ao **Supremo** está **errado** desde 2004. Ao STF continua cabendo outra tarefa internacional: julgar a **extradição** pedida por Estado estrangeiro (CF, art. 102, I, g).
+:::
+
+:::cp ce
+Compete ao Supremo Tribunal Federal homologar sentenças estrangeiras.
+= E | Errado. A competência é do STJ desde a Emenda Constitucional nº 45/2004 (CF, art. 105, I, i). O STF ficou com a extradição.
+:::
+
+# O que não precisa de homologação
+
+Muitas vezes a sentença estrangeira interessa apenas como **fato**: prova de que algo aconteceu. Aí basta um documento idôneo, sem passar pelo STJ.
+
+| Efeito | Base |
+|---|---|
+| **Reincidência** | CP, art. **63**: condenação "no País **ou no estrangeiro**" |
+| **Desconto ou atenuação** da pena cumprida lá | CP, art. **8º** |
+| **Detração** da prisão provisória no estrangeiro | CP, art. **42** |
+| **Impedir** a extraterritorialidade condicionada | CP, art. **7º, § 2º**, d e e |
+
+:::exemplo Reincidente com carimbo uruguaio
+Rui foi condenado definitivamente por roubo no Uruguai. Dois anos depois, comete furto em Sobradinho. Para a Justiça brasileira, ele é **reincidente**, embora ninguém tenha homologado a sentença uruguaia. Basta a **prova** da condenação definitiva.
+:::
+
+:::macete Mandar ou contar
+A sentença estrangeira vai **mandar** alguém fazer algo aqui? **Homologa**. Vai só **contar** o que aconteceu? **Dispensa**.
+:::
+
+:::cp ce
+A condenação definitiva proferida no estrangeiro só gera reincidência no Brasil depois de homologada pelo STJ.
+= E | Errado. O art. 63 do CP não faz essa exigência. Ele equipara a sentença do estrangeiro à do País, para esse fim.
+:::
+
+:::cp me
+Assinale a alternativa que traz efeito da sentença estrangeira que depende de homologação.
+a) Reconhecimento da reincidência.
+b) Desconto da pena já cumprida no exterior.
+c) Detração da prisão provisória cumprida em outro país.
+d) Impedimento de novo processo por crime comum de brasileiro já absolvido lá fora.
+e) Obrigação de reparar o dano, a pedido da parte interessada.
+= E | É o art. 9º, I, do CP. Nos outros casos, a sentença ou o cumprimento da pena funcionam como fato a ser provado.
+:::
+
+# E a pena de prisão?
+
+O Código de 1984 não previu a execução, no Brasil, da **pena** imposta por outro país. A **Lei de Migração** (Lei nº 13.445/2017) preencheu esse espaço com a **transferência de execução da pena**.
+
+:::doc Lei nº 13.445/2017, art. 100, parágrafo único (requisitos)
+I - o condenado em território estrangeiro for **nacional** ou tiver **residência habitual** ou **vínculo pessoal** no Brasil;[[br]]II - a sentença tiver **transitado em julgado**;[[br]]III - a duração da condenação a cumprir ou que restar para cumprir for de, pelo menos, **1 (um) ano**, na data de apresentação do pedido ao Estado da condenação;[[br]]IV - o fato que originou a condenação constituir **infração penal perante a lei de ambas as partes**; e[[br]]V - houver **tratado** ou **promessa de reciprocidade**.
+:::
+
+O pedido chega pelo Poder Executivo e segue ao **STJ**, que decide sobre a homologação (art. 101). Quem executa a pena é a **Justiça Federal** (art. 102, parágrafo único).
+
+:::juris Brasileiro nato condenado na Itália
+Em março de 2024, a Corte Especial do STJ (HDE **7.986**) admitiu transferir ao Brasil a execução da pena de um brasileiro **nato** condenado na Itália. O raciocínio foi este: a Constituição proíbe **extraditá-lo**, e não proíbe que ele **cumpra aqui** a pena de lá. O STF **manteve** a decisão ao julgar habeas corpus no mesmo ano.
+:::
+
+## Três institutos vizinhos
+
+| Instituto | O que muda de país | Quem decide aqui |
+|---|---|---|
+| **Extradição** | a **pessoa**, para ser julgada ou punida lá | **STF** |
+| **Transferência de execução** | a **pena**: a pessoa já está no Brasil | **STJ** |
+| **Transferência de pessoa condenada** | o **preso**, que **quer** cumprir a pena perto de casa | autoridade do Executivo, com **vontade** do condenado |
+
+:::exemplo Quem se move
+**Extradição**: o país estrangeiro diz "devolva-me **ele**". **Transferência de execução**: "ele está aí, então executem **a pena**". **Transferência de pessoa condenada**: é o próprio preso quem pede: "quero cumprir o resto **na minha terra**".
+:::
+
+:::cp ce
+A vedação constitucional à extradição de brasileiro nato impede que ele cumpra no Brasil pena imposta por país estrangeiro.
+= E | Errado. O STJ, na HDE 7.986, admitiu a transferência da execução, com base na Lei de Migração. Cumprir a pena aqui não é ser entregue a outro país.
+:::
+
+# Resumo em pontos-chave
+
+- **Art. 9º**: homologa-se para **efeitos civis** e **medida de segurança**.
+- Efeitos civis: **pedido** da parte interessada.
+- Medida de segurança: **tratado** de extradição ou **requisição** do Ministro da Justiça.
+- Homologa o **STJ** (EC nº 45/2004). O CPP, no art. 787, está superado.
+- É preciso **trânsito em julgado** (Súmula 420 do STF).
+- **Sem** homologação: reincidência, detração, art. 8º e condições do art. 7º, § 2º.
+- **Pena**: transferência de execução, Lei nº 13.445/2017, arts. 100 a 102. STJ decide, Justiça **Federal** executa.
+- **Extradição**: STF. Brasileiro **nato**, nunca.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A homologação de sentença estrangeira para fins de reparação do dano depende de pedido da parte interessada.
+= C | Certo. É a alínea a do parágrafo único do art. 9º do CP.
+:::
+
+:::cp me
+Não havendo tratado de extradição com o país que proferiu a sentença, sua homologação para sujeitar o condenado a medida de segurança depende de
+a) autorização do Congresso Nacional.
+b) requisição do Ministro da Justiça.
+c) pedido da vítima.
+d) concordância do condenado.
+e) decisão do Supremo Tribunal Federal.
+= B | É a parte final da alínea b do parágrafo único do art. 9º. Existindo o tratado, a requisição é dispensada.
+:::
+
+:::cp ce
+Na homologação, o Superior Tribunal de Justiça reexamina as provas e pode absolver o condenado.
+= E | Errado. O Tribunal verifica requisitos, como competência, citação, trânsito em julgado e tradução. O mérito já foi decidido no outro país.
+:::
+
+:::cp me
+Quanto à transferência de execução da pena prevista na Lei nº 13.445/2017, é requisito
+a) que o condenado seja brasileiro naturalizado.
+b) que a pena restante seja superior a quatro anos.
+c) que a vítima seja brasileira.
+d) que o fato seja infração penal nos dois países.
+e) que ainda caiba recurso contra a sentença.
+= D | É a dupla incriminação do art. 100, parágrafo único, IV. A lei exige ainda trânsito em julgado e pelo menos um ano de pena por cumprir.
+:::
+
+:::cp ce
+A pena transferida do estrangeiro na forma da Lei de Migração é executada pela Justiça Federal.
+= C | Certo. É o art. 102, parágrafo único, da Lei nº 13.445/2017, na linha do art. 109, X, da Constituição.
+:::
+
+:::cp me
+Condenada definitivamente na Argentina por tráfico, Íris comete novo crime em Brasília um ano depois. No processo brasileiro, a condenação argentina
+a) é ignorada, por ofender a soberania nacional.
+b) só pode ser usada se houver tratado de extradição.
+c) pode gerar reincidência, desde que provada por documento idôneo.
+d) depende de homologação pelo STF para gerar efeitos.
+e) serve apenas para fixar indenização.
+= C | O art. 63 do CP inclui a condenação no estrangeiro. A sentença atua como fato, e não como ordem a ser cumprida.
+:::

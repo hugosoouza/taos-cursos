@@ -1,0 +1,217 @@
+---
+id: pmd-pen-1-a15
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Introdução, princípios e aplicação da lei penal
+etapa: 15
+total: 21
+rotulo: Aula
+titulo: Leis excepcionais e temporárias; crime permanente e continuado
+tempo: 60
+objetivos: Separar lei temporária de lei excepcional ; Entender por que elas valem depois de encerradas ; Aplicar a Súmula 711 do STF ; Resolver problemas que misturam várias leis no tempo
+cobre: 975-1:15
+---
+# Introdução
+
+Imagine uma lei que só vale durante a Copa do Mundo e pune quem falsifica o emblema oficial. A Copa acaba, a lei também, e o falsificador, que passou o torneio inteiro lucrando, aparece com um sorriso: "a lei acabou, estou livre". O Código Penal previu a esperteza. Ele responde.
+
+A aula fecha o bloco da lei no tempo com dois temas: as leis de **vida curta** e os crimes de **vida longa**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Temporária**: tem **data** para acabar. **Excepcional**: dura enquanto durar a **situação**.
+- As duas são **ultra-ativas** e **autorrevogáveis** (CP, art. 3º).
+- A ultra-atividade delas existe **mesmo em prejuízo** do réu.
+- **Súmula 711** do STF: a lei **mais grave** vale para crime **permanente** ou **continuado**, se entrou em vigor **antes** de ele cessar.
+- Na 711 **não há** retroatividade: o crime ainda estava acontecendo.
+:::
+
+# Leis de vida curta
+
+:::doc Código Penal, art. 3º
+Art. 3º - A lei **excepcional ou temporária**, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, **aplica-se ao fato praticado durante sua vigência**.
+:::
+
+| | **Temporária** | **Excepcional** |
+|---|---|---|
+| Como acaba | em **data certa**, escrita no texto | quando **cessa** a situação |
+| Outro nome | temporária em sentido **estrito** | temporária em sentido **amplo** |
+| Exemplo | **Lei Geral da Copa** (Lei nº 12.663/2012), com crimes que valeram até **31 de dezembro de 2014** | lei que vigora **enquanto durar** uma guerra ou calamidade |
+
+As duas têm duas características em comum:
+
+- **Autorrevogação**: acabam **sozinhas**, sem precisar de outra lei.
+- **Ultra-atividade**: seguem punindo os fatos do seu período, **mesmo depois** de encerradas.
+
+:::macete Relógio e termômetro
+A **temporária** olha o **relógio**: chegou a data, acabou. A **excepcional** olha o **termômetro**: passou a febre, acabou.
+:::
+
+## Por que elas continuam valendo
+
+Se o fim da lei apagasse os crimes, ninguém a respeitaria perto do encerramento. Bastaria **atrasar** o processo para ficar impune. A ultra-atividade garante que a ameaça da pena funcione até o último dia.
+
+:::exemplo Racionamento de água
+Uma lei federal pune, **enquanto durar** a seca, quem desvia água de abastecimento. Chove em novembro, a situação se normaliza e a lei perde a vigência. Quem desviou água em setembro **continua respondendo**. A chuva encheu a represa, e não esvaziou o processo.
+:::
+
+:::pegadinha Não é *abolitio criminis*
+O encerramento da lei temporária não significa que a sociedade mudou de ideia sobre a conduta. Acabou o **período**, e não a reprovação. Por isso, não se aplica o art. 2º do Código.
+:::
+
+:::cp ce
+Encerrada a vigência de uma lei penal temporária, os fatos praticados durante ela deixam de ser puníveis.
+= E | Errado. O art. 3º do CP garante a aplicação aos fatos ocorridos na vigência. É a ultra-atividade da lei temporária.
+:::
+
+:::cp me
+Uma lei penal prevê que vigorará de 1º de janeiro a 31 de dezembro do ano seguinte. Trata-se de lei
+a) excepcional.
+b) intermediária.
+c) temporária.
+d) em branco ao avesso.
+e) processual mista.
+= C | Há data certa para o fim. Seria excepcional se dependesse do término de uma situação, como guerra ou epidemia.
+:::
+
+## E se uma lei posterior beneficiar?
+
+Se o Congresso editar **outra lei** que, de forma expressa, deixe de considerar crime **até os fatos passados** do período excepcional, o benefício vale. O que não beneficia ninguém é o **simples fim** da lei de vida curta.
+
+# Crimes de vida longa
+
+| Espécie | Como é | Exemplo |
+|---|---|---|
+| **Instantâneo** | consuma-se em um **momento** | homicídio, furto |
+| **Permanente** | a consumação **se prolonga** pela vontade do agente | **sequestro**, extorsão mediante sequestro, **guardar droga** |
+| **Instantâneo de efeitos permanentes** | consuma-se num momento, e só o **efeito** dura | **homicídio**: a morte não se desfaz |
+| **Continuado** (CP, art. 71) | **vários** crimes da mesma espécie, em condições semelhantes, tratados como **um** | caixa que furta pequenas quantias **todo dia** |
+
+Enquanto o crime permanente dura, o agente está em **flagrante** (CPP, art. 303). E, se a lei muda no caminho, ele já comete o crime sob a **lei nova**.
+
+:::doc STF, Súmula 711
+A lei penal **mais grave** aplica-se ao crime **continuado** ou ao crime **permanente**, se a sua vigência é **anterior à cessação** da continuidade ou da permanência.
+:::
+
+:::exemplo O cativeiro que atravessou a lei
+Uma pessoa é sequestrada em **1º de março**. Em **10 de abril**, entra em vigor lei que aumenta a pena do sequestro. A vítima é libertada em **20 de abril**. Aplica-se a lei **mais grave**. O sequestrador teve dez dias, sob a lei nova, para soltar a vítima. Preferiu continuar.
+:::
+
+:::pegadinha Retroagiu? Não
+A lei nova **não voltou** no tempo. Ela alcançou a parte do crime praticada **depois** da vigência. Item que descreve a Súmula 711 como exceção à irretroatividade está errado.
+:::
+
+A pergunta certa é sempre a mesma: a lei nova entrou em vigor **antes** de o crime **parar**?
+
+| Lei nova mais grave entrou em vigor | Lei aplicada |
+|---|---|
+| **antes** da libertação da vítima | a **nova**, mais grave |
+| **depois** da libertação | a **antiga** |
+
+:::cp me
+Ao longo de dois anos, um empregado desviou pequenas quantias da empresa, em crime continuado. No sétimo mês, entrou em vigor lei que aumentou a pena desse crime. Segundo o STF, aplica-se
+a) a lei antiga a toda a série, por ser mais favorável.
+b) cada lei à parte da série ocorrida em sua vigência, com soma das penas.
+c) a lei nova somente se houver confissão.
+d) a lei nova a toda a série, porque entrou em vigor antes de cessar a continuidade.
+e) a lei vigente no dia da denúncia.
+= D | É a Súmula 711. A continuidade delitiva só terminou depois da lei nova, e a série é tratada em conjunto.
+:::
+
+:::cp ce
+Num crime permanente, a lei mais grave que entrou em vigor depois de cessada a permanência deve ser aplicada.
+= E | Errado. A súmula exige que a vigência seja anterior à cessação. Se o crime já tinha acabado, a lei mais grave não pode retroagir.
+:::
+
+## Homicídio não é permanente
+
+A morte dura para sempre, e o homicídio não. Ele se consuma no instante em que a vítima morre. A lei aplicável é a do momento da **ação**. O corpo que continua morto não prolonga o crime.
+
+:::exemplo Bigamia também não
+Quem se casa já sendo casado consuma o crime no **momento** da cerimônia. O segundo casamento dura, e o crime não. É crime **instantâneo de efeitos permanentes**. Se a pena subir no ano seguinte, ela não o alcança.
+:::
+
+:::cp ce
+O homicídio é crime permanente, porque a morte da vítima é definitiva.
+= E | Errado. É instantâneo de efeitos permanentes. A consumação ocorre num único momento, e o que perdura é a consequência.
+:::
+
+# Roteiro para qualquer questão de lei no tempo
+
+1. **Quando** foi a conduta? Se o crime é permanente ou continuado, quando **terminou**?
+2. Que lei **vigorava** naquele dia?
+3. Veio lei **depois**? Ela **ajuda** ou **atrapalha**?
+4. **Ajuda**: retroage, mesmo com trânsito em julgado. **Atrapalha**: não retroage.
+5. A lei era **temporária ou excepcional**? Continua valendo para o período dela.
+
+:::exemplo Aplicando o roteiro
+Lei A pune com 1 a 4 anos. Fato em **maio**. Em **julho**, a lei B reduz para 6 meses a 2 anos. Em **outubro**, a lei C sobe para 2 a 6 anos. Sentença em **dezembro**. O fato é instantâneo. A lei **B** ajuda e retroage. A lei **C** atrapalha e fica de fora. Aplica-se a **B**, lei intermediária.
+:::
+
+:::cp ce
+Na escolha entre leis sucessivas, a lei intermediária mais favorável pode ser aplicada, embora não vigorasse no dia do fato nem no da sentença.
+= C | Certo. Ela retroage ao fato e continua a produzir efeitos depois de revogada. É a dupla extra-atividade.
+:::
+
+# Resumo em pontos-chave
+
+- **Temporária**: data certa. **Excepcional**: enquanto durar a situação.
+- Ambas: **autorrevogáveis** e **ultra-ativas**, ainda que contra o réu (CP, art. 3º).
+- O fim delas **não** é *abolitio criminis*.
+- **Permanente**: consumação que se prolonga. **Continuado**: série tratada como um crime.
+- **Súmula 711**: lei mais grave se aplica, se vigente **antes** de cessar o crime. Não é retroatividade.
+- **Homicídio** e **bigamia**: instantâneos de efeitos permanentes.
+- Roteiro: data, lei da época, lei posterior, ajuda ou atrapalha.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+As leis penais excepcionais precisam de outra lei que as revogue para perderem a vigência.
+= E | Errado. Elas são autorrevogáveis. Cessada a situação que as motivou, perdem a vigência por si mesmas.
+:::
+
+:::cp me
+A Súmula 711 do STF determina a aplicação da lei penal mais grave ao crime
+a) instantâneo, se a sentença for posterior à lei.
+b) permanente, se a lei entrou em vigor antes de cessar a permanência.
+c) permanente, ainda que a lei seja posterior à cessação.
+d) continuado, desde que haja violência.
+e) tentado, em qualquer hipótese.
+= B | A lei nova tem de encontrar o crime ainda em andamento. No instantâneo, vale a lei do momento da conduta.
+:::
+
+:::cp ce
+A ultra-atividade da lei temporária ocorre mesmo que seu encerramento pudesse favorecer o réu.
+= C | Certo. É o sentido do art. 3º do CP. Sem essa regra, bastaria esperar o prazo da lei terminar para escapar da punição.
+:::
+
+:::cp me
+É crime permanente
+a) o homicídio.
+b) a bigamia.
+c) a lesão corporal que deixa cicatriz.
+d) o furto de um relógio.
+e) o sequestro.
+= E | A consumação se estende enquanto a vítima está privada da liberdade. Nas outras alternativas, o crime se consuma num momento, ainda que os efeitos durem.
+:::
+
+:::cp ce
+Quem mantém drogas guardadas em casa para vender está em flagrante enquanto durar a guarda.
+= C | Certo. Guardar é conduta permanente. O art. 303 do CPP diz que, nas infrações permanentes, o agente está em flagrante enquanto não cessar a permanência.
+:::
+
+:::cp me
+Uma vítima foi mantida em cárcere privado de janeiro a março. Em fevereiro, uma lei reduziu a pena desse crime. Em abril, outra a aumentou. Aplica-se a lei
+a) de fevereiro, porque a de abril é posterior ao fim do crime.
+b) de abril, por força da Súmula 711.
+c) vigente em janeiro, por ser a do início da conduta.
+d) vigente no dia da sentença, qualquer que seja.
+e) de abril, combinada com a de fevereiro.
+= A | A de fevereiro vigorava quando o crime ainda ocorria e é a mais branda. A de abril chegou depois da libertação e não pode retroagir para agravar.
+:::
