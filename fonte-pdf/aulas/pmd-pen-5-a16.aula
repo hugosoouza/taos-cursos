@@ -1,0 +1,212 @@
+---
+id: pmd-pen-5-a16
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 16
+total: 30
+rotulo: Aula
+titulo: Extorsão indireta e revisão das extorsões (art. 160)
+tempo: 60
+objetivos: Identificar os elementos da extorsão indireta ; Separar o crime da usura e do art. 135-A ; Comparar todas as formas de extorsão do Código
+cobre: 975-5:16
+---
+# Introdução
+
+Alguém está desesperado por dinheiro. O credor empresta e pede uma "pequena garantia": um documento que, na hora certa, pode levar o devedor à **delegacia**. É a dívida com coleira.
+
+A **extorsão indireta** é curta e tem pena bem menor que as anteriores. Depois dela, a aula reúne as **três** extorsões do Código em um quadro só. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Verbos: **exigir** ou **receber**.
+- O quê: **documento** que pode dar causa a **procedimento criminal**.
+- Por quê: **garantia de dívida**, com **abuso** da situação de alguém.
+- Pena: reclusão de **1 a 3 anos** e multa.
+- **Não** exige violência nem grave ameaça.
+:::
+
+# O tipo do art. 160
+
+:::doc Código Penal, art. 160
+Art. 160 - **Exigir ou receber**, como **garantia de dívida**, **abusando da situação** de alguém, documento que pode dar causa a **procedimento criminal** contra a vítima ou contra terceiro: Pena - reclusão, de um a três anos, e multa.
+:::
+
+Quatro peças precisam estar juntas:
+
+| Peça | O que significa |
+|---|---|
+| **exigir** ou **receber** | impor a entrega ou aceitar o que a vítima oferece |
+| **garantia de dívida** | o documento serve para forçar o pagamento |
+| **abuso da situação** | o credor se aproveita da **necessidade** ou do aperto da vítima |
+| **potencial criminal** do documento | ele **pode** provocar procedimento criminal, contra a vítima ou **terceiro** |
+
+:::exemplo A confissão na gaveta
+**Ivo** precisa de dinheiro para uma cirurgia da filha. **Raul** empresta, mas exige que ele assine uma **confissão** de um furto que nunca cometeu. "Pagou, eu rasgo." O documento pode dar causa a procedimento criminal: art. **160**.
+:::
+
+:::pegadinha O procedimento não precisa existir
+O texto diz "**pode** dar causa". Não é necessário que o credor **use** o documento nem que a vítima seja investigada. Se ele o utiliza para provocar investigação contra quem **sabe inocente**, é preciso examinar também a **denunciação caluniosa** (art. 339).
+:::
+
+:::cp ce
+A extorsão indireta só se consuma quando é instaurado procedimento criminal contra a vítima.
+= E | Errado. O documento precisa apenas ter aptidão para isso. A lei usa a expressão "pode dar causa a procedimento criminal".
+:::
+
+# Que documento serve?
+
+| Documento | Serve ao art. 160? |
+|---|---|
+| **confissão** escrita de crime, verdadeira ou falsa | **sim** |
+| título com **assinatura falsa** de terceiro, entregue como garantia | **sim** |
+| **cheque** sem fundos exigido como garantia | é o exemplo **clássico** da doutrina, com ressalva |
+| nota promissória comum, do próprio devedor | **não**: só permite cobrança **civil** |
+| documento do carro entregue como garantia | **não**, por si só |
+
+:::juris Cheque como garantia
+O cheque dado como **garantia** de dívida não é ordem de pagamento à vista. Pela Súmula **246** do STF, comprovado não ter havido **fraude**, não se configura o crime de emissão de cheque sem fundos. Por isso, o enquadramento do credor no art. 160 depende de o título, no caso, poder **provocar** procedimento criminal.
+:::
+
+:::cp me
+Aproveitando-se do desespero de um devedor, o credor recebe, como garantia, declaração em que ele confessa crime que não praticou. A conduta do credor é de
+a) extorsão simples.
+b) estelionato.
+c) roubo impróprio.
+d) extorsão indireta.
+e) constrangimento ilegal, apenas.
+= D | Estão presentes a garantia de dívida, o abuso da situação e o documento capaz de provocar procedimento criminal. Não houve violência nem grave ameaça.
+:::
+
+# Exigir e receber
+
+| Verbo | Iniciativa | Consumação |
+|---|---|---|
+| **exigir** | do **credor** | com a **exigência** |
+| **receber** | pode partir do **devedor** | com a **entrega** do documento |
+
+A tentativa é possível, por exemplo, quando a exigência feita por **carta** é interceptada antes de chegar à vítima, ou quando a entrega é **impedida**.
+
+:::exemplo "Foi ele que ofereceu"
+**Raul** se defende: "Eu não pedi nada, ele me ofereceu a confissão". A lei também pune quem **recebe**. Se **Raul** sabia do aperto de **Ivo** e aceitou o documento como garantia, o argumento não afasta o crime.
+:::
+
+:::cp ce
+Se a iniciativa de entregar o documento partiu do devedor, o credor que o recebe, abusando da situação dele, não comete extorsão indireta.
+= E | Errado. O tipo tem dois verbos, exigir e receber. No segundo, a oferta pode vir da própria vítima, e o crime depende do abuso da situação pelo credor.
+:::
+
+# Fronteiras
+
+| Figura | Diferença |
+|---|---|
+| **Extorsão** (158) | há **violência ou grave ameaça** e finalidade de vantagem **indevida** |
+| **Usura** (Lei 1.521/1951, art. 4º) | pune a cobrança de juros e lucros **abusivos** |
+| **Condicionamento de atendimento emergencial** (135-A) | exige cheque-caução ou garantia para atender **emergência** médica |
+| **Exercício arbitrário** (345) | fazer **justiça pelas próprias mãos** por pretensão legítima |
+
+:::exemplo Agiota em dose dupla
+**Raul** empresta a juros **abusivos** e recebe de **Ivo** um título com assinatura **falsificada** de um tio, sabendo da falsidade. A cobrança excessiva aponta para a **usura**. O documento perigoso, recebido como garantia com abuso da situação, aponta para o art. **160**. Se **Raul** depois ameaça quebrar as pernas de **Ivo** para receber os juros indevidos, surge a **extorsão** do art. 158.
+:::
+
+:::cp me
+O hospital particular exige cheque-caução para iniciar atendimento médico de emergência. O fato corresponde
+a) à extorsão indireta, necessariamente.
+b) à extorsão mediante sequestro.
+c) ao crime do art. 135-A do Código Penal.
+d) à concussão.
+e) a fato permitido pela lei.
+= C | A Lei 12.653/2012 criou figura própria para quem exige cheque-caução, nota promissória ou garantia como condição do atendimento emergencial.
+:::
+
+# Benefícios possíveis
+
+A pena de 1 a 3 anos abre portas fechadas nas outras extorsões.
+
+| Tema | Extorsão indireta |
+|---|---|
+| **Fiança** pelo delegado | **cabe**: pena máxima não passa de 4 anos |
+| **Suspensão condicional do processo** | **cabe**, em tese: mínima de 1 ano |
+| **Acordo de não persecução** | **cabe**, em tese: sem violência e mínima inferior a 4 anos |
+| **Menor potencial ofensivo** | **não**: máxima acima de 2 anos |
+| **Hediondo** | **não** |
+
+# Quadro geral das extorsões
+
+| | **Art. 158** | **Art. 159** | **Art. 160** |
+|---|---|---|---|
+| **Conduta** | constranger | sequestrar | exigir ou receber |
+| **Meio** | violência ou grave ameaça | privação da liberdade | **abuso** da situação |
+| **Finalidade** | vantagem econômica indevida | vantagem como **resgate** | garantia de **dívida** |
+| **Pena** básica | 4 a 10 anos e multa | 8 a 15 anos | 1 a 3 anos e multa |
+| **Hediondo** | só o **§ 3º** | **sim** | **não** |
+
+:::macete Três palavras
+**Medo**: art. 158. **Resgate**: art. 159. **Dívida**: art. 160.
+:::
+
+:::cp ce
+Entre os arts. 158, 159 e 160 do Código Penal, só este último dispensa violência, grave ameaça e privação da liberdade.
+= C | Certo. O meio usado na extorsão indireta é o abuso da situação da vítima. Na extorsão há violência ou grave ameaça, e, no art. 159, o sequestro.
+:::
+
+:::atencao Ocorrência de cobrança
+Pergunte e registre: **quanto** foi emprestado, **quanto** é cobrado, que **documentos** ficaram com o credor, se houve **ameaça** e com que palavras. Um mesmo relato pode reunir usura, extorsão e extorsão indireta.
+:::
+
+# Resumo em pontos-chave
+
+- **Exigir** ou **receber** documento de potencial **criminal**.
+- **Garantia de dívida** e **abuso** da situação.
+- **1 a 3 anos** e multa.
+- Não exige violência, ameaça nem investigação aberta.
+- Emergência médica: art. **135-A**.
+- Medo, resgate, dívida: **158**, **159**, **160**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+É elemento do crime de extorsão indireta
+a) o abuso da situação de alguém.
+b) a grave ameaça.
+c) a privação da liberdade.
+d) a condição de funcionário público.
+e) a obtenção de resgate.
+= A | O art. 160 pune quem se aproveita da situação da vítima para exigir ou receber o documento como garantia de dívida.
+:::
+
+:::cp ce
+O documento da extorsão indireta pode dar causa a procedimento criminal contra terceiro, e não apenas contra a vítima.
+= C | Certo. O tipo menciona expressamente a vítima ou terceiro. É o caso de título com assinatura falsa atribuída a outra pessoa ou de papel que incrimine um parente.
+:::
+
+:::cp ce
+Receber nota promissória regular do devedor, como garantia de empréstimo, configura, por si só, extorsão indireta.
+= E | Errado. A nota promissória regular permite cobrança civil. Falta a aptidão para provocar procedimento criminal.
+:::
+
+:::cp me
+Quanto às penas básicas, em ordem crescente de pena mínima, está correta a sequência
+a) extorsão, extorsão indireta e extorsão mediante sequestro.
+b) extorsão indireta, extorsão e extorsão mediante sequestro.
+c) extorsão mediante sequestro, extorsão e extorsão indireta.
+d) extorsão indireta, extorsão mediante sequestro e extorsão.
+e) extorsão, extorsão mediante sequestro e extorsão indireta.
+= B | Os mínimos são de 1 ano no art. 160, 4 anos no art. 158 e 8 anos no art. 159.
+:::
+
+:::cp ce
+A extorsão indireta é infração de menor potencial ofensivo.
+= E | Errado. A pena máxima é de 3 anos, acima do limite de 2 anos da Lei 9.099/1995. Em tese, pode caber a suspensão condicional do processo, pela pena mínima de 1 ano.
+:::
+
+:::cp ce
+O credor que ameaça agredir o devedor para receber valor que sabe indevido responde por extorsão, e não por extorsão indireta.
+= C | Certo. Há grave ameaça e finalidade de vantagem econômica indevida, elementos do art. 158. A extorsão indireta gira em torno do documento recebido como garantia.
+:::

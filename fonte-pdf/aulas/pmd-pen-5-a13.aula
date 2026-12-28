@@ -1,0 +1,225 @@
+---
+id: pmd-pen-5-a13
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 13
+total: 30
+rotulo: Aula
+titulo: Extorsão I: elementos, consumação e diferenças (art. 158, caput)
+tempo: 60
+objetivos: Identificar os elementos da extorsão ; Definir consumação e tentativa ; Separar extorsão de roubo, constrangimento ilegal, concussão e estelionato
+cobre: 975-5:13
+---
+# Introdução
+
+No roubo, o autor **pega**. Na extorsão, ele obriga a vítima a **fazer**: digitar a senha, transferir o dinheiro, assinar o papel, ficar calada. O autor da extorsão, por assim dizer, terceiriza parte do trabalho para a própria vítima.
+
+A aula trata da forma básica do art. 158 e das comparações que decidem o enquadramento. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Verbo: **constranger**, com violência ou grave ameaça.
+- Finalidade: **indevida vantagem econômica**.
+- Pena: reclusão de **4 a 10 anos** e multa.
+- Crime **formal**: a vantagem é **dispensável** para a consumação (Súmula **96** do STJ).
+- A vítima não faz **nada** do que foi exigido: **tentativa** (STJ, 2026).
+- Roubo e extorsão no mesmo contexto: em regra, **concurso material**.
+:::
+
+# O tipo do art. 158
+
+:::doc Código Penal, art. 158, caput
+Art. 158 - **Constranger** alguém, mediante **violência ou grave ameaça**, e com o intuito de obter para si ou para outrem **indevida vantagem econômica**, a **fazer**, **tolerar** que se faça ou **deixar de fazer** alguma coisa: Pena - reclusão, de quatro a dez anos, e multa.
+:::
+
+| Elemento | O que procurar no caso |
+|---|---|
+| **meio** | violência ou grave ameaça |
+| **comportamento** exigido | fazer, tolerar ou omitir |
+| **finalidade** | vantagem **econômica** |
+| **caráter** da vantagem | **indevida** |
+
+| Comportamento | Exemplo |
+|---|---|
+| **fazer** | transferir dinheiro, assinar recibo, entregar a senha |
+| **tolerar** | aceitar que o agente use o imóvel sem pagar |
+| **deixar de fazer** | não cobrar uma dívida, não participar de uma licitação |
+
+:::pegadinha Compare com o roubo
+O art. 158 **não** menciona a redução da vítima à **impossibilidade de resistência**. Essa fórmula está no roubo. A extorsão depende de alguma **colaboração** da vítima, e quem está desacordado não colabora.
+:::
+
+## Que ameaça serve?
+
+O mal prometido pode atingir a **vida**, a **integridade**, a **reputação**, uma pessoa próxima e até o **patrimônio**.
+
+:::juris Ameaça contra os bens
+Segundo o STJ (Jurisprudência em Teses, edição 87), a extorsão pode ser praticada com **ameaça de grave dano aos bens** da vítima. No HC 343.825, julgado em 2016, a Quinta Turma reconheceu a grave ameaça na exigência de dinheiro para **não destruir** e devolver um veículo furtado.
+:::
+
+:::exemplo O resgate da moto
+**Breno** descobre quem furtou a moto do vizinho, combina a divisão com o ladrão e telefona: "Ou paga dois mil, ou ela vai virar sucata". Não houve ameaça à vida. Mesmo assim, a promessa de **destruir** o bem serve ao art. **158**.
+:::
+
+Também é comum a ameaça de divulgar **imagem íntima** ou segredo. O fato de a vítima ter enviado a imagem por vontade própria não autoriza a exigência.
+
+:::cp me
+Uma pessoa ameaça divulgar fotos íntimas da vítima se ela não transferir certa quantia. A conduta configura
+a) roubo próprio.
+b) extorsão.
+c) estelionato.
+d) furto mediante fraude.
+e) extorsão indireta.
+= B | Há grave ameaça à reputação, para obrigar a vítima a fazer algo e obter vantagem econômica indevida. A vítima não foi enganada: foi constrangida.
+:::
+
+# Consumação e tentativa
+
+:::juris STJ, Súmula 96
+O crime de extorsão consuma-se **independentemente** da obtenção da **vantagem indevida**.
+:::
+
+O fato completo tem três momentos: o agente **exige**, a vítima **cede** e a vantagem **chega**. A consumação está no segundo.
+
+| Momento | Efeito |
+|---|---|
+| o agente ameaça, e a vítima **nada faz** do que foi exigido | **tentativa** |
+| a vítima **pratica** a conduta exigida | **consumação** |
+| o agente **recebe** a vantagem | **exaurimento**; pode pesar na pena-base |
+
+:::juris Quando a vítima não cede
+No EAREsp 2.819.893, a Terceira Seção do **STJ** (10/6/2026) decidiu que a extorsão, embora formal, **admite tentativa** se a vítima não pratica **nenhuma** conduta exigida. A Súmula 96 dispensa apenas a **vantagem**.
+:::
+
+:::exemplo Pix agendado
+**Breno** ameaça **Célia** por mensagem e exige dinheiro. **Hipótese 1**: ela procura a polícia e não faz nada do que ele pediu. **Tentativa**. **Hipótese 2**: com medo, ela faz a transferência, mas o banco **bloqueia** o valor. A conduta exigida foi praticada: **consumada**, ainda que **Breno** não receba.
+:::
+
+:::cp ce
+A extorsão só se consuma quando o agente recebe a vantagem econômica.
+= E | Errado. Segundo a Súmula 96 do STJ, a obtenção da vantagem é dispensável. Basta que a vítima, constrangida, faça, tolere ou omita o que foi exigido.
+:::
+
+:::cp ce
+Se a vítima ameaçada nada faz do que lhe foi exigido e comunica o fato à polícia, a extorsão fica na forma tentada.
+= C | Certo. Essa é a orientação da Terceira Seção do STJ, de 2026. A consumação depende de algum comportamento da vítima provocado pelo constrangimento.
+:::
+
+# Roubo ou extorsão?
+
+| Critério | **Roubo** | **Extorsão** |
+|---|---|---|
+| **Quem** movimenta o patrimônio | o **agente** tira | a **vítima** faz, tolera ou omite |
+| **Colaboração** da vítima | **dispensável** | **indispensável** |
+| **Vantagem** | em regra, imediata | imediata ou **futura** |
+| **Objeto** | coisa **móvel** | qualquer vantagem **econômica** |
+| **Pena** básica | 6 a 10 anos e multa | 4 a 10 anos e multa |
+
+:::macete A pergunta da colaboração
+O agente conseguiria a vantagem **sem** a vítima? Se conseguiria, a tendência é **roubo**. Se **dependia** dela, como na senha, a tendência é **extorsão**.
+:::
+
+E se a vítima "entrega" o celular com a arma apontada? O gesto da mão não transforma o fato em extorsão. O agente poderia **pegar** o aparelho sozinho: é **roubo**.
+
+:::juris Os dois no mesmo assalto
+O agente leva o relógio **e** obriga a vítima a transferir dinheiro. O STJ reconhece **concurso material** entre roubo e extorsão, sem absorção (AgRg no HC 882.670, Quinta Turma, 15/4/2024), e **não** admite a continuidade delitiva entre os dois, por serem de **espécies** diferentes.
+:::
+
+:::cp me
+Durante um assalto, o agente toma a carteira da vítima e, em seguida, sob ameaça, obriga-a a fazer uma transferência bancária. Segundo o STJ, há, em regra,
+a) apenas roubo, que absorve a extorsão.
+b) apenas extorsão, que absorve o roubo.
+c) roubo e extorsão, em continuidade delitiva.
+d) roubo e extorsão, em concurso material.
+e) roubo e estelionato.
+= D | Foram duas condutas distintas: a tomada da coisa e a exigência de comportamento da vítima. Os crimes são de espécies diferentes, o que afasta a continuidade.
+:::
+
+# Outras fronteiras
+
+| Crime | O que o separa da extorsão |
+|---|---|
+| **constrangimento ilegal** (146) | **não** há busca de vantagem **econômica** |
+| **exercício arbitrário das próprias razões** (345) | a pretensão é **legítima** ou o agente a supõe assim |
+| **concussão** (316) | funcionário **exige** em razão da função, **sem** violência ou grave ameaça |
+| **estelionato** (171) | a vítima é **enganada**, e não coagida |
+
+:::exemplo Três cobranças
+**Caso 1**: **Célia** ameaça o devedor para receber o que ele **de fato** lhe deve. A vantagem é **devida**: exame do art. **345**. **Caso 2**: ela exige o **triplo**, sabendo que é indevido. **Extorsão**. **Caso 3**: ela o ameaça para que ele **vote** em seu candidato a síndico. Não há fim econômico: **constrangimento ilegal**.
+:::
+
+:::pegadinha Farda e extorsão
+O policial que exige dinheiro **em razão da função** pratica **concussão**. Se usa **violência** ou **grave ameaça** para obter a vantagem, o fato pode ser **extorsão**. O cargo, sozinho, não resolve a classificação.
+:::
+
+:::atencao Primeiro atendimento
+Oriente a vítima a **não apagar** mensagens, guardar números, chaves de pagamento e horários, e a avisar o banco. No registro, separe o que foi **exigido** do que ela **chegou a fazer**. Essa linha define se houve tentativa ou consumação.
+:::
+
+# Resumo em pontos-chave
+
+- **Constranger** a fazer, tolerar ou deixar de fazer.
+- Fim de vantagem **econômica indevida**.
+- **4 a 10 anos** e multa.
+- **Súmula 96**: dispensa a vantagem, e não a **conduta** da vítima.
+- Colaboração **indispensável**: extorsão.
+- Dívida real: exame do art. **345**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+O elemento que diferencia a extorsão do constrangimento ilegal é
+a) o emprego de grave ameaça.
+b) a exigência de um comportamento da vítima.
+c) a condição de funcionário público do agente.
+d) a restrição da liberdade por mais de 24 horas.
+e) o intuito de obter indevida vantagem econômica.
+= E | Os dois crimes usam violência ou grave ameaça para impor um comportamento. A finalidade econômica indevida leva ao art. 158.
+:::
+
+:::cp ce
+A ameaça de destruir um bem da vítima pode configurar a grave ameaça da extorsão.
+= C | Certo. É tese reunida pelo STJ na edição 87 da Jurisprudência em Teses. O mal prometido não precisa atingir a vida ou o corpo.
+:::
+
+:::cp ce
+Roubo e extorsão são crimes da mesma espécie e admitem continuidade delitiva entre si.
+= E | Errado. O STJ entende que são de espécies diferentes, o que impede a aplicação do art. 71 do Código Penal. Praticados no mesmo contexto, levam em regra ao concurso material.
+:::
+
+:::cp me
+Com uma arma apontada, a vítima tira o relógio do pulso e o entrega ao assaltante. O crime é de
+a) extorsão.
+b) furto mediante fraude.
+c) roubo.
+d) constrangimento ilegal.
+e) apropriação indébita.
+= C | O agente poderia tomar o relógio sem a colaboração da vítima. A entrega, nesse contexto, é só a forma pela qual a subtração aconteceu.
+:::
+
+:::cp ce
+Quem ameaça o devedor para receber dívida que realmente existe pratica necessariamente extorsão.
+= E | Errado. Falta a vantagem indevida. O fato deve ser examinado como exercício arbitrário das próprias razões, do art. 345, além da pena correspondente à violência, se houver.
+:::
+
+:::cp me
+Policial militar de folga, sem invocar o cargo, aponta uma arma para um comerciante e exige que ele assine a transferência de um terreno. O crime é de
+a) extorsão.
+b) concussão.
+c) corrupção passiva.
+d) extorsão indireta.
+e) roubo próprio.
+= A | Há grave ameaça para obter vantagem econômica indevida, com colaboração indispensável da vítima. O imóvel não pode ser objeto de roubo, que só alcança coisa móvel, e a exigência não se fez em razão da função.
+:::
+
+:::cp ce
+O recebimento do dinheiro exigido é exaurimento da extorsão.
+= C | Certo. A consumação ocorre antes, com o comportamento da vítima. O recebimento não muda o crime, mas pode ser considerado na fixação da pena.
+:::

@@ -1,0 +1,227 @@
+---
+id: pmd-pen-5-a15
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 15
+total: 30
+rotulo: Aula
+titulo: Extorsão mediante sequestro (art. 159)
+tempo: 60
+objetivos: Identificar os elementos do art. 159 ; Entender a consumação e a permanência ; Aplicar as qualificadoras ; Conhecer a delação premiada do § 4º
+cobre: 975-5:15
+---
+# Introdução
+
+O telefone toca e a voz do outro lado põe preço em uma pessoa. A partir daí, cada hora conta para a vítima, para a polícia e para a **pena**.
+
+O art. 159 pune com rigor quem troca liberdade por **resgate**. Todas as formas dos §§ 1º a 3º são **hediondas**, assim como o caput. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Forma básica: reclusão de **8 a 15 anos**, **sem** previsão de multa.
+- **Consumação** com a **privação da liberdade**, ainda que o resgate não seja pedido.
+- Crime **permanente**: flagrante enquanto durar o sequestro.
+- Mais de **24 horas**, vítima **menor de 18** ou **maior de 60**, bando: **12 a 20 anos**.
+- Delação que **facilita a libertação**: redução de **1/3 a 2/3**.
+:::
+
+# O tipo do art. 159
+
+:::doc Código Penal, art. 159, caput
+Art. 159 - **Sequestrar pessoa** com o fim de obter, para si ou para outrem, **qualquer vantagem**, como **condição ou preço do resgate**: Pena - reclusão, de oito a quinze anos.
+:::
+
+| Ponto | Regra |
+|---|---|
+| **Conduta** | privar **pessoa** da liberdade |
+| **Finalidade** | vantagem como condição ou preço do **resgate** |
+| **Vítimas** | quem perde a liberdade e quem sofre o prejuízo ou a exigência |
+| **Consentimento** da vítima | se ela **finge** o próprio sequestro, não há este crime |
+| **Ação penal** | pública **incondicionada** |
+
+:::pegadinha "Qualquer vantagem"
+O texto não diz "vantagem **econômica**". A posição majoritária, pela localização do crime entre os **patrimoniais**, exige natureza econômica e indevida. Há autores que leem a expressão de forma **ampla**. Se a questão reproduzir a lei, a redação é "**qualquer vantagem**".
+:::
+
+:::exemplo O cachorro da vizinha
+**Otávio** leva o cão da vizinha e exige dinheiro para devolvê-lo. O sofrimento é real, mas o art. 159 fala em sequestrar **pessoa**. Conforme os detalhes, há **furto** do animal e **extorsão**, pela ameaça ligada à devolução.
+:::
+
+:::cp ce
+Quem leva o animal de estimação da vítima e exige dinheiro para devolvê-lo pratica extorsão mediante sequestro.
+= E | Errado. O objeto do art. 159 é pessoa. A conduta deve ser examinada como furto e extorsão, conforme as circunstâncias.
+:::
+
+# Consumação
+
+O crime é **formal**. Consuma-se quando a vítima é **privada da liberdade** com o fim de resgate.
+
+| Etapa | Efeito |
+|---|---|
+| tentativa de arrebatar a vítima, que **escapa** | **tentativa** |
+| vítima **arrebatada**, com fim de resgate | **consumação** |
+| **pedido** de resgate | não é exigido; **prova** a finalidade |
+| **pagamento** | **exaurimento** |
+
+:::juris Sem pedido de resgate
+No HC 113.978, noticiado em outubro de 2010, a Sexta Turma do **STJ** manteve a condenação por extorsão mediante sequestro em caso no qual a vítima foi **morta** durante o arrebatamento, antes de qualquer pedido. Bastou a privação da liberdade com a finalidade de obter a vantagem.
+:::
+
+## Crime permanente
+
+A consumação se **prolonga** enquanto a vítima está privada da liberdade.
+
+| Consequência | Regra |
+|---|---|
+| **Flagrante** | possível **enquanto durar** o sequestro (CPP, art. 303) |
+| **Lei nova mais grave** | aplica-se se entrar em vigor **durante** a permanência (Súmula **711** do STF) |
+| **Prescrição** | começa quando **cessa** a permanência (CP, art. 111, III) |
+| **Entrada no cativeiro** | flagrante autoriza o ingresso, com **fundadas razões** |
+
+:::exemplo Quinze dias
+**Otávio** sequestra um comerciante no dia 1º. No dia 10, entra em vigor lei que aumenta a pena. A vítima é solta no dia 15. Aplica-se a **lei nova**, mais grave, porque o crime **ainda** estava sendo praticado.
+:::
+
+:::cp me
+Policiais localizam o cativeiro no quinto dia de sequestro e encontram os agentes vigiando a vítima. A prisão em flagrante é
+a) incabível, porque passaram mais de 24 horas.
+b) cabível somente se o resgate tiver sido pago.
+c) cabível, porque o crime é permanente.
+d) incabível, porque o crime se consumou no primeiro dia.
+e) cabível somente com ordem judicial.
+= C | Nas infrações permanentes, o agente está em flagrante enquanto não cessa a permanência. É a regra do art. 303 do Código de Processo Penal.
+:::
+
+# Formas qualificadas
+
+:::doc Código Penal, art. 159, § 1º
+§ 1º Se o sequestro dura **mais de 24 (vinte e quatro) horas**, se o sequestrado é **menor de 18 (dezoito)** ou **maior de 60 (sessenta)** anos, ou se o crime é cometido por **bando ou quadrilha**. Pena - reclusão, de **doze a vinte anos**.
+:::
+
+| Forma | Pena de reclusão |
+|---|---|
+| **caput** | 8 a 15 anos |
+| **§ 1º**: duração, idade ou bando | **12 a 20** anos |
+| **§ 2º**: **lesão grave** | **16 a 24** anos |
+| **§ 3º**: **morte** | **24 a 30** anos |
+
+"Bando ou quadrilha" é o nome antigo da **associação criminosa** do art. 288, que hoje exige **três** ou mais pessoas.
+
+:::macete Escada de quatro degraus
+**8**, **12**, **16** e **24**. São os mínimos do caput e dos §§ 1º, 2º e 3º. Os três primeiros sobem de quatro em quatro. A morte pula para vinte e quatro.
+:::
+
+
+:::exemplo Trinta horas de cativeiro
+**Otávio** e **Sílvio** mantêm um homem de **40 anos** em cativeiro por **trinta horas**. A idade da vítima não qualifica, e dois agentes não formam bando. A **duração**, porém, passou de 24 horas: § **1º**, pena de **12 a 20 anos**.
+:::
+
+:::pegadinha Morte de quem?
+O § 3º se refere à morte do **sequestrado**, segundo a posição tradicional. Se morre outra pessoa, como um policial no resgate, examina-se o **homicídio** em concurso.
+:::
+
+:::cp me
+A extorsão mediante sequestro de uma adolescente de 16 anos, libertada após dez horas e sem lesão, tem pena de
+a) reclusão de 8 a 15 anos.
+b) reclusão de 16 a 24 anos.
+c) reclusão de 24 a 30 anos.
+d) reclusão de 6 a 12 anos e multa.
+e) reclusão de 12 a 20 anos.
+= E | A idade menor de 18 anos basta para a forma do § 1º, ainda que o sequestro dure menos de 24 horas. As hipóteses são alternativas.
+:::
+
+# Delação do § 4º
+
+:::doc Código Penal, art. 159, § 4º
+§ 4º - Se o crime é cometido em **concurso**, o concorrente que o **denunciar à autoridade**, **facilitando a libertação** do sequestrado, terá sua pena **reduzida de um a dois terços**.
+:::
+
+| Requisito | Observação |
+|---|---|
+| crime em **concurso** | não é preciso bando |
+| **denúncia** à autoridade | policial, Ministério Público ou juiz, em regra |
+| **facilitar a libertação** | informação inútil para soltar a vítima **não** basta |
+
+Presentes os requisitos, a redução é **devida**. O juiz escolhe a **fração**, conforme a colaboração.
+
+:::exemplo O endereço do cativeiro
+Preso, **Sílvio** informa o endereço, e a equipe liberta a vítima. Tem direito à redução. Se tivesse informado **depois** que ela já estava solta, faltaria o requisito da **facilitação**.
+:::
+
+:::cp ce
+O concorrente que denuncia o crime à autoridade, mas em nada facilita a libertação do sequestrado, tem direito à redução do art. 159, § 4º.
+= E | Errado. A lei exige que a denúncia facilite a libertação. A colaboração pode ser considerada por outras regras, mas não por esse parágrafo.
+:::
+
+# Crime organizado e investigação
+
+O § **5º**, da Lei 15.358/2026, aumenta em **2/3** a pena quando o crime é cometido por integrante de organização criminosa **ultraviolenta**, grupo paramilitar ou milícia privada, no contexto do marco legal.
+
+| Tema | Regra |
+|---|---|
+| **Quem investiga** | em regra, a Polícia **Civil** |
+| **Polícia Federal** | também pode atuar com repercussão interestadual ou internacional, se houver **motivação política** ou relação com a **função pública** da vítima (Lei 10.446/2002, art. 1º, I) |
+| **Prisão temporária** | cabível; por ser hediondo, prazo de **30 dias**, prorrogável por igual período em caso de extrema e comprovada necessidade |
+| **Fiança** | **não** cabe em crime hediondo |
+
+:::atencao Notícia de sequestro
+Preserve a **informação**: horário da ligação, número, voz, palavras usadas, última localização da vítima. Evite divulgar detalhes por rádio aberto ou redes. Acione a unidade **especializada**, que conduz a negociação.
+:::
+
+# Resumo em pontos-chave
+
+- Sequestrar **pessoa**, com fim de **resgate**.
+- **Formal** e **permanente**.
+- 8 a 15; **12 a 20**; **16 a 24**; **24 a 30**.
+- 24 horas **ou** idade **ou** bando.
+- Delação: denunciar **e** facilitar a libertação.
+- Caput e §§ 1º a 3º: **hediondos**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+A extorsão mediante sequestro consuma-se com a privação da liberdade da vítima, ainda que o resgate não seja pedido.
+= C | Certo. O crime é formal. A exigência do resgate ajuda a provar a finalidade, e o pagamento é mero exaurimento.
+:::
+
+:::cp me
+Se a lei penal mais grave entra em vigor enquanto a vítima ainda está no cativeiro, ela
+a) aplica-se ao caso, por ser o crime permanente.
+b) não se aplica, porque o crime começou antes.
+c) aplica-se somente se o resgate for pago depois.
+d) só se aplica se a vítima morrer.
+e) depende da escolha do réu.
+= A | É a orientação da Súmula 711 do STF para os crimes continuados e permanentes: vale a lei mais grave cuja vigência é anterior à cessação da permanência.
+:::
+
+:::cp ce
+O art. 159, caput, prevê reclusão de 8 a 15 anos, sem multa.
+= C | Certo. A redação dada pela Lei 8.072/1990 não menciona multa. Nos crimes de extorsão do art. 158, a multa está prevista.
+:::
+
+:::cp me
+O concorrente que denuncia o crime à autoridade e facilita a libertação do sequestrado tem a pena
+a) extinta em qualquer caso.
+b) reduzida de um sexto a um terço.
+c) substituída por multa.
+d) reduzida de um a dois terços.
+e) reduzida até a metade.
+= D | É a causa de diminuição do art. 159, § 4º. O dispositivo não prevê perdão judicial.
+:::
+
+:::cp ce
+Só a forma com resultado morte da extorsão mediante sequestro é crime hediondo.
+= E | Errado. A Lei 8.072/1990, art. 1º, IV, inclui o caput e os §§ 1º, 2º e 3º do art. 159.
+:::
+
+:::cp ce
+Para a qualificadora do art. 159, § 1º, é preciso que o sequestro dure mais de 24 horas e que a vítima seja menor de 18 anos.
+= E | Errado. As hipóteses são alternativas: duração, idade da vítima ou cometimento por bando. Uma só é suficiente.
+:::

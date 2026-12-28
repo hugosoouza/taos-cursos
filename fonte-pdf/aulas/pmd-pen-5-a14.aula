@@ -1,0 +1,219 @@
+---
+id: pmd-pen-5-a14
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Crimes contra o patrimônio
+etapa: 14
+total: 30
+rotulo: Aula
+titulo: Extorsão II: aumentos, restrição da liberdade e facção (art. 158, §§ 1º a 4º)
+tempo: 60
+objetivos: Aplicar as causas de aumento da extorsão ; Reconhecer o chamado sequestro relâmpago ; Saber qual forma é hedionda ; Diferenciar as privações de liberdade nos crimes patrimoniais
+cobre: 975-5:14
+---
+# Introdução
+
+"Sequestro relâmpago" é nome de manchete. No Código, a figura é uma **extorsão** com **restrição da liberdade**, no § 3º do art. 158, e às vezes de relâmpago não tem nada: dura horas, com direito a passeio forçado entre caixas eletrônicos.
+
+A aula cuida dos parágrafos do art. 158 e de como não confundir quatro crimes que **prendem** a vítima. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Duas ou mais** pessoas **ou arma**: aumento de **1/3 até metade**.
+- Restrição da liberdade **necessária** à vantagem: **6 a 12 anos** e multa.
+- Com lesão grave ou morte, o § 3º usa as penas do art. **159**.
+- A forma do § **3º** é **hedionda**.
+- Integrante de organização criminosa: pena em **triplo**.
+:::
+
+# Causas de aumento
+
+:::doc Código Penal, art. 158, § 1º
+§ 1º - Se o crime é cometido por **duas ou mais pessoas**, ou com emprego de **arma**, aumenta-se a pena de **um terço até metade**.
+:::
+
+| | **Roubo** | **Extorsão** |
+|---|---|---|
+| **concurso** de pessoas | 1/3 até metade | 1/3 até metade |
+| **arma branca** | 1/3 até metade | 1/3 até metade |
+| **arma de fogo** permitida | **2/3** | **1/3 até metade** |
+| **arma de fogo** restrita ou proibida | **dobro** do caput | **1/3 até metade** |
+
+O § 1º fala apenas em **arma**, sem separar o tipo. As mudanças do roubo em 2018 e 2019 **não** foram repetidas na extorsão. Aplicar os 2/3 do roubo à extorsão seria **analogia** contra o réu.
+
+
+:::exemplo Mesma arma, contas diferentes
+**Heitor** usa um revólver para **tomar** uma mochila: aumento de **2/3**, do roubo. Em outro dia, usa o mesmo revólver para **obrigar** a vítima a transferir dinheiro: aumento de **1/3 até metade**, da extorsão.
+:::
+
+:::cp ce
+O emprego de arma de fogo de uso permitido aumenta em dois terços a pena da extorsão.
+= E | Errado. Essa fração é do roubo, no art. 157, § 2º-A. Na extorsão, o emprego de arma, de qualquer tipo, leva ao aumento de um terço até metade, do art. 158, § 1º.
+:::
+
+# Extorsão com violência e resultado grave
+
+O § 2º manda aplicar à extorsão praticada mediante **violência** as penas do § 3º do art. **157**.
+
+| Resultado da violência | Pena (por remissão ao roubo) |
+|---|---|
+| **lesão grave** | 7 a 18 anos e multa |
+| **morte** | 24 a 30 anos e multa |
+
+Como o § 2º **remete** ao roubo, a pena da morte acompanhou a mudança de 2026 no art. 157.
+
+# Restrição da liberdade: o § 3º
+
+:::doc Código Penal, art. 158, § 3º
+§ 3º Se o crime é cometido mediante a **restrição da liberdade** da vítima, e essa condição é **necessária** para a obtenção da vantagem econômica, a pena é de reclusão, de **6 (seis) a 12 (doze) anos**, além da multa; se resulta **lesão corporal grave** ou **morte**, aplicam-se as penas previstas no art. **159, §§ 2º e 3º**, respectivamente.
+:::
+
+A forma qualificada pede **três** elementos:
+
+- constrangimento para obter vantagem **econômica** indevida;
+- **restrição** da liberdade;
+- restrição **necessária** para conseguir a vantagem.
+
+:::exemplo A volta pelos caixas
+**Heitor** e um comparsa entram no carro de **Lívia** e a levam a três caixas eletrônicos. Ela digita a senha em cada um. Sem **Lívia** no local, não haveria saque. Restrição **necessária**: § **3º**, com o aumento do § 1º pelo concurso de pessoas.
+:::
+
+:::juris Qualificadora e aumento juntos
+No REsp 1.353.693, de 2016, a Quinta Turma do **STJ** admitiu a incidência do aumento do **§ 1º** sobre a extorsão qualificada do **§ 3º**. A posição dos parágrafos no artigo não impede a combinação.
+:::
+
+:::cp me
+Os agentes mantêm a vítima no carro por duas horas e a obrigam a sacar dinheiro com sua senha, soltando-a em seguida. O crime é de
+a) roubo com aumento pela restrição da liberdade.
+b) extorsão mediante sequestro.
+c) extorsão qualificada pela restrição da liberdade.
+d) sequestro e cárcere privado, apenas.
+e) furto qualificado mediante fraude.
+= C | A colaboração da vítima, com a senha, era indispensável, e a restrição da liberdade foi necessária para a vantagem. É o art. 158, § 3º.
+:::
+
+# Quatro crimes que prendem a vítima
+
+| Crime | Função da privação | Exemplo |
+|---|---|---|
+| **roubo** (157, § 2º, V) | garantir a **subtração** ou a fuga | motorista retido enquanto levam o carro |
+| **extorsão** (158, § 3º) | obter algo que depende da **própria vítima** | vítima levada ao caixa eletrônico |
+| **extorsão mediante sequestro** (159) | trocar a liberdade por **resgate** | família recebe ligação com exigência |
+| **sequestro e cárcere privado** (148) | **privar** da liberdade, sem fim econômico do art. 159 | trancar alguém por vingança |
+
+| Crime | Pena da forma citada |
+|---|---|
+| roubo (157, § 2º, V) | 6 a 10 anos, com aumento de 1/3 até metade |
+| extorsão (158, § 3º) | 6 a 12 anos e multa |
+| extorsão mediante sequestro (159, caput) | **8 a 15 anos** |
+| sequestro (148, caput) | **1 a 3 anos** |
+
+:::macete De quem se espera a vantagem?
+O agente **pega**: roubo. A **vítima presa** entrega, com sua senha ou assinatura: art. **158, § 3º**. **Outra** pessoa é chamada a pagar para soltá-la: art. **159**.
+:::
+
+:::pegadinha O nome da imprensa
+"Sequestro relâmpago" **não** é extorsão mediante sequestro. No art. 159, a liberdade é moeda de troca, "como condição ou preço do **resgate**".
+:::
+
+:::cp ce
+O chamado sequestro relâmpago, em que a vítima é obrigada a sacar dinheiro com sua senha, corresponde ao crime do art. 159 do Código Penal.
+= E | Errado. Corresponde ao art. 158, § 3º. O art. 159 trata do sequestro com finalidade de obter vantagem como condição ou preço do resgate.
+:::
+
+# Hediondez
+
+A Lei 8.072/1990, art. 1º, **III**, menciona a "extorsão qualificada pela **restrição da liberdade** da vítima, ocorrência de **lesão corporal ou morte** (art. 158, **§ 3º**)".
+
+| Forma | Hedionda? |
+|---|---|
+| extorsão **simples** (caput) | **não** |
+| com concurso de pessoas ou arma (§ 1º) | **não**, por essa razão |
+| com **restrição da liberdade** (§ 3º) | **sim** |
+| com violência e **morte**, sem restrição da liberdade (§ 2º) | há **discussão**: a lei cita só o § 3º |
+
+:::pegadinha A forma que saiu do texto
+A redação antiga da Lei 8.072 mencionava a extorsão qualificada pela morte do § **2º**. O Pacote Anticrime trocou a referência para o § **3º**. Diante de questão objetiva, siga o **texto atual**.
+:::
+
+:::cp ce
+A extorsão qualificada pela restrição da liberdade da vítima é crime hediondo.
+= C | Certo. Está no art. 1º, III, da Lei 8.072/1990, com a redação do Pacote Anticrime. A extorsão simples não faz parte da lista.
+:::
+
+# Extorsão e crime organizado
+
+:::doc Código Penal, art. 158, § 4º (Lei 15.358/2026)
+§ 4º Se os crimes previstos neste artigo são cometidos por **integrante de organização criminosa**, grupo paramilitar ou milícia privada, no contexto da atuação ou para a consecução das condutas previstas, aplica-se em **triplo** a respectiva pena.
+:::
+
+| Forma da extorsão | Pena abstrata | Em **triplo** |
+|---|---|---|
+| **caput** | 4 a 10 | 12 a 30 |
+| **restrição da liberdade** | 6 a 12 | 18 a 36 |
+
+
+:::exemplo A taxa de segurança
+Integrantes de uma milícia passam no comércio e exigem **mensalidade** para que a loja "não pegue fogo". Há grave ameaça, vantagem indevida e atuação do **grupo**: art. 158 com a pena do § **4º**. O carnê com recibo, se existir, serve como prova.
+:::
+
+:::atencao Vítima retida em veículo
+Diante da suspeita, a prioridade é a **vida** da vítima: transmitir placa, características e rota, pedir apoio e evitar decisão isolada. Depois, registre **tempo** de retenção, lugares visitados, saques e quem **exigiu** o quê.
+:::
+
+# Resumo em pontos-chave
+
+- § 1º: concurso **ou** arma, + **1/3 até metade**.
+- Arma de fogo na extorsão **não** leva a 2/3.
+- § 3º: restrição **necessária**, **6 a 12 anos**, **hediondo**.
+- Resultado grave no § 3º: penas do **159**.
+- § 4º: **triplo**.
+- Resgate: art. **159**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Na extorsão com restrição da liberdade de que resulta a morte da vítima, aplica-se a pena prevista
+a) no art. 121, caput.
+b) no art. 157, § 1º.
+c) no art. 148, § 2º.
+d) no art. 158, caput, em dobro.
+e) no art. 159, § 3º.
+= E | O próprio art. 158, § 3º, remete às penas do art. 159: o § 2º para a lesão grave e o § 3º para a morte.
+:::
+
+:::cp ce
+Na extorsão, basta a presença de duas pessoas ou de arma para que a pena seja aumentada de um terço até metade.
+= C | Certo. O art. 158, § 1º, usa a conjunção "ou". As duas circunstâncias não precisam aparecer juntas.
+:::
+
+:::cp ce
+O STJ já admitiu a aplicação do aumento do § 1º à extorsão qualificada do § 3º.
+= C | Certo. Foi o que decidiu a Quinta Turma no REsp 1.353.693. O concurso de pessoas ou o emprego de arma pode aumentar a pena da forma qualificada.
+:::
+
+:::cp me
+Criminosos privam um empresário da liberdade e telefonam à família, exigindo dinheiro para soltá-lo. O crime é de
+a) extorsão qualificada pela restrição da liberdade.
+b) roubo com restrição da liberdade.
+c) sequestro e cárcere privado, apenas.
+d) extorsão mediante sequestro.
+e) constrangimento ilegal.
+= D | A liberdade virou condição do resgate, a ser pago por outra pessoa. É a figura do art. 159, com pena maior que a do art. 158, § 3º.
+:::
+
+:::cp ce
+A restrição da liberdade qualifica a extorsão mesmo quando não tem relação com a obtenção da vantagem.
+= E | Errado. O § 3º exige que essa condição seja necessária para a vantagem econômica. Se a privação da liberdade é autônoma, examina-se o crime de sequestro, em concurso.
+:::
+
+:::cp ce
+A extorsão praticada por integrante de milícia privada, no contexto da atuação do grupo, tem a pena aplicada em triplo.
+= C | Certo. É a regra do art. 158, § 4º, incluída pela Lei 15.358/2026, que alcança também organização criminosa e grupo paramilitar.
+:::
