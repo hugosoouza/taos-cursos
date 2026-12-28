@@ -1,0 +1,226 @@
+---
+id: pmd-const-4-a10
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 10
+total: 27
+rotulo: Aula
+titulo: Direitos individuais VIII: propriedade, criações, herança e consumidor
+tempo: 60
+objetivos: Relacionar propriedade e função social ; Diferenciar desapropriação, requisição e expropriação ; Reconhecer os prazos de proteção das criações ; Aplicar a regra de sucessão de bens de estrangeiro
+cobre: 20838-4:10
+---
+# Introdução
+
+A propriedade é o direito que mais gera placa: *"particular, não entre"*, *"vende-se"*, *"cuidado com o cão"*. A Constituição garante a placa e acrescenta uma linha: a propriedade tem **função social**.
+
+Veremos quando o Estado pode **tomar** um bem, quando pode **usá-lo** por um tempo, quem é dono de uma música e o que acontece com a casa de praia de um estrangeiro. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Desapropriação:** indenização **justa, prévia e em dinheiro**, com exceções.
+- **Requisição:** perigo **iminente**, indenização **posterior** e só **se houver dano**.
+- **Expropriação** por droga ou trabalho escravo: **sem** indenização.
+- Pequena propriedade **rural** trabalhada pela família: **impenhorável** por dívida da produção.
+:::
+
+# Propriedade e função social
+
+:::doc Constituição, art. 5º, XXII e XXIII
+XXII - é **garantido** o direito de propriedade;
+[[br]]XXIII - a propriedade **atenderá** a sua **função social**;
+:::
+
+Os dois incisos andam juntos. O proprietário usa, vende e aluga, com respeito ao interesse coletivo.
+
+| Imóvel | Cumpre a função social quando |
+|---|---|
+| **Urbano** | atende às exigências do **plano diretor** (art. 182, § 2º) |
+| **Rural** | há aproveitamento adequado, respeito ao **ambiente**, às relações de **trabalho** e ao **bem-estar** (art. 186) |
+
+:::exemplo O terreno do mato alto
+Um terreno no centro está abandonado há anos, à espera de valorização. A propriedade existe, mas não cumpre a função fixada no plano diretor. O município pode exigir seu aproveitamento, por etapas previstas na Constituição (art. 182, § 4º).
+:::
+
+:::cp ce
+O direito de propriedade é absoluto e não se condiciona ao interesse coletivo.
+= E | Errado. A propriedade atenderá a sua função social (art. 5º, XXIII). O descumprimento pode gerar sanções previstas na própria Constituição.
+:::
+
+# Quando o Estado toma o bem
+
+:::doc Constituição, art. 5º, XXIV
+A lei estabelecerá o procedimento para **desapropriação** por **necessidade** ou **utilidade pública**, ou por **interesse social**, mediante **justa** e **prévia** indenização em **dinheiro**, ressalvados os casos previstos nesta Constituição;
+:::
+
+:::macete JPD
+Indenização **J**usta, **P**révia e em **D**inheiro. As exceções estão no **D**: em alguns casos, paga-se com **títulos**.
+:::
+
+| Desapropriação | Motivo | Pagamento |
+|---|---|---|
+| **Comum** | necessidade, utilidade ou interesse social | **dinheiro** |
+| **Urbana** sancionatória (art. 182, § 4º, III) | imóvel urbano mal aproveitado | títulos da dívida **pública**, em até **10** anos |
+| **Rural** para reforma agrária (art. 184) | imóvel rural sem função social | títulos da dívida **agrária**, em até **20** anos |
+
+Na reforma agrária, as **benfeitorias** úteis e necessárias são pagas em **dinheiro** (art. 184, § 1º). Só a **União** pode desapropriar para esse fim.
+
+:::pegadinha Quem não entra na reforma agrária
+São **insuscetíveis** de desapropriação para reforma agrária a **pequena e média** propriedade rural, desde que o dono não tenha outra, e a propriedade **produtiva** (art. 185).
+:::
+
+:::cp ce
+Na desapropriação para fins de reforma agrária, as benfeitorias úteis e necessárias são indenizadas em dinheiro.
+= C | Certo. É o art. 184, § 1º. O valor da terra é pago em títulos da dívida agrária, resgatáveis em até vinte anos.
+:::
+
+## Expropriação: perder sem receber
+
+:::doc Constituição, art. 243
+As propriedades **rurais e urbanas** de qualquer região do País onde forem localizadas **culturas ilegais de plantas psicotrópicas** ou a exploração de **trabalho escravo** na forma da lei serão **expropriadas** e destinadas à **reforma agrária** e a programas de **habitação popular**, **sem qualquer indenização** ao proprietário e sem prejuízo de outras sanções previstas em lei, observado, no que couber, o disposto no art. 5º.
+:::
+
+O STF admite que o proprietário **afaste** a medida se provar que **não teve culpa**, nem mesmo por falta de vigilância ou por má escolha de quem ocupou o imóvel (**RE 635.336**).
+
+:::pegadinha Urbana também
+Desde a Emenda nº **81/2014**, o art. 243 alcança imóveis **rurais e urbanos** e inclui o **trabalho escravo**. Item restrito a *"glebas rurais"* usa a redação antiga.
+:::
+
+:::exemplo A fazenda alugada
+O dono arrendou a fazenda, e o arrendatário plantou maconha. O dono visitava o imóvel todo mês e nunca denunciou. Dificilmente provará ausência de culpa. Se demonstrar que foi enganado apesar de vigilância cuidadosa, pode **afastar** a expropriação.
+:::
+
+:::cp me
+Imóvel urbano em que se constata a exploração de trabalho escravo, na forma da lei, será
+a) desapropriado, com indenização em títulos da dívida pública.
+b) expropriado, sem indenização ao proprietário.
+c) requisitado, com indenização posterior.
+d) desapropriado, com indenização prévia em dinheiro.
+e) mantido com o proprietário, que pagará apenas multa.
+= B | É o art. 243, que também alcança as culturas ilegais de plantas psicotrópicas. O destino é a reforma agrária ou a habitação popular.
+:::
+
+# Requisição: o uso na emergência
+
+:::doc Constituição, art. 5º, XXV
+No caso de **iminente perigo público**, a autoridade competente poderá **usar** de propriedade particular, assegurada ao proprietário indenização **ulterior**, **se houver dano**;
+:::
+
+| | **Desapropriação** | **Requisição** |
+|---|---|---|
+| **O Estado** | **adquire** o bem | **usa** o bem por um tempo |
+| **Motivo** | necessidade, utilidade ou interesse social | perigo público **iminente** |
+| **Indenização** | **prévia** | **posterior** |
+| **Condição** | sempre, em regra | **só se houver dano** |
+
+:::exemplo A caminhonete e a enchente
+Durante uma enchente, a equipe usa a caminhonete de um morador para retirar crianças. É **requisição**. Se o carro volta inteiro, não há indenização. Se volta com o motor inundado, o Estado paga **depois**.
+:::
+
+:::macete Emergência não espera boleto
+Na requisição, primeiro se **salva**, depois se **paga**, e apenas se algo **quebrar**.
+:::
+
+:::cp ce
+No caso de iminente perigo público, o uso de propriedade particular pela autoridade competente depende de indenização prévia.
+= E | Errado. A indenização é ulterior e só é devida se houver dano (art. 5º, XXV). A prévia é própria da desapropriação.
+:::
+
+# A pequena propriedade rural
+
+:::doc Constituição, art. 5º, XXVI
+A **pequena propriedade rural**, assim definida em lei, desde que **trabalhada pela família**, não será objeto de **penhora** para pagamento de débitos decorrentes de sua **atividade produtiva**, dispondo a lei sobre os meios de financiar o seu desenvolvimento;
+:::
+
+São **três** condições: propriedade rural **pequena**, trabalho da **família** e dívida da **produção**.
+
+O STF estendeu a proteção à pequena propriedade formada por mais de **um terreno**, se forem **contínuos** e a área total for inferior a **quatro** módulos fiscais (**ARE 1.038.507**).
+
+:::cp ce
+A pequena propriedade rural trabalhada pela família não pode ser penhorada para pagar dívida de sua atividade produtiva.
+= C | Certo. O inciso XXVI protege o sustento da família. A definição de pequena propriedade fica a cargo da lei.
+:::
+
+# O que se cria também se protege
+
+| Criação | Proteção | Prazo |
+|---|---|---|
+| **Obra** literária, artística ou científica (XXVII) | direito **exclusivo** do autor, transmissível aos **herdeiros** pelo tempo que a lei fixar | vida do autor, mais **70** anos (Lei nº 9.610/1998, art. 41) |
+| **Invenção** (XXIX) | privilégio **temporário** | **20** anos do depósito (Lei nº 9.279/1996, art. 40) |
+| **Modelo de utilidade** | privilégio temporário | **15** anos do depósito |
+| **Marca** | propriedade | **10** anos, **prorrogáveis** (art. 133) |
+
+O inciso **XXVIII** protege ainda a participação **individual** em obras **coletivas** e a reprodução da **imagem** e da **voz** humanas, inclusive no **esporte**.
+
+:::pegadinha Temporário para o invento
+O privilégio do **inventor** é **temporário**, nunca vitalício. Vencido o prazo, qualquer um pode fabricar. O item *"privilégio permanente"* está errado.
+:::
+
+:::cp ce
+A lei assegurará aos autores de inventos industriais privilégio permanente para sua utilização.
+= E | Errado. O inciso XXIX fala em privilégio temporário. A patente de invenção dura vinte anos, contados do depósito.
+:::
+
+# Herança e consumidor
+
+- **XXX:** é garantido o direito de **herança**.
+- **XXXII:** o Estado promoverá, **na forma da lei**, a defesa do **consumidor**.
+
+:::doc Constituição, art. 5º, XXXI
+A sucessão de bens de **estrangeiros situados no País** será regulada pela lei **brasileira** em benefício do **cônjuge** ou dos **filhos brasileiros**, sempre que não lhes seja **mais favorável** a lei pessoal do *de cujus*;
+:::
+
+*De cujus* é a pessoa falecida. A regra em uma frase: aplica-se a lei **mais favorável** ao cônjuge ou aos filhos **brasileiros**.
+
+:::exemplo A casa do estrangeiro em Pirenópolis
+Um estrangeiro morre e deixa uma casa em Goiás, esposa e filha brasileiras. A lei brasileira dá a elas metade; a do país dele daria tudo. Aplica-se a **estrangeira**, por ser mais favorável. Se fosse o contrário, a **brasileira**.
+:::
+
+:::cp me
+A sucessão de bens de estrangeiro situados no Brasil será regulada
+a) pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, salvo se a lei pessoal do falecido lhes for mais favorável.
+b) sempre pela lei brasileira.
+c) sempre pela lei do país de origem do falecido.
+d) pela lei escolhida pelo inventariante.
+e) por tratado, vedada a aplicação de lei interna.
+= A | É o art. 5º, XXXI. O critério é proteger os familiares brasileiros com a norma que mais os beneficie.
+:::
+
+# Resumo em pontos-chave
+
+- **Propriedade:** garantida, com função social.
+- **Desapropriação:** justa, prévia e em dinheiro, em regra.
+- **Títulos:** 10 anos na urbana e 20 na agrária.
+- **Expropriação:** droga e trabalho escravo, sem indenização.
+- **Requisição:** perigo iminente; paga depois, se houver dano.
+- **Invento:** privilégio temporário.
+- **Sucessão:** lei mais favorável à família brasileira.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+Equipe policial usa veículo particular para socorrer vítimas de desabamento e o devolve sem dano. Nesse caso, o proprietário
+a) tem direito a indenização prévia em dinheiro.
+b) perde a propriedade do veículo.
+c) recebe indenização em títulos públicos.
+d) não tem direito a indenização, pois não houve dano.
+e) só recebe o veículo de volta por ordem judicial.
+= D | Trata-se de requisição (art. 5º, XXV). A indenização é posterior e depende da existência de dano.
+:::
+
+:::cp ce
+O direito do autor sobre a obra é transmissível aos herdeiros pelo tempo que a lei fixar.
+= C | Certo. É o inciso XXVII. A lei fixou setenta anos, contados de 1º de janeiro do ano seguinte ao da morte do autor.
+:::
+
+:::cp ce
+O Distrito Federal pode desapropriar imóvel rural improdutivo para fins de reforma agrária.
+= E | Errado. Essa desapropriação compete à União (art. 184). O DF pode desapropriar por necessidade, utilidade pública ou interesse social, para outros fins.
+:::

@@ -1,0 +1,240 @@
+---
+id: pmd-const-4-a09
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 09
+total: 27
+rotulo: Aula
+titulo: Direitos individuais VII: reunião e associação
+tempo: 60
+objetivos: Listar os requisitos do direito de reunião ; Diferenciar aviso prévio e autorização ; Aplicar as regras de criação, suspensão e dissolução de associações ; Reconhecer as restrições dos militares
+cobre: 20838-4:9
+---
+# Introdução
+
+Brasília é a capital das manifestações. Quem servir na PMDF vai conhecer a Esplanada dos Ministérios em dia de festa, de marcha e de fúria. Convém saber de cor o que a Constituição garante a quem está do outro lado da grade.
+
+São dois assuntos: a **reunião**, que é um encontro passageiro, e a **associação**, que é uma união para durar. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Reunião: pacífica, **sem armas**, em local **aberto ao público**.
+- **Não** depende de autorização. Exige **aviso prévio**.
+- Associação só é **dissolvida** com decisão judicial **transitada em julgado**.
+- **Suspender** atividades exige decisão judicial, sem trânsito.
+:::
+
+# O direito de reunião
+
+:::doc Constituição, art. 5º, XVI
+Todos podem reunir-se **pacificamente**, **sem armas**, em locais **abertos ao público**, **independentemente de autorização**, desde que não **frustrem outra reunião** anteriormente convocada para o mesmo local, sendo apenas exigido **prévio aviso** à autoridade competente;
+:::
+
+| Requisito | Significado |
+|---|---|
+| **Pacífica** | sem violência |
+| **Sem armas** | ninguém armado entre os participantes |
+| Local **aberto ao público** | praça, rua, parque |
+| Não frustrar **outra** reunião | quem marcou antes tem preferência |
+| **Aviso** prévio | comunicação à autoridade |
+
+:::macete PALA
+**P**acífica, sem **A**rmas, em **L**ocal aberto ao público e com **A**viso. Reunião boa cabe na **PALA**.
+:::
+
+A reunião protegida tem **finalidade** e é **temporária**. Vale parada ou em movimento, como a **passeata** e a **carreata**.
+
+:::pegadinha Aviso não é pedido
+O grupo **comunica**, e a autoridade se **organiza**: trânsito, ambulância, policiamento. A autoridade **não** defere nem indefere. Item com as palavras *"mediante autorização"* está errado.
+:::
+
+:::pegadinha Um armado no meio da multidão
+Se **uma** pessoa leva faca, a polícia age contra **ela**. A reunião dos demais continua protegida. A dispersão geral só se justifica se o ato perder o caráter pacífico.
+:::
+
+:::cp ce
+O direito de reunião em locais abertos ao público depende de autorização prévia da autoridade competente.
+= E | Errado. O inciso XVI dispensa autorização. Exige-se apenas aviso prévio, para que o poder público se organize.
+:::
+
+## O que o STF disse
+
+:::juris STF, RE 806.339 (Tema 855)
+A exigência de aviso prévio é satisfeita com a **veiculação de informação** que permita ao poder público zelar para que o direito seja exercido de forma **pacífica** ou para que não frustre outra reunião no mesmo local.
+:::
+
+Não há **forma** obrigatória. Uma convocação amplamente divulgada pode cumprir a função do aviso. A falta de ofício carimbado, sozinha, não torna a reunião ilegal.
+
+O **Distrito Federal** protagonizou outro caso. Um decreto de 1999 proibia **carros de som** em manifestações na Praça dos Três Poderes, na Esplanada e na Praça do Buriti. O STF declarou a proibição **inconstitucional** (**ADI 1.969**): reunião sem voz é reunião pela metade.
+
+:::exemplo Duas marchas, uma avenida
+O grupo A convocou ato para sábado, às 9h, na Esplanada. O grupo B, rival, chama o seu para o mesmo local e hora, dias depois. A preferência é do **A**. O poder público pode indicar outro espaço ao B, que não fica impedido de se manifestar.
+:::
+
+:::cp ce
+Para o STF, a falta de comunicação formal por ofício torna ilícita, por si só, a manifestação pública.
+= E | Errado. No Tema 855, entendeu-se que basta a veiculação de informação que permita ao poder público atuar. Não se exige forma determinada.
+:::
+
+:::cp me
+Decreto distrital que proíbe, de modo geral, carros de som em manifestações na Esplanada dos Ministérios
+a) viola o direito de reunião, segundo o STF.
+b) é válido, por proteger o sossego dos órgãos públicos.
+c) é válido, porque o Distrito Federal pode exigir autorização.
+d) só seria inválido se atingisse partidos políticos.
+e) é matéria sem relação com direitos fundamentais.
+= A | Foi o que se decidiu na ADI 1.969. A vedação ampla esvaziava a finalidade das manifestações.
+:::
+
+## Quando a reunião pode ser restringida
+
+| Situação | Base | Restrição |
+|---|---|---|
+| **Estado de defesa** | art. 136, § 1º, I, *a* | reunião pode ser **restringida**, ainda que dentro de associações |
+| **Estado de sítio** (art. 137, I) | art. 139, IV | **suspensão** da liberdade de reunião |
+
+Fora dessas hipóteses, a polícia **acompanha** e protege. Força, só na medida do necessário para conter violência.
+
+:::cp ce
+Na vigência do estado de defesa, a Constituição admite restrições ao direito de reunião.
+= C | Certo. É o art. 136, § 1º, I, *a*. A restrição pode alcançar até a reunião exercida no seio das associações.
+:::
+
+# O direito de associação
+
+:::doc Constituição, art. 5º, XVII a XXI
+XVII - é **plena** a liberdade de associação para fins **lícitos**, vedada a de caráter **paramilitar**;
+[[br]]XVIII - a criação de **associações** e, na forma da lei, a de **cooperativas** independem de autorização, sendo **vedada a interferência estatal** em seu funcionamento;
+[[br]]XIX - as associações só poderão ser compulsoriamente **dissolvidas** ou ter suas atividades **suspensas** por decisão **judicial**, exigindo-se, no **primeiro** caso, o **trânsito em julgado**;
+[[br]]XX - **ninguém** poderá ser compelido a associar-se ou a **permanecer** associado;
+[[br]]XXI - as entidades associativas, quando **expressamente autorizadas**, têm legitimidade para **representar** seus filiados judicial ou extrajudicialmente;
+:::
+
+| | **Reunião** | **Associação** |
+|---|---|---|
+| **Duração** | **passageira** | **estável** |
+| **Exige** | aviso prévio | nada, além de fim lícito |
+| **Exemplo** | passeata | clube, associação de moradores |
+
+:::pegadinha Paramilitar
+**Paramilitar** é o grupo privado organizado à moda **militar**: hierarquia, treinamento, uniforme e armas, fora do controle do Estado. A **milícia** é o exemplo. A vedação alcança o grupo ainda que seus integrantes digam defender a vizinhança.
+:::
+
+## Dissolver e suspender
+
+| Medida | Decisão judicial | Trânsito em julgado |
+|---|---|---|
+| **Suspender** as atividades | **sim** | **não** |
+| **Dissolver** compulsoriamente | **sim** | **sim** |
+
+:::macete Dissolver é definitivo
+**D**issolver é **d**efinitivo, e por isso espera a decisão **d**efinitiva. Suspender é provisório: basta decisão judicial, inclusive **liminar**.
+:::
+
+:::exemplo A torcida organizada
+Após brigas graves, um juiz **suspende** por liminar as atividades de uma torcida constituída como associação. É possível. **Extinguir** a torcida exige sentença de que não caiba mais recurso. O secretário de Segurança não pode fazer nem uma coisa nem outra por portaria.
+:::
+
+:::cp me
+As atividades de uma associação podem ser suspensas
+a) por ato administrativo motivado.
+b) somente por decisão judicial transitada em julgado.
+c) por decisão do Ministério Público.
+d) por decreto do chefe do Poder Executivo.
+e) por decisão judicial, ainda que não transitada em julgado.
+= E | O trânsito em julgado só é exigido para a dissolução compulsória (art. 5º, XIX). Ato administrativo não serve para nenhuma das duas.
+:::
+
+:::cp ce
+A criação de associação depende de autorização do Estado, que pode intervir em seu funcionamento.
+= E | Errado. O inciso XVIII dispensa autorização e veda a interferência estatal no funcionamento.
+:::
+
+## Entrar e sair
+
+Ninguém é obrigado a entrar nem a **ficar**. Para o STF, é inconstitucional condicionar a **desfiliação** ao pagamento de multa ou à quitação de débito relativo a benefício obtido por meio da associação (**RE 820.823**). A dívida pode ser **cobrada** pelos meios próprios, sem prender o associado.
+
+## Representar ou substituir
+
+| | **Representação** (XXI) | **Substituição** (LXX) |
+|---|---|---|
+| **Ação** | ações em geral | mandado de segurança **coletivo** |
+| **Autorização** dos filiados | **expressa** | **dispensada** (Súmula **629**) |
+| **Em nome de quem** | em nome dos **filiados** | em nome **próprio**, na defesa de direito alheio |
+
+Para o STF, a autorização genérica do **estatuto** não basta na representação. É preciso autorização **individual** ou deliberada em **assembleia** (**RE 573.232**).
+
+:::macete Coletivo não pede licença
+Mandado de segurança **coletivo**: sem autorização. **Ação comum** em nome dos filiados: com autorização **expressa**.
+:::
+
+:::cp ce
+A impetração de mandado de segurança coletivo por entidade de classe em favor dos associados independe da autorização destes.
+= C | Certo. É a Súmula 629 do STF. Trata-se de substituição processual, diferente da representação do art. 5º, XXI.
+:::
+
+# E os militares
+
+:::doc Constituição, art. 142, § 3º, IV e V
+IV - ao militar são **proibidas** a **sindicalização** e a **greve**;
+[[br]]V - o militar, **enquanto em serviço ativo**, não pode estar **filiado a partidos políticos**;
+:::
+
+As regras alcançam os policiais militares por força do art. **42**, § 1º.
+
+| Conduta do policial militar | É possível |
+|---|---|
+| Filiar-se a **associação** de praças | **sim** |
+| Filiar-se a **sindicato** | **não** |
+| Fazer **greve** | **não** |
+| Participar de clube ou igreja | **sim** |
+
+O STF estendeu a proibição de greve a **todos** os servidores que atuam **diretamente** na segurança pública, inclusive policiais civis (**ARE 654.432**).
+
+:::pegadinha Associação não é sindicato
+A associação de policiais é lícita e pode impetrar mandado de segurança coletivo. O que ela **não** pode é agir como sindicato e comandar **paralisação**. Item que proíbe o militar de *"associar-se"* em geral está errado.
+:::
+
+:::cp ce
+Ao policial militar é proibido integrar qualquer associação, por força da vedação à sindicalização.
+= E | Errado. A Constituição proíbe a sindicalização e a greve. A participação em associação lícita é permitida.
+:::
+
+# Resumo em pontos-chave
+
+- **Reunião:** pacífica, sem armas, em local aberto, com aviso.
+- **Autorização:** não é exigida.
+- **Aviso:** sem forma determinada, segundo o STF.
+- **Associação:** fim lícito e sem caráter paramilitar.
+- **Suspensão:** decisão judicial.
+- **Dissolução:** decisão judicial transitada em julgado.
+- **Militar:** pode associar-se; não pode sindicalizar-se nem fazer greve.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+É vedada a associação de caráter paramilitar, ainda que seus integrantes declarem finalidade de proteção da comunidade.
+= C | Certo. O inciso XVII proíbe a associação paramilitar. A finalidade declarada não afasta a vedação.
+:::
+
+:::cp me
+Constitui requisito do direito de reunião
+a) autorização da polícia militar.
+b) realização em local fechado.
+c) registro em cartório.
+d) não frustrar outra reunião anteriormente convocada para o mesmo local.
+e) número mínimo de participantes.
+= D | É o que diz o art. 5º, XVI, ao lado do caráter pacífico, da ausência de armas e do aviso prévio.
+:::
+
+:::cp ce
+É constitucional exigir que o associado pague multa como condição para se desligar da associação.
+= E | Errado. No RE 820.823, o STF considerou inconstitucional essa condição. Ninguém pode ser compelido a permanecer associado (art. 5º, XX).
+:::

@@ -1,0 +1,238 @@
+---
+id: pmd-const-4-a02
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 02
+total: 27
+rotulo: Aula
+titulo: Teoria geral II: titulares, eficácia, limites e tratados
+tempo: 60
+objetivos: Identificar os titulares dos direitos fundamentais ; Diferenciar eficácia vertical e horizontal ; Reconhecer os quatro status de Jellinek ; Aplicar os §§ 1º a 4º do art. 5º e a hierarquia dos tratados
+cobre: 20838-4:2
+---
+# Introdução
+
+O turista chileno preso em Taguatinga tem direito a habeas corpus. O clube que expulsa um sócio precisa ouvi-lo antes. Um tratado internacional impediu a prisão do depositário infiel, embora ela continue escrita na Constituição.
+
+Três situações diferentes, uma mesma aula: **quem** tem direitos fundamentais, **contra quem** valem, **até onde** vão e **que lugar** os tratados ocupam. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Estrangeiro **de passagem** também é titular.
+- **Horizontal:** entre **particulares**.
+- Normas de direitos fundamentais têm aplicação **imediata** (§ 1º).
+- Tratado de direitos humanos: rito de **emenda** (§ 3º) ou, sem ele, **supralegal**.
+:::
+
+# Quem são os titulares
+
+:::doc Constituição, art. 5º, caput
+Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos **brasileiros** e aos **estrangeiros residentes** no País a inviolabilidade do direito à **vida**, à **liberdade**, à **igualdade**, à **segurança** e à **propriedade**, nos termos seguintes:
+:::
+
+O texto fala em estrangeiros **residentes**. O STF interpreta a regra de forma ampla: o estrangeiro **em trânsito**, sem residência no Brasil, também é protegido.
+
+| Pessoa | É titular |
+|---|---|
+| Brasileiro nato ou naturalizado | **sim** |
+| Estrangeiro residente | **sim** |
+| Estrangeiro **não** residente | **sim**, segundo o STF |
+| **Pessoa jurídica** | **sim**, no que for **compatível** com sua natureza |
+
+:::exemplo O turista na delegacia
+Um turista é preso sem flagrante e sem ordem judicial. Pode impetrar habeas corpus, ainda que esteja no Brasil há dois dias e volte para casa na sexta-feira.
+:::
+
+:::exemplo A empresa e seus direitos
+A empresa tem propriedade, nome, imagem e direito ao devido processo. **Não** tem liberdade de locomoção: não pode ser **paciente** de habeas corpus. Para o STJ, a pessoa jurídica pode sofrer dano **moral** (Súmula 227).
+:::
+
+:::pegadinha Nem todo direito é de todos
+Alguns pedem condição especial. A **ação popular** é do **cidadão**, em gozo dos direitos políticos. O **voto** é do eleitor. Item que estende todos os direitos a qualquer estrangeiro também erra.
+:::
+
+:::cp ce
+Segundo o STF, o estrangeiro que está no Brasil apenas de passagem não pode se valer dos direitos e garantias do art. 5º.
+= E | Errado. Embora o caput mencione os residentes, a proteção alcança também quem está em trânsito. Ele pode, por exemplo, impetrar habeas corpus.
+:::
+
+:::cp me
+Sobre a titularidade dos direitos fundamentais pelas pessoas jurídicas, é correto afirmar que elas
+a) não são titulares de nenhum direito fundamental.
+b) são titulares dos mesmos direitos das pessoas físicas, sem exceção.
+c) podem ser pacientes em habeas corpus.
+d) só têm proteção quando pertencem ao poder público.
+e) podem ser titulares dos direitos compatíveis com sua natureza.
+= E | Propriedade, imagem e devido processo são exemplos. A liberdade de locomoção é incompatível com a natureza da pessoa jurídica.
+:::
+
+# Contra quem os direitos valem
+
+| Eficácia | Relação | Exemplo |
+|---|---|---|
+| **Vertical** | **Estado** e particular | a polícia e o morador |
+| **Horizontal** | particular e **particular** | o clube e o sócio |
+| **Diagonal** | particulares em **desequilíbrio** | o empregador e o empregado |
+
+:::juris STF, RE 201.819
+A União Brasileira de Compositores excluiu um sócio **sem** direito de defesa. O STF anulou a exclusão: os direitos fundamentais, entre eles a **ampla defesa** e o contraditório, vinculam também as relações entre **particulares**.
+:::
+
+:::macete A régua explica
+**Vertical:** o Estado em cima, você embaixo. **Horizontal:** duas pessoas no mesmo nível. **Diagonal:** no papel as duas são iguais, mas uma está mais alta.
+:::
+
+:::cp ce
+A exclusão de sócio de associação privada pode ocorrer sem direito de defesa, porque os direitos fundamentais só vinculam o Estado.
+= E | Errado. No RE 201.819, o STF reconheceu a eficácia horizontal dos direitos fundamentais e exigiu ampla defesa e contraditório.
+:::
+
+# Os quatro status de Jellinek
+
+Georg **Jellinek** descreveu quatro posições do indivíduo diante do Estado:
+
+| Status | O indivíduo | Exemplo |
+|---|---|---|
+| **Passivo** | tem **deveres** | votar, se obrigatório; prestar serviço militar |
+| **Negativo** | tem espaço **livre** do Estado | liberdade de crença |
+| **Positivo** | pode **exigir** atuação | saúde, educação |
+| **Ativo** | **participa** das decisões | votar e ser votado |
+
+:::macete PANP: cada letra, uma frase
+**Passivo:** *eu obedeço*. **Ativo:** *eu decido*. **Negativo:** *não me incomode*. **Positivo:** *preciso de você*.
+:::
+
+:::pegadinha Voto em dois lugares
+O **direito** de votar é status **ativo**. O **dever** de votar, para quem é obrigado, é status **passivo**. Leia qual lado o enunciado destacou.
+:::
+
+:::cp me
+Na teoria de Jellinek, a posição do indivíduo que pode exigir do Estado prestações como saúde e educação corresponde ao status
+a) negativo.
+b) passivo.
+c) ativo.
+d) positivo.
+e) neutro.
+= D | O indivíduo pede uma atuação estatal. No status negativo, pede abstenção, e no ativo, participa da vontade política.
+:::
+
+# Restringir tem regra
+
+A lei pode limitar direitos, mas a limitação também tem **limites**. A doutrina chama isso de **limites dos limites**:
+
+1. preservar o **núcleo essencial** do direito;
+2. respeitar a **proporcionalidade**;
+3. ser clara, **geral** e abstrata, sem perseguir alguém.
+
+A **proporcionalidade** se testa em três perguntas:
+
+| Etapa | Pergunta |
+|---|---|
+| **Adequação** | a medida **serve** para o fim? |
+| **Necessidade** | existe meio **menos** gravoso e igualmente eficaz? |
+| **Proporcionalidade em sentido estrito** | o ganho **compensa** o sacrifício? |
+
+:::exemplo A manifestação bloqueada
+Um grupo protesta na calçada, em paz. Dispersar com bala de borracha é desproporcional: havia meio menos gravoso, como orientar o trânsito. A medida falha já na **necessidade**.
+:::
+
+A Constituição pode exigir lei de dois modos:
+
+- **Reserva legal simples:** manda a lei tratar do assunto, sem dizer como. Exemplo: assistência religiosa *"nos termos da lei"* (VII).
+- **Reserva legal qualificada:** já fixa a **finalidade** ou condição. Exemplo: interceptação telefônica para **investigação criminal** ou instrução processual **penal** (XII).
+
+:::cp ce
+Na reserva legal qualificada, a Constituição autoriza a lei a restringir o direito e já estabelece condições ou finalidades para a restrição.
+= C | Certo. É o caso da interceptação telefônica, admitida para investigação criminal ou instrução processual penal (art. 5º, XII).
+:::
+
+# Os quatro parágrafos do art. 5º
+
+:::doc Constituição, art. 5º, §§ 1º a 4º
+§ 1º As normas definidoras dos direitos e garantias fundamentais têm **aplicação imediata**.
+[[br]]§ 2º Os direitos e garantias expressos nesta Constituição **não excluem outros** decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.
+[[br]]§ 3º Os tratados e convenções internacionais sobre **direitos humanos** que forem aprovados, em **cada Casa** do Congresso Nacional, em **dois turnos**, por **três quintos** dos votos dos respectivos membros, serão equivalentes às **emendas constitucionais**.
+[[br]]§ 4º O Brasil se submete à jurisdição de **Tribunal Penal Internacional** a cuja criação tenha manifestado adesão.
+:::
+
+- **§ 1º:** aplicação **imediata** não é o mesmo que eficácia **plena**. Algumas normas ainda pedem lei para produzir todos os efeitos.
+- **§ 2º:** o rol é **aberto**, exemplificativo. Há direitos fundamentais fora do art. 5º e fora do Título II.
+- **§ 4º:** o Tribunal Penal Internacional foi criado pelo **Estatuto de Roma**, promulgado no Brasil pelo Decreto nº **4.388/2002**.
+
+:::cp ce
+O rol de direitos e garantias do art. 5º é taxativo, de modo que não se admitem outros direitos fundamentais.
+= E | Errado. O § 2º diz o contrário: os direitos expressos não excluem outros decorrentes do regime, dos princípios e dos tratados.
+:::
+
+# Onde ficam os tratados
+
+| Tratado | Posição |
+|---|---|
+| Direitos humanos, **com** o rito do § 3º | **emenda** constitucional |
+| Direitos humanos, **sem** o rito | **supralegal**: abaixo da Constituição e acima das leis |
+| **Outros** assuntos | lei **ordinária**, em regra |
+
+Já foram aprovados com força de **emenda**:
+
+- a **Convenção sobre os Direitos das Pessoas com Deficiência** e seu Protocolo Facultativo;
+- o **Tratado de Marraqueche**, sobre acesso a livros por pessoas cegas;
+- a **Convenção Interamericana contra o Racismo**.
+
+:::juris Súmula Vinculante 25
+É **ilícita** a prisão civil de depositário **infiel**, qualquer que seja a modalidade do depósito.
+:::
+
+O caminho até a súmula é uma aula de hierarquia. A Constituição ainda **menciona** a prisão do depositário (LXVII). O **Pacto de San José da Costa Rica** só admite a prisão por **alimentos**. Como o Pacto é **supralegal**, ele paralisou as **leis** que regulavam a prisão do depositário (**RE 466.343**). Sem lei aplicável, não há como prender.
+
+:::pegadinha O Pacto não revogou a Constituição
+O Pacto de San José foi incorporado em **1992**, sem o rito do § 3º, que só surgiu em **2004**. Ele é **supralegal** e **não** alterou o texto do inciso LXVII. O efeito foi sobre as **leis** abaixo dele.
+:::
+
+:::cp me
+A Convenção Americana sobre Direitos Humanos, incorporada antes da Emenda Constitucional nº 45/2004, tem, segundo o STF, hierarquia
+a) de emenda constitucional.
+b) supralegal.
+c) de lei ordinária.
+d) de lei complementar.
+e) superior à da Constituição.
+= B | É a posição firmada no RE 466.343. Só o rito do art. 5º, § 3º, dá ao tratado força de emenda.
+:::
+
+# Resumo em pontos-chave
+
+- **Titulares:** brasileiros, estrangeiros, mesmo em trânsito, e pessoas jurídicas, no que couber.
+- **Vertical:** Estado. **Horizontal:** particulares.
+- **Jellinek:** passivo, ativo, negativo e positivo.
+- **Proporcionalidade:** adequação, necessidade e sentido estrito.
+- **§ 1º:** aplicação imediata. **§ 2º:** rol aberto.
+- **§ 3º:** dois turnos e três quintos.
+- **Sem o rito:** supralegal.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A subprova da proporcionalidade que pergunta se existe outro meio menos gravoso e igualmente eficaz é a
+a) adequação.
+b) legalidade.
+c) necessidade.
+d) proporcionalidade em sentido estrito.
+e) finalidade.
+= C | A adequação verifica se o meio serve ao fim, e a proporcionalidade em sentido estrito compara ganhos e perdas.
+:::
+
+:::cp ce
+Tratado sobre comércio de grãos aprovado em dois turnos, por três quintos de cada Casa, equivale a emenda constitucional.
+= E | Errado. O § 3º do art. 5º só se aplica a tratados sobre direitos humanos. O assunto faz parte da exigência.
+:::
+
+:::cp ce
+É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito.
+= C | Certo. É a Súmula Vinculante 25. A única prisão civil hoje admitida é a do devedor voluntário e inescusável de alimentos.
+:::

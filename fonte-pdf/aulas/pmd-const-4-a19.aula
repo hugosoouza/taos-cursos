@@ -1,0 +1,229 @@
+---
+id: pmd-const-4-a19
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 19
+total: 27
+rotulo: Aula
+titulo: Remédios constitucionais IV: habeas data
+tempo: 60
+objetivos: Identificar as finalidades do habeas data ; Exigir a recusa administrativa prévia ; Diferenciar habeas data de mandado de segurança e de acesso à informação ; Conhecer o procedimento da Lei 9.507
+cobre: 20838-4:19
+---
+# Introdução
+
+O cadastro diz que Marcos tem uma dívida que nunca teve, um endereço onde nunca morou e uma punição que nunca recebeu. Ele pede para ver o registro, e o atendente responde que não pode. O remédio para essa conversa tem nome em latim: **habeas data**, "que tenhas os dados".
+
+São poucas regras: para que serve, de quem são os dados e o que fazer antes de ir ao juiz. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Só para dados da **pessoa do impetrante**.
+- **Conhecer**, **retificar** e, pela lei, **anotar explicação**.
+- Exige **recusa** administrativa ou demora: Súmula **2** do STJ.
+- É **gratuito**, mas **precisa de advogado**.
+:::
+
+# O texto e as três finalidades
+
+:::doc Constituição, art. 5º, LXXII
+Conceder-se-á *habeas-data*: a) para assegurar o **conhecimento** de informações relativas à **pessoa do impetrante**, constantes de registros ou bancos de dados de entidades **governamentais** ou de **caráter público**; b) para a **retificação** de dados, quando não se prefira fazê-lo por processo **sigiloso**, judicial ou administrativo;
+:::
+
+A Lei nº **9.507/1997** acrescentou a terceira (art. **7º**, III):
+
+| Finalidade | Base | Exemplo |
+|---|---|---|
+| **Conhecer** | Constituição | saber o que consta de sua ficha |
+| **Retificar** | Constituição | corrigir punição que não existiu |
+| **Anotar** contestação ou explicação sobre dado **verdadeiro**, mas **justificável** | **lei** | registrar que a dívida está em discussão judicial |
+
+:::macete CRA
+**C**onhecer, **R**etificar, **A**notar. As duas primeiras estão na **Constituição**. O **A** foi **a**crescentado pela lei.
+:::
+
+:::pegadinha Segundo a Constituição, são duas
+Item que atribui à **Constituição** a anotação de explicação está errado. Item que a nega **por completo** também está: ela existe na **lei**.
+:::
+
+:::cp ce
+O habeas data serve para retificar dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo.
+= C | Certo. É a alínea b do inciso LXXII. O interessado escolhe entre o habeas data e o processo sigiloso.
+:::
+
+# Dados de quem
+
+O habeas data protege informação sobre a **própria pessoa** que pede.
+
+| Pedido | Cabe habeas data |
+|---|---|
+| Dados sobre **mim** em cadastro público | **sim** |
+| Dados sobre o meu **vizinho** | **não** |
+| Quanto a prefeitura gastou em uma **obra** | **não** |
+| Dados fiscais da **própria empresa**, pedidos por ela | **sim** |
+
+- **Impetrante:** pessoa **física ou jurídica**, brasileira ou estrangeira.
+- **Família do falecido:** a jurisprudência admite o pedido do cônjuge e dos herdeiros sobre dados do **morto**, como exceção.
+
+:::juris STF, RE 673.707 (Tema 582)
+O habeas data é a garantia constitucional adequada para a obtenção, pelo próprio **contribuinte**, dos dados sobre o pagamento de **tributos** constantes de sistemas de apoio à arrecadação dos órgãos da administração **fazendária**.
+:::
+
+:::exemplo Pai preocupado
+Um pai quer saber, por habeas data, o que consta do cadastro policial do **filho adulto**. O pedido não cabe: a informação não é **do impetrante**. O filho é quem pode pedi-la.
+:::
+
+:::cp me
+Cabe habeas data para
+a) conhecer informações sobre terceiro investigado.
+b) obter cópia de contrato de obra pública.
+c) obter certidão de tempo de serviço negada pelo órgão.
+d) questionar lei em tese.
+e) conhecer informações sobre a pessoa do impetrante em banco de dados público.
+= E | É a alínea a do inciso LXXII. Contratos são pedidos pela Lei de Acesso à Informação, e a certidão negada se resolve por mandado de segurança.
+:::
+
+# Contra quem
+
+Contra quem guarda o registro: entidades **governamentais** ou de **caráter público**.
+
+:::doc Lei nº 9.507/1997, art. 1º, parágrafo único
+Considera-se de **caráter público** todo registro ou banco de dados contendo informações que **sejam ou que possam ser transmitidas a terceiros** ou que **não sejam de uso privativo** do órgão ou entidade produtora ou depositária das informações.
+:::
+
+| Banco de dados | Caráter público |
+|---|---|
+| Cadastro de um órgão do governo | governamental: **sim** |
+| **Serviço de proteção ao crédito** | **sim**, embora a empresa seja **privada** |
+| Ficha interna de funcionários, de uso só da empresa | **não** |
+
+:::pegadinha Privado que é público
+O serviço de proteção ao crédito é mantido por empresa **privada**. Como repassa informações a **terceiros**, tem **caráter público** (Código de Defesa do Consumidor, art. 43, § 4º). Cabe habeas data.
+:::
+
+:::cp ce
+Não cabe habeas data contra serviço de proteção ao crédito mantido por empresa privada.
+= E | Errado. O que importa é o caráter público do banco de dados, e não a natureza de quem o mantém. As informações são transmitidas a terceiros.
+:::
+
+# Primeiro peça, depois processe
+
+O habeas data exige que o interessado **já tenha pedido** ao órgão e recebido um **não**, ou silêncio.
+
+:::juris STJ, Súmula 2
+Não cabe o *habeas data* (CF, art. 5º, LXXII, letra "a") se **não houve recusa** de informações por parte da autoridade administrativa.
+:::
+
+A petição inicial deve provar (Lei nº 9.507/1997, art. **8º**, parágrafo único):
+
+| Pedido feito | Recusa ou demora superior a |
+|---|---|
+| **Acesso** à informação | **10 dias** |
+| **Retificação** | **15 dias** |
+| **Anotação** | **15 dias** |
+
+:::macete 10 para ver, 15 para mexer
+**Ver** o dado: **dez** dias. **Mexer** no registro, para corrigir ou anotar: **quinze**.
+:::
+
+:::exemplo Direto ao juiz
+Lucas desconfia de erro em seu cadastro e impetra habeas data no mesmo dia, sem ter pedido nada ao órgão. Falta **interesse de agir**: ninguém lhe negou coisa alguma.
+:::
+
+:::pegadinha Exceção à regra do acesso direto
+Em geral, não é preciso passar pela Administração antes de ir ao juiz (XXXV). O habeas data exige a **recusa**, mas não o **esgotamento** da via administrativa. Um pedido negado ou sem resposta basta.
+:::
+
+:::cp ce
+A impetração de habeas data depende da prova da recusa ou da demora do órgão em atender ao pedido.
+= C | Certo. É o que exigem a Súmula 2 do STJ e o art. 8º, parágrafo único, da Lei nº 9.507/1997. O STF adota o mesmo entendimento.
+:::
+
+:::cp ce
+O interessado deve esgotar todos os recursos administrativos antes de impetrar habeas data.
+= E | Errado. Basta a recusa, ou a falta de resposta no prazo legal. Nenhuma norma exige que se percorram todas as instâncias administrativas.
+:::
+
+# Como corre o processo
+
+- É **gratuito**: tanto o procedimento administrativo quanto a ação (art. 21).
+- **Exige advogado**, ao contrário do habeas corpus.
+- A autoridade presta informações em **10 dias** (art. 9º).
+- Tem **prioridade** sobre os demais processos, **exceto** habeas corpus e mandado de segurança (art. 19).
+- **Não** há prazo decadencial como o dos 120 dias.
+- Se negado sem exame do **mérito**, pode ser **renovado** (art. 18).
+
+:::macete Fila do cartório
+**HC** em primeiro, **MS** em seguida, **HD** depois. A lei manda o habeas data esperar só esses dois.
+:::
+
+:::pegadinha Gratuito não é sem advogado
+Os dois *habeas* são **gratuitos** (LXXVII). Só o **corpus** dispensa **advogado**. O item junta as duas ideias para enganar.
+:::
+
+:::cp me
+Assinale a afirmação correta sobre o habeas data.
+a) É gratuito e dispensa advogado.
+b) Deve ser impetrado em até 120 dias da recusa.
+c) Tem prioridade sobre todos os outros processos.
+d) É gratuito e exige a representação por advogado.
+e) É privativo de brasileiros.
+= D | A gratuidade está no art. 5º, LXXVII. A dispensa de advogado é própria do habeas corpus, que também tem prioridade sobre o habeas data.
+:::
+
+# Qual é o caminho
+
+| Situação | Caminho |
+|---|---|
+| Dado **sobre mim** negado | **habeas data** |
+| **Certidão** negada | **mandado de segurança** |
+| Informação de interesse **geral** negada, como gastos e contratos | pedido pela **Lei de Acesso à Informação**; persistindo a negativa, **mandado de segurança** |
+| Acesso a autos de **processo administrativo** negado | **mandado de segurança**, em regra |
+
+:::exemplo Três balcões
+**Rita** quer ver sua ficha funcional: habeas data. **Rui** quer a certidão do que consta nela, para levar a outro órgão: mandado de segurança. **Raquel** quer saber quanto o órgão gastou em diárias: Lei de Acesso à Informação.
+:::
+
+:::cp ce
+Negada a certidão para defesa de direito, o remédio adequado é o mandado de segurança.
+= C | Certo. O direito violado é o de obter certidão (XXXIV, b), que é líquido e certo. O habeas data serve para conhecer ou corrigir dados pessoais.
+:::
+
+# Resumo em pontos-chave
+
+- **Finalidades:** conhecer, retificar e anotar.
+- **Dados:** da pessoa do impetrante.
+- **Contra:** banco governamental ou de caráter público.
+- **Antes:** pedido e recusa; 10 ou 15 dias.
+- **Gratuito**, com advogado.
+- **Prioridade:** depois de HC e MS.
+- **Certidão:** mandado de segurança.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O habeas data pode ser impetrado para obter informações sobre terceiro, desde que haja interesse público.
+= E | Errado. O inciso LXXII limita o remédio às informações relativas à pessoa do impetrante. O interesse público se atende pela Lei de Acesso à Informação.
+:::
+
+:::cp me
+A anotação de explicação sobre dado verdadeiro, mas justificável, é hipótese de habeas data prevista
+a) na Lei nº 9.507/1997.
+b) no texto do art. 5º da Constituição.
+c) na Súmula 2 do STJ.
+d) na Lei nº 12.016/2009.
+e) no Código Penal.
+= A | A Constituição traz o conhecimento e a retificação. A anotação foi acrescentada pelo art. 7º, III, da lei.
+:::
+
+:::cp ce
+Pessoa jurídica pode impetrar habeas data para conhecer informações a seu próprio respeito.
+= C | Certo. A garantia alcança pessoas físicas e jurídicas. O STF a reconheceu à empresa contribuinte no RE 673.707.
+:::

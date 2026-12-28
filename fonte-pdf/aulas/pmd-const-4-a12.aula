@@ -1,0 +1,213 @@
+---
+id: pmd-const-4-a12
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 12
+total: 27
+rotulo: Aula
+titulo: Direitos individuais X: crimes e penas na Constituição
+tempo: 60
+objetivos: Aplicar os princípios da legalidade e da retroatividade benéfica ; Separar crimes imprescritíveis e insuscetíveis de graça ou anistia ; Reconhecer as penas admitidas e as proibidas ; Identificar os direitos de quem cumpre pena
+cobre: 20838-4:12
+---
+# Introdução
+
+O Direito Penal tem seu código, mas as regras do jogo estão na Constituição. É ela que diz que ninguém é punido por lei inventada depois, que pena não passa de pai para filho e que certos crimes não têm fiança, prazo nem perdão.
+
+A aula vai do inciso **XXXIX** ao **L**, incluído o novo **XLVI-A**. Há uma tabela aqui que vale decorar com café. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Imprescritíveis:** **racismo** e ação de **grupos armados**.
+- **Sem graça ou anistia:** **3T** e **hediondos**.
+- **Todos** esses crimes são **inafiançáveis**.
+- Pena de morte: só em **guerra declarada**.
+:::
+
+# Legalidade e tempo
+
+:::doc Constituição, art. 5º, XXXIX e XL
+XXXIX - não há crime sem **lei anterior** que o defina, nem pena sem **prévia** cominação legal;
+[[br]]XL - a lei penal **não retroagirá**, **salvo** para **beneficiar** o réu;
+:::
+
+- **Reserva legal:** só **lei** cria crime e pena. Medida provisória **não** pode tratar de Direito Penal (art. 62, § 1º, I, *b*).
+- **Anterioridade:** a lei vem **antes** do fato.
+- **Retroatividade benéfica:** a lei mais favorável alcança fatos passados, mesmo depois da condenação.
+
+:::exemplo Três datas
+Em março, a conduta não era crime. Em maio, a lei a torna crime. Quem a praticou em **março** não responde. Se, em setembro, outra lei **reduz** a pena, quem agiu em junho é beneficiado. Se a lei de setembro **aumentasse** a pena, nada mudaria para ele.
+:::
+
+:::juris Súmula 711 do STF
+A lei penal **mais grave** aplica-se ao crime **continuado** ou ao crime **permanente**, se a sua vigência é anterior à **cessação** da continuidade ou da permanência.
+:::
+
+:::cp ce
+A lei penal mais benéfica retroage em favor do réu, ainda que já exista condenação definitiva.
+= C | Certo. O inciso XL não limita o benefício no tempo. A aplicação, depois do trânsito em julgado, cabe ao juiz da execução (Súmula 611 do STF).
+:::
+
+:::cp ce
+Medida provisória pode definir crime, desde que convertida em lei no prazo constitucional.
+= E | Errado. O art. 62, § 1º, I, *b*, veda medida provisória sobre Direito Penal. A definição de crime exige lei em sentido formal.
+:::
+
+# Os crimes com tratamento especial
+
+:::doc Constituição, art. 5º, XLII, XLIII e XLIV
+XLII - a prática do **racismo** constitui crime **inafiançável e imprescritível**, sujeito à pena de **reclusão**, nos termos da lei;
+[[br]]XLIII - a lei considerará crimes **inafiançáveis** e insuscetíveis de **graça ou anistia** a prática da **tortura**, o **tráfico** ilícito de entorpecentes e drogas afins, o **terrorismo** e os definidos como crimes **hediondos**, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se **omitirem**;
+[[br]]XLIV - constitui crime **inafiançável e imprescritível** a ação de **grupos armados**, civis ou militares, contra a **ordem constitucional** e o **Estado Democrático**;
+:::
+
+| Crime | Inafiançável | Imprescritível | Sem graça ou anistia |
+|---|---|---|---|
+| **Racismo** | **sim** | **sim** | não previsto |
+| **Grupos armados** | **sim** | **sim** | não previsto |
+| **Tortura** | **sim** | não | **sim** |
+| **Tráfico** | **sim** | não | **sim** |
+| **Terrorismo** | **sim** | não | **sim** |
+| **Hediondos** | **sim** | não | **sim** |
+
+:::macete RAÇÃO e 3TH
+**RA**cismo e a**ÇÃO** de grupos armados: **RAÇÃO** é **imprescritível**, não vence nunca. **T**ortura, **T**ráfico, **T**errorismo e **H**ediondos: **3TH** não têm graça. **Fiança** não há para ninguém da tabela.
+:::
+
+:::pegadinha A mistura das colunas
+Item típico: *"a tortura é inafiançável e imprescritível"*. Metade certa, item **errado**. A Constituição não declara a tortura imprescritível.
+:::
+
+- **Injúria racial:** para o STF, é forma de racismo e, por isso, **imprescritível** (**HC 154.248**). A Lei nº 14.532/2023 a incluiu na Lei do Racismo.
+- **Graça** e **indulto** são atos do Presidente. **Anistia** é concedida por **lei**. A Lei nº 8.072/1990 veda também o **indulto** aos hediondos e equiparados (art. 2º, I).
+
+:::cp me
+Segundo a Constituição, são imprescritíveis
+a) o racismo e a ação de grupos armados contra a ordem constitucional e o Estado Democrático.
+b) a tortura e o terrorismo.
+c) o tráfico de drogas e os crimes hediondos.
+d) o racismo e a tortura.
+e) o terrorismo e a ação de grupos armados.
+= A | São os incisos XLII e XLIV. Tortura, tráfico, terrorismo e hediondos são inafiançáveis e insuscetíveis de graça ou anistia.
+:::
+
+:::cp ce
+A tortura é crime inafiançável e insuscetível de graça ou anistia.
+= C | Certo. É o inciso XLIII. Respondem os mandantes, os executores e os que, podendo evitar o crime, se omitirem.
+:::
+
+:::cp ce
+O terrorismo é, segundo o texto constitucional, crime imprescritível.
+= E | Errado. O inciso XLIII o declara inafiançável e insuscetível de graça ou anistia. A imprescritibilidade está nos incisos XLII e XLIV.
+:::
+
+# A pena é pessoal
+
+:::doc Constituição, art. 5º, XLV
+**Nenhuma pena passará da pessoa do condenado**, podendo a obrigação de **reparar o dano** e a decretação do **perdimento de bens** ser, nos termos da lei, estendidas aos **sucessores** e contra eles executadas, até o **limite do valor do patrimônio transferido**;
+:::
+
+:::exemplo A herança do condenado
+Um homem condenado a prisão, multa e reparação de 100 mil reais morre e deixa 60 mil aos filhos. A **prisão** e a **multa**, que são penas, acabam. A **reparação** alcança os filhos até **60 mil**. O resto não sai do bolso deles.
+:::
+
+:::cp ce
+A pena de multa pode ser cobrada dos herdeiros do condenado, até o limite da herança.
+= E | Errado. Multa penal é pena e não passa da pessoa do condenado. Estendem-se aos sucessores a reparação do dano e o perdimento de bens.
+:::
+
+# Penas admitidas e proibidas
+
+| **Admitidas**, entre outras (XLVI) | **Proibidas** (XLVII) |
+|---|---|
+| privação ou restrição da **liberdade** | de **morte**, salvo em **guerra declarada** |
+| **perda** de bens | de caráter **perpétuo** |
+| **multa** | de trabalhos **forçados** |
+| **prestação social** alternativa | de **banimento** |
+| **suspensão** ou interdição de direitos | **cruéis** |
+
+A lei regulará a **individualização** da pena: na lei, na sentença e na execução. Por isso o STF derrubou o regime **integralmente** fechado para hediondos (**HC 82.959**).
+
+:::pegadinha Trabalho do preso não é trabalho forçado
+A Lei de Execução Penal obriga o condenado ao **trabalho**, na medida de sua capacidade (art. **31**). Há remuneração e finalidade educativa. O que se proíbe é o trabalho **forçado**, como castigo.
+:::
+
+:::pegadinha Quarenta anos e prisão perpétua
+O tempo de **cumprimento** da pena de prisão não pode passar de **40** anos (Código Penal, art. 75). A sentença pode somar 120. O limite existe porque a pena não pode ser **perpétua**.
+:::
+
+:::cp ce
+A Constituição admite a pena de morte em caso de guerra declarada.
+= C | Certo. É a única exceção, prevista no art. 5º, XLVII, *a*, combinado com o art. 84, XIX. O Código Penal Militar regula os casos.
+:::
+
+# O inciso novo: organizações criminosas
+
+A Emenda nº **142/2026** acrescentou o inciso **XLVI-A**. Ele manda a **lei** definir as atividades próprias de organizações criminosas de **alta periculosidade ou lesividade**, como **facção**, **organização paramilitar** e **milícia privada**, e prever sanções **mais gravosas**, proporcionais à posição hierárquica.
+
+Entre os temas que a lei deve tratar:
+
+- prisão em estabelecimento de segurança **máxima** e, se necessário, regime disciplinar **diferenciado**;
+- restrição ou vedação de **progressão**, liberdade provisória, saída temporária e livramento condicional;
+- **expropriação** de bens envolvidos, **sem** indenização, com destino a fundo específico;
+- responsabilização de **pessoa jurídica** envolvida;
+- proteção do **noticiante** e de seus familiares.
+
+:::atencao Quem depende de quem
+O inciso não cria crime por si. É **mandado de criminalização**: ordena que a **lei** faça. A Lei nº **15.358/2026** já traz tratamento especial para esses grupos.
+:::
+
+:::cp ce
+O inciso XLVI-A dispõe que as sanções aos integrantes de organizações criminosas serão iguais, qualquer que seja a posição hierárquica.
+= E | Errado. O texto manda disciplinar sanções proporcionais às posições hierárquicas ocupadas. O líder pode receber tratamento mais grave.
+:::
+
+# Direitos de quem cumpre pena
+
+| Inciso | Direito |
+|---|---|
+| **XLVIII** | estabelecimentos **distintos**, conforme a natureza do **delito**, a **idade** e o **sexo** |
+| **XLIX** | respeito à integridade **física e moral** |
+| **L** | presidiárias com seus filhos durante a **amamentação** |
+
+- A falta de estabelecimento adequado **não** autoriza manter o condenado em regime mais **gravoso** (Súmula Vinculante **56**).
+- O Estado responde pela **morte** de detento quando descumpre seu dever específico de proteção (**RE 841.526**).
+
+# Resumo em pontos-chave
+
+- **Crime e pena:** lei anterior.
+- **Lei benéfica:** retroage.
+- **RAÇÃO:** imprescritível. **3TH:** sem graça ou anistia.
+- **Todos:** inafiançáveis.
+- **Pena:** não passa do condenado; reparação e perdimento, sim, até a herança.
+- **Morte:** só em guerra declarada.
+- **XLVI-A:** tratamento mais grave para facções e milícias.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+É pena expressamente vedada pela Constituição, sem exceção,
+a) a de multa.
+b) a de morte.
+c) a de perda de bens.
+d) a de suspensão de direitos.
+e) a de banimento.
+= E | O inciso XLVII, *d*, veda o banimento em qualquer situação. A pena de morte é admitida em guerra declarada.
+:::
+
+:::cp ce
+O cumprimento da pena em estabelecimentos distintos considera a natureza do delito, a idade e o sexo do apenado.
+= C | Certo. É o inciso XLVIII. A separação busca segurança e respeito às condições de cada grupo.
+:::
+
+:::cp ce
+A obrigação de reparar o dano pode ser cobrada dos sucessores sem limite de valor.
+= E | Errado. O inciso XLV limita a cobrança ao valor do patrimônio transferido na herança.
+:::

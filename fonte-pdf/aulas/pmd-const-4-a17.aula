@@ -1,0 +1,238 @@
+---
+id: pmd-const-4-a17
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 17
+total: 27
+rotulo: Aula
+titulo: Remédios constitucionais II: mandado de segurança individual
+tempo: 60
+objetivos: Definir direito líquido e certo ; Reconhecer quando cabe e quando não cabe mandado de segurança ; Contar o prazo de 120 dias ; Identificar as partes, a liminar e os recursos
+cobre: 20838-4:17
+---
+# Introdução
+
+O candidato foi eliminado do concurso por uma exigência que não estava no edital. Tem o edital na mão, tem o documento na mão e tem pressa. Esse retrato é o do **mandado de segurança**: direito provado no papel, autoridade errada e relógio correndo.
+
+Depois do habeas corpus, é o remédio mais próximo da vida do concurseiro e do servidor. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Protege direito **líquido e certo** **não amparado** por habeas corpus nem habeas data.
+- Contra ato de **autoridade pública** ou de quem exerce **atribuição do Poder Público**.
+- Prazo: **120 dias** da ciência do ato, **decadencial**.
+- **Não** cabe contra **lei em tese** nem contra decisão **transitada em julgado**.
+:::
+
+# O texto e a peça que sobra
+
+:::doc Constituição, art. 5º, LXIX
+Conceder-se-á mandado de segurança para proteger direito **líquido e certo**, **não amparado** por *habeas-corpus* ou *habeas-data*, quando o responsável pela **ilegalidade** ou **abuso de poder** for **autoridade pública** ou agente de pessoa jurídica no exercício de **atribuições do Poder Público**;
+:::
+
+O mandado de segurança é **residual**: entra quando os outros dois não servem.
+
+| Direito violado | Remédio |
+|---|---|
+| **Locomoção** | habeas corpus |
+| Acesso ou correção de dados **sobre si mesmo** | habeas data |
+| **Outro** direito líquido e certo | **mandado de segurança** |
+
+:::macete Primeiro os dois, depois o MS
+Pergunte na ordem: é **ir e vir**? É **dado pessoal**? Se as duas respostas forem **não** e houver **prova pronta** contra autoridade, é mandado de segurança.
+:::
+
+:::exemplo Certidão negada
+O órgão recusa a **certidão** de tempo de serviço que João pediu para se aposentar. Parece caso de habeas data, porque o dado é dele. Mas o que se violou foi o direito à **certidão** (XXXIV, *b*). Cabe **mandado de segurança**.
+:::
+
+:::cp ce
+O mandado de segurança é cabível para proteger a liberdade de locomoção, se o direito for líquido e certo.
+= E | Errado. A liberdade de locomoção é amparada por habeas corpus. O inciso LXIX exclui o mandado de segurança nesse caso.
+:::
+
+# Direito líquido e certo
+
+**Líquido e certo** é o direito cujos **fatos** podem ser provados de **imediato**, por **documentos**, no momento de propor a ação. É a chamada **prova pré-constituída**.
+
+| Situação | Cabe |
+|---|---|
+| Edital, comprovante e ato de eliminação em mãos | **sim** |
+| Depende de **testemunhas** | **não** |
+| Depende de **perícia** | **não** |
+
+:::pegadinha Direito difícil também pode ser líquido e certo
+O que precisa ser certo é o **fato**. A questão **jurídica** pode ser muito discutida. A Súmula **625** do STF diz que controvérsia sobre matéria de **direito** não impede a concessão do mandado de segurança.
+:::
+
+- **Exceção documental:** se o documento está em repartição pública ou com autoridade que se recusa a entregá-lo, o juiz manda **exibi-lo** (Lei nº 12.016/2009, art. 6º, § 1º).
+
+:::cp ce
+A controvérsia sobre matéria de direito impede a concessão de mandado de segurança.
+= E | Errado. É o contrário do que diz a Súmula 625 do STF. A certeza exigida é a dos fatos, comprovados por documentos.
+:::
+
+:::cp me
+O mandado de segurança exige que o impetrante apresente
+a) rol de testemunhas com a petição inicial.
+b) pedido de perícia judicial.
+c) decisão administrativa definitiva.
+d) prova pré-constituída dos fatos alegados.
+e) autorização do Ministério Público.
+= D | Os fatos devem estar provados por documentos desde o início. O rito não comporta testemunhas nem perícia.
+:::
+
+# Quem pede e contra quem
+
+| Polo | Quem é |
+|---|---|
+| **Impetrante** | pessoa **física** ou **jurídica**, nacional ou estrangeira, e órgãos públicos na defesa de suas **prerrogativas** |
+| **Autoridade coatora** | quem **praticou** o ato ou de quem **emanou a ordem** (art. 6º, § 3º) |
+| **Pessoa jurídica** interessada | a entidade a que a autoridade pertence, que recebe **ciência** da ação |
+
+Equiparam-se a autoridade: órgãos de **partidos políticos**, administradores de **autarquias** e dirigentes de pessoas jurídicas ou naturais **no exercício de atribuições do Poder Público** (art. 1º, § 1º).
+
+:::pegadinha Empresa estatal: depende do ato
+**Não** cabe mandado de segurança contra atos de **gestão comercial** de empresa pública, sociedade de economia mista ou concessionária (art. 1º, § 2º). Cabe contra o ato de **autoridade**, como os de **concurso** e de **licitação**.
+:::
+
+:::exemplo Dois atos do mesmo banco
+Um banco público nega aumento do limite do cartão: é **negócio**, e não cabe mandado de segurança. O mesmo banco elimina candidato de seu **concurso** contra o edital: exerce função pública, e **cabe**.
+:::
+
+- Ao contrário do habeas corpus, **precisa de advogado**.
+- **Não** há condenação em **honorários** de advogado (art. 25; Súmula **512** do STF).
+
+:::cp ce
+Cabe mandado de segurança contra ato praticado em concurso público promovido por sociedade de economia mista.
+= C | Certo. A Súmula 333 do STJ admite a ação contra ato em licitação promovida por essas entidades, e o mesmo raciocínio vale para concurso. Não é gestão comercial.
+:::
+
+# Quando não cabe
+
+A Lei nº 12.016/2009, no art. **5º**, exclui três situações:
+
+:::doc Lei nº 12.016/2009, art. 5º
+Não se concederá mandado de segurança quando se tratar: I - de ato do qual caiba **recurso administrativo** com **efeito suspensivo**, independentemente de caução; II - de **decisão judicial** da qual caiba **recurso com efeito suspensivo**; III - de decisão judicial **transitada em julgado**.
+:::
+
+E as súmulas do STF completam:
+
+| Súmula | Não cabe contra |
+|---|---|
+| **266** | **lei em tese** |
+| **267** | ato judicial passível de **recurso ou correição** |
+| **268** | decisão judicial com **trânsito em julgado** |
+| **269** | não é substitutivo de ação de **cobrança** |
+
+:::macete LITRE
+**L**ei em tese, **I**nadequado para cobrar, **T**ransitada em julgado, **RE**curso com efeito suspensivo. **LITRE** cheio não recebe mandado de segurança.
+:::
+
+:::pegadinha Lei em tese e lei com alvo
+Contra a lei **abstrata**, não cabe. Contra o **ato** que aplica a lei ao caso, ou contra lei de **efeitos concretos**, que atinge diretamente pessoa determinada, cabe.
+:::
+
+:::exemplo A lei e a multa
+Carlos discorda de uma lei que criou certa proibição. Não pode impetrar contra a **lei em tese**. Se a fiscalização o **autua** com base nela, o ato é concreto e pode ser atacado.
+:::
+
+:::atencao Súmula 429 do STF
+Se a ilegalidade é uma **omissão** da autoridade, a existência de recurso administrativo com efeito suspensivo **não** impede o mandado de segurança. Suspender o nada não resolve o problema de quem espera uma resposta.
+:::
+
+:::cp me
+Segundo súmula do STF, não cabe mandado de segurança contra
+a) lei em tese.
+b) ato de autoridade que elimina candidato contra o edital.
+c) recusa ilegal de certidão.
+d) omissão ilegal de autoridade pública.
+e) ato de dirigente de autarquia.
+= A | É a Súmula 266. Os demais são atos ou omissões concretos de autoridade, que podem ser atacados se houver prova pré-constituída.
+:::
+
+:::cp ce
+O mandado de segurança é meio adequado para cobrar valores atrasados anteriores à impetração.
+= E | Errado. A Súmula 269 do STF diz que ele não substitui a ação de cobrança. Os efeitos patrimoniais contam do ajuizamento.
+:::
+
+# O prazo de 120 dias
+
+:::doc Lei nº 12.016/2009, art. 23
+O direito de requerer mandado de segurança **extinguir-se-á** decorridos **120 (cento e vinte) dias**, contados da **ciência**, pelo interessado, do ato impugnado.
+:::
+
+- É prazo de **decadência**: em regra, não se suspende nem se interrompe.
+- O pedido de **reconsideração** na via administrativa **não interrompe** o prazo (Súmula **430** do STF).
+- O STF considera o prazo **constitucional** (Súmula **632**).
+- Mandado de segurança **preventivo**, contra ameaça, não tem esse prazo correndo, porque ainda não há ato.
+- Perdido o prazo, resta a **ação comum**: o que se extingue é o uso deste remédio, e não necessariamente o direito.
+
+:::exemplo Esperando a resposta
+Ana soube de sua eliminação em 10 de março. Pediu reconsideração e esperou cinco meses. Quando a resposta veio, os **120 dias** já tinham passado. O pedido não parou o relógio.
+:::
+
+:::cp ce
+O pedido de reconsideração na via administrativa interrompe o prazo para impetrar mandado de segurança.
+= E | Errado. A Súmula 430 do STF afirma que não interrompe. O prazo de 120 dias conta da ciência do ato.
+:::
+
+# Liminar, sentença e recurso
+
+| Momento | Regra |
+|---|---|
+| **Liminar** | cabe quando há **fundamento relevante** e risco de a medida ser **ineficaz** no fim (art. 7º, III) |
+| **Informações** da autoridade | **10 dias** (art. 7º, I) |
+| **Ministério Público** | opina em **10 dias** (art. 12) |
+| **Sentença concessiva** | sujeita a **reexame** pelo tribunal; em regra pode ser executada desde logo (art. 14) |
+| **Recurso** | **apelação**; a autoridade coatora também pode recorrer (art. 14, § 2º) |
+| **Descumprimento** | crime de **desobediência**, sem prejuízo das sanções administrativas (art. 26) |
+
+O STF, na **ADI 4.296**, derrubou dispositivos da lei que **proibiam** liminares em certas matérias e que exigiam **ouvir antes** o ente público para concedê-las no mandado coletivo.
+
+:::pegadinha Desistência
+O impetrante pode **desistir** do mandado de segurança a qualquer tempo, mesmo **sem** a concordância da autoridade, segundo o STF (**RE 669.367**).
+:::
+
+:::cp ce
+Não cumprir decisão proferida em mandado de segurança pode configurar crime de desobediência.
+= C | Certo. É o art. 26 da Lei nº 12.016/2009. A autoridade responde também na esfera administrativa e, conforme o caso, por crime de responsabilidade.
+:::
+
+# Resumo em pontos-chave
+
+- **Residual:** o que não é locomoção nem dado pessoal.
+- **Líquido e certo:** fato provado por documento.
+- **Contra:** autoridade ou quem exerce função pública.
+- **Não cabe:** lei em tese, trânsito em julgado, cobrança, recurso com efeito suspensivo.
+- **Prazo:** 120 dias da ciência.
+- **Precisa de advogado**; sem honorários de sucumbência.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Pessoa jurídica pode impetrar mandado de segurança para defender direito líquido e certo próprio.
+= C | Certo. O art. 1º da Lei nº 12.016/2009 menciona expressamente a pessoa física ou jurídica. O estrangeiro também pode impetrar.
+:::
+
+:::cp ce
+Cabe mandado de segurança contra ato de gestão comercial praticado por administrador de empresa pública.
+= E | Errado. O art. 1º, § 2º, da Lei nº 12.016/2009 afasta a ação nesse caso, por não haver exercício de autoridade.
+:::
+
+:::cp me
+O direito de requerer mandado de segurança extingue-se em
+a) cento e vinte dias, contados da publicação da lei.
+b) cento e vinte dias, contados da ciência do ato impugnado.
+c) noventa dias, contados da ciência do ato.
+d) cinco anos, contados do ato.
+e) trinta dias, contados da decisão do recurso.
+= B | É o art. 23 da Lei nº 12.016/2009. O prazo é decadencial e o STF o considera constitucional.
+:::

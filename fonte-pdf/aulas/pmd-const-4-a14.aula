@@ -1,0 +1,245 @@
+---
+id: pmd-const-4-a14
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 14
+total: 27
+rotulo: Aula
+titulo: Direitos individuais XII: provas ilícitas, presunção de inocência e identificação
+tempo: 60
+objetivos: Reconhecer provas ilícitas e derivadas ; Aplicar a presunção de inocência a processos e concursos ; Identificar quando cabe identificação criminal ; Conhecer ação penal subsidiária, erro judiciário e gratuidades
+cobre: 20838-4:14
+---
+# Introdução
+
+Fim não justifica meio. No Direito, a frase ganha efeito prático: a prova boa, colhida do jeito errado, vai para o lixo. E leva junto o que nasceu dela.
+
+A aula cobre os incisos **LVI** a **LIX** e **LXXV** a **LXXVII**: prova, inocência, identificação, ação penal, erro do Estado e o que não se paga. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Prova **ilícita** é **inadmissível** no processo, e a **derivada** também, com exceções.
+- Culpado, só após o **trânsito em julgado**.
+- **Civilmente identificado** não passa por identificação criminal, **salvo** nos casos da lei.
+- Erro judiciário e prisão **além do tempo**: o Estado **indeniza**.
+:::
+
+# Provas ilícitas
+
+:::doc Constituição, art. 5º, LVI
+São **inadmissíveis**, no processo, as provas obtidas por **meios ilícitos**;
+:::
+
+O Código de Processo Penal detalha (art. **157**): são ilícitas as provas obtidas em violação a normas **constitucionais ou legais**, e devem ser **desentranhadas**, isto é, retiradas do processo.
+
+| Prova | Situação |
+|---|---|
+| Confissão sob **tortura** | **ilícita** |
+| Droga achada em casa invadida sem fundadas razões | **ilícita** |
+| Mensagens de celular vasculhado sem consentimento nem ordem | **ilícita** |
+| Gravação feita por **um dos interlocutores** | **lícita** |
+
+## A árvore envenenada
+
+Se a árvore é envenenada, o fruto também é. A prova que **deriva** da ilícita é inadmissível, **salvo** se:
+
+1. **não** houver nexo de causalidade entre elas;
+2. puder ser obtida por **fonte independente**.
+
+:::exemplo O mapa e o denunciante
+Sob tortura, o suspeito revela onde está a arma. A arma é prova **derivada**: contaminada. Em outro caso, a mesma arma já era conhecida por testemunha que procurou a polícia no dia anterior. Há **fonte independente**, e a prova é aproveitada.
+:::
+
+:::pegadinha Ilícita para acusar, aceita para defender
+A doutrina e a jurisprudência admitem a prova ilícita em favor do **réu**, quando for o meio de demonstrar sua **inocência**. O inciso protege a pessoa contra o Estado, e não o contrário.
+:::
+
+:::pegadinha Uma prova ruim não derruba todas
+A presença de **uma** prova ilícita não anula o processo inteiro. Ela é retirada. Se restarem provas **autônomas** suficientes, a condenação pode se manter.
+:::
+
+:::cp ce
+A prova derivada da ilícita é inadmissível, salvo quando não houver nexo de causalidade ou quando houver fonte independente.
+= C | Certo. É o art. 157, § 1º, do CPP, que adota a teoria dos frutos da árvore envenenada com essas ressalvas.
+:::
+
+:::cp ce
+A existência de uma prova ilícita nos autos torna nulo todo o processo penal.
+= E | Errado. A prova ilícita é desentranhada. O processo segue com as demais, desde que não derivem dela.
+:::
+
+# Presunção de inocência
+
+:::doc Constituição, art. 5º, LVII
+Ninguém será considerado **culpado** até o **trânsito em julgado** de sentença penal **condenatória**;
+:::
+
+| Consequência | Na prática |
+|---|---|
+| Quem prova é a **acusação** | o réu não precisa demonstrar inocência |
+| **Dúvida** favorece o réu | *in dubio pro reo* |
+| **Pena** só depois do trânsito em julgado | **ADCs 43, 44 e 54**, julgadas em 2019 |
+| **Prisão cautelar** é possível | flagrante, temporária e preventiva não são pena |
+
+:::atencao A exceção do júri
+Nas condenações pelo **tribunal do júri**, o STF admite a execução **imediata** da pena, por causa da soberania dos veredictos (**RE 1.235.340**). Nos demais casos, espera-se o trânsito em julgado.
+:::
+
+:::pegadinha Prisão preventiva não viola a inocência
+A preventiva não se baseia na **culpa**, e sim na **necessidade**: proteger o processo, a aplicação da lei ou a ordem. Item que a declara incompatível com o inciso LVII está errado.
+:::
+
+## Inocência e concurso público
+
+:::juris STF, RE 560.900 (Tema 22)
+Sem previsão **constitucionalmente adequada** e instituída por **lei**, não é legítima a cláusula de edital que restrinja a participação de candidato pelo **simples fato** de responder a **inquérito** ou **ação penal**.
+:::
+
+:::exemplo O candidato investigado
+Um candidato a soldado responde a ação penal por briga de trânsito, ainda sem sentença. A eliminação **automática** por esse motivo é, em regra, ilegítima. O próprio STF, porém, admite que a lei fixe critérios mais **rigorosos** para carreiras como a **segurança pública**, e o caso concreto pesa na avaliação da vida pregressa.
+:::
+
+:::cp ce
+A prisão preventiva é incompatível com a presunção de inocência, por ocorrer antes do trânsito em julgado.
+= E | Errado. Ela tem natureza cautelar, e não de pena. Depende de necessidade concreta demonstrada em decisão fundamentada.
+:::
+
+:::cp me
+A cláusula de edital que elimina candidato apenas por responder a inquérito policial, sem previsão legal adequada,
+a) é válida em qualquer concurso.
+b) é válida, se houver indiciamento.
+c) só é ilegítima se o candidato for absolvido depois.
+d) depende de autorização do Ministério Público.
+e) é ilegítima, segundo o STF.
+= E | É a tese do Tema 22, que aplica a presunção de inocência aos concursos públicos.
+:::
+
+# Ninguém precisa se incriminar
+
+Do direito ao silêncio nasce a regra maior: ninguém é obrigado a **produzir prova contra si**. O suspeito pode recusar-se a:
+
+- responder a perguntas;
+- fornecer padrão de **escrita** ou de **voz**;
+- participar da **reconstituição** do crime.
+
+:::pegadinha O bafômetro
+O motorista pode recusar o teste: não comete **crime** por isso. Mas a **penalidade administrativa** pela recusa, prevista no Código de Trânsito, é **constitucional** (**RE 1.224.374**). O direito de não se incriminar não apaga multa.
+:::
+
+:::pegadinha Nome falso não é silêncio
+Dar **nome falso** à autoridade policial é crime de falsa identidade, mesmo que a intenção seja esconder antecedentes. A Súmula **522** do STJ afasta a alegação de autodefesa. Calar sobre os fatos é direito. Mentir a identidade, não.
+:::
+
+:::cp ce
+É atípica a conduta de atribuir-se falsa identidade perante a autoridade policial, por se tratar de autodefesa.
+= E | Errado. A Súmula 522 do STJ diz que a conduta é típica, ainda que em situação de alegada autodefesa. O STF tem o mesmo entendimento.
+:::
+
+# Identificação criminal
+
+:::doc Constituição, art. 5º, LVIII
+O **civilmente identificado** não será submetido a **identificação criminal**, **salvo** nas hipóteses previstas em **lei**;
+:::
+
+A Lei nº **12.037/2009** regula. A identificação criminal compreende o processo **datiloscópico** e o **fotográfico**, isto é, digitais e fotos, e pode incluir material **genético** nas condições legais.
+
+**Provam** a identidade civil: carteira de identidade, carteira de trabalho, carteira profissional, **passaporte**, identificação **funcional** e outros documentos públicos. O documento **militar** se equipara (art. 2º).
+
+Mesmo com documento, cabe identificação criminal quando (art. 3º):
+
+- há **rasura** ou indício de **falsificação**;
+- o documento é **insuficiente** ou está em mau estado;
+- há documentos **distintos**, com dados conflitantes;
+- ela é **essencial** às investigações, por despacho do **juiz**;
+- constam em registros **outros nomes**;
+- o juiz recebe **denúncia** por crimes graves listados na lei, como os praticados com grave violência contra a pessoa. A hipótese foi incluída em **2025**.
+
+:::exemplo A carteira colada com fita
+O detido apresenta identidade com a foto recolocada e a data ilegível. Há documento, mas com indício de **falsificação** e **insuficiente**. Cabe identificação criminal.
+:::
+
+:::cp ce
+Pessoa que apresenta documento de identidade com rasura pode ser submetida a identificação criminal.
+= C | Certo. É hipótese do art. 3º, I, da Lei nº 12.037/2009, ao lado do indício de falsificação. A Constituição remete os casos à lei.
+:::
+
+# Ação penal subsidiária
+
+:::doc Constituição, art. 5º, LIX
+Será admitida **ação privada** nos crimes de **ação pública**, se esta não for intentada no **prazo legal**;
+:::
+
+Se o Ministério Público deixou passar o prazo sem agir, a vítima pode apresentar **queixa** subsidiária, em regra no prazo de **seis meses** (CPP, arts. 29 e 38).
+
+:::pegadinha Arquivar não é ficar parado
+Se o Ministério Público pediu **arquivamento** ou novas **diligências**, ele **agiu**. Não cabe a ação subsidiária, que exige **inércia**.
+:::
+
+:::cp ce
+A ação privada subsidiária da pública é cabível quando o Ministério Público, no prazo, promove o arquivamento do inquérito.
+= E | Errado. A ação depende de inércia. O arquivamento é manifestação do órgão, ainda que a vítima discorde dela.
+:::
+
+# Quando o Estado erra e quando não se paga
+
+- **LXXV:** o Estado indenizará o condenado por **erro judiciário**, assim como o que ficar preso **além do tempo** fixado na sentença.
+- **LXXVI:** são gratuitos, para os **reconhecidamente pobres**, na forma da lei, o **registro** civil de nascimento e a **certidão** de óbito.
+- **LXXVII:** são gratuitas as ações de **habeas corpus** e **habeas data** e, na forma da lei, os atos necessários ao exercício da **cidadania**.
+
+:::pegadinha A lei foi além
+A Constituição garante o registro gratuito aos **pobres**. A Lei nº 9.534/1997 estendeu a gratuidade do registro de nascimento, do assento de óbito e da primeira certidão a **todos**. O STF considerou a ampliação válida (**ADC 5**).
+:::
+
+# Resumo em pontos-chave
+
+- **Prova ilícita:** retirada do processo.
+- **Derivada:** contaminada, salvo falta de nexo ou fonte independente.
+- **Inocência:** até o trânsito em julgado; cautelar é possível.
+- **Concurso:** inquérito ou ação penal, sozinhos, não eliminam sem base legal adequada.
+- **Identificação criminal:** exceção prevista em lei.
+- **Ação subsidiária:** inércia do Ministério Público.
+- **Indenização:** erro judiciário e excesso de prisão.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O Estado indenizará quem ficar preso além do tempo fixado na sentença.
+= C | Certo. É o inciso LXXV, que trata também do erro judiciário. As duas hipóteses estão no próprio texto constitucional.
+:::
+
+:::cp me
+São gratuitas, segundo o art. 5º, LXXVII, da Constituição, as ações de
+a) habeas corpus e habeas data.
+b) mandado de segurança e habeas corpus.
+c) mandado de injunção e ação popular.
+d) habeas data e mandado de segurança.
+e) ação civil pública e mandado de injunção.
+= A | O mandado de segurança não está no inciso. A ação popular tem isenção de custas própria, salvo comprovada má-fé (LXXIII).
+:::
+
+:::cp ce
+A gravação de conversa feita por um dos interlocutores, sem conhecimento do outro, é, em regra, prova lícita.
+= C | Certo. Não se trata de interceptação, que depende de terceiro e de ordem judicial. O STF admite a gravação feita por um dos participantes (Tema 237).
+:::
+
+:::cp ce
+O direito à certidão de óbito gratuita foi assegurado pelo texto constitucional a todas as pessoas, qualquer que seja a renda.
+= E | Errado. O inciso LXXVI fala nos reconhecidamente pobres. Foi a lei que estendeu a gratuidade do registro de nascimento e do assento de óbito a todos.
+:::
+
+:::cp me
+A condenação que se apoia apenas em confissão obtida mediante tortura
+a) é válida, se a confissão for verdadeira.
+b) não se sustenta, pois a prova é ilícita e deve ser retirada do processo.
+c) é válida, se o réu a repetir na delegacia.
+d) é válida em crime hediondo.
+e) só pode ser anulada se a tortura resultar em lesão grave.
+= B | O inciso LVI não abre exceção pela gravidade do crime nem pela veracidade do que foi dito. Sem outra prova autônoma, falta base para condenar.
+:::

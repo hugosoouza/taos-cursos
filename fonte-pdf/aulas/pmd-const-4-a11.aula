@@ -1,0 +1,222 @@
+---
+id: pmd-const-4-a11
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Constitucional e Direitos Humanos
+materia_curta: Constitucional e Direitos Humanos
+assunto: Direitos e Garantias Fundamentais
+etapa: 11
+total: 27
+rotulo: Aula
+titulo: Direitos individuais IX: acesso à Justiça, júri e devido processo
+tempo: 60
+objetivos: Aplicar a inafastabilidade da jurisdição e suas exceções ; Diferenciar direito adquirido, ato jurídico perfeito e coisa julgada ; Listar as garantias do tribunal do júri ; Reconhecer contraditório e ampla defesa no processo administrativo
+cobre: 20838-4:11
+---
+# Introdução
+
+Um cidadão entra em juízo contra o Estado, contra o vizinho ou contra o próprio comandante. Em todos os casos, espera três coisas: ser **ouvido**, por um juiz que já existia **antes** do problema, com regras conhecidas.
+
+A aula trata das garantias do **processo**: acesso à Justiça, segurança jurídica, juiz natural, júri, defesa e duração razoável. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Lesão ou ameaça:** a lei não afasta o Judiciário.
+- **Júri:** plenitude de defesa, sigilo das votações, soberania dos veredictos, crimes **dolosos contra a vida**.
+- **Contraditório e ampla defesa:** processo **judicial e administrativo**.
+- Advogado **não** é obrigatório no processo disciplinar.
+:::
+
+# O Judiciário de portas abertas
+
+:::doc Constituição, art. 5º, XXXV
+A lei não excluirá da apreciação do Poder Judiciário **lesão** ou **ameaça** a direito;
+:::
+
+A proteção é **repressiva**, contra a lesão, e **preventiva**, contra a ameaça. Em regra, **não** é preciso esgotar a via administrativa antes de ir a juízo.
+
+| Situação especial | O que se exige |
+|---|---|
+| Justiça **desportiva** (art. 217, § 1º) | **esgotar** suas instâncias |
+| **Habeas data** | prova da **recusa** ou da demora no pedido administrativo |
+| **Benefício previdenciário** | **requerimento** prévio, sem necessidade de esgotar recursos (**RE 631.240**) |
+
+:::pegadinha Requerer não é esgotar
+No benefício previdenciário, a pessoa precisa **pedir** antes. Não precisa recorrer até o fim. Já na justiça desportiva, a palavra constitucional é **esgotarem-se** as instâncias.
+:::
+
+- É **inconstitucional** exigir **depósito prévio** para admitir ação judicial que discuta crédito **tributário** (Súmula Vinculante **28**).
+- Quem comprova **insuficiência de recursos** tem assistência jurídica **integral e gratuita** (LXXIV), prestada pela **Defensoria Pública** (art. 134).
+
+:::exemplo O soldado punido
+O regulamento prevê recurso ao comandante-geral contra punição disciplinar. O soldado prefere ir direto ao Judiciário, por entender que a punição é **ilegal**. Pode: a lei não pode condicionar o acesso ao **esgotamento** da via administrativa.
+:::
+
+:::cp ce
+A Constituição assegura a apreciação judicial tanto da lesão quanto da ameaça a direito.
+= C | Certo. É o inciso XXXV. A tutela preventiva permite agir antes que o dano ocorra.
+:::
+
+:::cp ce
+O acesso ao Judiciário depende, em regra, do esgotamento dos recursos administrativos.
+= E | Errado. A regra é o acesso direto. A exceção constitucional expressa é a da justiça desportiva (art. 217, § 1º).
+:::
+
+# O que a lei nova respeita
+
+:::doc Constituição, art. 5º, XXXVI
+A lei não prejudicará o **direito adquirido**, o **ato jurídico perfeito** e a **coisa julgada**;
+:::
+
+| Instituto | Ideia | Exemplo |
+|---|---|---|
+| **Direito adquirido** | requisitos **já cumpridos** | quem já completou o tempo para a reserva |
+| **Ato jurídico perfeito** | ato **já concluído** pela lei da época | contrato assinado |
+| **Coisa julgada** | decisão da qual **não cabe mais recurso** | sentença definitiva |
+
+:::pegadinha Expectativa não é direito
+Falta **um mês** para completar o requisito, e a lei muda. Não havia direito adquirido, e sim **expectativa**. Regras de transição dependem da vontade do legislador.
+:::
+
+:::juris Entendimento do STF
+**Não** há direito adquirido a **regime jurídico**. O servidor pode ter as regras de sua carreira alteradas, respeitada, em regra, a **irredutibilidade** da remuneração.
+:::
+
+:::cp ce
+Servidor público tem direito adquirido à manutenção do regime jurídico vigente na data de sua posse.
+= E | Errado. O STF não reconhece direito adquirido a regime jurídico. A lei pode mudar as regras, sem reduzir a remuneração.
+:::
+
+# Juiz natural
+
+- **XXXVII:** **não** haverá juízo ou tribunal de **exceção**.
+- **LIII:** ninguém será processado nem sentenciado senão pela autoridade **competente**.
+
+**Tribunal de exceção** é o criado **depois** do fato, para julgar pessoa ou caso **determinado**. As duas regras formam o princípio do **juiz natural**: juiz definido antes, por normas gerais.
+
+:::pegadinha Justiça especializada pode
+A Justiça **Militar**, a **Eleitoral** e a do **Trabalho** não são tribunais de exceção. Existem de modo **permanente**, com competência fixada em norma geral. Vara nova com distribuição por regra geral também não é.
+:::
+
+:::cp ce
+A Justiça Militar é exemplo de tribunal de exceção admitido pela Constituição.
+= E | Errado. Ela é órgão permanente, com competência definida previamente. O tribunal de exceção é criado para caso determinado e é proibido.
+:::
+
+# O tribunal do júri
+
+:::doc Constituição, art. 5º, XXXVIII
+É reconhecida a instituição do **júri**, com a organização que lhe der a lei, assegurados:
+[[br]]a) a **plenitude de defesa**;
+[[br]]b) o **sigilo das votações**;
+[[br]]c) a **soberania dos veredictos**;
+[[br]]d) a competência para o julgamento dos crimes **dolosos contra a vida**;
+:::
+
+:::macete PSSC
+**P**lenitude, **S**igilo, **S**oberania e **C**ompetência. Quatro letras, quatro alíneas, nessa ordem.
+:::
+
+| Julgado pelo júri | **Não** julgado pelo júri |
+|---|---|
+| homicídio **doloso** | homicídio **culposo** |
+| **feminicídio** | **latrocínio** (Súmula **603**) |
+| **induzimento** ao suicídio | lesão corporal seguida de morte |
+| **infanticídio** e **aborto** | tortura com resultado morte |
+
+- A lei pode **ampliar** a competência do júri. Não pode **reduzi-la**.
+- A competência do júri prevalece sobre o foro por prerrogativa previsto **só** na Constituição **estadual** (Súmula Vinculante **45**).
+- A soberania permite recurso: o tribunal pode mandar o réu a **novo júri**, sem substituir a decisão dos jurados pela sua.
+- Condenação pelo júri pode ser **executada de imediato**, qualquer que seja a pena, segundo o STF (**RE 1.235.340**).
+
+:::pegadinha Latrocínio tem morte e não vai a júri
+O latrocínio é crime contra o **patrimônio**. Quem julga é o juiz **singular**. O critério é o **bem protegido** pelo crime, e não a presença de um morto.
+:::
+
+:::exemplo O policial militar e a vítima civil
+Policial militar, em serviço, mata um civil com **dolo**. A competência é do **júri**, ainda que o fato seja crime militar praticado por militar do Estado (art. 125, § 4º). Se a vítima também for **militar** da ativa, a regra é a **Justiça Militar**.
+:::
+
+:::cp me
+Compete ao tribunal do júri julgar
+a) o homicídio doloso.
+b) o latrocínio.
+c) o homicídio culposo no trânsito.
+d) a lesão corporal seguida de morte.
+e) a extorsão com resultado morte.
+= A | O júri julga os crimes dolosos contra a vida. O latrocínio é crime patrimonial, de competência do juiz singular (Súmula 603 do STF).
+:::
+
+:::cp ce
+Entre as garantias constitucionais do júri estão a plenitude de defesa, o sigilo das votações e a soberania dos veredictos.
+= C | Certo. São as alíneas *a*, *b* e *c* do inciso XXXVIII. A alínea *d* traz a competência para os crimes dolosos contra a vida.
+:::
+
+# Devido processo, contraditório e defesa
+
+:::doc Constituição, art. 5º, LIV e LV
+LIV - ninguém será privado da **liberdade** ou de seus **bens** sem o **devido processo legal**;
+[[br]]LV - aos litigantes, em processo **judicial ou administrativo**, e aos acusados em geral são assegurados o **contraditório** e **ampla defesa**, com os **meios e recursos** a ela inerentes;
+:::
+
+- **Contraditório:** **saber** da acusação e poder **responder**.
+- **Ampla defesa:** usar **todos** os meios lícitos, com defesa **técnica** e **autodefesa**.
+- **Devido processo:** tem lado **formal**, o rito, e **material**, a proporcionalidade.
+
+| Súmula Vinculante | Conteúdo |
+|---|---|
+| **5** | falta de **advogado** no processo administrativo disciplinar **não** ofende a Constituição |
+| **14** | defensor tem acesso às provas **já documentadas** em investigação policial, no interesse do representado |
+| **21** | é inconstitucional exigir **depósito** para recurso administrativo |
+
+:::pegadinha Inquérito não tem contraditório pleno
+O inquérito policial é **investigação**. A ampla defesa se exerce no **processo**. Mesmo assim, o investigado pode ter advogado, calar-se e conhecer o que já foi **documentado**.
+:::
+
+:::cp ce
+A falta de defesa técnica por advogado no processo administrativo disciplinar ofende a Constituição.
+= E | Errado. A Súmula Vinculante 5 afirma o contrário. O acusado deve ser informado, poder se manifestar e, se quiser, constituir advogado.
+:::
+
+# Publicidade e tempo
+
+- **LX:** a lei só pode restringir a **publicidade** dos atos processuais para defesa da **intimidade** ou quando o **interesse social** exigir.
+- **LXXVIII:** a todos, no âmbito **judicial e administrativo**, são assegurados a **razoável duração** do processo e os meios que garantam a **celeridade** de sua tramitação.
+
+O inciso LXXVIII entrou com a Emenda nº **45/2004** e vale também para o processo **disciplinar**.
+
+# Resumo em pontos-chave
+
+- **Acesso à Justiça:** lesão ou ameaça.
+- **Lei nova:** respeita direito adquirido, ato perfeito e coisa julgada.
+- **Juiz natural:** definido antes, por norma geral.
+- **Júri:** plenitude, sigilo, soberania e crimes dolosos contra a vida.
+- **Latrocínio:** juiz singular.
+- **Contraditório e defesa:** também no processo administrativo.
+- **Súmula Vinculante 5:** processo disciplinar sem advogado é válido.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp me
+A Constituição proíbe a criação de tribunal para julgar fato determinado já ocorrido. Trata-se da vedação ao
+a) tribunal do júri.
+b) tribunal de exceção.
+c) foro por prerrogativa de função.
+d) duplo grau de jurisdição.
+e) juizado especial.
+= B | É o art. 5º, XXXVII, que integra o princípio do juiz natural com o inciso LIII.
+:::
+
+:::cp ce
+A razoável duração do processo é assegurada apenas no âmbito judicial.
+= E | Errado. O inciso LXXVIII abrange os âmbitos judicial e administrativo, o que inclui o processo disciplinar.
+:::
+
+:::cp ce
+O defensor pode ter acesso amplo aos elementos de prova já documentados em procedimento investigatório policial, no interesse do representado.
+= C | Certo. É a Súmula Vinculante 14. Diligências ainda em andamento, não documentadas, podem ficar em sigilo.
+:::
