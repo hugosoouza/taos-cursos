@@ -1,0 +1,228 @@
+---
+id: pmd-pen-2-a28
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 28
+total: 53
+rotulo: Aula
+titulo: Estado de necessidade: requisitos
+tempo: 60
+objetivos: Conceituar o estado de necessidade ; Verificar cada requisito do art. 24 ; Analisar o dever legal de enfrentar o perigo ; Comparar com a legítima defesa
+cobre: 975-2:28
+---
+# Introdução
+
+Dois náufragos, uma tábua, peso para um só. A história tem mais de dois mil anos, atormenta filósofos desde a Grécia e continua sem voluntários para ficar na água. O Direito Penal não promete consolo. Promete uma resposta: se o perigo é real e não há outra saída, quem se salva **não comete crime**.
+
+É o **estado de necessidade**: dois direitos legítimos, espaço para um. Esta aula destrincha os **requisitos**. As espécies ficam para a próxima. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Exige **perigo atual** a direito próprio **ou alheio**.
+- O perigo **não** pode ter sido provocado **por vontade** do agente.
+- **Inevitável** de outro modo: se dava para fugir, devia fugir.
+- Sacrifício **razoável** do bem atingido.
+- **Não** vale para quem tem **dever legal** de enfrentar o perigo.
+- Se era razoável sacrificar o próprio direito: há crime, e a pena **pode** ser reduzida de 1/3 a 2/3.
+:::
+
+# O texto
+
+:::doc Código Penal, art. 24
+Art. 24 - Considera-se em estado de necessidade quem pratica o fato para salvar de **perigo atual**, que **não provocou por sua vontade**, **nem podia de outro modo evitar**, direito **próprio ou alheio**, cujo sacrifício, nas circunstâncias, **não era razoável exigir-se**.[[br]]§ 1º - **Não** pode alegar estado de necessidade quem tinha o **dever legal** de enfrentar o perigo.[[br]]§ 2º - Embora seja razoável exigir-se o sacrifício do direito ameaçado, a pena **poderá ser reduzida** de **um a dois terços**.
+:::
+
+:::exemplo O remédio do outro lado do vidro
+De madrugada, numa cidade pequena, uma criança entra em choque alérgico. O telefone não funciona, e a única farmácia está fechada. O pai quebra o vidro e pega a adrenalina. **Perigo** atual, **não** provocado, **sem** outra saída, **vida** contra patrimônio. Não há crime de furto nem de dano.
+:::
+
+# Requisito por requisito
+
+## Perigo atual
+
+O perigo pode vir da **natureza**, de um **animal** ou de uma ação **humana**. A lei fala só em **atual**.
+
+:::pegadinha Atual, sem o iminente
+O art. **24** diz "**perigo atual**". O art. **25**, da legítima defesa, diz "agressão **atual ou iminente**". Se a questão pedir o **texto da lei**, o iminente está só na legítima defesa. Parte grande da doutrina admite o perigo iminente também no estado de necessidade.
+:::
+
+## Não provocado por vontade própria
+
+| Quem causou o perigo | Pode alegar? |
+|---|---|
+| **outra pessoa** ou a natureza | **sim** |
+| o agente, de **propósito** | **não** |
+| o agente, por **descuido** | **sim**, para a corrente majoritária: a lei fala em "**vontade**" |
+
+:::exemplo Fogo na lancha
+Se Caio incendeia a própria lancha para receber o seguro e, na fuga, toma o colete de outra pessoa, **não** pode alegar estado de necessidade. Se o fogo começou por **descuido** dele com o cigarro, a maioria dos autores admite a excludente, sem prejuízo de responder pelo **incêndio** culposo.
+:::
+
+## Inevitabilidade
+
+O estado de necessidade é **subsidiário**. Havendo **saída cômoda**, como fugir, pedir ajuda ou causar dano menor, é ela que se deve usar.
+
+:::macete Quem pode correr, corre
+No **estado de necessidade**, a fuga é **exigida**, se possível. Na **legítima defesa**, **não**: ninguém é obrigado a fugir de agressão injusta.
+:::
+
+:::cp ce
+No estado de necessidade, o agente que podia fugir do perigo sem risco deve fazê-lo, em vez de sacrificar direito alheio.
+= C | Certo. A lei exige que o perigo não pudesse ser evitado de outro modo. O direito atingido pertence a quem, em regra, nada fez de errado.
+:::
+
+## Direito próprio ou alheio
+
+Cabe salvar a própria vida e a de um desconhecido. Se o bem de terceiro for **disponível**, como um objeto, a doutrina costuma exigir que ele **concorde**. Para salvar a **vida**, ninguém precisa pedir autorização.
+
+## Razoabilidade do sacrifício
+
+Compara-se o que foi **salvo** com o que foi **destruído**.
+
+| Salvou | Sacrificou | Resultado |
+|---|---|---|
+| **vida** | patrimônio | **sem crime** |
+| **vida** | **vida** | **sem crime** |
+| **patrimônio** | patrimônio de valor igual ou menor | **sem crime**, para a visão majoritária |
+| **patrimônio** | **vida** | há crime; possível **redução** (§ 2º) |
+
+:::cp me
+Para salvar o próprio carro de uma enchente, um motorista empurra uma pessoa para a correnteza, e ela morre. A conduta
+a) é lícita, por estado de necessidade.
+b) é criminosa, pois não era razoável sacrificar a vida para salvar patrimônio.
+c) é lícita, por legítima defesa.
+d) é atípica, por força maior.
+e) é lícita, por exercício regular de direito.
+= B | Falta a razoabilidade do art. 24. A redução de pena do § 2º é apenas uma possibilidade, a ser avaliada pelo juiz.
+:::
+
+# Quem tem o dever de enfrentar
+
+:::doc Código Penal, art. 24, § 1º
+§ 1º - **Não pode** alegar estado de necessidade quem tinha o **dever legal** de enfrentar o perigo.
+:::
+
+É o caso do **bombeiro**, do **policial** e de outros agentes que a lei coloca diante do risco.
+
+:::exemplo A escada do prédio em chamas
+Um bombeiro, com equipamento e treino, empurra moradores para descer primeiro. Não pode alegar o próprio medo: o risco **faz parte** da função que a lei lhe deu.
+:::
+
+:::atencao Dever não é suicídio
+A lei não exige **heroísmo impossível**. Se entrar no prédio significa **morte certa** e inútil, o dever cede. E, entre salvar uma **vida** e um **bem material**, o agente pode sacrificar a coisa: não precisa morrer por um sofá.
+:::
+
+:::pegadinha Legal ou só contratual
+O § 1º fala em dever **legal**. Parte da doutrina o interpreta de forma estrita: o segurança **particular**, com dever só de contrato, ficaria fora. Outra parte amplia para os demais garantidores do art. 13, § 2º. O texto da lei traz a palavra "**legal**".
+:::
+
+:::cp ce
+O policial militar pode alegar estado de necessidade para deixar de enfrentar qualquer risco próprio de sua função.
+= E | Errado. O art. 24, § 1º, veda a alegação a quem tem dever legal de enfrentar o perigo. O limite está no risco intransponível, em que agir seria inútil e fatal.
+:::
+
+# Quando era razoável sacrificar o próprio direito
+
+Se o bem salvo valia **menos** que o destruído, há **crime**. O juiz **pode** reduzir a pena de **um a dois terços** (§ 2º).
+
+| Situação | Consequência |
+|---|---|
+| sacrifício **não** exigível do agente | **exclui** a ilicitude |
+| sacrifício **exigível** do agente | crime, com **possível** redução |
+
+:::macete O parágrafo do quase
+O § 2º é para quem estava em perigo real e **escolheu mal** o que sacrificar. A lei entende o aperto e não absolve a conta.
+:::
+
+:::cp me
+Segundo o art. 24, § 2º, do Código Penal, se era razoável exigir o sacrifício do direito ameaçado,
+a) não há crime.
+b) a pena será sempre reduzida pela metade.
+c) a pena poderá ser reduzida de um a dois terços.
+d) extingue-se a punibilidade.
+e) o agente fica isento de pena, por inexigibilidade.
+= C | O fato continua criminoso, e a lei permite a redução, em consideração à situação de perigo.
+:::
+
+# Necessidade ou legítima defesa
+
+| | **Estado de necessidade** | **Legítima defesa** |
+|---|---|---|
+| Origem | **perigo**: natureza, animal, pessoa | **agressão humana** injusta |
+| Conflito | **dois direitos** legítimos | direito **contra** agressão |
+| Quem é atingido | pode ser um **inocente** | o **agressor** |
+| Fuga | **exigida**, se possível | **não** exigida |
+| Tempo, na lei | **atual** | **atual ou iminente** |
+| Recíproco? | **pode** haver dos dois lados | **não**, entre defesas reais |
+
+:::exemplo O cachorro solto e o cachorro atiçado
+Um cão escapa sozinho e ataca Lia, que o mata: **estado de necessidade**. O vizinho **manda** o cão atacar, e ela o mata: **legítima defesa**, porque o animal foi a **arma** do agressor.
+:::
+
+:::cp ce
+Quem mata um cão bravo que o ataca por instigação do dono age em estado de necessidade, e nunca em legítima defesa.
+= E | Errado. O animal foi instrumento de agressão humana. A reação é legítima defesa. Se o ataque fosse espontâneo, haveria estado de necessidade.
+:::
+
+# Resumo em pontos-chave
+
+- **Art. 24**: perigo **atual**, não provocado por vontade, inevitável, direito próprio ou alheio, sacrifício razoável.
+- Perigo criado por **culpa**: excludente admitida pela maioria.
+- **Fuga** exigida, se possível.
+- **Dever legal** de enfrentar o perigo: não alega (§ 1º).
+- Sacrifício exigível: crime com **redução** possível de 1/3 a 2/3 (§ 2º).
+- Ataque de **animal** solto: estado de necessidade. **Atiçado**: legítima defesa.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O estado de necessidade pode ser invocado para salvar direito de terceiro.
+= C | Certo. O art. 24 fala em direito próprio ou alheio.
+:::
+
+:::cp me
+Não pode alegar estado de necessidade quem
+a) salvou direito de pessoa desconhecida.
+b) estava diante de perigo criado pela natureza.
+c) não tinha outra forma de evitar o perigo.
+d) tinha o dever legal de enfrentar o perigo.
+e) sacrificou bem de valor menor que o salvo.
+= D | É a vedação do art. 24, § 1º. As outras situações são compatíveis com a excludente.
+:::
+
+:::cp ce
+O texto do art. 24 do Código Penal menciona perigo atual ou iminente.
+= E | Errado. O artigo fala apenas em perigo atual. A expressão "atual ou iminente" está no art. 25, sobre legítima defesa.
+:::
+
+:::cp me
+Dois passageiros disputam o último bote de um navio que afunda, e um empurra o outro para se salvar. Preenchidos os demais requisitos, é caso de
+a) legítima defesa recíproca.
+b) homicídio doloso, sempre.
+c) estrito cumprimento de dever legal.
+d) coação moral irresistível.
+e) estado de necessidade, que pode existir dos dois lados.
+= E | Nenhum deles agride injustamente o outro: ambos têm direito à vida diante de um perigo comum. Por isso o estado de necessidade pode ser recíproco.
+:::
+
+:::cp ce
+Quem provoca dolosamente o perigo não pode alegar estado de necessidade em relação a ele.
+= C | Certo. O art. 24 exige que o agente não tenha provocado o perigo por sua vontade.
+:::
+
+:::cp me
+Perdido na mata há dias e sem comida, um homem arromba uma cabana vazia e come o que encontra. A conduta
+a) não é criminosa, por estado de necessidade.
+b) é furto qualificado, com redução obrigatória.
+c) é legítima defesa contra o dono da cabana.
+d) é exercício regular de direito.
+e) é crime impossível.
+= A | Há perigo atual à vida, não provocado por vontade, sem outra saída, e o patrimônio sacrificado vale menos que o bem salvo.
+:::

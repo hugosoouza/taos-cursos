@@ -1,0 +1,235 @@
+---
+id: pmd-pen-2-a32
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 32
+total: 53
+rotulo: Aula
+titulo: Excesso punível
+tempo: 60
+objetivos: Conceituar excesso nas excludentes ; Diferenciar excesso doloso, culposo e exculpante ; Separar excesso intensivo e extensivo ; Comparar o tratamento do CP e do CPM
+cobre: 975-2:32
+---
+# Introdução
+
+A legítima defesa tem hora para acabar, e o problema é que ninguém toca o sino. O agressor caiu. Largou a faca. E a mão de quem se defendia, embalada pelo susto, ainda desce mais duas vezes. A primeira parte da história é **lícita**. A segunda pode ser **crime**.
+
+Esse segundo pedaço se chama **excesso**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- Vale para **todas** as excludentes do art. 23.
+- Só existe excesso se **antes** havia situação justificante.
+- **Doloso**: quis passar do limite. Responde pelo crime **doloso**.
+- **Culposo**: passou por **descuido**. Responde por **culpa**, se prevista.
+- **Exculpante**: medo ou perturbação **escusável**. Sem previsão no CP, e **com** previsão no **CPM** (art. 45, parágrafo único).
+- **Acidental**: caso fortuito, **não** se pune.
+:::
+
+# Onde começa o excesso
+
+:::doc Código Penal, art. 23, parágrafo único
+Parágrafo único - O agente, em **qualquer das hipóteses** deste artigo, responderá pelo **excesso doloso ou culposo**.
+:::
+
+Excesso é a parte da conduta que **ultrapassa** o necessário. Pressupõe um começo **justificado**.
+
+:::macete Uma linha no chão
+**Antes** da linha: amparado. **Depois** da linha: responde. O que veio antes **não** se contamina.
+:::
+
+:::exemplo O invasor na sala
+Um homem invade a casa armado. O morador atira e o derruba, e a arma cai longe. **Linha**. O morador caminha até ele e dispara de novo. O **primeiro** tiro é legítima defesa. O **segundo** é excesso.
+:::
+
+:::pegadinha Sem começo lícito, não é excesso
+Quem agride por **vingança** não se "excedeu": **nunca** esteve em legítima defesa. O crime é inteiro desde o início.
+:::
+
+:::cp ce
+O excesso punível só existe na legítima defesa.
+= E | Errado. O parágrafo único do art. 23 o aplica a qualquer das excludentes, inclusive ao estado de necessidade e ao estrito cumprimento do dever legal.
+:::
+
+# Intensivo ou extensivo
+
+| | **Intensivo** | **Extensivo** |
+|---|---|---|
+| Falha | na **força** ou no **meio** | no **tempo** |
+| Agressão | ainda **existe** | já **terminou** |
+| Exemplo | usar arma de fogo contra empurrões, tendo outra saída | continuar batendo no agressor **desmaiado** |
+
+:::macete Intenso é forte, extenso é longo
+**Intensivo**: forte **demais**. **Extensivo**: demorado **demais**.
+:::
+
+Parte da doutrina trata o extensivo como **crime autônomo**, porque a excludente já tinha acabado. O resultado prático é o mesmo: ele **responde** pelo que fez depois.
+
+:::cp me
+Depois de imobilizar o ladrão com um golpe, o dono da loja continua a socá-lo por vários minutos. É caso de excesso
+a) intensivo, pois a agressão ainda existia.
+b) extensivo, pois a agressão já havia cessado.
+c) acidental, sem responsabilidade.
+d) exculpante, em qualquer circunstância.
+e) inexistente, pois o ladrão começou.
+= B | A reação se prolongou no tempo, sem perigo a repelir. Ele responde pelas lesões causadas depois da imobilização.
+:::
+
+# As espécies pela intenção
+
+| Excesso | Estado de espírito | Resultado |
+|---|---|---|
+| **Doloso** (consciente) | **sabe** que passou do necessário e continua | crime **doloso** |
+| **Culposo** (inconsciente) | avalia **mal**, por descuido, a necessidade | crime **culposo**, se previsto |
+| **Exculpante** | **medo**, surpresa ou perturbação justificável | exclui a **culpabilidade**, para a doutrina |
+| **Acidental** | **caso fortuito** ou força maior | **não** responde |
+
+:::exemplo Um caso, quatro cabeças
+Depois de derrubar o assaltante, Lúcio dispara outra vez.[[br]]**Doloso**: viu que o homem se rendeu e atirou por **raiva**.[[br]]**Culposo**: não olhou direito e achou que ele ainda pegava a arma, quando bastava **observar**.[[br]]**Exculpante**: em **pânico**, no escuro, com a família gritando, não tinha condições de perceber.[[br]]**Acidental**: a arma, com **defeito**, disparou sozinha.
+:::
+
+:::atencao Raiva não é pânico
+A **ira** não desculpa: emoção e paixão não excluem a imputabilidade (CP, art. 28, I). O excesso exculpante se apoia no **medo**, no **susto** e na **surpresa**, ligados à inexigibilidade de outra conduta.
+:::
+
+:::cp me
+Após repelir uma agressão, o agente percebe que o agressor se rendeu e, por raiva, o fere gravemente. Responde
+a) pelo crime doloso correspondente ao excesso.
+b) por crime culposo.
+c) por nenhum crime, pois estava em legítima defesa.
+d) com isenção de pena, por excesso exculpante.
+e) por crime impossível.
+= A | Ele tinha consciência de que a agressão terminara. É excesso doloso, e a raiva não o desculpa.
+:::
+
+:::cp ce
+No excesso culposo, o agente responde pelo resultado ainda que a lei não preveja a forma culposa do crime.
+= E | Errado. O crime culposo depende de previsão expressa (CP, art. 18, parágrafo único). Sem ela, não há punição por culpa.
+:::
+
+# No Código Penal Militar
+
+:::doc CPM, arts. 45 e 46
+Art. 45. O agente que, em qualquer dos casos de exclusão de crime, **excede culposamente** os limites da necessidade, responde pelo fato, **se este é punível, a título de culpa**.[[br]]Parágrafo único. **Não é punível o excesso** quando resulta de **escusável surpresa ou perturbação de ânimo**, em face da situação.[[br]]Art. 46. O juiz pode **atenuar** a pena ainda quando punível o fato por **excesso doloso**.
+:::
+
+| Excesso | **Código Penal** | **Código Penal Militar** |
+|---|---|---|
+| **Culposo** | responde por culpa, se prevista | igual (art. 45) |
+| **Doloso** | responde por dolo | responde, e o juiz **pode atenuar** (art. 46) |
+| **Escusável** | **sem** previsão expressa: solução da doutrina | **previsto**: não punível (art. 45, parágrafo único) |
+
+:::pegadinha Quem tem o parágrafo
+O excesso **escusável**, por surpresa ou perturbação de ânimo, está **escrito** só no **CPM**. Se o item disser que o **Código Penal** o prevê expressamente, está errado.
+:::
+
+:::cp ce
+O Código Penal Militar considera não punível o excesso resultante de escusável surpresa ou perturbação de ânimo, em face da situação.
+= C | Certo. É o art. 45, parágrafo único, do CPM. No Código Penal comum, a figura é reconhecida pela doutrina, sem texto expresso.
+:::
+
+# O excesso em cada excludente
+
+| Excludente | Exemplo de excesso |
+|---|---|
+| **Legítima defesa** | bater em quem já foi dominado |
+| **Estado de necessidade** | quebrar a loja inteira para pegar um remédio |
+| **Dever legal** | agredir o preso **já algemado** |
+| **Exercício de direito** | dar golpe **proibido** na luta esportiva |
+
+:::exemplo Depois das algemas
+Na prisão de um homem que resistiu com socos, a equipe usa a força necessária e o algema. **Até aqui**, dever legal e legítima defesa. Um dos agentes, então, dá um tapa no preso contido. É **excesso**: responde pela lesão ou pelas vias de fato e, conforme a finalidade, por **abuso de autoridade** ou **tortura**.
+:::
+
+:::atencao Registrar é proteger
+O CPP (art. **292**) manda lavrar **auto** quando se usa força para vencer resistência, com duas testemunhas. O relato exato do que ocorreu, e do **momento** em que a resistência cessou, é o que permite separar o **necessário** do **excesso**.
+:::
+
+:::cp me
+Policial algema suspeito que resistia e, em seguida, com ele imóvel, desfere-lhe chutes. Os chutes
+a) estão cobertos pelo estrito cumprimento do dever legal.
+b) estão cobertos pela legítima defesa sucessiva.
+c) configuram excesso, sem amparo em excludente.
+d) são atípicos, pela resistência anterior.
+e) são justificados por estado de necessidade.
+= C | Cessada a resistência, o uso da força perdeu a base legal. O agente responde pelo que fez a partir daí.
+:::
+
+# O passo a passo
+
+1. Havia situação **justificante** no início? Se **não**, não é excesso: é crime comum.
+2. O agente passou do **necessário**, na força ou no tempo?
+3. **Quis** passar, foi **descuidado** ou estava em **pânico** justificável?
+4. Se foi culpa, o crime **admite** forma culposa?
+
+:::macete O que veio antes fica
+Só se pune a parte que **sobrou**. As lesões causadas **antes** da linha continuam **justificadas**.
+:::
+
+:::exemplo Contando os golpes
+Na defesa, três golpes necessários quebraram o braço do agressor. Um quarto golpe, já desnecessário, cortou-lhe a testa. O defensor responde pelo **corte**, e **não** pelo braço.
+:::
+
+# Resumo em pontos-chave
+
+- **Art. 23, parágrafo único**: excesso doloso ou culposo, em **qualquer** excludente.
+- **Intensivo**: força demais. **Extensivo**: tempo demais.
+- **Doloso**: crime doloso. **Culposo**: culpa, **se prevista**.
+- **Exculpante**: medo ou surpresa. Expresso só no **CPM** (art. 45, parágrafo único).
+- **CPM, art. 46**: pode atenuar no excesso doloso.
+- **Acidental**: não responde.
+- Só o que passou da linha é punido.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O excesso pressupõe uma situação inicial amparada por excludente de ilicitude.
+= C | Certo. Só se excede quem estava dentro do limite. Sem justificação inicial, toda a conduta é ilícita desde o começo.
+:::
+
+:::cp me
+O agente que, por descuido na avaliação do perigo, usa força além da necessária e mata o agressor responde por
+a) homicídio doloso.
+b) lesão corporal dolosa.
+c) nenhum crime, em qualquer caso.
+d) homicídio culposo.
+e) homicídio qualificado.
+= D | É o excesso culposo. O homicídio admite a forma culposa (art. 121, § 3º), e por ela o agente responde.
+:::
+
+:::cp ce
+No excesso extensivo, a agressão ainda está em curso, e o agente usa força desproporcional.
+= E | Errado. Essa é a descrição do intensivo. No extensivo, a agressão já cessou, e a reação continua.
+:::
+
+:::cp me
+No Código Penal Militar, diante do excesso doloso, o juiz
+a) deve absolver o réu.
+b) deve aplicar a pena do crime culposo.
+c) fica proibido de reduzir a pena.
+d) deve reconhecer crime impossível.
+e) pode atenuar a pena.
+= E | É o art. 46 do CPM. O excesso doloso é punível, e a origem lícita da conduta permite a atenuação.
+:::
+
+:::cp ce
+A raiva intensa sentida por quem se defende torna escusável o excesso, segundo o Código Penal.
+= E | Errado. O Código não traz essa regra, e a emoção não exclui a imputabilidade (art. 28, I). O excesso exculpante, na doutrina, se apoia em medo ou surpresa.
+:::
+
+:::cp me
+Em luta de boxe, um atleta golpeia o adversário já caído, depois de o árbitro encerrar o combate, e lhe causa lesão. Houve
+a) exercício regular de direito, sem excesso.
+b) excesso no exercício regular de direito.
+c) legítima defesa.
+d) estrito cumprimento de dever legal.
+e) caso fortuito.
+= B | A luta autorizada havia terminado. O golpe posterior está fora das regras do esporte e é punível pelo art. 23, parágrafo único.
+:::

@@ -1,0 +1,227 @@
+---
+id: pmd-pen-2-a27
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 27
+total: 53
+rotulo: Aula
+titulo: Ilicitude e suas excludentes
+tempo: 60
+objetivos: Conceituar ilicitude e sua relação com a tipicidade ; Listar as causas legais de exclusão ; Aplicar o consentimento do ofendido ; Reconhecer o elemento subjetivo da justificação
+cobre: 975-2:27
+---
+# Introdução
+
+O cirurgião corta. O boxeador nocauteia. O policial algema. O morador empurra o invasor porta afora. Todos esses fatos cabem em algum tipo penal, e nenhum deles é crime. Entre "a lei descreve" e "a lei proíbe **neste caso**" existe um segundo degrau, e é nele que a turma inteira se salva.
+
+Esse degrau é a **ilicitude**. Esta aula monta o mapa das excludentes, que serão estudadas uma a uma nas próximas. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Ilicitude** (ou antijuridicidade): **contrariedade** do fato típico ao Direito.
+- Quatro excludentes no **art. 23**: estado de **necessidade**, **legítima defesa**, estrito **cumprimento do dever legal**, **exercício regular** de direito.
+- Há excludentes na **Parte Especial** e em **leis especiais**.
+- **Consentimento do ofendido**: causa **supralegal**.
+- O agente precisa **saber** da situação que o justifica.
+- Reconhecida a excludente, **não há crime**.
+:::
+
+# O que é ilicitude
+
+**Ilicitude** é a relação de **contrariedade** entre o fato típico e o ordenamento jurídico inteiro.
+
+Pela teoria **indiciária**, todo fato típico é, em princípio, ilícito. A análise procura, então, uma **autorização** que desfaça essa impressão.
+
+:::macete Pergunta ao contrário
+No **primeiro** degrau, você pergunta: "**é** típico?". No **segundo**, pergunta ao contrário: "existe algo que **justifique**?". Não achou? É ilícito.
+:::
+
+| | **Formal** | **Material** |
+|---|---|---|
+| Ideia | contraria a **lei** | ofende **valores** da sociedade |
+| Serve para | verificar se há excludente **escrita** | admitir causas **supralegais** |
+
+| Termo | Diferença |
+|---|---|
+| **Ilícito** | contrário ao Direito: **sim ou não**, sem gradação |
+| **Injusto** | fato **típico e ilícito**: pode ser mais ou menos grave |
+
+:::cp ce
+Reconhecida uma causa de exclusão da ilicitude, o agente comete crime, mas fica isento de pena.
+= E | Errado. O art. 23 do CP diz que "não há crime". A isenção de pena é linguagem usada para situações de culpabilidade e outras causas pessoais.
+:::
+
+# O art. 23
+
+:::doc Código Penal, art. 23
+Art. 23 - **Não há crime** quando o agente pratica o fato:[[br]]I - em **estado de necessidade**;[[br]]II - em **legítima defesa**;[[br]]III - em **estrito cumprimento de dever legal** ou no **exercício regular de direito**.[[br]]Parágrafo único - O agente, em **qualquer das hipóteses** deste artigo, responderá pelo **excesso doloso ou culposo**.
+:::
+
+:::macete BRUCE LEEE
+Um macete antigo de cursinho: Bruce **LEEE**. **L**egítima defesa, **E**stado de necessidade, **E**strito cumprimento do dever legal, **E**xercício regular de direito. Bruce Lee sabia se defender. Você também, na questão.
+:::
+
+| Excludente | Ideia central | Exemplo |
+|---|---|---|
+| **Estado de necessidade** | **perigo** e dois direitos em conflito | arrombar farmácia para salvar alguém |
+| **Legítima defesa** | **agressão humana** injusta | reagir ao assaltante |
+| **Dever legal** | a lei **manda** | prender em flagrante |
+| **Exercício de direito** | a lei **permite** | luta esportiva, cirurgia |
+
+Nomes que a prova usa como sinônimos: causas **excludentes** de ilicitude, **justificantes**, **descriminantes**, **eximentes**, tipos **permissivos**.
+
+:::pegadinha Descriminante e dirimente
+**Descriminante** exclui a **ilicitude**. **Dirimente** exclui a **culpabilidade**. Uma palavra parecida com "crime" some com o crime. A outra fica com a pessoa.
+:::
+
+:::cp me
+Não é causa de exclusão da ilicitude prevista no art. 23 do Código Penal
+a) o estado de necessidade.
+b) a legítima defesa.
+c) o exercício regular de direito.
+d) a coação moral irresistível.
+e) o estrito cumprimento de dever legal.
+= D | A coação moral irresistível está no art. 22 e exclui a culpabilidade, por inexigibilidade de conduta diversa.
+:::
+
+# Excludentes fora do art. 23
+
+| Onde | Situação |
+|---|---|
+| CP, art. **128** | aborto praticado por **médico**, para **salvar** a gestante; ou em gravidez resultante de **estupro**, com o consentimento dela ou do representante legal |
+| CP, art. **146**, § 3º | intervenção **médica** em iminente perigo de vida; coação para impedir **suicídio** |
+| CP, art. **150**, § 3º | entrada em casa alheia para cumprir a lei ou diante de **crime** |
+| Lei nº **9.605/1998**, art. 37 | abate de animal em estado de necessidade, para saciar a **fome** |
+| Código Civil, art. **1.210**, § 1º | **desforço imediato** de quem tem a posse invadida |
+
+:::exemplo Quem segura o suicida
+Um policial agarra à força uma pessoa que ia pular da ponte. Ele a **constrangeu** fisicamente. O art. 146, § 3º, II, afasta o crime de constrangimento ilegal: a coação serviu para **impedir suicídio**.
+:::
+
+:::cp ce
+A coação exercida para impedir suicídio é punida como constrangimento ilegal, com pena reduzida.
+= E | Errado. O art. 146, § 3º, II, do CP exclui essa coação do crime de constrangimento ilegal. Não se trata de redução de pena.
+:::
+
+# Consentimento do ofendido
+
+Não está escrito no Código como regra geral. A doutrina o aceita como causa **supralegal**, isto é, além da lei.
+
+| Requisito | Detalhe |
+|---|---|
+| Bem **disponível** | patrimônio, por exemplo. **Não** alcança a vida |
+| Ofendido **capaz** | entende o que autoriza |
+| Vontade **livre** | sem fraude, coação ou erro |
+| **Anterior** ou **simultâneo** ao fato | depois é **perdão**, com outros efeitos |
+
+:::exemplo Tatuagem
+O tatuador perfura a pele do cliente e causa pequenas lesões. O cliente, adulto, **pediu** e pagou. O consentimento justifica a conduta. Se o cliente fosse uma criança, o consentimento **dela** não valeria.
+:::
+
+:::pegadinha Quando o consentimento apaga o próprio tipo
+Se o tipo exige que a conduta seja **contra a vontade** da vítima, o consentimento exclui a **tipicidade**, e não a ilicitude. Quem entra na casa **convidado** não pratica violação de domicílio: falta o elemento "contra a vontade de quem de direito".
+:::
+
+:::atencao A vida não se dispõe
+O pedido da vítima **não** autoriza matá-la. Se o motivo for a compaixão diante de sofrimento extremo, a doutrina discute o **homicídio privilegiado**, por relevante valor moral (art. 121, § 1º). Continua a ser crime.
+:::
+
+:::cp me
+O consentimento do ofendido, como causa supralegal de exclusão da ilicitude, exige
+a) escritura pública e duas testemunhas.
+b) bem disponível, capacidade do ofendido e manifestação livre até o momento do fato.
+c) bem indisponível, como a vida.
+d) autorização do Ministério Público.
+e) manifestação posterior ao fato.
+= B | Preenchidos esses requisitos, a conduta deixa de ser ilícita. O consentimento posterior não justifica o que já ocorreu, embora possa ter outros efeitos.
+:::
+
+# É preciso saber que está justificado
+
+Para a doutrina majoritária, as excludentes têm um lado **objetivo**, os fatos, e um lado **subjetivo**: o agente deve **conhecer** a situação e agir por causa dela.
+
+:::exemplo Vingança com sorte
+Danilo atira no desafeto por **vingança**, pela janela. Descobre-se depois que, naquele instante, o desafeto apontava a arma para **matar** outra pessoa. Danilo não sabia de nada. Não agiu **para defender** ninguém. Pela posição majoritária, **não** há legítima defesa.
+:::
+
+:::cp ce
+Segundo a doutrina majoritária, basta que os requisitos objetivos da excludente existam, ainda que o agente os ignore por completo.
+= E | Errado. Exige-se também o elemento subjetivo: conhecer a situação justificante e agir em razão dela.
+:::
+
+# Efeitos
+
+| Efeito | Regra |
+|---|---|
+| No crime | **não há** crime |
+| Na dúvida **fundada** | o juiz **absolve** (CPP, art. 386, VI) |
+| No cível | a decisão penal que reconhece a excludente **faz coisa julgada** no cível (CPP, art. 65) |
+| Para quem ajuda | a justificação alcança o **partícipe**, em regra: fato lícito é lícito para todos |
+
+:::atencao Coisa julgada não é sempre fim da indenização
+No estado de necessidade **agressivo**, em que se atinge o bem de um **inocente**, o Código Civil mantém o dever de indenizar o dono que não causou o perigo (arts. 929 e 930). O fato é **lícito**, e a conta existe.
+:::
+
+# Resumo em pontos-chave
+
+- **Ilicitude**: contrariedade ao Direito. Fato típico é **indício** dela.
+- **Art. 23**: Bruce **LEEE**. Excesso doloso ou culposo é punido em **todas**.
+- Outras: arts. **128**, **146, § 3º**, **150, § 3º**, Lei 9.605, Código Civil.
+- **Consentimento**: supralegal. Bem disponível, capaz, livre, até o fato.
+- **Descriminante**: ilicitude. **Dirimente**: culpabilidade.
+- Elemento **subjetivo** exigido.
+- Dúvida fundada: **absolvição**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+O excesso doloso ou culposo é punível em qualquer das excludentes do art. 23 do Código Penal.
+= C | Certo. É o texto do parágrafo único do art. 23. Ele alcança as quatro hipóteses.
+:::
+
+:::cp me
+Pela teoria indiciária, o fato típico
+a) é sempre culpável.
+b) nada indica sobre a ilicitude.
+c) presume-se ilícito, até que se verifique causa de justificação.
+d) é lícito até sentença definitiva.
+e) torna desnecessário o exame das excludentes.
+= C | A tipicidade é indício da ilicitude (*ratio cognoscendi*). A presença de excludente desfaz esse indício.
+:::
+
+:::cp ce
+O consentimento da vítima afasta a ilicitude do homicídio.
+= E | Errado. A vida é bem indisponível. O consentimento não justifica a morte, embora o motivo possa influir na pena.
+:::
+
+:::cp me
+Quem entra em casa alheia, à noite, sem mandado, para impedir um estupro que ali ocorre,
+a) comete violação de domicílio qualificada.
+b) comete violação de domicílio, com atenuante.
+c) só não comete crime se for policial.
+d) comete abuso de autoridade.
+e) não comete violação de domicílio.
+= E | O art. 150, § 3º, II, do CP permite a entrada, a qualquer hora, quando algum crime está sendo praticado no local. A Constituição também a autoriza (art. 5º, XI).
+:::
+
+:::cp ce
+As causas de exclusão da ilicitude também são chamadas de descriminantes ou justificantes.
+= C | Certo. São sinônimos. As causas que excluem a culpabilidade recebem o nome de dirimentes ou exculpantes.
+:::
+
+:::cp me
+É exemplo de causa supralegal de exclusão da ilicitude
+a) o consentimento do ofendido.
+b) a legítima defesa.
+c) o estrito cumprimento de dever legal.
+d) a menoridade penal.
+e) a embriaguez acidental completa.
+= A | Não está prevista como regra geral no Código, e a doutrina a admite. A menoridade e a embriaguez acidental completa afastam a culpabilidade.
+:::

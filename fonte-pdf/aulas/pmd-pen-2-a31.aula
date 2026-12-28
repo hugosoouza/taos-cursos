@@ -1,0 +1,221 @@
+---
+id: pmd-pen-2-a31
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Teoria do crime
+etapa: 31
+total: 53
+rotulo: Aula
+titulo: Legítima defesa: espécies, refém e temas especiais
+tempo: 60
+objetivos: Classificar as espécies de legítima defesa ; Resolver combinações entre defesas ; Interpretar a regra do refém ; Conhecer a ADPF 779 e o tratamento dos ofendículos
+cobre: 975-2:31
+---
+# Introdução
+
+Dois homens rolam no chão do estacionamento. Chega a viatura, e cada um aponta o outro: "foi legítima defesa!". Pode ser verdade para um deles. Para os **dois** ao mesmo tempo, em defesa **real**, não pode, por um motivo de lógica: se um se defende, o outro ataca.
+
+Esta aula trata das **combinações** entre defesas, da cerca elétrica, do refém e da tese que o Supremo proibiu. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- **Real** contra **real**: **impossível**.
+- **Putativa**: agressão **imaginada**.
+- **Sucessiva**: defesa contra o **excesso** do outro.
+- **Refém** (art. 25, parágrafo único): agente de segurança, **com** os requisitos do caput.
+- **Honra**: tese **inconstitucional** no feminicídio (ADPF 779).
+- **Ofendículos**: cerca elétrica, cacos de vidro.
+:::
+
+# As espécies
+
+| Espécie | O que é |
+|---|---|
+| **Própria** | defende direito **seu** |
+| **De terceiro** | defende direito **alheio** |
+| **Real** | a agressão **existe** |
+| **Putativa** | a agressão só existe na **imaginação** |
+| **Sucessiva** | reage ao **excesso** de quem se defendia |
+| **Recíproca** | uma contra a outra, **ao mesmo tempo** |
+
+:::exemplo Mão no bolso
+De madrugada, um desconhecido caminha rápido na direção de Heitor e enfia a mão no paletó. Heitor, que recebera ameaças de morte, atira e o mata. O homem ia pegar um **isqueiro**. É legítima defesa **putativa**: se o erro era **justificável**, isenção de pena. Se **evitável**, homicídio **culposo** (art. 20, § 1º).
+:::
+
+# Quando as defesas se cruzam
+
+| Combinação | Possível? | Por quê |
+|---|---|---|
+| **real** x **real** | **não** | uma das agressões teria de ser justa |
+| **real** x **putativa** | **sim** | quem imagina o ataque agride **injustamente** o outro |
+| **putativa** x **putativa** | **sim** | os dois se enganam |
+| **real** x **excesso** (sucessiva) | **sim** | o excesso é agressão **injusta** |
+| **real** x **estado de necessidade** real | **não** | quem está em estado de necessidade não age ilicitamente |
+
+:::macete Real só briga com o que é injusto
+A legítima defesa **real** precisa de uma agressão **injusta** do outro lado. Se o outro está **amparado** por excludente **real**, a porta fecha.
+:::
+
+:::exemplo A virada
+Ícaro ataca Júlio com um pedaço de pau. Júlio se defende, toma o pau e derruba Ícaro. **Até aqui**, legítima defesa de Júlio. Com Ícaro caído e rendido, Júlio continua batendo. **Agora** é Júlio quem agride injustamente. Se Ícaro reage para se proteger, está em legítima defesa **sucessiva**.
+:::
+
+:::exemplo Dois vultos no corredor
+Faltou luz no prédio. Dois vizinhos se encontram no escuro, cada um **certo** de que o outro é ladrão, e se agridem. Legítima defesa **putativa recíproca**.
+:::
+
+:::cp me
+Em legítima defesa sucessiva, uma pessoa
+a) reage a agressão ocorrida no passado.
+b) defende, uma após a outra, várias vítimas.
+c) imagina uma agressão que não existe.
+d) continua a agredir quem já está dominado.
+e) repele o excesso praticado por quem antes se defendia.
+= E | O excesso transforma a defesa em agressão injusta. Quem o repele, ainda que tenha iniciado a briga, pode se defender dele.
+:::
+
+:::cp ce
+É possível que dois indivíduos estejam, ao mesmo tempo, em legítima defesa real um contra o outro.
+= E | Errado. A defesa real exige agressão injusta. Se um deles está amparado, sua conduta é lícita, e a reação do outro não pode ser legítima defesa real.
+:::
+
+# O agente de segurança e o refém
+
+:::doc Código Penal, art. 25, parágrafo único
+Parágrafo único. **Observados os requisitos previstos no caput** deste artigo, considera-se também em legítima defesa o **agente de segurança pública** que repele **agressão ou risco de agressão** a vítima mantida **refém** durante a **prática de crimes**.
+:::
+
+| Elemento | Conteúdo |
+|---|---|
+| **Quem** | agente de **segurança pública** |
+| **Contra o quê** | agressão **ou risco de agressão** |
+| **A favor de quem** | vítima mantida **refém** |
+| **Quando** | durante a prática de **crimes** |
+| **Condição** | os requisitos do **caput** |
+
+Foi incluído pela Lei nº **13.964/2019** (Pacote Anticrime). Para muitos autores, só **explicita** o que já era legítima defesa de terceiro.
+
+:::exemplo O disparo do atirador
+Um homem mantém a caixa do mercado sob a mira de um revólver, grita que vai matá-la e recusa toda negociação. O atirador da equipe dispara e a salva. Havia **agressão** em curso a um direito **alheio**, sem meio menos lesivo eficaz naquele momento.
+:::
+
+:::pegadinha Não é licença automática
+"Observados os requisitos previstos no caput" significa: **necessidade** e **moderação** continuam valendo. Se o criminoso **soltou** a refém, largou a arma e ergueu as mãos, atirar é **excesso**.
+:::
+
+:::cp ce
+A regra do parágrafo único do art. 25 dispensa o agente de segurança pública de usar os meios necessários com moderação.
+= E | Errado. O próprio texto exige a observância dos requisitos do caput, entre eles os meios necessários e a moderação.
+:::
+
+# Legítima defesa da honra
+
+:::juris ADPF 779
+Em agosto de **2023**, o Plenário do **STF** declarou **inconstitucional** o uso da tese da "**legítima defesa da honra**" em casos de feminicídio ou de agressão a mulheres. Ela ofende a **dignidade** humana, a proteção à **vida** e a **igualdade** de gênero. Defesa, acusação, autoridade policial e juiz **não** podem usá-la, direta ou indiretamente, na investigação, no processo ou no júri, sob pena de **nulidade**.
+:::
+
+:::atencao A honra, em si, é um direito
+Direitos ligados à honra podem ser protegidos por meios **adequados**, como interromper quem ofende ou recorrer à Justiça. O que **não** existe é a ideia de que uma **traição** autorize agredir ou matar. Traição não é agressão no sentido do art. 25.
+:::
+
+:::cp me
+Segundo o STF, a tese da legítima defesa da honra, em crime de feminicídio,
+a) pode ser usada, em nome da plenitude de defesa.
+b) só pode ser usada pela acusação.
+c) é inconstitucional e não pode ser usada nem perante o júri.
+d) exclui a culpabilidade do réu.
+e) reduz a pena de um a dois terços.
+= C | A decisão da ADPF 779 alcança todas as fases, sob pena de nulidade. A plenitude de defesa não autoriza argumento contrário à dignidade e à igualdade.
+:::
+
+# Ofendículos
+
+São **aparatos visíveis** de proteção do patrimônio: cerca elétrica, lanças no portão, cacos de vidro no muro.
+
+| Momento | Natureza, para a corrente mais citada |
+|---|---|
+| **Instalação** | **exercício regular** de direito |
+| **Funcionamento** contra o invasor | legítima defesa **preordenada** |
+
+:::macete Aviso, altura e medida
+Cerca **sinalizada**, na **altura** certa e com choque que **repele** sem matar: proteção lícita. Fio desencapado ligado à tomada, escondido na grama: **armadilha**, e o dono responde pelo que ela fizer.
+:::
+
+:::exemplo A criança e a bola
+Uma criança pula o muro baixo para buscar a bola e morre numa cerca clandestina de alta voltagem, sem aviso. O proprietário **não** está protegido. Responde por homicídio, **doloso** ou **culposo**, conforme o que previu e aceitou.
+:::
+
+:::cp ce
+O proprietário responde pelo resultado causado por armadilha oculta e desproporcional, instalada para matar invasores.
+= C | Certo. O aparato escondido e letal foge aos limites do exercício regular de direito e da moderação exigida na legítima defesa.
+:::
+
+# Se atingir um inocente
+
+Ao repelir o agressor, o defensor **erra** e acerta um terceiro. Aplica-se o art. **73** do CP: considera-se como se tivesse atingido quem **pretendia**. A legítima defesa **permanece**, no Penal.
+
+:::exemplo Bala que desviou
+Um policial reage a um homem que atira contra ele. Um dos disparos ricocheteia e fere um passante. Se a reação era **necessária** e **moderada**, a excludente alcança o resultado. Se houve **descuido**, como atirar com a rua cheia sem necessidade, discute-se a **culpa**. A **indenização** do inocente, contra o Estado, é outra conversa (CF, art. 37, § 6º).
+:::
+
+# Resumo em pontos-chave
+
+- **Real x real**: impossível. **Real x putativa**, **putativa x putativa** e **sucessiva**: possíveis.
+- **Refém**: art. 25, parágrafo único, com os requisitos do **caput**.
+- **Honra**: tese proibida (STF, ADPF **779**).
+- **Ofendículos**: visíveis e proporcionais. **Armadilha** oculta: responde.
+- **Erro na execução**: a excludente alcança o terceiro (art. 73).
+- **Putativa**: art. 20, § 1º.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Cabe legítima defesa real contra legítima defesa putativa.
+= C | Certo. Quem age em legítima defesa putativa reage a perigo imaginado e agride injustamente o outro, que pode se defender.
+:::
+
+:::cp me
+Assinale a alternativa que traz combinação impossível.
+a) Legítima defesa real contra legítima defesa putativa.
+b) Legítima defesa putativa contra legítima defesa putativa.
+c) Legítima defesa real contra excesso de legítima defesa.
+d) Legítima defesa real contra legítima defesa real.
+e) Legítima defesa de terceiro contra agressor inimputável.
+= D | Duas defesas reais simultâneas exigiriam duas agressões injustas entre pessoas amparadas pela lei, o que é contraditório.
+:::
+
+:::cp ce
+A traição conjugal constitui agressão injusta que autoriza reação violenta em legítima defesa.
+= E | Errado. Não é agressão nos termos do art. 25. O STF declarou inconstitucional a tese da legítima defesa da honra na ADPF 779.
+:::
+
+:::cp me
+O parágrafo único do art. 25 do CP se refere à proteção
+a) da vítima mantida refém durante a prática de crimes.
+b) do patrimônio público, em qualquer caso.
+c) do preso que resiste à prisão.
+d) da honra do agente de segurança.
+e) do policial de folga envolvido em briga particular.
+= A | O dispositivo foi incluído pela Lei nº 13.964/2019 e abrange agressão ou risco de agressão ao refém, com os requisitos do caput.
+:::
+
+:::cp ce
+Quem iniciou a briga jamais pode agir em legítima defesa.
+= E | Errado. Se o outro, depois de dominá-lo, passa a agredi-lo sem necessidade, há excesso, e cabe a legítima defesa sucessiva.
+:::
+
+:::cp me
+Em legítima defesa, uma mulher atira contra o agressor e, por erro de pontaria, fere levemente um pedestre. Sem descuido de sua parte, no Direito Penal,
+a) ela responde por tentativa de homicídio do pedestre.
+b) a excludente se mantém, pela regra do erro na execução.
+c) ela responde por lesão dolosa contra o pedestre.
+d) há crime impossível em relação ao agressor.
+e) a excludente desaparece em relação ao agressor.
+= B | O art. 73 do CP manda considerar a pessoa que se pretendia atingir. Como a reação contra ela era lícita, o resultado no terceiro acompanha essa condição.
+:::
