@@ -1,0 +1,212 @@
+---
+id: pmd-pen-17-a01
+tema: militar
+banca: de certo ou errado e de múltipla escolha
+curso: PMDF Soldado
+cargo: Concurso QPPMC · Edital nº 04/2023
+rodape: PMDF Soldado
+materia: Direito Penal
+materia_curta: Direito Penal
+assunto: Lei de Tortura (Lei nº 9.455/1997)
+etapa: 01
+total: 3
+rotulo: Aula
+titulo: Lei de Tortura I: proibição absoluta e as modalidades com violência ou ameaça
+tempo: 60
+objetivos: Conhecer a base constitucional e internacional ; Identificar a tortura-prova, a tortura-crime e a discriminatória ; Aplicar os requisitos da tortura-castigo ; Separar tortura de crimes parecidos
+cobre: 975-17:1
+---
+# Introdução
+
+Poucas proibições são tão completas quanto esta. A Constituição admite pena de morte em guerra declarada, autoriza prisão, permite até a quebra de sigilo por ordem judicial. Para a **tortura**, não abriu exceção alguma.
+
+A Lei nº **9.455**, de 7 de abril de **1997**, é curta, com um artigo principal que concentra quase tudo. Esta aula trata da proibição e das modalidades dos incisos **I e II**. O gabarito comentado das questões está no fim da aula.
+
+:::macete Como o assunto costuma ser cobrado
+- No Brasil, **qualquer pessoa** pode cometer tortura, em regra. Não precisa ser agente público.
+- Inciso I: **violência ou grave ameaça** + sofrimento físico **ou** mental + uma das **três** finalidades ou motivos.
+- Discriminação do inciso I: só **racial ou religiosa**.
+- Inciso II, tortura-castigo: vítima sob **guarda, poder ou autoridade** e sofrimento **intenso**.
+- Pena básica: reclusão, **2 a 8 anos**.
+- **Nenhuma** situação excepcional justifica a tortura.
+:::
+
+# Uma proibição sem exceção
+
+:::doc Constituição Federal, art. 5º, III
+III - ninguém será submetido a **tortura** nem a **tratamento desumano ou degradante**;
+:::
+
+O inciso **XLIII** completa: a tortura é crime **inafiançável** e insuscetível de **graça ou anistia**. Respondem os mandantes, os executores e os que, podendo evitá-la, se **omitirem**.
+
+No plano internacional, a **Convenção da ONU contra a Tortura** foi promulgada pelo Decreto nº **40/1991**. Ela traz duas regras que interessam diretamente ao policial:
+
+- **Nenhuma** circunstância excepcional, como guerra, instabilidade política ou outra emergência, justifica a tortura.
+- A **ordem de superior** hierárquico **não** pode ser invocada como justificação.
+
+:::exemplo A ordem do comandante
+Um superior manda o soldado Everton **bater** no preso até que ele diga onde está a arma. A ordem é **manifestamente ilegal**. Everton deve recusar. Se cumprir, responde por tortura junto com quem mandou.
+:::
+
+:::cp ce
+A ameaça iminente de atentado autoriza, segundo a Convenção da ONU contra a Tortura, o uso moderado de tortura no interrogatório.
+= E | Errado. A Convenção proíbe a invocação de qualquer circunstância excepcional como justificação para a tortura.
+:::
+
+# Quem pode praticar
+
+A Convenção da ONU define a tortura com a participação de **funcionário público** ou de pessoa no exercício de função pública. A lei brasileira foi **além**.
+
+| | Convenção da ONU | Lei nº 9.455/1997 |
+|---|---|---|
+| Agente | funcionário público, ou alguém por instigação, consentimento ou aquiescência dele | **qualquer pessoa**, em regra |
+| Agente público | integra a **definição** | é causa de **aumento** de pena |
+
+O **particular** também pode ser autor. Em novembro de **2026**, a 3ª Turma Criminal do **TJDFT** julgou o caso de **quatro mulheres** que levaram a vítima à força a uma estrada de terra, perto de Brazlândia, e a agrediram para que **confessasse** um relacionamento. A turma aumentou a pena de cada uma para mais de **três anos** de reclusão.
+
+:::cp ce
+Pela Lei nº 9.455/1997, o crime de tortura para obter confissão só pode ser cometido por agente público.
+= E | Errado. A lei não exige essa condição no art. 1º, I. O fato de o autor ser agente público é causa de aumento, prevista no § 4º, I.
+:::
+
+# O inciso I
+
+:::doc Lei nº 9.455/1997, art. 1º, I
+Art. 1º Constitui crime de tortura:
+I - **constranger** alguém com emprego de **violência ou grave ameaça**, causando-lhe **sofrimento físico ou mental**:
+a) com o fim de obter **informação, declaração ou confissão** da vítima ou de terceira pessoa;
+b) para provocar **ação ou omissão de natureza criminosa**;
+c) em razão de **discriminação racial ou religiosa**;
+:::
+
+Três peças precisam estar presentes: o **meio**, o **resultado** e a **finalidade ou motivo**.
+
+| Peça | O que a lei exige |
+|---|---|
+| **Meio** | violência **ou** grave ameaça |
+| **Resultado** | sofrimento físico **ou** mental |
+| **Finalidade ou motivo** | uma das alíneas **a**, **b** ou **c** |
+
+## As três alíneas
+
+| Alínea | Nome usual | Exemplo |
+|---|---|---|
+| **a** | **tortura-prova** ou persecutória | agredir o suspeito para que confesse |
+| **b** | **tortura-crime** | espancar o gerente para que **desvie dinheiro** do banco |
+| **c** | **tortura discriminatória** | ferir alguém por causa da **religião** |
+
+Na alínea **a**, a informação pode vir da **vítima ou de terceiro**. Ameaçar o filho para que o **pai** fale também se encaixa.
+
+O crime se **consuma** com o **sofrimento**. Não importa se a confissão foi obtida, nem se era **verdadeira**.
+
+:::pegadinha A lista da alínea c
+O texto fala só em discriminação **racial ou religiosa**. Motivo **político**, **social** ou **de gênero** não está nessa alínea. O fato pode configurar outros crimes, mas não a tortura discriminatória do inciso I. Desde 2026, a tortura contra **mulher** em contexto doméstico tem inciso **próprio**, estudado na próxima aula.
+:::
+
+:::cp me
+Dois policiais agridem um suspeito para que revele o esconderijo de drogas. Ele resiste e nada informa. O crime de tortura
+a) ficou na tentativa, pois a informação não foi obtida.
+b) não existe, pois o suspeito tinha cometido tráfico.
+c) está consumado, pois houve sofrimento com o fim de obter informação.
+d) depende de lesão grave para se consumar.
+e) foi absorvido pelo exercício regular do dever de investigar.
+= C | A obtenção da informação é apenas a finalidade. A consumação ocorre quando a violência ou a grave ameaça causa o sofrimento.
+:::
+
+:::cp ce
+A ameaça grave, sem agressão física, pode ser meio para o crime de tortura do art. 1º, I.
+= C | Certo. A lei admite violência ou grave ameaça e reconhece o sofrimento físico ou mental.
+:::
+
+:::cp me
+Conforme o texto do art. 1º, I, c, da Lei nº 9.455/1997, a tortura motivada por discriminação abrange a de natureza
+a) política ou partidária.
+b) racial ou religiosa.
+c) social ou econômica.
+d) esportiva ou regional.
+e) profissional ou sindical.
+= B | A lista é restrita, e o direito penal não admite analogia que prejudique o réu.
+:::
+
+# O inciso II: tortura-castigo
+
+:::doc Lei nº 9.455/1997, art. 1º, II
+II - submeter alguém, sob sua **guarda, poder ou autoridade**, com emprego de violência ou grave ameaça, a **intenso** sofrimento físico ou mental, como forma de aplicar **castigo pessoal** ou medida de caráter **preventivo**.
+:::
+
+| | Inciso I | Inciso II |
+|---|---|---|
+| Autor | qualquer pessoa | quem tem **guarda, poder ou autoridade** |
+| Sofrimento | físico ou mental | físico ou mental, **intenso** |
+| Finalidade | confissão, crime ou discriminação | **castigo** ou **prevenção** |
+
+O STJ considera a tortura-castigo **crime próprio**. O autor precisa ocupar posição de **garante** em relação à vítima, por lei ou por vínculo jurídico **anterior**. Podem estar nessa condição pais, tutores, professores e agentes de custódia.
+
+:::juris Dois casos sem posição de garante
+No **REsp 1.738.264/DF**, julgado em **23 de agosto de 2018**, a 6ª Turma do STJ analisou a agressão feita para castigar uma **dívida**. O fato ocorreu entre particulares, e o autor não tinha dever legal de cuidado sobre a vítima. O fato **não** foi tratado como tortura-castigo.
+Em **2025**, a 5ª Turma decidiu do mesmo modo em caso de **preso contra preso**: a hierarquia informal da cela não cria posição de garante. Restou a **lesão corporal**.
+:::
+
+O parentesco pode pesar mais. Em **dezembro de 2023**, a 5ª Turma admitiu a **agravante** de crime contra **descendente** (CP, art. 61, II, e) no caso de um pai condenado por tortura-castigo contra a filha, sem **bis in idem**.
+
+:::cp ce
+Segundo o STJ, qualquer pessoa que domine fisicamente a vítima pode responder por tortura-castigo.
+= E | Errado. O STJ exige posição de garante, com guarda, poder ou autoridade decorrente de lei ou de relação jurídica anterior.
+:::
+
+# Tortura e crimes vizinhos
+
+| Crime | O que o distingue |
+|---|---|
+| **Maus-tratos** (CP, art. 136) | **expor a perigo** a vida ou a saúde, com abuso dos meios de correção ou privação de cuidados; pena de **2 a 5 anos** desde a Lei nº 15.163/2025 |
+| **Tortura-castigo** | vontade de causar **intenso sofrimento** como castigo |
+| **Lesão corporal** (CP, art. 129) | ofensa à integridade, **sem** as finalidades da lei especial |
+| **Constrangimento ilegal** (CP, art. 146) | obrigar alguém a fazer ou deixar de fazer algo, sem o sofrimento e os fins da tortura |
+| **Abuso de autoridade** (Lei nº 13.869/2019, art. 13) | constranger o **preso** a exibição, vexame ou prova contra si; pena de detenção, **sem prejuízo** da pena da violência |
+
+:::exemplo Três formas de tratar o mesmo filho
+Um pai deixa a criança **sem comida** por descuido prolongado e consciente: **maus-tratos**. Outro a queima com cigarro para que aprenda a **não mentir**: **tortura-castigo**. Um terceiro, numa briga, empurra o filho e causa uma escoriação: **lesão corporal**.
+:::
+
+:::cp me
+Mãe amarra o filho e o açoita por horas, com intenção de lhe causar intenso sofrimento como castigo por uma nota baixa. O fato configura
+a) maus-tratos, por haver finalidade educativa.
+b) exercício regular do direito de correção.
+c) constrangimento ilegal.
+d) tortura, na modalidade de castigo pessoal.
+e) abuso de autoridade.
+= D | Estão presentes a guarda, a violência, o intenso sofrimento e a finalidade de castigo. Os maus-tratos se referem à exposição a perigo por abuso dos meios de correção, sem a intenção de torturar.
+:::
+
+# Resumo em pontos-chave
+
+- Proibição **absoluta**; ordem superior **não** justifica.
+- Autor: em regra, **qualquer pessoa**.
+- Inciso I: **confissão ou informação**, **crime** ou **discriminação racial ou religiosa**.
+- Consuma-se com o **sofrimento**, mesmo sem confissão.
+- Inciso II: **garante**, sofrimento **intenso**, castigo ou prevenção.
+- Pena: reclusão, **2 a 8 anos**.
+
+# Bateria de questões
+
+Julgue como certos (C) ou errados (E) os itens de certo ou errado e, nas demais questões, assinale a alternativa correta.
+
+:::cp ce
+Espancar alguém para obrigá-lo a cometer um roubo pode configurar tortura.
+= C | Certo. É a alínea b do art. 1º, I: violência com sofrimento para provocar ação de natureza criminosa.
+:::
+
+:::cp me
+A ordem de superior hierárquico para torturar um preso
+a) não justifica a conduta do subordinado que a cumpre.
+b) exclui o crime do subordinado, em qualquer caso.
+c) transforma o fato em transgressão disciplinar.
+d) só é ilegal se for dada por escrito.
+e) reduz a pena do superior.
+= A | A Convenção da ONU, promulgada pelo Decreto nº 40/1991, proíbe invocar ordem superior como justificação. Trata-se de ordem manifestamente ilegal.
+:::
+
+:::cp ce
+Se a confissão obtida mediante violência for verdadeira, não há crime de tortura.
+= E | Errado. A veracidade da confissão é irrelevante. O crime está no sofrimento causado para obtê-la, e a prova assim produzida é ilícita.
+:::
